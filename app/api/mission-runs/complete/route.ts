@@ -13,6 +13,10 @@ import {
   XP_MODEL_VERSION,
 } from "@/lib/gamification/xp-v0";
 
+import {
+  rebuildKnowledgeRatingV0,
+} from "@/lib/learning/knowledge-rating-service-v0";
+
 import { createAdminClient } from "@/lib/supabase/admin";
 import { createClient } from "@/lib/supabase/server";
 
@@ -63,8 +67,8 @@ async function ensureMissionCompletionXp(
   if (xpInsertError) {
     // PostgreSQL unique violation.
     //
-    // The XP event already exists for this Mission.
-    // That's fine: endpoint remains idempotent.
+    // XP already exists for this Mission.
+    // This is fine: the endpoint stays idempotent.
 
     if (
       xpInsertError.code ===
@@ -86,7 +90,10 @@ async function ensureMissionCompletionXp(
   } = await admin
     .from("xp_events")
     .select("amount")
-    .eq("user_id", userId);
+    .eq(
+      "user_id",
+      userId,
+    );
 
   if (
     xpEventsError ||
@@ -102,9 +109,14 @@ async function ensureMissionCompletionXp(
 
   const totalXp =
     xpEvents.reduce(
-      (total, event) =>
+      (
+        total,
+        event,
+      ) =>
         total +
-        Number(event.amount),
+        Number(
+          event.amount,
+        ),
       0,
     );
 
@@ -139,7 +151,10 @@ export async function POST(
     } =
       await supabase.auth.getUser();
 
-    if (userError || !user) {
+    if (
+      userError ||
+      !user
+    ) {
       return NextResponse.json(
         {
           error:
@@ -227,12 +242,15 @@ export async function POST(
     // 4. Mission already completed
     // ======================================================
     //
-    // We still ensure XP + Streak exist.
+    // We still ensure:
     //
-    // This makes the endpoint repairable/idempotent if:
+    // - XP
+    // - Streak
+    // - Knowledge Rating
     //
-    // Mission completed successfully
-    // but XP or Streak processing failed afterward.
+    // exist.
+    //
+    // This makes the endpoint repairable and idempotent.
     // ======================================================
 
     if (
@@ -270,7 +288,7 @@ export async function POST(
       }
 
       // ----------------------------------------------------
-      // Completion date required for streak calculation
+      // Completion date
       // ----------------------------------------------------
 
       if (
@@ -325,6 +343,40 @@ export async function POST(
       }
 
       // ----------------------------------------------------
+      // Knowledge Rating
+      // ----------------------------------------------------
+
+      let knowledgeRating;
+
+      try {
+        knowledgeRating =
+          await rebuildKnowledgeRatingV0({
+            admin,
+
+            userId:
+              user.id,
+
+            sourceMissionRunId:
+              missionRun.id,
+          });
+      } catch (ratingError) {
+        console.error(
+          "Unable to ensure Knowledge Rating",
+          ratingError,
+        );
+
+        return NextResponse.json(
+          {
+            error:
+              "Unable to update Knowledge Rating",
+          },
+          {
+            status: 500,
+          },
+        );
+      }
+
+      // ----------------------------------------------------
       // Response
       // ----------------------------------------------------
 
@@ -362,6 +414,8 @@ export async function POST(
           ),
 
         streak,
+
+        knowledgeRating,
       });
     }
 
@@ -698,10 +752,9 @@ export async function POST(
         xpError,
       );
 
-      // Mission is already safely completed.
+      // Mission already completed.
       //
-      // Client may retry.
-      // Section 4 will repair XP on the next call.
+      // A retry will enter section 4 and repair XP.
 
       return NextResponse.json(
         {
@@ -760,7 +813,7 @@ export async function POST(
 
       // Mission + XP are already saved.
       //
-      // A retry will enter section 4 and repair the streak.
+      // A retry enters section 4 and repairs Streak.
 
       return NextResponse.json(
         {
@@ -774,7 +827,45 @@ export async function POST(
     }
 
     // ======================================================
-    // 13. Authoritative response
+    // 13. Update Knowledge Rating
+    // ======================================================
+
+    let knowledgeRating;
+
+    try {
+      knowledgeRating =
+        await rebuildKnowledgeRatingV0({
+          admin,
+
+          userId:
+            user.id,
+
+          sourceMissionRunId:
+            completedRun.id,
+        });
+    } catch (ratingError) {
+      console.error(
+        "Mission completed but Knowledge Rating update failed",
+        ratingError,
+      );
+
+      // Mission + XP + Streak already exist.
+      //
+      // Retry enters section 4 and repairs Rating.
+
+      return NextResponse.json(
+        {
+          error:
+            "Mission completed but Knowledge Rating could not be updated",
+        },
+        {
+          status: 500,
+        },
+      );
+    }
+
+    // ======================================================
+    // 14. Authoritative response
     // ======================================================
 
     return NextResponse.json({
@@ -811,6 +902,8 @@ export async function POST(
         ),
 
       streak,
+
+      knowledgeRating,
     });
   } catch (error) {
     console.error(
