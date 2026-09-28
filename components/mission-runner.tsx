@@ -83,9 +83,29 @@ type AttemptResponse = {
   isCorrect: boolean;
   explanation: string | null;
 
+  attemptNumber?: number;
+  missionRunId?: string | null;
+  missionStepId?: string | null;
+
   learningState:
     | LearningState
     | null;
+};
+
+type MissionStartResponse = {
+  missionRunId: string;
+  status: "in_progress";
+  startedAt: string;
+  resumed: boolean;
+};
+
+type MissionCompletionResponse = {
+  missionRunId: string;
+  status: "completed";
+  correctAnswers: number;
+  totalAnswers: number;
+  completedAt: string;
+  alreadyCompleted: boolean;
 };
 
 type Props = {
@@ -123,6 +143,21 @@ export function MissionRunner({
   steps,
 }: Props) {
   const [
+    missionRunId,
+    setMissionRunId,
+  ] = useState<string | null>(null);
+
+  const [
+    isStartingMission,
+    setIsStartingMission,
+  ] = useState(true);
+
+  const [
+    startError,
+    setStartError,
+  ] = useState<string | null>(null);
+
+  const [
     currentIndex,
     setCurrentIndex,
   ] = useState(0);
@@ -133,18 +168,22 @@ export function MissionRunner({
   ] = useState(false);
 
   const [
+    missionCompletion,
+    setMissionCompletion,
+  ] =
+    useState<MissionCompletionResponse | null>(
+      null,
+    );
+
+  const [
     selectedOption,
     setSelectedOption,
-  ] = useState<string | null>(
-    null,
-  );
+  ] = useState<string | null>(null);
 
   const [
     booleanAnswer,
     setBooleanAnswer,
-  ] = useState<boolean | null>(
-    null,
-  );
+  ] = useState<boolean | null>(null);
 
   const [
     shortAnswer,
@@ -162,9 +201,7 @@ export function MissionRunner({
   const [
     attemptResults,
     setAttemptResults,
-  ] = useState<AttemptResponse[]>(
-    [],
-  );
+  ] = useState<AttemptResponse[]>([]);
 
   const [
     isLoading,
@@ -172,11 +209,14 @@ export function MissionRunner({
   ] = useState(false);
 
   const [
+    isCompleting,
+    setIsCompleting,
+  ] = useState(false);
+
+  const [
     error,
     setError,
-  ] = useState<string | null>(
-    null,
-  );
+  ] = useState<string | null>(null);
 
   const startedAtRef =
     useRef<number>(Date.now());
@@ -184,8 +224,82 @@ export function MissionRunner({
   const currentStep =
     steps[currentIndex];
 
-  // Reset interaction state whenever
-  // the player moves to a new step.
+  // -------------------------------------------------------
+  // Start / resume Mission
+  // -------------------------------------------------------
+
+  useEffect(() => {
+    let cancelled = false;
+
+    async function startMission() {
+      setIsStartingMission(true);
+      setStartError(null);
+
+      try {
+        const response = await fetch(
+          "/api/mission-runs/start",
+          {
+            method: "POST",
+            headers: {
+              "Content-Type":
+                "application/json",
+            },
+            body: JSON.stringify({
+              missionId: mission.id,
+            }),
+          },
+        );
+
+        const data =
+          (await response.json()) as
+            | MissionStartResponse
+            | {
+                error?: string;
+              };
+
+        if (!response.ok) {
+          throw new Error(
+            "error" in data &&
+              data.error
+              ? data.error
+              : "Impossible de démarrer la mission",
+          );
+        }
+
+        if (!cancelled) {
+          const startData =
+            data as MissionStartResponse;
+
+          setMissionRunId(
+            startData.missionRunId,
+          );
+        }
+      } catch (err) {
+        if (!cancelled) {
+          setStartError(
+            err instanceof Error
+              ? err.message
+              : "Impossible de démarrer la mission",
+          );
+        }
+      } finally {
+        if (!cancelled) {
+          setIsStartingMission(false);
+        }
+      }
+    }
+
+    void startMission();
+
+    return () => {
+      cancelled = true;
+    };
+  }, [mission.id]);
+
+  // -------------------------------------------------------
+  // Reset interaction UI between steps
+  // -------------------------------------------------------
+
   useEffect(() => {
     setSelectedOption(null);
     setBooleanAnswer(null);
@@ -196,6 +310,56 @@ export function MissionRunner({
     startedAtRef.current =
       Date.now();
   }, [currentIndex]);
+
+  // -------------------------------------------------------
+  // Loading Mission run
+  // -------------------------------------------------------
+
+  if (isStartingMission) {
+    return (
+      <Card>
+        <CardHeader>
+          <CardDescription>
+            {mission.title}
+          </CardDescription>
+
+          <CardTitle>
+            Préparation de ta mission...
+          </CardTitle>
+        </CardHeader>
+
+        <CardContent>
+          <p className="text-sm text-muted-foreground">
+            Initialisation de ta
+            progression.
+          </p>
+        </CardContent>
+      </Card>
+    );
+  }
+
+  if (
+    startError ||
+    !missionRunId
+  ) {
+    return (
+      <Card>
+        <CardHeader>
+          <CardTitle>
+            Impossible de démarrer la
+            mission
+          </CardTitle>
+        </CardHeader>
+
+        <CardContent>
+          <p className="text-sm text-red-500">
+            {startError ??
+              "Mission run introuvable."}
+          </p>
+        </CardContent>
+      </Card>
+    );
+  }
 
   if (!currentStep) {
     return (
@@ -208,32 +372,101 @@ export function MissionRunner({
 
   function goNext() {
     if (
-      currentIndex >=
+      currentIndex <
       steps.length - 1
     ) {
-      setIsFinished(true);
+      setCurrentIndex(
+        (index) => index + 1,
+      );
+    }
+  }
+
+  // -------------------------------------------------------
+  // Complete Mission server-side
+  // -------------------------------------------------------
+
+  async function completeMission() {
+    if (
+      isCompleting ||
+      !missionRunId
+    ) {
       return;
     }
 
-    setCurrentIndex(
-      (index) => index + 1,
-    );
+    setIsCompleting(true);
+    setError(null);
+
+    try {
+      const response = await fetch(
+        "/api/mission-runs/complete",
+        {
+          method: "POST",
+
+          headers: {
+            "Content-Type":
+              "application/json",
+          },
+
+          body: JSON.stringify({
+            missionRunId,
+          }),
+        },
+      );
+
+      const data =
+        (await response.json()) as
+          | MissionCompletionResponse
+          | {
+              error?: string;
+              completedSteps?: number;
+              requiredSteps?: number;
+            };
+
+      if (!response.ok) {
+        if (
+          "completedSteps" in data &&
+          "requiredSteps" in data
+        ) {
+          throw new Error(
+            `Mission incomplète (${data.completedSteps}/${data.requiredSteps})`,
+          );
+        }
+
+        throw new Error(
+          "error" in data &&
+            data.error
+            ? data.error
+            : "Impossible de terminer la mission",
+        );
+      }
+
+      const completion =
+        data as MissionCompletionResponse;
+
+      setMissionCompletion(
+        completion,
+      );
+
+      setIsFinished(true);
+    } catch (err) {
+      setError(
+        err instanceof Error
+          ? err.message
+          : "Impossible de terminer la mission",
+      );
+    } finally {
+      setIsCompleting(false);
+    }
   }
 
   // -------------------------------------------------------
   // Mission completed
   // -------------------------------------------------------
 
-  if (isFinished) {
-    const correctAnswers =
-      attemptResults.filter(
-        (attempt) =>
-          attempt.isCorrect,
-      ).length;
-
-    const totalAnswers =
-      attemptResults.length;
-
+  if (
+    isFinished &&
+    missionCompletion
+  ) {
     const finalLearningState =
       [...attemptResults]
         .reverse()
@@ -263,8 +496,13 @@ export function MissionRunner({
                 </p>
 
                 <p className="mt-1 text-2xl font-semibold">
-                  {correctAnswers}/
-                  {totalAnswers}
+                  {
+                    missionCompletion.correctAnswers
+                  }
+                  /
+                  {
+                    missionCompletion.totalAnswers
+                  }
                 </p>
               </div>
 
@@ -308,9 +546,8 @@ export function MissionRunner({
             )}
 
             <p className="text-sm text-muted-foreground">
-              Les récompenses XP seront
-              ajoutées lorsqu'elles seront
-              persistées côté serveur.
+              Résultat calculé et validé
+              côté serveur.
             </p>
 
             <Button
@@ -329,7 +566,7 @@ export function MissionRunner({
   }
 
   // -------------------------------------------------------
-  // Header + progress
+  // Header
   // -------------------------------------------------------
 
   const progress =
@@ -352,12 +589,17 @@ export function MissionRunner({
           ? shortAnswer.trim().length > 0
           : false;
 
+  // -------------------------------------------------------
+  // Submit attempt
+  // -------------------------------------------------------
+
   async function submitAnswer() {
     if (
       !interaction ||
       !canSubmit ||
       isLoading ||
-      result
+      result ||
+      !missionRunId
     ) {
       return;
     }
@@ -409,6 +651,7 @@ export function MissionRunner({
         "/api/attempts",
         {
           method: "POST",
+
           headers: {
             "Content-Type":
               "application/json",
@@ -424,7 +667,10 @@ export function MissionRunner({
 
             hintUsed: false,
 
-            attemptNumber: 1,
+            missionRunId,
+
+            missionStepId:
+              currentStep.id,
           }),
         },
       );
@@ -469,7 +715,7 @@ export function MissionRunner({
 
   return (
     <div className="space-y-6">
-      {/* Mission header */}
+      {/* Header */}
 
       <div className="space-y-3">
         <div className="flex items-center justify-between gap-4">
@@ -663,8 +909,7 @@ export function MissionRunner({
                   }
                   onChange={(event) =>
                     setShortAnswer(
-                      event.target
-                        .value,
+                      event.target.value,
                     )
                   }
                   onKeyDown={(event) => {
@@ -679,8 +924,6 @@ export function MissionRunner({
                   }}
                 />
               )}
-
-              {/* Submit */}
 
               {!result && (
                 <Button
@@ -759,11 +1002,25 @@ export function MissionRunner({
 
                   <Button
                     className="w-full"
-                    onClick={goNext}
+                    disabled={
+                      isCompleting
+                    }
+                    onClick={() => {
+                      if (
+                        currentIndex ===
+                        steps.length - 1
+                      ) {
+                        void completeMission();
+                      } else {
+                        goNext();
+                      }
+                    }}
                   >
                     {currentIndex ===
                     steps.length - 1
-                      ? "Voir mes résultats"
+                      ? isCompleting
+                        ? "Finalisation..."
+                        : "Voir mes résultats"
                       : "Continuer"}
                   </Button>
                 </div>
