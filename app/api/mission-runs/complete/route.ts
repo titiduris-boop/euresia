@@ -1,49 +1,169 @@
 import { NextResponse } from "next/server";
 
+import {
+  MISSION_COMPLETED_XP,
+  XP_MODEL_VERSION,
+} from "@/lib/gamification/xp-v0";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { createClient } from "@/lib/supabase/server";
 
-export async function POST(request: Request) {
+type AdminClient = ReturnType<
+  typeof createAdminClient
+>;
+
+async function ensureMissionCompletionXp(
+  admin: AdminClient,
+  userId: string,
+  missionRunId: string,
+) {
+  // ------------------------------------------------------
+  // Try to create the XP fact.
+  //
+  // mission_run_id is UNIQUE, so the same Mission
+  // can never award XP twice.
+  // ------------------------------------------------------
+
+  const {
+    error: xpInsertError,
+  } = await admin
+    .from("xp_events")
+    .insert({
+      user_id: userId,
+
+      event_type:
+        "mission_completed",
+
+      mission_run_id:
+        missionRunId,
+
+      amount:
+        MISSION_COMPLETED_XP,
+
+      metadata: {
+        model_version:
+          XP_MODEL_VERSION,
+      },
+    });
+
+  let xpEventCreated = true;
+
+  if (xpInsertError) {
+    // PostgreSQL unique violation.
+    //
+    // This means XP already exists for this run.
+    // That's fine: the endpoint is idempotent.
+    if (
+      xpInsertError.code === "23505"
+    ) {
+      xpEventCreated = false;
+    } else {
+      throw xpInsertError;
+    }
+  }
+
+  // ------------------------------------------------------
+  // Compute current total XP from immutable events.
+  // V0: simple SUM in application code.
+  // ------------------------------------------------------
+
+  const {
+    data: xpEvents,
+    error: xpEventsError,
+  } = await admin
+    .from("xp_events")
+    .select("amount")
+    .eq("user_id", userId);
+
+  if (
+    xpEventsError ||
+    !xpEvents
+  ) {
+    throw (
+      xpEventsError ??
+      new Error(
+        "Unable to load XP events",
+      )
+    );
+  }
+
+  const totalXp =
+    xpEvents.reduce(
+      (total, event) =>
+        total +
+        Number(event.amount),
+      0,
+    );
+
+  return {
+    xpAwarded:
+      MISSION_COMPLETED_XP,
+
+    xpEventCreated,
+
+    totalXp,
+  };
+}
+
+export async function POST(
+  request: Request,
+) {
   try {
     // ------------------------------------------------------
     // 1. Authenticate user
     // ------------------------------------------------------
 
-    const supabase = await createClient();
+    const supabase =
+      await createClient();
 
     const {
       data: { user },
       error: userError,
-    } = await supabase.auth.getUser();
+    } =
+      await supabase.auth.getUser();
 
     if (userError || !user) {
       return NextResponse.json(
-        { error: "Unauthorized" },
-        { status: 401 },
+        {
+          error:
+            "Unauthorized",
+        },
+        {
+          status: 401,
+        },
       );
     }
 
     // ------------------------------------------------------
-    // 2. Validate payload
+    // 2. Validate request
     // ------------------------------------------------------
 
-    const body = await request.json();
+    const body =
+      await request.json();
 
-    const { missionRunId } = body;
+    const {
+      missionRunId,
+    } = body;
 
     if (
-      typeof missionRunId !== "string"
+      typeof missionRunId !==
+      "string"
     ) {
       return NextResponse.json(
-        { error: "Invalid mission run id" },
-        { status: 400 },
+        {
+          error:
+            "Invalid mission run id",
+        },
+        {
+          status: 400,
+        },
       );
     }
 
-    const admin = createAdminClient();
+    const admin =
+      createAdminClient();
 
     // ------------------------------------------------------
-    // 3. Retrieve mission run and verify ownership
+    // 3. Retrieve Mission run
     // ------------------------------------------------------
 
     const {
@@ -69,28 +189,66 @@ export async function POST(request: Request) {
       !missionRun
     ) {
       return NextResponse.json(
-        { error: "Mission run not found" },
-        { status: 404 },
+        {
+          error:
+            "Mission run not found",
+        },
+        {
+          status: 404,
+        },
       );
     }
 
     // ------------------------------------------------------
-    // 4. Idempotency
+    // 4. Already completed
     // ------------------------------------------------------
     //
-    // If the frontend calls complete twice,
-    // don't award / complete twice.
+    // Important:
+    // We still ensure the XP event exists.
+    //
+    // This lets us recover safely if:
+    //
+    // mission_run = completed
+    // but
+    // XP insertion previously failed.
     // ------------------------------------------------------
 
     if (
       missionRun.status ===
       "completed"
     ) {
+      let xp;
+
+      try {
+        xp =
+          await ensureMissionCompletionXp(
+            admin,
+            user.id,
+            missionRun.id,
+          );
+      } catch (xpError) {
+        console.error(
+          "Unable to ensure Mission XP",
+          xpError,
+        );
+
+        return NextResponse.json(
+          {
+            error:
+              "Unable to award XP",
+          },
+          {
+            status: 500,
+          },
+        );
+      }
+
       return NextResponse.json({
         missionRunId:
           missionRun.id,
 
-        status: "completed",
+        status:
+          "completed",
 
         correctAnswers:
           missionRun.correct_answers,
@@ -101,7 +259,17 @@ export async function POST(request: Request) {
         completedAt:
           missionRun.completed_at,
 
-        alreadyCompleted: true,
+        alreadyCompleted:
+          true,
+
+        xpAwarded:
+          xp.xpAwarded,
+
+        xpEventCreated:
+          xp.xpEventCreated,
+
+        totalXp:
+          xp.totalXp,
       });
     }
 
@@ -114,12 +282,14 @@ export async function POST(request: Request) {
           error:
             "Mission run cannot be completed",
         },
-        { status: 409 },
+        {
+          status: 409,
+        },
       );
     }
 
     // ------------------------------------------------------
-    // 5. Retrieve expected interactive mission steps
+    // 5. Retrieve required interactive steps
     // ------------------------------------------------------
 
     const {
@@ -136,7 +306,10 @@ export async function POST(request: Request) {
         "mission_id",
         missionRun.mission_id,
       )
-      .neq("role", "discovery")
+      .neq(
+        "role",
+        "discovery",
+      )
       .order("position", {
         ascending: true,
       });
@@ -155,7 +328,9 @@ export async function POST(request: Request) {
           error:
             "Unable to validate mission",
         },
-        { status: 500 },
+        {
+          status: 500,
+        },
       );
     }
 
@@ -167,12 +342,14 @@ export async function POST(request: Request) {
           error:
             "Mission has no interactive steps",
         },
-        { status: 409 },
+        {
+          status: 409,
+        },
       );
     }
 
     // ------------------------------------------------------
-    // 6. Retrieve attempts belonging to this run
+    // 6. Retrieve attempts for this run
     // ------------------------------------------------------
 
     const {
@@ -190,7 +367,10 @@ export async function POST(request: Request) {
         "mission_run_id",
         missionRun.id,
       )
-      .eq("user_id", user.id)
+      .eq(
+        "user_id",
+        user.id,
+      )
       .not(
         "mission_step_id",
         "is",
@@ -214,12 +394,14 @@ export async function POST(request: Request) {
           error:
             "Unable to validate mission",
         },
-        { status: 500 },
+        {
+          status: 500,
+        },
       );
     }
 
     // ------------------------------------------------------
-    // 7. Keep latest attempt for each mission step
+    // 7. Keep latest attempt for each step
     // ------------------------------------------------------
 
     const expectedStepIds =
@@ -239,7 +421,9 @@ export async function POST(request: Request) {
         }
       >();
 
-    for (const attempt of attempts) {
+    for (
+      const attempt of attempts
+    ) {
       const missionStepId =
         attempt.mission_step_id;
 
@@ -256,8 +440,10 @@ export async function POST(request: Request) {
         missionStepId,
         {
           id: attempt.id,
+
           is_correct:
             attempt.is_correct,
+
           created_at:
             attempt.created_at,
         },
@@ -284,14 +470,17 @@ export async function POST(request: Request) {
             "Mission is not complete",
 
           completedSteps,
+
           requiredSteps,
         },
-        { status: 409 },
+        {
+          status: 409,
+        },
       );
     }
 
     // ------------------------------------------------------
-    // 9. Calculate authoritative result
+    // 9. Authoritative Mission result
     // ------------------------------------------------------
 
     const totalAnswers =
@@ -319,7 +508,7 @@ export async function POST(request: Request) {
       new Date().toISOString();
 
     // ------------------------------------------------------
-    // 10. Persist completion
+    // 10. Persist Mission completion
     // ------------------------------------------------------
 
     const {
@@ -328,7 +517,9 @@ export async function POST(request: Request) {
     } = await admin
       .from("mission_runs")
       .update({
-        status: "completed",
+        status:
+          "completed",
+
         completed_at:
           completedAt,
 
@@ -338,8 +529,14 @@ export async function POST(request: Request) {
         total_answers:
           totalAnswers,
       })
-      .eq("id", missionRun.id)
-      .eq("user_id", user.id)
+      .eq(
+        "id",
+        missionRun.id,
+      )
+      .eq(
+        "user_id",
+        user.id,
+      )
       .eq(
         "status",
         "in_progress",
@@ -367,12 +564,49 @@ export async function POST(request: Request) {
           error:
             "Unable to complete mission",
         },
-        { status: 500 },
+        {
+          status: 500,
+        },
       );
     }
 
     // ------------------------------------------------------
-    // 11. Authoritative response
+    // 11. Award XP
+    // ------------------------------------------------------
+
+    let xp;
+
+    try {
+      xp =
+        await ensureMissionCompletionXp(
+          admin,
+          user.id,
+          completedRun.id,
+        );
+    } catch (xpError) {
+      console.error(
+        "Mission completed but XP award failed",
+        xpError,
+      );
+
+      // The Mission is already safely completed.
+      //
+      // Returning 500 lets the client retry.
+      // On retry, section 4 will detect the completed
+      // Mission and repair the missing XP event.
+      return NextResponse.json(
+        {
+          error:
+            "Mission completed but XP could not be awarded",
+        },
+        {
+          status: 500,
+        },
+      );
+    }
+
+    // ------------------------------------------------------
+    // 12. Authoritative response
     // ------------------------------------------------------
 
     return NextResponse.json({
@@ -391,7 +625,17 @@ export async function POST(request: Request) {
       completedAt:
         completedRun.completed_at,
 
-      alreadyCompleted: false,
+      alreadyCompleted:
+        false,
+
+      xpAwarded:
+        xp.xpAwarded,
+
+      xpEventCreated:
+        xp.xpEventCreated,
+
+      totalXp:
+        xp.totalXp,
     });
   } catch (error) {
     console.error(
@@ -400,8 +644,13 @@ export async function POST(request: Request) {
     );
 
     return NextResponse.json(
-      { error: "Internal server error" },
-      { status: 500 },
+      {
+        error:
+          "Internal server error",
+      },
+      {
+        status: 500,
+      },
     );
   }
 }
