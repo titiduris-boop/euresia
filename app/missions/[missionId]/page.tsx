@@ -1,0 +1,246 @@
+import { Suspense } from "react";
+import { notFound, redirect } from "next/navigation";
+
+import {
+  MissionRunner,
+  type MissionRunnerStep,
+} from "@/components/mission-runner";
+import { createClient } from "@/lib/supabase/server";
+
+type PageProps = {
+  params: Promise<{
+    missionId: string;
+  }>;
+};
+
+function MissionLoading() {
+  return (
+    <div className="w-full rounded-xl border p-6">
+      <p className="text-sm text-muted-foreground">
+        Préparation de ta mission...
+      </p>
+    </div>
+  );
+}
+
+async function MissionContent({
+  params,
+}: PageProps) {
+  const { missionId } = await params;
+
+  const supabase = await createClient();
+
+  // -------------------------------------------------------
+  // Authentication
+  // -------------------------------------------------------
+
+  const {
+    data: { user },
+  } = await supabase.auth.getUser();
+
+  if (!user) {
+    redirect("/auth/login");
+  }
+
+  // -------------------------------------------------------
+  // Mission
+  // -------------------------------------------------------
+
+  const {
+    data: mission,
+    error: missionError,
+  } = await supabase
+    .from("missions")
+    .select(`
+      id,
+      title,
+      description,
+      estimated_duration_seconds
+    `)
+    .eq("id", missionId)
+    .eq("validation_status", "validated")
+    .single();
+
+  if (missionError || !mission) {
+    notFound();
+  }
+
+  // -------------------------------------------------------
+  // Mission steps
+  // -------------------------------------------------------
+
+  const {
+    data: stepRows,
+    error: stepsError,
+  } = await supabase
+    .from("mission_steps")
+    .select(`
+      id,
+      position,
+      role,
+      interaction_id,
+      public_payload
+    `)
+    .eq("mission_id", mission.id)
+    .order("position", {
+      ascending: true,
+    });
+
+  if (stepsError || !stepRows) {
+    throw new Error(
+      "Unable to load mission steps",
+    );
+  }
+
+  // -------------------------------------------------------
+  // Interactions referenced by mission steps
+  // -------------------------------------------------------
+
+  const interactionIds = stepRows
+    .map((step) => step.interaction_id)
+    .filter(
+      (id): id is string =>
+        typeof id === "string",
+    );
+
+  let interactionRows: Array<{
+    id: string;
+    interaction_type: string;
+    prompt: string;
+    public_payload: unknown;
+    base_difficulty: number;
+  }> = [];
+
+  if (interactionIds.length > 0) {
+    const {
+      data,
+      error: interactionsError,
+    } = await supabase
+      .from("interactions")
+      .select(`
+        id,
+        interaction_type,
+        prompt,
+        public_payload,
+        base_difficulty
+      `)
+      .in("id", interactionIds)
+      .eq(
+        "validation_status",
+        "validated",
+      );
+
+    if (interactionsError || !data) {
+      throw new Error(
+        "Unable to load mission interactions",
+      );
+    }
+
+    interactionRows = data;
+  }
+
+  const interactionMap = new Map(
+    interactionRows.map(
+      (interaction) => [
+        interaction.id,
+        interaction,
+      ],
+    ),
+  );
+
+  // -------------------------------------------------------
+  // Build safe client payload
+  // -------------------------------------------------------
+
+  const steps: MissionRunnerStep[] =
+    stepRows.map((step) => {
+      const interaction =
+        step.interaction_id
+          ? interactionMap.get(
+              step.interaction_id,
+            )
+          : null;
+
+      return {
+        id: step.id,
+        position: step.position,
+        role:
+          step.role as MissionRunnerStep["role"],
+
+        publicPayload:
+          (step.public_payload ?? {}) as MissionRunnerStep["publicPayload"],
+
+        interaction: interaction
+          ? {
+              id: interaction.id,
+
+              interactionType:
+                interaction.interaction_type as
+                  | "qcm"
+                  | "true_false"
+                  | "short_answer",
+
+              prompt:
+                interaction.prompt,
+
+              publicPayload:
+                (interaction.public_payload ??
+                  {}) as {
+                  options?: Array<{
+                    id: string;
+                    label: string;
+                  }>;
+                  placeholder?: string;
+                },
+
+              baseDifficulty:
+                Number(
+                  interaction.base_difficulty,
+                ),
+            }
+          : null,
+      };
+    });
+
+  // A non-discovery step must have an interaction.
+  const invalidMission =
+    steps.some(
+      (step) =>
+        step.role !== "discovery" &&
+        !step.interaction,
+    );
+
+  if (invalidMission) {
+    throw new Error(
+      "Mission contains an invalid step",
+    );
+  }
+
+  return (
+    <MissionRunner
+      mission={{
+        id: mission.id,
+        title: mission.title,
+        description:
+          mission.description,
+        estimatedDurationSeconds:
+          mission.estimated_duration_seconds,
+      }}
+      steps={steps}
+    />
+  );
+}
+
+export default function MissionPage(
+  props: PageProps,
+) {
+  return (
+    <main className="mx-auto min-h-screen max-w-2xl px-5 py-8">
+      <Suspense
+        fallback={<MissionLoading />}
+      >
+        <MissionContent {...props} />
+      </Suspense>
+    </main>
+  );
+}
