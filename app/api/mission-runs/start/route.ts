@@ -3,23 +3,49 @@ import { NextResponse } from "next/server";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { createClient } from "@/lib/supabase/server";
 
-export async function POST(request: Request) {
+function isValidTimezone(
+  timezone: string,
+) {
+  try {
+    new Intl.DateTimeFormat(
+      "en-US",
+      {
+        timeZone: timezone,
+      },
+    ).format();
+
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+export async function POST(
+  request: Request,
+) {
   try {
     // ------------------------------------------------------
     // 1. Authenticate user
     // ------------------------------------------------------
 
-    const supabase = await createClient();
+    const supabase =
+      await createClient();
 
     const {
       data: { user },
       error: userError,
-    } = await supabase.auth.getUser();
+    } =
+      await supabase.auth.getUser();
 
     if (userError || !user) {
       return NextResponse.json(
-        { error: "Unauthorized" },
-        { status: 401 },
+        {
+          error:
+            "Unauthorized",
+        },
+        {
+          status: 401,
+        },
       );
     }
 
@@ -27,21 +53,106 @@ export async function POST(request: Request) {
     // 2. Validate payload
     // ------------------------------------------------------
 
-    const body = await request.json();
+    const body =
+      await request.json();
 
-    const { missionId } = body;
+    const {
+      missionId,
+      timezone = null,
+    } = body;
 
-    if (typeof missionId !== "string") {
+    if (
+      typeof missionId !==
+      "string"
+    ) {
       return NextResponse.json(
-        { error: "Invalid mission id" },
-        { status: 400 },
+        {
+          error:
+            "Invalid mission id",
+        },
+        {
+          status: 400,
+        },
       );
     }
 
-    const admin = createAdminClient();
+    if (
+      timezone !== null &&
+      typeof timezone !== "string"
+    ) {
+      return NextResponse.json(
+        {
+          error:
+            "Invalid timezone",
+        },
+        {
+          status: 400,
+        },
+      );
+    }
+
+    const admin =
+      createAdminClient();
 
     // ------------------------------------------------------
-    // 3. Verify mission exists and is playable
+    // 3. Sync browser timezone
+    // ------------------------------------------------------
+
+    if (
+      typeof timezone === "string"
+    ) {
+      const cleanTimezone =
+        timezone.trim();
+
+      if (
+        !isValidTimezone(
+          cleanTimezone,
+        )
+      ) {
+        return NextResponse.json(
+          {
+            error:
+              "Invalid timezone",
+          },
+          {
+            status: 400,
+          },
+        );
+      }
+
+      const {
+        error: timezoneError,
+      } = await admin
+        .from("profiles")
+        .update({
+          timezone:
+            cleanTimezone,
+        })
+        .eq(
+          "id",
+          user.id,
+        );
+
+      if (timezoneError) {
+        console.error(
+          "Unable to update timezone",
+          timezoneError,
+        );
+
+        return NextResponse.json(
+          {
+            error:
+              "Unable to update timezone",
+          },
+          {
+            status: 500,
+          },
+        );
+      }
+    }
+
+    // ------------------------------------------------------
+    // 4. Verify Mission exists and is playable
     // ------------------------------------------------------
 
     const {
@@ -50,24 +161,33 @@ export async function POST(request: Request) {
     } = await admin
       .from("missions")
       .select("id")
-      .eq("id", missionId)
-      .eq("validation_status", "validated")
+      .eq(
+        "id",
+        missionId,
+      )
+      .eq(
+        "validation_status",
+        "validated",
+      )
       .single();
 
-    if (missionError || !mission) {
+    if (
+      missionError ||
+      !mission
+    ) {
       return NextResponse.json(
-        { error: "Mission not found" },
-        { status: 404 },
+        {
+          error:
+            "Mission not found",
+        },
+        {
+          status: 404,
+        },
       );
     }
 
     // ------------------------------------------------------
-    // 4. Resume an existing in-progress run if possible
-    // ------------------------------------------------------
-    //
-    // Important:
-    // refreshing the Mission page should not create
-    // 15 different mission_runs.
+    // 5. Resume existing Mission run
     // ------------------------------------------------------
 
     const {
@@ -80,38 +200,62 @@ export async function POST(request: Request) {
         status,
         started_at
       `)
-      .eq("user_id", user.id)
-      .eq("mission_id", mission.id)
-      .eq("status", "in_progress")
-      .order("started_at", {
-        ascending: false,
-      })
+      .eq(
+        "user_id",
+        user.id,
+      )
+      .eq(
+        "mission_id",
+        mission.id,
+      )
+      .eq(
+        "status",
+        "in_progress",
+      )
+      .order(
+        "started_at",
+        {
+          ascending: false,
+        },
+      )
       .limit(1)
       .maybeSingle();
 
     if (existingRunError) {
       console.error(
-        "Unable to look for existing mission run",
+        "Unable to look for existing Mission run",
         existingRunError,
       );
 
       return NextResponse.json(
-        { error: "Unable to start mission" },
-        { status: 500 },
+        {
+          error:
+            "Unable to start mission",
+        },
+        {
+          status: 500,
+        },
       );
     }
 
     if (existingRun) {
       return NextResponse.json({
-        missionRunId: existingRun.id,
-        status: existingRun.status,
-        startedAt: existingRun.started_at,
-        resumed: true,
+        missionRunId:
+          existingRun.id,
+
+        status:
+          existingRun.status,
+
+        startedAt:
+          existingRun.started_at,
+
+        resumed:
+          true,
       });
     }
 
     // ------------------------------------------------------
-    // 5. Create new mission run
+    // 6. Create Mission run
     // ------------------------------------------------------
 
     const {
@@ -120,9 +264,14 @@ export async function POST(request: Request) {
     } = await admin
       .from("mission_runs")
       .insert({
-        user_id: user.id,
-        mission_id: mission.id,
-        status: "in_progress",
+        user_id:
+          user.id,
+
+        mission_id:
+          mission.id,
+
+        status:
+          "in_progress",
       })
       .select(`
         id,
@@ -131,23 +280,42 @@ export async function POST(request: Request) {
       `)
       .single();
 
-    if (missionRunError || !missionRun) {
+    if (
+      missionRunError ||
+      !missionRun
+    ) {
       console.error(
-        "Unable to create mission run",
+        "Unable to create Mission run",
         missionRunError,
       );
 
       return NextResponse.json(
-        { error: "Unable to start mission" },
-        { status: 500 },
+        {
+          error:
+            "Unable to start mission",
+        },
+        {
+          status: 500,
+        },
       );
     }
 
+    // ------------------------------------------------------
+    // 7. Response
+    // ------------------------------------------------------
+
     return NextResponse.json({
-      missionRunId: missionRun.id,
-      status: missionRun.status,
-      startedAt: missionRun.started_at,
-      resumed: false,
+      missionRunId:
+        missionRun.id,
+
+      status:
+        missionRun.status,
+
+      startedAt:
+        missionRun.started_at,
+
+      resumed:
+        false,
     });
   } catch (error) {
     console.error(
@@ -156,8 +324,13 @@ export async function POST(request: Request) {
     );
 
     return NextResponse.json(
-      { error: "Internal server error" },
-      { status: 500 },
+      {
+        error:
+          "Internal server error",
+      },
+      {
+        status: 500,
+      },
     );
   }
 }

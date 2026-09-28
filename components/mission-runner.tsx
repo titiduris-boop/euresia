@@ -101,7 +101,9 @@ type MissionStartResponse = {
 
 type MissionCompletionResponse = {
   missionRunId: string;
-  status: "completed";
+
+  status:
+    "completed";
 
   correctAnswers: number;
   totalAnswers: number;
@@ -126,6 +128,21 @@ type MissionCompletionResponse = {
     xpRemaining: number;
 
     progress: number;
+  };
+
+  streak: {
+    currentStreak: number;
+    longestStreak: number;
+
+    lastActiveDate:
+      string | null;
+
+    activityDate: string;
+
+    timezone: string;
+
+    streakEventCreated:
+      boolean;
   };
 };
 
@@ -266,8 +283,14 @@ export function MissionRunner({
                 "application/json",
             },
             body: JSON.stringify({
-              missionId: mission.id,
-            }),
+  missionId:
+    mission.id,
+
+  timezone:
+    Intl.DateTimeFormat()
+      .resolvedOptions()
+      .timeZone,
+}),
           },
         );
 
@@ -627,6 +650,54 @@ export function MissionRunner({
               </p>
             </div>
           </div>
+
+          {/* Streak */}
+
+<div className="rounded-xl border p-5">
+  <div className="flex items-center justify-between gap-4">
+    <div>
+      <p className="text-sm text-muted-foreground">
+        Série quotidienne
+      </p>
+
+      <p className="mt-1 text-2xl font-semibold">
+        🔥{" "}
+        {
+          missionCompletion
+            .streak
+            .currentStreak
+        }{" "}
+        {missionCompletion
+          .streak
+          .currentStreak === 1
+          ? "jour"
+          : "jours"}
+      </p>
+    </div>
+
+    <div className="text-right">
+      <p className="text-sm text-muted-foreground">
+        Record
+      </p>
+
+      <p className="mt-1 text-2xl font-semibold">
+        {
+          missionCompletion
+            .streak
+            .longestStreak
+        }
+      </p>
+    </div>
+  </div>
+
+  <p className="mt-4 text-sm text-muted-foreground">
+    {missionCompletion
+      .streak
+      .streakEventCreated
+      ? "Journée validée 🔥"
+      : "Journée déjà validée aujourd’hui"}
+  </p>
+</div>
 
           {/* Progression pédagogique */}
 
