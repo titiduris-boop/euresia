@@ -25,7 +25,7 @@ export async function POST(
 ) {
   try {
     // ------------------------------------------------------
-    // 1. Authenticate user
+    // 1. Authentication
     // ------------------------------------------------------
 
     const supabase =
@@ -37,7 +37,10 @@ export async function POST(
     } =
       await supabase.auth.getUser();
 
-    if (userError || !user) {
+    if (
+      userError ||
+      !user
+    ) {
       return NextResponse.json(
         {
           error:
@@ -50,7 +53,7 @@ export async function POST(
     }
 
     // ------------------------------------------------------
-    // 2. Validate payload
+    // 2. Payload
     // ------------------------------------------------------
 
     const body =
@@ -78,7 +81,8 @@ export async function POST(
 
     if (
       timezone !== null &&
-      typeof timezone !== "string"
+      typeof timezone !==
+        "string"
     ) {
       return NextResponse.json(
         {
@@ -95,11 +99,12 @@ export async function POST(
       createAdminClient();
 
     // ------------------------------------------------------
-    // 3. Sync browser timezone
+    // 3. Sync timezone
     // ------------------------------------------------------
 
     if (
-      typeof timezone === "string"
+      typeof timezone ===
+      "string"
     ) {
       const cleanTimezone =
         timezone.trim();
@@ -152,7 +157,7 @@ export async function POST(
     }
 
     // ------------------------------------------------------
-    // 4. Verify Mission exists and is playable
+    // 4. Mission validation
     // ------------------------------------------------------
 
     const {
@@ -186,34 +191,36 @@ export async function POST(
       );
     }
 
-    // ------------------------------------------------------
-    // 5. Resume existing Mission run
-    // ------------------------------------------------------
+    // ======================================================
+    // 5. Detect active Express Session
+    // ======================================================
 
     const {
-      data: existingRun,
-      error: existingRunError,
+      data: activeSession,
+      error: activeSessionError,
     } = await admin
-      .from("mission_runs")
+      .from("learning_sessions")
       .select(`
         id,
-        status,
-        started_at
+        status
       `)
       .eq(
         "user_id",
         user.id,
       )
       .eq(
-        "mission_id",
-        mission.id,
+        "session_type",
+        "express",
       )
-      .eq(
+      .in(
         "status",
-        "in_progress",
+        [
+          "planned",
+          "in_progress",
+        ],
       )
       .order(
-        "started_at",
+        "created_at",
         {
           ascending: false,
         },
@@ -221,9 +228,152 @@ export async function POST(
       .limit(1)
       .maybeSingle();
 
+    if (activeSessionError) {
+      console.error(
+        "Unable to load active Express Session",
+        activeSessionError,
+      );
+
+      return NextResponse.json(
+        {
+          error:
+            "Unable to start mission",
+        },
+        {
+          status: 500,
+        },
+      );
+    }
+
+    let learningSessionId:
+      string | null = null;
+
+    let sessionSlotId:
+      string | null = null;
+
+    // ------------------------------------------------------
+    // Active Session must contain this Mission.
+    // ------------------------------------------------------
+
+    if (activeSession) {
+      const {
+        data: activeSlot,
+        error: slotError,
+      } = await admin
+        .from("session_slots")
+        .select(`
+          id,
+          mission_id,
+          status
+        `)
+        .eq(
+          "learning_session_id",
+          activeSession.id,
+        )
+        .eq(
+          "mission_id",
+          mission.id,
+        )
+        .in(
+          "status",
+          [
+            "pending",
+            "in_progress",
+          ],
+        )
+        .order(
+          "position",
+          {
+            ascending: true,
+          },
+        )
+        .limit(1)
+        .maybeSingle();
+
+      if (slotError) {
+        console.error(
+          "Unable to load Express Session slot",
+          slotError,
+        );
+
+        return NextResponse.json(
+          {
+            error:
+              "Unable to start mission",
+          },
+          {
+            status: 500,
+          },
+        );
+      }
+
+      if (activeSlot) {
+        learningSessionId =
+          activeSession.id;
+
+        sessionSlotId =
+          activeSlot.id;
+      }
+    }
+
+    // ======================================================
+    // 6. Resume existing Mission run
+    // ======================================================
+
+    let existingRunQuery =
+      admin
+        .from("mission_runs")
+        .select(`
+          id,
+          status,
+          started_at,
+          learning_session_id,
+          session_slot_id
+        `)
+        .eq(
+          "user_id",
+          user.id,
+        )
+        .eq(
+          "mission_id",
+          mission.id,
+        )
+        .eq(
+          "status",
+          "in_progress",
+        );
+
+    if (sessionSlotId) {
+      existingRunQuery =
+        existingRunQuery.eq(
+          "session_slot_id",
+          sessionSlotId,
+        );
+    } else {
+      existingRunQuery =
+        existingRunQuery.is(
+          "learning_session_id",
+          null,
+        );
+    }
+
+    const {
+      data: existingRun,
+      error: existingRunError,
+    } =
+      await existingRunQuery
+        .order(
+          "started_at",
+          {
+            ascending: false,
+          },
+        )
+        .limit(1)
+        .maybeSingle();
+
     if (existingRunError) {
       console.error(
-        "Unable to look for existing Mission run",
+        "Unable to find existing Mission run",
         existingRunError,
       );
 
@@ -249,14 +399,20 @@ export async function POST(
         startedAt:
           existingRun.started_at,
 
+        learningSessionId:
+          existingRun.learning_session_id,
+
+        sessionSlotId:
+          existingRun.session_slot_id,
+
         resumed:
           true,
       });
     }
 
-    // ------------------------------------------------------
-    // 6. Create Mission run
-    // ------------------------------------------------------
+    // ======================================================
+    // 7. Create Mission run
+    // ======================================================
 
     const {
       data: missionRun,
@@ -272,11 +428,19 @@ export async function POST(
 
         status:
           "in_progress",
+
+        learning_session_id:
+          learningSessionId,
+
+        session_slot_id:
+          sessionSlotId,
       })
       .select(`
         id,
         status,
-        started_at
+        started_at,
+        learning_session_id,
+        session_slot_id
       `)
       .single();
 
@@ -300,9 +464,9 @@ export async function POST(
       );
     }
 
-    // ------------------------------------------------------
-    // 7. Response
-    // ------------------------------------------------------
+    // ======================================================
+    // 8. Response
+    // ======================================================
 
     return NextResponse.json({
       missionRunId:
@@ -313,6 +477,12 @@ export async function POST(
 
       startedAt:
         missionRun.started_at,
+
+      learningSessionId:
+        missionRun.learning_session_id,
+
+      sessionSlotId:
+        missionRun.session_slot_id,
 
       resumed:
         false,
