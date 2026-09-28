@@ -5,6 +5,10 @@ import {
 } from "@/lib/gamification/player-level-v0";
 
 import {
+  ensureMissionCompletionStreak,
+} from "@/lib/gamification/streak-v0";
+
+import {
   MISSION_COMPLETED_XP,
   XP_MODEL_VERSION,
 } from "@/lib/gamification/xp-v0";
@@ -16,16 +20,20 @@ type AdminClient = ReturnType<
   typeof createAdminClient
 >;
 
+// ========================================================
+// XP
+// ========================================================
+
 async function ensureMissionCompletionXp(
   admin: AdminClient,
   userId: string,
   missionRunId: string,
 ) {
   // ------------------------------------------------------
-  // Try to create the XP fact.
+  // Create immutable XP event.
   //
-  // mission_run_id is UNIQUE, so the same Mission
-  // can never award XP twice.
+  // mission_run_id is UNIQUE, so a Mission can award
+  // XP only once.
   // ------------------------------------------------------
 
   const {
@@ -55,8 +63,8 @@ async function ensureMissionCompletionXp(
   if (xpInsertError) {
     // PostgreSQL unique violation.
     //
-    // XP already exists for this run:
-    // that's fine, endpoint remains idempotent.
+    // The XP event already exists for this Mission.
+    // That's fine: endpoint remains idempotent.
 
     if (
       xpInsertError.code ===
@@ -109,6 +117,10 @@ async function ensureMissionCompletionXp(
     totalXp,
   };
 }
+
+// ========================================================
+// POST /api/mission-runs/complete
+// ========================================================
 
 export async function POST(
   request: Request,
@@ -186,8 +198,14 @@ export async function POST(
         started_at,
         completed_at
       `)
-      .eq("id", missionRunId)
-      .eq("user_id", user.id)
+      .eq(
+        "id",
+        missionRunId,
+      )
+      .eq(
+        "user_id",
+        user.id,
+      )
       .single();
 
     if (
@@ -205,22 +223,26 @@ export async function POST(
       );
     }
 
-    // ------------------------------------------------------
-    // 4. Already completed
-    // ------------------------------------------------------
+    // ======================================================
+    // 4. Mission already completed
+    // ======================================================
     //
-    // We still ensure the XP event exists.
+    // We still ensure XP + Streak exist.
     //
-    // This lets us safely recover if:
+    // This makes the endpoint repairable/idempotent if:
     //
-    // mission_run = completed
-    // but XP insertion previously failed.
-    // ------------------------------------------------------
+    // Mission completed successfully
+    // but XP or Streak processing failed afterward.
+    // ======================================================
 
     if (
       missionRun.status ===
       "completed"
     ) {
+      // ----------------------------------------------------
+      // XP
+      // ----------------------------------------------------
+
       let xp;
 
       try {
@@ -246,6 +268,65 @@ export async function POST(
           },
         );
       }
+
+      // ----------------------------------------------------
+      // Completion date required for streak calculation
+      // ----------------------------------------------------
+
+      if (
+        !missionRun.completed_at
+      ) {
+        return NextResponse.json(
+          {
+            error:
+              "Completed Mission has no completion date",
+          },
+          {
+            status: 500,
+          },
+        );
+      }
+
+      // ----------------------------------------------------
+      // Streak
+      // ----------------------------------------------------
+
+      let streak;
+
+      try {
+        streak =
+          await ensureMissionCompletionStreak({
+            admin,
+
+            userId:
+              user.id,
+
+            missionRunId:
+              missionRun.id,
+
+            completedAt:
+              missionRun.completed_at,
+          });
+      } catch (streakError) {
+        console.error(
+          "Unable to ensure Mission streak",
+          streakError,
+        );
+
+        return NextResponse.json(
+          {
+            error:
+              "Unable to update streak",
+          },
+          {
+            status: 500,
+          },
+        );
+      }
+
+      // ----------------------------------------------------
+      // Response
+      // ----------------------------------------------------
 
       return NextResponse.json({
         missionRunId:
@@ -279,11 +360,13 @@ export async function POST(
           getPlayerLevelProgress(
             xp.totalXp,
           ),
+
+        streak,
       });
     }
 
     // ------------------------------------------------------
-    // Mission must be active
+    // Mission must still be active
     // ------------------------------------------------------
 
     if (
@@ -301,9 +384,9 @@ export async function POST(
       );
     }
 
-    // ------------------------------------------------------
-    // 5. Retrieve required interactive steps
-    // ------------------------------------------------------
+    // ======================================================
+    // 5. Retrieve required interactive Mission steps
+    // ======================================================
 
     const {
       data: missionSteps,
@@ -323,9 +406,12 @@ export async function POST(
         "role",
         "discovery",
       )
-      .order("position", {
-        ascending: true,
-      });
+      .order(
+        "position",
+        {
+          ascending: true,
+        },
+      );
 
     if (
       missionStepsError ||
@@ -361,9 +447,9 @@ export async function POST(
       );
     }
 
-    // ------------------------------------------------------
-    // 6. Retrieve attempts for this run
-    // ------------------------------------------------------
+    // ======================================================
+    // 6. Retrieve attempts for this Mission run
+    // ======================================================
 
     const {
       data: attempts,
@@ -389,9 +475,12 @@ export async function POST(
         "is",
         null,
       )
-      .order("created_at", {
-        ascending: true,
-      });
+      .order(
+        "created_at",
+        {
+          ascending: true,
+        },
+      );
 
     if (
       attemptsError ||
@@ -413,14 +502,15 @@ export async function POST(
       );
     }
 
-    // ------------------------------------------------------
-    // 7. Keep latest attempt for each step
-    // ------------------------------------------------------
+    // ======================================================
+    // 7. Keep latest attempt for each Mission step
+    // ======================================================
 
     const expectedStepIds =
       new Set(
         missionSteps.map(
-          (step) => step.id,
+          (step) =>
+            step.id,
         ),
       );
 
@@ -452,7 +542,8 @@ export async function POST(
       latestAttemptByStep.set(
         missionStepId,
         {
-          id: attempt.id,
+          id:
+            attempt.id,
 
           is_correct:
             attempt.is_correct,
@@ -463,9 +554,9 @@ export async function POST(
       );
     }
 
-    // ------------------------------------------------------
-    // 8. Mission must actually be complete
-    // ------------------------------------------------------
+    // ======================================================
+    // 8. Verify Mission is actually complete
+    // ======================================================
 
     const completedSteps =
       latestAttemptByStep.size;
@@ -492,16 +583,19 @@ export async function POST(
       );
     }
 
-    // ------------------------------------------------------
-    // 9. Authoritative Mission result
-    // ------------------------------------------------------
+    // ======================================================
+    // 9. Calculate authoritative Mission result
+    // ======================================================
 
     const totalAnswers =
       requiredSteps;
 
     const correctAnswers =
       missionSteps.reduce(
-        (total, step) => {
+        (
+          total,
+          step,
+        ) => {
           const attempt =
             latestAttemptByStep.get(
               step.id,
@@ -509,9 +603,11 @@ export async function POST(
 
           return (
             total +
-            (attempt?.is_correct
-              ? 1
-              : 0)
+            (
+              attempt?.is_correct
+                ? 1
+                : 0
+            )
           );
         },
         0,
@@ -520,9 +616,9 @@ export async function POST(
     const completedAt =
       new Date().toISOString();
 
-    // ------------------------------------------------------
+    // ======================================================
     // 10. Persist Mission completion
-    // ------------------------------------------------------
+    // ======================================================
 
     const {
       data: completedRun,
@@ -583,9 +679,9 @@ export async function POST(
       );
     }
 
-    // ------------------------------------------------------
+    // ======================================================
     // 11. Award XP
-    // ------------------------------------------------------
+    // ======================================================
 
     let xp;
 
@@ -604,10 +700,8 @@ export async function POST(
 
       // Mission is already safely completed.
       //
-      // Returning 500 allows the client to retry.
-      //
-      // On retry, section 4 detects the completed Mission
-      // and recreates the XP event if necessary.
+      // Client may retry.
+      // Section 4 will repair XP on the next call.
 
       return NextResponse.json(
         {
@@ -621,8 +715,67 @@ export async function POST(
     }
 
     // ------------------------------------------------------
-    // 12. Authoritative response
+    // Completion date required
     // ------------------------------------------------------
+
+    if (
+      !completedRun.completed_at
+    ) {
+      return NextResponse.json(
+        {
+          error:
+            "Completed Mission has no completion date",
+        },
+        {
+          status: 500,
+        },
+      );
+    }
+
+    // ======================================================
+    // 12. Update Streak
+    // ======================================================
+
+    let streak;
+
+    try {
+      streak =
+        await ensureMissionCompletionStreak({
+          admin,
+
+          userId:
+            user.id,
+
+          missionRunId:
+            completedRun.id,
+
+          completedAt:
+            completedRun.completed_at,
+        });
+    } catch (streakError) {
+      console.error(
+        "Mission completed but streak update failed",
+        streakError,
+      );
+
+      // Mission + XP are already saved.
+      //
+      // A retry will enter section 4 and repair the streak.
+
+      return NextResponse.json(
+        {
+          error:
+            "Mission completed but streak could not be updated",
+        },
+        {
+          status: 500,
+        },
+      );
+    }
+
+    // ======================================================
+    // 13. Authoritative response
+    // ======================================================
 
     return NextResponse.json({
       missionRunId:
@@ -656,6 +809,8 @@ export async function POST(
         getPlayerLevelProgress(
           xp.totalXp,
         ),
+
+      streak,
     });
   } catch (error) {
     console.error(
