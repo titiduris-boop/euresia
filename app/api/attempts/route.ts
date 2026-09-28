@@ -1,6 +1,10 @@
 import { NextResponse } from "next/server";
 
 import {
+  rebuildKnowledgeRatingV0,
+} from "@/lib/learning/knowledge-rating-service-v0";
+
+import {
   rebuildKnowledgeStateV0,
   type LearningAttemptV0,
 } from "@/lib/learning/mastery-v0";
@@ -1359,44 +1363,80 @@ export async function POST(
       // ----------------------------------------------------
 
       if (completed) {
-        completedAt =
-          new Date().toISOString();
+  // ----------------------------------------------------
+  // Rebuild Knowledge Rating BEFORE marking
+  // Diagnostic completed.
+  //
+  // Important:
+  // if Rating fails, the Diagnostic remains in_progress.
+  // A retry can safely repair it.
+  // ----------------------------------------------------
 
-        const {
-          error:
-            runCompleteError,
-        } = await admin
-          .from(
-            "diagnostic_runs",
-          )
-          .update({
-            status:
-              "completed",
+  try {
+    await rebuildKnowledgeRatingV0({
+      admin,
 
-            completed_at:
-              completedAt,
-          })
-          .eq(
-            "id",
-            resolvedDiagnosticRunId,
-          )
-          .eq(
-            "user_id",
-            user.id,
-          )
-          .eq(
-            "status",
-            "in_progress",
-          );
+      userId:
+        user.id,
 
-        if (
-          runCompleteError
-        ) {
-          throw (
-            runCompleteError
-          );
-        }
-      }
+      sourceDiagnosticRunId:
+        resolvedDiagnosticRunId,
+    });
+  } catch (ratingError) {
+    console.error(
+      "Diagnostic completed but Knowledge Rating update failed",
+      ratingError,
+    );
+
+    return NextResponse.json(
+      {
+        error:
+          "Diagnostic answers saved but Knowledge Rating could not be updated",
+      },
+      {
+        status: 500,
+      },
+    );
+  }
+
+  completedAt =
+    new Date().toISOString();
+
+  const {
+    error:
+      runCompleteError,
+  } = await admin
+    .from(
+      "diagnostic_runs",
+    )
+    .update({
+      status:
+        "completed",
+
+      completed_at:
+        completedAt,
+    })
+    .eq(
+      "id",
+      resolvedDiagnosticRunId,
+    )
+    .eq(
+      "user_id",
+      user.id,
+    )
+    .eq(
+      "status",
+      "in_progress",
+    );
+
+  if (
+    runCompleteError
+  ) {
+    throw (
+      runCompleteError
+    );
+  }
+}
 
       diagnosticProgress = {
         answeredCount:

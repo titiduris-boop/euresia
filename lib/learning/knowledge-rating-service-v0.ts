@@ -6,21 +6,61 @@ import {
   type KnowledgeRatingEvidence,
 } from "@/lib/learning/knowledge-rating-v0";
 
-import { createAdminClient } from "@/lib/supabase/admin";
+import {
+  createAdminClient,
+} from "@/lib/supabase/admin";
 
 type AdminClient = ReturnType<
   typeof createAdminClient
 >;
 
+type RatingSource = {
+  sourceMissionRunId?:
+    string | null;
+
+  sourceDiagnosticRunId?:
+    string | null;
+};
+
 export async function rebuildKnowledgeRatingV0({
   admin,
   userId,
-  sourceMissionRunId,
+  sourceMissionRunId = null,
+  sourceDiagnosticRunId = null,
 }: {
   admin: AdminClient;
   userId: string;
-  sourceMissionRunId: string;
-}) {
+} & RatingSource) {
+  // ======================================================
+  // 0. Validate source
+  // ======================================================
+  //
+  // A Rating snapshot must originate from exactly one:
+  //
+  // - Mission
+  // OR
+  // - Diagnostic
+  //
+  // Never both.
+  // ======================================================
+
+  const hasMissionSource =
+    typeof sourceMissionRunId ===
+    "string";
+
+  const hasDiagnosticSource =
+    typeof sourceDiagnosticRunId ===
+    "string";
+
+  if (
+    hasMissionSource ===
+    hasDiagnosticSource
+  ) {
+    throw new Error(
+      "Knowledge Rating requires exactly one source",
+    );
+  }
+
   // ------------------------------------------------------
   // 1. Current Knowledge States
   // ------------------------------------------------------
@@ -29,7 +69,9 @@ export async function rebuildKnowledgeRatingV0({
     data: states,
     error: statesError,
   } = await admin
-    .from("user_knowledge_states")
+    .from(
+      "user_knowledge_states",
+    )
     .select(`
       knowledge_node_id,
       mastery,
@@ -74,7 +116,9 @@ export async function rebuildKnowledgeRatingV0({
     data: nodes,
     error: nodesError,
   } = await admin
-    .from("knowledge_nodes")
+    .from(
+      "knowledge_nodes",
+    )
     .select(`
       id,
       chapter_id,
@@ -380,29 +424,47 @@ export async function rebuildKnowledgeRatingV0({
     }
   }
 
-  // ------------------------------------------------------
-  // 10. Existing snapshots for this Mission
-  // ------------------------------------------------------
+  // ======================================================
+  // 10. Existing snapshots for this source
+  // ======================================================
+
+  let historyQuery =
+    admin
+      .from(
+        "user_rating_history",
+      )
+      .select(`
+        rating_scope,
+        domain_id
+      `)
+      .eq(
+        "user_id",
+        userId,
+      );
+
+  if (
+    sourceMissionRunId
+  ) {
+    historyQuery =
+      historyQuery.eq(
+        "source_mission_run_id",
+        sourceMissionRunId,
+      );
+  } else if (
+    sourceDiagnosticRunId
+  ) {
+    historyQuery =
+      historyQuery.eq(
+        "source_diagnostic_run_id",
+        sourceDiagnosticRunId,
+      );
+  }
 
   const {
     data: existingHistory,
     error: historyCheckError,
-  } = await admin
-    .from(
-      "user_rating_history",
-    )
-    .select(`
-      rating_scope,
-      domain_id
-    `)
-    .eq(
-      "user_id",
-      userId,
-    )
-    .eq(
-      "source_mission_run_id",
-      sourceMissionRunId,
-    );
+  } =
+    await historyQuery;
 
   if (
     historyCheckError ||
@@ -427,26 +489,45 @@ export async function rebuildKnowledgeRatingV0({
       ),
     );
 
+  // ======================================================
+  // 11. Prepare immutable history
+  // ======================================================
+
   const historyRows: Array<{
     user_id: string;
+
     rating_scope:
       | "global"
       | "domain";
+
     domain_id:
       string | null;
-    rating: number;
-    confidence: number;
-    evidence_count: number;
+
+    rating:
+      number;
+
+    confidence:
+      number;
+
+    evidence_count:
+      number;
+
     estimate_status:
       | "initial_estimate"
       | "established";
+
     source_mission_run_id:
+      string | null;
+
+    source_diagnostic_run_id:
+      string | null;
+
+    model_version:
       string;
-    model_version: string;
   }> = [];
 
   // ------------------------------------------------------
-  // 11. Domain history snapshots
+  // Domain snapshots
   // ------------------------------------------------------
 
   for (
@@ -456,7 +537,9 @@ export async function rebuildKnowledgeRatingV0({
       `domain:${domain.domainId}`;
 
     if (
-      existingKeys.has(key)
+      existingKeys.has(
+        key,
+      )
     ) {
       continue;
     }
@@ -486,13 +569,16 @@ export async function rebuildKnowledgeRatingV0({
       source_mission_run_id:
         sourceMissionRunId,
 
+      source_diagnostic_run_id:
+        sourceDiagnosticRunId,
+
       model_version:
         KNOWLEDGE_RATING_MODEL_VERSION,
     });
   }
 
   // ------------------------------------------------------
-  // 12. Global history snapshot
+  // Global snapshot
   // ------------------------------------------------------
 
   if (
@@ -526,13 +612,16 @@ export async function rebuildKnowledgeRatingV0({
       source_mission_run_id:
         sourceMissionRunId,
 
+      source_diagnostic_run_id:
+        sourceDiagnosticRunId,
+
       model_version:
         KNOWLEDGE_RATING_MODEL_VERSION,
     });
   }
 
   // ------------------------------------------------------
-  // 13. Immutable history
+  // 12. Immutable history
   // ------------------------------------------------------
 
   if (
@@ -547,6 +636,10 @@ export async function rebuildKnowledgeRatingV0({
       .insert(
         historyRows,
       );
+
+    // Unique violation means another
+    // concurrent/retry request already
+    // persisted the same snapshots.
 
     if (
       historyError &&
