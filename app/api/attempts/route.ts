@@ -1,7 +1,11 @@
 import { NextResponse } from "next/server";
 
-import { createClient } from "@/lib/supabase/server";
+import {
+  rebuildKnowledgeStateV0,
+  type LearningAttemptV0,
+} from "@/lib/learning/mastery-v0";
 import { createAdminClient } from "@/lib/supabase/admin";
+import { createClient } from "@/lib/supabase/server";
 
 function normalizeAnswer(value: string) {
   return value
@@ -15,7 +19,7 @@ function normalizeAnswer(value: string) {
 function validateAnswer(
   interactionType: string,
   answerPayload: Record<string, unknown>,
-  solutionPayload: Record<string, unknown>
+  solutionPayload: Record<string, unknown>,
 ) {
   switch (interactionType) {
     case "qcm": {
@@ -47,7 +51,7 @@ function validateAnswer(
       return solutionPayload.accepted_answers.some(
         (acceptedAnswer) =>
           typeof acceptedAnswer === "string" &&
-          normalizeAnswer(acceptedAnswer) === answer
+          normalizeAnswer(acceptedAnswer) === answer,
       );
     }
 
@@ -58,7 +62,10 @@ function validateAnswer(
 
 export async function POST(request: Request) {
   try {
-    // Authenticated user from the cookie/session.
+    // ------------------------------------------------------
+    // 1. Authenticate the current user
+    // ------------------------------------------------------
+
     const supabase = await createClient();
 
     const {
@@ -69,9 +76,13 @@ export async function POST(request: Request) {
     if (userError || !user) {
       return NextResponse.json(
         { error: "Unauthorized" },
-        { status: 401 }
+        { status: 401 },
       );
     }
+
+    // ------------------------------------------------------
+    // 2. Validate request payload
+    // ------------------------------------------------------
 
     const body = await request.json();
 
@@ -91,7 +102,7 @@ export async function POST(request: Request) {
     ) {
       return NextResponse.json(
         { error: "Invalid request" },
-        { status: 400 }
+        { status: 400 },
       );
     }
 
@@ -101,20 +112,23 @@ export async function POST(request: Request) {
     ) {
       return NextResponse.json(
         { error: "Invalid response time" },
-        { status: 400 }
+        { status: 400 },
       );
     }
 
     if (!Number.isInteger(attemptNumber) || attemptNumber < 1) {
       return NextResponse.json(
         { error: "Invalid attempt number" },
-        { status: 400 }
+        { status: 400 },
       );
     }
 
     const admin = createAdminClient();
 
-    // Retrieve safe interaction metadata.
+    // ------------------------------------------------------
+    // 3. Retrieve interaction metadata
+    // ------------------------------------------------------
+
     const { data: interaction, error: interactionError } = await admin
       .from("interactions")
       .select(
@@ -124,7 +138,7 @@ export async function POST(request: Request) {
           interaction_type,
           base_difficulty,
           validation_status
-        `
+        `,
       )
       .eq("id", interactionId)
       .single();
@@ -136,11 +150,14 @@ export async function POST(request: Request) {
     ) {
       return NextResponse.json(
         { error: "Interaction not found" },
-        { status: 404 }
+        { status: 404 },
       );
     }
 
-    // Retrieve the private solution server-side.
+    // ------------------------------------------------------
+    // 4. Retrieve PRIVATE solution server-side
+    // ------------------------------------------------------
+
     const { data: solution, error: solutionError } = await admin
       .from("interaction_solutions")
       .select("solution_payload, explanation")
@@ -152,17 +169,24 @@ export async function POST(request: Request) {
 
       return NextResponse.json(
         { error: "Unable to validate answer" },
-        { status: 500 }
+        { status: 500 },
       );
     }
+
+    // ------------------------------------------------------
+    // 5. Validate the answer
+    // ------------------------------------------------------
 
     const isCorrect = validateAnswer(
       interaction.interaction_type,
       answerPayload,
-      solution.solution_payload as Record<string, unknown>
+      solution.solution_payload as Record<string, unknown>,
     );
 
-    // Store the immutable factual event.
+    // ------------------------------------------------------
+    // 6. Store immutable factual attempt
+    // ------------------------------------------------------
+
     const { data: attempt, error: attemptError } = await admin
       .from("attempts")
       .insert({
@@ -185,21 +209,131 @@ export async function POST(request: Request) {
 
       return NextResponse.json(
         { error: "Unable to save attempt" },
-        { status: 500 }
+        { status: 500 },
       );
     }
+
+    // ------------------------------------------------------
+    // 7. Rebuild Mastery + Confidence from attempt history
+    // ------------------------------------------------------
+    //
+    // attempts = source of truth
+    // user_knowledge_states = derived cache
+    //
+    // We deliberately rebuild the complete state in V0 so
+    // the algorithm remains fully recalculable later.
+    // ------------------------------------------------------
+
+    const { data: attemptHistory, error: historyError } = await admin
+      .from("attempts")
+      .select(
+        `
+          interaction_id,
+          interaction_type,
+          interaction_difficulty,
+          is_correct,
+          hint_used,
+          attempt_number,
+          created_at
+        `,
+      )
+      .eq("user_id", user.id)
+      .eq("knowledge_node_id", interaction.knowledge_node_id)
+      .order("created_at", { ascending: true });
+
+    let learningState = null;
+
+    if (historyError) {
+      console.error(
+        "Unable to rebuild learning state",
+        historyError,
+      );
+    } else {
+      const history: LearningAttemptV0[] = attemptHistory.map(
+        (item) => ({
+          interactionId: item.interaction_id,
+          interactionType: item.interaction_type,
+          interactionDifficulty: Number(
+            item.interaction_difficulty,
+          ),
+          isCorrect: item.is_correct,
+          hintUsed: item.hint_used,
+          attemptNumber: item.attempt_number,
+          createdAt: item.created_at,
+        }),
+      );
+
+      const rebuiltState = rebuildKnowledgeStateV0(history);
+
+      if (rebuiltState) {
+        // --------------------------------------------------
+        // 8. Save current derived knowledge state
+        // --------------------------------------------------
+
+        const { error: stateError } = await admin
+          .from("user_knowledge_states")
+          .upsert(
+            {
+              user_id: user.id,
+              knowledge_node_id:
+                interaction.knowledge_node_id,
+
+              mastery: rebuiltState.mastery,
+              confidence: rebuiltState.confidence,
+              current_state: rebuiltState.currentState,
+
+              first_seen_at: rebuiltState.firstSeenAt,
+              last_seen_at: rebuiltState.lastSeenAt,
+              last_success_at: rebuiltState.lastSuccessAt,
+
+              successful_reviews:
+                rebuiltState.successfulReviews,
+              failed_reviews: rebuiltState.failedReviews,
+
+              next_review_at: rebuiltState.nextReviewAt,
+
+              model_version: "v0",
+            },
+            {
+              onConflict: "user_id,knowledge_node_id",
+            },
+          );
+
+        if (stateError) {
+          console.error(
+            "Unable to save learning state",
+            stateError,
+          );
+        } else {
+          learningState = rebuiltState;
+        }
+      }
+    }
+
+    // ------------------------------------------------------
+    // 9. Send result back to the player
+    // ------------------------------------------------------
 
     return NextResponse.json({
       attemptId: attempt.id,
       isCorrect,
       explanation: solution.explanation,
+
+      learningState: learningState
+        ? {
+            mastery: learningState.mastery,
+            confidence: learningState.confidence,
+            state: learningState.currentState,
+            nextReviewAt: learningState.nextReviewAt,
+          }
+        : null,
     });
   } catch (error) {
     console.error("Attempt API error", error);
 
     return NextResponse.json(
       { error: "Internal server error" },
-      { status: 500 }
+      { status: 500 },
     );
   }
 }
