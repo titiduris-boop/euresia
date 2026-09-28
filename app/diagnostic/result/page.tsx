@@ -611,7 +611,7 @@ async function DiagnosticResultContent() {
           className="w-full"
         >
           <Link
-            href="/protected"
+            href="/start"
           >
             Commencer à progresser
           </Link>

@@ -64,7 +64,78 @@ async function HomeContent() {
       "/auth/login",
     );
   }
+// =======================================================
+// Entry flow guard
+// =======================================================
 
+const {
+  data: onboardingState,
+  error: onboardingStateError,
+} = await supabase
+  .from(
+    "user_onboarding_profiles",
+  )
+  .select(`
+    completed_at
+  `)
+  .eq(
+    "user_id",
+    user.id,
+  )
+  .maybeSingle();
+
+if (
+  onboardingStateError
+) {
+  throw new Error(
+    "Unable to load onboarding state",
+  );
+}
+
+if (
+  !onboardingState?.completed_at
+) {
+  redirect(
+    "/onboarding",
+  );
+}
+
+const {
+  data: completedDiagnostic,
+  error: completedDiagnosticError,
+} = await supabase
+  .from(
+    "diagnostic_runs",
+  )
+  .select(`
+    id
+  `)
+  .eq(
+    "user_id",
+    user.id,
+  )
+  .eq(
+    "status",
+    "completed",
+  )
+  .limit(1)
+  .maybeSingle();
+
+if (
+  completedDiagnosticError
+) {
+  throw new Error(
+    "Unable to load Diagnostic state",
+  );
+}
+
+if (
+  !completedDiagnostic
+) {
+  redirect(
+    "/diagnostic",
+  );
+}
   // =======================================================
   // Load Home data
   // =======================================================

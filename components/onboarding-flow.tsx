@@ -188,7 +188,7 @@ export function OnboardingFlow({
       // onboarding -> diagnostic -> Home
 
       router.push(
-        "/protected",
+        "/start",
       );
 
       router.refresh();

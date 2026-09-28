@@ -38,6 +38,42 @@ async function DiagnosticContent() {
       "/auth/login",
     );
   }
+  const {
+  data: completedDiagnostic,
+  error: completedDiagnosticError,
+} = await supabase
+  .from(
+    "diagnostic_runs",
+  )
+  .select(`
+    id
+  `)
+  .eq(
+    "user_id",
+    user.id,
+  )
+  .eq(
+    "status",
+    "completed",
+  )
+  .limit(1)
+  .maybeSingle();
+
+if (
+  completedDiagnosticError
+) {
+  throw new Error(
+    "Unable to inspect Diagnostic state",
+  );
+}
+
+if (
+  completedDiagnostic
+) {
+  redirect(
+    "/diagnostic/result",
+  );
+}
 
   const {
     data: domains,
