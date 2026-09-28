@@ -4,54 +4,90 @@ import {
   rebuildKnowledgeStateV0,
   type LearningAttemptV0,
 } from "@/lib/learning/mastery-v0";
+
 import { createAdminClient } from "@/lib/supabase/admin";
 import { createClient } from "@/lib/supabase/server";
 
-function normalizeAnswer(value: string) {
+// =========================================================
+// Helpers
+// =========================================================
+
+function normalizeAnswer(
+  value: string,
+) {
   return value
     .trim()
     .toLowerCase()
     .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .replace(/\s+/g, " ");
+    .replace(
+      /[\u0300-\u036f]/g,
+      "",
+    )
+    .replace(
+      /\s+/g,
+      " ",
+    );
 }
 
 function validateAnswer(
   interactionType: string,
-  answerPayload: Record<string, unknown>,
-  solutionPayload: Record<string, unknown>,
+  answerPayload:
+    Record<string, unknown>,
+  solutionPayload:
+    Record<string, unknown>,
 ) {
-  switch (interactionType) {
+  switch (
+    interactionType
+  ) {
     case "qcm": {
       return (
-        typeof answerPayload.selected_option === "string" &&
-        typeof solutionPayload.correct_option_id === "string" &&
-        answerPayload.selected_option === solutionPayload.correct_option_id
+        typeof answerPayload.selected_option ===
+          "string" &&
+        typeof solutionPayload.correct_option_id ===
+          "string" &&
+        answerPayload.selected_option ===
+          solutionPayload.correct_option_id
       );
     }
 
     case "true_false": {
       return (
-        typeof answerPayload.value === "boolean" &&
-        typeof solutionPayload.value === "boolean" &&
-        answerPayload.value === solutionPayload.value
+        typeof answerPayload.value ===
+          "boolean" &&
+        typeof solutionPayload.value ===
+          "boolean" &&
+        answerPayload.value ===
+          solutionPayload.value
       );
     }
 
     case "short_answer": {
       if (
-        typeof answerPayload.value !== "string" ||
-        !Array.isArray(solutionPayload.accepted_answers)
+        typeof answerPayload.value !==
+          "string" ||
+        !Array.isArray(
+          solutionPayload.accepted_answers,
+        )
       ) {
         return false;
       }
 
-      const answer = normalizeAnswer(answerPayload.value);
+      const answer =
+        normalizeAnswer(
+          answerPayload.value,
+        );
 
-      return solutionPayload.accepted_answers.some(
-        (acceptedAnswer) =>
-          typeof acceptedAnswer === "string" &&
-          normalizeAnswer(acceptedAnswer) === answer,
+      return (
+        solutionPayload.accepted_answers.some(
+          (
+            acceptedAnswer,
+          ) =>
+            typeof acceptedAnswer ===
+              "string" &&
+            normalizeAnswer(
+              acceptedAnswer,
+            ) === answer,
+        )
       );
     }
 
@@ -60,23 +96,39 @@ function validateAnswer(
   }
 }
 
-export async function POST(request: Request) {
+// =========================================================
+// POST /api/attempts
+// =========================================================
+
+export async function POST(
+  request: Request,
+) {
   try {
     // ------------------------------------------------------
     // 1. Authenticate user
     // ------------------------------------------------------
 
-    const supabase = await createClient();
+    const supabase =
+      await createClient();
 
     const {
       data: { user },
       error: userError,
-    } = await supabase.auth.getUser();
+    } =
+      await supabase.auth.getUser();
 
-    if (userError || !user) {
+    if (
+      userError ||
+      !user
+    ) {
       return NextResponse.json(
-        { error: "Unauthorized" },
-        { status: 401 },
+        {
+          error:
+            "Unauthorized",
+        },
+        {
+          status: 401,
+        },
       );
     }
 
@@ -84,7 +136,8 @@ export async function POST(request: Request) {
     // 2. Parse request
     // ------------------------------------------------------
 
-    const body = await request.json();
+    const body =
+      await request.json();
 
     const {
       interactionId,
@@ -92,90 +145,222 @@ export async function POST(request: Request) {
       responseTimeMs = null,
       hintUsed = false,
 
-      // Standalone interactions may still supply this.
+      // Standalone interaction.
       attemptNumber = 1,
 
       // Mission context.
       missionRunId = null,
       missionStepId = null,
+
+      // Diagnostic context.
+      diagnosticRunId = null,
+      diagnosticItemId = null,
     } = body;
 
     if (
-      typeof interactionId !== "string" ||
+      typeof interactionId !==
+        "string" ||
       !answerPayload ||
-      typeof answerPayload !== "object" ||
-      Array.isArray(answerPayload)
+      typeof answerPayload !==
+        "object" ||
+      Array.isArray(
+        answerPayload,
+      )
     ) {
       return NextResponse.json(
-        { error: "Invalid request" },
-        { status: 400 },
+        {
+          error:
+            "Invalid request",
+        },
+        {
+          status: 400,
+        },
       );
     }
 
     if (
-      responseTimeMs !== null &&
-      (!Number.isInteger(responseTimeMs) || responseTimeMs < 0)
+      responseTimeMs !==
+        null &&
+      (
+        !Number.isInteger(
+          responseTimeMs,
+        ) ||
+        responseTimeMs <
+          0
+      )
     ) {
       return NextResponse.json(
-        { error: "Invalid response time" },
-        { status: 400 },
+        {
+          error:
+            "Invalid response time",
+        },
+        {
+          status: 400,
+        },
       );
     }
 
     if (
-      typeof hintUsed !== "boolean"
+      typeof hintUsed !==
+      "boolean"
     ) {
       return NextResponse.json(
-        { error: "Invalid hint value" },
-        { status: 400 },
+        {
+          error:
+            "Invalid hint value",
+        },
+        {
+          status: 400,
+        },
       );
     }
 
     if (
-      !Number.isInteger(attemptNumber) ||
+      !Number.isInteger(
+        attemptNumber,
+      ) ||
       attemptNumber < 1
     ) {
       return NextResponse.json(
-        { error: "Invalid attempt number" },
-        { status: 400 },
+        {
+          error:
+            "Invalid attempt number",
+        },
+        {
+          status: 400,
+        },
       );
     }
 
-    // Mission context must either be completely absent
-    // or contain both IDs.
+    // =====================================================
+    // Game contexts
+    // =====================================================
+
     const hasMissionRun =
       missionRunId !== null;
 
     const hasMissionStep =
       missionStepId !== null;
 
-    if (hasMissionRun !== hasMissionStep) {
+    const hasDiagnosticRun =
+      diagnosticRunId !== null;
+
+    const hasDiagnosticItem =
+      diagnosticItemId !== null;
+
+    // Mission pair must be complete.
+
+    if (
+      hasMissionRun !==
+      hasMissionStep
+    ) {
       return NextResponse.json(
         {
           error:
             "Mission run and mission step must be provided together",
         },
-        { status: 400 },
+        {
+          status: 400,
+        },
+      );
+    }
+
+    // Diagnostic pair must be complete.
+
+    if (
+      hasDiagnosticRun !==
+      hasDiagnosticItem
+    ) {
+      return NextResponse.json(
+        {
+          error:
+            "Diagnostic run and item must be provided together",
+        },
+        {
+          status: 400,
+        },
+      );
+    }
+
+    // One gameplay context only.
+
+    if (
+      hasMissionRun &&
+      hasDiagnosticRun
+    ) {
+      return NextResponse.json(
+        {
+          error:
+            "Mission and Diagnostic contexts cannot be combined",
+        },
+        {
+          status: 400,
+        },
       );
     }
 
     if (
       hasMissionRun &&
       (
-        typeof missionRunId !== "string" ||
-        typeof missionStepId !== "string"
+        typeof missionRunId !==
+          "string" ||
+        typeof missionStepId !==
+          "string"
       )
     ) {
       return NextResponse.json(
-        { error: "Invalid mission context" },
-        { status: 400 },
+        {
+          error:
+            "Invalid mission context",
+        },
+        {
+          status: 400,
+        },
       );
     }
 
-    const admin = createAdminClient();
+    if (
+      hasDiagnosticRun &&
+      (
+        typeof diagnosticRunId !==
+          "string" ||
+        typeof diagnosticItemId !==
+          "string"
+      )
+    ) {
+      return NextResponse.json(
+        {
+          error:
+            "Invalid Diagnostic context",
+        },
+        {
+          status: 400,
+        },
+      );
+    }
+
+    // Diagnostic currently has no hints.
+
+    if (
+      hasDiagnosticRun &&
+      hintUsed
+    ) {
+      return NextResponse.json(
+        {
+          error:
+            "Hints are not available during Diagnostic",
+        },
+        {
+          status: 400,
+        },
+      );
+    }
+
+    const admin =
+      createAdminClient();
 
     // ------------------------------------------------------
-    // 3. Retrieve interaction
+    // 3. Retrieve Interaction
     // ------------------------------------------------------
 
     const {
@@ -190,52 +375,103 @@ export async function POST(request: Request) {
         base_difficulty,
         validation_status
       `)
-      .eq("id", interactionId)
+      .eq(
+        "id",
+        interactionId,
+      )
       .single();
 
     if (
       interactionError ||
       !interaction ||
-      interaction.validation_status !== "validated"
+      interaction.validation_status !==
+        "validated"
     ) {
       return NextResponse.json(
-        { error: "Interaction not found" },
-        { status: 404 },
+        {
+          error:
+            "Interaction not found",
+        },
+        {
+          status: 404,
+        },
       );
     }
 
-    // ------------------------------------------------------
-    // 4. Validate mission context server-side
-    // ------------------------------------------------------
+    // =====================================================
+    // 4. Resolve server-side context
+    // =====================================================
 
-    let resolvedMissionRunId: string | null = null;
-    let resolvedMissionStepId: string | null = null;
+    let resolvedMissionRunId:
+      string | null =
+      null;
 
-    // We do not trust attemptNumber from the browser
-    // when playing inside a Mission.
+    let resolvedMissionStepId:
+      string | null =
+      null;
+
+    let resolvedDiagnosticRunId:
+      string | null =
+      null;
+
+    let resolvedDiagnosticItemId:
+      string | null =
+      null;
+
     let resolvedAttemptNumber =
       attemptNumber;
 
+    let diagnosticRun:
+      {
+        id: string;
+        target_question_count:
+          number;
+      } | null =
+      null;
+
+    let existingDiagnosticAttempt:
+      {
+        id: string;
+        is_correct: boolean;
+        attempt_number: number;
+      } | null =
+      null;
+
+    // =====================================================
+    // 4A. Mission context
+    // =====================================================
+
     if (
-      typeof missionRunId === "string" &&
-      typeof missionStepId === "string"
+      typeof missionRunId ===
+        "string" &&
+      typeof missionStepId ===
+        "string"
     ) {
       // ----------------------------------------------------
-      // 4A. Run must belong to current user
+      // Run belongs to user
       // ----------------------------------------------------
 
       const {
         data: missionRun,
-        error: missionRunError,
+        error:
+          missionRunError,
       } = await admin
-        .from("mission_runs")
+        .from(
+          "mission_runs",
+        )
         .select(`
           id,
           mission_id,
           status
         `)
-        .eq("id", missionRunId)
-        .eq("user_id", user.id)
+        .eq(
+          "id",
+          missionRunId,
+        )
+        .eq(
+          "user_id",
+          user.id,
+        )
         .single();
 
       if (
@@ -243,8 +479,13 @@ export async function POST(request: Request) {
         !missionRun
       ) {
         return NextResponse.json(
-          { error: "Mission run not found" },
-          { status: 404 },
+          {
+            error:
+              "Mission run not found",
+          },
+          {
+            status: 404,
+          },
         );
       }
 
@@ -257,26 +498,34 @@ export async function POST(request: Request) {
             error:
               "Mission run is not in progress",
           },
-          { status: 409 },
+          {
+            status: 409,
+          },
         );
       }
 
       // ----------------------------------------------------
-      // 4B. Step must belong to same Mission
+      // Step belongs to Mission
       // ----------------------------------------------------
 
       const {
         data: missionStep,
-        error: missionStepError,
+        error:
+          missionStepError,
       } = await admin
-        .from("mission_steps")
+        .from(
+          "mission_steps",
+        )
         .select(`
           id,
           mission_id,
           role,
           interaction_id
         `)
-        .eq("id", missionStepId)
+        .eq(
+          "id",
+          missionStepId,
+        )
         .eq(
           "mission_id",
           missionRun.mission_id,
@@ -288,12 +537,16 @@ export async function POST(request: Request) {
         !missionStep
       ) {
         return NextResponse.json(
-          { error: "Mission step not found" },
-          { status: 404 },
+          {
+            error:
+              "Mission step not found",
+          },
+          {
+            status: 404,
+          },
         );
       }
 
-      // A discovery step must never generate an attempt.
       if (
         missionStep.role ===
         "discovery"
@@ -303,13 +556,11 @@ export async function POST(request: Request) {
             error:
               "Discovery step cannot receive an answer",
           },
-          { status: 409 },
+          {
+            status: 409,
+          },
         );
       }
-
-      // ----------------------------------------------------
-      // 4C. Interaction must match the Mission step
-      // ----------------------------------------------------
 
       if (
         missionStep.interaction_id !==
@@ -320,26 +571,32 @@ export async function POST(request: Request) {
             error:
               "Interaction does not belong to this mission step",
           },
-          { status: 409 },
+          {
+            status: 409,
+          },
         );
       }
 
       // ----------------------------------------------------
-      // 4D. Derive attempt number from database
-      // ----------------------------------------------------
-      //
-      // Browser cannot claim "attempt 1" forever.
+      // Attempt number derived from DB
       // ----------------------------------------------------
 
       const {
-        count: previousAttemptCount,
-        error: previousAttemptsError,
+        count:
+          previousAttemptCount,
+        error:
+          previousAttemptsError,
       } = await admin
         .from("attempts")
-        .select("id", {
-          count: "exact",
-          head: true,
-        })
+        .select(
+          "id",
+          {
+            count:
+              "exact",
+            head:
+              true,
+          },
+        )
         .eq(
           "mission_run_id",
           missionRun.id,
@@ -348,9 +605,14 @@ export async function POST(request: Request) {
           "mission_step_id",
           missionStep.id,
         )
-        .eq("user_id", user.id);
+        .eq(
+          "user_id",
+          user.id,
+        );
 
-      if (previousAttemptsError) {
+      if (
+        previousAttemptsError
+      ) {
         console.error(
           "Unable to count previous attempts",
           previousAttemptsError,
@@ -361,18 +623,230 @@ export async function POST(request: Request) {
             error:
               "Unable to validate mission attempt",
           },
-          { status: 500 },
+          {
+            status: 500,
+          },
         );
       }
 
       resolvedAttemptNumber =
-        (previousAttemptCount ?? 0) + 1;
+        (
+          previousAttemptCount ??
+          0
+        ) + 1;
 
       resolvedMissionRunId =
         missionRun.id;
 
       resolvedMissionStepId =
         missionStep.id;
+    }
+
+    // =====================================================
+    // 4B. Diagnostic context
+    // =====================================================
+
+    if (
+      typeof diagnosticRunId ===
+        "string" &&
+      typeof diagnosticItemId ===
+        "string"
+    ) {
+      const {
+        data: run,
+        error: runError,
+      } = await admin
+        .from(
+          "diagnostic_runs",
+        )
+        .select(`
+          id,
+          status,
+          target_question_count
+        `)
+        .eq(
+          "id",
+          diagnosticRunId,
+        )
+        .eq(
+          "user_id",
+          user.id,
+        )
+        .single();
+
+      if (
+        runError ||
+        !run
+      ) {
+        return NextResponse.json(
+          {
+            error:
+              "Diagnostic run not found",
+          },
+          {
+            status: 404,
+          },
+        );
+      }
+
+      if (
+        run.status !==
+        "in_progress"
+      ) {
+        return NextResponse.json(
+          {
+            error:
+              "Diagnostic is not in progress",
+          },
+          {
+            status: 409,
+          },
+        );
+      }
+
+      const {
+        data:
+          diagnosticItem,
+        error:
+          diagnosticItemError,
+      } = await admin
+        .from(
+          "diagnostic_items",
+        )
+        .select(`
+          id,
+          diagnostic_run_id,
+          interaction_id,
+          position,
+          status
+        `)
+        .eq(
+          "id",
+          diagnosticItemId,
+        )
+        .eq(
+          "diagnostic_run_id",
+          run.id,
+        )
+        .single();
+
+      if (
+        diagnosticItemError ||
+        !diagnosticItem
+      ) {
+        return NextResponse.json(
+          {
+            error:
+              "Diagnostic item not found",
+          },
+          {
+            status: 404,
+          },
+        );
+      }
+
+      if (
+        diagnosticItem.interaction_id !==
+        interaction.id
+      ) {
+        return NextResponse.json(
+          {
+            error:
+              "Interaction does not belong to this Diagnostic item",
+          },
+          {
+            status: 409,
+          },
+        );
+      }
+
+      if (
+        diagnosticItem.status ===
+        "skipped"
+      ) {
+        return NextResponse.json(
+          {
+            error:
+              "Diagnostic item was skipped",
+          },
+          {
+            status: 409,
+          },
+        );
+      }
+
+      // ----------------------------------------------------
+      // Diagnostic = exactly one authoritative attempt/item.
+      //
+      // If an attempt already exists because the browser
+      // retried after a partial network failure,
+      // the original answer wins.
+      // ----------------------------------------------------
+
+      const {
+        data:
+          previousAttempt,
+        error:
+          previousAttemptError,
+      } = await admin
+        .from("attempts")
+        .select(`
+          id,
+          is_correct,
+          attempt_number
+        `)
+        .eq(
+          "user_id",
+          user.id,
+        )
+        .eq(
+          "diagnostic_item_id",
+          diagnosticItem.id,
+        )
+        .maybeSingle();
+
+      if (
+        previousAttemptError
+      ) {
+        throw previousAttemptError;
+      }
+
+      existingDiagnosticAttempt =
+        previousAttempt;
+
+      if (
+        diagnosticItem.status ===
+          "answered" &&
+        !existingDiagnosticAttempt
+      ) {
+        return NextResponse.json(
+          {
+            error:
+              "Diagnostic item is already marked answered",
+          },
+          {
+            status: 409,
+          },
+        );
+      }
+
+      diagnosticRun = {
+        id:
+          run.id,
+
+        target_question_count:
+          run.target_question_count,
+      };
+
+      resolvedDiagnosticRunId =
+        run.id;
+
+      resolvedDiagnosticItemId =
+        diagnosticItem.id;
+
+      // Never trust browser attemptNumber here.
+      resolvedAttemptNumber =
+        1;
     }
 
     // ------------------------------------------------------
@@ -383,7 +857,9 @@ export async function POST(request: Request) {
       data: solution,
       error: solutionError,
     } = await admin
-      .from("interaction_solutions")
+      .from(
+        "interaction_solutions",
+      )
       .select(`
         solution_payload,
         explanation
@@ -408,7 +884,9 @@ export async function POST(request: Request) {
           error:
             "Unable to validate answer",
         },
-        { status: 500 },
+        {
+          status: 500,
+        },
       );
     }
 
@@ -416,7 +894,7 @@ export async function POST(request: Request) {
     // 6. Correct answer server-side
     // ------------------------------------------------------
 
-    const isCorrect =
+    const submittedIsCorrect =
       validateAnswer(
         interaction.interaction_type,
         answerPayload,
@@ -426,77 +904,189 @@ export async function POST(request: Request) {
         >,
       );
 
-    // ------------------------------------------------------
-    // 7. Store immutable attempt
-    // ------------------------------------------------------
+    let isCorrect =
+      submittedIsCorrect;
 
-    const {
-      data: attempt,
-      error: attemptError,
-    } = await admin
-      .from("attempts")
-      .insert({
-        user_id: user.id,
-
-        interaction_id:
-          interaction.id,
-
-        knowledge_node_id:
-          interaction.knowledge_node_id,
-
-        interaction_type:
-          interaction.interaction_type,
-
-        interaction_difficulty:
-          interaction.base_difficulty,
-
-        answer_payload:
-          answerPayload,
-
-        is_correct: isCorrect,
-
-        hint_used: hintUsed,
-
-        attempt_number:
-          resolvedAttemptNumber,
-
-        response_time_ms:
-          responseTimeMs,
-
-        mission_run_id:
-          resolvedMissionRunId,
-
-        mission_step_id:
-          resolvedMissionStepId,
-      })
-      .select("id")
-      .single();
+    // In an idempotent Diagnostic retry,
+    // the first authoritative answer wins.
 
     if (
-      attemptError ||
-      !attempt
+      existingDiagnosticAttempt
     ) {
-      console.error(
-        "Unable to save attempt",
-        attemptError,
-      );
+      isCorrect =
+        existingDiagnosticAttempt.is_correct;
 
-      return NextResponse.json(
-        {
-          error:
-            "Unable to save attempt",
-        },
-        { status: 500 },
-      );
+      resolvedAttemptNumber =
+        existingDiagnosticAttempt.attempt_number;
     }
 
-    // ------------------------------------------------------
+    // =====================================================
+    // 7. Store immutable attempt
+    // =====================================================
+
+    let attempt:
+      {
+        id: string;
+      };
+
+    let attemptCreated =
+      true;
+
+    if (
+      existingDiagnosticAttempt
+    ) {
+      attempt = {
+        id:
+          existingDiagnosticAttempt.id,
+      };
+
+      attemptCreated =
+        false;
+    } else {
+      const {
+        data:
+          createdAttempt,
+        error:
+          attemptError,
+      } = await admin
+        .from("attempts")
+        .insert({
+          user_id:
+            user.id,
+
+          interaction_id:
+            interaction.id,
+
+          knowledge_node_id:
+            interaction.knowledge_node_id,
+
+          interaction_type:
+            interaction.interaction_type,
+
+          interaction_difficulty:
+            interaction.base_difficulty,
+
+          answer_payload:
+            answerPayload,
+
+          is_correct:
+            isCorrect,
+
+          hint_used:
+            hintUsed,
+
+          attempt_number:
+            resolvedAttemptNumber,
+
+          response_time_ms:
+            responseTimeMs,
+
+          mission_run_id:
+            resolvedMissionRunId,
+
+          mission_step_id:
+            resolvedMissionStepId,
+
+          diagnostic_run_id:
+            resolvedDiagnosticRunId,
+
+          diagnostic_item_id:
+            resolvedDiagnosticItemId,
+        })
+        .select(
+          "id",
+        )
+        .single();
+
+      if (
+        attemptError ||
+        !createdAttempt
+      ) {
+        // Diagnostic race:
+        // unique diagnostic_item_id may have won
+        // in another concurrent request.
+
+        if (
+          attemptError?.code ===
+            "23505" &&
+          resolvedDiagnosticItemId
+        ) {
+          const {
+            data:
+              racedAttempt,
+            error:
+              racedAttemptError,
+          } = await admin
+            .from(
+              "attempts",
+            )
+            .select(`
+              id,
+              is_correct,
+              attempt_number
+            `)
+            .eq(
+              "user_id",
+              user.id,
+            )
+            .eq(
+              "diagnostic_item_id",
+              resolvedDiagnosticItemId,
+            )
+            .single();
+
+          if (
+            racedAttemptError ||
+            !racedAttempt
+          ) {
+            throw (
+              racedAttemptError ??
+              attemptError
+            );
+          }
+
+          attempt = {
+            id:
+              racedAttempt.id,
+          };
+
+          isCorrect =
+            racedAttempt.is_correct;
+
+          resolvedAttemptNumber =
+            racedAttempt.attempt_number;
+
+          attemptCreated =
+            false;
+        } else {
+          console.error(
+            "Unable to save attempt",
+            attemptError,
+          );
+
+          return NextResponse.json(
+            {
+              error:
+                "Unable to save attempt",
+            },
+            {
+              status: 500,
+            },
+          );
+        }
+      } else {
+        attempt =
+          createdAttempt;
+      }
+    }
+
+    // =====================================================
     // 8. Rebuild Mastery + Confidence
-    // ------------------------------------------------------
+    // =====================================================
     //
     // attempts = source of truth
     // user_knowledge_states = derived cache
-    // ------------------------------------------------------
+    // =====================================================
 
     const {
       data: attemptHistory,
@@ -512,16 +1102,27 @@ export async function POST(request: Request) {
         attempt_number,
         created_at
       `)
-      .eq("user_id", user.id)
+      .eq(
+        "user_id",
+        user.id,
+      )
       .eq(
         "knowledge_node_id",
         interaction.knowledge_node_id,
       )
-      .order("created_at", {
-        ascending: true,
-      });
+      .order(
+        "created_at",
+        {
+          ascending:
+            true,
+        },
+      );
 
-    let learningState = null;
+    let learningState:
+      ReturnType<
+        typeof rebuildKnowledgeStateV0
+      > =
+      null;
 
     if (historyError) {
       console.error(
@@ -531,8 +1132,13 @@ export async function POST(request: Request) {
     } else {
       const history:
         LearningAttemptV0[] =
-        attemptHistory.map(
-          (item) => ({
+        (
+          attemptHistory ??
+          []
+        ).map(
+          (
+            item,
+          ) => ({
             interactionId:
               item.interaction_id,
 
@@ -565,7 +1171,8 @@ export async function POST(request: Request) {
 
       if (rebuiltState) {
         const {
-          error: stateError,
+          error:
+            stateError,
         } = await admin
           .from(
             "user_knowledge_states",
@@ -605,7 +1212,8 @@ export async function POST(request: Request) {
               next_review_at:
                 rebuiltState.nextReviewAt,
 
-              model_version: "v0",
+              model_version:
+                "v0",
             },
             {
               onConflict:
@@ -613,7 +1221,9 @@ export async function POST(request: Request) {
             },
           );
 
-        if (stateError) {
+        if (
+          stateError
+        ) {
           console.error(
             "Unable to save learning state",
             stateError,
@@ -625,27 +1235,217 @@ export async function POST(request: Request) {
       }
     }
 
+    // =====================================================
+    // 9. Diagnostic lifecycle
+    // =====================================================
+
+    let diagnosticProgress:
+      {
+        answeredCount: number;
+        targetQuestionCount:
+          number;
+        completed: boolean;
+        completedAt:
+          string | null;
+      } | null =
+      null;
+
+    if (
+      resolvedDiagnosticRunId &&
+      resolvedDiagnosticItemId &&
+      diagnosticRun
+    ) {
+      const answeredAt =
+        new Date().toISOString();
+
+      // Attempt is already authoritative.
+      // Now mark the item as answered.
+
+      const {
+        error:
+          itemUpdateError,
+      } = await admin
+        .from(
+          "diagnostic_items",
+        )
+        .update({
+          status:
+            "answered",
+
+          answered_at:
+            answeredAt,
+        })
+        .eq(
+          "id",
+          resolvedDiagnosticItemId,
+        )
+        .eq(
+          "diagnostic_run_id",
+          resolvedDiagnosticRunId,
+        );
+
+      if (
+        itemUpdateError
+      ) {
+        console.error(
+          "Diagnostic attempt saved but item update failed",
+          itemUpdateError,
+        );
+
+        return NextResponse.json(
+          {
+            error:
+              "Diagnostic answer saved but progress could not be updated",
+          },
+          {
+            status: 500,
+          },
+        );
+      }
+
+      // ----------------------------------------------------
+      // Count authoritative answered items
+      // ----------------------------------------------------
+
+      const {
+        count:
+          answeredCount,
+        error:
+          answeredCountError,
+      } = await admin
+        .from(
+          "diagnostic_items",
+        )
+        .select(
+          "id",
+          {
+            count:
+              "exact",
+            head:
+              true,
+          },
+        )
+        .eq(
+          "diagnostic_run_id",
+          resolvedDiagnosticRunId,
+        )
+        .eq(
+          "status",
+          "answered",
+        );
+
+      if (
+        answeredCountError
+      ) {
+        throw (
+          answeredCountError
+        );
+      }
+
+      const resolvedAnsweredCount =
+        answeredCount ??
+        0;
+
+      const completed =
+        resolvedAnsweredCount >=
+        diagnosticRun.target_question_count;
+
+      let completedAt:
+        string | null =
+        null;
+
+      // ----------------------------------------------------
+      // 18 / 18 -> complete Diagnostic
+      // ----------------------------------------------------
+
+      if (completed) {
+        completedAt =
+          new Date().toISOString();
+
+        const {
+          error:
+            runCompleteError,
+        } = await admin
+          .from(
+            "diagnostic_runs",
+          )
+          .update({
+            status:
+              "completed",
+
+            completed_at:
+              completedAt,
+          })
+          .eq(
+            "id",
+            resolvedDiagnosticRunId,
+          )
+          .eq(
+            "user_id",
+            user.id,
+          )
+          .eq(
+            "status",
+            "in_progress",
+          );
+
+        if (
+          runCompleteError
+        ) {
+          throw (
+            runCompleteError
+          );
+        }
+      }
+
+      diagnosticProgress = {
+        answeredCount:
+          resolvedAnsweredCount,
+
+        targetQuestionCount:
+          diagnosticRun.target_question_count,
+
+        completed,
+
+        completedAt,
+      };
+    }
+
     // ------------------------------------------------------
-    // 9. Response
+    // 10. Response
     // ------------------------------------------------------
 
     return NextResponse.json({
-      attemptId: attempt.id,
+      attemptId:
+        attempt.id,
+
+      attemptCreated,
 
       isCorrect,
 
       explanation:
         solution.explanation,
 
-      // Useful for Mission Runner development.
       attemptNumber:
         resolvedAttemptNumber,
+
+      // Mission context
 
       missionRunId:
         resolvedMissionRunId,
 
       missionStepId:
         resolvedMissionStepId,
+
+      // Diagnostic context
+
+      diagnosticRunId:
+        resolvedDiagnosticRunId,
+
+      diagnosticItemId:
+        resolvedDiagnosticItemId,
+
+      diagnosticProgress,
 
       learningState:
         learningState
@@ -675,7 +1475,9 @@ export async function POST(request: Request) {
         error:
           "Internal server error",
       },
-      { status: 500 },
+      {
+        status: 500,
+      },
     );
   }
 }
