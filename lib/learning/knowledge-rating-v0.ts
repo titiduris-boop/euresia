@@ -1,12 +1,12 @@
 // =========================================================
-// Culture Point G — Knowledge Rating V0
+// Culture Point G — Knowledge Rating V0.1
 // =========================================================
 //
 // Knowledge Rating:
 // - 0 -> 1000
-// - measures estimated knowledge ability
 // - independent from XP
-// - based on Knowledge Nodes, not raw question count
+// - based on distinct Knowledge Nodes
+// - uncertainty must make early Ratings conservative
 //
 // Difficulty anchors:
 //
@@ -16,14 +16,19 @@
 // 4 -> 750
 // 5 -> 900
 //
-// Mastery adjusts the anchor.
-// Confidence controls how trustworthy the estimate is.
-// Importance influences evidence weight.
+// Key V0.1 change:
 //
+// raw ability != displayed Rating
+//
+// With little evidence, the estimate is shrunk toward
+// a conservative baseline.
+//
+// As Confidence + independent evidence grow,
+// displayed Rating converges toward raw ability.
 // =========================================================
 
 export const KNOWLEDGE_RATING_MODEL_VERSION =
-  "v0";
+  "v0.1";
 
 export type RatingEstimateStatus =
   | "initial_estimate"
@@ -69,18 +74,20 @@ export type GlobalRatingV0 = {
 };
 
 export type KnowledgeRatingResultV0 = {
-  domains: DomainRatingV0[];
+  domains:
+    DomainRatingV0[];
 
   global:
     | GlobalRatingV0
     | null;
 
-  modelVersion: string;
+  modelVersion:
+    string;
 };
 
-// ---------------------------------------------------------
+// =========================================================
 // Constants
-// ---------------------------------------------------------
+// =========================================================
 
 const DIFFICULTY_ANCHORS: Record<
   number,
@@ -93,21 +100,29 @@ const DIFFICULTY_ANCHORS: Record<
   5: 900,
 };
 
-const DEFAULT_DOMAIN_COUNT = 7;
+const DEFAULT_DOMAIN_COUNT =
+  7;
 
-// Mastery 0.70 means:
-// "roughly reliable at this difficulty".
+// A player with almost no evidence should not immediately
+// receive a 600+ Rating.
 //
-// Above it -> rating rises.
-// Below it -> rating falls.
+// 300 represents our conservative prior / baseline.
+// It is NOT a minimum Rating.
 
-const RELIABLE_MASTERY = 0.7;
+const RATING_PRIOR =
+  300;
 
-const MASTERY_RATING_RANGE = 300;
+// Mastery 0.70 = roughly reliable at that difficulty.
 
-// ---------------------------------------------------------
+const RELIABLE_MASTERY =
+  0.7;
+
+const MASTERY_RATING_RANGE =
+  300;
+
+// =========================================================
 // Helpers
-// ---------------------------------------------------------
+// =========================================================
 
 function clamp(
   value: number,
@@ -158,9 +173,11 @@ function average(
         total,
         value,
       ) =>
-        total + value,
+        total +
+        value,
       0,
-    ) / values.length
+    ) /
+    values.length
   );
 }
 
@@ -188,7 +205,8 @@ function weightedAverage(
     );
 
   if (
-    totalWeight <= 0
+    totalWeight <=
+    0
   ) {
     return average(
       values.map(
@@ -208,7 +226,8 @@ function weightedAverage(
         item.value *
           item.weight,
       0,
-    ) / totalWeight
+    ) /
+    totalWeight
   );
 }
 
@@ -222,7 +241,9 @@ function standardDeviation(
   }
 
   const mean =
-    average(values);
+    average(
+      values,
+    );
 
   const variance =
     average(
@@ -241,9 +262,9 @@ function standardDeviation(
   );
 }
 
-// ---------------------------------------------------------
+// =========================================================
 // Difficulty
-// ---------------------------------------------------------
+// =========================================================
 
 function getDifficultyAnchor(
   difficulty: number,
@@ -260,29 +281,24 @@ function getDifficultyAnchor(
   return (
     DIFFICULTY_ANCHORS[
       roundedDifficulty
-    ] ?? 600
+    ] ??
+    600
   );
 }
 
-// ---------------------------------------------------------
-// Node ability
-// ---------------------------------------------------------
+// =========================================================
+// Raw Node ability
+// =========================================================
 //
 // Example:
 //
 // Difficulty 3
 // anchor = 600
 //
-// Mastery 0.70
-// -> ~600
-//
-// Mastery 0.90
-// -> ~660
-//
-// Mastery 0.40
-// -> ~510
-//
-// ---------------------------------------------------------
+// Mastery 0.70 -> 600
+// Mastery 0.90 -> 660
+// Mastery 0.40 -> 510
+// =========================================================
 
 function calculateNodeRating(
   evidence:
@@ -315,20 +331,9 @@ function calculateNodeRating(
   );
 }
 
-// ---------------------------------------------------------
+// =========================================================
 // Evidence weight
-// ---------------------------------------------------------
-//
-// Low-confidence evidence still contributes,
-// but much less.
-//
-// Importance slightly increases weight.
-//
-// This prevents:
-// - one lucky answer dominating the rating
-// - low-confidence estimates being treated as certain
-//
-// ---------------------------------------------------------
+// =========================================================
 
 function calculateEvidenceWeight(
   evidence:
@@ -350,12 +355,14 @@ function calculateEvidenceWeight(
 
   const confidenceWeight =
     0.25 +
-    confidence * 0.75;
+    confidence *
+      0.75;
 
   const importanceWeight =
     0.8 +
     (
-      importance - 1
+      importance -
+      1
     ) *
       0.1;
 
@@ -365,21 +372,24 @@ function calculateEvidenceWeight(
   );
 }
 
-// ---------------------------------------------------------
-// Domain confidence
-// ---------------------------------------------------------
+// =========================================================
+// Domain Confidence
+// =========================================================
 //
-// Confidence increases with:
+// Confidence depends on:
 //
-// - stronger evidence
-// - several different Knowledge Nodes
+// - confidence in each Knowledge Node
+// - number of DISTINCT Knowledge Nodes observed
 //
-// It does NOT depend on:
-// total Knowledge Nodes existing in the database.
+// It does NOT depend on total DB size.
 //
-// Adding new content therefore does not tank
-// an existing user's confidence.
-// ---------------------------------------------------------
+// Approximate evidence-volume component:
+//
+// 1 node  -> 28%
+// 3 nodes -> 63%
+// 5 nodes -> 81%
+// 8 nodes -> 93%
+// =========================================================
 
 function calculateDomainConfidence(
   evidence:
@@ -412,13 +422,6 @@ function calculateDomainConfidence(
       ),
     );
 
-  // Saturates progressively.
-  //
-  // 1 node  -> ~28%
-  // 3 nodes -> ~63%
-  // 5 nodes -> ~81%
-  // 8 nodes -> ~93%
-
   const evidenceVolume =
     1 -
     Math.exp(
@@ -434,9 +437,70 @@ function calculateDomainConfidence(
   );
 }
 
-// ---------------------------------------------------------
+// =========================================================
+// Conservative calibration
+// =========================================================
+//
+// THIS IS THE MAIN V0.1 CHANGE.
+//
+// We calculate a raw ability estimate first.
+//
+// Then:
+//
+// displayedRating =
+// prior + trust * (rawRating - prior)
+//
+// trust = sqrt(domainConfidence)
+//
+// Why sqrt?
+//
+// It remains conservative early,
+// but does not take forever to converge.
+//
+// Example with raw Rating = 600:
+//
+// confidence 0.15 -> ~416
+// confidence 0.35 -> ~477
+// confidence 0.50 -> ~512
+// confidence 0.70 -> ~551
+// confidence 1.00 -> 600
+//
+// If raw ability is BELOW the prior,
+// the exact same rule applies:
+// uncertainty pulls the estimate toward 300.
+// =========================================================
+
+function calibrateRating({
+  rawRating,
+  confidence,
+}: {
+  rawRating: number;
+  confidence: number;
+}) {
+  const trust =
+    Math.sqrt(
+      clamp(
+        confidence,
+        0,
+        1,
+      ),
+    );
+
+  return clamp(
+    RATING_PRIOR +
+      trust *
+        (
+          rawRating -
+          RATING_PRIOR
+        ),
+    0,
+    1000,
+  );
+}
+
+// =========================================================
 // Domain Rating
-// ---------------------------------------------------------
+// =========================================================
 
 function calculateDomainRating(
   domainId: string,
@@ -458,7 +522,9 @@ function calculateDomainRating(
       }),
     );
 
-  const rating =
+  // First estimate actual ability.
+
+  const rawRating =
     clamp(
       weightedAverage(
         weightedRatings,
@@ -472,19 +538,28 @@ function calculateDomainRating(
       evidence,
     );
 
+  // Then make early estimates conservative.
+
+  const rating =
+    calibrateRating({
+      rawRating,
+      confidence,
+    });
+
   const evidenceCount =
     evidence.length;
 
-  // V0 threshold.
+  // -------------------------------------------------------
+  // Stricter V0.1 establishment threshold.
   //
-  // At least several distinct Knowledge Nodes
-  // are required before presenting the rating
-  // as established.
+  // A diagnostic with only a few questions/domain
+  // must remain an "Estimation initiale".
+  // -------------------------------------------------------
 
   const estimateStatus:
     RatingEstimateStatus =
-    evidenceCount >= 3 &&
-    confidence >= 0.45
+    evidenceCount >= 8 &&
+    confidence >= 0.65
       ? "established"
       : "initial_estimate";
 
@@ -492,7 +567,9 @@ function calculateDomainRating(
     domainId,
 
     rating:
-      round2(rating),
+      round2(
+        rating,
+      ),
 
     confidence:
       round4(
@@ -505,21 +582,15 @@ function calculateDomainRating(
   };
 }
 
-// ---------------------------------------------------------
+// =========================================================
 // Global Rating
-// ---------------------------------------------------------
+// =========================================================
 //
-// ~70% = average domain ability
-// ~30% = breadth / balance
+// 70% = observed Domain ability
+// 30% = breadth / balance
 //
-// Missing domains do NOT become rating 0.
-//
-// Instead:
-// - rating remains provisional
-// - breadth component is lower
-// - global confidence stays low
-//
-// ---------------------------------------------------------
+// Missing Domains never become Rating 0.
+// =========================================================
 
 function calculateGlobalRating({
   domainRatings,
@@ -529,7 +600,8 @@ function calculateGlobalRating({
   domainRatings:
     DomainRatingV0[];
 
-  totalEvidenceCount: number;
+  totalEvidenceCount:
+    number;
 
   expectedDomainCount:
     number;
@@ -541,8 +613,9 @@ function calculateGlobalRating({
     return null;
   }
 
-  // More reliable Domains influence
-  // the mean more strongly.
+  // -------------------------------------------------------
+  // Average observed ability
+  // -------------------------------------------------------
 
   const meanRating =
     weightedAverage(
@@ -579,26 +652,16 @@ function calculateGlobalRating({
       ),
     );
 
-  // Max 150 points penalty.
-  //
-  // This rewards broad competence
-  // without making one weaker Domain catastrophic.
-
   const balancePenalty =
     clamp(
-      deviation * 0.25,
+      deviation *
+        0.25,
       0,
       150,
     );
 
   // -------------------------------------------------------
-  // Breadth component
-  // -------------------------------------------------------
-  //
-  // A user assessed in only one Domain can still receive
-  // an initial global estimate, but it remains conservative.
-  //
-  // As more Domains are observed, this component increases.
+  // Breadth
   // -------------------------------------------------------
 
   const breadthScore =
@@ -610,17 +673,19 @@ function calculateGlobalRating({
       1000,
     );
 
-  // 70% ability
-  // 30% breadth / balance
-
   const globalRating =
     clamp(
-      meanRating * 0.7 +
+      meanRating *
+        0.7 +
         breadthScore *
           0.3,
       0,
       1000,
     );
+
+  // -------------------------------------------------------
+  // Global confidence
+  // -------------------------------------------------------
 
   const averageDomainConfidence =
     average(
@@ -630,12 +695,10 @@ function calculateGlobalRating({
       ),
     );
 
-  // Confidence is also limited
-  // by Domain coverage.
-
   const coverageConfidence =
     0.4 +
-    coverageRatio * 0.6;
+    coverageRatio *
+      0.6;
 
   const globalConfidence =
     clamp(
@@ -645,16 +708,19 @@ function calculateGlobalRating({
       1,
     );
 
-  // Diagnostic target:
-  // enough independent evidence +
-  // several Domains before saying
-  // "Niveau établi".
+  // -------------------------------------------------------
+  // "Niveau établi" should require substantially more
+  // evidence than the initial 18-question Diagnostic.
+  // -------------------------------------------------------
 
   const estimateStatus:
     RatingEstimateStatus =
-    domainRatings.length >= 5 &&
-    totalEvidenceCount >= 12 &&
-    globalConfidence >= 0.4
+    domainRatings.length >=
+      expectedDomainCount &&
+    totalEvidenceCount >=
+      40 &&
+    globalConfidence >=
+      0.6
       ? "established"
       : "initial_estimate";
 
@@ -705,10 +771,10 @@ export function calculateKnowledgeRatingV0({
     number;
 }): KnowledgeRatingResultV0 {
   // -------------------------------------------------------
-  // Deduplicate by Knowledge Node.
+  // One current state per Knowledge Node.
   //
-  // Rating is based on current state of each Knowledge Node,
-  // not on how many times the same question was farmed.
+  // Repeating the same Knowledge cannot create
+  // artificial independent evidence.
   // -------------------------------------------------------
 
   const uniqueEvidence =
@@ -747,9 +813,12 @@ export function calculateKnowledgeRatingV0({
     const existing =
       evidenceByDomain.get(
         item.domainId,
-      ) ?? [];
+      ) ??
+      [];
 
-    existing.push(item);
+    existing.push(
+      item,
+    );
 
     evidenceByDomain.set(
       item.domainId,
@@ -776,7 +845,10 @@ export function calculateKnowledgeRatingV0({
           ),
       )
       .sort(
-        (a, b) =>
+        (
+          a,
+          b,
+        ) =>
           a.domainId.localeCompare(
             b.domainId,
           ),
