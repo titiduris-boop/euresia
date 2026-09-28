@@ -102,10 +102,31 @@ type MissionStartResponse = {
 type MissionCompletionResponse = {
   missionRunId: string;
   status: "completed";
+
   correctAnswers: number;
   totalAnswers: number;
+
   completedAt: string;
+
   alreadyCompleted: boolean;
+
+  xpAwarded: number;
+  xpEventCreated: boolean;
+  totalXp: number;
+
+  playerProgress: {
+    level: number;
+    totalXp: number;
+
+    currentLevelXp: number;
+    nextLevelXp: number;
+
+    xpIntoLevel: number;
+    xpNeededForLevel: number;
+    xpRemaining: number;
+
+    progress: number;
+  };
 };
 
 type Props = {
@@ -464,106 +485,191 @@ export function MissionRunner({
   // -------------------------------------------------------
 
   if (
-    isFinished &&
-    missionCompletion
-  ) {
-    const finalLearningState =
-      [...attemptResults]
-        .reverse()
-        .find(
-          (attempt) =>
-            attempt.learningState,
-        )?.learningState ?? null;
+  isFinished &&
+  missionCompletion
+) {
+  const finalLearningState =
+    [...attemptResults]
+      .reverse()
+      .find(
+        (attempt) =>
+          attempt.learningState,
+      )?.learningState ?? null;
 
-    return (
-      <div className="space-y-6">
-        <Card>
-          <CardHeader>
-            <CardDescription>
-              Mission terminée
-            </CardDescription>
+  return (
+    <div className="space-y-6">
+      <Card>
+        <CardHeader>
+          <CardDescription>
+            Mission terminée
+          </CardDescription>
 
-            <CardTitle className="text-3xl">
-              🎉 {mission.title}
-            </CardTitle>
-          </CardHeader>
+          <CardTitle className="text-3xl">
+            🎉 {mission.title}
+          </CardTitle>
+        </CardHeader>
 
-          <CardContent className="space-y-6">
-            <div className="grid grid-cols-2 gap-4">
-              <div className="rounded-lg border p-4">
+        <CardContent className="space-y-6">
+          {/* Résultats */}
+
+          <div className="grid grid-cols-2 gap-4">
+            <div className="rounded-lg border p-4">
+              <p className="text-sm text-muted-foreground">
+                Réponses
+              </p>
+
+              <p className="mt-1 text-2xl font-semibold">
+                {
+                  missionCompletion.correctAnswers
+                }
+                /
+                {
+                  missionCompletion.totalAnswers
+                }
+              </p>
+            </div>
+
+            <div className="rounded-lg border p-4">
+              <p className="text-sm text-muted-foreground">
+                Connaissance
+              </p>
+
+              <p className="mt-1 font-semibold">
+                {finalLearningState
+                  ? getStateLabel(
+                      finalLearningState.state,
+                    )
+                  : "—"}
+              </p>
+            </div>
+          </div>
+
+          {/* XP + Niveau */}
+
+          <div className="rounded-xl border p-5">
+            <div className="flex items-center justify-between gap-4">
+              <div>
                 <p className="text-sm text-muted-foreground">
-                  Réponses
+                  Récompense
+                </p>
+
+                <p className="mt-1 text-2xl font-semibold">
+                  +
+                  {
+                    missionCompletion.xpAwarded
+                  }{" "}
+                  XP
+                </p>
+              </div>
+
+              <div className="text-right">
+                <p className="text-sm text-muted-foreground">
+                  Niveau
                 </p>
 
                 <p className="mt-1 text-2xl font-semibold">
                   {
-                    missionCompletion.correctAnswers
+                    missionCompletion
+                      .playerProgress
+                      .level
                   }
-                  /
-                  {
-                    missionCompletion.totalAnswers
-                  }
-                </p>
-              </div>
-
-              <div className="rounded-lg border p-4">
-                <p className="text-sm text-muted-foreground">
-                  Connaissance
-                </p>
-
-                <p className="mt-1 font-semibold">
-                  {finalLearningState
-                    ? getStateLabel(
-                        finalLearningState.state,
-                      )
-                    : "—"}
                 </p>
               </div>
             </div>
 
-            {finalLearningState && (
-              <div className="rounded-lg border p-4">
-                <p className="font-medium">
-                  Progression
-                </p>
+            <div className="mt-5 space-y-2">
+              <div className="flex justify-between text-xs text-muted-foreground">
+                <span>
+                  {
+                    missionCompletion
+                      .playerProgress
+                      .xpIntoLevel
+                  }
+                  {" / "}
+                  {
+                    missionCompletion
+                      .playerProgress
+                      .xpNeededForLevel
+                  }
+                  {" XP"}
+                </span>
 
-                <p className="mt-2 text-sm text-muted-foreground">
-                  Mastery dev :{" "}
-                  {Math.round(
-                    finalLearningState.mastery *
-                      100,
-                  )}
-                  %
-                  {" · "}
-                  Confidence dev :{" "}
-                  {Math.round(
-                    finalLearningState.confidence *
-                      100,
-                  )}
-                  %
-                </p>
+                <span>
+                  Encore{" "}
+                  {
+                    missionCompletion
+                      .playerProgress
+                      .xpRemaining
+                  }
+                  {" XP"}
+                </span>
               </div>
-            )}
 
-            <p className="text-sm text-muted-foreground">
-              Résultat calculé et validé
-              côté serveur.
-            </p>
+              <div className="h-3 overflow-hidden rounded-full bg-muted">
+                <div
+                  className="h-full bg-foreground transition-all duration-500"
+                  style={{
+                    width: `${
+                      missionCompletion
+                        .playerProgress
+                        .progress * 100
+                    }%`,
+                  }}
+                />
+              </div>
 
-            <Button
-              className="w-full"
-              onClick={() => {
-                window.location.href =
-                  "/protected";
-              }}
-            >
-              Terminer
-            </Button>
-          </CardContent>
-        </Card>
-      </div>
-    );
-  }
+              <p className="text-xs text-muted-foreground">
+                {
+                  missionCompletion
+                    .totalXp
+                }
+                {" XP au total"}
+              </p>
+            </div>
+          </div>
+
+          {/* Progression pédagogique */}
+
+          {finalLearningState && (
+            <div className="rounded-lg border p-4">
+              <p className="font-medium">
+                Progression
+              </p>
+
+              <p className="mt-2 text-sm text-muted-foreground">
+                Mastery dev :{" "}
+                {Math.round(
+                  finalLearningState.mastery *
+                    100,
+                )}
+                %
+                {" · "}
+                Confidence dev :{" "}
+                {Math.round(
+                  finalLearningState.confidence *
+                    100,
+                )}
+                %
+              </p>
+            </div>
+          )}
+
+          {/* Fin */}
+
+          <Button
+            className="w-full"
+            onClick={() => {
+              window.location.href =
+                "/protected";
+            }}
+          >
+            Terminer
+          </Button>
+        </CardContent>
+      </Card>
+    </div>
+  );
+}
 
   // -------------------------------------------------------
   // Header

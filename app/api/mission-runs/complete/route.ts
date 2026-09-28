@@ -1,6 +1,10 @@
 import { NextResponse } from "next/server";
 
 import {
+  getPlayerLevelProgress,
+} from "@/lib/gamification/player-level-v0";
+
+import {
   MISSION_COMPLETED_XP,
   XP_MODEL_VERSION,
 } from "@/lib/gamification/xp-v0";
@@ -270,6 +274,13 @@ export async function POST(
 
         totalXp:
           xp.totalXp,
+
+          playerProgress:
+  getPlayerLevelProgress(
+    xp.totalXp,
+  ),
+
+          
       });
     }
 
