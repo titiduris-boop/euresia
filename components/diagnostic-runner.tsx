@@ -397,12 +397,12 @@ export function DiagnosticRunner({
               size="lg"
               onClick={() => {
                 router.push(
-                  "/protected",
+                  "/diagnostic/result",
                 );
                 router.refresh();
               }}
             >
-              Voir ma progression
+              Voir mon profil
             </Button>
 
             <p className="text-center text-xs text-muted-foreground">
