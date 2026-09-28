@@ -157,7 +157,7 @@ export async function POST(
     }
 
     // ------------------------------------------------------
-    // 4. Mission validation
+    // 4. Validate Mission
     // ------------------------------------------------------
 
     const {
@@ -252,7 +252,7 @@ export async function POST(
       string | null = null;
 
     // ------------------------------------------------------
-    // Active Session must contain this Mission.
+    // 6. Find matching Session slot
     // ------------------------------------------------------
 
     if (activeSession) {
@@ -317,7 +317,7 @@ export async function POST(
     }
 
     // ======================================================
-    // 6. Resume existing Mission run
+    // 7. Look for existing Mission run
     // ======================================================
 
     let existingRunQuery =
@@ -411,7 +411,7 @@ export async function POST(
     }
 
     // ======================================================
-    // 7. Create Mission run
+    // 8. Try to create Mission run
     // ======================================================
 
     const {
@@ -444,6 +444,96 @@ export async function POST(
       `)
       .single();
 
+    // ======================================================
+    // 9. Race-condition recovery
+    // ======================================================
+    //
+    // In Next.js / React development, the client may issue
+    // two start requests almost simultaneously.
+    //
+    // Request A creates the run.
+    // Request B hits the UNIQUE session_slot constraint.
+    //
+    // Instead of returning an error, fetch and return
+    // the run that Request A just created.
+    // ======================================================
+
+    if (
+      missionRunError?.code ===
+        "23505" &&
+      sessionSlotId
+    ) {
+      const {
+        data: racedRun,
+        error: racedRunError,
+      } = await admin
+        .from("mission_runs")
+        .select(`
+          id,
+          status,
+          started_at,
+          learning_session_id,
+          session_slot_id
+        `)
+        .eq(
+          "user_id",
+          user.id,
+        )
+        .eq(
+          "mission_id",
+          mission.id,
+        )
+        .eq(
+          "session_slot_id",
+          sessionSlotId,
+        )
+        .eq(
+          "status",
+          "in_progress",
+        )
+        .maybeSingle();
+
+      if (
+        racedRunError ||
+        !racedRun
+      ) {
+        console.error(
+          "Unable to recover raced Mission run",
+          racedRunError,
+        );
+
+        return NextResponse.json(
+          {
+            error:
+              "Unable to start mission",
+          },
+          {
+            status: 500,
+          },
+        );
+      }
+
+      return NextResponse.json({
+        missionRunId:
+          racedRun.id,
+
+        status:
+          racedRun.status,
+
+        startedAt:
+          racedRun.started_at,
+
+        learningSessionId:
+          racedRun.learning_session_id,
+
+        sessionSlotId:
+          racedRun.session_slot_id,
+
+        resumed:
+          true,
+      });
+    }
+
     if (
       missionRunError ||
       !missionRun
@@ -465,7 +555,7 @@ export async function POST(
     }
 
     // ======================================================
-    // 8. Response
+    // 10. Response
     // ======================================================
 
     return NextResponse.json({
