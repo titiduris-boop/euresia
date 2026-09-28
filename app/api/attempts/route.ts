@@ -63,7 +63,7 @@ function validateAnswer(
 export async function POST(request: Request) {
   try {
     // ------------------------------------------------------
-    // 1. Authenticate the current user
+    // 1. Authenticate user
     // ------------------------------------------------------
 
     const supabase = await createClient();
@@ -81,7 +81,7 @@ export async function POST(request: Request) {
     }
 
     // ------------------------------------------------------
-    // 2. Validate request payload
+    // 2. Parse request
     // ------------------------------------------------------
 
     const body = await request.json();
@@ -91,7 +91,13 @@ export async function POST(request: Request) {
       answerPayload,
       responseTimeMs = null,
       hintUsed = false,
+
+      // Standalone interactions may still supply this.
       attemptNumber = 1,
+
+      // Mission context.
+      missionRunId = null,
+      missionStepId = null,
     } = body;
 
     if (
@@ -116,9 +122,52 @@ export async function POST(request: Request) {
       );
     }
 
-    if (!Number.isInteger(attemptNumber) || attemptNumber < 1) {
+    if (
+      typeof hintUsed !== "boolean"
+    ) {
+      return NextResponse.json(
+        { error: "Invalid hint value" },
+        { status: 400 },
+      );
+    }
+
+    if (
+      !Number.isInteger(attemptNumber) ||
+      attemptNumber < 1
+    ) {
       return NextResponse.json(
         { error: "Invalid attempt number" },
+        { status: 400 },
+      );
+    }
+
+    // Mission context must either be completely absent
+    // or contain both IDs.
+    const hasMissionRun =
+      missionRunId !== null;
+
+    const hasMissionStep =
+      missionStepId !== null;
+
+    if (hasMissionRun !== hasMissionStep) {
+      return NextResponse.json(
+        {
+          error:
+            "Mission run and mission step must be provided together",
+        },
+        { status: 400 },
+      );
+    }
+
+    if (
+      hasMissionRun &&
+      (
+        typeof missionRunId !== "string" ||
+        typeof missionStepId !== "string"
+      )
+    ) {
+      return NextResponse.json(
+        { error: "Invalid mission context" },
         { status: 400 },
       );
     }
@@ -126,20 +175,21 @@ export async function POST(request: Request) {
     const admin = createAdminClient();
 
     // ------------------------------------------------------
-    // 3. Retrieve interaction metadata
+    // 3. Retrieve interaction
     // ------------------------------------------------------
 
-    const { data: interaction, error: interactionError } = await admin
+    const {
+      data: interaction,
+      error: interactionError,
+    } = await admin
       .from("interactions")
-      .select(
-        `
-          id,
-          knowledge_node_id,
-          interaction_type,
-          base_difficulty,
-          validation_status
-        `,
-      )
+      .select(`
+        id,
+        knowledge_node_id,
+        interaction_type,
+        base_difficulty,
+        validation_status
+      `)
       .eq("id", interactionId)
       .single();
 
@@ -155,91 +205,321 @@ export async function POST(request: Request) {
     }
 
     // ------------------------------------------------------
-    // 4. Retrieve PRIVATE solution server-side
+    // 4. Validate mission context server-side
     // ------------------------------------------------------
 
-    const { data: solution, error: solutionError } = await admin
+    let resolvedMissionRunId: string | null = null;
+    let resolvedMissionStepId: string | null = null;
+
+    // We do not trust attemptNumber from the browser
+    // when playing inside a Mission.
+    let resolvedAttemptNumber =
+      attemptNumber;
+
+    if (
+      typeof missionRunId === "string" &&
+      typeof missionStepId === "string"
+    ) {
+      // ----------------------------------------------------
+      // 4A. Run must belong to current user
+      // ----------------------------------------------------
+
+      const {
+        data: missionRun,
+        error: missionRunError,
+      } = await admin
+        .from("mission_runs")
+        .select(`
+          id,
+          mission_id,
+          status
+        `)
+        .eq("id", missionRunId)
+        .eq("user_id", user.id)
+        .single();
+
+      if (
+        missionRunError ||
+        !missionRun
+      ) {
+        return NextResponse.json(
+          { error: "Mission run not found" },
+          { status: 404 },
+        );
+      }
+
+      if (
+        missionRun.status !==
+        "in_progress"
+      ) {
+        return NextResponse.json(
+          {
+            error:
+              "Mission run is not in progress",
+          },
+          { status: 409 },
+        );
+      }
+
+      // ----------------------------------------------------
+      // 4B. Step must belong to same Mission
+      // ----------------------------------------------------
+
+      const {
+        data: missionStep,
+        error: missionStepError,
+      } = await admin
+        .from("mission_steps")
+        .select(`
+          id,
+          mission_id,
+          role,
+          interaction_id
+        `)
+        .eq("id", missionStepId)
+        .eq(
+          "mission_id",
+          missionRun.mission_id,
+        )
+        .single();
+
+      if (
+        missionStepError ||
+        !missionStep
+      ) {
+        return NextResponse.json(
+          { error: "Mission step not found" },
+          { status: 404 },
+        );
+      }
+
+      // A discovery step must never generate an attempt.
+      if (
+        missionStep.role ===
+        "discovery"
+      ) {
+        return NextResponse.json(
+          {
+            error:
+              "Discovery step cannot receive an answer",
+          },
+          { status: 409 },
+        );
+      }
+
+      // ----------------------------------------------------
+      // 4C. Interaction must match the Mission step
+      // ----------------------------------------------------
+
+      if (
+        missionStep.interaction_id !==
+        interaction.id
+      ) {
+        return NextResponse.json(
+          {
+            error:
+              "Interaction does not belong to this mission step",
+          },
+          { status: 409 },
+        );
+      }
+
+      // ----------------------------------------------------
+      // 4D. Derive attempt number from database
+      // ----------------------------------------------------
+      //
+      // Browser cannot claim "attempt 1" forever.
+      // ----------------------------------------------------
+
+      const {
+        count: previousAttemptCount,
+        error: previousAttemptsError,
+      } = await admin
+        .from("attempts")
+        .select("id", {
+          count: "exact",
+          head: true,
+        })
+        .eq(
+          "mission_run_id",
+          missionRun.id,
+        )
+        .eq(
+          "mission_step_id",
+          missionStep.id,
+        )
+        .eq("user_id", user.id);
+
+      if (previousAttemptsError) {
+        console.error(
+          "Unable to count previous attempts",
+          previousAttemptsError,
+        );
+
+        return NextResponse.json(
+          {
+            error:
+              "Unable to validate mission attempt",
+          },
+          { status: 500 },
+        );
+      }
+
+      resolvedAttemptNumber =
+        (previousAttemptCount ?? 0) + 1;
+
+      resolvedMissionRunId =
+        missionRun.id;
+
+      resolvedMissionStepId =
+        missionStep.id;
+    }
+
+    // ------------------------------------------------------
+    // 5. Retrieve PRIVATE solution
+    // ------------------------------------------------------
+
+    const {
+      data: solution,
+      error: solutionError,
+    } = await admin
       .from("interaction_solutions")
-      .select("solution_payload, explanation")
-      .eq("interaction_id", interactionId)
+      .select(`
+        solution_payload,
+        explanation
+      `)
+      .eq(
+        "interaction_id",
+        interaction.id,
+      )
       .single();
 
-    if (solutionError || !solution) {
-      console.error("Missing interaction solution", solutionError);
+    if (
+      solutionError ||
+      !solution
+    ) {
+      console.error(
+        "Missing interaction solution",
+        solutionError,
+      );
 
       return NextResponse.json(
-        { error: "Unable to validate answer" },
+        {
+          error:
+            "Unable to validate answer",
+        },
         { status: 500 },
       );
     }
 
     // ------------------------------------------------------
-    // 5. Validate the answer
+    // 6. Correct answer server-side
     // ------------------------------------------------------
 
-    const isCorrect = validateAnswer(
-      interaction.interaction_type,
-      answerPayload,
-      solution.solution_payload as Record<string, unknown>,
-    );
+    const isCorrect =
+      validateAnswer(
+        interaction.interaction_type,
+        answerPayload,
+        solution.solution_payload as Record<
+          string,
+          unknown
+        >,
+      );
 
     // ------------------------------------------------------
-    // 6. Store immutable factual attempt
+    // 7. Store immutable attempt
     // ------------------------------------------------------
 
-    const { data: attempt, error: attemptError } = await admin
+    const {
+      data: attempt,
+      error: attemptError,
+    } = await admin
       .from("attempts")
       .insert({
         user_id: user.id,
-        interaction_id: interaction.id,
-        knowledge_node_id: interaction.knowledge_node_id,
-        interaction_type: interaction.interaction_type,
-        interaction_difficulty: interaction.base_difficulty,
-        answer_payload: answerPayload,
+
+        interaction_id:
+          interaction.id,
+
+        knowledge_node_id:
+          interaction.knowledge_node_id,
+
+        interaction_type:
+          interaction.interaction_type,
+
+        interaction_difficulty:
+          interaction.base_difficulty,
+
+        answer_payload:
+          answerPayload,
+
         is_correct: isCorrect,
-        hint_used: Boolean(hintUsed),
-        attempt_number: attemptNumber,
-        response_time_ms: responseTimeMs,
+
+        hint_used: hintUsed,
+
+        attempt_number:
+          resolvedAttemptNumber,
+
+        response_time_ms:
+          responseTimeMs,
+
+        mission_run_id:
+          resolvedMissionRunId,
+
+        mission_step_id:
+          resolvedMissionStepId,
       })
       .select("id")
       .single();
 
-    if (attemptError) {
-      console.error("Unable to save attempt", attemptError);
+    if (
+      attemptError ||
+      !attempt
+    ) {
+      console.error(
+        "Unable to save attempt",
+        attemptError,
+      );
 
       return NextResponse.json(
-        { error: "Unable to save attempt" },
+        {
+          error:
+            "Unable to save attempt",
+        },
         { status: 500 },
       );
     }
 
     // ------------------------------------------------------
-    // 7. Rebuild Mastery + Confidence from attempt history
+    // 8. Rebuild Mastery + Confidence
     // ------------------------------------------------------
     //
     // attempts = source of truth
     // user_knowledge_states = derived cache
-    //
-    // We deliberately rebuild the complete state in V0 so
-    // the algorithm remains fully recalculable later.
     // ------------------------------------------------------
 
-    const { data: attemptHistory, error: historyError } = await admin
+    const {
+      data: attemptHistory,
+      error: historyError,
+    } = await admin
       .from("attempts")
-      .select(
-        `
-          interaction_id,
-          interaction_type,
-          interaction_difficulty,
-          is_correct,
-          hint_used,
-          attempt_number,
-          created_at
-        `,
-      )
+      .select(`
+        interaction_id,
+        interaction_type,
+        interaction_difficulty,
+        is_correct,
+        hint_used,
+        attempt_number,
+        created_at
+      `)
       .eq("user_id", user.id)
-      .eq("knowledge_node_id", interaction.knowledge_node_id)
-      .order("created_at", { ascending: true });
+      .eq(
+        "knowledge_node_id",
+        interaction.knowledge_node_id,
+      )
+      .order("created_at", {
+        ascending: true,
+      });
 
     let learningState = null;
 
@@ -249,53 +529,87 @@ export async function POST(request: Request) {
         historyError,
       );
     } else {
-      const history: LearningAttemptV0[] = attemptHistory.map(
-        (item) => ({
-          interactionId: item.interaction_id,
-          interactionType: item.interaction_type,
-          interactionDifficulty: Number(
-            item.interaction_difficulty,
-          ),
-          isCorrect: item.is_correct,
-          hintUsed: item.hint_used,
-          attemptNumber: item.attempt_number,
-          createdAt: item.created_at,
-        }),
-      );
+      const history:
+        LearningAttemptV0[] =
+        attemptHistory.map(
+          (item) => ({
+            interactionId:
+              item.interaction_id,
 
-      const rebuiltState = rebuildKnowledgeStateV0(history);
+            interactionType:
+              item.interaction_type,
+
+            interactionDifficulty:
+              Number(
+                item.interaction_difficulty,
+              ),
+
+            isCorrect:
+              item.is_correct,
+
+            hintUsed:
+              item.hint_used,
+
+            attemptNumber:
+              item.attempt_number,
+
+            createdAt:
+              item.created_at,
+          }),
+        );
+
+      const rebuiltState =
+        rebuildKnowledgeStateV0(
+          history,
+        );
 
       if (rebuiltState) {
-        // --------------------------------------------------
-        // 8. Save current derived knowledge state
-        // --------------------------------------------------
-
-        const { error: stateError } = await admin
-          .from("user_knowledge_states")
+        const {
+          error: stateError,
+        } = await admin
+          .from(
+            "user_knowledge_states",
+          )
           .upsert(
             {
-              user_id: user.id,
+              user_id:
+                user.id,
+
               knowledge_node_id:
                 interaction.knowledge_node_id,
 
-              mastery: rebuiltState.mastery,
-              confidence: rebuiltState.confidence,
-              current_state: rebuiltState.currentState,
+              mastery:
+                rebuiltState.mastery,
 
-              first_seen_at: rebuiltState.firstSeenAt,
-              last_seen_at: rebuiltState.lastSeenAt,
-              last_success_at: rebuiltState.lastSuccessAt,
+              confidence:
+                rebuiltState.confidence,
+
+              current_state:
+                rebuiltState.currentState,
+
+              first_seen_at:
+                rebuiltState.firstSeenAt,
+
+              last_seen_at:
+                rebuiltState.lastSeenAt,
+
+              last_success_at:
+                rebuiltState.lastSuccessAt,
 
               successful_reviews:
                 rebuiltState.successfulReviews,
-              failed_reviews: rebuiltState.failedReviews,
 
-              next_review_at: rebuiltState.nextReviewAt,
+              failed_reviews:
+                rebuiltState.failedReviews,
+
+              next_review_at:
+                rebuiltState.nextReviewAt,
 
               model_version: "v0",
             },
             {
-              onConflict: "user_id,knowledge_node_id",
+              onConflict:
+                "user_id,knowledge_node_id",
             },
           );
 
@@ -305,34 +619,62 @@ export async function POST(request: Request) {
             stateError,
           );
         } else {
-          learningState = rebuiltState;
+          learningState =
+            rebuiltState;
         }
       }
     }
 
     // ------------------------------------------------------
-    // 9. Send result back to the player
+    // 9. Response
     // ------------------------------------------------------
 
     return NextResponse.json({
       attemptId: attempt.id,
-      isCorrect,
-      explanation: solution.explanation,
 
-      learningState: learningState
-        ? {
-            mastery: learningState.mastery,
-            confidence: learningState.confidence,
-            state: learningState.currentState,
-            nextReviewAt: learningState.nextReviewAt,
-          }
-        : null,
+      isCorrect,
+
+      explanation:
+        solution.explanation,
+
+      // Useful for Mission Runner development.
+      attemptNumber:
+        resolvedAttemptNumber,
+
+      missionRunId:
+        resolvedMissionRunId,
+
+      missionStepId:
+        resolvedMissionStepId,
+
+      learningState:
+        learningState
+          ? {
+              mastery:
+                learningState.mastery,
+
+              confidence:
+                learningState.confidence,
+
+              state:
+                learningState.currentState,
+
+              nextReviewAt:
+                learningState.nextReviewAt,
+            }
+          : null,
     });
   } catch (error) {
-    console.error("Attempt API error", error);
+    console.error(
+      "Attempt API error",
+      error,
+    );
 
     return NextResponse.json(
-      { error: "Internal server error" },
+      {
+        error:
+          "Internal server error",
+      },
       { status: 500 },
     );
   }
