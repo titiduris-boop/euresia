@@ -8,6 +8,7 @@ import {
   MISSION_COMPLETED_XP,
   XP_MODEL_VERSION,
 } from "@/lib/gamification/xp-v0";
+
 import { createAdminClient } from "@/lib/supabase/admin";
 import { createClient } from "@/lib/supabase/server";
 
@@ -54,10 +55,12 @@ async function ensureMissionCompletionXp(
   if (xpInsertError) {
     // PostgreSQL unique violation.
     //
-    // This means XP already exists for this run.
-    // That's fine: the endpoint is idempotent.
+    // XP already exists for this run:
+    // that's fine, endpoint remains idempotent.
+
     if (
-      xpInsertError.code === "23505"
+      xpInsertError.code ===
+      "23505"
     ) {
       xpEventCreated = false;
     } else {
@@ -66,8 +69,7 @@ async function ensureMissionCompletionXp(
   }
 
   // ------------------------------------------------------
-  // Compute current total XP from immutable events.
-  // V0: simple SUM in application code.
+  // Compute total XP from immutable events.
   // ------------------------------------------------------
 
   const {
@@ -207,14 +209,12 @@ export async function POST(
     // 4. Already completed
     // ------------------------------------------------------
     //
-    // Important:
     // We still ensure the XP event exists.
     //
-    // This lets us recover safely if:
+    // This lets us safely recover if:
     //
     // mission_run = completed
-    // but
-    // XP insertion previously failed.
+    // but XP insertion previously failed.
     // ------------------------------------------------------
 
     if (
@@ -275,14 +275,16 @@ export async function POST(
         totalXp:
           xp.totalXp,
 
-          playerProgress:
-  getPlayerLevelProgress(
-    xp.totalXp,
-  ),
-
-          
+        playerProgress:
+          getPlayerLevelProgress(
+            xp.totalXp,
+          ),
       });
     }
+
+    // ------------------------------------------------------
+    // Mission must be active
+    // ------------------------------------------------------
 
     if (
       missionRun.status !==
@@ -600,11 +602,13 @@ export async function POST(
         xpError,
       );
 
-      // The Mission is already safely completed.
+      // Mission is already safely completed.
       //
-      // Returning 500 lets the client retry.
-      // On retry, section 4 will detect the completed
-      // Mission and repair the missing XP event.
+      // Returning 500 allows the client to retry.
+      //
+      // On retry, section 4 detects the completed Mission
+      // and recreates the XP event if necessary.
+
       return NextResponse.json(
         {
           error:
@@ -647,6 +651,11 @@ export async function POST(
 
       totalXp:
         xp.totalXp,
+
+      playerProgress:
+        getPlayerLevelProgress(
+          xp.totalXp,
+        ),
     });
   } catch (error) {
     console.error(
