@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import { redirect } from "next/navigation";
 
 import { PlayableQuestion } from "@/components/playable-question";
@@ -6,7 +7,17 @@ import { createClient } from "@/lib/supabase/server";
 const TEST_INTERACTION_ID =
   "44444444-4444-4444-8444-444444444444";
 
-export default async function PlayPage() {
+function PlayLoading() {
+  return (
+    <div className="w-full rounded-xl border p-6">
+      <p className="text-sm text-muted-foreground">
+        Chargement de la question...
+      </p>
+    </div>
+  );
+}
+
+async function PlayContent() {
   const supabase = await createClient();
 
   const {
@@ -32,9 +43,9 @@ export default async function PlayPage() {
 
   if (error || !interaction) {
     return (
-      <main className="mx-auto max-w-xl p-8">
+      <div className="w-full rounded-xl border p-6">
         <p>Interaction introuvable.</p>
-      </main>
+      </div>
     );
   }
 
@@ -46,12 +57,20 @@ export default async function PlayPage() {
   };
 
   return (
+    <PlayableQuestion
+      interactionId={interaction.id}
+      prompt={interaction.prompt}
+      options={payload.options ?? []}
+    />
+  );
+}
+
+export default function PlayPage() {
+  return (
     <main className="mx-auto flex min-h-screen max-w-xl items-center p-6">
-      <PlayableQuestion
-        interactionId={interaction.id}
-        prompt={interaction.prompt}
-        options={payload.options ?? []}
-      />
+      <Suspense fallback={<PlayLoading />}>
+        <PlayContent />
+      </Suspense>
     </main>
   );
 }
