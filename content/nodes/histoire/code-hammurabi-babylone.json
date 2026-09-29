@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0",
+  "slug": "code-hammurabi-babylone",
+  "title": "Le Code de Hammurabi",
+  "domain": "Histoire",
+  "theme": "Mondes antiques",
+  "chapter": "Les premières grandes civilisations",
+  "knowledge_type": "FACT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Le Code de Hammurabi est une grande stèle babylonienne gravée vers 1750 av. J.-C. qui rassemble de nombreuses décisions de justice attribuées au roi Hammurabi.",
+  "explanation": "Le monument appelé Code de Hammurabi est une stèle de basalte réalisée sous le règne d'Hammurabi, roi de Babylone. Son texte rassemble près de 280 décisions de justice concernant notamment la famille, la propriété, le commerce et le travail. Malgré son nom moderne de « code », il ne fonctionne pas exactement comme un code juridique contemporain : il présente surtout des cas et les décisions qui leur sont associées.",
+  "context": "Hammurabi règne sur Babylone au XVIIIe siècle avant notre ère. La Mésopotamie possède alors une longue tradition d'écriture et d'administration. Les décisions gravées sur la stèle donnent aujourd'hui aux historiens un aperçu précieux de la société et de la justice dans le Proche-Orient ancien.",
+  "why_it_matters": "La stèle de Hammurabi est l'un des monuments juridiques les plus célèbres de l'Antiquité et constitue une source majeure pour comprendre les sociétés mésopotamiennes.",
+  "memory_hook": "Hammurabi → Babylone → vers 1750 av. J.-C. → justice gravée dans la pierre.",
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  },
+  "sources": [
+    {
+      "title": "Le Code de Hammurabi",
+      "publisher": "Musée du Louvre",
+      "url": "https://www.louvre.fr/le-code-de-hammurabi",
+      "accessed_at": "2026-09-29"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "hammurabi-babylone-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "À quelle civilisation associe-t-on le Code de Hammurabi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La civilisation babylonienne"
+        },
+        {
+          "id": "b",
+          "text": "La civilisation romaine"
+        },
+        {
+          "id": "c",
+          "text": "La civilisation maya"
+        },
+        {
+          "id": "d",
+          "text": "La civilisation carolingienne"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Le Code de Hammurabi est associé au royaume de Babylone en Mésopotamie. Hammurabi y règne au XVIIIe siècle avant notre ère."
+    },
+    {
+      "slug": "hammurabi-code-moderne-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 3,
+      "prompt": "Le Code de Hammurabi est organisé exactement comme un code juridique moderne.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. Malgré son nom, le texte est surtout un vaste ensemble de décisions de justice et de cas, et non un code juridique au sens moderne."
+    },
+    {
+      "slug": "hammurabi-roi-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel roi de Babylone donne son nom à cette célèbre stèle juridique ?",
+      "solution": {
+        "accepted_answers": [
+          "hammurabi",
+          "le roi hammurabi"
+        ]
+      },
+      "correction": "Il s'agit d'Hammurabi, roi de Babylone. La stèle réalisée sous son règne est devenue l'un des monuments juridiques les plus célèbres de l'Antiquité."
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0",
+  "slug": "nil-mer-mediterranee",
+  "title": "Le Nil se jette dans la Méditerranée",
+  "domain": "Géographie",
+  "theme": "Fleuves du monde",
+  "chapter": "Le bassin du Nil",
+  "knowledge_type": "FACT",
+  "difficulty": 2,
+  "importance": 4,
+  "core_idea": "Le Nil traverse le nord-est de l'Afrique en coulant globalement du sud vers le nord avant de se jeter dans la mer Méditerranée en Égypte.",
+  "explanation": "Le Nil est un immense système fluvial du nord-est de l'Afrique. Ses eaux s'écoulent globalement vers le nord à travers plusieurs pays, notamment le Soudan et l'Égypte. À son extrémité nord, le fleuve forme un vaste delta avant de se jeter dans la mer Méditerranée sur la côte égyptienne.",
+  "context": "Le bassin du Nil relie de nombreuses régions de l'Afrique orientale et du nord-est du continent. Le Nil Blanc et le Nil Bleu se rejoignent à Khartoum au Soudan, puis le fleuve poursuit sa route vers l'Égypte et la Méditerranée.",
+  "why_it_matters": "Le Nil constitue l'un des grands repères géographiques mondiaux et joue depuis des millénaires un rôle essentiel pour l'agriculture, les sociétés et les échanges du nord-est de l'Afrique.",
+  "memory_hook": "Nil → coule vers le nord → Égypte → Méditerranée.",
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  },
+  "sources": [
+    {
+      "title": "Nile River",
+      "publisher": "National Geographic Education",
+      "url": "https://education.nationalgeographic.org/resource/nile-river/",
+      "accessed_at": "2026-09-29"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "nil-mer-qcm",
+      "type": "QCM",
+      "difficulty": 1,
+      "prompt": "Dans quelle mer le Nil se jette-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La mer Rouge"
+        },
+        {
+          "id": "b",
+          "text": "La mer Méditerranée"
+        },
+        {
+          "id": "c",
+          "text": "La mer Noire"
+        },
+        {
+          "id": "d",
+          "text": "La mer d'Arabie"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "b"
+      },
+      "correction": "Le Nil se jette dans la mer Méditerranée sur la côte égyptienne. Avant son embouchure, il se divise pour former le vaste delta du Nil."
+    },
+    {
+      "slug": "nil-direction-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Le Nil s'écoule globalement du sud vers le nord.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Le Nil s'écoule globalement vers le nord à travers le nord-est de l'Afrique avant d'atteindre la Méditerranée en Égypte."
+    },
+    {
+      "slug": "nil-pays-embouchure-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": "Dans quel pays se situe l'embouchure du Nil dans la Méditerranée ?",
+      "solution": {
+        "accepted_answers": [
+          "égypte",
+          "egypte",
+          "l'égypte",
+          "l egypte"
+        ]
+      },
+      "correction": "L'embouchure du Nil se situe en Égypte. Le fleuve y forme un vaste delta avant que ses eaux ne rejoignent la mer Méditerranée."
+    }
+  ]
+}

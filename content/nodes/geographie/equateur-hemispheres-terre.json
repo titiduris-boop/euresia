@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0",
+  "slug": "equateur-hemispheres-terre",
+  "title": "L'équateur et les deux hémisphères",
+  "domain": "Géographie",
+  "theme": "Repères terrestres",
+  "chapter": "Latitude et longitude",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 1,
+  "importance": 5,
+  "core_idea": "L'équateur est une ligne imaginaire située autour du milieu de la Terre qui sépare la planète en hémisphère Nord et hémisphère Sud.",
+  "explanation": "L'équateur est un cercle imaginaire tracé autour de la Terre à égale distance des pôles. Il correspond à la latitude 0°. Il sert de repère fondamental pour localiser les lieux sur le globe et divise conventionnellement la Terre en deux grandes moitiés : l'hémisphère Nord et l'hémisphère Sud.",
+  "context": "Pour se repérer sur Terre, les géographes utilisent un système de coordonnées composé notamment des latitudes et des longitudes. L'équateur constitue la référence à partir de laquelle les latitudes sont mesurées vers le nord ou vers le sud.",
+  "why_it_matters": "Comprendre l'équateur est indispensable pour lire une carte du monde, comprendre les coordonnées géographiques et situer les grandes zones de la planète.",
+  "memory_hook": "Équateur = latitude 0° = séparation Nord / Sud.",
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  },
+  "sources": [
+    {
+      "title": "What Is Earth? (Grades 5-8)",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-earth-grades-5-8/",
+      "accessed_at": "2026-09-29"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "equateur-hemispheres-qcm",
+      "type": "QCM",
+      "difficulty": 1,
+      "prompt": "Quels deux grands ensembles l'équateur permet-il de distinguer ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'hémisphère Est et l'hémisphère Ouest"
+        },
+        {
+          "id": "b",
+          "text": "L'hémisphère Nord et l'hémisphère Sud"
+        },
+        {
+          "id": "c",
+          "text": "Les tropiques et les zones polaires"
+        },
+        {
+          "id": "d",
+          "text": "L'Europe et l'Afrique"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "b"
+      },
+      "correction": "L'équateur divise conventionnellement la Terre entre l'hémisphère Nord et l'hémisphère Sud. Il correspond à la latitude 0°."
+    },
+    {
+      "slug": "equateur-latitude-zero-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 1,
+      "prompt": "L'équateur correspond à la latitude 0°.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. La latitude de l'équateur est fixée à 0°, et les autres latitudes sont mesurées vers le nord ou vers le sud à partir de cette référence."
+    },
+    {
+      "slug": "equateur-nom-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 1,
+      "prompt": "Comment s'appelle la ligne imaginaire qui sépare la Terre en hémisphères Nord et Sud ?",
+      "solution": {
+        "accepted_answers": [
+          "équateur",
+          "l'équateur",
+          "equateur",
+          "l equateur"
+        ]
+      },
+      "correction": "Il s'agit de l'équateur. Cette ligne imaginaire constitue le parallèle de référence et correspond à une latitude de 0°."
+    }
+  ]
+}
