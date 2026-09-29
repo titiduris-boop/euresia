@@ -1,0 +1,1437 @@
+// ============================================================
+// Culture Point G — Session Planner V1
+// ============================================================
+//
+// Pure deterministic planning engine.
+//
+// No Supabase.
+// No side effects.
+// No random calls.
+//
+// Input:
+// - playable Mission candidates
+// - current player knowledge state
+// - Knowledge Rating
+// - preferences
+// - recent activity
+//
+// Output:
+// - ordered Session slots
+//
+// Philosophy:
+//
+// consolidation -> protect knowledge already encountered
+// progression   -> move the player forward at their level
+// discovery     -> introduce genuinely new knowledge
+// surprise      -> introduce unexpected but accessible knowledge
+// ============================================================
+
+export const SESSION_ENGINE_VERSION =
+  "v1";
+
+export type SessionIntentionV1 =
+  | "consolidation"
+  | "progression"
+  | "discovery"
+  | "surprise";
+
+export type KnowledgeStateV1 =
+  | "learning"
+  | "fragile"
+  | "mastered"
+  | null;
+
+export type MissionCandidateV1 = {
+  missionId: string;
+  missionSlug: string;
+
+  knowledgeNodeId: string;
+  domainId: string;
+
+  baseDifficulty: number;
+  importance: number;
+
+  mastery: number | null;
+  confidence: number | null;
+  currentState: KnowledgeStateV1;
+
+  nextReviewAt: string | null;
+  lastSeenAt: string | null;
+
+  successfulReviews: number;
+  failedReviews: number;
+
+  domainPreferencePosition:
+    | 1
+    | 2
+    | 3
+    | null;
+
+  domainRating: number | null;
+
+  completedRecently: boolean;
+};
+
+export type SessionPlannerContextV1 = {
+  globalRating: number;
+
+  /**
+   * Number of previously completed Express sessions.
+   *
+   * Used only to deterministically rotate
+   * discovery / surprise.
+   */
+  completedExpressSessionCount: number;
+
+  /**
+   * ISO timestamp supplied by caller.
+   *
+   * Keeping this outside the engine makes the
+   * planner deterministic and easy to test.
+   */
+  now: string;
+
+  maxSlots?: number;
+};
+
+export type PlannedSessionSlotV1 = {
+  position: number;
+
+  intention:
+    SessionIntentionV1;
+
+  missionId: string;
+  missionSlug: string;
+
+  knowledgeNodeId: string;
+  domainId: string;
+
+  priorityScore: number;
+
+  selectionReason: string;
+
+  candidateCount: number;
+
+  targetDifficulty: number;
+};
+
+// ============================================================
+// Constants
+// ============================================================
+
+const DIFFICULTY_RATING_ANCHORS = [
+  {
+    difficulty: 1,
+    rating: 300,
+  },
+  {
+    difficulty: 2,
+    rating: 450,
+  },
+  {
+    difficulty: 3,
+    rating: 600,
+  },
+  {
+    difficulty: 4,
+    rating: 750,
+  },
+  {
+    difficulty: 5,
+    rating: 900,
+  },
+] as const;
+
+const DEFAULT_MAX_SLOTS = 3;
+
+// ============================================================
+// Generic helpers
+// ============================================================
+
+function clamp(
+  value: number,
+  min: number,
+  max: number,
+) {
+  return Math.min(
+    max,
+    Math.max(
+      min,
+      value,
+    ),
+  );
+}
+
+function roundScore(
+  value: number,
+) {
+  return Math.round(
+    value * 1000,
+  ) / 1000;
+}
+
+function safeDateMs(
+  value: string | null,
+) {
+  if (!value) {
+    return null;
+  }
+
+  const timestamp =
+    Date.parse(
+      value,
+    );
+
+  if (
+    Number.isNaN(
+      timestamp,
+    )
+  ) {
+    return null;
+  }
+
+  return timestamp;
+}
+
+function daysBetween(
+  from: string,
+  to: string,
+) {
+  const fromMs =
+    Date.parse(
+      from,
+    );
+
+  const toMs =
+    Date.parse(
+      to,
+    );
+
+  if (
+    Number.isNaN(fromMs) ||
+    Number.isNaN(toMs)
+  ) {
+    return 0;
+  }
+
+  return (
+    (toMs - fromMs) /
+    (1000 * 60 * 60 * 24)
+  );
+}
+
+function isSeen(
+  candidate:
+    MissionCandidateV1,
+) {
+  return (
+    candidate.mastery !== null ||
+    candidate.confidence !== null ||
+    candidate.lastSeenAt !== null
+  );
+}
+
+function isUnseen(
+  candidate:
+    MissionCandidateV1,
+) {
+  return !isSeen(
+    candidate,
+  );
+}
+
+// ============================================================
+// Rating -> difficulty
+// ============================================================
+
+export function ratingToTargetDifficultyV1(
+  rating: number,
+) {
+  const normalizedRating =
+    clamp(
+      rating,
+      0,
+      1000,
+    );
+
+  let best:
+  (typeof DIFFICULTY_RATING_ANCHORS)[number] =
+    DIFFICULTY_RATING_ANCHORS[0];
+
+  let bestDistance =
+    Math.abs(
+      normalizedRating -
+        best.rating,
+    );
+
+  for (
+    const anchor of
+    DIFFICULTY_RATING_ANCHORS
+  ) {
+    const distance =
+      Math.abs(
+        normalizedRating -
+          anchor.rating,
+      );
+
+    if (
+      distance <
+      bestDistance
+    ) {
+      best =
+        anchor;
+
+      bestDistance =
+        distance;
+    }
+  }
+
+  return best.difficulty;
+}
+
+// ============================================================
+// Candidate signals
+// ============================================================
+
+function difficultyFit(
+  candidateDifficulty: number,
+  targetDifficulty: number,
+) {
+  const distance =
+    Math.abs(
+      candidateDifficulty -
+        targetDifficulty,
+    );
+
+  return clamp(
+    1 -
+      distance / 4,
+    0,
+    1,
+  );
+}
+
+function normalizedImportance(
+  importance: number,
+) {
+  return clamp(
+    (importance - 1) /
+      4,
+    0,
+    1,
+  );
+}
+
+function masteryGap(
+  candidate:
+    MissionCandidateV1,
+) {
+  if (
+    candidate.mastery ===
+    null
+  ) {
+    return 1;
+  }
+
+  return clamp(
+    1 -
+      candidate.mastery,
+    0,
+    1,
+  );
+}
+
+function confidenceGap(
+  candidate:
+    MissionCandidateV1,
+) {
+  if (
+    candidate.confidence ===
+    null
+  ) {
+    return 1;
+  }
+
+  return clamp(
+    1 -
+      candidate.confidence,
+    0,
+    1,
+  );
+}
+
+function reviewErrorPressure(
+  candidate:
+    MissionCandidateV1,
+) {
+  const total =
+    candidate
+      .successfulReviews +
+    candidate
+      .failedReviews;
+
+  if (
+    total === 0
+  ) {
+    return 0;
+  }
+
+  return clamp(
+    candidate.failedReviews /
+      total,
+    0,
+    1,
+  );
+}
+
+function preferenceBonus(
+  candidate:
+    MissionCandidateV1,
+) {
+  switch (
+    candidate
+      .domainPreferencePosition
+  ) {
+    case 1:
+      return 1;
+
+    case 2:
+      return 0.7;
+
+    case 3:
+      return 0.4;
+
+    default:
+      return 0;
+  }
+}
+
+function weakDomainBonus(
+  candidate:
+    MissionCandidateV1,
+  globalRating: number,
+) {
+  if (
+    candidate.domainRating ===
+    null
+  ) {
+    return 0;
+  }
+
+  return clamp(
+    (
+      globalRating -
+      candidate.domainRating
+    ) / 300,
+    0,
+    1,
+  );
+}
+
+function recencyPenalty(
+  candidate:
+    MissionCandidateV1,
+  now: string,
+) {
+  if (
+    candidate.completedRecently
+  ) {
+    return 1;
+  }
+
+  if (
+    !candidate.lastSeenAt
+  ) {
+    return 0;
+  }
+
+  const days =
+    daysBetween(
+      candidate.lastSeenAt,
+      now,
+    );
+
+  if (
+    days < 1
+  ) {
+    return 1;
+  }
+
+  if (
+    days < 3
+  ) {
+    return 0.65;
+  }
+
+  if (
+    days < 7
+  ) {
+    return 0.3;
+  }
+
+  return 0;
+}
+
+function dueSignal(
+  candidate:
+    MissionCandidateV1,
+  now: string,
+) {
+  const nextReviewMs =
+    safeDateMs(
+      candidate.nextReviewAt,
+    );
+
+  const nowMs =
+    safeDateMs(
+      now,
+    );
+
+  if (
+    nextReviewMs === null ||
+    nowMs === null
+  ) {
+    return 0;
+  }
+
+  if (
+    nextReviewMs <=
+    nowMs
+  ) {
+    const overdueDays =
+      Math.max(
+        0,
+        (
+          nowMs -
+          nextReviewMs
+        ) /
+          (
+            1000 *
+            60 *
+            60 *
+            24
+          ),
+      );
+
+    return clamp(
+      0.7 +
+        overdueDays / 10,
+      0.7,
+      1,
+    );
+  }
+
+  const daysUntil =
+    (
+      nextReviewMs -
+      nowMs
+    ) /
+    (
+      1000 *
+      60 *
+      60 *
+      24
+    );
+
+  if (
+    daysUntil <= 1
+  ) {
+    return 0.35;
+  }
+
+  return 0;
+}
+
+function domainVarietyPenalty(
+  candidate:
+    MissionCandidateV1,
+  selectedDomainIds:
+    Set<string>,
+) {
+  return selectedDomainIds.has(
+    candidate.domainId,
+  )
+    ? 1
+    : 0;
+}
+
+// ============================================================
+// Deterministic tie breaker
+// ============================================================
+
+function deterministicTieBreaker(
+  value: string,
+) {
+  let hash =
+    2166136261;
+
+  for (
+    let index = 0;
+    index < value.length;
+    index += 1
+  ) {
+    hash ^=
+      value.charCodeAt(
+        index,
+      );
+
+    hash =
+      Math.imul(
+        hash,
+        16777619,
+      );
+  }
+
+  return (
+    (hash >>> 0) /
+    4294967295
+  );
+}
+
+// ============================================================
+// Eligibility
+// ============================================================
+
+function isEligibleForConsolidation(
+  candidate:
+    MissionCandidateV1,
+  now: string,
+) {
+  if (
+    !isSeen(
+      candidate,
+    )
+  ) {
+    return false;
+  }
+
+  const mastery =
+    candidate.mastery ?? 0;
+
+  const confidence =
+    candidate.confidence ?? 0;
+
+  return (
+    dueSignal(
+      candidate,
+      now,
+    ) > 0 ||
+    candidate.currentState ===
+      "fragile" ||
+    candidate.currentState ===
+      "learning" ||
+    mastery < 0.75 ||
+    confidence < 0.65
+  );
+}
+
+function isEligibleForProgression(
+  candidate:
+    MissionCandidateV1,
+) {
+  if (
+    isUnseen(
+      candidate,
+    )
+  ) {
+    return true;
+  }
+
+  const mastery =
+    candidate.mastery ?? 0;
+
+  return (
+    candidate.currentState !==
+      "mastered" ||
+    mastery < 0.85
+  );
+}
+
+function isEligibleForDiscovery(
+  candidate:
+    MissionCandidateV1,
+) {
+  return isUnseen(
+    candidate,
+  );
+}
+
+function isEligibleForSurprise(
+  candidate:
+    MissionCandidateV1,
+) {
+  return isUnseen(
+    candidate,
+  );
+}
+
+// ============================================================
+// Scores
+// ============================================================
+
+function scoreConsolidation({
+  candidate,
+  now,
+  globalRating,
+  selectedDomainIds,
+}: {
+  candidate:
+    MissionCandidateV1;
+
+  now: string;
+
+  globalRating: number;
+
+  selectedDomainIds:
+    Set<string>;
+}) {
+  const score =
+    dueSignal(
+      candidate,
+      now,
+    ) *
+      4 +
+
+    confidenceGap(
+      candidate,
+    ) *
+      1.6 +
+
+    masteryGap(
+      candidate,
+    ) *
+      1.4 +
+
+    reviewErrorPressure(
+      candidate,
+    ) *
+      1.2 +
+
+    normalizedImportance(
+      candidate.importance,
+    ) *
+      0.8 +
+
+    weakDomainBonus(
+      candidate,
+      globalRating,
+    ) *
+      0.5 -
+
+    recencyPenalty(
+      candidate,
+      now,
+    ) *
+      2.5 -
+
+    domainVarietyPenalty(
+      candidate,
+      selectedDomainIds,
+    ) *
+      1.25;
+
+  return score;
+}
+
+function scoreProgression({
+  candidate,
+  targetDifficulty,
+  now,
+  globalRating,
+  selectedDomainIds,
+}: {
+  candidate:
+    MissionCandidateV1;
+
+  targetDifficulty: number;
+
+  now: string;
+
+  globalRating: number;
+
+  selectedDomainIds:
+    Set<string>;
+}) {
+  const unseenBonus =
+    isUnseen(
+      candidate,
+    )
+      ? 0.8
+      : 0;
+
+  const score =
+    difficultyFit(
+      candidate.baseDifficulty,
+      targetDifficulty,
+    ) *
+      3 +
+
+    preferenceBonus(
+      candidate,
+    ) *
+      1.2 +
+
+    weakDomainBonus(
+      candidate,
+      globalRating,
+    ) *
+      0.8 +
+
+    normalizedImportance(
+      candidate.importance,
+    ) *
+      0.8 +
+
+    masteryGap(
+      candidate,
+    ) *
+      0.5 +
+
+    unseenBonus -
+
+    recencyPenalty(
+      candidate,
+      now,
+    ) *
+      2 -
+
+    domainVarietyPenalty(
+      candidate,
+      selectedDomainIds,
+    ) *
+      1.4;
+
+  return score;
+}
+
+function scoreDiscovery({
+  candidate,
+  targetDifficulty,
+  globalRating,
+  selectedDomainIds,
+}: {
+  candidate:
+    MissionCandidateV1;
+
+  targetDifficulty: number;
+
+  globalRating: number;
+
+  selectedDomainIds:
+    Set<string>;
+}) {
+  const score =
+    difficultyFit(
+      candidate.baseDifficulty,
+      targetDifficulty,
+    ) *
+      2.5 +
+
+    preferenceBonus(
+      candidate,
+    ) *
+      0.8 +
+
+    weakDomainBonus(
+      candidate,
+      globalRating,
+    ) *
+      0.5 +
+
+    normalizedImportance(
+      candidate.importance,
+    ) *
+      0.9 -
+
+    domainVarietyPenalty(
+      candidate,
+      selectedDomainIds,
+    ) *
+      1.6;
+
+  return score;
+}
+
+function scoreSurprise({
+  candidate,
+  targetDifficulty,
+  selectedDomainIds,
+}: {
+  candidate:
+    MissionCandidateV1;
+
+  targetDifficulty: number;
+
+  selectedDomainIds:
+    Set<string>;
+}) {
+  const notPreferredBonus =
+    candidate
+      .domainPreferencePosition ===
+    null
+      ? 0.7
+      : 0;
+
+  const score =
+    difficultyFit(
+      candidate.baseDifficulty,
+      targetDifficulty,
+    ) *
+      2 +
+
+    normalizedImportance(
+      candidate.importance,
+    ) *
+      0.5 +
+
+    notPreferredBonus +
+
+    deterministicTieBreaker(
+      candidate.missionId,
+    ) *
+      0.35 -
+
+    domainVarietyPenalty(
+      candidate,
+      selectedDomainIds,
+    ) *
+      1.8;
+
+  return score;
+}
+
+// ============================================================
+// Ranking
+// ============================================================
+
+function rankCandidates({
+  candidates,
+  intention,
+  targetDifficulty,
+  context,
+  selectedDomainIds,
+}: {
+  candidates:
+    MissionCandidateV1[];
+
+  intention:
+    SessionIntentionV1;
+
+  targetDifficulty: number;
+
+  context:
+    SessionPlannerContextV1;
+
+  selectedDomainIds:
+    Set<string>;
+}) {
+  const eligible =
+    candidates.filter(
+      (candidate) => {
+        switch (
+          intention
+        ) {
+          case "consolidation":
+            return isEligibleForConsolidation(
+              candidate,
+              context.now,
+            );
+
+          case "progression":
+            return isEligibleForProgression(
+              candidate,
+            );
+
+          case "discovery":
+            return isEligibleForDiscovery(
+              candidate,
+            );
+
+          case "surprise":
+            return isEligibleForSurprise(
+              candidate,
+            );
+        }
+      },
+    );
+
+  const ranked =
+    eligible
+      .map(
+        (candidate) => {
+          let score = 0;
+
+          switch (
+            intention
+          ) {
+            case "consolidation":
+              score =
+                scoreConsolidation({
+                  candidate,
+                  now:
+                    context.now,
+                  globalRating:
+                    context.globalRating,
+                  selectedDomainIds,
+                });
+
+              break;
+
+            case "progression":
+              score =
+                scoreProgression({
+                  candidate,
+                  targetDifficulty,
+                  now:
+                    context.now,
+                  globalRating:
+                    context.globalRating,
+                  selectedDomainIds,
+                });
+
+              break;
+
+            case "discovery":
+              score =
+                scoreDiscovery({
+                  candidate,
+                  targetDifficulty,
+                  globalRating:
+                    context.globalRating,
+                  selectedDomainIds,
+                });
+
+              break;
+
+            case "surprise":
+              score =
+                scoreSurprise({
+                  candidate,
+                  targetDifficulty,
+                  selectedDomainIds,
+                });
+
+              break;
+          }
+
+          return {
+            candidate,
+            score:
+              roundScore(
+                score,
+              ),
+          };
+        },
+      )
+      .sort(
+        (left, right) => {
+          if (
+            right.score !==
+            left.score
+          ) {
+            return (
+              right.score -
+              left.score
+            );
+          }
+
+          return left
+            .candidate
+            .missionId
+            .localeCompare(
+              right
+                .candidate
+                .missionId,
+            );
+        },
+      );
+
+  return {
+    ranked,
+    candidateCount:
+      eligible.length,
+  };
+}
+
+// ============================================================
+// Intention rotation
+// ============================================================
+
+function thirdSlotIntention(
+  completedExpressSessionCount:
+    number,
+): SessionIntentionV1 {
+  /**
+   * Approximate long-term split:
+   *
+   * discovery : surprise ~= 2 : 1
+   *
+   * This keeps surprise genuinely occasional.
+   */
+  return (
+    completedExpressSessionCount %
+      3 ===
+    2
+  )
+    ? "surprise"
+    : "discovery";
+}
+
+function desiredIntentions({
+  completedExpressSessionCount,
+  maxSlots,
+}: {
+  completedExpressSessionCount:
+    number;
+
+  maxSlots: number;
+}) {
+  const sequence:
+    SessionIntentionV1[] = [
+      "consolidation",
+      "progression",
+      thirdSlotIntention(
+        completedExpressSessionCount,
+      ),
+    ];
+
+  return sequence.slice(
+    0,
+    maxSlots,
+  );
+}
+
+// ============================================================
+// Fallback strategy
+// ============================================================
+
+function fallbackIntentions(
+  requested:
+    SessionIntentionV1,
+) {
+  const map: Record<
+    SessionIntentionV1,
+    SessionIntentionV1[]
+  > = {
+    consolidation: [
+      "consolidation",
+      "progression",
+      "discovery",
+      "surprise",
+    ],
+
+    progression: [
+      "progression",
+      "consolidation",
+      "discovery",
+      "surprise",
+    ],
+
+    discovery: [
+      "discovery",
+      "progression",
+      "surprise",
+      "consolidation",
+    ],
+
+    surprise: [
+      "surprise",
+      "discovery",
+      "progression",
+      "consolidation",
+    ],
+  };
+
+  return map[
+    requested
+  ];
+}
+
+// ============================================================
+// Selection reason
+// ============================================================
+
+function buildSelectionReason({
+  requestedIntention,
+  actualIntention,
+  candidate,
+  targetDifficulty,
+  now,
+}: {
+  requestedIntention:
+    SessionIntentionV1;
+
+  actualIntention:
+    SessionIntentionV1;
+
+  candidate:
+    MissionCandidateV1;
+
+  targetDifficulty: number;
+
+  now: string;
+}) {
+  const reasons:
+    string[] = [
+      `intent:${actualIntention}`,
+      `difficulty:${candidate.baseDifficulty}/${targetDifficulty}`,
+    ];
+
+  if (
+    requestedIntention !==
+    actualIntention
+  ) {
+    reasons.push(
+      `fallback:${requestedIntention}->${actualIntention}`,
+    );
+  }
+
+  if (
+    dueSignal(
+      candidate,
+      now,
+    ) > 0
+  ) {
+    reasons.push(
+      "review_due",
+    );
+  }
+
+  if (
+    isUnseen(
+      candidate,
+    )
+  ) {
+    reasons.push(
+      "unseen",
+    );
+  }
+
+  if (
+    candidate.currentState ===
+    "fragile"
+  ) {
+    reasons.push(
+      "fragile",
+    );
+  }
+
+  if (
+    candidate
+      .domainPreferencePosition !==
+    null
+  ) {
+    reasons.push(
+      `favorite_domain:${candidate.domainPreferencePosition}`,
+    );
+  }
+
+  if (
+    candidate.completedRecently
+  ) {
+    reasons.push(
+      "recent_penalty",
+    );
+  }
+
+  return reasons.join(
+    "|",
+  );
+}
+
+// ============================================================
+// Main planner
+// ============================================================
+
+export function planExpressSessionV1({
+  candidates,
+  context,
+}: {
+  candidates:
+    MissionCandidateV1[];
+
+  context:
+    SessionPlannerContextV1;
+}) {
+  const maxSlots =
+    clamp(
+      context.maxSlots ??
+        DEFAULT_MAX_SLOTS,
+      1,
+      DEFAULT_MAX_SLOTS,
+    );
+
+  const targetDifficulty =
+    ratingToTargetDifficultyV1(
+      context.globalRating,
+    );
+
+  const requestedIntentions =
+    desiredIntentions({
+      completedExpressSessionCount:
+        context
+          .completedExpressSessionCount,
+
+      maxSlots,
+    });
+
+  const selectedMissionIds =
+    new Set<string>();
+
+  const selectedNodeIds =
+    new Set<string>();
+
+  const selectedDomainIds =
+    new Set<string>();
+
+  const slots:
+    PlannedSessionSlotV1[] =
+    [];
+
+  for (
+    const requestedIntention of
+    requestedIntentions
+  ) {
+    let selected:
+      MissionCandidateV1 |
+      null = null;
+
+    let selectedScore = 0;
+
+    let actualIntention:
+      SessionIntentionV1 =
+      requestedIntention;
+
+    let candidateCount = 0;
+
+    const available =
+      candidates.filter(
+        (candidate) =>
+          !selectedMissionIds.has(
+            candidate.missionId,
+          ) &&
+          !selectedNodeIds.has(
+            candidate
+              .knowledgeNodeId,
+          ),
+      );
+
+    for (
+      const intention of
+      fallbackIntentions(
+        requestedIntention,
+      )
+    ) {
+      const {
+        ranked,
+        candidateCount:
+          eligibleCount,
+      } =
+        rankCandidates({
+          candidates:
+            available,
+
+          intention,
+
+          targetDifficulty,
+
+          context,
+
+          selectedDomainIds,
+        });
+
+      if (
+        ranked.length ===
+        0
+      ) {
+        continue;
+      }
+
+      selected =
+        ranked[0]
+          .candidate;
+
+      selectedScore =
+        ranked[0].score;
+
+      actualIntention =
+        intention;
+
+      candidateCount =
+        eligibleCount;
+
+      break;
+    }
+
+    if (!selected) {
+      continue;
+    }
+
+    selectedMissionIds.add(
+      selected.missionId,
+    );
+
+    selectedNodeIds.add(
+      selected
+        .knowledgeNodeId,
+    );
+
+    selectedDomainIds.add(
+      selected.domainId,
+    );
+
+    slots.push({
+      position:
+        slots.length + 1,
+
+      intention:
+        actualIntention,
+
+      missionId:
+        selected.missionId,
+
+      missionSlug:
+        selected.missionSlug,
+
+      knowledgeNodeId:
+        selected
+          .knowledgeNodeId,
+
+      domainId:
+        selected.domainId,
+
+      priorityScore:
+        selectedScore,
+
+      selectionReason:
+        buildSelectionReason({
+          requestedIntention,
+          actualIntention,
+          candidate:
+            selected,
+          targetDifficulty,
+          now:
+            context.now,
+        }),
+
+      candidateCount,
+
+      targetDifficulty,
+    });
+  }
+
+  return {
+    engineVersion:
+      SESSION_ENGINE_VERSION,
+
+    targetDifficulty,
+
+    requestedSlotCount:
+      requestedIntentions.length,
+
+    selectedSlotCount:
+      slots.length,
+
+    slots,
+  };
+}

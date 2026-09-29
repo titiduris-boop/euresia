@@ -538,7 +538,7 @@ for (
         content.core_idea,
 
       estimated_duration_seconds:
-        180,
+        60,
 
       validation_status:
         "validated",
