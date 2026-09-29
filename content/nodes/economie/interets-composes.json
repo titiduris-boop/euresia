@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0",
+  "slug": "interets-composes",
+  "title": "Le fonctionnement des intérêts composés",
+  "domain": "Économie",
+  "theme": "Finance",
+  "chapter": "Intérêts et capitalisation",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Avec les intérêts composés, les intérêts futurs sont calculés non seulement sur le capital initial mais aussi sur les intérêts déjà accumulés.",
+  "explanation": "Dans un mécanisme d'intérêts simples, les intérêts sont calculés uniquement sur le capital de départ. Avec les intérêts composés, les intérêts déjà acquis sont ajoutés au capital et peuvent eux-mêmes produire de nouveaux intérêts. À taux positif constant, cette capitalisation produit une croissance cumulative dont l'effet devient plus important avec le temps.",
+  "context": "Les intérêts composés apparaissent dans de nombreux produits d'épargne, placements et dettes. Leur effet dépend du taux, de la fréquence de capitalisation, de la durée et des éventuels versements ou retraits.",
+  "why_it_matters": "Comprendre la capitalisation aide à raisonner sur l'épargne de long terme, les rendements et le coût d'une dette, sans confondre un taux annuel avec une simple addition identique chaque année.",
+  "memory_hook": "Intérêt composé = le capital produit des intérêts, puis les intérêts produisent aussi des intérêts.",
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-09-29"
+  },
+  "sources": [
+    {
+      "title": "Compound Interest",
+      "publisher": "Investor.gov - U.S. Securities and Exchange Commission",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/compound-interest",
+      "accessed_at": "2026-09-29"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "interets-composes-definition-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Qu'est-ce qui distingue principalement les intérêts composés des intérêts simples ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les intérêts déjà accumulés peuvent eux-mêmes produire des intérêts"
+        },
+        {
+          "id": "b",
+          "text": "Le capital initial disparaît après un an"
+        },
+        {
+          "id": "c",
+          "text": "Le taux devient nécessairement nul"
+        },
+        {
+          "id": "d",
+          "text": "Les intérêts ne dépendent jamais du temps"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Avec la capitalisation composée, les intérêts acquis s'ajoutent au capital et peuvent à leur tour produire des intérêts lors des périodes suivantes."
+    },
+    {
+      "slug": "interets-composes-temps-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 3,
+      "prompt": "À taux positif constant, l'effet des intérêts composés tend à devenir plus important lorsque la durée augmente.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Plus la durée est longue, plus les intérêts déjà accumulés ont eux-mêmes le temps de produire de nouveaux intérêts."
+    },
+    {
+      "slug": "interets-composes-nom-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Comment appelle-t-on des intérêts calculés à la fois sur le capital initial et sur les intérêts déjà accumulés ?",
+      "solution": {
+        "accepted_answers": [
+          "intérêts composés",
+          "interets composes",
+          "les intérêts composés",
+          "les interets composes"
+        ]
+      },
+      "correction": "Ce sont des intérêts composés. La capitalisation signifie que les intérêts passés s'ajoutent au capital qui servira au calcul suivant."
+    }
+  ]
+}

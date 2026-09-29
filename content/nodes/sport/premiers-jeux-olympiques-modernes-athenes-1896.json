@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0",
+  "slug": "premiers-jeux-olympiques-modernes-athenes-1896",
+  "title": "Les premiers Jeux olympiques modernes",
+  "domain": "Sport",
+  "theme": "Olympisme",
+  "chapter": "Naissance des Jeux modernes",
+  "knowledge_type": "FACT",
+  "difficulty": 1,
+  "importance": 5,
+  "core_idea": "Les premiers Jeux olympiques de l'ère moderne sont organisés à Athènes en 1896, marquant le début des Olympiades modernes sous l'impulsion du mouvement olympique.",
+  "explanation": "Athènes accueille en avril 1896 les premiers Jeux olympiques internationaux de l'ère moderne. Les compétitions réunissent des athlètes de plusieurs pays dans des disciplines comme l'athlétisme, la gymnastique, le cyclisme, l'escrime, la natation ou le tennis. Le stade panathénaïque devient l'un des lieux emblématiques de cette renaissance olympique.",
+  "context": "À la fin du XIXe siècle, Pierre de Coubertin et d'autres promoteurs du sport international participent à la création du Comité international olympique et à la relance d'un rendez-vous inspiré des Jeux antiques, mais adapté au monde moderne.",
+  "why_it_matters": "Athènes 1896 constitue le point de départ institutionnel des Jeux olympiques modernes, devenus ensuite l'un des plus grands événements sportifs internationaux.",
+  "memory_hook": "Jeux modernes → Athènes → 1896.",
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-09-29"
+  },
+  "sources": [
+    {
+      "title": "Athens 1896 - Historical Archives",
+      "publisher": "International Olympic Committee / Olympic Studies Centre",
+      "url": "https://library.olympics.com/Default/basicfilesdownload.ashx?itemGuid=2ECE9BE9-EA5F-4F0F-97DF-84C75B6BC60A",
+      "accessed_at": "2026-09-29"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "jo-modernes-ville-qcm",
+      "type": "QCM",
+      "difficulty": 1,
+      "prompt": "Quelle ville accueille les premiers Jeux olympiques de l'ère moderne en 1896 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Athènes"
+        },
+        {
+          "id": "b",
+          "text": "Paris"
+        },
+        {
+          "id": "c",
+          "text": "Rome"
+        },
+        {
+          "id": "d",
+          "text": "Londres"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Athènes accueille les premiers Jeux olympiques modernes en 1896, marquant le début des Olympiades modernes organisées sous l'égide du mouvement olympique."
+    },
+    {
+      "slug": "jo-modernes-1896-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 1,
+      "prompt": "Les premiers Jeux olympiques de l'ère moderne sont organisés en 1896.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Les premiers Jeux olympiques de l'ère moderne se tiennent à Athènes en avril 1896 et inaugurent la série des Olympiades modernes."
+    },
+    {
+      "slug": "jo-modernes-annee-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 1,
+      "prompt": "En quelle année Athènes accueille-t-elle les premiers Jeux olympiques modernes ?",
+      "solution": {
+        "accepted_answers": [
+          "1896",
+          "en 1896"
+        ]
+      },
+      "correction": "Athènes accueille les premiers Jeux olympiques modernes en 1896. Cette édition sert de point de départ aux Jeux de l'ère moderne."
+    }
+  ]
+}

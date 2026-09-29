@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0",
+  "slug": "conference-bandung-1955",
+  "title": "La conférence de Bandung de 1955",
+  "domain": "Histoire",
+  "theme": "Décolonisation",
+  "chapter": "L'émergence du tiers-monde",
+  "knowledge_type": "FACT",
+  "difficulty": 5,
+  "importance": 3,
+  "core_idea": "Du 18 au 24 avril 1955, la conférence de Bandung réunit en Indonésie 29 pays d'Asie et d'Afrique autour de la coopération, de la paix et de l'opposition au colonialisme.",
+  "explanation": "La conférence afro-asiatique de Bandung se tient en Indonésie du 18 au 24 avril 1955. Elle rassemble 29 pays d'Asie et d'Afrique, dont plusieurs États récemment indépendants. Les participants discutent de coopération économique et culturelle, de paix internationale et de la volonté de s'affranchir du colonialisme et de l'impérialisme. Le communiqué final formule notamment dix principes de coexistence et de coopération.",
+  "context": "La conférence intervient dans le contexte de la décolonisation et de la guerre froide. De nombreux pays d'Asie viennent d'accéder à l'indépendance tandis que plusieurs territoires africains sont encore colonisés. Bandung devient un repère important dans l'affirmation politique des pays du Sud et constitue un antécédent majeur du mouvement des non-alignés.",
+  "why_it_matters": "Bandung symbolise l'affirmation d'États asiatiques et africains souhaitant peser dans les relations internationales sans se réduire à l'affrontement entre les deux grands blocs de la guerre froide.",
+  "memory_hook": "Bandung 1955 → 29 pays d'Asie et d'Afrique → décolonisation, coopération, non-alignement.",
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-09-29"
+  },
+  "sources": [
+    {
+      "title": "Les Archives de la Conférence de Bandung",
+      "publisher": "UNESCO - Memory of the World",
+      "url": "https://www.unesco.org/fr/memory-world/asian-african-conference-archives",
+      "accessed_at": "2026-09-29"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "bandung-annee-qcm",
+      "type": "QCM",
+      "difficulty": 4,
+      "prompt": "En quelle année se tient la conférence afro-asiatique de Bandung ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1945"
+        },
+        {
+          "id": "b",
+          "text": "1955"
+        },
+        {
+          "id": "c",
+          "text": "1968"
+        },
+        {
+          "id": "d",
+          "text": "1989"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "b"
+      },
+      "correction": "La conférence de Bandung se tient en avril 1955 en Indonésie. Elle réunit 29 pays d'Asie et d'Afrique dans un contexte de décolonisation."
+    },
+    {
+      "slug": "bandung-colonialisme-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 5,
+      "prompt": "La conférence de Bandung défend notamment la coopération entre pays asiatiques et africains et la liberté face au colonialisme.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. La conférence met en avant la coopération, la paix et la volonté de s'affranchir du colonialisme et de l'impérialisme."
+    },
+    {
+      "slug": "bandung-pays-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 5,
+      "prompt": "Combien de pays asiatiques et africains participent à la conférence de Bandung de 1955 ?",
+      "solution": {
+        "accepted_answers": [
+          "29",
+          "29 pays",
+          "vingt-neuf",
+          "vingt neuf"
+        ]
+      },
+      "correction": "Vingt-neuf pays d'Asie et d'Afrique participent à la conférence de Bandung, première grande assemblée internationale de ce type."
+    }
+  ]
+}

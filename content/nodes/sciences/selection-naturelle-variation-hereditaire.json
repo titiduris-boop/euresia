@@ -1,0 +1,86 @@
+{
+  "schema_version": "1.0",
+  "slug": "selection-naturelle-variation-hereditaire",
+  "title": "Le mécanisme de la sélection naturelle",
+  "domain": "Sciences",
+  "theme": "Évolution",
+  "chapter": "Les mécanismes de l'évolution",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 5,
+  "importance": 5,
+  "core_idea": "La sélection naturelle modifie au fil des générations la fréquence de caractères héréditaires lorsque certaines variations donnent un avantage de survie ou de reproduction dans un environnement donné.",
+  "explanation": "Les individus d'une population présentent des variations, dont certaines sont héréditaires. Lorsque certaines de ces variations influencent la survie ou le succès reproductif, les individus qui les possèdent peuvent laisser davantage de descendants. Au fil des générations, les caractères associés à cet avantage deviennent alors plus fréquents dans la population. La sélection naturelle agit donc sur des variations déjà présentes ; elle ne crée pas un caractère parce qu'un organisme en aurait besoin.",
+  "context": "La sélection naturelle est l'un des mécanismes centraux de l'évolution biologique. Son effet dépend de l'environnement : un caractère avantageux dans un contexte peut être neutre ou défavorable dans un autre. Mutation, reproduction sexuée, dérive génétique et flux de gènes participent également à l'évolution des populations.",
+  "why_it_matters": "Comprendre la sélection naturelle permet d'expliquer l'adaptation des populations, l'évolution des espèces et des phénomènes actuels comme l'évolution de résistances chez des micro-organismes ou des ravageurs.",
+  "memory_hook": "Variation héréditaire + différence de reproduction → fréquence des traits change au fil des générations.",
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-09-29"
+  },
+  "sources": [
+    {
+      "title": "Natural Selection",
+      "publisher": "Smithsonian Learning Lab / NGSS",
+      "url": "https://learninglab.si.edu/standards/LS4.B/2467",
+      "accessed_at": "2026-09-29"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "selection-naturelle-condition-qcm",
+      "type": "QCM",
+      "difficulty": 4,
+      "prompt": "Quelle condition est nécessaire pour que la sélection naturelle puisse modifier une population ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Des variations héréditaires influençant la survie ou la reproduction"
+        },
+        {
+          "id": "b",
+          "text": "Tous les individus doivent être génétiquement identiques"
+        },
+        {
+          "id": "c",
+          "text": "Les organismes doivent choisir consciemment leurs mutations"
+        },
+        {
+          "id": "d",
+          "text": "L'environnement doit rester parfaitement constant"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "La sélection naturelle nécessite des variations héréditaires qui entraînent des différences de survie ou de reproduction entre individus."
+    },
+    {
+      "slug": "selection-naturelle-besoin-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 5,
+      "prompt": "La sélection naturelle crée directement un nouveau caractère chez un organisme parce qu'il en a besoin pour survivre.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. La sélection naturelle trie des variations présentes dans une population ; elle ne produit pas volontairement un caractère en réponse à un besoin."
+    },
+    {
+      "slug": "selection-naturelle-generations-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 5,
+      "prompt": "La sélection naturelle modifie surtout les caractéristiques d'un individu au cours de sa vie ou la fréquence des traits dans une population au fil de quoi ?",
+      "solution": {
+        "accepted_answers": [
+          "générations",
+          "generations",
+          "des générations",
+          "des generations",
+          "au fil des générations",
+          "au fil des generations"
+        ]
+      },
+      "correction": "La sélection naturelle modifie la fréquence de caractères dans une population au fil des générations, via des différences de succès reproductif."
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0",
+  "slug": "offre-demande-prix",
+  "title": "Le mécanisme de l'offre et de la demande",
+  "domain": "Économie",
+  "theme": "Marchés",
+  "chapter": "Formation des prix",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 2,
+  "importance": 5,
+  "core_idea": "Sur un marché, l'offre et la demande contribuent à déterminer le prix et la quantité échangée, avec un équilibre lorsque quantité offerte et quantité demandée coïncident.",
+  "explanation": "La demande décrit la quantité qu'acheteurs et consommateurs souhaitent acquérir à différents prix, tandis que l'offre décrit la quantité que les producteurs souhaitent vendre. Toutes choses égales par ailleurs, une hausse du prix tend à réduire la quantité demandée et à augmenter la quantité offerte. Leur rencontre permet d'analyser un prix d'équilibre et une quantité d'équilibre sur un marché.",
+  "context": "Le modèle d'offre et de demande est une représentation simplifiée. Dans la réalité, les prix peuvent aussi être influencés par la réglementation, le pouvoir de marché, les anticipations, les coûts, les taxes, les préférences ou des contraintes de production.",
+  "why_it_matters": "L'offre et la demande constituent un cadre de base pour comprendre pourquoi les prix changent et comment réagissent acheteurs et vendeurs lorsque les conditions d'un marché évoluent.",
+  "memory_hook": "Demande = acheteurs ; offre = vendeurs ; leur rencontre aide à expliquer prix et quantité.",
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-09-29"
+  },
+  "sources": [
+    {
+      "title": "Supply & Demand: How Do Markets Determine Price?",
+      "publisher": "Federal Reserve Education",
+      "url": "https://www.federalreserveeducation.org/teaching-resources/economics/markets/supply-demand-infographic",
+      "accessed_at": "2026-09-29"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "offre-demande-equilibre-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Dans le modèle simple d'offre et de demande, que représente un équilibre de marché ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une situation où quantité offerte et quantité demandée coïncident"
+        },
+        {
+          "id": "b",
+          "text": "Une situation où aucun bien n'est échangé"
+        },
+        {
+          "id": "c",
+          "text": "Une obligation pour tous les producteurs d'avoir le même coût"
+        },
+        {
+          "id": "d",
+          "text": "Un prix fixé sans lien avec les acheteurs et les vendeurs"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Dans le modèle de base, l'équilibre correspond au point où la quantité que les vendeurs souhaitent offrir rejoint la quantité que les acheteurs souhaitent demander."
+    },
+    {
+      "slug": "offre-demande-prix-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Dans le modèle simple, une hausse du prix tend généralement à réduire la quantité demandée, toutes choses égales par ailleurs.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Dans le modèle standard, la quantité demandée tend à diminuer lorsque le prix augmente, si les autres facteurs restent inchangés."
+    },
+    {
+      "slug": "offre-demande-vendeurs-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on la quantité que les producteurs souhaitent vendre sur un marché à différents prix ?",
+      "solution": {
+        "accepted_answers": [
+          "offre",
+          "l'offre",
+          "l offre"
+        ]
+      },
+      "correction": "On parle de l'offre. Elle décrit les quantités que les producteurs ou vendeurs souhaitent proposer à différents niveaux de prix."
+    }
+  ]
+}

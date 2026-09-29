@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0",
+  "slug": "troisieme-loi-newton-action-reaction",
+  "title": "La troisième loi de Newton",
+  "domain": "Sciences",
+  "theme": "Physique",
+  "chapter": "Les lois du mouvement",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Lorsque deux objets interagissent, chacun exerce sur l'autre une force de même intensité et de direction opposée : c'est la troisième loi de Newton.",
+  "explanation": "La troisième loi de Newton décrit les forces comme des interactions par paires. Si un objet A exerce une force sur un objet B, alors B exerce simultanément sur A une force de même intensité et de direction opposée. Ces deux forces ne s'annulent pas entre elles, car elles s'appliquent sur deux objets différents. Ce principe est souvent résumé par l'expression « action-réaction ».",
+  "context": "Cette loi intervient dans de nombreuses situations quotidiennes. Lorsqu'un nageur pousse contre le mur d'une piscine, le mur exerce en retour une force opposée sur le nageur. De même, un moteur-fusée expulse des gaz vers l'arrière tandis que les gaz exercent une force vers l'avant sur la fusée.",
+  "why_it_matters": "La troisième loi de Newton aide à comprendre le mouvement, la propulsion et de nombreuses interactions mécaniques. Elle évite aussi une erreur fréquente : croire que les deux forces se compensent alors qu'elles agissent sur des objets différents.",
+  "memory_hook": "A pousse B ; B pousse A aussi fort, dans l'autre sens.",
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-09-29"
+  },
+  "sources": [
+    {
+      "title": "Newton’s Third Law – Action & Reaction",
+      "publisher": "NASA Glenn Research Center",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/newtons-third-law-action-reaction/",
+      "accessed_at": "2026-09-29"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "newton-troisieme-loi-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Si un objet A exerce une force sur un objet B, que prévoit la troisième loi de Newton ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "B n'exerce aucune force sur A"
+        },
+        {
+          "id": "b",
+          "text": "B exerce sur A une force de même intensité et de direction opposée"
+        },
+        {
+          "id": "c",
+          "text": "B exerce toujours une force deux fois plus forte"
+        },
+        {
+          "id": "d",
+          "text": "Les deux objets cessent nécessairement de bouger"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "b"
+      },
+      "correction": "La troisième loi de Newton indique que B exerce sur A une force de même intensité et de direction opposée à celle exercée par A sur B."
+    },
+    {
+      "slug": "newton-forces-annulent-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 3,
+      "prompt": "Les deux forces d'une paire action-réaction s'annulent toujours puisqu'elles ont la même intensité et des directions opposées.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. Les deux forces ont la même intensité et des directions opposées, mais elles s'exercent sur deux objets différents : elles ne s'annulent donc pas sur un même objet."
+    },
+    {
+      "slug": "newton-loi-numero-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": "Quelle loi de Newton est couramment associée au principe d'action-réaction ?",
+      "solution": {
+        "accepted_answers": [
+          "troisième loi",
+          "troisieme loi",
+          "la troisième loi",
+          "la troisieme loi",
+          "troisième loi de newton",
+          "troisieme loi de newton",
+          "3e loi de newton",
+          "3ème loi de newton",
+          "3eme loi de newton"
+        ]
+      },
+      "correction": "Il s'agit de la troisième loi de Newton. Elle décrit les forces réciproques exercées par deux objets qui interagissent."
+    }
+  ]
+}

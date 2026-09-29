@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0",
+  "slug": "courant-de-conscience-litterature",
+  "title": "Le courant de conscience en littérature",
+  "domain": "Arts & Culture",
+  "theme": "Techniques narratives",
+  "chapter": "Le roman moderne",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 4,
+  "importance": 3,
+  "core_idea": "Le courant de conscience est une technique narrative qui cherche à représenter au plus près le flux des pensées, perceptions, souvenirs et associations d'un personnage.",
+  "explanation": "Le courant de conscience cherche à donner au lecteur accès au mouvement intérieur de la pensée plutôt qu'à un récit parfaitement ordonné par un narrateur extérieur. La syntaxe, la ponctuation, les associations d'idées et les changements de perception peuvent ainsi devenir plus libres. La technique est fortement associée au modernisme littéraire et à des auteurs comme James Joyce, Virginia Woolf ou William Faulkner.",
+  "context": "L'expression vient du vocabulaire de la psychologie, notamment de William James, avant d'être reprise dans la critique littéraire. Le courant de conscience est proche du monologue intérieur, mais les deux termes ne sont pas toujours employés de façon strictement identique par les spécialistes.",
+  "why_it_matters": "Cette technique transforme profondément la manière de représenter la vie intérieure dans le roman moderne et aide à comprendre plusieurs œuvres majeures du XXe siècle.",
+  "memory_hook": "Courant de conscience → écrire le flux de l'esprit, pas seulement raconter les actions.",
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-09-29"
+  },
+  "sources": [
+    {
+      "title": "Stream of Consciousness et Monologue intérieur. Contribution à l’histoire de deux notions critiques modernes",
+      "publisher": "Persée / Université Paris Diderot",
+      "url": "https://www.persee.fr/doc/textu_0766-4451_2008_num_53_1_1784",
+      "accessed_at": "2026-09-29"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "courant-conscience-definition-qcm",
+      "type": "QCM",
+      "difficulty": 3,
+      "prompt": "Que cherche principalement à représenter la technique du courant de conscience ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le flux intérieur des pensées et perceptions d'un personnage"
+        },
+        {
+          "id": "b",
+          "text": "Uniquement la chronologie politique d'une époque"
+        },
+        {
+          "id": "c",
+          "text": "Des dialogues sans aucun accès à l'intériorité"
+        },
+        {
+          "id": "d",
+          "text": "Une liste objective de faits sans point de vue"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Le courant de conscience cherche à représenter le flux des pensées, perceptions et associations d'un personnage, souvent de façon moins ordonnée qu'un récit classique."
+    },
+    {
+      "slug": "courant-conscience-modernisme-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 4,
+      "prompt": "Le courant de conscience est fortement associé à la littérature moderniste du XXe siècle.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Cette technique est notamment associée à des écrivains modernistes comme James Joyce et Virginia Woolf, qui explorent intensément la vie intérieure."
+    },
+    {
+      "slug": "courant-conscience-woolf-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 4,
+      "prompt": "Quelle romancière britannique, auteure de Mrs Dalloway, est souvent associée au courant de conscience ?",
+      "solution": {
+        "accepted_answers": [
+          "virginia woolf",
+          "woolf",
+          "virginia"
+        ]
+      },
+      "correction": "Virginia Woolf est l'une des grandes figures associées au courant de conscience, notamment dans Mrs Dalloway et d'autres romans modernistes."
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.0",
+  "slug": "formation-himalaya-collision-plaques",
+  "title": "La formation de l'Himalaya",
+  "domain": "Géographie",
+  "theme": "Reliefs et tectonique",
+  "chapter": "Les grandes chaînes de montagnes",
+  "knowledge_type": "RELATION",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "L'Himalaya s'est formé par la collision de la plaque indienne avec la plaque eurasienne, un processus tectonique engagé il y a environ 40 à 50 millions d'années.",
+  "explanation": "La plaque portant l'Inde s'est déplacée vers le nord jusqu'à entrer en collision avec l'Eurasie. Comme deux masses continentales de densité comparable se rencontrent, la croûte ne s'enfonce pas simplement sous l'autre plaque : elle se déforme, s'épaissit et se soulève. Ce processus a produit la chaîne de l'Himalaya et continue encore aujourd'hui à modeler la région.",
+  "context": "La tectonique des plaques explique la formation de nombreuses chaînes de montagnes. Dans le cas de l'Himalaya, l'Inde était autrefois séparée de l'Asie par l'océan Téthys. Son déplacement vers le nord a progressivement fermé cet océan avant la collision continentale.",
+  "why_it_matters": "L'Himalaya est un exemple classique permettant de comprendre comment les mouvements des plaques tectoniques construisent les grands reliefs terrestres et provoquent aussi une forte activité sismique.",
+  "memory_hook": "Inde + Eurasie → collision → croûte comprimée et soulevée → Himalaya.",
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-09-29"
+  },
+  "sources": [
+    {
+      "title": "The Himalayas: Two continents collide",
+      "publisher": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/gip/dynamic/himalaya.html",
+      "accessed_at": "2026-09-29"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "himalaya-plaques-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "La formation de l'Himalaya est principalement liée à la collision de quelles plaques ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Plaque indienne et plaque eurasienne"
+        },
+        {
+          "id": "b",
+          "text": "Plaque pacifique et plaque africaine"
+        },
+        {
+          "id": "c",
+          "text": "Plaque antarctique et plaque arabique"
+        },
+        {
+          "id": "d",
+          "text": "Plaque sud-américaine et plaque nord-américaine"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "L'Himalaya résulte principalement de la collision entre la plaque indienne et la plaque eurasienne, commencée il y a des dizaines de millions d'années."
+    },
+    {
+      "slug": "himalaya-tectonique-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 3,
+      "prompt": "La formation de l'Himalaya est un exemple de relief créé par la tectonique des plaques.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. La convergence puis la collision entre l'Inde et l'Eurasie ont comprimé et soulevé la croûte, donnant naissance à l'Himalaya."
+    },
+    {
+      "slug": "himalaya-continent-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel sous-continent s'est déplacé vers le nord avant d'entrer en collision avec l'Eurasie et de contribuer à former l'Himalaya ?",
+      "solution": {
+        "accepted_answers": [
+          "inde",
+          "l'inde",
+          "l inde",
+          "sous-continent indien",
+          "sous continent indien"
+        ]
+      },
+      "correction": "Il s'agit de l'Inde. Son déplacement vers le nord puis sa collision avec l'Eurasie sont à l'origine de la formation de l'Himalaya."
+    }
+  ]
+}

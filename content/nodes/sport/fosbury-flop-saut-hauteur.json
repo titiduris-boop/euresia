@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0",
+  "slug": "fosbury-flop-saut-hauteur",
+  "title": "La révolution du Fosbury Flop",
+  "domain": "Sport",
+  "theme": "Athlétisme",
+  "chapter": "Le saut en hauteur",
+  "knowledge_type": "FACT",
+  "difficulty": 3,
+  "importance": 3,
+  "core_idea": "Dick Fosbury popularise aux Jeux olympiques de Mexico en 1968 une technique de saut en hauteur dos à la barre, le Fosbury Flop, qui transforme durablement la discipline.",
+  "explanation": "Au saut en hauteur, Dick Fosbury développe une technique très différente des styles alors dominants : après une course d'élan courbe, il franchit la barre en passant d'abord la tête et les épaules, le dos tourné vers la barre. Aux Jeux olympiques de Mexico en 1968, il remporte la médaille d'or avec cette méthode. La technique se diffuse ensuite largement et devient la manière dominante de franchir la barre au plus haut niveau.",
+  "context": "Le changement est rendu plus praticable par l'évolution des zones de réception, qui utilisent désormais des tapis permettant d'atterrir sur le dos en sécurité. Avant Fosbury, d'autres techniques comme le rouleau ventral étaient couramment employées.",
+  "why_it_matters": "Le Fosbury Flop est un exemple célèbre d'innovation technique dans le sport : une nouvelle façon d'exécuter un geste peut modifier durablement les standards de performance d'une discipline.",
+  "memory_hook": "Fosbury → Mexico 1968 → dos à la barre → révolution du saut en hauteur.",
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-09-29"
+  },
+  "sources": [
+    {
+      "title": "Mexico 1968 - Historical Archives",
+      "publisher": "International Olympic Committee / Olympic Studies Centre",
+      "url": "https://library.olympics.com/default/basicfilesdownload.ashx?itemGuid=FD221F94-9CED-429C-9166-A30C27E78978",
+      "accessed_at": "2026-09-29"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "fosbury-jeux-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Lors de quels Jeux olympiques Dick Fosbury popularise-t-il sa technique en remportant l'or au saut en hauteur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mexico 1968"
+        },
+        {
+          "id": "b",
+          "text": "Tokyo 1964"
+        },
+        {
+          "id": "c",
+          "text": "Munich 1972"
+        },
+        {
+          "id": "d",
+          "text": "Montréal 1976"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Dick Fosbury remporte le saut en hauteur aux Jeux de Mexico en 1968 avec sa technique dos à la barre, qui sera ensuite appelée Fosbury Flop."
+    },
+    {
+      "slug": "fosbury-dos-barre-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 3,
+      "prompt": "Le Fosbury Flop consiste à franchir la barre avec le dos tourné vers celle-ci.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Fosbury franchit la barre tête et épaules d'abord, avec le dos orienté vers la barre, une technique devenue ensuite dominante au saut en hauteur."
+    },
+    {
+      "slug": "fosbury-athlete-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel athlète donne son nom au Fosbury Flop ?",
+      "solution": {
+        "accepted_answers": [
+          "dick fosbury",
+          "fosbury",
+          "richard fosbury"
+        ]
+      },
+      "correction": "La technique porte le nom de Dick Fosbury, champion olympique du saut en hauteur à Mexico en 1968 avec cette méthode novatrice."
+    }
+  ]
+}

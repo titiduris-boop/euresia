@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0",
+  "slug": "avantage-comparatif",
+  "title": "Le principe de l'avantage comparatif",
+  "domain": "Économie",
+  "theme": "Commerce international",
+  "chapter": "Spécialisation et échanges",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 4,
+  "importance": 4,
+  "core_idea": "L'avantage comparatif explique qu'un pays peut avoir intérêt à se spécialiser dans les productions pour lesquelles son coût d'opportunité est relativement plus faible, même sans avantage absolu.",
+  "explanation": "Le principe d'avantage comparatif raisonne en termes relatifs. Deux pays peuvent bénéficier de la spécialisation et de l'échange même si l'un d'eux est plus productif dans tous les domaines. Ce qui compte est la production pour laquelle le sacrifice d'autres productions, c'est-à-dire le coût d'opportunité, est comparativement le plus faible. Ce concept est historiquement associé à David Ricardo.",
+  "context": "L'avantage comparatif est un modèle central de la théorie du commerce international. Il ne signifie pas que tout échange réel bénéficie automatiquement de la même manière à chaque individu : coûts d'ajustement, distribution des gains, politiques publiques et imperfections de marché comptent aussi.",
+  "why_it_matters": "Le concept permet de comprendre pourquoi les gains potentiels de l'échange ne dépendent pas uniquement de la capacité à être le producteur le plus efficace en valeur absolue.",
+  "memory_hook": "Comparatif ≠ être le meilleur : il faut regarder ce qu'on sacrifie relativement pour produire.",
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-09-29"
+  },
+  "sources": [
+    {
+      "title": "Comparative Advantage",
+      "publisher": "World Trade Organization",
+      "url": "https://www.wto.org/english/res_e/reser_e/cadv_e.htm",
+      "accessed_at": "2026-09-29"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "avantage-comparatif-relatif-qcm",
+      "type": "QCM",
+      "difficulty": 4,
+      "prompt": "Sur quoi repose principalement l'idée d'avantage comparatif ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les coûts d'opportunité relatifs entre productions"
+        },
+        {
+          "id": "b",
+          "text": "Le fait d'être absolument meilleur dans toutes les productions"
+        },
+        {
+          "id": "c",
+          "text": "L'interdiction de tout commerce extérieur"
+        },
+        {
+          "id": "d",
+          "text": "L'existence obligatoire d'une monnaie unique"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "L'avantage comparatif repose sur les coûts d'opportunité relatifs. Un pays peut gagner à l'échange même s'il n'est pas le meilleur producteur en valeur absolue."
+    },
+    {
+      "slug": "avantage-comparatif-absolu-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 4,
+      "prompt": "Un pays doit nécessairement avoir un avantage absolu dans un produit pour pouvoir bénéficier de l'échange selon la théorie de l'avantage comparatif.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. Le principe d'avantage comparatif montre précisément qu'un pays peut bénéficier de l'échange même sans avantage absolu, grâce aux différences relatives."
+    },
+    {
+      "slug": "avantage-comparatif-economiste-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 4,
+      "prompt": "Quel économiste classique est historiquement associé à la théorie de l'avantage comparatif ?",
+      "solution": {
+        "accepted_answers": [
+          "david ricardo",
+          "ricardo"
+        ]
+      },
+      "correction": "David Ricardo est historiquement associé à la formulation classique de l'avantage comparatif dans l'analyse du commerce international."
+    }
+  ]
+}

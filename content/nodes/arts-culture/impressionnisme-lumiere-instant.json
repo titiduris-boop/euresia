@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0",
+  "slug": "impressionnisme-lumiere-instant",
+  "title": "Les principes de l'impressionnisme",
+  "domain": "Arts & Culture",
+  "theme": "Peinture moderne",
+  "chapter": "Naissance de l'impressionnisme",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 2,
+  "importance": 5,
+  "core_idea": "Les peintres impressionnistes cherchent notamment à saisir les effets changeants de la lumière, de la couleur et de l'instant, avec une touche souvent visible et libre.",
+  "explanation": "L'impressionnisme se développe en France dans la seconde moitié du XIXe siècle. Ses peintres s'éloignent de plusieurs conventions de la peinture académique : ils utilisent fréquemment des touches visibles et rapides, des couleurs claires, des ombres colorées et s'intéressent aux variations de lumière. Beaucoup travaillent en plein air et représentent paysages, loisirs, villes et scènes de la vie moderne.",
+  "context": "La première exposition du groupe qui sera associé à l'impressionnisme a lieu en 1874 à Paris. Le terme « impressionniste » est d'abord utilisé de manière critique en référence à Impression, soleil levant de Claude Monet, avant d'être adopté pour désigner le mouvement.",
+  "why_it_matters": "L'impressionnisme transforme durablement la peinture occidentale en donnant une nouvelle importance à la perception, à la lumière, à la couleur, au geste pictural et aux scènes de la vie contemporaine.",
+  "memory_hook": "Impressionnisme → lumière + couleur + instant + touche visible.",
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-09-29"
+  },
+  "sources": [
+    {
+      "title": "L'impressionnisme : caractéristiques, artistes",
+      "publisher": "Ministère de la Culture - Histoire des arts",
+      "url": "https://histoiredesarts.culture.gouv.fr/Mouvements-artistiques/L-impressionnisme",
+      "accessed_at": "2026-09-29"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "impressionnisme-caracteristique-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Laquelle de ces caractéristiques est particulièrement associée à l'impressionnisme ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Des touches visibles et une attention aux effets de lumière"
+        },
+        {
+          "id": "b",
+          "text": "L'interdiction de peindre des paysages"
+        },
+        {
+          "id": "c",
+          "text": "L'usage exclusif du noir et blanc"
+        },
+        {
+          "id": "d",
+          "text": "La recherche systématique de contours extrêmement précis"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Les impressionnistes utilisent souvent une touche visible et libre et cherchent à saisir les effets changeants de la lumière et de la couleur."
+    },
+    {
+      "slug": "impressionnisme-academique-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Les impressionnistes cherchent généralement à respecter strictement les conventions de la peinture académique.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. Les impressionnistes s'écartent de nombreuses conventions académiques, notamment par leur touche libre, leurs sujets modernes et leur traitement de la lumière."
+    },
+    {
+      "slug": "impressionnisme-mouvement-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": "Quel mouvement pictural du XIXe siècle est notamment associé à Monet, Renoir, Morisot et Pissarro ?",
+      "solution": {
+        "accepted_answers": [
+          "impressionnisme",
+          "l'impressionnisme",
+          "l impressionnisme"
+        ]
+      },
+      "correction": "Il s'agit de l'impressionnisme, mouvement qui se développe en France et renouvelle notamment le traitement de la lumière, de la couleur et de l'instant."
+    }
+  ]
+}

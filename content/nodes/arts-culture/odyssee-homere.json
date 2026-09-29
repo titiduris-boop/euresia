@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0",
+  "slug": "odyssee-homere",
+  "title": "L'Odyssée attribuée à Homère",
+  "domain": "Arts & Culture",
+  "theme": "Littérature antique",
+  "chapter": "Les grandes épopées",
+  "knowledge_type": "RELATION",
+  "difficulty": 1,
+  "importance": 5,
+  "core_idea": "L'Odyssée est une grande épopée grecque traditionnellement attribuée à Homère, centrée sur le long retour d'Ulysse vers son royaume d'Ithaque après la guerre de Troie.",
+  "explanation": "L'Odyssée raconte le retour difficile d'Ulysse après la guerre de Troie. Le héros cherche à rejoindre Ithaque, où l'attendent Pénélope et son fils Télémaque, mais son voyage est retardé par de nombreux obstacles et rencontres, parmi lesquels Polyphème, Circé, les Sirènes ou Calypso. Le poème mêle voyage, ruse, épreuves, intervention des dieux et retour au foyer.",
+  "context": "L'Odyssée appartient à la tradition épique de la Grèce antique et est traditionnellement associée à Homère, comme l'Iliade. Le récit ne suit pas simplement les événements dans l'ordre : une partie importante des aventures passées d'Ulysse est racontée par le héros lui-même au cours du poème.",
+  "why_it_matters": "L'Odyssée est l'un des textes fondateurs de la littérature occidentale. Les aventures d'Ulysse ont nourri pendant des siècles la littérature, les arts et l'imaginaire collectif, au point que le mot « odyssée » désigne aujourd'hui un voyage long et mouvementé.",
+  "memory_hook": "Odyssée → Ulysse → retour de Troie → Ithaque.",
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-09-29"
+  },
+  "sources": [
+    {
+      "title": "L'Odyssée d'Homère - Chronologie des aventures d'Ulysse",
+      "publisher": "Odysseum - Éduscol",
+      "url": "https://odysseum.eduscol.education.fr/lodyssee-dhomere-chronologie-des-aventures-dulysse",
+      "accessed_at": "2026-09-29"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "odyssee-heros-qcm",
+      "type": "QCM",
+      "difficulty": 1,
+      "prompt": "Quel héros est au centre de L'Odyssée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Achille"
+        },
+        {
+          "id": "b",
+          "text": "Ulysse"
+        },
+        {
+          "id": "c",
+          "text": "Œdipe"
+        },
+        {
+          "id": "d",
+          "text": "Orphée"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "b"
+      },
+      "correction": "Ulysse est le héros central de L'Odyssée. Le poème raconte notamment son long et difficile retour vers Ithaque après la guerre de Troie."
+    },
+    {
+      "slug": "odyssee-retour-ithaque-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 1,
+      "prompt": "Une grande partie de L'Odyssée est consacrée au retour d'Ulysse vers Ithaque.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Le retour d'Ulysse vers son royaume d'Ithaque constitue le cœur du récit, même si le poème suit aussi Télémaque et utilise des récits rétrospectifs."
+    },
+    {
+      "slug": "odyssee-auteur-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 1,
+      "prompt": "À quel poète grec L'Odyssée est-elle traditionnellement attribuée ?",
+      "solution": {
+        "accepted_answers": [
+          "homère",
+          "homere",
+          "à homère",
+          "a homere"
+        ]
+      },
+      "correction": "L'Odyssée est traditionnellement attribuée à Homère, auquel l'Iliade est également associée dans la tradition littéraire grecque."
+    }
+  ]
+}

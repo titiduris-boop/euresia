@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0",
+  "slug": "transition-demographique",
+  "title": "La transition démographique",
+  "domain": "Géographie",
+  "theme": "Population",
+  "chapter": "Dynamiques démographiques",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 4,
+  "importance": 4,
+  "core_idea": "La transition démographique désigne le passage d'un régime de forte mortalité et forte fécondité à un régime où mortalité et fécondité sont toutes deux faibles.",
+  "explanation": "Dans un régime démographique traditionnel, mortalité et fécondité sont élevées. Au cours de la transition, la mortalité baisse généralement d'abord, sous l'effet de progrès sanitaires, alimentaires et sociaux, tandis que la fécondité reste encore élevée : la population peut alors croître rapidement. La fécondité baisse ensuite à son tour, jusqu'à un nouveau régime où mortalité et fécondité sont faibles.",
+  "context": "La transition démographique est un modèle utilisé pour décrire de grandes transformations de population observées dans de nombreux pays, mais à des dates et selon des rythmes différents. Elle ne signifie pas que toutes les sociétés suivent exactement le même calendrier.",
+  "why_it_matters": "Ce concept aide à comprendre la croissance de la population, le vieillissement, l'évolution des structures familiales et les différences démographiques entre régions du monde.",
+  "memory_hook": "Transition démographique → mortalité baisse, puis fécondité baisse → nouveau régime démographique.",
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-09-29"
+  },
+  "sources": [
+    {
+      "title": "Transition démographique",
+      "publisher": "Institut national d'études démographiques (INED)",
+      "url": "https://www.ined.fr/fr/lexique/transition-demographique",
+      "accessed_at": "2026-09-29"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "transition-demographique-definition-qcm",
+      "type": "QCM",
+      "difficulty": 3,
+      "prompt": "Que décrit principalement la transition démographique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le passage d'une population rurale à une population urbaine"
+        },
+        {
+          "id": "b",
+          "text": "Le passage d'une forte mortalité et fécondité à des niveaux faibles de mortalité et de fécondité"
+        },
+        {
+          "id": "c",
+          "text": "Le déplacement d'une population d'un pays vers un autre"
+        },
+        {
+          "id": "d",
+          "text": "La disparition complète de la croissance démographique"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "b"
+      },
+      "correction": "La transition démographique décrit le passage d'un régime où mortalité et fécondité sont élevées à un régime où elles sont toutes deux faibles."
+    },
+    {
+      "slug": "transition-demographique-mortalite-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 4,
+      "prompt": "Dans le schéma classique de transition démographique, la baisse de la mortalité précède généralement la baisse de la fécondité.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Dans le modèle classique, la mortalité diminue d'abord, puis la fécondité baisse avec un décalage, ce qui peut provoquer une période de forte croissance."
+    },
+    {
+      "slug": "transition-demographique-regime-final-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 4,
+      "prompt": "À la fin d'une transition démographique classique, la mortalité et la fécondité sont plutôt élevées ou faibles ?",
+      "solution": {
+        "accepted_answers": [
+          "faibles",
+          "faible",
+          "toutes deux faibles",
+          "les deux sont faibles"
+        ]
+      },
+      "correction": "À l'issue de la transition, mortalité et fécondité sont généralement faibles, formant un nouveau régime démographique différent du régime traditionnel."
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "schema_version": "1.0",
+  "slug": "echelle-ph-logarithmique",
+  "title": "L'échelle de pH",
+  "domain": "Sciences",
+  "theme": "Chimie",
+  "chapter": "Acides et bases",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 4,
+  "importance": 4,
+  "core_idea": "Le pH est défini à partir du logarithme décimal de l'activité des ions hydrogène : une variation d'une unité de pH correspond donc à un facteur dix sur cette grandeur.",
+  "explanation": "Le pH est une grandeur utilisée pour caractériser l'acidité d'une solution aqueuse. Dans la définition de l'IUPAC, il est lié au logarithme décimal négatif de l'activité des ions hydrogène. Cette définition rend l'échelle logarithmique : passer par exemple d'un pH de 4 à un pH de 3 correspond à une activité des ions hydrogène environ dix fois plus élevée, dans les conditions où cette comparaison est appropriée.",
+  "context": "Dans l'enseignement courant, on utilise souvent une échelle autour de 0 à 14 pour les solutions aqueuses ordinaires et l'on présente pH 7 comme proche de la neutralité à température ambiante. En réalité, la définition précise du pH repose sur l'activité des ions hydrogène et les valeurs possibles ne sont pas strictement limitées à 0 et 14.",
+  "why_it_matters": "Le pH intervient en chimie, biologie, environnement, agriculture et médecine. Comprendre son caractère logarithmique évite de croire qu'un écart d'une unité représente seulement une petite différence linéaire.",
+  "memory_hook": "pH logarithmique → 1 unité d'écart ≈ facteur 10 sur l'activité de H+.",
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-09-29"
+  },
+  "sources": [
+    {
+      "title": "pH (P04524)",
+      "publisher": "IUPAC Gold Book",
+      "url": "https://goldbook.iupac.org/terms/view/P04524",
+      "accessed_at": "2026-09-29"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "ph-logarithmique-qcm",
+      "type": "QCM",
+      "difficulty": 4,
+      "prompt": "Pourquoi dit-on que l'échelle de pH est logarithmique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Parce que chaque unité correspond à un facteur dix dans la grandeur liée aux ions hydrogène"
+        },
+        {
+          "id": "b",
+          "text": "Parce que le pH augmente toujours de dix unités"
+        },
+        {
+          "id": "c",
+          "text": "Parce que le pH n'existe que pour dix substances"
+        },
+        {
+          "id": "d",
+          "text": "Parce que le pH est une simple proportion linéaire"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Le pH repose sur un logarithme décimal. Un écart d'une unité correspond donc à un facteur dix pour l'activité des ions hydrogène."
+    },
+    {
+      "slug": "ph-echelle-lineaire-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 4,
+      "prompt": "Un passage de pH 4 à pH 3 représente une différence linéaire comparable à un simple écart de 1 sur une règle graduée.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. Le pH est logarithmique : un écart d'une unité correspond à un facteur dix pour l'activité des ions hydrogène, pas à une variation linéaire."
+    },
+    {
+      "slug": "ph-ion-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 4,
+      "prompt": "L'activité de quel ion intervient directement dans la définition du pH ?",
+      "solution": {
+        "accepted_answers": [
+          "ion hydrogène",
+          "ions hydrogène",
+          "h+",
+          "ion h+",
+          "hydrogène",
+          "hydrogene"
+        ]
+      },
+      "correction": "La définition du pH repose sur l'activité des ions hydrogène H+. C'est cette relation logarithmique qui donne au pH son échelle particulière."
+    }
+  ]
+}

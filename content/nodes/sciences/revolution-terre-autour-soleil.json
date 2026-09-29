@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0",
+  "slug": "revolution-terre-autour-soleil",
+  "title": "La révolution de la Terre autour du Soleil",
+  "domain": "Sciences",
+  "theme": "Astronomie",
+  "chapter": "Les mouvements de la Terre",
+  "knowledge_type": "FACT",
+  "difficulty": 2,
+  "importance": 5,
+  "core_idea": "La Terre effectue une révolution complète autour du Soleil en environ 365,25 jours, durée qui constitue la base de notre année.",
+  "explanation": "La Terre se déplace continuellement sur son orbite autour du Soleil. Un tour complet dure environ 365,25 jours. Notre calendrier compte habituellement 365 jours ; le décalage restant explique l'ajout périodique d'un jour lors des années bissextiles. Ce mouvement orbital ne doit pas être confondu avec la rotation de la Terre sur elle-même, qui dure environ 24 heures.",
+  "context": "Les planètes du Système solaire tournent autour du Soleil avec des durées différentes. Pour la Terre, la révolution autour du Soleil sert de base à la définition de l'année. Les saisons sont principalement liées à l'inclinaison de l'axe terrestre au cours de cette révolution, et non à une simple variation de distance entre la Terre et le Soleil.",
+  "why_it_matters": "Distinguer rotation et révolution permet de comprendre deux repères fondamentaux : la rotation explique le cycle jour-nuit, tandis que la révolution terrestre structure l'année et, avec l'inclinaison de l'axe terrestre, le cycle des saisons.",
+  "memory_hook": "Rotation ≈ 24 h ; révolution autour du Soleil ≈ 365,25 jours.",
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-09-29"
+  },
+  "sources": [
+    {
+      "title": "Facts About Earth",
+      "publisher": "NASA Science",
+      "url": "https://science.nasa.gov/earth/facts/",
+      "accessed_at": "2026-09-29"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "revolution-terre-duree-qcm",
+      "type": "QCM",
+      "difficulty": 1,
+      "prompt": "Combien de temps environ la Terre met-elle pour effectuer un tour complet autour du Soleil ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "24 heures"
+        },
+        {
+          "id": "b",
+          "text": "30 jours"
+        },
+        {
+          "id": "c",
+          "text": "365,25 jours"
+        },
+        {
+          "id": "d",
+          "text": "10 ans"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "c"
+      },
+      "correction": "La Terre met environ 365,25 jours pour effectuer une révolution complète autour du Soleil. Cette durée constitue la base de notre année."
+    },
+    {
+      "slug": "revolution-terre-saisons-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Les saisons sont principalement dues au fait que la Terre est beaucoup plus proche du Soleil en été qu'en hiver.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. Les saisons sont principalement dues à l'inclinaison de l'axe de la Terre pendant sa révolution autour du Soleil, et non à une simple variation de distance."
+    },
+    {
+      "slug": "revolution-terre-astre-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 1,
+      "prompt": "Autour de quel astre la Terre effectue-t-elle sa révolution annuelle ?",
+      "solution": {
+        "accepted_answers": [
+          "soleil",
+          "le soleil"
+        ]
+      },
+      "correction": "La Terre effectue sa révolution autour du Soleil. Un tour complet dure environ 365,25 jours, à distinguer de la rotation quotidienne sur elle-même."
+    }
+  ]
+}

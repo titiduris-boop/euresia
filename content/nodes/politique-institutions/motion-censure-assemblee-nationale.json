@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0",
+  "slug": "motion-censure-assemblee-nationale",
+  "title": "La motion de censure",
+  "domain": "Politique & Institutions",
+  "theme": "Contrôle parlementaire",
+  "chapter": "Responsabilité du Gouvernement",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 4,
+  "importance": 5,
+  "core_idea": "L'article 49 permet à l'Assemblée nationale de mettre en cause la responsabilité du Gouvernement par une motion de censure, adoptée à la majorité des membres composant l'Assemblée.",
+  "explanation": "Une motion de censure est un mécanisme par lequel l'Assemblée nationale peut mettre en cause la responsabilité du Gouvernement. Selon l'article 49, une motion ordinaire doit être signée par au moins un dixième des membres de l'Assemblée nationale. Le vote ne peut avoir lieu que quarante-huit heures après son dépôt et seuls les votes favorables sont recensés. Pour être adoptée, elle doit recueillir la majorité des membres composant l'Assemblée.",
+  "context": "La Ve République organise une responsabilité politique du Gouvernement devant l'Assemblée nationale. La motion de censure est l'un des instruments majeurs de cette responsabilité et s'inscrit dans les mécanismes de contrôle du Gouvernement par le Parlement.",
+  "why_it_matters": "Comprendre la motion de censure permet de savoir comment un Gouvernement peut être politiquement renversé par l'Assemblée nationale et d'éviter de la confondre avec un simple vote de désaccord.",
+  "memory_hook": "Motion de censure → Assemblée nationale → responsabilité du Gouvernement → majorité des membres.",
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-09-29"
+  },
+  "sources": [
+    {
+      "title": "Article 49 - Constitution du 4 octobre 1958",
+      "publisher": "Légifrance",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000019241062",
+      "accessed_at": "2026-09-29"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "motion-censure-chambre-qcm",
+      "type": "QCM",
+      "difficulty": 3,
+      "prompt": "Quelle assemblée peut mettre en cause la responsabilité du Gouvernement par le vote d'une motion de censure prévue à l'article 49 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'Assemblée nationale"
+        },
+        {
+          "id": "b",
+          "text": "Le Sénat seul"
+        },
+        {
+          "id": "c",
+          "text": "Le Conseil constitutionnel"
+        },
+        {
+          "id": "d",
+          "text": "Le Conseil d'État"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "C'est l'Assemblée nationale qui peut mettre en cause la responsabilité du Gouvernement par le vote d'une motion de censure selon l'article 49."
+    },
+    {
+      "slug": "motion-censure-majorite-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 4,
+      "prompt": "Une motion de censure ordinaire est adoptée seulement si elle recueille la majorité des membres composant l'Assemblée nationale.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. L'article 49 exige la majorité des membres composant l'Assemblée nationale, et seuls les votes favorables à la motion sont recensés."
+    },
+    {
+      "slug": "motion-censure-delai-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 4,
+      "prompt": "Combien d'heures au minimum doivent s'écouler entre le dépôt d'une motion de censure ordinaire et son vote ?",
+      "solution": {
+        "accepted_answers": [
+          "48",
+          "48 heures",
+          "quarante-huit heures",
+          "quarante huit heures"
+        ]
+      },
+      "correction": "Le vote ne peut avoir lieu que quarante-huit heures après le dépôt de la motion, délai prévu par l'article 49 de la Constitution."
+    }
+  ]
+}

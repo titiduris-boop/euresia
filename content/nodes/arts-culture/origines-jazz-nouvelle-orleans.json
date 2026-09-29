@@ -1,0 +1,86 @@
+{
+  "schema_version": "1.0",
+  "slug": "origines-jazz-nouvelle-orleans",
+  "title": "Les origines du jazz à La Nouvelle-Orléans",
+  "domain": "Arts & Culture",
+  "theme": "Histoire de la musique",
+  "chapter": "Naissance du jazz",
+  "knowledge_type": "FACT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Le jazz se développe à La Nouvelle-Orléans autour du début du XXe siècle, d'abord au sein de communautés afro-américaines, en combinant notamment des héritages du blues, du ragtime et diverses influences musicales.",
+  "explanation": "Le jazz naît dans un environnement musical particulièrement riche à La Nouvelle-Orléans. Autour du début du XXe siècle, des musiciens afro-américains combinent des éléments de blues et de ragtime avec des pratiques de fanfares, d'improvisation, de rythmes syncopés et d'autres influences présentes dans la ville portuaire. Le genre se diffuse ensuite vers d'autres villes américaines puis à l'échelle internationale.",
+  "context": "La Nouvelle-Orléans est alors un carrefour culturel où se rencontrent différentes traditions musicales. Les premiers styles de jazz se transmettent largement par l'écoute et la pratique avant que l'enregistrement et les déplacements de musiciens n'accélèrent la diffusion du genre au cours du XXe siècle.",
+  "why_it_matters": "Le jazz devient l'un des grands courants musicaux du XXe siècle et influence durablement de nombreux genres, de la musique populaire aux formes savantes contemporaines.",
+  "memory_hook": "Jazz → La Nouvelle-Orléans → début XXe → blues, ragtime, improvisation.",
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-09-29"
+  },
+  "sources": [
+    {
+      "title": "Jazz",
+      "publisher": "Smithsonian Music",
+      "url": "https://music.si.edu/story/jazz",
+      "accessed_at": "2026-09-29"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "jazz-ville-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Quelle ville américaine est particulièrement associée aux origines du jazz ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La Nouvelle-Orléans"
+        },
+        {
+          "id": "b",
+          "text": "Seattle"
+        },
+        {
+          "id": "c",
+          "text": "Boston"
+        },
+        {
+          "id": "d",
+          "text": "Denver"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "La Nouvelle-Orléans est particulièrement associée au développement du jazz autour du début du XXe siècle, avant sa diffusion à travers les États-Unis."
+    },
+    {
+      "slug": "jazz-blues-ragtime-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 3,
+      "prompt": "Le blues et le ragtime comptent parmi les traditions qui ont contribué à l'émergence du jazz.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Le jazz s'est développé à partir d'une synthèse de plusieurs traditions, dont le blues et le ragtime, dans le contexte musical de La Nouvelle-Orléans."
+    },
+    {
+      "slug": "jazz-siecle-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Autour du début de quel siècle le jazz se développe-t-il à La Nouvelle-Orléans ?",
+      "solution": {
+        "accepted_answers": [
+          "xxe siècle",
+          "20e siècle",
+          "20eme siècle",
+          "20ème siècle",
+          "xxe",
+          "20e"
+        ]
+      },
+      "correction": "Le jazz se développe à La Nouvelle-Orléans autour du début du XXe siècle, avant de devenir rapidement un phénomène musical international."
+    }
+  ]
+}
