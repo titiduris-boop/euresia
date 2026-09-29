@@ -1,0 +1,89 @@
+{
+  "version": "1.0",
+  "target_knowledge_nodes": 25,
+  "principles": {
+    "knowledge_not_quiz": true,
+    "minimum_sources_per_node": 1,
+    "target_interactions_per_node": 3,
+    "minimum_distinct_themes_per_domain": 3
+  },
+  "difficulty_targets": {
+    "1": 3,
+    "2": 7,
+    "3": 8,
+    "4": 5,
+    "5": 2
+  },
+  "domain_targets": {
+    "Histoire": {
+      "total": 4,
+      "difficulty": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 0,
+        "5": 1
+      }
+    },
+    "Géographie": {
+      "total": 4,
+      "difficulty": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 0
+      }
+    },
+    "Sciences": {
+      "total": 4,
+      "difficulty": {
+        "1": 0,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      }
+    },
+    "Arts & Culture": {
+      "total": 4,
+      "difficulty": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 0
+      }
+    },
+    "Économie": {
+      "total": 3,
+      "difficulty": {
+        "1": 0,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 0
+      }
+    },
+    "Politique & Institutions": {
+      "total": 3,
+      "difficulty": {
+        "1": 0,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 0
+      }
+    },
+    "Sport": {
+      "total": 3,
+      "difficulty": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 0,
+        "5": 0
+      }
+    }
+  }
+}
