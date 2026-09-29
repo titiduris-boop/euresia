@@ -1,0 +1,255 @@
+{
+  "version": "1.0",
+  "batch": "first-25",
+  "existing_nodes": [
+    "prise-bastille-14-juillet-1789"
+  ],
+  "planned_nodes": [
+    {
+      "domain": "Histoire",
+      "theme": "Mondes antiques",
+      "chapter": "Les premières grandes civilisations",
+      "slug": "code-hammurabi-babylone",
+      "title": "Le Code de Hammurabi",
+      "knowledge_type": "FACT",
+      "difficulty": 3,
+      "importance": 4
+    },
+    {
+      "domain": "Histoire",
+      "theme": "Moyen Âge et Renaissance",
+      "chapter": "La fin de l'Empire byzantin",
+      "slug": "chute-constantinople-1453",
+      "title": "La chute de Constantinople en 1453",
+      "knowledge_type": "FACT",
+      "difficulty": 3,
+      "importance": 5
+    },
+    {
+      "domain": "Histoire",
+      "theme": "Décolonisation",
+      "chapter": "L'émergence du tiers-monde",
+      "slug": "conference-bandung-1955",
+      "title": "La conférence de Bandung de 1955",
+      "knowledge_type": "FACT",
+      "difficulty": 5,
+      "importance": 3
+    },
+
+    {
+      "domain": "Géographie",
+      "theme": "Repères terrestres",
+      "chapter": "Latitude et longitude",
+      "slug": "equateur-hemispheres-terre",
+      "title": "L'équateur et les deux hémisphères",
+      "knowledge_type": "CONCEPT",
+      "difficulty": 1,
+      "importance": 5
+    },
+    {
+      "domain": "Géographie",
+      "theme": "Fleuves du monde",
+      "chapter": "Le bassin du Nil",
+      "slug": "nil-mer-mediterranee",
+      "title": "Le Nil se jette dans la Méditerranée",
+      "knowledge_type": "FACT",
+      "difficulty": 2,
+      "importance": 4
+    },
+    {
+      "domain": "Géographie",
+      "theme": "Reliefs et tectonique",
+      "chapter": "Les grandes chaînes de montagnes",
+      "slug": "formation-himalaya-collision-plaques",
+      "title": "La formation de l'Himalaya",
+      "knowledge_type": "RELATION",
+      "difficulty": 3,
+      "importance": 4
+    },
+    {
+      "domain": "Géographie",
+      "theme": "Population",
+      "chapter": "Dynamiques démographiques",
+      "slug": "transition-demographique",
+      "title": "La transition démographique",
+      "knowledge_type": "CONCEPT",
+      "difficulty": 4,
+      "importance": 4
+    },
+
+    {
+      "domain": "Sciences",
+      "theme": "Astronomie",
+      "chapter": "Les mouvements de la Terre",
+      "slug": "revolution-terre-autour-soleil",
+      "title": "La révolution de la Terre autour du Soleil",
+      "knowledge_type": "FACT",
+      "difficulty": 2,
+      "importance": 5
+    },
+    {
+      "domain": "Sciences",
+      "theme": "Physique",
+      "chapter": "Les lois du mouvement",
+      "slug": "troisieme-loi-newton-action-reaction",
+      "title": "La troisième loi de Newton",
+      "knowledge_type": "CONCEPT",
+      "difficulty": 3,
+      "importance": 4
+    },
+    {
+      "domain": "Sciences",
+      "theme": "Chimie",
+      "chapter": "Acides et bases",
+      "slug": "echelle-ph-logarithmique",
+      "title": "L'échelle de pH",
+      "knowledge_type": "CONCEPT",
+      "difficulty": 4,
+      "importance": 4
+    },
+    {
+      "domain": "Sciences",
+      "theme": "Évolution",
+      "chapter": "Les mécanismes de l'évolution",
+      "slug": "selection-naturelle-variation-hereditaire",
+      "title": "Le mécanisme de la sélection naturelle",
+      "knowledge_type": "CONCEPT",
+      "difficulty": 5,
+      "importance": 5
+    },
+
+    {
+      "domain": "Arts & Culture",
+      "theme": "Littérature antique",
+      "chapter": "Les grandes épopées",
+      "slug": "odyssee-homere",
+      "title": "L'Odyssée attribuée à Homère",
+      "knowledge_type": "RELATION",
+      "difficulty": 1,
+      "importance": 5
+    },
+    {
+      "domain": "Arts & Culture",
+      "theme": "Peinture moderne",
+      "chapter": "Naissance de l'impressionnisme",
+      "slug": "impressionnisme-lumiere-instant",
+      "title": "Les principes de l'impressionnisme",
+      "knowledge_type": "CONCEPT",
+      "difficulty": 2,
+      "importance": 5
+    },
+    {
+      "domain": "Arts & Culture",
+      "theme": "Histoire de la musique",
+      "chapter": "Naissance du jazz",
+      "slug": "origines-jazz-nouvelle-orleans",
+      "title": "Les origines du jazz à La Nouvelle-Orléans",
+      "knowledge_type": "FACT",
+      "difficulty": 3,
+      "importance": 4
+    },
+    {
+      "domain": "Arts & Culture",
+      "theme": "Techniques narratives",
+      "chapter": "Le roman moderne",
+      "slug": "courant-de-conscience-litterature",
+      "title": "Le courant de conscience en littérature",
+      "knowledge_type": "CONCEPT",
+      "difficulty": 4,
+      "importance": 3
+    },
+
+    {
+      "domain": "Économie",
+      "theme": "Marchés",
+      "chapter": "Formation des prix",
+      "slug": "offre-demande-prix",
+      "title": "Le mécanisme de l'offre et de la demande",
+      "knowledge_type": "CONCEPT",
+      "difficulty": 2,
+      "importance": 5
+    },
+    {
+      "domain": "Économie",
+      "theme": "Finance",
+      "chapter": "Intérêts et capitalisation",
+      "slug": "interets-composes",
+      "title": "Le fonctionnement des intérêts composés",
+      "knowledge_type": "CONCEPT",
+      "difficulty": 3,
+      "importance": 4
+    },
+    {
+      "domain": "Économie",
+      "theme": "Commerce international",
+      "chapter": "Spécialisation et échanges",
+      "slug": "avantage-comparatif",
+      "title": "Le principe de l'avantage comparatif",
+      "knowledge_type": "CONCEPT",
+      "difficulty": 4,
+      "importance": 4
+    },
+
+    {
+      "domain": "Politique & Institutions",
+      "theme": "Le Gouvernement",
+      "chapter": "Rôle constitutionnel du Gouvernement",
+      "slug": "gouvernement-politique-nation-article-20",
+      "title": "Le rôle du Gouvernement dans la Ve République",
+      "knowledge_type": "CONCEPT",
+      "difficulty": 2,
+      "importance": 5
+    },
+    {
+      "domain": "Politique & Institutions",
+      "theme": "Le Premier ministre",
+      "chapter": "Fonctions du Premier ministre",
+      "slug": "premier-ministre-dirige-action-gouvernement",
+      "title": "Le rôle constitutionnel du Premier ministre",
+      "knowledge_type": "FACT",
+      "difficulty": 3,
+      "importance": 5
+    },
+    {
+      "domain": "Politique & Institutions",
+      "theme": "Contrôle parlementaire",
+      "chapter": "Responsabilité du Gouvernement",
+      "slug": "motion-censure-assemblee-nationale",
+      "title": "La motion de censure",
+      "knowledge_type": "CONCEPT",
+      "difficulty": 4,
+      "importance": 5
+    },
+
+    {
+      "domain": "Sport",
+      "theme": "Olympisme",
+      "chapter": "Naissance des Jeux modernes",
+      "slug": "premiers-jeux-olympiques-modernes-athenes-1896",
+      "title": "Les premiers Jeux olympiques modernes",
+      "knowledge_type": "FACT",
+      "difficulty": 1,
+      "importance": 5
+    },
+    {
+      "domain": "Sport",
+      "theme": "Cyclisme",
+      "chapter": "Le Tour de France",
+      "slug": "maillot-jaune-tour-france",
+      "title": "Le maillot jaune du Tour de France",
+      "knowledge_type": "FACT",
+      "difficulty": 2,
+      "importance": 4
+    },
+    {
+      "domain": "Sport",
+      "theme": "Athlétisme",
+      "chapter": "Le saut en hauteur",
+      "slug": "fosbury-flop-saut-hauteur",
+      "title": "La révolution du Fosbury Flop",
+      "knowledge_type": "FACT",
+      "difficulty": 3,
+      "importance": 3
+    }
+  ]
+}
