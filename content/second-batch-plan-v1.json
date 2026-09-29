@@ -1,0 +1,263 @@
+{
+  "version": "1.0",
+  "batch": "second-25",
+  "target_knowledge_nodes": 25,
+  "planned_nodes": [
+    {
+      "domain": "Histoire",
+      "theme": "Histoire du livre",
+      "chapter": "La révolution de l'imprimerie",
+      "slug": "invention-imprimerie-gutenberg",
+      "title": "Gutenberg et l'imprimerie à caractères mobiles",
+      "knowledge_type": "CONCEPT",
+      "difficulty": 2,
+      "importance": 5
+    },
+    {
+      "domain": "Histoire",
+      "theme": "Moyen Âge",
+      "chapter": "Pouvoir royal et libertés",
+      "slug": "magna-carta-1215",
+      "title": "La Magna Carta de 1215",
+      "knowledge_type": "FACT",
+      "difficulty": 3,
+      "importance": 4
+    },
+    {
+      "domain": "Histoire",
+      "theme": "Réformes religieuses",
+      "chapter": "La Réforme protestante",
+      "slug": "reforme-protestante-1517-luther",
+      "title": "Luther et le début de la Réforme protestante",
+      "knowledge_type": "FACT",
+      "difficulty": 4,
+      "importance": 5
+    },
+    {
+      "domain": "Histoire",
+      "theme": "Guerre froide",
+      "chapter": "La fin du bloc de l'Est",
+      "slug": "chute-mur-berlin-1989",
+      "title": "La chute du mur de Berlin en 1989",
+      "knowledge_type": "FACT",
+      "difficulty": 2,
+      "importance": 5
+    },
+
+    {
+      "domain": "Géographie",
+      "theme": "Repères terrestres",
+      "chapter": "Longitude",
+      "slug": "meridien-greenwich-longitude-zero",
+      "title": "Le méridien de Greenwich",
+      "knowledge_type": "CONCEPT",
+      "difficulty": 1,
+      "importance": 5
+    },
+    {
+      "domain": "Géographie",
+      "theme": "Risques naturels",
+      "chapter": "Tectonique du Pacifique",
+      "slug": "ceinture-feu-pacifique",
+      "title": "La ceinture de feu du Pacifique",
+      "knowledge_type": "CONCEPT",
+      "difficulty": 2,
+      "importance": 4
+    },
+    {
+      "domain": "Géographie",
+      "theme": "Climats",
+      "chapter": "Circulations saisonnières",
+      "slug": "mousson-renversement-saisonnier-vents",
+      "title": "Le fonctionnement de la mousson",
+      "knowledge_type": "CONCEPT",
+      "difficulty": 3,
+      "importance": 4
+    },
+    {
+      "domain": "Géographie",
+      "theme": "Afrique",
+      "chapter": "Grandes régions climatiques",
+      "slug": "sahel-zone-transition-climatique",
+      "title": "Le Sahel",
+      "knowledge_type": "CONCEPT",
+      "difficulty": 4,
+      "importance": 4
+    },
+
+    {
+      "domain": "Sciences",
+      "theme": "Biologie végétale",
+      "chapter": "Métabolisme des végétaux",
+      "slug": "photosynthese-energie-lumineuse",
+      "title": "Le principe de la photosynthèse",
+      "knowledge_type": "CONCEPT",
+      "difficulty": 2,
+      "importance": 5
+    },
+    {
+      "domain": "Sciences",
+      "theme": "Génétique",
+      "chapter": "Structure de l'ADN",
+      "slug": "adn-structure-double-helice",
+      "title": "La structure en double hélice de l'ADN",
+      "knowledge_type": "CONCEPT",
+      "difficulty": 3,
+      "importance": 5
+    },
+    {
+      "domain": "Sciences",
+      "theme": "Physique",
+      "chapter": "Ondes électromagnétiques",
+      "slug": "spectre-electromagnetique-lumiere-visible",
+      "title": "La lumière visible dans le spectre électromagnétique",
+      "knowledge_type": "CONCEPT",
+      "difficulty": 3,
+      "importance": 4
+    },
+    {
+      "domain": "Sciences",
+      "theme": "Thermodynamique",
+      "chapter": "Les lois de la thermodynamique",
+      "slug": "entropie-seconde-loi-thermodynamique",
+      "title": "L'entropie et la deuxième loi de la thermodynamique",
+      "knowledge_type": "CONCEPT",
+      "difficulty": 5,
+      "importance": 4
+    },
+
+    {
+      "domain": "Arts & Culture",
+      "theme": "Cinéma",
+      "chapter": "Naissance du cinéma",
+      "slug": "premieres-projections-lumiere-1895",
+      "title": "Les frères Lumière et les débuts du cinéma",
+      "knowledge_type": "FACT",
+      "difficulty": 1,
+      "importance": 5
+    },
+    {
+      "domain": "Arts & Culture",
+      "theme": "Musique classique",
+      "chapter": "Beethoven",
+      "slug": "neuvieme-symphonie-beethoven",
+      "title": "La Neuvième Symphonie de Beethoven",
+      "knowledge_type": "FACT",
+      "difficulty": 2,
+      "importance": 5
+    },
+    {
+      "domain": "Arts & Culture",
+      "theme": "Renaissance",
+      "chapter": "Techniques picturales",
+      "slug": "perspective-lineaire-renaissance",
+      "title": "La perspective linéaire à la Renaissance",
+      "knowledge_type": "CONCEPT",
+      "difficulty": 3,
+      "importance": 4
+    },
+    {
+      "domain": "Arts & Culture",
+      "theme": "Art moderne",
+      "chapter": "Le cubisme",
+      "slug": "cubisme-picasso-braque",
+      "title": "Les principes du cubisme",
+      "knowledge_type": "CONCEPT",
+      "difficulty": 4,
+      "importance": 4
+    },
+
+    {
+      "domain": "Économie",
+      "theme": "Macroéconomie",
+      "chapter": "Mesure de l'activité économique",
+      "slug": "pib-mesure-production",
+      "title": "Ce que mesure le PIB",
+      "knowledge_type": "CONCEPT",
+      "difficulty": 2,
+      "importance": 5
+    },
+    {
+      "domain": "Économie",
+      "theme": "Prix",
+      "chapter": "Inflation",
+      "slug": "inflation-pouvoir-achat",
+      "title": "Inflation et pouvoir d'achat",
+      "knowledge_type": "RELATION",
+      "difficulty": 3,
+      "importance": 5
+    },
+    {
+      "domain": "Économie",
+      "theme": "Politique monétaire",
+      "chapter": "Banques centrales",
+      "slug": "taux-directeurs-banque-centrale",
+      "title": "Le rôle des taux directeurs",
+      "knowledge_type": "CONCEPT",
+      "difficulty": 4,
+      "importance": 4
+    },
+
+    {
+      "domain": "Politique & Institutions",
+      "theme": "Le Parlement",
+      "chapter": "Procédure législative",
+      "slug": "navette-parlementaire",
+      "title": "La navette parlementaire",
+      "knowledge_type": "CONCEPT",
+      "difficulty": 3,
+      "importance": 5
+    },
+    {
+      "domain": "Politique & Institutions",
+      "theme": "Conseil constitutionnel",
+      "chapter": "Contrôle de constitutionnalité",
+      "slug": "controle-constitutionnalite-article-61",
+      "title": "Le contrôle de constitutionnalité avant promulgation",
+      "knowledge_type": "CONCEPT",
+      "difficulty": 4,
+      "importance": 5
+    },
+    {
+      "domain": "Politique & Institutions",
+      "theme": "Conseil constitutionnel",
+      "chapter": "Question prioritaire de constitutionnalité",
+      "slug": "qpc-article-61-1",
+      "title": "La question prioritaire de constitutionnalité",
+      "knowledge_type": "CONCEPT",
+      "difficulty": 5,
+      "importance": 4
+    },
+
+    {
+      "domain": "Sport",
+      "theme": "Athlétisme",
+      "chapter": "Courses sur route",
+      "slug": "marathon-distance-42195",
+      "title": "La distance du marathon",
+      "knowledge_type": "FACT",
+      "difficulty": 1,
+      "importance": 4
+    },
+    {
+      "domain": "Sport",
+      "theme": "Football",
+      "chapter": "Règles du jeu",
+      "slug": "regle-hors-jeu-football",
+      "title": "Le principe du hors-jeu au football",
+      "knowledge_type": "CONCEPT",
+      "difficulty": 2,
+      "importance": 5
+    },
+    {
+      "domain": "Sport",
+      "theme": "Tennis",
+      "chapter": "Décompte des points",
+      "slug": "tie-break-tennis",
+      "title": "Le fonctionnement du tie-break au tennis",
+      "knowledge_type": "CONCEPT",
+      "difficulty": 3,
+      "importance": 4
+    }
+  ]
+}
