@@ -4,7 +4,10 @@ import {
   useState,
 } from "react";
 
-import { Button } from "@/components/ui/button";
+import {
+  Button,
+} from "@/components/ui/button";
+
 import {
   Card,
   CardContent,
@@ -13,21 +16,10 @@ import {
   CardTitle,
 } from "@/components/ui/card";
 
-type ExpressPlan = {
-  learningSessionId: string;
-  sessionSlotId: string;
-
-  missionId: string;
-  missionTitle: string;
-
-  intention:
-    | "consolidation"
-    | "progression"
-    | "discovery"
-    | "surprise";
-
-  selectionReason: string;
-
+type ExpressSessionResponse = {
+  sessionId: string;
+  status: string;
+  engineVersion: string;
   resumed: boolean;
 };
 
@@ -55,7 +47,7 @@ export function ExpressSessionLauncher() {
     try {
       const response =
         await fetch(
-          "/api/sessions/express/start",
+          "/api/sessions/express-v1",
           {
             method: "POST",
           },
@@ -63,7 +55,7 @@ export function ExpressSessionLauncher() {
 
       const data =
         (await response.json()) as
-          | ExpressPlan
+          | ExpressSessionResponse
           | {
               error?: string;
             };
@@ -77,11 +69,13 @@ export function ExpressSessionLauncher() {
         );
       }
 
-      const plan =
-        data as ExpressPlan;
+      const session =
+        data as ExpressSessionResponse;
 
       window.location.href =
-        `/missions/${plan.missionId}`;
+        `/express/continue?sessionId=${encodeURIComponent(
+          session.sessionId,
+        )}`;
     } catch (err) {
       setError(
         err instanceof Error

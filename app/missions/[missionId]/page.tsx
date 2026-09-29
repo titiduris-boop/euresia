@@ -1,15 +1,30 @@
-import { Suspense } from "react";
-import { notFound, redirect } from "next/navigation";
+import {
+  Suspense,
+} from "react";
+
+import {
+  notFound,
+  redirect,
+} from "next/navigation";
 
 import {
   MissionRunner,
   type MissionRunnerStep,
 } from "@/components/mission-runner";
-import { createClient } from "@/lib/supabase/server";
+
+import {
+  createClient,
+} from "@/lib/supabase/server";
 
 type PageProps = {
   params: Promise<{
     missionId: string;
+  }>;
+
+  searchParams: Promise<{
+    sessionId?:
+      | string
+      | string[];
   }>;
 };
 
@@ -25,21 +40,45 @@ function MissionLoading() {
 
 async function MissionContent({
   params,
+  searchParams,
 }: PageProps) {
-  const { missionId } = await params;
+  const {
+    missionId,
+  } =
+    await params;
 
-  const supabase = await createClient();
+  const query =
+    await searchParams;
+
+  const rawSessionId =
+    query.sessionId;
+
+  const sessionId =
+    typeof rawSessionId ===
+    "string"
+      ? rawSessionId
+      : null;
+
+  const supabase =
+    await createClient();
 
   // -------------------------------------------------------
   // Authentication
   // -------------------------------------------------------
 
   const {
-    data: { user },
-  } = await supabase.auth.getUser();
+    data: {
+      user,
+    },
+  } =
+    await supabase
+      .auth
+      .getUser();
 
   if (!user) {
-    redirect("/auth/login");
+    redirect(
+      "/auth/login",
+    );
   }
 
   // -------------------------------------------------------
@@ -48,20 +87,35 @@ async function MissionContent({
 
   const {
     data: mission,
-    error: missionError,
-  } = await supabase
-    .from("missions")
-    .select(`
-      id,
-      title,
-      description,
-      estimated_duration_seconds
-    `)
-    .eq("id", missionId)
-    .eq("validation_status", "validated")
-    .single();
+    error:
+      missionError,
+  } =
+    await supabase
+      .from(
+        "missions",
+      )
+      .select(
+        `
+          id,
+          title,
+          description,
+          estimated_duration_seconds
+        `,
+      )
+      .eq(
+        "id",
+        missionId,
+      )
+      .eq(
+        "validation_status",
+        "validated",
+      )
+      .single();
 
-  if (missionError || !mission) {
+  if (
+    missionError ||
+    !mission
+  ) {
     notFound();
   }
 
@@ -71,37 +125,59 @@ async function MissionContent({
 
   const {
     data: stepRows,
-    error: stepsError,
-  } = await supabase
-    .from("mission_steps")
-    .select(`
-      id,
-      position,
-      role,
-      interaction_id,
-      public_payload
-    `)
-    .eq("mission_id", mission.id)
-    .order("position", {
-      ascending: true,
-    });
+    error:
+      stepsError,
+  } =
+    await supabase
+      .from(
+        "mission_steps",
+      )
+      .select(
+        `
+          id,
+          position,
+          role,
+          interaction_id,
+          public_payload
+        `,
+      )
+      .eq(
+        "mission_id",
+        mission.id,
+      )
+      .order(
+        "position",
+        {
+          ascending: true,
+        },
+      );
 
-  if (stepsError || !stepRows) {
+  if (
+    stepsError ||
+    !stepRows
+  ) {
     throw new Error(
       "Unable to load mission steps",
     );
   }
 
   // -------------------------------------------------------
-  // Interactions referenced by mission steps
+  // Interactions referenced by Mission steps
   // -------------------------------------------------------
 
-  const interactionIds = stepRows
-    .map((step) => step.interaction_id)
-    .filter(
-      (id): id is string =>
-        typeof id === "string",
-    );
+  const interactionIds =
+    stepRows
+      .map(
+        (step) =>
+          step.interaction_id,
+      )
+      .filter(
+        (
+          id,
+        ): id is string =>
+          typeof id ===
+          "string",
+      );
 
   let interactionRows: Array<{
     id: string;
@@ -111,106 +187,148 @@ async function MissionContent({
     base_difficulty: number;
   }> = [];
 
-  if (interactionIds.length > 0) {
+  if (
+    interactionIds.length >
+    0
+  ) {
     const {
       data,
-      error: interactionsError,
-    } = await supabase
-      .from("interactions")
-      .select(`
-        id,
-        interaction_type,
-        prompt,
-        public_payload,
-        base_difficulty
-      `)
-      .in("id", interactionIds)
-      .eq(
-        "validation_status",
-        "validated",
-      );
+      error:
+        interactionsError,
+    } =
+      await supabase
+        .from(
+          "interactions",
+        )
+        .select(
+          `
+            id,
+            interaction_type,
+            prompt,
+            public_payload,
+            base_difficulty
+          `,
+        )
+        .in(
+          "id",
+          interactionIds,
+        )
+        .eq(
+          "validation_status",
+          "validated",
+        );
 
-    if (interactionsError || !data) {
+    if (
+      interactionsError ||
+      !data
+    ) {
       throw new Error(
         "Unable to load mission interactions",
       );
     }
 
-    interactionRows = data;
+    interactionRows =
+      data;
   }
 
-  const interactionMap = new Map(
-    interactionRows.map(
-      (interaction) => [
-        interaction.id,
-        interaction,
-      ],
-    ),
-  );
+  const interactionMap =
+    new Map(
+      interactionRows.map(
+        (
+          interaction,
+        ) => [
+          interaction.id,
+          interaction,
+        ],
+      ),
+    );
 
   // -------------------------------------------------------
   // Build safe client payload
   // -------------------------------------------------------
 
-  const steps: MissionRunnerStep[] =
-    stepRows.map((step) => {
-      const interaction =
-        step.interaction_id
-          ? interactionMap.get(
-              step.interaction_id,
-            )
-          : null;
+  const steps:
+    MissionRunnerStep[] =
+    stepRows.map(
+      (step) => {
+        const interaction =
+          step.interaction_id
+            ? interactionMap.get(
+                step.interaction_id,
+              )
+            : null;
 
-      return {
-        id: step.id,
-        position: step.position,
-        role:
-          step.role as MissionRunnerStep["role"],
+        return {
+          id:
+            step.id,
 
-        publicPayload:
-          (step.public_payload ?? {}) as MissionRunnerStep["publicPayload"],
+          position:
+            step.position,
 
-        interaction: interaction
-          ? {
-              id: interaction.id,
+          role:
+            step.role as
+              MissionRunnerStep["role"],
 
-              interactionType:
-                interaction.interaction_type as
-                  | "qcm"
-                  | "true_false"
-                  | "short_answer",
+          publicPayload:
+            (
+              step.public_payload ??
+              {}
+            ) as
+              MissionRunnerStep["publicPayload"],
 
-              prompt:
-                interaction.prompt,
+          interaction:
+            interaction
+              ? {
+                  id:
+                    interaction.id,
 
-              publicPayload:
-                (interaction.public_payload ??
-                  {}) as {
-                  options?: Array<{
-                    id: string;
-                    label: string;
-                  }>;
-                  placeholder?: string;
-                },
+                  interactionType:
+                    interaction
+                      .interaction_type as
+                        | "qcm"
+                        | "true_false"
+                        | "short_answer",
 
-              baseDifficulty:
-                Number(
-                  interaction.base_difficulty,
-                ),
-            }
-          : null,
-      };
-    });
+                  prompt:
+                    interaction.prompt,
 
-  // A non-discovery step must have an interaction.
+                  publicPayload:
+                    (
+                      interaction
+                        .public_payload ??
+                      {}
+                    ) as {
+                      options?: Array<{
+                        id: string;
+                        label: string;
+                      }>;
+
+                      placeholder?:
+                        string;
+                    },
+
+                  baseDifficulty:
+                    Number(
+                      interaction
+                        .base_difficulty,
+                    ),
+                }
+              : null,
+        };
+      },
+    );
+
   const invalidMission =
     steps.some(
       (step) =>
-        step.role !== "discovery" &&
+        step.role !==
+          "discovery" &&
         !step.interaction,
     );
 
-  if (invalidMission) {
+  if (
+    invalidMission
+  ) {
     throw new Error(
       "Mission contains an invalid step",
     );
@@ -219,14 +337,21 @@ async function MissionContent({
   return (
     <MissionRunner
       mission={{
-        id: mission.id,
-        title: mission.title,
+        id:
+          mission.id,
+
+        title:
+          mission.title,
+
         description:
           mission.description,
+
         estimatedDurationSeconds:
-          mission.estimated_duration_seconds,
+          mission
+            .estimated_duration_seconds,
       }}
       steps={steps}
+      sessionId={sessionId}
     />
   );
 }
@@ -237,9 +362,13 @@ export default function MissionPage(
   return (
     <main className="mx-auto min-h-screen max-w-2xl px-5 py-8">
       <Suspense
-        fallback={<MissionLoading />}
+        fallback={
+          <MissionLoading />
+        }
       >
-        <MissionContent {...props} />
+        <MissionContent
+          {...props}
+        />
       </Suspense>
     </main>
   );
