@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0",
+  "slug": "navette-parlementaire",
+  "title": "La navette parlementaire",
+  "domain": "Politique & Institutions",
+  "theme": "Le Parlement",
+  "chapter": "Procédure législative",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 5,
+  "core_idea": "Dans la procédure législative française, la navette est le va-et-vient d'un projet ou d'une proposition de loi entre l'Assemblée nationale et le Sénat jusqu'à l'adoption d'un texte identique ou l'utilisation d'une procédure permettant de dépasser le désaccord.",
+  "explanation": "Après qu'une assemblée a examiné et adopté un texte, celui-ci est transmis à l'autre assemblée. Si la seconde le modifie, le texte repart vers la première : ce mouvement constitue la navette parlementaire. À partir des lectures suivantes, les dispositions déjà votées dans les mêmes termes ne sont en principe plus remises en discussion, tandis que les points de désaccord continuent à circuler.",
+  "context": "En cas de désaccord persistant, une commission mixte paritaire peut être réunie pour tenter de proposer un compromis. Selon la procédure et la nature du texte, l'Assemblée nationale peut dans certaines conditions avoir le dernier mot. La navette ne signifie donc pas que les deux chambres disposent toujours d'un pouvoir identique jusqu'à la toute dernière étape.",
+  "why_it_matters": "La navette permet de comprendre comment les deux chambres du Parlement participent à l'élaboration de la loi et pourquoi un texte peut évoluer plusieurs fois avant son adoption définitive.",
+  "memory_hook": "Navette = texte qui passe Assemblée ↔ Sénat jusqu'à accord ou procédure de conciliation.",
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-09-29"
+  },
+  "sources": [
+    {
+      "title": "Fiche n°46 : La procédure législative",
+      "publisher": "Assemblée nationale",
+      "url": "https://www.assemblee-nationale.fr/dyn/synthese/fonctionnement-assemblee-nationale/travail-legislatif/la-procedure-legislative",
+      "accessed_at": "2026-09-29"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "navette-chambres-qcm",
+      "type": "QCM",
+      "difficulty": 3,
+      "prompt": "Entre quelles deux assemblées un texte circule-t-il lors de la navette parlementaire française ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'Assemblée nationale et le Sénat"
+        },
+        {
+          "id": "b",
+          "text": "Le Conseil constitutionnel et la Cour de cassation"
+        },
+        {
+          "id": "c",
+          "text": "Le Conseil d'État et la Cour des comptes"
+        },
+        {
+          "id": "d",
+          "text": "La mairie et la préfecture"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "La navette désigne les lectures successives d'un texte par l'Assemblée nationale et le Sénat jusqu'à l'adoption d'une rédaction identique ou l'utilisation d'autres mécanismes prévus."
+    },
+    {
+      "slug": "navette-texte-identique-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 3,
+      "prompt": "La navette ordinaire prend fin lorsque les deux assemblées adoptent le texte dans les mêmes termes.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Lorsqu'un texte est adopté dans une rédaction identique par les deux chambres, il est définitivement adopté par le Parlement sous réserve des étapes ultérieures."
+    },
+    {
+      "slug": "navette-nom-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Comment appelle-t-on les allers-retours d'un texte entre l'Assemblée nationale et le Sénat ?",
+      "solution": {
+        "accepted_answers": [
+          "navette parlementaire",
+          "la navette parlementaire",
+          "navette"
+        ]
+      },
+      "correction": "Ces allers-retours sont appelés la navette parlementaire."
+    }
+  ]
+}

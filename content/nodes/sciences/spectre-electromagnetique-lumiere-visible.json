@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0",
+  "slug": "spectre-electromagnetique-lumiere-visible",
+  "title": "La lumière visible dans le spectre électromagnétique",
+  "domain": "Sciences",
+  "theme": "Physique",
+  "chapter": "Ondes électromagnétiques",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "La lumière visible n'est qu'une petite partie du spectre électromagnétique, comprise approximativement entre 380 et 700 nanomètres de longueur d'onde.",
+  "explanation": "Le spectre électromagnétique rassemble toutes les ondes électromagnétiques, des ondes radio de grande longueur d'onde jusqu'aux rayons gamma de très courte longueur d'onde. L'œil humain ne perçoit qu'une bande étroite : la lumière visible. Dans cette zone, le violet correspond aux longueurs d'onde les plus courtes et le rouge aux plus longues.",
+  "context": "Toutes les ondes électromagnétiques se propagent dans le vide à la même vitesse, mais leur fréquence et leur longueur d'onde diffèrent. Les différentes bandes du spectre ont des usages et des interactions avec la matière très variés.",
+  "why_it_matters": "Comprendre la place du visible dans le spectre explique pourquoi nos yeux ne détectent qu'une fraction de l'énergie électromagnétique présente autour de nous.",
+  "memory_hook": "Visible = petite bande du spectre → environ 380 à 700 nm.",
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-09-29"
+  },
+  "sources": [
+    {
+      "title": "Visible Light",
+      "publisher": "NASA Science",
+      "url": "https://science.nasa.gov/ems/09_visiblelight/",
+      "accessed_at": "2026-09-29"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "spectre-visible-position-qcm",
+      "type": "QCM",
+      "difficulty": 3,
+      "prompt": "La lumière visible représente quoi dans le spectre électromagnétique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une petite bande de longueurs d'onde"
+        },
+        {
+          "id": "b",
+          "text": "La totalité du spectre"
+        },
+        {
+          "id": "c",
+          "text": "Uniquement les rayons gamma"
+        },
+        {
+          "id": "d",
+          "text": "Uniquement les ondes radio"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "La lumière visible n'est qu'une petite bande du spectre électromagnétique, détectable par l'œil humain."
+    },
+    {
+      "slug": "spectre-visible-oeil-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 3,
+      "prompt": "L'œil humain peut normalement voir l'ensemble du spectre électromagnétique.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. L'œil humain ne détecte qu'une petite région du spectre, appelée lumière visible."
+    },
+    {
+      "slug": "spectre-visible-couleur-courte-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Dans le visible, quelle couleur se situe vers les longueurs d'onde les plus courtes ?",
+      "solution": {
+        "accepted_answers": [
+          "violet",
+          "le violet"
+        ]
+      },
+      "correction": "Le violet se situe vers les longueurs d'onde visibles les plus courtes, alors que le rouge est vers les plus longues."
+    }
+  ]
+}

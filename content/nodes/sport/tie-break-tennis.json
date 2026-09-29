@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0",
+  "slug": "tie-break-tennis",
+  "title": "Le fonctionnement du tie-break au tennis",
+  "domain": "Sport",
+  "theme": "Tennis",
+  "chapter": "Décompte des points",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Dans un set standard avec jeu décisif, un tie-break est généralement joué à 6 jeux partout et se gagne à au moins 7 points avec deux points d'écart.",
+  "explanation": "Le tie-break utilise un comptage numérique des points : 0, 1, 2, 3, etc. Dans le format standard, le premier joueur ou la première équipe à atteindre au moins sept points remporte le jeu décisif, à condition d'avoir deux points d'avance. Si le score atteint 6-6 dans le tie-break, il se poursuit jusqu'à l'obtention de cet écart.",
+  "context": "Le serveur du premier point ne sert qu'un point, puis le service change généralement tous les deux points. Les joueurs changent également de côté à intervalles prévus par les règles. Certains tournois ou formats peuvent utiliser des variantes, notamment des super tie-breaks en dix points.",
+  "why_it_matters": "Le tie-break permet de départager rapidement un set très serré tout en conservant l'exigence de deux points d'écart.",
+  "memory_hook": "Tie-break standard → à 6-6 → premier à 7, mais toujours 2 points d'écart.",
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-09-29"
+  },
+  "sources": [
+    {
+      "title": "Tennis Rules and Regulations",
+      "publisher": "International Tennis Federation",
+      "url": "https://www.itftennis.com/en/about-us/governance/rules-and-regulations/",
+      "accessed_at": "2026-09-29"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "tiebreak-points-qcm",
+      "type": "QCM",
+      "difficulty": 3,
+      "prompt": "Dans un tie-break standard, quel est le minimum de points à atteindre pour gagner ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "7, avec deux points d'écart"
+        },
+        {
+          "id": "b",
+          "text": "4 sans condition"
+        },
+        {
+          "id": "c",
+          "text": "15 exactement"
+        },
+        {
+          "id": "d",
+          "text": "21 exactement"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Un tie-break standard est gagné à partir de sept points, mais il faut toujours disposer de deux points d'avance sur l'adversaire."
+    },
+    {
+      "slug": "tiebreak-7-6-points-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 3,
+      "prompt": "Un tie-break standard peut se terminer sur le score de 7 points à 6.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. Le vainqueur doit avoir deux points d'écart ; à 7-6, le tie-break doit donc continuer."
+    },
+    {
+      "slug": "tiebreak-set-score-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Dans un set standard avec tie-break, à quel score en jeux commence généralement le jeu décisif ?",
+      "solution": {
+        "accepted_answers": [
+          "6-6",
+          "6 à 6",
+          "six jeux partout",
+          "6 jeux partout"
+        ]
+      },
+      "correction": "Dans le format standard, le tie-break commence généralement lorsque le score du set atteint six jeux partout."
+    }
+  ]
+}

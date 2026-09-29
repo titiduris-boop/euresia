@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0",
+  "slug": "meridien-greenwich-longitude-zero",
+  "title": "Le méridien de Greenwich",
+  "domain": "Géographie",
+  "theme": "Repères terrestres",
+  "chapter": "Longitude",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 1,
+  "importance": 5,
+  "core_idea": "Le méridien historique de Greenwich sert de référence internationale pour la longitude 0° et sépare conventionnellement les longitudes est et ouest.",
+  "explanation": "Un méridien est une ligne imaginaire reliant les pôles. La longitude permet de situer un point à l'est ou à l'ouest d'un méridien de référence. En 1884, une conférence internationale choisit le méridien de Greenwich, à Londres, comme méridien origine. Il devient ainsi la référence historique de longitude 0° pour les cartes, la navigation et l'organisation du temps mondial.",
+  "context": "Avant l'adoption d'un méridien commun, différents pays et cartographes utilisaient des références distinctes. Le choix de Greenwich facilite l'établissement de systèmes internationaux cohérents de longitude et de temps.",
+  "why_it_matters": "Le méridien de Greenwich est un repère fondamental pour comprendre les coordonnées géographiques et la manière dont on situe un lieu d'est en ouest sur la Terre.",
+  "memory_hook": "Greenwich = longitude 0° = référence est / ouest.",
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-09-29"
+  },
+  "sources": [
+    {
+      "title": "Stand on the Prime Meridian Line",
+      "publisher": "Royal Museums Greenwich",
+      "url": "https://www.rmg.co.uk/royal-observatory/attractions/stand-on-prime-meridian-line",
+      "accessed_at": "2026-09-29"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "greenwich-longitude-qcm",
+      "type": "QCM",
+      "difficulty": 1,
+      "prompt": "À quelle longitude correspond le méridien de Greenwich ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0°"
+        },
+        {
+          "id": "b",
+          "text": "45° E"
+        },
+        {
+          "id": "c",
+          "text": "90° W"
+        },
+        {
+          "id": "d",
+          "text": "180°"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Le méridien historique de Greenwich correspond à la longitude 0° et sert de référence aux longitudes est et ouest."
+    },
+    {
+      "slug": "greenwich-est-ouest-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 1,
+      "prompt": "Le méridien de Greenwich sert de référence pour distinguer les longitudes est et ouest.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Les longitudes sont mesurées vers l'est ou vers l'ouest à partir du méridien origine historiquement fixé à Greenwich."
+    },
+    {
+      "slug": "greenwich-ville-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 1,
+      "prompt": "Dans quel quartier de Londres se trouve le méridien origine historique ?",
+      "solution": {
+        "accepted_answers": [
+          "Greenwich",
+          "greenwich"
+        ]
+      },
+      "correction": "Le méridien origine historique passe par l'Observatoire royal de Greenwich, à Londres."
+    }
+  ]
+}

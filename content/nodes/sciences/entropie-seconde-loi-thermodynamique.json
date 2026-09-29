@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0",
+  "slug": "entropie-seconde-loi-thermodynamique",
+  "title": "L'entropie et la deuxième loi de la thermodynamique",
+  "domain": "Sciences",
+  "theme": "Thermodynamique",
+  "chapter": "Les lois de la thermodynamique",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 5,
+  "importance": 4,
+  "core_idea": "La deuxième loi de la thermodynamique affirme que l'entropie totale d'un système isolé ne diminue pas lors d'un processus spontané : elle augmente ou, dans un cas réversible idéal, reste constante.",
+  "explanation": "L'entropie est une grandeur thermodynamique qui permet de caractériser la dispersion de l'énergie et le nombre de configurations microscopiques compatibles avec un état macroscopique. La deuxième loi impose une direction privilégiée aux transformations spontanées. Par exemple, la chaleur passe spontanément d'un corps plus chaud vers un corps plus froid jusqu'à l'équilibre, pas l'inverse sans apport extérieur.",
+  "context": "L'entropie d'une partie d'un système peut diminuer si cela s'accompagne d'une augmentation plus importante ailleurs. Il est donc incorrect de résumer la deuxième loi en disant que « tout devient toujours plus désordonné » localement.",
+  "why_it_matters": "La deuxième loi explique pourquoi de nombreux phénomènes sont irréversibles à notre échelle et fixe des limites fondamentales au rendement des moteurs et à la conversion de chaleur en travail.",
+  "memory_hook": "Spontané dans un système isolé → entropie totale ne diminue pas.",
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-09-29"
+  },
+  "sources": [
+    {
+      "title": "Second Law of Thermodynamics: Entropy",
+      "publisher": "OpenStax Physics",
+      "url": "https://openstax.org/books/physics/pages/12-3-second-law-of-thermodynamics-entropy",
+      "accessed_at": "2026-09-29"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "entropie-seconde-loi-qcm",
+      "type": "QCM",
+      "difficulty": 5,
+      "prompt": "Que prévoit la deuxième loi pour l'entropie totale d'un système isolé lors d'un processus spontané ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle augmente ou reste constante"
+        },
+        {
+          "id": "b",
+          "text": "Elle diminue toujours"
+        },
+        {
+          "id": "c",
+          "text": "Elle devient nécessairement nulle"
+        },
+        {
+          "id": "d",
+          "text": "Elle dépend uniquement de la masse"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Pour un système isolé, l'entropie totale ne diminue pas au cours d'un processus spontané ; elle augmente ou reste constante dans un cas réversible idéal."
+    },
+    {
+      "slug": "entropie-locale-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 5,
+      "prompt": "La deuxième loi interdit absolument toute diminution locale d'entropie dans une partie d'un système.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. Une entropie locale peut diminuer si l'entropie totale du système et de son environnement évolue conformément à la deuxième loi."
+    },
+    {
+      "slug": "entropie-chaleur-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 4,
+      "prompt": "Spontanément, la chaleur se transfère d'un corps plus chaud vers un corps plus... ?",
+      "solution": {
+        "accepted_answers": [
+          "froid",
+          "plus froid",
+          "corps froid"
+        ]
+      },
+      "correction": "La chaleur se transfère spontanément d'un corps plus chaud vers un corps plus froid, jusqu'à l'équilibre thermique."
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0",
+  "slug": "neuvieme-symphonie-beethoven",
+  "title": "La Neuvième Symphonie de Beethoven",
+  "domain": "Arts & Culture",
+  "theme": "Musique classique",
+  "chapter": "Beethoven",
+  "knowledge_type": "FACT",
+  "difficulty": 2,
+  "importance": 5,
+  "core_idea": "La Neuvième Symphonie de Beethoven est créée à Vienne le 7 mai 1824 et se distingue notamment par son finale faisant intervenir des solistes et un chœur sur un texte de Schiller.",
+  "explanation": "La Symphonie n° 9 en ré mineur, op. 125, est la dernière symphonie achevée de Ludwig van Beethoven. Son quatrième mouvement introduit des voix solistes et un chœur, fait exceptionnel dans la tradition symphonique de l'époque. Le texte reprend des passages de l'« Ode à la joie » de Friedrich Schiller.",
+  "context": "Beethoven achève la symphonie en 1824 alors que sa surdité est très avancée. L'œuvre est créée à Vienne le 7 mai de la même année. La mélodie du thème de l'Ode à la joie connaîtra ensuite une réception culturelle et politique considérable.",
+  "why_it_matters": "La Neuvième élargit les possibilités de la forme symphonique et devient l'une des œuvres les plus influentes et reconnaissables de la musique occidentale.",
+  "memory_hook": "Beethoven 9 → Vienne 1824 → finale choral → Ode à la joie.",
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-09-29"
+  },
+  "sources": [
+    {
+      "title": "Symphony no. 9 (D minor) op. 125",
+      "publisher": "Beethoven-Haus Bonn",
+      "url": "https://www.beethoven.de/en/work/view/5556714292117504/",
+      "accessed_at": "2026-09-29"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "beethoven9-premiere-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "En quelle année la Neuvième Symphonie de Beethoven est-elle créée à Vienne ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1824"
+        },
+        {
+          "id": "b",
+          "text": "1724"
+        },
+        {
+          "id": "c",
+          "text": "1889"
+        },
+        {
+          "id": "d",
+          "text": "1918"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "La Neuvième Symphonie est créée à Vienne le 7 mai 1824."
+    },
+    {
+      "slug": "beethoven9-choeur-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Le dernier mouvement de la Neuvième Symphonie de Beethoven fait intervenir des voix.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Le finale associe orchestre, solistes et chœur sur un texte inspiré de l'« Ode à la joie » de Friedrich Schiller."
+    },
+    {
+      "slug": "beethoven9-poete-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": "Quel poète allemand a écrit l'« Ode à la joie » utilisée dans le finale de la Neuvième ?",
+      "solution": {
+        "accepted_answers": [
+          "Schiller",
+          "Friedrich Schiller",
+          "friedrich schiller"
+        ]
+      },
+      "correction": "Le texte du finale reprend des passages de l'« Ode à la joie » de Friedrich Schiller."
+    }
+  ]
+}

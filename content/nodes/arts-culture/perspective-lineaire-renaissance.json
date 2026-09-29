@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0",
+  "slug": "perspective-lineaire-renaissance",
+  "title": "La perspective linéaire à la Renaissance",
+  "domain": "Arts & Culture",
+  "theme": "Renaissance",
+  "chapter": "Techniques picturales",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "La perspective linéaire organise les lignes d'une image autour d'un ou plusieurs points de fuite afin de donner sur une surface plane l'illusion cohérente d'un espace en profondeur.",
+  "explanation": "Au début de la Renaissance italienne, des artistes et architectes développent des méthodes géométriques pour représenter l'espace. Dans une perspective à un point de fuite, les lignes parallèles perpendiculaires au plan de l'image semblent converger vers un même point sur la ligne d'horizon. Cette construction permet de représenter bâtiments et objets avec une profondeur visuellement cohérente.",
+  "context": "Filippo Brunelleschi est traditionnellement associé aux premières démonstrations systématiques de perspective linéaire au début du XVe siècle. Leon Battista Alberti en formalise ensuite des principes dans un traité, tandis que des peintres comme Masaccio ou Uccello explorent intensément la technique.",
+  "why_it_matters": "La perspective transforme la représentation de l'espace dans l'art occidental et devient un outil central pour comprendre la peinture de la Renaissance.",
+  "memory_hook": "Perspective linéaire → lignes convergentes → point de fuite → illusion de profondeur.",
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-09-29"
+  },
+  "sources": [
+    {
+      "title": "Mathematics and Renaissance art",
+      "publisher": "The National Gallery, London",
+      "url": "https://www.nationalgallery.org.uk/learning/teachers-and-schools/picture-in-focus/cross-curricular-ideas/mathematics",
+      "accessed_at": "2026-09-29"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "perspective-point-fuite-qcm",
+      "type": "QCM",
+      "difficulty": 3,
+      "prompt": "Dans une perspective linéaire à un point, vers quoi semblent converger certaines lignes parallèles ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un point de fuite"
+        },
+        {
+          "id": "b",
+          "text": "Le bord inférieur uniquement"
+        },
+        {
+          "id": "c",
+          "text": "Plusieurs couleurs"
+        },
+        {
+          "id": "d",
+          "text": "Le centre physique de la toile uniquement"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "La perspective à un point organise certaines lignes de profondeur de façon qu'elles convergent visuellement vers un point de fuite."
+    },
+    {
+      "slug": "perspective-profondeur-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 3,
+      "prompt": "La perspective linéaire est une méthode géométrique utilisée pour créer une illusion de profondeur sur une surface plane.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Elle organise notamment les lignes et les proportions afin de représenter l'espace tridimensionnel sur une surface bidimensionnelle."
+    },
+    {
+      "slug": "perspective-brunelleschi-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel architecte florentin est traditionnellement associé au développement précoce de la perspective linéaire au XVe siècle ?",
+      "solution": {
+        "accepted_answers": [
+          "Brunelleschi",
+          "Filippo Brunelleschi",
+          "filippo brunelleschi"
+        ]
+      },
+      "correction": "Filippo Brunelleschi est associé aux premières démonstrations systématiques de perspective linéaire dans la Florence du début du XVe siècle."
+    }
+  ]
+}

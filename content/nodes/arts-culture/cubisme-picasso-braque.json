@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0",
+  "slug": "cubisme-picasso-braque",
+  "title": "Les principes du cubisme",
+  "domain": "Arts & Culture",
+  "theme": "Art moderne",
+  "chapter": "Le cubisme",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 4,
+  "importance": 4,
+  "core_idea": "Le cubisme, développé notamment par Pablo Picasso et Georges Braque au début du XXe siècle, fragmente les formes et remet en cause la représentation d'un sujet depuis un point de vue unique.",
+  "explanation": "Les peintres cubistes décomposent objets, visages et espaces en formes géométrisées et peuvent montrer simultanément plusieurs aspects d'un même sujet. Le cubisme analytique pousse fortement cette fragmentation, tandis que le cubisme synthétique introduit des formes plus simples, des couleurs plus affirmées et des matériaux collés, comme le papier journal.",
+  "context": "Picasso et Braque développent le cubisme dans un dialogue artistique particulièrement intense à partir de la fin des années 1900. L'influence de Cézanne, l'intérêt pour certaines formes artistiques non occidentales et la remise en cause de la perspective traditionnelle nourrissent leurs recherches.",
+  "why_it_matters": "Le cubisme est l'un des tournants majeurs de l'art moderne : il influence durablement la peinture, la sculpture, le design et de nombreux mouvements d'avant-garde.",
+  "memory_hook": "Cubisme → Picasso + Braque → formes fragmentées → plusieurs points de vue.",
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-09-29"
+  },
+  "sources": [
+    {
+      "title": "Picasso et le cubisme",
+      "publisher": "Musée national Picasso-Paris",
+      "url": "https://www.museepicassoparis.fr/fr/biographie-picasso/picasso-cubisme/",
+      "accessed_at": "2026-09-29"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "cubisme-artistes-qcm",
+      "type": "QCM",
+      "difficulty": 4,
+      "prompt": "Quels artistes sont particulièrement associés au développement du cubisme ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pablo Picasso et Georges Braque"
+        },
+        {
+          "id": "b",
+          "text": "Monet et Renoir"
+        },
+        {
+          "id": "c",
+          "text": "Michel-Ange et Raphaël"
+        },
+        {
+          "id": "d",
+          "text": "Warhol et Lichtenstein"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Pablo Picasso et Georges Braque travaillent étroitement au développement du cubisme au début du XXe siècle."
+    },
+    {
+      "slug": "cubisme-point-vue-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 4,
+      "prompt": "Le cubisme remet notamment en cause l'idée de représenter systématiquement un sujet depuis un seul point de vue stable.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. La fragmentation et la combinaison de plusieurs aspects d'un sujet font partie des innovations majeures du cubisme."
+    },
+    {
+      "slug": "cubisme-braque-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 4,
+      "prompt": "Quel peintre français développe le cubisme en étroite collaboration avec Picasso ?",
+      "solution": {
+        "accepted_answers": [
+          "Georges Braque",
+          "Braque",
+          "georges braque"
+        ]
+      },
+      "correction": "Georges Braque travaille en dialogue étroit avec Pablo Picasso pendant les premières années du cubisme."
+    }
+  ]
+}

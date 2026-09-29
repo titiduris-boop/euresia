@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0",
+  "slug": "chute-mur-berlin-1989",
+  "title": "La chute du mur de Berlin en 1989",
+  "domain": "Histoire",
+  "theme": "Guerre froide",
+  "chapter": "La fin du bloc de l'Est",
+  "knowledge_type": "FACT",
+  "difficulty": 2,
+  "importance": 5,
+  "core_idea": "Le 9 novembre 1989, l'ouverture des points de passage du mur de Berlin devient le symbole de l'effondrement du régime est-allemand et de la fin de la division de l'Europe issue de la guerre froide.",
+  "explanation": "Le mur de Berlin sépare à partir de 1961 Berlin-Ouest du territoire de la République démocratique allemande. À l'automne 1989, les manifestations et les départs massifs de citoyens fragilisent le régime est-allemand. Le 9 novembre, après l'annonce confuse de nouvelles règles de voyage, des foules se présentent aux postes-frontières. Les gardes finissent par ouvrir les passages, permettant à de nombreux Berlinois de franchir librement la frontière.",
+  "context": "L'ouverture du mur ne signifie pas que l'Allemagne est réunifiée le soir même. La réunification officielle intervient le 3 octobre 1990. L'événement du 9 novembre 1989 reste néanmoins l'un des symboles les plus puissants de la fin de la guerre froide en Europe.",
+  "why_it_matters": "Comprendre la chute du mur permet de relier l'histoire de Berlin à l'effondrement des régimes communistes d'Europe de l'Est et à la recomposition politique européenne à la fin du XXe siècle.",
+  "memory_hook": "9 novembre 1989 → ouverture du mur → réunification allemande en 1990.",
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-09-29"
+  },
+  "sources": [
+    {
+      "title": "Opening and fall of the Berlin Wall",
+      "publisher": "Berlin.de",
+      "url": "https://www.berlin.de/en/history/8482274-8619314-opening-and-fall-of-the-berlin-wall.en.html",
+      "accessed_at": "2026-09-29"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "mur-berlin-date-qcm",
+      "type": "QCM",
+      "difficulty": 1,
+      "prompt": "En quelle année le mur de Berlin s'ouvre-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1989"
+        },
+        {
+          "id": "b",
+          "text": "1961"
+        },
+        {
+          "id": "c",
+          "text": "1975"
+        },
+        {
+          "id": "d",
+          "text": "1995"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Le mur de Berlin s'ouvre le 9 novembre 1989, événement devenu emblématique de la fin de la guerre froide en Europe."
+    },
+    {
+      "slug": "mur-berlin-reunification-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "L'ouverture du mur de Berlin le 9 novembre 1989 signifie que la réunification allemande est juridiquement accomplie le même soir.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. L'ouverture du mur a lieu en novembre 1989, tandis que la réunification officielle de l'Allemagne intervient le 3 octobre 1990."
+    },
+    {
+      "slug": "mur-berlin-mois-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": "Au cours de quel mois de 1989 le mur de Berlin s'ouvre-t-il ?",
+      "solution": {
+        "accepted_answers": [
+          "novembre",
+          "en novembre",
+          "novembre 1989"
+        ]
+      },
+      "correction": "L'ouverture des points de passage intervient le 9 novembre 1989."
+    }
+  ]
+}

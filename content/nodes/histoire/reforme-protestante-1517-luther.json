@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0",
+  "slug": "reforme-protestante-1517-luther",
+  "title": "Luther et le début de la Réforme protestante",
+  "domain": "Histoire",
+  "theme": "Réformes religieuses",
+  "chapter": "La Réforme protestante",
+  "knowledge_type": "FACT",
+  "difficulty": 4,
+  "importance": 5,
+  "core_idea": "En 1517, Martin Luther diffuse ses Quatre-vingt-quinze Thèses sur les indulgences ; cet épisode devient un repère majeur du déclenchement de la Réforme protestante.",
+  "explanation": "Martin Luther, professeur de théologie à Wittenberg, rédige en 1517 quatre-vingt-quinze propositions destinées au débat universitaire. Elles portent principalement sur les indulgences et sur la manière dont le pardon et la pénitence sont présentés aux fidèles. Le texte circule rapidement grâce à l'imprimerie. La tradition retient le 31 octobre 1517 comme date emblématique, même si le récit précis de l'affichage des thèses sur la porte de l'église de Wittenberg est discuté par les historiens.",
+  "context": "Les tensions religieuses du début du XVIe siècle dépassent largement la seule personne de Luther. L'imprimerie, les débats théologiques, les intérêts politiques des princes et les critiques anciennes de certains usages de l'Église contribuent à la transformation du paysage religieux européen.",
+  "why_it_matters": "Les Quatre-vingt-quinze Thèses sont un repère essentiel pour comprendre la Réforme, la fragmentation durable de la chrétienté occidentale et les profonds changements religieux et politiques de l'Europe moderne.",
+  "memory_hook": "1517 → Luther → 95 Thèses → indulgences → Réforme.",
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-09-29"
+  },
+  "sources": [
+    {
+      "title": "Ninety-Five Theses",
+      "publisher": "Library of Congress",
+      "url": "https://www.loc.gov/item/2021667736/",
+      "accessed_at": "2026-09-29"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "luther-theses-qcm",
+      "type": "QCM",
+      "difficulty": 3,
+      "prompt": "À quel texte de 1517 associe-t-on particulièrement Martin Luther ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les Quatre-vingt-quinze Thèses"
+        },
+        {
+          "id": "b",
+          "text": "La Magna Carta"
+        },
+        {
+          "id": "c",
+          "text": "L'Édit de Nantes"
+        },
+        {
+          "id": "d",
+          "text": "Le Code de Hammurabi"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Martin Luther est particulièrement associé aux Quatre-vingt-quinze Thèses de 1517, qui portent notamment sur la question des indulgences."
+    },
+    {
+      "slug": "luther-indulgences-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 4,
+      "prompt": "Les Quatre-vingt-quinze Thèses de Luther portent notamment sur les indulgences.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Les indulgences sont au cœur de ce texte destiné au débat théologique, dont la diffusion devient un repère de la Réforme protestante."
+    },
+    {
+      "slug": "luther-annee-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "En quelle année Luther diffuse-t-il ses Quatre-vingt-quinze Thèses ?",
+      "solution": {
+        "accepted_answers": [
+          "1517",
+          "en 1517"
+        ]
+      },
+      "correction": "Les Quatre-vingt-quinze Thèses sont datées de 1517, année devenue un repère majeur de l'histoire de la Réforme."
+    }
+  ]
+}

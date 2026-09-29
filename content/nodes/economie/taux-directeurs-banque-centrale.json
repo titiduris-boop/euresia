@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0",
+  "slug": "taux-directeurs-banque-centrale",
+  "title": "Le rôle des taux directeurs",
+  "domain": "Économie",
+  "theme": "Politique monétaire",
+  "chapter": "Banques centrales",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 4,
+  "importance": 4,
+  "core_idea": "Les taux directeurs fixés par une banque centrale influencent le coût du crédit et les conditions de financement, ce qui agit progressivement sur la demande, l'activité et l'inflation.",
+  "explanation": "Une banque centrale ne fixe pas directement tous les taux proposés aux ménages et aux entreprises. Elle fixe toutefois des taux de politique monétaire qui influencent les conditions auxquelles les banques se financent ou placent des liquidités auprès de la banque centrale. Ces taux se transmettent ensuite, avec des délais et de manière imparfaite, aux crédits, à l'épargne, aux marchés financiers et aux décisions de dépense.",
+  "context": "Quand l'inflation est trop élevée, une banque centrale peut relever ses taux pour rendre le crédit plus coûteux et modérer la demande. À l'inverse, des taux plus faibles peuvent soutenir le crédit, l'investissement et la consommation. L'effet n'est ni instantané ni mécanique et dépend de l'état général de l'économie.",
+  "why_it_matters": "Comprendre les taux directeurs permet d'interpréter une grande partie des décisions de politique monétaire et leurs effets sur les prêts immobiliers, l'épargne, l'investissement et l'inflation.",
+  "memory_hook": "Taux directeurs → conditions de crédit → demande → inflation, avec des délais.",
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-09-29"
+  },
+  "sources": [
+    {
+      "title": "What is monetary policy?",
+      "publisher": "European Central Bank",
+      "url": "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me/html/what-is-monetary-policy.en.html",
+      "accessed_at": "2026-09-29"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "taux-directeurs-effet-qcm",
+      "type": "QCM",
+      "difficulty": 4,
+      "prompt": "Quel est l'un des principaux canaux par lesquels une hausse des taux directeurs agit sur l'économie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle tend à rendre le crédit plus coûteux"
+        },
+        {
+          "id": "b",
+          "text": "Elle fixe directement le prix de tous les produits"
+        },
+        {
+          "id": "c",
+          "text": "Elle supprime automatiquement les impôts"
+        },
+        {
+          "id": "d",
+          "text": "Elle détermine la météo"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Une hausse des taux directeurs tend à rendre le financement plus coûteux, ce qui peut modérer le crédit, la demande et à terme les pressions inflationnistes."
+    },
+    {
+      "slug": "taux-directeurs-directs-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 4,
+      "prompt": "La banque centrale fixe directement le taux précis de chaque prêt bancaire accordé à chaque ménage.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. Elle fixe ses taux directeurs, qui influencent ensuite les taux du système financier sans déterminer directement chaque contrat de crédit."
+    },
+    {
+      "slug": "taux-directeurs-institution-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 4,
+      "prompt": "Dans la zone euro, quelle institution fixe les principaux taux de politique monétaire ?",
+      "solution": {
+        "accepted_answers": [
+          "BCE",
+          "la BCE",
+          "Banque centrale européenne",
+          "la Banque centrale européenne"
+        ]
+      },
+      "correction": "Dans la zone euro, le Conseil des gouverneurs de la Banque centrale européenne décide des principaux taux de politique monétaire."
+    }
+  ]
+}

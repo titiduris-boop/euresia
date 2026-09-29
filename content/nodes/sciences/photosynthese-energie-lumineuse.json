@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0",
+  "slug": "photosynthese-energie-lumineuse",
+  "title": "Le principe de la photosynthèse",
+  "domain": "Sciences",
+  "theme": "Biologie végétale",
+  "chapter": "Métabolisme des végétaux",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 2,
+  "importance": 5,
+  "core_idea": "La photosynthèse utilise l'énergie lumineuse pour transformer notamment le dioxyde de carbone et l'eau en molécules organiques riches en énergie, tout en libérant de l'oxygène.",
+  "explanation": "Chez les plantes et les algues, la photosynthèse se déroule principalement dans les chloroplastes. La chlorophylle absorbe une partie de l'énergie lumineuse. Des réactions complexes utilisent ensuite cette énergie pour fabriquer des molécules carbonées à partir de dioxyde de carbone et d'eau. Dans la photosynthèse oxygénique, l'oxygène libéré provient de la transformation de l'eau.",
+  "context": "La photosynthèse comporte plusieurs étapes. Les réactions dépendantes de la lumière produisent de l'énergie chimique utilisable par la cellule, puis le cycle de Calvin permet d'incorporer le carbone du CO₂ dans des molécules organiques.",
+  "why_it_matters": "La photosynthèse est l'une des principales portes d'entrée de l'énergie dans les écosystèmes et joue un rôle central dans le cycle du carbone et dans la présence d'oxygène atmosphérique.",
+  "memory_hook": "Lumière + CO₂ + eau → matière organique + oxygène.",
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-09-29"
+  },
+  "sources": [
+    {
+      "title": "Overview of Photosynthesis",
+      "publisher": "OpenStax Biology 2e",
+      "url": "https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis",
+      "accessed_at": "2026-09-29"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "photosynthese-reactifs-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Quels éléments sont notamment nécessaires à la photosynthèse des plantes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Lumière, dioxyde de carbone et eau"
+        },
+        {
+          "id": "b",
+          "text": "Azote pur et métal"
+        },
+        {
+          "id": "c",
+          "text": "Oxygène uniquement"
+        },
+        {
+          "id": "d",
+          "text": "Sel et méthane uniquement"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "La photosynthèse utilise l'énergie lumineuse ainsi que du dioxyde de carbone et de l'eau pour produire des molécules organiques et libérer de l'oxygène."
+    },
+    {
+      "slug": "photosynthese-oxygene-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "La photosynthèse oxygénique libère de l'oxygène.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Chez les plantes, l'eau participe aux réactions dépendantes de la lumière et de l'oxygène est libéré comme produit de la photosynthèse."
+    },
+    {
+      "slug": "photosynthese-organelle-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": "Dans quel organite des cellules végétales se déroule principalement la photosynthèse ?",
+      "solution": {
+        "accepted_answers": [
+          "chloroplaste",
+          "chloroplastes",
+          "le chloroplaste",
+          "les chloroplastes"
+        ]
+      },
+      "correction": "La photosynthèse se déroule principalement dans les chloroplastes, organites contenant notamment la chlorophylle."
+    }
+  ]
+}

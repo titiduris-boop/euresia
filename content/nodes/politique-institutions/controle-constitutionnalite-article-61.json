@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0",
+  "slug": "controle-constitutionnalite-article-61",
+  "title": "Le contrôle de constitutionnalité avant promulgation",
+  "domain": "Politique & Institutions",
+  "theme": "Conseil constitutionnel",
+  "chapter": "Contrôle de constitutionnalité",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 4,
+  "importance": 5,
+  "core_idea": "L'article 61 de la Constitution permet au Conseil constitutionnel de contrôler la conformité de certaines lois à la Constitution avant leur promulgation ; pour certaines catégories de textes ce contrôle est obligatoire, pour d'autres il dépend d'une saisine.",
+  "explanation": "Avant leur promulgation, les lois organiques doivent être soumises au Conseil constitutionnel. Les lois ordinaires peuvent également lui être déférées par certaines autorités : notamment le Président de la République, le Premier ministre, les présidents des deux assemblées, soixante députés ou soixante sénateurs. La saisine suspend le délai de promulgation pendant le contrôle.",
+  "context": "Ce contrôle est dit « a priori » parce qu'il intervient avant l'entrée en vigueur de la loi. Il se distingue de la question prioritaire de constitutionnalité, qui permet de contester au cours d'un procès une disposition législative déjà en vigueur au regard des droits et libertés garantis par la Constitution.",
+  "why_it_matters": "L'article 61 est essentiel pour comprendre comment la Constitution s'impose au législateur et comment le Conseil constitutionnel intervient avant la promulgation de certaines lois.",
+  "memory_hook": "Article 61 → avant promulgation → Conseil constitutionnel → contrôle a priori.",
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-09-29"
+  },
+  "sources": [
+    {
+      "title": "Article 61 - Constitution du 4 octobre 1958",
+      "publisher": "Légifrance",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000019241074",
+      "accessed_at": "2026-09-29"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "article61-moment-qcm",
+      "type": "QCM",
+      "difficulty": 4,
+      "prompt": "À quel moment le contrôle prévu par l'article 61 intervient-il pour une loi déférée au Conseil constitutionnel ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Avant sa promulgation"
+        },
+        {
+          "id": "b",
+          "text": "Uniquement dix ans après son entrée en vigueur"
+        },
+        {
+          "id": "c",
+          "text": "Avant son dépôt au Parlement"
+        },
+        {
+          "id": "d",
+          "text": "Après chaque élection municipale"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Le contrôle de l'article 61 intervient avant la promulgation de la loi, d'où son caractère de contrôle a priori."
+    },
+    {
+      "slug": "article61-60-deputes-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 4,
+      "prompt": "Soixante députés ou soixante sénateurs peuvent saisir le Conseil constitutionnel d'une loi avant sa promulgation.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. L'article 61 prévoit notamment cette possibilité de saisine, aux côtés d'autres autorités constitutionnelles."
+    },
+    {
+      "slug": "article61-institution-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 4,
+      "prompt": "Quelle institution contrôle la conformité à la Constitution dans le cadre de l'article 61 ?",
+      "solution": {
+        "accepted_answers": [
+          "Conseil constitutionnel",
+          "le Conseil constitutionnel",
+          "conseil constitutionnel"
+        ]
+      },
+      "correction": "C'est le Conseil constitutionnel qui exerce le contrôle prévu par l'article 61."
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0",
+  "slug": "premieres-projections-lumiere-1895",
+  "title": "Les frères Lumière et les débuts du cinéma",
+  "domain": "Arts & Culture",
+  "theme": "Cinéma",
+  "chapter": "Naissance du cinéma",
+  "knowledge_type": "FACT",
+  "difficulty": 1,
+  "importance": 5,
+  "core_idea": "Le 28 décembre 1895, les frères Lumière organisent au Grand Café à Paris une séance publique payante de leur Cinématographe, devenue un repère majeur de la naissance du cinéma.",
+  "explanation": "Auguste et Louis Lumière développent un appareil capable d'enregistrer, de tirer et de projeter des images animées : le Cinématographe. Après plusieurs démonstrations en 1895, une séance commerciale est organisée le 28 décembre au Salon indien du Grand Café, à Paris. Le programme comprend dix films courts et réunit quelques dizaines de spectateurs.",
+  "context": "Les frères Lumière ne sont pas les seuls inventeurs à travailler sur les images animées à cette époque : Edison, les frères Skladanowsky et d'autres expérimentent également différents systèmes. La séance du 28 décembre est néanmoins devenue une date emblématique de l'histoire du cinéma projeté devant un public.",
+  "why_it_matters": "Cet épisode permet de comprendre comment une innovation technique devient rapidement un nouveau média, un art et une industrie mondiale.",
+  "memory_hook": "Lumière → Cinématographe → Paris → 28 décembre 1895.",
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-09-29"
+  },
+  "sources": [
+    {
+      "title": "Le Cinématographe Lumière",
+      "publisher": "Institut Lumière",
+      "url": "https://www.institut-lumiere.org/le-cinematographe-lumiere",
+      "accessed_at": "2026-09-29"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "lumiere-date-qcm",
+      "type": "QCM",
+      "difficulty": 1,
+      "prompt": "En quelle année a lieu la célèbre séance publique payante du Cinématographe Lumière au Grand Café ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1895"
+        },
+        {
+          "id": "b",
+          "text": "1789"
+        },
+        {
+          "id": "c",
+          "text": "1914"
+        },
+        {
+          "id": "d",
+          "text": "1939"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "La séance commerciale emblématique des frères Lumière a lieu à Paris le 28 décembre 1895."
+    },
+    {
+      "slug": "lumiere-seuls-inventeurs-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Les frères Lumière sont les seuls inventeurs au monde à avoir travaillé sur les images animées à la fin du XIXe siècle.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. Plusieurs inventeurs travaillent alors sur les images animées. Les Lumière occupent une place majeure grâce au Cinématographe et à leurs projections publiques."
+    },
+    {
+      "slug": "lumiere-appareil-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 1,
+      "prompt": "Comment s'appelle l'appareil des frères Lumière utilisé pour leurs projections de 1895 ?",
+      "solution": {
+        "accepted_answers": [
+          "Cinématographe",
+          "cinematographe",
+          "le Cinématographe",
+          "le cinematographe"
+        ]
+      },
+      "correction": "L'appareil est appelé le Cinématographe Lumière ; il permet notamment la prise de vues et la projection d'images animées."
+    }
+  ]
+}

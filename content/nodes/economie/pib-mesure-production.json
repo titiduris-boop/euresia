@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0",
+  "slug": "pib-mesure-production",
+  "title": "Ce que mesure le PIB",
+  "domain": "Économie",
+  "theme": "Macroéconomie",
+  "chapter": "Mesure de l'activité économique",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 2,
+  "importance": 5,
+  "core_idea": "Le produit intérieur brut mesure la valeur de l'activité de production réalisée sur un territoire pendant une période donnée ; il ne mesure pas directement le bien-être d'une population.",
+  "explanation": "Le PIB est un agrégat central de la comptabilité nationale. Par l'approche de la production, il correspond à la somme des valeurs ajoutées produites par les unités résidentes, à laquelle on ajoute les impôts sur les produits et retranche les subventions correspondantes. On peut également le calculer par les dépenses finales ou par les revenus générés par la production.",
+  "context": "Le PIB permet de comparer l'évolution de l'activité économique dans le temps et, avec précautions, entre économies. Il ne comptabilise cependant pas toutes les dimensions importantes de la vie collective, comme la répartition des revenus, le travail domestique non rémunéré, la qualité de l'environnement ou le bien-être subjectif.",
+  "why_it_matters": "Comprendre ce que le PIB mesure — et ce qu'il ne mesure pas — évite de confondre croissance économique, richesse produite et qualité de vie.",
+  "memory_hook": "PIB = production créée sur un territoire pendant une période, pas un indice complet de bien-être.",
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-09-29"
+  },
+  "sources": [
+    {
+      "title": "Produit intérieur brut",
+      "publisher": "Insee",
+      "url": "https://www.insee.fr/fr/metadonnees/definition/c1365",
+      "accessed_at": "2026-09-29"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "pib-definition-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Que cherche principalement à mesurer le PIB ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'activité de production réalisée sur un territoire pendant une période"
+        },
+        {
+          "id": "b",
+          "text": "Le bonheur personnel de chaque habitant"
+        },
+        {
+          "id": "c",
+          "text": "La température moyenne du pays"
+        },
+        {
+          "id": "d",
+          "text": "Le nombre total de lois votées"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Le PIB mesure l'activité de production et la richesse créée selon les conventions de la comptabilité nationale."
+    },
+    {
+      "slug": "pib-bien-etre-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Le PIB est à lui seul une mesure complète du bien-être social, de l'environnement et de la répartition des revenus.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. Le PIB mesure l'activité économique mais ne résume pas à lui seul le bien-être, les inégalités ou l'état de l'environnement."
+    },
+    {
+      "slug": "pib-sigle-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": "Que signifient les lettres PIB ?",
+      "solution": {
+        "accepted_answers": [
+          "produit intérieur brut",
+          "Produit intérieur brut",
+          "produit interieur brut"
+        ]
+      },
+      "correction": "PIB signifie « produit intérieur brut », un agrégat central de la comptabilité nationale."
+    }
+  ]
+}

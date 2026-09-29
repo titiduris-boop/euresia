@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0",
+  "slug": "mousson-renversement-saisonnier-vents",
+  "title": "Le fonctionnement de la mousson",
+  "domain": "Géographie",
+  "theme": "Climats",
+  "chapter": "Circulations saisonnières",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Une mousson est avant tout une circulation atmosphérique caractérisée par un changement saisonnier marqué des vents, lié notamment aux contrastes de température entre continents et océans.",
+  "explanation": "Les continents se réchauffent et se refroidissent plus vite que les océans. Ces différences saisonnières modifient les pressions atmosphériques et peuvent inverser ou déplacer fortement les vents dominants. En été, dans plusieurs grandes régions de mousson, l'air humide venu de l'océan est entraîné vers les terres chaudes et produit d'importantes précipitations. En hiver, la circulation peut s'inverser et devenir beaucoup plus sèche.",
+  "context": "Le terme « mousson » ne signifie donc pas simplement « pluie très forte ». Il décrit d'abord un régime saisonnier de vents. Les moussons existent dans plusieurs régions du monde, la mousson d'Asie du Sud étant l'une des plus connues.",
+  "why_it_matters": "La mousson structure les saisons, les ressources en eau et l'agriculture de centaines de millions de personnes ; ses variations peuvent provoquer aussi bien des inondations que des sécheresses.",
+  "memory_hook": "Mousson = changement saisonnier des vents ; été souvent humide, hiver souvent plus sec.",
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-09-29"
+  },
+  "sources": [
+    {
+      "title": "What Is a Monsoon?",
+      "publisher": "NOAA NESDIS",
+      "url": "https://www.nesdis.noaa.gov/about/k-12-education/severe-weather/what-monsoon",
+      "accessed_at": "2026-09-29"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "mousson-definition-qcm",
+      "type": "QCM",
+      "difficulty": 3,
+      "prompt": "Qu'est-ce qui définit d'abord une mousson ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un changement saisonnier marqué des vents"
+        },
+        {
+          "id": "b",
+          "text": "Un séisme sous-marin"
+        },
+        {
+          "id": "c",
+          "text": "Une température toujours inférieure à 0 °C"
+        },
+        {
+          "id": "d",
+          "text": "Une marée exceptionnelle"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Une mousson est d'abord un régime de circulation atmosphérique marqué par un changement saisonnier des vents, souvent accompagné d'une saison humide."
+    },
+    {
+      "slug": "mousson-pluie-seulement-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 3,
+      "prompt": "Le mot mousson désigne uniquement une période de fortes pluies, indépendamment des vents.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. La mousson est d'abord liée à une circulation saisonnière des vents ; les fortes pluies sont une conséquence fréquente de la mousson d'été dans certaines régions."
+    },
+    {
+      "slug": "mousson-contraste-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Entre quels deux grands types de surfaces le contraste thermique saisonnier contribue-t-il au fonctionnement des moussons ?",
+      "solution": {
+        "accepted_answers": [
+          "continents et océans",
+          "continent et océan",
+          "terre et mer",
+          "terres et océans"
+        ]
+      },
+      "correction": "Le contraste de réchauffement entre les terres continentales et les océans contribue à modifier les pressions et la direction saisonnière des vents."
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0",
+  "slug": "regle-hors-jeu-football",
+  "title": "Le principe du hors-jeu au football",
+  "domain": "Sport",
+  "theme": "Football",
+  "chapter": "Règles du jeu",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 2,
+  "importance": 5,
+  "core_idea": "Au football, être en position de hors-jeu n'est pas en soi une faute : le joueur n'est sanctionné que s'il se trouve dans cette position au moment où un coéquipier joue le ballon et participe ensuite activement à l'action selon les critères de la Loi 11.",
+  "explanation": "Un joueur est en position de hors-jeu s'il se trouve dans la moitié de terrain adverse et si une partie pertinente de son corps est plus proche de la ligne de but que le ballon et l'avant-dernier adversaire. Mais cette position ne suffit pas à provoquer une sanction. Il faut ensuite que le joueur intervienne dans le jeu, gêne un adversaire ou tire un avantage de sa position selon les règles.",
+  "context": "Le hors-jeu est évalué au moment où le ballon est joué ou touché par un coéquipier. Il n'y a pas d'infraction si le joueur reçoit directement le ballon sur un coup de pied de but, une rentrée de touche ou un corner.",
+  "why_it_matters": "Comprendre la différence entre « position de hors-jeu » et « infraction de hors-jeu » permet de lire correctement l'une des règles les plus commentées du football.",
+  "memory_hook": "Position hors-jeu ≠ faute automatique ; il faut ensuite participer activement à l'action.",
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-09-29"
+  },
+  "sources": [
+    {
+      "title": "Loi 11 - Hors-jeu",
+      "publisher": "The International Football Association Board (IFAB)",
+      "url": "https://www.theifab.com/fr/laws/latest/offside/",
+      "accessed_at": "2026-09-29"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "hors-jeu-position-infraction-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Être simplement en position de hors-jeu est-il automatiquement une infraction ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Non"
+        },
+        {
+          "id": "b",
+          "text": "Oui, toujours"
+        },
+        {
+          "id": "c",
+          "text": "Oui, uniquement à domicile"
+        },
+        {
+          "id": "d",
+          "text": "Oui, uniquement en première mi-temps"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Non. La Loi 11 précise qu'être en position de hors-jeu n'est pas en soi une infraction ; le joueur doit ensuite prendre une part active au jeu."
+    },
+    {
+      "slug": "hors-jeu-touche-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Un joueur peut être sanctionné pour hors-jeu s'il reçoit directement le ballon sur une rentrée de touche.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. Il n'y a pas d'infraction de hors-jeu lorsque le ballon est reçu directement sur une rentrée de touche, un corner ou un coup de pied de but."
+    },
+    {
+      "slug": "hors-jeu-loi-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": "Quel numéro de loi des Lois du Jeu traite du hors-jeu ?",
+      "solution": {
+        "accepted_answers": [
+          "11",
+          "loi 11",
+          "la loi 11"
+        ]
+      },
+      "correction": "Le hors-jeu est défini par la Loi 11 des Lois du Jeu de l'IFAB."
+    }
+  ]
+}

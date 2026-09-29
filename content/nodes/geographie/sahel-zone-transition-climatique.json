@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0",
+  "slug": "sahel-zone-transition-climatique",
+  "title": "Le Sahel",
+  "domain": "Géographie",
+  "theme": "Afrique",
+  "chapter": "Grandes régions climatiques",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 4,
+  "importance": 4,
+  "core_idea": "Le Sahel est une vaste région semi-aride d'Afrique située au sud du Sahara, formant une zone de transition entre les milieux désertiques au nord et des savanes plus humides au sud.",
+  "explanation": "Le Sahel s'étend sur des milliers de kilomètres d'ouest en est à travers l'Afrique. Son climat est marqué par une longue saison sèche et une saison des pluies plus courte, avec de fortes variations dans le temps et l'espace. Les paysages comprennent notamment steppes, savanes arbustives et zones pastorales. Ses limites ne correspondent pas exactement à des frontières politiques : il s'agit d'une région bioclimatique.",
+  "context": "Les précipitations augmentent généralement du nord vers le sud. Cette gradation explique le caractère de transition du Sahel entre Sahara et zones soudaniennes plus humides. Les sociétés sahéliennes ont développé des activités agricoles et pastorales adaptées à cette forte variabilité climatique.",
+  "why_it_matters": "Comprendre le Sahel aide à relier climat, végétation, agriculture, pastoralisme et vulnérabilité aux sécheresses dans une région majeure du continent africain.",
+  "memory_hook": "Sahel → juste au sud du Sahara → semi-aride → transition vers les savanes.",
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-09-29"
+  },
+  "sources": [
+    {
+      "title": "L'Afrique : les domaines soudanien et sahélien",
+      "publisher": "Organisation des Nations unies pour l'alimentation et l'agriculture (FAO)",
+      "url": "https://www.fao.org/4/w4442f/w4442f05.htm",
+      "accessed_at": "2026-09-29"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "sahel-position-qcm",
+      "type": "QCM",
+      "difficulty": 3,
+      "prompt": "Où se situe principalement le Sahel ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Au sud du Sahara, en zone de transition semi-aride"
+        },
+        {
+          "id": "b",
+          "text": "Au cœur de l'Antarctique"
+        },
+        {
+          "id": "c",
+          "text": "Uniquement sur les côtes méditerranéennes"
+        },
+        {
+          "id": "d",
+          "text": "Dans l'archipel japonais"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Le Sahel s'étend au sud du Sahara et forme une grande zone de transition semi-aride vers des régions plus humides situées plus au sud."
+    },
+    {
+      "slug": "sahel-pays-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 4,
+      "prompt": "Le Sahel est un pays possédant des frontières politiques précises.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. Le Sahel est une vaste région bioclimatique qui traverse plusieurs États africains ; ses limites varient selon les critères géographiques utilisés."
+    },
+    {
+      "slug": "sahel-desert-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 4,
+      "prompt": "Quel grand désert borde le Sahel au nord ?",
+      "solution": {
+        "accepted_answers": [
+          "Sahara",
+          "le Sahara"
+        ]
+      },
+      "correction": "Le Sahara se situe au nord du Sahel, qui constitue une transition vers des milieux plus humides au sud."
+    }
+  ]
+}

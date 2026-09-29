@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0",
+  "slug": "inflation-pouvoir-achat",
+  "title": "Inflation et pouvoir d'achat",
+  "domain": "Économie",
+  "theme": "Prix",
+  "chapter": "Inflation",
+  "knowledge_type": "RELATION",
+  "difficulty": 3,
+  "importance": 5,
+  "core_idea": "L'inflation est une hausse générale des prix ; si le revenu nominal d'une personne n'augmente pas au même rythme, son pouvoir d'achat diminue.",
+  "explanation": "L'inflation ne signifie pas que tous les prix augmentent exactement de la même façon. Elle désigne une hausse générale du niveau des prix des biens et services. Le pouvoir d'achat correspond à la quantité de biens et services qu'une somme de revenu permet d'acquérir. Si les prix augmentent de 5 % alors qu'un revenu reste inchangé, ce revenu permet en moyenne d'acheter moins qu'auparavant.",
+  "context": "Dans la réalité, l'effet de l'inflation varie selon les ménages car ils n'achètent pas les mêmes produits et leurs revenus n'évoluent pas tous de la même manière. Une hausse de salaire supérieure à l'inflation peut par exemple accroître le pouvoir d'achat malgré la hausse des prix.",
+  "why_it_matters": "Cette relation est essentielle pour interpréter l'évolution des salaires, de l'épargne et du niveau de vie sans confondre revenu nominal et revenu réel.",
+  "memory_hook": "Prix montent plus vite que le revenu → pouvoir d'achat baisse.",
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-09-29"
+  },
+  "sources": [
+    {
+      "title": "Why are stable prices important?",
+      "publisher": "European Central Bank",
+      "url": "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me-more/html/stableprices.en.html",
+      "accessed_at": "2026-09-29"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "inflation-pouvoir-achat-qcm",
+      "type": "QCM",
+      "difficulty": 3,
+      "prompt": "Si les prix augmentent plus vite que le revenu nominal d'une personne, que se passe-t-il généralement pour son pouvoir d'achat ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il diminue"
+        },
+        {
+          "id": "b",
+          "text": "Il double automatiquement"
+        },
+        {
+          "id": "c",
+          "text": "Il devient toujours nul"
+        },
+        {
+          "id": "d",
+          "text": "Il ne peut jamais changer"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Lorsque les prix augmentent plus vite que le revenu, une même somme permet d'acheter moins de biens et services : le pouvoir d'achat diminue."
+    },
+    {
+      "slug": "inflation-tous-prix-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 3,
+      "prompt": "L'inflation signifie que tous les prix de l'économie augmentent exactement du même pourcentage.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. L'inflation correspond à une hausse générale des prix, mais certains prix peuvent augmenter davantage, moins, rester stables ou même baisser."
+    },
+    {
+      "slug": "inflation-concept-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Comment appelle-t-on la quantité de biens et services qu'un revenu permet d'acheter ?",
+      "solution": {
+        "accepted_answers": [
+          "pouvoir d'achat",
+          "le pouvoir d'achat",
+          "pouvoir d achat"
+        ]
+      },
+      "correction": "On parle de pouvoir d'achat. Il dépend à la fois du niveau des revenus et de celui des prix."
+    }
+  ]
+}

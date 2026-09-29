@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0",
+  "slug": "invention-imprimerie-gutenberg",
+  "title": "Gutenberg et l'imprimerie à caractères mobiles",
+  "domain": "Histoire",
+  "theme": "Histoire du livre",
+  "chapter": "La révolution de l'imprimerie",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 2,
+  "importance": 5,
+  "core_idea": "Au milieu du XVe siècle à Mayence, Johannes Gutenberg met au point en Europe un système combinant caractères métalliques mobiles, encre adaptée et presse, ce qui accélère fortement la reproduction des livres.",
+  "explanation": "L'imprimerie existait déjà sous différentes formes en Asie bien avant Gutenberg. L'innovation associée à Gutenberg, en Europe, tient surtout à la combinaison efficace de caractères mobiles métalliques réutilisables, d'une encre adaptée et d'une presse permettant de produire de nombreuses pages de manière régulière. Ce système rend la copie des textes beaucoup plus rapide que le travail manuscrit et facilite la multiplication des exemplaires.",
+  "context": "Gutenberg travaille à Mayence au milieu du XVe siècle. Sa Bible imprimée dans les années 1450 devient l'un des symboles de cette transformation. La diffusion de l'imprimerie dans les villes européennes modifie progressivement les conditions de circulation des textes religieux, savants, administratifs et littéraires.",
+  "why_it_matters": "L'imprimerie à caractères mobiles contribue à élargir la diffusion des savoirs en Europe et joue un rôle majeur dans l'histoire du livre, de l'éducation, des sciences et des débats religieux et politiques.",
+  "memory_hook": "Gutenberg → Mayence → vers 1450 → caractères métalliques mobiles + presse.",
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-09-29"
+  },
+  "sources": [
+    {
+      "title": "Gutenberg Press",
+      "publisher": "International Printing Museum",
+      "url": "https://www.printmuseum.org/gutenberg-press",
+      "accessed_at": "2026-09-29"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "gutenberg-innovation-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Quelle innovation est particulièrement associée à Gutenberg en Europe au XVe siècle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un système d'impression combinant caractères métalliques mobiles et presse"
+        },
+        {
+          "id": "b",
+          "text": "L'invention du papier"
+        },
+        {
+          "id": "c",
+          "text": "La première écriture alphabétique"
+        },
+        {
+          "id": "d",
+          "text": "La photographie"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Gutenberg est associé en Europe à un système d'impression combinant notamment caractères métalliques mobiles, encre et presse, ce qui permet de reproduire les textes beaucoup plus rapidement."
+    },
+    {
+      "slug": "gutenberg-premiere-imprimerie-monde-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Gutenberg est le premier humain de l'histoire à avoir utilisé une forme d'impression.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. Des techniques d'impression existaient déjà en Asie. L'importance de Gutenberg tient à la mise au point d'un système européen très efficace de caractères métalliques mobiles associé à la presse."
+    },
+    {
+      "slug": "gutenberg-ville-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": "Dans quelle ville allemande Gutenberg développe-t-il son système d'impression au XVe siècle ?",
+      "solution": {
+        "accepted_answers": [
+          "Mayence",
+          "mayence",
+          "Mainz"
+        ]
+      },
+      "correction": "Gutenberg travaille à Mayence, appelée Mainz en allemand. La ville devient un repère majeur de l'histoire européenne de l'imprimerie."
+    }
+  ]
+}

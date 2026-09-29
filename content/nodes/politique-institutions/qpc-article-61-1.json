@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0",
+  "slug": "qpc-article-61-1",
+  "title": "La question prioritaire de constitutionnalité",
+  "domain": "Politique & Institutions",
+  "theme": "Conseil constitutionnel",
+  "chapter": "Question prioritaire de constitutionnalité",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 5,
+  "importance": 4,
+  "core_idea": "La question prioritaire de constitutionnalité permet, au cours d'une instance judiciaire, de soutenir qu'une disposition législative porte atteinte aux droits et libertés garantis par la Constitution.",
+  "explanation": "L'article 61-1 de la Constitution prévoit qu'une personne engagée dans une procédure devant une juridiction peut contester la conformité d'une disposition législative aux droits et libertés que la Constitution garantit. La question est d'abord examinée par les juridictions compétentes puis peut être transmise au Conseil d'État ou à la Cour de cassation, qui décident d'un éventuel renvoi au Conseil constitutionnel.",
+  "context": "La QPC se distingue du contrôle a priori de l'article 61 : elle concerne une disposition législative déjà applicable et surgit à l'occasion d'un litige concret. Elle est entrée en application en 2010 après la révision constitutionnelle de 2008 et l'adoption de sa loi organique d'application.",
+  "why_it_matters": "La QPC donne aux justiciables un moyen de participer au contrôle de constitutionnalité des lois et renforce la protection juridictionnelle des droits et libertés constitutionnels.",
+  "memory_hook": "QPC → pendant un procès → droits et libertés → filtre → Conseil constitutionnel.",
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-09-29"
+  },
+  "sources": [
+    {
+      "title": "Article 61-1 - Constitution du 4 octobre 1958",
+      "publisher": "Légifrance",
+      "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019241077",
+      "accessed_at": "2026-09-29"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "qpc-objet-qcm",
+      "type": "QCM",
+      "difficulty": 5,
+      "prompt": "Que permet principalement de contester une QPC ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une disposition législative qui porterait atteinte aux droits et libertés garantis par la Constitution"
+        },
+        {
+          "id": "b",
+          "text": "La météo d'une commune"
+        },
+        {
+          "id": "c",
+          "text": "Le résultat d'un match sportif"
+        },
+        {
+          "id": "d",
+          "text": "Un règlement intérieur d'entreprise sans aucun lien juridique"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "La QPC permet de soutenir qu'une disposition législative applicable au litige porte atteinte aux droits et libertés garantis par la Constitution."
+    },
+    {
+      "slug": "qpc-proces-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 5,
+      "prompt": "Une QPC peut être soulevée à l'occasion d'une instance en cours devant une juridiction.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. C'est précisément dans le cadre d'un litige que la constitutionnalité d'une disposition législative peut être contestée par la voie de la QPC."
+    },
+    {
+      "slug": "qpc-cours-filtre-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 5,
+      "prompt": "Quelles deux hautes juridictions peuvent transmettre une QPC au Conseil constitutionnel ?",
+      "solution": {
+        "accepted_answers": [
+          "Conseil d'État et Cour de cassation",
+          "Conseil d'Etat et Cour de cassation",
+          "Cour de cassation et Conseil d'État",
+          "Cour de cassation et Conseil d'Etat"
+        ]
+      },
+      "correction": "Le Conseil d'État et la Cour de cassation jouent le rôle de filtre avant un éventuel renvoi de la QPC au Conseil constitutionnel."
+    }
+  ]
+}
