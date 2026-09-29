@@ -17,7 +17,6 @@ const ALLOWED_KNOWLEDGE_TYPES = new Set([
   "RELATION",
   "CONCEPT",
   "SEQUENCE",
-  "EVENT",
 ]);
 
 const ALLOWED_INTERACTION_TYPES = new Set([
