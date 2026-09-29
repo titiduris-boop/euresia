@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0",
+  "slug": "prise-bastille-14-juillet-1789",
+  "title": "La prise de la Bastille",
+  "domain": "Histoire",
+  "theme": "Révolution française",
+  "chapter": "1789 et la chute de l'Ancien Régime",
+  "knowledge_type": "EVENT",
+  "difficulty": 2,
+  "importance": 5,
+  "core_idea": "Le 14 juillet 1789, des Parisiens prennent la Bastille, une forteresse-prison devenue un symbole de l'autorité royale.",
+  "explanation": "En juillet 1789, Paris connaît de fortes tensions politiques et sociales. Le 14 juillet, des Parisiens se dirigent vers la Bastille, notamment à la recherche de poudre. La forteresse est prise après plusieurs heures d'affrontements. L'événement acquiert rapidement une forte portée symbolique contre l'autorité royale.",
+  "context": "La prise de la Bastille intervient au début de la Révolution française. Quelques semaines auparavant, les États généraux ont été réunis et les députés du tiers état se sont proclamés Assemblée nationale.",
+  "why_it_matters": "La prise de la Bastille est devenue l'un des symboles les plus connus de la Révolution française. Le 14 juillet est aujourd'hui la fête nationale française.",
+  "memory_hook": "Bastille → 14 juillet 1789 → symbole de la Révolution.",
+  "sources": [
+    {
+      "title": "La prise de la Bastille",
+      "publisher": "Château de Versailles",
+      "url": "https://www.chateauversailles.fr/decouvrir/histoire/grandes-dates/prise-bastille",
+      "accessed_at": "2026-09-29"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "bastille-date-qcm",
+      "type": "QCM",
+      "difficulty": 1,
+      "prompt": "À quelle date la Bastille est-elle prise ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "14 juillet 1789"
+        },
+        {
+          "id": "b",
+          "text": "4 août 1789"
+        },
+        {
+          "id": "c",
+          "text": "21 janvier 1793"
+        },
+        {
+          "id": "d",
+          "text": "18 brumaire 1799"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "La Bastille est prise le 14 juillet 1789. Cet événement devient rapidement l'un des grands symboles du début de la Révolution française."
+    },
+    {
+      "slug": "bastille-symbol-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "La prise de la Bastille devient un symbole de la contestation de l'autorité royale.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Au-delà de sa fonction militaire et carcérale, la Bastille représente symboliquement l'autorité royale et son arbitraire aux yeux de nombreux contemporains."
+    },
+    {
+      "slug": "bastille-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": "Quel bâtiment parisien est pris le 14 juillet 1789 ?",
+      "solution": {
+        "accepted_answers": [
+          "la bastille",
+          "bastille"
+        ]
+      },
+      "correction": "Il s'agit de la Bastille, forteresse parisienne dont la prise devient un symbole majeur de la Révolution française."
+    }
+  ]
+}
