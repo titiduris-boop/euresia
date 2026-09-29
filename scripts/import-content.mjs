@@ -8,37 +8,33 @@ import { createClient } from "@supabase/supabase-js";
 // Culture Point G — Content Importer V1
 // ============================================================
 //
-// Usage:
-//
 // Dry run:
 // node scripts/import-content.mjs <file.json> --dry-run
 //
-// Import as draft:
+// Draft import:
 // node scripts/import-content.mjs <file.json>
 //
-// Explicit publication:
+// Publication:
 // node scripts/import-content.mjs <file.json> --publish
 //
-// Principles:
-// - validate before importing
-// - idempotent
-// - private solutions stay private
-// - default status = draft
-// - never accidentally downgrade validated content
+// Publication requires:
+// editorial_review.status === "approved"
 // ============================================================
 
-// ------------------------------------------------------------
-// CLI
-// ------------------------------------------------------------
+const args =
+  process.argv.slice(2);
 
-const args = process.argv.slice(2);
+const fileArg =
+  args.find(
+    (arg) =>
+      !arg.startsWith("--"),
+  );
 
-const fileArg = args.find(
-  (arg) => !arg.startsWith("--"),
-);
+const dryRun =
+  args.includes("--dry-run");
 
-const dryRun = args.includes("--dry-run");
-const publish = args.includes("--publish");
+const publish =
+  args.includes("--publish");
 
 if (!fileArg) {
   console.error(
@@ -48,16 +44,17 @@ if (!fileArg) {
   process.exit(1);
 }
 
-const filePath = path.resolve(
-  process.cwd(),
-  fileArg,
-);
+const filePath =
+  path.resolve(
+    process.cwd(),
+    fileArg,
+  );
 
-// ------------------------------------------------------------
-// Files
-// ------------------------------------------------------------
-
-if (!fs.existsSync(filePath)) {
+if (
+  !fs.existsSync(
+    filePath,
+  )
+) {
   console.error(
     `❌ File not found: ${fileArg}`,
   );
@@ -66,15 +63,20 @@ if (!fs.existsSync(filePath)) {
 }
 
 // ------------------------------------------------------------
-// 1. Run structural validator first
+// 1. Structural validation
 // ------------------------------------------------------------
 
-const validatorPath = path.resolve(
-  process.cwd(),
-  "scripts/validate-content.mjs",
-);
+const validatorPath =
+  path.resolve(
+    process.cwd(),
+    "scripts/validate-content.mjs",
+  );
 
-if (!fs.existsSync(validatorPath)) {
+if (
+  !fs.existsSync(
+    validatorPath,
+  )
+) {
   console.error(
     "❌ scripts/validate-content.mjs not found",
   );
@@ -83,44 +85,119 @@ if (!fs.existsSync(validatorPath)) {
 }
 
 console.log("");
-console.log("🔎 Validating content...");
+console.log(
+  "🔎 Validating content...",
+);
 console.log("");
 
-const validationResult = spawnSync(
-  process.execPath,
-  [
-    validatorPath,
-    filePath,
-  ],
-  {
-    stdio: "inherit",
-  },
-);
+const validationResult =
+  spawnSync(
+    process.execPath,
+    [
+      validatorPath,
+      filePath,
+    ],
+    {
+      stdio: "inherit",
+    },
+  );
 
-if (validationResult.status !== 0) {
+if (
+  validationResult.status !== 0
+) {
   console.error("");
   console.error(
     "❌ Import aborted because content validation failed.",
   );
 
   process.exit(
-    validationResult.status ?? 1,
+    validationResult.status ??
+      1,
   );
 }
 
 // ------------------------------------------------------------
-// 2. Parse content
+// 2. Parse
 // ------------------------------------------------------------
 
-const content = JSON.parse(
-  fs.readFileSync(
-    filePath,
-    "utf8",
-  ),
-);
+const content =
+  JSON.parse(
+    fs.readFileSync(
+      filePath,
+      "utf8",
+    ),
+  );
 
 // ------------------------------------------------------------
-// 3. Environment
+// 3. Publication guard
+// ------------------------------------------------------------
+
+function assertPublicationAllowed() {
+  if (!publish) {
+    return;
+  }
+
+  const review =
+    content.editorial_review;
+
+  if (
+    review?.status !==
+    "approved"
+  ) {
+    throw new Error(
+      "Publication refused: editorial_review.status must be approved.",
+    );
+  }
+
+  if (
+    typeof review.reviewed_by !==
+      "string" ||
+    review.reviewed_by
+      .trim()
+      .length === 0
+  ) {
+    throw new Error(
+      "Publication refused: editorial_review.reviewed_by is missing.",
+    );
+  }
+
+  if (
+    typeof review.reviewed_at !==
+      "string" ||
+    review.reviewed_at
+      .trim()
+      .length === 0
+  ) {
+    throw new Error(
+      "Publication refused: editorial_review.reviewed_at is missing.",
+    );
+  }
+}
+
+try {
+  assertPublicationAllowed();
+} catch (error) {
+  console.error("");
+  console.error(
+    "🚫 EDITORIAL PUBLICATION BLOCKED",
+  );
+
+  console.error(
+    error instanceof Error
+      ? error.message
+      : error,
+  );
+
+  console.error("");
+  console.error(
+    "Content can still be imported as draft.",
+  );
+
+  process.exit(1);
+}
+
+// ------------------------------------------------------------
+// 4. Environment
 // ------------------------------------------------------------
 
 try {
@@ -136,7 +213,7 @@ try {
     );
   }
 } catch {
-  // Environment variables may already be loaded.
+  // Environment may already be loaded.
 }
 
 const supabaseUrl =
@@ -156,27 +233,20 @@ if (
     "❌ Missing NEXT_PUBLIC_SUPABASE_URL or SUPABASE_SECRET_KEY.",
   );
 
-  console.error(
-    "The importer expects them in .env.local.",
-  );
-
   process.exit(1);
 }
 
-// ------------------------------------------------------------
-// 4. Admin client
-// ------------------------------------------------------------
-
-const supabase = createClient(
-  supabaseUrl,
-  supabaseSecretKey,
-  {
-    auth: {
-      persistSession: false,
-      autoRefreshToken: false,
+const supabase =
+  createClient(
+    supabaseUrl,
+    supabaseSecretKey,
+    {
+      auth: {
+        persistSession: false,
+        autoRefreshToken: false,
+      },
     },
-  },
-);
+  );
 
 // ------------------------------------------------------------
 // Helpers
@@ -293,26 +363,15 @@ function buildSolutionPayload(
   }
 }
 
-function targetStatus(
-  existingStatus,
-) {
-  if (publish) {
-    return "validated";
-  }
-
-  // Never downgrade already-published content
-  // simply because the importer is run again
-  // without --publish.
-
-  if (
-    existingStatus ===
-    "validated"
-  ) {
-    return "validated";
-  }
-
-  return "draft";
+function targetStatus() {
+  return publish
+    ? "validated"
+    : "draft";
 }
+
+// ------------------------------------------------------------
+// Finders
+// ------------------------------------------------------------
 
 async function requireDomain() {
   const {
@@ -460,181 +519,7 @@ async function findInteraction(
 }
 
 // ------------------------------------------------------------
-// Dry-run
-// ------------------------------------------------------------
-
-async function runDryRun() {
-  const domain =
-    await requireDomain();
-
-  const themeSlug =
-    slugify(
-      content.theme,
-    );
-
-  const chapterSlug =
-    slugify(
-      content.chapter,
-    );
-
-  const existingTheme =
-    await findTheme(
-      domain.id,
-      themeSlug,
-    );
-
-  let existingChapter =
-    null;
-
-  if (existingTheme) {
-    existingChapter =
-      await findChapter(
-        existingTheme.id,
-        chapterSlug,
-      );
-  }
-
-  let existingNode =
-    null;
-
-  if (existingChapter) {
-    existingNode =
-      await findKnowledgeNode(
-        existingChapter.id,
-      );
-  }
-
-  console.log("");
-  console.log(
-    "============================================================",
-  );
-
-  console.log(
-    "🧪 CONTENT IMPORT — DRY RUN",
-  );
-
-  console.log(
-    "============================================================",
-  );
-
-  console.log("");
-
-  console.log(
-    `Knowledge: ${content.title}`,
-  );
-
-  console.log(
-    `Domain: ${content.domain}`,
-  );
-
-  console.log(
-    `Theme: ${content.theme}`,
-  );
-
-  console.log(
-    `Chapter: ${content.chapter}`,
-  );
-
-  console.log(
-    `Target status: ${
-      publish
-        ? "validated"
-        : "draft"
-    }`,
-  );
-
-  console.log("");
-
-  console.log(
-    "Plan:",
-  );
-
-  console.log(
-    `  Domain       → existing (${domain.name})`,
-  );
-
-  console.log(
-    `  Theme        → ${
-      existingTheme
-        ? "update existing"
-        : "create"
-    } (${themeSlug})`,
-  );
-
-  console.log(
-    `  Chapter      → ${
-      existingChapter
-        ? "update existing"
-        : "create"
-    } (${chapterSlug})`,
-  );
-
-  console.log(
-    `  Knowledge    → ${
-      existingNode
-        ? "update existing"
-        : "create"
-    } (${content.slug})`,
-  );
-
-  console.log(
-    `  Sources      → ${content.sources.length}`,
-  );
-
-  console.log(
-    `  Interactions → ${content.interactions.length}`,
-  );
-
-  if (existingNode) {
-    console.log("");
-
-    console.log(
-      "Interaction plan:",
-    );
-
-    for (
-      const interaction of
-      content.interactions
-    ) {
-      const existing =
-        await findInteraction(
-          existingNode.id,
-          interaction.slug,
-        );
-
-      console.log(
-        `  - ${interaction.slug} → ${
-          existing
-            ? "update existing"
-            : "create"
-        }`,
-      );
-    }
-  } else {
-    console.log("");
-
-    console.log(
-      "Interaction plan:",
-    );
-
-    for (
-      const interaction of
-      content.interactions
-    ) {
-      console.log(
-        `  - ${interaction.slug} → create`,
-      );
-    }
-  }
-
-  console.log("");
-  console.log(
-    "✅ Dry run complete. No database changes were made.",
-  );
-}
-
-// ------------------------------------------------------------
-// Actual import
+// Taxonomy
 // ------------------------------------------------------------
 
 async function ensureTheme(
@@ -652,29 +537,7 @@ async function ensureTheme(
     );
 
   if (existing) {
-    const {
-      data,
-      error,
-    } = await supabase
-      .from("themes")
-      .update({
-        name:
-          content.theme,
-      })
-      .eq(
-        "id",
-        existing.id,
-      )
-      .select(
-        "id, slug, name",
-      )
-      .single();
-
-    if (error) {
-      throw error;
-    }
-
-    return data;
+    return existing;
   }
 
   const {
@@ -718,29 +581,7 @@ async function ensureChapter(
     );
 
   if (existing) {
-    const {
-      data,
-      error,
-    } = await supabase
-      .from("chapters")
-      .update({
-        name:
-          content.chapter,
-      })
-      .eq(
-        "id",
-        existing.id,
-      )
-      .select(
-        "id, slug, name",
-      )
-      .single();
-
-    if (error) {
-      throw error;
-    }
-
-    return data;
+    return existing;
   }
 
   const {
@@ -769,14 +610,14 @@ async function ensureChapter(
   return data;
 }
 
+// ------------------------------------------------------------
+// Knowledge Node
+// ------------------------------------------------------------
+
 async function ensureKnowledgeNode(
   chapter,
+  existing,
 ) {
-  const existing =
-    await findKnowledgeNode(
-      chapter.id,
-    );
-
   const payload = {
     chapter_id:
       chapter.id,
@@ -787,8 +628,6 @@ async function ensureKnowledgeNode(
     title:
       content.title,
 
-    // Keep description populated for backwards compatibility
-    // with older app surfaces.
     description:
       content.core_idea,
 
@@ -802,10 +641,7 @@ async function ensureKnowledgeNode(
       content.importance,
 
     validation_status:
-      targetStatus(
-        existing
-          ?.validation_status,
-      ),
+      targetStatus(),
 
     core_idea:
       content.core_idea,
@@ -825,6 +661,16 @@ async function ensureKnowledgeNode(
   };
 
   if (existing) {
+    if (
+      existing.validation_status ===
+        "validated" &&
+      !publish
+    ) {
+      throw new Error(
+        "This Knowledge Node is already published. Draft import refused to prevent unreviewed changes to live content. Approve the new version and use --publish.",
+      );
+    }
+
     const {
       data,
       error,
@@ -872,6 +718,10 @@ async function ensureKnowledgeNode(
 
   return data;
 }
+
+// ------------------------------------------------------------
+// Sources
+// ------------------------------------------------------------
 
 async function ensureSources(
   knowledgeNode,
@@ -955,6 +805,10 @@ async function ensureSources(
   }
 }
 
+// ------------------------------------------------------------
+// Interactions
+// ------------------------------------------------------------
+
 async function ensureInteraction(
   knowledgeNode,
   interaction,
@@ -964,6 +818,16 @@ async function ensureInteraction(
       knowledgeNode.id,
       interaction.slug,
     );
+
+  if (
+    existing?.validation_status ===
+      "validated" &&
+    !publish
+  ) {
+    throw new Error(
+      `Interaction "${interaction.slug}" is already published. Draft modification refused.`,
+    );
+  }
 
   const payload = {
     knowledge_node_id:
@@ -989,10 +853,7 @@ async function ensureInteraction(
       interaction.difficulty,
 
     validation_status:
-      targetStatus(
-        existing
-          ?.validation_status,
-      ),
+      targetStatus(),
   };
 
   let savedInteraction;
@@ -1047,10 +908,6 @@ async function ensureInteraction(
       data;
   }
 
-  // --------------------------------------------------------
-  // PRIVATE solution
-  // --------------------------------------------------------
-
   const solutionPayload = {
     interaction_id:
       savedInteraction.id,
@@ -1084,6 +941,178 @@ async function ensureInteraction(
 
   return savedInteraction;
 }
+
+// ------------------------------------------------------------
+// Resolve existing structure
+// ------------------------------------------------------------
+
+async function resolveExisting() {
+  const domain =
+    await requireDomain();
+
+  const themeSlug =
+    slugify(
+      content.theme,
+    );
+
+  const chapterSlug =
+    slugify(
+      content.chapter,
+    );
+
+  const theme =
+    await findTheme(
+      domain.id,
+      themeSlug,
+    );
+
+  let chapter =
+    null;
+
+  if (theme) {
+    chapter =
+      await findChapter(
+        theme.id,
+        chapterSlug,
+      );
+  }
+
+  let knowledgeNode =
+    null;
+
+  if (chapter) {
+    knowledgeNode =
+      await findKnowledgeNode(
+        chapter.id,
+      );
+  }
+
+  return {
+    domain,
+    theme,
+    chapter,
+    knowledgeNode,
+    themeSlug,
+    chapterSlug,
+  };
+}
+
+// ------------------------------------------------------------
+// Dry run
+// ------------------------------------------------------------
+
+async function runDryRun() {
+  const state =
+    await resolveExisting();
+
+  console.log("");
+  console.log(
+    "============================================================",
+  );
+
+  console.log(
+    "🧪 CONTENT IMPORT — DRY RUN",
+  );
+
+  console.log(
+    "============================================================",
+  );
+
+  console.log("");
+
+  console.log(
+    `Knowledge: ${content.title}`,
+  );
+
+  console.log(
+    `Domain: ${content.domain}`,
+  );
+
+  console.log(
+    `Theme: ${content.theme}`,
+  );
+
+  console.log(
+    `Chapter: ${content.chapter}`,
+  );
+
+  console.log(
+    `Editorial review: ${content.editorial_review.status}`,
+  );
+
+  console.log(
+    `Target status: ${
+      publish
+        ? "validated"
+        : "draft"
+    }`,
+  );
+
+  console.log("");
+
+  console.log("Plan:");
+
+  console.log(
+    `  Domain       → existing (${state.domain.name})`,
+  );
+
+  console.log(
+    `  Theme        → ${
+      state.theme
+        ? "existing"
+        : "create"
+    } (${state.themeSlug})`,
+  );
+
+  console.log(
+    `  Chapter      → ${
+      state.chapter
+        ? "existing"
+        : "create"
+    } (${state.chapterSlug})`,
+  );
+
+  console.log(
+    `  Knowledge    → ${
+      state.knowledgeNode
+        ? "update existing"
+        : "create"
+    } (${content.slug})`,
+  );
+
+  console.log(
+    `  Sources      → ${content.sources.length}`,
+  );
+
+  console.log(
+    `  Interactions → ${content.interactions.length}`,
+  );
+
+  if (
+    state.knowledgeNode
+      ?.validation_status ===
+      "validated" &&
+    !publish
+  ) {
+    console.log("");
+    console.log(
+      "🚫 Existing Knowledge Node is already published.",
+    );
+
+    console.log(
+      "   A normal draft import would be refused.",
+    );
+  }
+
+  console.log("");
+  console.log(
+    "✅ Dry run complete. No database changes were made.",
+  );
+}
+
+// ------------------------------------------------------------
+// Import
+// ------------------------------------------------------------
 
 async function runImport() {
   console.log("");
@@ -1126,9 +1155,15 @@ async function runImport() {
     `✓ Chapter: ${chapter.name}`,
   );
 
+  const existingNode =
+    await findKnowledgeNode(
+      chapter.id,
+    );
+
   const knowledgeNode =
     await ensureKnowledgeNode(
       chapter,
+      existingNode,
     );
 
   console.log(
@@ -1160,8 +1195,7 @@ async function runImport() {
         interaction,
       );
 
-    interactionCount +=
-      1;
+    interactionCount += 1;
 
     console.log(
       `✓ Interaction: ${saved.slug}`,
@@ -1190,6 +1224,10 @@ async function runImport() {
   );
 
   console.log(
+    `Editorial review: ${content.editorial_review.status}`,
+  );
+
+  console.log(
     `Sources: ${content.sources.length}`,
   );
 
@@ -1205,7 +1243,11 @@ async function runImport() {
     );
 
     console.log(
-      "   Use --publish only after editorial validation.",
+      "   Editorial approval is required before --publish.",
+    );
+  } else {
+    console.log(
+      `🚀 Published after review by ${content.editorial_review.reviewed_by}.`,
     );
   }
 }

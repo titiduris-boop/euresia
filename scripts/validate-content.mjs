@@ -25,6 +25,11 @@ const ALLOWED_INTERACTION_TYPES = new Set([
   "SHORT_ANSWER",
 ]);
 
+const ALLOWED_EDITORIAL_STATUSES = new Set([
+  "pending",
+  "approved",
+]);
+
 function isNonEmptyString(value) {
   return (
     typeof value === "string" &&
@@ -32,15 +37,28 @@ function isNonEmptyString(value) {
   );
 }
 
-function isIntegerBetween(
-  value,
-  min,
-  max,
-) {
+function isIntegerBetween(value, min, max) {
   return (
     Number.isInteger(value) &&
     value >= min &&
     value <= max
+  );
+}
+
+function isValidDate(value) {
+  if (
+    typeof value !== "string" ||
+    !/^\d{4}-\d{2}-\d{2}$/.test(value)
+  ) {
+    return false;
+  }
+
+  const date = new Date(
+    `${value}T00:00:00Z`,
+  );
+
+  return !Number.isNaN(
+    date.getTime(),
   );
 }
 
@@ -50,7 +68,10 @@ function validateSlug(
   errors,
 ) {
   if (!isNonEmptyString(slug)) {
-    errors.push(`${field} must be a non-empty string`);
+    errors.push(
+      `${field} must be a non-empty string`,
+    );
+
     return;
   }
 
@@ -65,6 +86,81 @@ function validateSlug(
   }
 }
 
+function validateEditorialReview(
+  review,
+  errors,
+) {
+  if (
+    !review ||
+    typeof review !== "object" ||
+    Array.isArray(review)
+  ) {
+    errors.push(
+      "editorial_review is required",
+    );
+
+    return;
+  }
+
+  if (
+    !ALLOWED_EDITORIAL_STATUSES.has(
+      review.status,
+    )
+  ) {
+    errors.push(
+      "editorial_review.status must be pending or approved",
+    );
+
+    return;
+  }
+
+  if (
+    review.status === "pending"
+  ) {
+    if (
+      review.reviewed_by !== null
+    ) {
+      errors.push(
+        "editorial_review.reviewed_by must be null while status is pending",
+      );
+    }
+
+    if (
+      review.reviewed_at !== null
+    ) {
+      errors.push(
+        "editorial_review.reviewed_at must be null while status is pending",
+      );
+    }
+
+    return;
+  }
+
+  if (
+    review.status === "approved"
+  ) {
+    if (
+      !isNonEmptyString(
+        review.reviewed_by,
+      )
+    ) {
+      errors.push(
+        "editorial_review.reviewed_by is required when status is approved",
+      );
+    }
+
+    if (
+      !isValidDate(
+        review.reviewed_at,
+      )
+    ) {
+      errors.push(
+        "editorial_review.reviewed_at must use YYYY-MM-DD when status is approved",
+      );
+    }
+  }
+}
+
 function validateSources(
   sources,
   errors,
@@ -76,6 +172,7 @@ function validateSources(
     errors.push(
       "sources must contain at least one source",
     );
+
     return;
   }
 
@@ -120,10 +217,8 @@ function validateSources(
             );
 
           if (
-            url.protocol !==
-              "https:" &&
-            url.protocol !==
-              "http:"
+            url.protocol !== "https:" &&
+            url.protocol !== "http:"
           ) {
             errors.push(
               `${prefix}.url must use HTTP or HTTPS`,
@@ -145,7 +240,7 @@ function validateSources(
           `${prefix}.accessed_at is required`,
         );
       } else if (
-        !/^\d{4}-\d{2}-\d{2}$/.test(
+        !isValidDate(
           source.accessed_at,
         )
       ) {
@@ -166,8 +261,7 @@ function validateQcm(
     !Array.isArray(
       interaction.options,
     ) ||
-    interaction.options.length <
-      2
+    interaction.options.length < 2
   ) {
     errors.push(
       `${prefix}.options must contain at least 2 options`,
@@ -563,6 +657,11 @@ function validateContent(
     );
   }
 
+  validateEditorialReview(
+    content?.editorial_review,
+    errors,
+  );
+
   validateSources(
     content?.sources,
     errors,
@@ -687,6 +786,10 @@ function main() {
 
   console.log(
     `   Interactions: ${content.interactions.length}`,
+  );
+
+  console.log(
+    `   Editorial review: ${content.editorial_review.status}`,
   );
 }
 
