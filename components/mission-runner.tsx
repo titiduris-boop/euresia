@@ -1112,16 +1112,14 @@ export function MissionRunner({
               Étape{" "}
               {currentIndex + 1} /{" "}
               {steps.length}
+              {" · "}
+              {
+                ROLE_LABELS[
+                  currentStep.role
+                ]
+              }
             </p>
           </div>
-
-          <span className="text-sm font-medium">
-            {
-              ROLE_LABELS[
-                currentStep.role
-              ]
-            }
-          </span>
         </div>
 
         <div className="h-2 overflow-hidden rounded-full bg-muted">
