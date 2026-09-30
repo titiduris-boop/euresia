@@ -8,6 +8,10 @@ import {
 } from "@/lib/learning/session-planner-v1";
 
 import {
+  trustedDomainRatingV1,
+} from "@/lib/learning/domain-rating-trust-v1";
+
+import {
   createAdminClient,
 } from "@/lib/supabase/admin";
 
@@ -787,11 +791,15 @@ async function loadEditorialMissionCandidates({
         "user_domain_ratings",
       )
       .select(
-        `
-          domain_id,
-          rating
-        `,
-      )
+  `
+    domain_id,
+    rating,
+    confidence,
+    evidence_count,
+    estimate_status
+  `,
+)
+      
       .eq(
         "user_id",
         userId,
@@ -804,18 +812,35 @@ async function loadEditorialMissionCandidates({
   }
 
   const domainRatingMap =
-    new Map(
-      (
-        domainRatings ?? []
-      ).map(
-        (rating) => [
-          rating.domain_id,
-          Number(
+  new Map(
+    (
+      domainRatings ?? []
+    ).map(
+      (rating) => [
+        rating.domain_id,
+
+        trustedDomainRatingV1({
+          rating:
             rating.rating,
-          ),
-        ],
-      ),
-    );
+
+          confidence:
+            rating.confidence,
+
+          evidenceCount:
+            rating.evidence_count,
+
+          estimateStatus:
+            rating.estimate_status ===
+              "established"
+              ? "established"
+              : rating.estimate_status ===
+                  "initial_estimate"
+                ? "initial_estimate"
+                : null,
+        }),
+      ],
+    ),
+  );
 
   // ==========================================================
   // 10. Recent Missions

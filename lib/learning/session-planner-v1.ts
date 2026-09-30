@@ -165,9 +165,11 @@ function clamp(
 function roundScore(
   value: number,
 ) {
-  return Math.round(
-    value * 1000,
-  ) / 1000;
+  return (
+    Math.round(
+      value * 1000,
+    ) / 1000
+  );
 }
 
 function safeDateMs(
@@ -255,8 +257,8 @@ export function ratingToTargetDifficultyV1(
     );
 
   let best:
-  (typeof DIFFICULTY_RATING_ANCHORS)[number] =
-    DIFFICULTY_RATING_ANCHORS[0];
+    (typeof DIFFICULTY_RATING_ANCHORS)[number] =
+      DIFFICULTY_RATING_ANCHORS[0];
 
   let bestDistance =
     Math.abs(
@@ -287,6 +289,36 @@ export function ratingToTargetDifficultyV1(
   }
 
   return best.difficulty;
+}
+
+function candidateTargetDifficulty({
+  candidate,
+  globalRating,
+}: {
+  candidate:
+    MissionCandidateV1;
+
+  globalRating:
+    number;
+}) {
+  const rating =
+    candidate.domainRating ??
+    globalRating;
+
+  return {
+    rating,
+
+    difficulty:
+      ratingToTargetDifficultyV1(
+        rating,
+      ),
+
+    source:
+      candidate.domainRating !==
+      null
+        ? "domain"
+        : "global",
+  } as const;
 }
 
 // ============================================================
@@ -364,21 +396,66 @@ function reviewErrorPressure(
   candidate:
     MissionCandidateV1,
 ) {
+  const successfulReviews =
+    Math.max(
+      0,
+      candidate
+        .successfulReviews,
+    );
+
+  const failedReviews =
+    Math.max(
+      0,
+      candidate
+        .failedReviews,
+    );
+
   const total =
-    candidate
-      .successfulReviews +
-    candidate
-      .failedReviews;
+    successfulReviews +
+    failedReviews;
 
   if (
-    total === 0
+    total === 0 ||
+    failedReviews === 0
   ) {
     return 0;
   }
 
+  // Two complementary signals:
+  //
+  // 1. Failure ratio
+  //    1 failure / 1 review = high ratio
+  //
+  // 2. Failure volume
+  //    repeated failures create more urgency
+  //
+  // Therefore:
+  //
+  // 1/1 failure < 6/6 failures
+  //
+  // while keeping the signal bounded.
+
+  const failureRatio =
+    clamp(
+      failedReviews /
+        total,
+      0,
+      1,
+    );
+
+  const failureVolume =
+    clamp(
+      failedReviews /
+        4,
+      0,
+      1,
+    );
+
   return clamp(
-    candidate.failedReviews /
-      total,
+    failureRatio *
+      0.7 +
+      failureVolume *
+        0.3,
     0,
     1,
   );
@@ -735,23 +812,28 @@ function scoreConsolidation({
 
 function scoreProgression({
   candidate,
-  targetDifficulty,
-  now,
   globalRating,
+  now,
   selectedDomainIds,
 }: {
   candidate:
     MissionCandidateV1;
 
-  targetDifficulty: number;
+  globalRating:
+    number;
 
-  now: string;
-
-  globalRating: number;
+  now:
+    string;
 
   selectedDomainIds:
     Set<string>;
 }) {
+  const target =
+    candidateTargetDifficulty({
+      candidate,
+      globalRating,
+    });
+
   const unseenBonus =
     isUnseen(
       candidate,
@@ -762,7 +844,7 @@ function scoreProgression({
   const score =
     difficultyFit(
       candidate.baseDifficulty,
-      targetDifficulty,
+      target.difficulty,
     ) *
       3 +
 
@@ -801,29 +883,38 @@ function scoreProgression({
     ) *
       1.4;
 
-  return score;
+  return {
+    score,
+
+    targetDifficulty:
+      target.difficulty,
+  };
 }
 
 function scoreDiscovery({
   candidate,
-  targetDifficulty,
   globalRating,
   selectedDomainIds,
 }: {
   candidate:
     MissionCandidateV1;
 
-  targetDifficulty: number;
-
-  globalRating: number;
+  globalRating:
+    number;
 
   selectedDomainIds:
     Set<string>;
 }) {
+  const target =
+    candidateTargetDifficulty({
+      candidate,
+      globalRating,
+    });
+
   const score =
     difficultyFit(
       candidate.baseDifficulty,
-      targetDifficulty,
+      target.difficulty,
     ) *
       2.5 +
 
@@ -849,22 +940,34 @@ function scoreDiscovery({
     ) *
       1.6;
 
-  return score;
+  return {
+    score,
+
+    targetDifficulty:
+      target.difficulty,
+  };
 }
 
 function scoreSurprise({
   candidate,
-  targetDifficulty,
+  globalRating,
   selectedDomainIds,
 }: {
   candidate:
     MissionCandidateV1;
 
-  targetDifficulty: number;
+  globalRating:
+    number;
 
   selectedDomainIds:
     Set<string>;
 }) {
+  const target =
+    candidateTargetDifficulty({
+      candidate,
+      globalRating,
+    });
+
   const notPreferredBonus =
     candidate
       .domainPreferencePosition ===
@@ -875,7 +978,7 @@ function scoreSurprise({
   const score =
     difficultyFit(
       candidate.baseDifficulty,
-      targetDifficulty,
+      target.difficulty,
     ) *
       2 +
 
@@ -897,7 +1000,12 @@ function scoreSurprise({
     ) *
       1.8;
 
-  return score;
+  return {
+    score,
+
+    targetDifficulty:
+      target.difficulty,
+  };
 }
 
 // ============================================================
@@ -907,7 +1015,6 @@ function scoreSurprise({
 function rankCandidates({
   candidates,
   intention,
-  targetDifficulty,
   context,
   selectedDomainIds,
 }: {
@@ -916,8 +1023,6 @@ function rankCandidates({
 
   intention:
     SessionIntentionV1;
-
-  targetDifficulty: number;
 
   context:
     SessionPlannerContextV1;
@@ -961,65 +1066,116 @@ function rankCandidates({
         (candidate) => {
           let score = 0;
 
+          let candidateTargetDifficultyValue =
+            ratingToTargetDifficultyV1(
+              context.globalRating,
+            );
+
           switch (
             intention
           ) {
-            case "consolidation":
+            case "consolidation": {
               score =
                 scoreConsolidation({
                   candidate,
+
                   now:
                     context.now,
+
                   globalRating:
                     context.globalRating,
+
                   selectedDomainIds,
                 });
 
-              break;
+              candidateTargetDifficultyValue =
+                candidateTargetDifficulty({
+                  candidate,
 
-            case "progression":
-              score =
+                  globalRating:
+                    context.globalRating,
+                }).difficulty;
+
+              break;
+            }
+
+            case "progression": {
+              const progression =
                 scoreProgression({
                   candidate,
-                  targetDifficulty,
+
                   now:
                     context.now,
+
                   globalRating:
                     context.globalRating,
+
                   selectedDomainIds,
                 });
 
-              break;
-
-            case "discovery":
               score =
+                progression.score;
+
+              candidateTargetDifficultyValue =
+                progression
+                  .targetDifficulty;
+
+              break;
+            }
+
+            case "discovery": {
+              const discovery =
                 scoreDiscovery({
                   candidate,
-                  targetDifficulty,
+
                   globalRating:
                     context.globalRating,
+
                   selectedDomainIds,
                 });
 
-              break;
-
-            case "surprise":
               score =
+                discovery.score;
+
+              candidateTargetDifficultyValue =
+                discovery
+                  .targetDifficulty;
+
+              break;
+            }
+
+            case "surprise": {
+              const surprise =
                 scoreSurprise({
                   candidate,
-                  targetDifficulty,
+
+                  globalRating:
+                    context.globalRating,
+
                   selectedDomainIds,
                 });
 
+              score =
+                surprise.score;
+
+              candidateTargetDifficultyValue =
+                surprise
+                  .targetDifficulty;
+
               break;
+            }
           }
 
           return {
             candidate,
+
             score:
               roundScore(
                 score,
               ),
+
+            targetDifficulty:
+              candidateTargetDifficultyValue,
           };
         },
       )
@@ -1048,6 +1204,7 @@ function rankCandidates({
 
   return {
     ranked,
+
     candidateCount:
       eligible.length,
   };
@@ -1261,6 +1418,9 @@ export function planExpressSessionV1({
       DEFAULT_MAX_SLOTS,
     );
 
+  // Global difficulty remains useful as the Session-level
+  // reference value and as fallback when a Domain KR
+  // is unavailable.
   const targetDifficulty =
     ratingToTargetDifficultyV1(
       context.globalRating,
@@ -1298,6 +1458,9 @@ export function planExpressSessionV1({
 
     let selectedScore = 0;
 
+    let selectedTargetDifficulty =
+      targetDifficulty;
+
     let actualIntention:
       SessionIntentionV1 =
       requestedIntention;
@@ -1324,6 +1487,7 @@ export function planExpressSessionV1({
     ) {
       const {
         ranked,
+
         candidateCount:
           eligibleCount,
       } =
@@ -1332,8 +1496,6 @@ export function planExpressSessionV1({
             available,
 
           intention,
-
-          targetDifficulty,
 
           context,
 
@@ -1353,6 +1515,10 @@ export function planExpressSessionV1({
 
       selectedScore =
         ranked[0].score;
+
+      selectedTargetDifficulty =
+        ranked[0]
+          .targetDifficulty;
 
       actualIntention =
         intention;
@@ -1406,17 +1572,23 @@ export function planExpressSessionV1({
       selectionReason:
         buildSelectionReason({
           requestedIntention,
+
           actualIntention,
+
           candidate:
             selected,
-          targetDifficulty,
+
+          targetDifficulty:
+            selectedTargetDifficulty,
+
           now:
             context.now,
         }),
 
       candidateCount,
 
-      targetDifficulty,
+      targetDifficulty:
+        selectedTargetDifficulty,
     });
   }
 
@@ -1424,6 +1596,8 @@ export function planExpressSessionV1({
     engineVersion:
       SESSION_ENGINE_VERSION,
 
+    // Session-level reference difficulty.
+    // Individual slots may now use their Domain KR.
     targetDifficulty,
 
     requestedSlotCount:
