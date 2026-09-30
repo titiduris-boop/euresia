@@ -69,7 +69,13 @@ export type MissionCandidateV1 = {
 
   domainRating: number | null;
 
+  // Legacy fallback for callers without detailed history.
   completedRecently: boolean;
+  lastCompletedAt?: string | null;
+  /** Completions in the rolling seven-day window. */
+  recentCompletionCount?: number;
+  /** All completed editorial missions in this domain over seven days. */
+  recentDomainCompletionCount?: number;
 };
 
 export type SessionPlannerContextV1 = {
@@ -229,7 +235,9 @@ function isSeen(
   return (
     candidate.mastery !== null ||
     candidate.confidence !== null ||
-    candidate.lastSeenAt !== null
+    candidate.lastSeenAt !== null ||
+    candidate.lastCompletedAt != null ||
+    (candidate.recentCompletionCount ?? 0) > 0
   );
 }
 
@@ -510,43 +518,37 @@ function recencyPenalty(
     MissionCandidateV1,
   now: string,
 ) {
-  if (
-    candidate.completedRecently
-  ) {
-    return 1;
+  const completed = safeDateMs(candidate.lastCompletedAt ?? null);
+  const seen = safeDateMs(candidate.lastSeenAt);
+  const lastActivityMs = completed === null ? seen : seen === null ? completed : Math.max(completed, seen);
+  // Detailed completion history supersedes the old seven-day boolean.
+  const legacyRecent = candidate.lastCompletedAt === undefined && candidate.completedRecently;
+  let penalty = 0;
+  if (legacyRecent) {
+    penalty = 1;
+  } else if (lastActivityMs !== null) {
+    const days = daysBetween(new Date(lastActivityMs).toISOString(), now);
+    penalty = days < 1 ? 1 : days < 3 ? 0.65 : days < 7 ? 0.3 : 0;
   }
 
-  if (
-    !candidate.lastSeenAt
-  ) {
-    return 0;
-  }
+  // Only an actually due review (not tomorrow's preview) softens repetition.
+  return penalty * dueRepetitionMultiplier(candidate, now);
+}
 
-  const days =
-    daysBetween(
-      candidate.lastSeenAt,
-      now,
-    );
+function dueRepetitionMultiplier(candidate: MissionCandidateV1, now: string) {
+  const due = safeDateMs(candidate.nextReviewAt);
+  const current = safeDateMs(now);
+  return due !== null && current !== null && due <= current ? 0.25 : 1;
+}
 
-  if (
-    days < 1
-  ) {
-    return 1;
-  }
+function boundedHistoryCount(value: number | undefined) {
+  return Number.isFinite(value) ? clamp(value ?? 0, 0, 4) : 0;
+}
 
-  if (
-    days < 3
-  ) {
-    return 0.65;
-  }
-
-  if (
-    days < 7
-  ) {
-    return 0.3;
-  }
-
-  return 0;
+function recentHistoryPenalty(candidate: MissionCandidateV1, now: string) {
+  const extraCompletions = Math.max(0, boundedHistoryCount(candidate.recentCompletionCount) - 1);
+  return extraCompletions * 0.3 * dueRepetitionMultiplier(candidate, now)
+    + boundedHistoryCount(candidate.recentDomainCompletionCount) / 4 * 0.35;
 }
 
 function dueSignal(
@@ -1166,6 +1168,8 @@ function rankCandidates({
             }
           }
 
+          score -= recentHistoryPenalty(candidate, context.now);
+
           return {
             candidate,
 
@@ -1384,7 +1388,7 @@ function buildSelectionReason({
   }
 
   if (
-    candidate.completedRecently
+    recencyPenalty(candidate, now) > 0
   ) {
     reasons.push(
       "recent_penalty",

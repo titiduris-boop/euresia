@@ -33,100 +33,27 @@ async function ensureMissionCompletionXp(
   userId: string,
   missionRunId: string,
 ) {
-  // ------------------------------------------------------
-  // Create immutable XP event.
-  //
-  // mission_run_id is UNIQUE, so a Mission can award
-  // XP only once.
-  // ------------------------------------------------------
+  // The DB lock covers eligibility + insertion, including concurrent runs.
+  // The stored completion time keeps retries from bypassing the cooldown.
+  const { data, error } = await admin.rpc("ensure_mission_completion_xp_v1", {
+    p_user_id: userId,
+    p_mission_run_id: missionRunId,
+    p_amount: MISSION_COMPLETED_XP,
+    p_model_version: XP_MODEL_VERSION,
+  }).single<{
+    xp_awarded: number;
+    xp_event_created: boolean;
+    total_xp: number | string;
+  }>();
 
-  const {
-    error: xpInsertError,
-  } = await admin
-    .from("xp_events")
-    .insert({
-      user_id: userId,
-
-      event_type:
-        "mission_completed",
-
-      mission_run_id:
-        missionRunId,
-
-      amount:
-        MISSION_COMPLETED_XP,
-
-      metadata: {
-        model_version:
-          XP_MODEL_VERSION,
-      },
-    });
-
-  let xpEventCreated = true;
-
-  if (xpInsertError) {
-    // PostgreSQL unique violation.
-    //
-    // XP already exists for this Mission.
-    // This is fine: the endpoint stays idempotent.
-
-    if (
-      xpInsertError.code ===
-      "23505"
-    ) {
-      xpEventCreated = false;
-    } else {
-      throw xpInsertError;
-    }
+  if (error || !data) {
+    throw error ?? new Error("Unable to ensure mission completion XP");
   }
-
-  // ------------------------------------------------------
-  // Compute total XP from immutable events.
-  // ------------------------------------------------------
-
-  const {
-    data: xpEvents,
-    error: xpEventsError,
-  } = await admin
-    .from("xp_events")
-    .select("amount")
-    .eq(
-      "user_id",
-      userId,
-    );
-
-  if (
-    xpEventsError ||
-    !xpEvents
-  ) {
-    throw (
-      xpEventsError ??
-      new Error(
-        "Unable to load XP events",
-      )
-    );
-  }
-
-  const totalXp =
-    xpEvents.reduce(
-      (
-        total,
-        event,
-      ) =>
-        total +
-        Number(
-          event.amount,
-        ),
-      0,
-    );
 
   return {
-    xpAwarded:
-      MISSION_COMPLETED_XP,
-
-    xpEventCreated,
-
-    totalXp,
+    xpAwarded: Number(data.xp_awarded),
+    xpEventCreated: data.xp_event_created,
+    totalXp: Number(data.total_xp),
   };
 }
 
