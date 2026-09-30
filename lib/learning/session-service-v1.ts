@@ -852,45 +852,43 @@ async function loadEditorialMissionCandidates({
       RECENT_MISSION_DAYS,
     );
 
-  const {
-    data: recentRuns,
-    error: recentRunsError,
-  } =
-    await admin
-      .from(
-        "mission_runs",
-      )
-      .select(
-        "mission_id",
-      )
-      .eq(
-        "user_id",
-        userId,
-      )
-      .eq(
-        "status",
-        "completed",
-      )
-      .gte(
-        "completed_at",
-        recentThreshold,
-      );
-
-  if (
-    recentRunsError
-  ) {
-    throw recentRunsError;
+  // Paginate: Supabase's default row limit must not hide repeated runs.
+  const historyByMission = new Map<string, { lastCompletedAt: string; count: number }>();
+  const pageSize = 1000;
+  for (let offset = 0; ; offset += pageSize) {
+    const { data: runs, error } = await admin
+      .from("mission_runs")
+      .select("id, mission_id, completed_at")
+      .eq("user_id", userId)
+      .eq("status", "completed")
+      .gte("completed_at", recentThreshold)
+      .lte("completed_at", now.toISOString())
+      .order("completed_at", { ascending: false })
+      .order("id", { ascending: false })
+      .range(offset, offset + pageSize - 1);
+    if (error) throw error;
+    for (const run of runs ?? []) {
+      if (!run.completed_at) continue;
+      const previous = historyByMission.get(run.mission_id);
+      historyByMission.set(run.mission_id, {
+        lastCompletedAt: previous?.lastCompletedAt ?? run.completed_at,
+        count: Math.min(4, (previous?.count ?? 0) + 1),
+      });
+    }
+    if (!runs || runs.length < pageSize) break;
   }
 
-  const recentMissionIds =
-    new Set(
-      (
-        recentRuns ?? []
-      ).map(
-        (run) =>
-          run.mission_id,
-      ),
-    );
+  // Exposure includes completed editorial missions in partial/standalone sessions.
+  // Count completions, not merely the number of domains present in a session.
+  const historyByDomain = new Map<string, number>();
+  for (const { mission, node } of editorial) {
+    const chapter = chapterMap.get(node.chapter_id);
+    const theme = chapter ? themeMap.get(chapter.theme_id) : null;
+    if (!theme) continue;
+    historyByDomain.set(theme.domain_id, Math.min(4,
+      (historyByDomain.get(theme.domain_id) ?? 0) + (historyByMission.get(mission.id)?.count ?? 0),
+    ));
+  }
 
   // ==========================================================
   // 11. Build planner candidates
@@ -1045,10 +1043,10 @@ async function loadEditorialMissionCandidates({
             )
           : null,
 
-      completedRecently:
-        recentMissionIds.has(
-          mission.id,
-        ),
+      completedRecently: historyByMission.has(mission.id),
+      lastCompletedAt: historyByMission.get(mission.id)?.lastCompletedAt ?? null,
+      recentCompletionCount: historyByMission.get(mission.id)?.count ?? 0,
+      recentDomainCompletionCount: historyByDomain.get(theme.domain_id) ?? 0,
     });
   }
 
