@@ -13,7 +13,7 @@ export function ExpressMissionContext({ context }: { context: MissionContext }) 
         <p className="text-sm font-medium">
           Session Express · Mission {context.position} sur {context.totalSlots}
         </p>
-        <Badge variant="outline">{intention.label}</Badge>
+        <Badge variant="outline">Objectif : {intention.label}</Badge>
       </div>
       <p className="text-sm leading-6 text-muted-foreground">{intention.description}</p>
     </section>
