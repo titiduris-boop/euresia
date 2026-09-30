@@ -1,4 +1,5 @@
 import { buildExpressMissionSummaries } from "@/lib/learning/express-session-presentation";
+import { getExpressSessionRewards } from "@/lib/gamification/express-session-rewards-v1";
 
 import {
   NextResponse,
@@ -467,7 +468,14 @@ export async function POST(
         sessionRuns,
       );
 
+      const rewards = await getExpressSessionRewards({
+        admin,
+        userId: user.id,
+        missionRunIds: sessionRuns.map((run) => run.id),
+      });
+
       return NextResponse.json({
+        ...rewards,
         sessionId:
           session.id,
 
