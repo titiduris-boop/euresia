@@ -174,6 +174,32 @@ stockage. L'interface montre titres, intentions pédagogiques et position dans l
 session, sans afficher ces valeurs. Leur présence dans une URL ou payload API ne
 constitue pas un affichage pédagogique.
 
+## Navigation Express et vérification navigateur
+
+Après création ou reprise, le launcher utilise `window.location.replace` vers
+`/express/continue?sessionId=…` : l'entrée `/express` est remplacée pour empêcher
+Retour de restaurer son état « Préparation... » depuis le back-forward cache.
+`/express/continue` utilise déjà `router.replace` vers la Mission. La completion
+d'une Mission de session utilise également `window.location.replace` vers la suite.
+Ces transitions conservent le même `sessionId` et les endpoints de reprise existants.
+
+Vérification humaine ciblée, avec le back-forward cache du navigateur activé :
+
+1. Depuis l'accueil, ouvrir `/express`, cliquer sur « Jouer », terminer la Mission 1
+   et attendre la Mission 2.
+2. Utiliser Retour : l'entrée du launcher utilisée au démarrage et l'écran
+   `/express/continue` ne doivent pas réapparaître. Aucun bouton ne doit rester
+   figé sur « Préparation... ».
+3. Utiliser Suivant pour revenir à la Mission 2, puis la rafraîchir : elle doit
+   reprendre le même run. Vérifier les identifiants de session/run dans les réponses
+   réseau et l'absence de nouveau run pour ce slot.
+4. Revenir à l'accueil, rouvrir `/express` et cliquer sur « Jouer » : la session
+   active et le run de la Mission 2 doivent être repris avec les mêmes identifiants.
+   Répéter Retour/Suivant pour vérifier aussi le lancement par reprise.
+
+La suite locale lifecycle couvre la reprise idempotente des sessions/runs ; la
+restauration réelle du back-forward cache nécessite cette vérification navigateur.
+
 ## Calibration temporelle
 
 Cible nominale : **trois minutes**. Sur les 50 contenus approuvés locaux, le test
