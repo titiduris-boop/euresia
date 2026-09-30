@@ -25,6 +25,14 @@ export function trustedDomainRatingV1({
   estimateStatus,
 }: DomainRatingTrustInputV1):
   number | null {
+  // Number(null) and Number("") are zero, but a missing value is not a KR.
+  if (
+    (typeof rating !== "number" && typeof rating !== "string") ||
+    (typeof rating === "string" && rating.trim() === "")
+  ) {
+    return null;
+  }
+
   const parsedRating =
     Number(
       rating,
