@@ -69,10 +69,12 @@ export function ExpressSessionLauncher() {
       const session =
         data as ExpressSessionResponse;
 
-      window.location.href =
+      // Replace the launcher so Back cannot restore its loading state from bfcache.
+      window.location.replace(
         `/express/continue?sessionId=${encodeURIComponent(
           session.sessionId,
-        )}`;
+        )}`,
+      );
     } catch (err) {
       console.error("Unable to prepare Express session", err);
       setError("Impossible de préparer la session. Réessaie dans un instant.");

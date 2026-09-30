@@ -263,6 +263,7 @@ export async function POST(
         .from("session_slots")
         .select(`
           id,
+          position,
           mission_id,
           status
         `)
@@ -308,6 +309,42 @@ export async function POST(
       }
 
       if (activeSlot) {
+        // Direct starts must obey the same order as /express-v1/next.
+        // Mission runs are authoritative; a stale slot cache cannot unlock
+        // a later mission before the previous one is actually completed.
+        const { data: earlierSlots, error: earlierSlotsError } = await admin
+          .from("session_slots")
+          .select("id, mission_id")
+          .eq("learning_session_id", activeSession.id)
+          .lt("position", activeSlot.position);
+
+        if (earlierSlotsError || !earlierSlots) {
+          throw earlierSlotsError ?? new Error("Unable to validate Express order");
+        }
+
+        if (earlierSlots.length > 0) {
+          const { data: completedRuns, error: completedRunsError } = await admin
+            .from("mission_runs")
+            .select("session_slot_id, mission_id")
+            .eq("user_id", user.id)
+            .eq("learning_session_id", activeSession.id)
+            .eq("status", "completed")
+            .in("session_slot_id", earlierSlots.map((slot) => slot.id));
+
+          if (completedRunsError || !completedRuns) {
+            throw completedRunsError ?? new Error("Unable to validate earlier Mission runs");
+          }
+
+          if (earlierSlots.some((slot) => !completedRuns.some((run) =>
+            run.session_slot_id === slot.id && run.mission_id === slot.mission_id
+          ))) {
+            return NextResponse.json(
+              { error: "Earlier Express missions must be completed first" },
+              { status: 409 },
+            );
+          }
+        }
+
         learningSessionId =
           activeSession.id;
 
