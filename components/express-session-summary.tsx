@@ -16,9 +16,6 @@ export function ExpressSessionSummary({ missions }: { missions: ExpressMissionSu
               <Badge variant="outline">{getExpressIntention(mission.intention).label}</Badge>
             </div>
             <p className="break-words font-medium">{mission.title}</p>
-            <p className="text-sm text-muted-foreground">
-              {mission.correctAnswers} sur {mission.totalAnswers} réponses correctes
-            </p>
           </li>
         ))}
       </ol>

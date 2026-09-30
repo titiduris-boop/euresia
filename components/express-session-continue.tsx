@@ -2,6 +2,7 @@
 
 import { ExpressSessionSummary } from "@/components/express-session-summary";
 import { type ExpressMissionSummary } from "@/lib/learning/express-session-presentation";
+import type { ExpressSessionRewards } from "@/lib/gamification/express-session-rewards-v1";
 
 import {
   useEffect,
@@ -67,7 +68,7 @@ type ExpressInProgressResponse = {
   };
 };
 
-type ExpressCompletedResponse = {
+type ExpressCompletedResponse = ExpressSessionRewards & {
   missions: ExpressMissionSummary[];
   sessionId: string;
 
@@ -249,35 +250,44 @@ export function ExpressSessionContinue({
             missions de ta session.
           </p>
 
-          <div className="grid grid-cols-2 gap-4">
-            <div className="rounded-lg border p-4">
-              <p className="text-sm text-muted-foreground">
-                Réponses
-              </p>
-
-              <p className="mt-1 text-2xl font-semibold">
-                {
-                  completion.correctAnswers
-                }
-                /
-                {
-                  completion.totalAnswers
-                }
-              </p>
-            </div>
-
-            <div className="rounded-lg border p-4">
-              <p className="text-sm text-muted-foreground">
-                Réussite
-              </p>
-
-              <p className="mt-1 text-2xl font-semibold">
-                {successRate}%
-              </p>
-            </div>
-          </div>
-
           <ExpressSessionSummary missions={completion.missions} />
+
+          <section aria-labelledby="session-xp-title" className="rounded-lg border p-4">
+            <h2 id="session-xp-title" className="text-sm text-muted-foreground">XP gagnés pendant cette session</h2>
+            <p className="mt-1 text-2xl font-semibold">+{completion.xpAwarded} XP</p>
+            <p className="mt-2 text-sm text-muted-foreground">
+              Les XP reflètent ton activité. Le Knowledge Rating mesure tes connaissances.
+            </p>
+          </section>
+
+          <section aria-labelledby="session-streak-title" className="space-y-1">
+            <h2 id="session-streak-title" className="font-medium">Ta régularité</h2>
+            <p className="text-sm text-muted-foreground">
+              🔥 {completion.streak.currentStreak} jour{completion.streak.currentStreak > 1 ? "s" : ""} de série quotidienne
+            </p>
+          </section>
+
+          <section aria-labelledby="session-level-title" className="space-y-2">
+            <h2 id="session-level-title" className="font-medium">Niveau {completion.playerProgress.level}</h2>
+            <p className="text-sm text-muted-foreground">
+              {completion.totalXp} XP au total · Encore {completion.playerProgress.xpRemaining} XP avant le prochain niveau
+            </p>
+            <div
+              role="progressbar"
+              aria-label="Progression vers le prochain niveau"
+              aria-valuemin={0}
+              aria-valuemax={completion.playerProgress.xpNeededForLevel}
+              aria-valuenow={completion.playerProgress.xpIntoLevel}
+              className="h-2 overflow-hidden rounded-full bg-muted"
+            >
+              <div className="h-full bg-foreground" style={{ width: `${completion.playerProgress.progress * 100}%` }} />
+            </div>
+          </section>
+
+          <details className="text-sm text-muted-foreground">
+            <summary className="cursor-pointer">Bilan des réponses</summary>
+            <p className="mt-2">{completion.correctAnswers} sur {completion.totalAnswers} réponses correctes · {successRate}% de réussite</p>
+          </details>
 
           <Button
             className="w-full"
