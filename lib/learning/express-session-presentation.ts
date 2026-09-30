@@ -6,7 +6,7 @@ export const EXPRESS_INTENTIONS = {
   },
   progression: {
     label: "Progression",
-    description: "Approfondis une connaissance en cours d’apprentissage.",
+    description: "Apprends une connaissance adaptée à ton niveau.",
   },
   discovery: {
     label: "Découverte",
