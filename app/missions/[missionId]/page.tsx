@@ -1,3 +1,5 @@
+import { type ExpressMissionContext } from "@/lib/learning/express-session-presentation";
+
 import {
   Suspense,
 } from "react";
@@ -79,6 +81,42 @@ async function MissionContent({
     redirect(
       "/auth/login",
     );
+  }
+
+  // Read the persisted intention for this user's V1 session.
+  let sessionContext: ExpressMissionContext | null = null;
+
+  if (sessionId) {
+    const { data: session, error: sessionError } = await supabase
+      .from("learning_sessions")
+      .select("id")
+      .eq("id", sessionId)
+      .eq("user_id", user.id)
+      .eq("session_type", "express")
+      .eq("engine_version", "v1")
+      .in("status", ["planned", "in_progress", "completed"])
+      .maybeSingle();
+
+    if (sessionError) throw new Error("Unable to load Express session");
+    if (!session) redirect("/express");
+
+    const { data: slots, error: slotsError } = await supabase
+      .from("session_slots")
+      .select("mission_id, position, intention, status")
+      .eq("learning_session_id", session.id)
+      .order("position", { ascending: true });
+
+    if (slotsError || !slots) throw new Error("Unable to load Express context");
+    const currentSlot = slots.find((slot) => slot.status !== "completed");
+    if (!currentSlot || currentSlot.mission_id !== missionId) {
+      redirect(`/express/continue?sessionId=${encodeURIComponent(sessionId)}`);
+    }
+
+    sessionContext = {
+      position: currentSlot.position,
+      totalSlots: slots.length,
+      intention: currentSlot.intention,
+    };
   }
 
   // -------------------------------------------------------
@@ -352,6 +390,7 @@ async function MissionContent({
       }}
       steps={steps}
       sessionId={sessionId}
+      sessionContext={sessionContext}
     />
   );
 }

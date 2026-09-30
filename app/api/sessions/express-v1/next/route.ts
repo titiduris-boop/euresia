@@ -1,3 +1,5 @@
+import { buildExpressMissionSummaries } from "@/lib/learning/express-session-presentation";
+
 import {
   NextResponse,
 } from "next/server";
@@ -452,6 +454,19 @@ export async function POST(
           0,
         );
 
+      const { data: workedMissions, error: workedMissionsError } = await admin
+        .from("missions")
+        .select("id, title")
+        .in("id", slots.map((slot) => slot.mission_id));
+
+      if (workedMissionsError) throw workedMissionsError;
+
+      const missions = buildExpressMissionSummaries(
+        slots,
+        workedMissions ?? [],
+        sessionRuns,
+      );
+
       return NextResponse.json({
         sessionId:
           session.id,
@@ -472,6 +487,8 @@ export async function POST(
 
         totalSlots:
           slots.length,
+
+        missions,
 
         correctAnswers:
           totalCorrect,

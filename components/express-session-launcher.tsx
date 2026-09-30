@@ -62,10 +62,7 @@ export function ExpressSessionLauncher() {
 
       if (!response.ok) {
         throw new Error(
-          "error" in data &&
-            data.error
-            ? data.error
-            : "Impossible de préparer la session",
+          "Impossible de préparer la session. Réessaie dans un instant.",
         );
       }
 
@@ -77,11 +74,8 @@ export function ExpressSessionLauncher() {
           session.sessionId,
         )}`;
     } catch (err) {
-      setError(
-        err instanceof Error
-          ? err.message
-          : "Impossible de préparer la session",
-      );
+      console.error("Unable to prepare Express session", err);
+      setError("Impossible de préparer la session. Réessaie dans un instant.");
 
       setIsLoading(false);
     }

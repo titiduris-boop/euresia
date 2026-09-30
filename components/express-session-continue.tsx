@@ -1,5 +1,8 @@
 "use client";
 
+import { ExpressSessionSummary } from "@/components/express-session-summary";
+import { type ExpressMissionSummary } from "@/lib/learning/express-session-presentation";
+
 import {
   useEffect,
   useState,
@@ -65,6 +68,7 @@ type ExpressInProgressResponse = {
 };
 
 type ExpressCompletedResponse = {
+  missions: ExpressMissionSummary[];
   sessionId: string;
 
   sessionStatus:
@@ -159,10 +163,7 @@ export function ExpressSessionContinue({
 
         if (!response.ok) {
           throw new Error(
-            "error" in data &&
-              data.error
-              ? data.error
-              : "Impossible de poursuivre la session",
+            "Impossible de poursuivre la session. Réessaie dans un instant.",
           );
         }
 
@@ -197,11 +198,8 @@ export function ExpressSessionContinue({
           return;
         }
 
-        setError(
-          err instanceof Error
-            ? err.message
-            : "Impossible de poursuivre la session",
-        );
+        console.error("Unable to continue Express session", err);
+        setError("Impossible de poursuivre la session. Réessaie dans un instant.");
       }
     }
 
@@ -279,6 +277,8 @@ export function ExpressSessionContinue({
             </div>
           </div>
 
+          <ExpressSessionSummary missions={completion.missions} />
+
           <Button
             className="w-full"
             size="lg"
@@ -343,8 +343,7 @@ export function ExpressSessionContinue({
 
       <CardContent>
         <p className="text-sm text-muted-foreground">
-          Le moteur adapte la suite à
-          ta progression.
+          Ta prochaine mission arrive…
         </p>
       </CardContent>
     </Card>
