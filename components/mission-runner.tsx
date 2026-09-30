@@ -1,5 +1,8 @@
 "use client";
 
+import { ExpressMissionContext } from "@/components/express-mission-context";
+import { type ExpressMissionContext as SessionContext } from "@/lib/learning/express-session-presentation";
+
 import {
   useEffect,
   useRef,
@@ -166,6 +169,8 @@ type Props = {
 
   sessionId?:
     string | null;
+
+  sessionContext?: SessionContext | null;
 };
 
 const ROLE_LABELS: Record<
@@ -205,6 +210,7 @@ export function MissionRunner({
   mission,
   steps,
   sessionId = null,
+  sessionContext = null,
 }: Props) {
   const [
     missionRunId,
@@ -367,10 +373,7 @@ export function MissionRunner({
 
         if (!response.ok) {
           throw new Error(
-            "error" in data &&
-              data.error
-              ? data.error
-              : "Impossible de démarrer la mission",
+            "Impossible de démarrer la mission. Réessaie dans un instant.",
           );
         }
 
@@ -389,11 +392,8 @@ export function MissionRunner({
         if (
           !cancelled
         ) {
-          setStartError(
-            err instanceof Error
-              ? err.message
-              : "Impossible de démarrer la mission",
-          );
+          console.error("Unable to start mission", err);
+          setStartError("Impossible de démarrer la mission. Réessaie dans un instant.");
         }
       } finally {
         if (
@@ -493,7 +493,7 @@ export function MissionRunner({
         <CardContent>
           <p className="text-sm text-red-500">
             {startError ??
-              "Mission run introuvable."}
+              "Impossible de démarrer la mission."}
           </p>
         </CardContent>
       </Card>
@@ -585,15 +585,16 @@ export function MissionRunner({
         }
 
         throw new Error(
-          "error" in data &&
-            data.error
-            ? data.error
-            : "Impossible de terminer la mission",
+          "Impossible de terminer la mission. Réessaie dans un instant.",
         );
       }
 
       const completion =
         data as MissionCompletionResponse;
+
+      if (sessionId) {
+        window.location.replace(`/express/continue?sessionId=${encodeURIComponent(sessionId)}`);
+      }
 
       setMissionCompletion(
         completion,
@@ -603,11 +604,8 @@ export function MissionRunner({
         true,
       );
     } catch (err) {
-      setError(
-        err instanceof Error
-          ? err.message
-          : "Impossible de terminer la mission",
-      );
+      console.error("Mission request failed", err);
+      setError("Impossible de terminer la mission. Réessaie dans un instant.");
     } finally {
       setIsCompleting(
         false,
@@ -623,6 +621,24 @@ export function MissionRunner({
     isFinished &&
     missionCompletion
   ) {
+    if (sessionId) {
+      return (
+        <div className="space-y-4" role="status">
+          {sessionContext && <ExpressMissionContext context={sessionContext} />}
+          <Card>
+            <CardHeader>
+              <CardTitle>Mission terminée</CardTitle>
+              <CardDescription>
+                {sessionContext && sessionContext.position === sessionContext.totalSlots
+                  ? "Préparation du bilan de ta session…"
+                  : "Préparation de ta prochaine mission…"}
+              </CardDescription>
+            </CardHeader>
+          </Card>
+        </div>
+      );
+    }
+
     const finalLearningState =
       [
         ...attemptResults,
@@ -822,21 +838,7 @@ export function MissionRunner({
                 </p>
 
                 <p className="mt-2 text-sm text-muted-foreground">
-                  Mastery dev :{" "}
-                  {Math.round(
-                    finalLearningState
-                      .mastery *
-                      100,
-                  )}
-                  %
-                  {" · "}
-                  Confidence dev :{" "}
-                  {Math.round(
-                    finalLearningState
-                      .confidence *
-                      100,
-                  )}
-                  %
+                  {getStateLabel(finalLearningState.state)}
                 </p>
               </div>
             )}
@@ -1041,10 +1043,7 @@ export function MissionRunner({
 
       if (!response.ok) {
         throw new Error(
-          "error" in data &&
-            data.error
-            ? data.error
-            : "Impossible de valider la réponse",
+          "Impossible de valider la réponse. Réessaie dans un instant.",
         );
       }
 
@@ -1087,11 +1086,8 @@ export function MissionRunner({
         }
       }
     } catch (err) {
-      setError(
-        err instanceof Error
-          ? err.message
-          : "Une erreur est survenue",
-      );
+      console.error("Mission request failed", err);
+      setError("Impossible de valider la réponse. Réessaie dans un instant.");
     } finally {
       setIsLoading(
         false,
@@ -1101,6 +1097,8 @@ export function MissionRunner({
 
   return (
     <div className="space-y-6">
+      {sessionContext && <ExpressMissionContext context={sessionContext} />}
+
       {/* Header */}
 
       <div className="space-y-3">
@@ -1193,11 +1191,7 @@ export function MissionRunner({
           <Card>
             <CardHeader>
               <CardDescription>
-                Difficulté{" "}
-                {
-                  interaction
-                    .baseDifficulty
-                }
+                {interaction.interactionType === "short_answer" ? "Écris ta réponse" : "Choisis ta réponse"}
               </CardDescription>
 
               <CardTitle className="text-2xl">
@@ -1233,7 +1227,7 @@ export function MissionRunner({
                             ? "default"
                             : "outline"
                         }
-                        className="h-auto justify-start px-4 py-4 text-left"
+                        className="h-auto justify-start whitespace-normal break-words px-4 py-4 text-left"
                         disabled={
                           Boolean(
                             result,
@@ -1432,28 +1426,6 @@ export function MissionRunner({
                             .state,
                         )}
                       </p>
-
-                      <p className="mt-1 text-xs text-muted-foreground">
-                        Mastery
-                        dev :{" "}
-                        {Math.round(
-                          result
-                            .learningState
-                            .mastery *
-                            100,
-                        )}
-                        %
-                        {" · "}
-                        Confidence
-                        dev :{" "}
-                        {Math.round(
-                          result
-                            .learningState
-                            .confidence *
-                            100,
-                        )}
-                        %
-                      </p>
                     </div>
                   )}
 
@@ -1461,6 +1433,13 @@ export function MissionRunner({
                     <p className="text-xs text-muted-foreground">
                       Suite...
                     </p>
+                  )}
+
+                  {result.isCorrect && error && (
+                    <Button className="w-full" disabled={isCompleting}
+                      onClick={() => { void completeMission(); }}>
+                      {isCompleting ? "Finalisation..." : "Réessayer de terminer la mission"}
+                    </Button>
                   )}
 
                   {!result.isCorrect && (
@@ -1485,7 +1464,9 @@ export function MissionRunner({
                       steps.length - 1
                         ? isCompleting
                           ? "Finalisation..."
-                          : "Voir mes résultats"
+                          : sessionId
+                            ? "Continuer la session"
+                            : "Voir mes résultats"
                         : "Continuer"}
                     </Button>
                   )}
