@@ -9,6 +9,7 @@ const root = new URL("../", import.meta.url);
 const state = { admin: null as unknown, user: { id: "player" } as { id: string } | null };
 (globalThis as Record<string, unknown>).__rewardsTest = state;
 const mocks: Record<string, string> = {
+  "server-only": "export {};",
   "next/server": "export const NextResponse = { json: (body, init) => Response.json(body, init) };",
   "@/lib/supabase/admin": "export const createAdminClient = () => globalThis.__rewardsTest.admin;",
   "@/lib/supabase/server": "export const createClient = async () => ({ auth: { getUser: async () => ({ data: { user: globalThis.__rewardsTest.user }, error: null }) } });",
@@ -63,6 +64,8 @@ const admin = {
     return query;
   },
   rpc(name: string, params: Row) {
+    // League economics run in their own PostgreSQL suite; XP assertions stay isolated.
+    if (name === "ensure_express_session_league_points_v1") return { single: async () => ({ data: { league_points_awarded: 25 }, error: null }) };
     assert.equal(name, "ensure_mission_completion_xp_v1");
     rpcCalls.push(params);
     return { single: async () => ({ data: { xp_awarded: rpcAmount, xp_event_created: false, total_xp: 115 }, error: null }) };

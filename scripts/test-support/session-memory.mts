@@ -78,6 +78,16 @@ export const admin = {
     return query;
   },
   rpc(name: string, params: Row) {
+    // Transport stub only; Step 22 economics and locks are tested in PostgreSQL.
+    if (name === "ensure_express_session_league_points_v1") return { single: async () => {
+      tables.league_point_events ??= [];
+      if (state.failTable === "league_point_events") return { data: null, error: new Error("Injected League failure") };
+      const session = tables.learning_sessions.find(row => row.id === params.p_learning_session_id && row.user_id === params.p_user_id);
+      if (!session || session.status !== "completed") throw new Error("Completed session required");
+      let event = tables.league_point_events.find(row => row.learning_session_id === session.id);
+      if (!event) { event = { learning_session_id: session.id, amount: 25 }; tables.league_point_events.push(event); }
+      return { data: { league_points_awarded: event.amount }, error: null };
+    }};
     if (name !== "ensure_mission_completion_xp_v1") throw new Error(`Unexpected RPC ${name}`);
     state.rpcCalls++;
     return { single: async () => {

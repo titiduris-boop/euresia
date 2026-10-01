@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Card, CardContent, CardHeader } from "@/components/ui/card";
 import type { PlayerProgressionV1 } from "@/lib/progression/player-progression-model-v1";
 
@@ -24,6 +25,7 @@ export function PlayerProgressCard({ xp, streak }: Pick<PlayerProgressionV1, "xp
         <p className="mt-2 text-xs text-muted-foreground">
           {progress.xpIntoLevel} / {progress.xpNeededForLevel} XP vers le niveau {progress.level + 1}
         </p>
+        <Link href="/protected/league" className="progression-link mt-3">Voir ma ligue</Link>
       </CardContent>
     </Card>
   );
