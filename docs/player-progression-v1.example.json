@@ -1,0 +1,312 @@
+{
+  "modelVersion": "v1",
+  "asOf": "2026-10-01T12:00:00Z",
+  "knowledgeRating": {
+    "rating": 540,
+    "estimateStatus": "established",
+    "evidenceCount": 44,
+    "productStatus": "Niveau établi",
+    "isEstablished": true,
+    "history": {
+      "snapshots": [
+        {
+          "id": "diagnostic",
+          "date": "2026-09-20T12:00:00Z",
+          "rating": 500,
+          "sourceType": "diagnostic",
+          "estimateStatus": "initial_estimate",
+          "modelVersion": "v0.1"
+        },
+        {
+          "id": "mission-1",
+          "date": "2026-09-25T12:00:00Z",
+          "rating": 520,
+          "sourceType": "mission",
+          "estimateStatus": "initial_estimate",
+          "modelVersion": "v0.1"
+        },
+        {
+          "id": "mission-2",
+          "date": "2026-09-30T12:00:00Z",
+          "rating": 540,
+          "sourceType": "mission",
+          "estimateStatus": "established",
+          "modelVersion": "v0.1"
+        }
+      ],
+      "hasMore": false,
+      "initialDiagnostic": {
+        "id": "diagnostic",
+        "date": "2026-09-20T12:00:00Z",
+        "rating": 500,
+        "sourceType": "diagnostic",
+        "estimateStatus": "initial_estimate",
+        "modelVersion": "v0.1"
+      }
+    },
+    "evolution": {
+      "currentRating": 540,
+      "previousRating": 520,
+      "deltaFromPrevious": 20,
+      "deltaFromInitialDiagnostic": 40
+    }
+  },
+  "domains": [
+    {
+      "domainId": "domain-0",
+      "slug": "history",
+      "name": "Histoire",
+      "sortOrder": 1,
+      "rating": 510,
+      "estimateStatus": "initial_estimate",
+      "evidenceCount": 5,
+      "productStatus": "Estimation initiale",
+      "isEstablished": false,
+      "history": {
+        "snapshots": [
+          {
+            "id": "d0-diag",
+            "date": "2026-09-20T12:00:00Z",
+            "rating": 480,
+            "sourceType": "diagnostic",
+            "estimateStatus": "initial_estimate",
+            "modelVersion": "v0.1"
+          },
+          {
+            "id": "domain-mission",
+            "date": "2026-09-30T12:00:00Z",
+            "rating": 510,
+            "sourceType": "mission",
+            "estimateStatus": "initial_estimate",
+            "modelVersion": "v0.1"
+          }
+        ],
+        "hasMore": false,
+        "initialDiagnostic": null
+      },
+      "evolution": {
+        "currentRating": 510,
+        "previousRating": 480,
+        "deltaFromPrevious": 30,
+        "deltaFromInitialDiagnostic": 30
+      },
+      "knowledge": {
+        "totalSeen": 3,
+        "learningCount": 1,
+        "fragileCount": 1,
+        "masteredCount": 1,
+        "reviewDueCount": 1
+      }
+    },
+    {
+      "domainId": "domain-1",
+      "slug": "geography",
+      "name": "Géographie",
+      "sortOrder": 2,
+      "rating": null,
+      "estimateStatus": null,
+      "evidenceCount": 0,
+      "productStatus": "Pas encore estimé",
+      "isEstablished": false,
+      "history": {
+        "snapshots": [
+          {
+            "id": "geography",
+            "date": "2026-09-30T12:00:00Z",
+            "rating": 700,
+            "sourceType": "mission",
+            "estimateStatus": "initial_estimate",
+            "modelVersion": "v0.1"
+          }
+        ],
+        "hasMore": false,
+        "initialDiagnostic": null
+      },
+      "evolution": {
+        "currentRating": null,
+        "previousRating": null,
+        "deltaFromPrevious": null,
+        "deltaFromInitialDiagnostic": null
+      },
+      "knowledge": {
+        "totalSeen": 1,
+        "learningCount": 1,
+        "fragileCount": 0,
+        "masteredCount": 0,
+        "reviewDueCount": 1
+      }
+    },
+    {
+      "domainId": "domain-2",
+      "slug": "science",
+      "name": "Sciences",
+      "sortOrder": 3,
+      "rating": null,
+      "estimateStatus": null,
+      "evidenceCount": 0,
+      "productStatus": "Pas encore estimé",
+      "isEstablished": false,
+      "history": {
+        "snapshots": [],
+        "hasMore": false,
+        "initialDiagnostic": null
+      },
+      "evolution": {
+        "currentRating": null,
+        "previousRating": null,
+        "deltaFromPrevious": null,
+        "deltaFromInitialDiagnostic": null
+      },
+      "knowledge": {
+        "totalSeen": 0,
+        "learningCount": 0,
+        "fragileCount": 0,
+        "masteredCount": 0,
+        "reviewDueCount": 0
+      }
+    },
+    {
+      "domainId": "domain-3",
+      "slug": "arts-culture",
+      "name": "Arts & Culture",
+      "sortOrder": 4,
+      "rating": null,
+      "estimateStatus": null,
+      "evidenceCount": 0,
+      "productStatus": "Pas encore estimé",
+      "isEstablished": false,
+      "history": {
+        "snapshots": [],
+        "hasMore": false,
+        "initialDiagnostic": null
+      },
+      "evolution": {
+        "currentRating": null,
+        "previousRating": null,
+        "deltaFromPrevious": null,
+        "deltaFromInitialDiagnostic": null
+      },
+      "knowledge": {
+        "totalSeen": 0,
+        "learningCount": 0,
+        "fragileCount": 0,
+        "masteredCount": 0,
+        "reviewDueCount": 0
+      }
+    },
+    {
+      "domainId": "domain-4",
+      "slug": "economics",
+      "name": "Économie",
+      "sortOrder": 5,
+      "rating": null,
+      "estimateStatus": null,
+      "evidenceCount": 0,
+      "productStatus": "Pas encore estimé",
+      "isEstablished": false,
+      "history": {
+        "snapshots": [],
+        "hasMore": false,
+        "initialDiagnostic": null
+      },
+      "evolution": {
+        "currentRating": null,
+        "previousRating": null,
+        "deltaFromPrevious": null,
+        "deltaFromInitialDiagnostic": null
+      },
+      "knowledge": {
+        "totalSeen": 0,
+        "learningCount": 0,
+        "fragileCount": 0,
+        "masteredCount": 0,
+        "reviewDueCount": 0
+      }
+    },
+    {
+      "domainId": "domain-5",
+      "slug": "politics-institutions",
+      "name": "Politique & Institutions",
+      "sortOrder": 6,
+      "rating": null,
+      "estimateStatus": null,
+      "evidenceCount": 0,
+      "productStatus": "Pas encore estimé",
+      "isEstablished": false,
+      "history": {
+        "snapshots": [],
+        "hasMore": false,
+        "initialDiagnostic": null
+      },
+      "evolution": {
+        "currentRating": null,
+        "previousRating": null,
+        "deltaFromPrevious": null,
+        "deltaFromInitialDiagnostic": null
+      },
+      "knowledge": {
+        "totalSeen": 0,
+        "learningCount": 0,
+        "fragileCount": 0,
+        "masteredCount": 0,
+        "reviewDueCount": 0
+      }
+    },
+    {
+      "domainId": "domain-6",
+      "slug": "sport",
+      "name": "Sport",
+      "sortOrder": 7,
+      "rating": null,
+      "estimateStatus": null,
+      "evidenceCount": 0,
+      "productStatus": "Pas encore estimé",
+      "isEstablished": false,
+      "history": {
+        "snapshots": [],
+        "hasMore": false,
+        "initialDiagnostic": null
+      },
+      "evolution": {
+        "currentRating": null,
+        "previousRating": null,
+        "deltaFromPrevious": null,
+        "deltaFromInitialDiagnostic": null
+      },
+      "knowledge": {
+        "totalSeen": 0,
+        "learningCount": 0,
+        "fragileCount": 0,
+        "masteredCount": 0,
+        "reviewDueCount": 0
+      }
+    }
+  ],
+  "xp": {
+    "totalXp": 110,
+    "playerProgress": {
+      "level": 2,
+      "totalXp": 110,
+      "currentLevelXp": 100,
+      "nextLevelXp": 300,
+      "xpIntoLevel": 10,
+      "xpNeededForLevel": 200,
+      "xpRemaining": 190,
+      "progress": 0.05
+    }
+  },
+  "streak": {
+    "currentStreak": 3,
+    "longestStreak": 8,
+    "lastActiveDate": "2026-09-30"
+  },
+  "knowledge": {
+    "totalKnown": 4,
+    "totalSeen": 4,
+    "learningCount": 2,
+    "fragileCount": 1,
+    "masteredCount": 1,
+    "reviewDueCount": 2,
+    "unseenCount": null
+  }
+}
