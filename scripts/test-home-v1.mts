@@ -1,0 +1,154 @@
+import assert from "node:assert/strict";
+import { readFileSync, existsSync } from "node:fs";
+import { registerHooks } from "node:module";
+import { fileURLToPath, pathToFileURL } from "node:url";
+import ts from "typescript";
+import React from "react";
+import { renderToStaticMarkup } from "react-dom/server";
+import type { PlayerProgressionV1, PlayerProgressionFactsV1 } from "../lib/progression/player-progression-model-v1.ts";
+
+const root = new URL("../", import.meta.url);
+const serverState = {
+  user: { id: "player" } as { id: string } | null,
+  onboarding: { completed_at: "2026-10-01" } as { completed_at: string } | null,
+  diagnostic: { id: "diagnostic" } as { id: string } | null,
+  onboardingError: false, diagnosticError: false, progressionCalls: 0,
+  progression: null as PlayerProgressionV1 | null,
+};
+(globalThis as Record<string, unknown>).__homeTest = serverState;
+registerHooks({
+  resolve(specifier, context, nextResolve) {
+    const mocks: Record<string, string> = {
+      "next/navigation": 'export const redirect = path => { throw new Error("redirect:" + path); };',
+      "@/lib/progression/player-progression-v1": "export const getPlayerProgressionV1 = async () => { const s = globalThis.__homeTest; s.progressionCalls++; return s.progression; };",
+      "@/lib/supabase/server": `export const createClient = async () => ({
+        auth: { getUser: async () => ({data: {user: globalThis.__homeTest.user}}) },
+        from: table => {
+          const chain = { select: () => chain, eq: () => chain, limit: () => chain,
+            maybeSingle: async () => { const s = globalThis.__homeTest;
+              return table === "user_onboarding_profiles"
+                ? {data: s.onboarding, error: s.onboardingError}
+                : {data: s.diagnostic, error: s.diagnosticError}; } };
+          return chain;
+        }
+      });`,
+    };
+    if (mocks[specifier]) return { url: `data:text/javascript,${encodeURIComponent(mocks[specifier])}`, shortCircuit: true };
+    if (specifier === "server-only") return { url: "data:text/javascript,export {};", shortCircuit: true };
+    const url = specifier.startsWith("@/") ? new URL(specifier.slice(2), root)
+      : specifier.startsWith(".") ? new URL(specifier, context.parentURL) : null;
+    if (url && !existsSync(fileURLToPath(url))) {
+      for (const extension of [".ts", ".tsx"]) if (existsSync(fileURLToPath(url) + extension)) {
+        return { url: pathToFileURL(fileURLToPath(url) + extension).href, shortCircuit: true };
+      }
+    }
+    return nextResolve(specifier, context);
+  },
+  load(url, context, nextLoad) {
+    if (url.endsWith(".tsx")) return { format: "module", source: ts.transpileModule(readFileSync(fileURLToPath(url), "utf8"), {
+      compilerOptions: { jsx: ts.JsxEmit.ReactJSX, module: ts.ModuleKind.ESNext },
+    }).outputText, shortCircuit: true };
+    return nextLoad(url, context);
+  },
+});
+const { buildPlayerProgressionV1 } = await import("../lib/progression/player-progression-model-v1.ts");
+const { getHomeRatingDeltas, presentHomeRating, getHomeDomainAppearance } = await import("../lib/progression/home-presentation-v1.ts");
+const { HomeOverview } = await import("../components/home/home-overview.tsx");
+const example: PlayerProgressionV1 = JSON.parse(readFileSync(new URL("../docs/player-progression-v1.example.json", import.meta.url), "utf8"));
+const emptyFacts: PlayerProgressionFactsV1 = {
+  user_id: "test", as_of: "2026-10-01T12:00:00Z", global_rating: null,
+  domains: example.domains.map((domain) => ({ id: domain.domainId, name: domain.name, slug: domain.slug, sort_order: domain.sortOrder })).reverse(),
+  domain_ratings: [], histories: [], total_xp: 0, streak: null, knowledge_summaries: [],
+};
+const render = (progression: PlayerProgressionV1) => renderToStaticMarkup(React.createElement(HomeOverview, { progression }));
+const emptyModel = buildPlayerProgressionV1("test", emptyFacts);
+const emptyHtml = render(emptyModel);
+assert.equal(presentHomeRating(emptyModel.knowledgeRating).value, "—");
+assert.equal((emptyHtml.match(/Pas encore estimé/g) ?? []).length, 8);
+assert.equal((emptyHtml.match(/home-domain-card/g) ?? []).length, 7);
+assert.match(emptyHtml, /Aucune révision en attente/);
+assert.doesNotMatch(emptyHtml, /connaissances à revoir|depuis la dernière estimation/);
+assert.equal((emptyHtml.match(/<button/g) ?? []).length, 1, "Only the session action in Home content");
+let lastPosition = -1;
+for (const domain of example.domains) {
+  const position = emptyHtml.indexOf(domain.name.replaceAll("&", "&amp;"));
+  assert.ok(position > lastPosition, `Read model sortOrder retained: ${domain.name}`);
+  lastPosition = position;
+  assert.notEqual(getHomeDomainAppearance(domain).token, "--domain-neutral");
+}
+for (const heading of ["Fais monter ton niveau.", "Ta session du jour", "Knowledge Rating", "Mes domaines", "Ce qui mérite ton attention", "Ta régularité fait la différence"]) {
+  assert.ok(emptyHtml.includes(heading));
+}
+assert.ok(emptyHtml.indexOf("Ta session du jour") < emptyHtml.indexOf("Knowledge Rating"));
+assert.ok(emptyHtml.indexOf("Knowledge Rating") < emptyHtml.indexOf("Niveau 1"));
+console.log("✅ Home absent rating, zero due, seven ordered unrated domains, one primary action and hierarchy");
+
+const establishedHtml = render(example);
+assert.match(establishedHtml, /Niveau établi/);
+assert.match(establishedHtml, /2 connaissances à revoir/);
+assert.match(establishedHtml, /1 connaissance encore fragile/);
+assert.match(establishedHtml, /Une connaissance maîtrisée peut aussi être à revoir/);
+assert.match(establishedHtml, /\+20 KR depuis la dernière estimation/);
+assert.doesNotMatch(establishedHtml, /confidence|mastery|depuis le diagnostic/i);
+const initial = structuredClone(example);
+initial.knowledgeRating.estimateStatus = "initial_estimate";
+initial.knowledgeRating.productStatus = "Estimation initiale";
+initial.knowledge.fragileCount = 0;
+const initialHtml = render(initial);
+assert.match(initialHtml, /Estimation initiale/);
+assert.match(initialHtml, /Cette estimation se précise/);
+assert.doesNotMatch(initialHtml, /encore fragile/);
+console.log("✅ Established and initial estimate, due/fragile attention and transversal review explanation");
+
+const rating = structuredClone(example.knowledgeRating);
+const originalHistory = structuredClone(rating.history);
+assert.deepEqual(getHomeRatingDeltas(rating), { fromPrevious: 20, fromDiagnostic: 40 });
+assert.deepEqual(rating.history, originalHistory, "Presentation preserves facts");
+rating.history.snapshots[0].modelVersion = "legacy-diagnostic";
+rating.history.initialDiagnostic!.modelVersion = "legacy-diagnostic";
+assert.deepEqual(getHomeRatingDeltas(rating), { fromPrevious: 20, fromDiagnostic: null });
+rating.history.snapshots.at(-2)!.modelVersion = "previous-model";
+assert.deepEqual(getHomeRatingDeltas(rating), { fromPrevious: null, fromDiagnostic: null });
+assert.deepEqual(rating.evolution, example.knowledgeRating.evolution, "Historical deltas remain unchanged");
+rating.history.snapshots.at(-2)!.modelVersion = rating.history.snapshots.at(-1)!.modelVersion;
+rating.rating = 999;
+assert.equal(getHomeRatingDeltas(rating).fromPrevious, null, "Unaligned current rating");
+rating.rating = null;
+assert.equal(getHomeRatingDeltas(rating).fromDiagnostic, null);
+rating.history.snapshots = [];
+assert.equal(getHomeRatingDeltas(rating).fromPrevious, null);
+const single = structuredClone(example.knowledgeRating);
+single.history.snapshots = single.history.snapshots.slice(-1);
+single.evolution.deltaFromPrevious = null;
+assert.equal(getHomeRatingDeltas(single).fromPrevious, null);
+for (const delta of [0, -12.5]) {
+  const valid = structuredClone(example.knowledgeRating);
+  valid.evolution.deltaFromPrevious = delta;
+  assert.equal(getHomeRatingDeltas(valid).fromPrevious, delta);
+}
+console.log("✅ KR model compatibility: diagnostic mismatch, previous mismatch, missing and unaligned snapshots, zero/negative deltas");
+
+// Exercise the real async server page inside its Suspense boundary.
+const { default: ProtectedPage } = await import("../app/protected/page.tsx");
+const boundary = ProtectedPage() as React.ReactElement<{ children: React.ReactElement }>;
+const loadHome = boundary.props.children.type as () => Promise<React.ReactElement>;
+serverState.progression = example;
+serverState.user = null;
+await assert.rejects(loadHome(), /redirect:\/auth\/login/);
+serverState.user = { id: "player" };
+serverState.onboarding = null;
+await assert.rejects(loadHome(), /redirect:\/onboarding/);
+serverState.onboardingError = true;
+await assert.rejects(loadHome(), /Unable to load onboarding state/);
+serverState.onboardingError = false;
+serverState.onboarding = { completed_at: "2026-10-01" };
+serverState.diagnostic = null;
+await assert.rejects(loadHome(), /redirect:\/diagnostic/);
+serverState.diagnosticError = true;
+await assert.rejects(loadHome(), /Unable to load Diagnostic state/);
+assert.equal(serverState.progressionCalls, 0, "No progression read before all entry guards pass");
+serverState.diagnosticError = false;
+serverState.diagnostic = { id: "diagnostic" };
+assert.equal(renderToStaticMarkup(await loadHome()), render(example));
+assert.equal(serverState.progressionCalls, 1);
+console.log("✅ Real Home server page preserves auth/onboarding/Diagnostic guards and reads progression after guards");

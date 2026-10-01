@@ -4,25 +4,38 @@
 
 @layer base {
   :root {
-    --background: 0 0% 100%;
-    --foreground: 0 0% 3.9%;
+    /* DA V0: brand validated; domain fallbacks await final Mathis Figma values. */
+    --brand-primary: #7C3AED;
+    --brand-primary-hsl: 262.1 83.3% 57.8%;
+    --domain-history: #E76F68;
+    --domain-geography: #4A8EDB;
+    --domain-science: #4C9C70;
+    --domain-arts-culture: #D779A3;
+    --domain-economics: #D99249;
+    --domain-politics-institutions: #D4B64A;
+    --domain-sport: #45AFAE;
+    --domain-neutral: #87939F;
+    --domain-surface-mix: 5%;
+    --domain-mark-mix: 40%;
+    --background: 40 33% 97%;
+    --foreground: 222 30% 14%;
     --card: 0 0% 100%;
-    --card-foreground: 0 0% 3.9%;
+    --card-foreground: 222 30% 14%;
     --popover: 0 0% 100%;
     --popover-foreground: 0 0% 3.9%;
-    --primary: 0 0% 9%;
-    --primary-foreground: 0 0% 98%;
+    --primary: var(--brand-primary-hsl);
+    --primary-foreground: 0 0% 100%;
     --secondary: 0 0% 96.1%;
     --secondary-foreground: 0 0% 9%;
-    --muted: 0 0% 96.1%;
-    --muted-foreground: 0 0% 45.1%;
+    --muted: 40 20% 93%;
+    --muted-foreground: 222 12% 40%;
     --accent: 0 0% 96.1%;
     --accent-foreground: 0 0% 9%;
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 98%;
-    --border: 0 0% 89.8%;
+    --border: 40 15% 86%;
     --input: 0 0% 89.8%;
-    --ring: 0 0% 3.9%;
+    --ring: var(--brand-primary-hsl);
     --chart-1: 12 76% 61%;
     --chart-2: 173 58% 39%;
     --chart-3: 197 37% 24%;
@@ -31,25 +44,25 @@
     --radius: 0.5rem;
   }
   .dark {
-    --background: 0 0% 3.9%;
+    --background: 224 40% 8%;
     --foreground: 0 0% 98%;
-    --card: 0 0% 3.9%;
+    --card: 224 30% 12%;
     --card-foreground: 0 0% 98%;
-    --popover: 0 0% 3.9%;
+    --popover: 224 30% 12%;
     --popover-foreground: 0 0% 98%;
-    --primary: 0 0% 98%;
-    --primary-foreground: 0 0% 9%;
+    --primary: var(--brand-primary-hsl);
+    --primary-foreground: 0 0% 100%;
     --secondary: 0 0% 14.9%;
     --secondary-foreground: 0 0% 98%;
-    --muted: 0 0% 14.9%;
-    --muted-foreground: 0 0% 63.9%;
+    --muted: 224 25% 18%;
+    --muted-foreground: 220 15% 72%;
     --accent: 0 0% 14.9%;
     --accent-foreground: 0 0% 98%;
     --destructive: 0 62.8% 30.6%;
     --destructive-foreground: 0 0% 98%;
-    --border: 0 0% 14.9%;
-    --input: 0 0% 14.9%;
-    --ring: 0 0% 83.1%;
+    --border: 224 20% 23%;
+    --input: 224 20% 23%;
+    --ring: var(--brand-primary-hsl);
     --chart-1: 220 70% 50%;
     --chart-2: 160 60% 45%;
     --chart-3: 30 80% 55%;
@@ -65,4 +78,35 @@
   body {
     @apply bg-background text-foreground;
   }
+}
+
+@layer components {
+  .home-session-card {
+    border-color: color-mix(in srgb, var(--brand-primary) 35%, hsl(var(--border)));
+  }
+  .home-domain-card {
+    background: color-mix(in srgb, var(--domain-color) var(--domain-surface-mix), hsl(var(--card)));
+  }
+  .home-domain-card[data-strength="developing"] {
+    --domain-surface-mix: 9%;
+    --domain-mark-mix: 65%;
+  }
+  .home-domain-card[data-strength="consolidated"] {
+    --domain-surface-mix: 16%;
+    --domain-mark-mix: 100%;
+  }
+  .home-domain-mark {
+    background: color-mix(in srgb, var(--domain-color) var(--domain-mark-mix), hsl(var(--card)));
+  }
+  .home-xp-progress {
+    appearance: none;
+    border: 0;
+    border-radius: 9999px;
+    overflow: hidden;
+    background: hsl(var(--muted));
+    color: var(--brand-primary);
+  }
+  .home-xp-progress::-webkit-progress-bar { background: hsl(var(--muted)); }
+  .home-xp-progress::-webkit-progress-value { background: var(--brand-primary); border-radius: 9999px; }
+  .home-xp-progress::-moz-progress-bar { background: var(--brand-primary); border-radius: 9999px; }
 }
