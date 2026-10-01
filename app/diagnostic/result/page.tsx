@@ -541,7 +541,7 @@ async function DiagnosticResultContent() {
                   </p>
 
                   <p className="mt-2 text-sm text-muted-foreground">
-                    C'est actuellement le
+                    C’est actuellement le
                     domaine où ton estimation
                     est la plus élevée.
                   </p>
@@ -588,11 +588,11 @@ async function DiagnosticResultContent() {
         <Card>
           <CardContent className="pt-6">
             <p className="font-semibold">
-              Ce n'est que le début.
+              Ce n’est que le début.
             </p>
 
             <p className="mt-2 text-sm text-muted-foreground">
-              Ton Knowledge Rating n'est pas
+              Ton Knowledge Rating n’est pas
               un simple score de quiz. Il
               évoluera avec les connaissances
               que tu maîtrises, leur

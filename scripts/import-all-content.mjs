@@ -292,7 +292,7 @@ for (
       loadContent(
         filePath,
       );
-  } catch (error) {
+  } catch {
     failed += 1;
 
     failures.push(
