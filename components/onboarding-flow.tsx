@@ -348,11 +348,11 @@ export function OnboardingFlow({
               </p>
 
               <CardTitle className="text-3xl">
-                Quels domaines t'intéressent le plus ?
+                Quels domaines t’intéressent le plus ?
               </CardTitle>
 
               <p className="text-muted-foreground">
-                Choisis jusqu'à 3 domaines.
+                Choisis jusqu’à 3 domaines.
                 Ça ne limitera jamais ce que
                 tu peux apprendre.
               </p>
