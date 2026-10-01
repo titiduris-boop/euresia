@@ -66,7 +66,7 @@ Logout : `signOut()`, nettoyage du cookie de destination par POST `/auth/logout`
 
 ## Google OAuth et callback
 
-Login et signup ont le bouton « Continuer avec Google » sans logo approximatif. `signInWithOAuth({ provider: 'google', options: { redirectTo } })` utilise le client SSR navigateur PKCE existant.
+Google OAuth reste implémenté, sans suppression du flow ni des callbacks. Le bouton « Continuer avec Google » est masqué par défaut (`NEXT_PUBLIC_GOOGLE_AUTH_ENABLED=false` dans `.env.example` ; variable absente ou différente de `"true"` : masqué). `NEXT_PUBLIC_GOOGLE_AUTH_ENABLED=true` l’affiche uniquement sur Login et Signup, jamais sur Forgot ou Update Password, sans changement de code. Cette variable publique est prise en compte au build ; reconstruire et redéployer l’application après son activation. `signInWithOAuth({ provider: 'google', options: { redirectTo } })` utilise le client SSR navigateur PKCE existant.
 
 `/auth/callback` exige un code, appelle `exchangeCodeForSession`, vérifie ensuite `getUser()`, puis utilise le routing central. Code absent, échange échoué, utilisateur absent ou lecture profil indisponible : `/auth/error`, sans message Supabase/token/email en URL.
 
@@ -103,7 +103,7 @@ Le contrat `displayName / leaguePoints / rank / isCurrentUser / zone` reste inch
 
 ## Google OAuth manual setup
 
-Cette configuration reste entièrement manuelle ; aucun provider distant n’a été configuré.
+Le provider Google n’est pas configuré actuellement. La configuration Google Cloud / Supabase pourra être faite plus tard, entièrement manuellement, avant d’activer `NEXT_PUBLIC_GOOGLE_AUTH_ENABLED=true`. Aucun secret Google ne doit être ajouté dans Git.
 
 1. Google Cloud Console : créer/configurer un projet, l’écran de consentement OAuth et un client OAuth de type application Web. Configurer les test users si l’application est en mode test.
 2. Redirect URI Google : copier exactement l’URL callback Supabase indiquée dans le projet/provider (généralement `https://<project-ref>.supabase.co/auth/v1/callback`). Il s’agit du callback Supabase, distinct du callback de l’app.
@@ -118,7 +118,7 @@ Ne pas configurer Google Cloud réel dans les tests automatisés. Ne pas demande
 
 `npm run test:auth-public-identity-v1` regroupe les tests TypeScript hors réseau, les composants rendus, les vrais handlers callback/confirm/continue/proxy avec doubles de transport, et PostgreSQL Docker 17 jetable (network none). Il n’accepte aucune URL de base distante.
 
-Couverture : limites 2/3/20/21, caractères, trim, réservés, erreurs françaises, payloads signup/login/reset/update, signup avec/sans session, OAuth provider/redirect, callback success/failure/session, routing/guards, open redirects, ownership serveur, legacy NULL, contraintes PostgreSQL, RLS, unicité sans casse et concurrence réelle. League : membership, seat, événements LP, rang et zones préservés, pseudo immédiat et fallback, projection sans email/UUID.
+Couverture : limites 2/3/20/21, caractères, trim, réservés, erreurs françaises, payloads signup/login/reset/update, signup avec/sans session, bouton Google masqué si la flag est absente ou différente de `"true"`, visible uniquement sur Login/Signup si activée, OAuth provider/redirect, callback success/failure/session, routing/guards, open redirects, ownership serveur, legacy NULL, contraintes PostgreSQL, RLS, unicité sans casse et concurrence réelle. League : membership, seat, événements LP, rang et zones préservés, pseudo immédiat et fallback, projection sans email/UUID.
 
 Les régressions Step 20 et Step 22 sont inchangées. Les doubles auth Step 21 incluent désormais la nouvelle colonne et les cookies ; les assertions produit restent intactes.
 

@@ -89,13 +89,33 @@ registerHooks({ resolve(specifier, context, next) {
 } });
 const { UsernameFormV1 } = await import("../components/username-form-v1.tsx");
 const pages: Record<string, string> = {};
+const previousGoogleAuthEnabled = process.env.NEXT_PUBLIC_GOOGLE_AUTH_ENABLED;
+try {
+delete process.env.NEXT_PUBLIC_GOOGLE_AUTH_ENABLED;
 for (const mode of ["login", "signup", "forgot", "update"] as const) {
  const html = renderToStaticMarkup(React.createElement(AuthFormV1, { mode })); pages["/" + mode] = html;
  assert.match(html, /<label/); assert.match(html, /min-h-11/); assert.match(html, /aria-live="polite"/);
- if (mode === "login" || mode === "signup") assert.match(html, /Continuer avec Google/);
+ assert.doesNotMatch(html, /Google/);
  if (mode === "login") assert.match(html, /autoComplete="current-password"/i);
  if (mode === "signup" || mode === "update") assert.match(html, /autoComplete="new-password"/i);
  if (mode !== "update") assert.match(html, /autoComplete="email"/i);
+}
+for (const value of ["false", "TRUE", "1", ""]) {
+ process.env.NEXT_PUBLIC_GOOGLE_AUTH_ENABLED = value;
+ for (const mode of ["login", "signup", "forgot", "update"] as const) {
+  const html = renderToStaticMarkup(React.createElement(AuthFormV1, { mode }));
+  assert.doesNotMatch(html, /Google/);
+ }
+}
+process.env.NEXT_PUBLIC_GOOGLE_AUTH_ENABLED = "true";
+for (const mode of ["login", "signup", "forgot", "update"] as const) {
+ const html = renderToStaticMarkup(React.createElement(AuthFormV1, { mode }));
+ if (mode === "login" || mode === "signup") assert.match(html, /Continuer avec Google/);
+ else assert.doesNotMatch(html, /Google/);
+}
+} finally {
+ if (previousGoogleAuthEnabled === undefined) delete process.env.NEXT_PUBLIC_GOOGLE_AUTH_ENABLED;
+ else process.env.NEXT_PUBLIC_GOOGLE_AUTH_ENABLED = previousGoogleAuthEnabled;
 }
 pages["/username"] = renderToStaticMarkup(React.createElement(UsernameFormV1));
 assert.match(pages["/username"], /autoComplete="username"/i);

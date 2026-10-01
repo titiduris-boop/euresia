@@ -20,7 +20,9 @@ export function AuthFormV1({ mode }: { mode: AuthModeV1 }) {
   const [busy, setBusy] = useState(false);
   const [sent, setSent] = useState(false);
   const confirm = mode === "signup" || mode === "update";
-  const google = mode === "login" || mode === "signup";
+  const google =
+    process.env.NEXT_PUBLIC_GOOGLE_AUTH_ENABLED === "true" &&
+    (mode === "login" || mode === "signup");
   const next = () => safeInternalDestination(new URL(window.location.href).searchParams.get("next"));
   async function submit(event: React.FormEvent) {
     event.preventDefault(); setBusy(true); setError(null);
