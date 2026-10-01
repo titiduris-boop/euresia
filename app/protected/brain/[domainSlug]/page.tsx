@@ -11,9 +11,9 @@ async function BrainDomainContent({ params }: Props) {
   await requirePlayerEntryV1();
   const { domainSlug } = await params;
   const progression = await getPlayerProgressionV1();
-  const domain = presentBrainDomains(progression).find((d) => d.slug === domainSlug);
-  if (!domain) notFound();
+  if (!progression.domains.some((d) => d.slug === domainSlug)) notFound();
   const knowledge = await getPlayerKnowledgeV1(progression.asOf);
+  const domain = presentBrainDomains(progression, knowledge).find((d) => d.slug === domainSlug)!;
   const themes = presentBrainThemes(knowledge, domainSlug);
   return <BrainDomainOverview domain={domain} themes={themes} />;
 }

@@ -1,0 +1,9 @@
+[
+  {
+    "legacy_id": "b1000000-0000-4000-8000-000000000001",
+    "legacy_slug": "prise-bastille-14-juillet-1789-legacy-seed",
+    "canonical_slug": "prise-bastille-14-juillet-1789",
+    "reason": "Doublon du seed diagnostic identifié et renommé explicitement par la migration ; état canonique propre uniquement, aucune fusion ni substitution d’état.",
+    "provenance": "supabase/migrations/20260929111822_deduplicate_bastille_knowledge_node.sql ; canonical_id 60356d34-61e8-47cf-b006-ac1f020f906c"
+  }
+]

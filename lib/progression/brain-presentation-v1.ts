@@ -6,13 +6,14 @@ import { getHomeDomainAppearance, presentHomeRating } from "./home-presentation-
 /** VISUAL PLACEHOLDER UNTIL FIGMA BRAIN ASSET.
  * Presentation contract for cards today, seven Figma zones later. No geometry or IDs.
  */
-export function presentBrainDomains(progression: PlayerProgressionV1) {
+export function presentBrainDomains(progression: PlayerProgressionV1, knowledge: PlayerKnowledgeV1) {
   return progression.domains.map((domain) => {
-    const appearance = getHomeDomainAppearance(domain);
+    const counts = summarizeKnowledge(knowledge.nodes.filter((node) => node.domain.slug === domain.slug));
+    const appearance = getHomeDomainAppearance({...domain, knowledge: counts});
     return {
       slug: domain.slug, name: domain.name,
       href: `/protected/brain/${encodeURIComponent(domain.slug)}`,
-      rating: presentHomeRating(domain), knowledge: domain.knowledge,
+      rating: presentHomeRating(domain), knowledge: counts,
       colorToken: appearance.token, intensity: appearance.strength,
       intensityLabel: appearance.strength === "unseen" ? "Aucune connaissance vue"
         : appearance.strength === "consolidated" ? "Connaissances consolidées" : "Connaissances en développement",

@@ -18,7 +18,8 @@ const facts: PlayerProgressionFactsV1 = {
   domain_ratings: [], histories: [], total_xp: 0, streak: null, knowledge_summaries: [],
 };
 const empty = buildPlayerProgressionV1("player", facts);
-const domains = presentBrainDomains(empty);
+const emptyKnowledge = buildPlayerKnowledgeV1("player", {user_id: "player", as_of: facts.as_of, nodes: []});
+const domains = presentBrainDomains(empty, emptyKnowledge);
 assert.equal(domains.length, 7);
 assert.equal(new Set(domains.map((d) => d.slug)).size, 7);
 const css = readFileSync(new URL("../app/globals.css", import.meta.url), "utf8");
@@ -39,20 +40,13 @@ assert.match(html, /Arts &amp; Culture/);
 assert.match(html, /Ton niveau de culture générale en un coup d’œil/);
 assert.doesNotMatch(html, /%|<svg|<img|domainId|mastery|confidence|[0-9a-f]{8}-[0-9a-f-]{27}/i);
 assert.doesNotMatch(JSON.stringify(domains), /domainId|evidenceCount|snapshots/);
-const populated = presentBrainDomains(example);
-assert.deepEqual(populated[0].knowledge, example.domains[0].knowledge);
-assert.equal(populated[0].intensityLabel, "Connaissances en développement");
-const consolidated = structuredClone(example);
-consolidated.domains[0].knowledge = {totalSeen: 4, masteredCount: 3, fragileCount: 1, learningCount: 0, reviewDueCount: 1};
-assert.equal(presentBrainDomains(consolidated)[0].intensity, "consolidated");
-
 const knowledgeFacts: PlayerKnowledgeFactsV1 = {user_id: "player", as_of: facts.as_of, nodes: []};
 const base = {knowledge_node_id: "technical-node", slug: "node", title: "Connaissance",
   domain: {slug: "history", name: "Histoire", sort_order: 1, is_active: true},
   theme: {slug: "france", name: "Histoire de France", sort_order: 2},
   chapter: {slug: "chapter", name: "Chapitre", sort_order: 1},
   current_state: "learning" as const, next_review_at: null, last_seen_at: null,
-  available: true, mission_id: null, active_session_id: null};
+  canonical_approved: true, available: true, mission_id: "technical-mission", active_session_id: null};
 knowledgeFacts.nodes = [base,
   {...base, knowledge_node_id: "technical-second", current_state: "mastered", next_review_at: facts.as_of},
   {...base, knowledge_node_id: "technical-third", theme: {slug: "antiquity", name: "Antiquité", sort_order: 1}, current_state: "fragile"},
@@ -78,21 +72,36 @@ state.facts = knowledgeFacts; state.progressionFacts = facts;
 const {default: Page} = await import("../app/protected/brain/page.tsx");
 const child = Page().props.children;
 const load = child.type as () => Promise<React.ReactElement>;
-assert.equal(renderToStaticMarkup(await load()), html);
-assert.equal(state.calls.length, 1, "Brain overview only needs aggregates");
+const populatedDomains = presentBrainDomains(empty, knowledge);
+const populatedHtml = renderToStaticMarkup(React.createElement(BrainOverview, {domains: populatedDomains}));
+assert.equal(renderToStaticMarkup(await load()), populatedHtml);
+assert.equal(state.calls.length, 2, "Brain uses historical KR and canonical knowledge separately");
+for (const key of Object.keys(knowledge.summary) as (keyof typeof knowledge.summary)[]) {
+  assert.equal(populatedDomains.reduce((sum, d) => sum + d.knowledge[key], 0), knowledge.summary[key]);
+}
+const consolidatedKnowledge = structuredClone(knowledge);
+consolidatedKnowledge.nodes.filter((n) => n.domain.slug === "history").forEach((n) => {n.currentState = "mastered";});
+assert.equal(presentBrainDomains(empty, consolidatedKnowledge)[0].intensity, "consolidated");
+assert.deepEqual(populatedDomains[0].knowledge, themes.reduce((sum, theme) => {
+  for (const key of Object.keys(sum) as (keyof typeof sum)[]) sum[key] += theme.knowledge[key];
+  return sum;
+}, {...emptyKnowledge.summary}));
+assert.deepEqual(presentBrainDomains(example, knowledge)[0].rating, presentBrainDomains(example, emptyKnowledge)[0].rating);
+assert.equal(presentBrainDomains(example, emptyKnowledge)[0].knowledge.totalSeen, 0, "21A historical counts never leak into Brain");
 state.user = null;
 await assert.rejects(load(), /redirect:\/auth\/login/);
-assert.equal(state.calls.length, 1);
+assert.equal(state.calls.length, 2);
 state.user = {id: "player"};
 const {default: Detail} = await import("../app/protected/brain/[domainSlug]/page.tsx");
 const detail = (domainSlug: string) => {
   const child = Detail({params: Promise.resolve({domainSlug})}).props.children;
   return (child.type as (props: typeof child.props) => Promise<React.ReactElement>)(child.props);
 };
-assert.equal(renderToStaticMarkup(await detail("history")), detailHtml);
-assert.equal(state.calls.filter((c) => c.name === "get_player_knowledge_facts_v1").length, 1);
+const canonicalDetailHtml = renderToStaticMarkup(React.createElement(BrainDomainOverview, {domain: populatedDomains[0], themes}));
+assert.equal(renderToStaticMarkup(await detail("history")), canonicalDetailHtml);
+assert.equal(state.calls.filter((c) => c.name === "get_player_knowledge_facts_v1").length, 2);
 await assert.rejects(detail("unknown"), /notFound/);
-assert.equal(state.calls.filter((c) => c.name === "get_player_knowledge_facts_v1").length, 1, "Invalid domain does not read Nodes");
+assert.equal(state.calls.filter((c) => c.name === "get_player_knowledge_facts_v1").length, 2, "Invalid domain does not read Nodes");
 state.onboarding = false;
 await assert.rejects(detail("history"), /redirect:\/onboarding/);
 state.onboarding = true; state.diagnostic = false;

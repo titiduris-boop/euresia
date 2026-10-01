@@ -23,12 +23,12 @@ const facts: PlayerKnowledgeFactsV1 = {user_id: "player", as_of: progression.asO
   chapter: {slug: "chapter", name: "Repères", sort_order: 1},
   current_state: i % 3 === 0 ? "mastered" : i % 3 === 1 ? "fragile" : "learning",
   next_review_at: i === 0 ? progression.asOf : "2099-10-02T12:00:00Z", last_seen_at: progression.asOf,
-  available: true, mission_id: i === 0 ? "technical-mission" : null, active_session_id: null,
+  canonical_approved: true, available: true, mission_id: "technical-mission", active_session_id: null,
 }))};
 const knowledge = buildPlayerKnowledgeV1("player", facts);
 progression.knowledge = {...progression.knowledge, ...knowledge.summary};
 for (const domain of progression.domains) domain.knowledge = summarizeKnowledge(knowledge.nodes.filter((n) => n.domain.slug === domain.slug));
-const domains = presentBrainDomains(progression);
+const domains = presentBrainDomains(progression, knowledge);
 const render = (component: React.ReactElement) => renderToStaticMarkup(component);
 const pages: Record<string, string> = {
   "/protected": render(React.createElement(HomeOverview, {progression})),

@@ -14,6 +14,8 @@ const serverState = {
   diagnostic: { id: "diagnostic" } as { id: string } | null,
   onboardingError: false, diagnosticError: false, progressionCalls: 0,
   progression: null as PlayerProgressionV1 | null,
+  knowledge: null as import("../lib/progression/player-knowledge-model-v1.ts").PlayerKnowledgeV1 | null,
+  knowledgeCalls: 0,
 };
 (globalThis as Record<string, unknown>).__homeTest = serverState;
 registerHooks({
@@ -21,6 +23,7 @@ registerHooks({
     if (specifier === "next/link") return nextResolve("next/link.js", context);
     const mocks: Record<string, string> = {
       "next/navigation": 'export const redirect = path => { throw new Error("redirect:" + path); };',
+      "@/lib/progression/player-knowledge-v1": "export const getPlayerKnowledgeV1 = async () => { const s = globalThis.__homeTest; s.knowledgeCalls++; return s.knowledge; };",
       "@/lib/progression/player-progression-v1": "export const getPlayerProgressionV1 = async () => { const s = globalThis.__homeTest; s.progressionCalls++; return s.progression; };",
       "@/lib/supabase/server": `export const createClient = async () => ({
         auth: { getUser: async () => ({data: {user: globalThis.__homeTest.user}}) },
@@ -152,6 +155,12 @@ await assert.rejects(loadHome(), /Unable to load Diagnostic state/);
 assert.equal(serverState.progressionCalls, 0, "No progression read before all entry guards pass");
 serverState.diagnosticError = false;
 serverState.diagnostic = { id: "diagnostic" };
-assert.equal(renderToStaticMarkup(await loadHome()), render(example));
+const { presentProductKnowledgeCounts } = await import("../lib/progression/product-knowledge-presentation-v1.ts");
+serverState.knowledge = {asOf: example.asOf, nodes: [], summary: emptyModel.knowledge};
+assert.equal(serverState.knowledgeCalls, 0, "No canonical read before entry guards");
+const historicalBefore = structuredClone(example);
+assert.equal(renderToStaticMarkup(await loadHome()), render(presentProductKnowledgeCounts(example, serverState.knowledge)));
+assert.deepEqual(example, historicalBefore, "21A read model remains unchanged");
+assert.equal(serverState.knowledgeCalls, 1);
 assert.equal(serverState.progressionCalls, 1);
 console.log("✅ Real Home server page preserves auth/onboarding/Diagnostic guards and reads progression after guards");

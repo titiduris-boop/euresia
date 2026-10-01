@@ -1,3 +1,4 @@
+import { buildFactorySteps, editorialErrors, factoryMissionErrors } from "./content/mission-factory-v1.mjs";
 import fs from "node:fs";
 import path from "node:path";
 
@@ -324,6 +325,9 @@ for (
   stats.approvedNodes += 1;
 
   try {
+    const editorialShapeErrors = editorialErrors(content);
+    if (editorialShapeErrors.length) fail(editorialShapeErrors.join("; "));
+
     // --------------------------------------------------------
     // Validate editorial shape required by Mission Factory
     // --------------------------------------------------------
@@ -717,53 +721,9 @@ for (
     // Desired Mission steps
     // --------------------------------------------------------
 
-    const desiredSteps = [
-      {
-        position: 1,
-        role:
-          "discovery",
-        interaction_id:
-          null,
-
-        public_payload: {
-          body:
-            content.core_idea,
-        },
-      },
-
-      {
-        position: 2,
-        role:
-          "comprehension",
-        interaction_id:
-          orderedInteractions[0]
-            .id,
-
-        public_payload: {},
-      },
-
-      {
-        position: 3,
-        role:
-          "reactivation",
-        interaction_id:
-          orderedInteractions[1]
-            .id,
-
-        public_payload: {},
-      },
-
-      {
-        position: 4,
-        role:
-          "challenge",
-        interaction_id:
-          orderedInteractions[2]
-            .id,
-
-        public_payload: {},
-      },
-    ];
+    const desiredSteps = buildFactorySteps(content, orderedInteractions);
+    const contractErrors = factoryMissionErrors(content, node, desiredMission, desiredSteps, orderedInteractions);
+    if (contractErrors.length) fail(contractErrors.join("; "));
 
     // --------------------------------------------------------
     // New Mission during dry-run:

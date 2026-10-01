@@ -11,13 +11,14 @@ export type PlayerKnowledgeFactsV1 = {
     theme: TaxonomyFact; chapter: TaxonomyFact;
     current_state: "learning" | "fragile" | "mastered";
     next_review_at: string | null; last_seen_at: string | null;
-    available: boolean; mission_id: string | null; active_session_id: string | null;
+    canonical_approved: boolean; available: boolean; mission_id: string | null; active_session_id: string | null;
   }[];
 };
 
 export function buildPlayerKnowledgeV1(userId: string, facts: PlayerKnowledgeFactsV1) {
   if (facts.user_id !== userId) throw new Error("Knowledge ownership mismatch");
-  const nodes = facts.nodes.map((n) => ({
+  // Defense against inconsistent transport facts; historical states are never merged.
+  const nodes = facts.nodes.filter((n) => n.canonical_approved && n.available && n.domain.is_active && n.mission_id).map((n) => ({
     knowledgeNodeId: n.knowledge_node_id, slug: n.slug, title: n.title,
     domain: { slug: n.domain.slug, name: n.domain.name, sortOrder: n.domain.sort_order, isActive: n.domain.is_active },
     theme: { slug: n.theme.slug, name: n.theme.name, sortOrder: n.theme.sort_order },

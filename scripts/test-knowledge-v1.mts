@@ -20,7 +20,7 @@ const base = {
   theme: {slug: "france", name: "Histoire de France", sort_order: 1},
   chapter: {slug: "religion", name: "Guerres de Religion", sort_order: 1},
   current_state: "learning" as const, next_review_at: null, last_seen_at: "2026-09-30T12:00:00Z",
-  available: true, mission_id: null, active_session_id: null,
+  canonical_approved: true, available: true, mission_id: "technical-mission", active_session_id: null,
 };
 facts.nodes = [
   {...base, knowledge_node_id: "technical-mastered", slug: "b", current_state: "mastered", next_review_at: asOf, mission_id: "technical-mission"},
@@ -47,17 +47,20 @@ const html = render();
 assert.match(html, /Maîtrisé.*À revoir/);
 assert.match(html, /Prochaine révision/);
 assert.match(html, /S’entraîner/);
-assert.match(html, /Entraînement indisponible/);
+assert.doesNotMatch(html, /Entraînement indisponible/);
 assert.doesNotMatch(html, /technical-|mastery|confidence|[0-9a-f]{8}-[0-9a-f-]{27}/i);
 assert.doesNotMatch(JSON.stringify(model), /"mastery"|"confidence"/);
 assert.throws(() => buildPlayerKnowledgeV1("other", facts), /ownership/);
 const inactive = buildPlayerKnowledgeV1("player", {...facts, nodes: [{...facts.nodes[0], available: false, domain: {...base.domain, is_active: false}}]});
-assert.equal(inactive.nodes[0].missionId, null);
-assert.equal(inactive.summary.totalSeen, 1, "Inactive content preserves real learning state");
+assert.equal(inactive.nodes.length, 0);
+assert.equal(inactive.summary.totalSeen, 0, "Inactive historical content remains internal");
 
 state.facts = facts;
 assert.deepEqual(await getPlayerKnowledgeV1(), model);
-assert.deepEqual(state.calls.at(-1), {name: "get_player_knowledge_facts_v1", p_user_id: "player"});
+assert.equal(state.calls.at(-1)?.name, "get_player_knowledge_facts_v1");
+assert.equal(state.calls.at(-1)?.p_user_id, "player");
+const catalog = JSON.parse(readFileSync(new URL("../content/trainable-knowledge-catalog-v1.json", import.meta.url), "utf8"));
+assert.deepEqual((state.calls.at(-1) as unknown as {p_catalog: unknown}).p_catalog, catalog);
 state.user = {id: "other"};
 await assert.rejects(getPlayerKnowledgeV1(), /ownership/);
 state.user = null;
@@ -87,7 +90,7 @@ const train = (nodePath: string[]) => {
   return (child.type as (props: typeof child.props) => Promise<never>)(child.props);
 };
 await assert.rejects(train(["history", "france", "religion", "b"]), /redirect:\/missions\/technical-mission/);
-await assert.rejects(train(["history", "france", "religion", "a"]), /notFound/);
+await assert.rejects(train(["history", "france", "religion", "unknown"]), /notFound/);
 await assert.rejects(train(["history", "wrong", "religion", "b"]), /notFound/);
 await assert.rejects(train(["history"]), /notFound/);
 facts.nodes[0].active_session_id = "technical-session";
@@ -95,11 +98,20 @@ await assert.rejects(train(["history", "france", "religion", "b"]), /redirect:\/
 state.user = null;
 await assert.rejects(train(["history", "france", "religion", "b"]), /redirect:\/auth\/login/);
 
-const sql = readFileSync(new URL("../supabase/migrations/20261001130000_player_knowledge_read_v1.sql", import.meta.url), "utf8");
+const sql = readFileSync(new URL("../supabase/migrations/20261001140000_trainable_player_knowledge_v1.sql", import.meta.url), "utf8");
 assert.match(sql, /where s.user_id = p_user_id/);
 assert.match(sql, /ls.user_id = p_user_id/);
 assert.match(sql, /stable security invoker/);
 assert.match(sql, /from public, anon, authenticated/);
 assert.match(sql, /to service_role/);
 assert.doesNotMatch(sql, /\b(insert|update|delete)\b|\bmastery\b|\bconfidence\b/i);
+assert.match(sql, /jsonb_to_recordset\(p_catalog\)/);
+assert.match(sql, /count\(distinct i.id\)/);
+for (const broken of [
+  {...base, canonical_approved: false},
+  {...base, mission_id: null},
+  {...base, available: false},
+]) assert.equal(buildPlayerKnowledgeV1("player", {...facts, nodes: [broken]}).nodes.length, 0);
+const runtimeFallback = {...model, nodes: [{...model.nodes[0], missionId: null}]};
+assert.match(renderToStaticMarkup(React.createElement(KnowledgeOverview, {knowledge: runtimeFallback, filter: "all"})), /Entraînement indisponible/);
 console.log("✅ 21D: empty, states, due boundary/future, deterministic filters/taxonomy, safe HTML, unavailable/available Missions, ownership/auth/errors, guarded pages and lifecycle navigation");

@@ -2,7 +2,7 @@
 import { spawnSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 const suites = [
-  "test-player-progression-v1.mts", "test-home-v1.mts", "test-rating-history-v1.mts",
+  "test-trainable-knowledge-v1.mjs", "test-player-progression-v1.mts", "test-home-v1.mts", "test-rating-history-v1.mts",
   "test-knowledge-v1.mts", "test-brain-v1.mts", "test-progression-hardening-v1.mts",
 ];
 for (const suite of suites) {

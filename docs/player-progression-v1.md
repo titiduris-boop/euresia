@@ -355,9 +355,9 @@ Le tri suit : à revoir maintenant → fragile → en apprentissage → maîtris
 Dans chaque groupe : ordre domaine/thème/chapitre, puis slugs et ID interne pour
 départager ; aucun classement meilleur/pire. Les filtres conservent cet ordre.
 Le modèle charge uniquement les Nodes ayant un état du joueur, sans transférer
-le catalogue inédit. Les contenus dévalidés et domaines inactifs conservent leurs
-états vus mais perdent l’entraînement. Les Nodes physiquement supprimés n’ont
-plus d’état grâce à la FK `ON DELETE CASCADE` ; aucune connaissance fantôme créée.
+le catalogue inédit. Depuis la correction de frontière produit, seuls les Nodes
+Git approved, validés, dans un domaine actif et avec une Mission Factory jouable
+sont exposés. Les autres états restent historiques internes, sans carte produit.
 
 ### Entraînement ciblé
 
@@ -365,7 +365,9 @@ plus d’état grâce à la FK `ON DELETE CASCADE` ; aucune connaissance fantôm
 slug et chapitre que le Node validé, domaine actif, découverte et trois rôles
 interactifs avec des interactions validées appartenant au même Node. La lecture
 est volontairement conservatrice sur la forme produite par la Factory.
-Une Mission absente/invalide affiche « Entraînement indisponible pour le moment ».
+Une Mission canonique absente/invalide est une erreur de contenu : l’audit échoue
+et la connaissance n’est pas exposée. « Entraînement indisponible pour le moment »
+reste uniquement un fallback défensif si un renderer reçoit un modèle incohérent.
 
 Le lien utilise les quatre slugs domaine/thème/chapitre/Node, sans UUID dans le
 HTML de cette page. `/protected/knowledge/train/[...nodePath]` revalide les guards
@@ -399,8 +401,8 @@ La disponibilité canonique ne change ni le catalogue ni les poids du planner.
 ## Mon cerveau foundation — Step 21E
 
 `/protected/brain` : titre « 🧠 Mon cerveau », sous-titre « Ton niveau de culture
-générale en un coup d’œil. ». Une seule lecture 21A suffit à ses sept domaines
-actifs : nom, teinte sémantique, KR/statut, vues, maîtrisées, fragiles, en
+générale en un coup d’œil. ». Une lecture 21A fournit les ratings et domaines
+actifs ; une lecture 21D au même `asOf` fournit le catalogue produit rencontré : nom, teinte sémantique, KR/statut, vues, maîtrisées, fragiles, en
 apprentissage et à revoir. Un domaine sans rating affiche « — KR / Pas encore
 estimé » ; sans état vu, il affiche zéro et « Aucune connaissance vue ».
 
@@ -465,7 +467,8 @@ npx tsc --noEmit
 git diff --check
 ```
 
-La commande finale lance six processus isolés : 21A, 21B, 21C, 21D, 21E, 21F.
+La commande finale lance sept processus isolés : couverture canonique, 21A,
+21B, 21C, 21D, 21E, 21F.
 Elle fonctionne sans Docker, réseau, secrets ou Supabase distant. 21D couvre
 vide/états/échéance exacte/futur/filtres/tri/taxonomie/HTML sûr/disponibilité,
 auth/isolation/erreurs et les vraies routes serveur de navigation. 21E couvre
@@ -525,3 +528,41 @@ menu thème/déconnexion et lecture assistée. Mathis doit encore fournir l’as
 cerveau, les sept géométries et les tokens finaux. Ces limites ne sont pas
 présentées comme des fonctionnalités livrées. La migration devra être appliquée
 par le processus habituel avant l’utilisation des nouvelles routes à distance.
+
+## Correction de frontière produit avant gel Step 21
+
+**KR = preuves pédagogiques globales existantes. Ma connaissance / Mon cerveau
+= catalogue produit canonique exposable.** Les compteurs de l’accueil sont aussi
+projetés sur ce catalogue. La RPC 21A et les moteurs Step 20 sont inchangés.
+
+La nouvelle migration `20261001140000_trainable_player_knowledge_v1.sql` remplace
+la signature 21D par `(uuid, jsonb, timestamptz)`. Le serveur authentifié transmet
+`p_catalog`, une projection Git versionnée des JSON approved (slug, découverte,
+ordre des trois interactions). Aucun slug n’est codé en dur dans le SQL, aucune
+table dérivée créée. L’ancienne signature est supprimée ; coordonner l’application
+de cette migration avec le déploiement serveur. La migration 130000 reste intacte.
+
+La RPC retourne uniquement des états propres de Nodes approved, validated, dans
+un domaine actif, possédant une Mission canonique validated, quatre étapes aux
+positions/rôles Factory, et trois interactions distinctes validées, du même Node,
+avec les slugs et l’ordre éditoriaux attendus. La découverte doit correspondre au
+contenu approved. Aucun legacy n’est projeté en remplaçant un état canonique.
+Le doublon Bastille est documenté dans `content/legacy-knowledge-aliases-v1.json` ;
+sans état canonique propre, son historique reste interne. Aucune fusion, aucun
+recalcul KR, aucune mutation d’attempt, rating, Mastery, Confidence ou état.
+
+`npm run audit:trainable-knowledge` compare les approved Git, leur catalogue
+versionné et la fixture DB de contenu datée. Ce mode est local, sans secrets,
+réseau ni écriture DB. `--fixture chemin` permet des fixtures alternatives ;
+`--remote` contrôle les tables Supabase courantes par SELECT paginés seulement.
+`--write-catalog` régénère explicitement uniquement le catalogue Git local.
+L’audit échoue sur toute couverture cassée, Mission mixte, ordre incorrect,
+interaction répétée ou dérive de provenance. Factory et audit partagent leurs
+rôles, construction des étapes et validation dans
+`scripts/content/mission-factory-v1.mjs`.
+
+Le [rapport de lecture réelle](../reports/trainable-knowledge-v1-audit.md)
+détaille les 34 états antérieurs reconstitués par date de création et les 35
+constatés à l’audit. Les 50 approved sont valides ; la nouvelle RPC, exécutée
+localement sur la relecture distante, expose 17 connaissances, toutes
+entraînables, avec zéro exception. Aucune migration n’a été appliquée à distance.
