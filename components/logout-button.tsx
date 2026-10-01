@@ -9,8 +9,11 @@ export function LogoutButton({ variant = "default" }: Pick<ButtonProps, "variant
 
   const logout = async () => {
     const supabase = createClient();
-    await supabase.auth.signOut();
-    router.push("/auth/login");
+    const { error } = await supabase.auth.signOut();
+    if (error) return;
+    try { await fetch("/auth/logout", { method: "POST" }); } catch { /* Session is already closed; continue to login. */ }
+    router.replace("/auth/login");
+    router.refresh();
   };
 
   return <Button variant={variant} className="min-h-11" onClick={logout}>Se déconnecter</Button>;

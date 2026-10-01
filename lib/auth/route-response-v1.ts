@@ -1,0 +1,14 @@
+import "server-only";
+import { NextResponse } from "next/server";
+import { cookies } from "next/headers";
+import { getPlayerEntryV1 } from "./player-entry-v1";
+import { safeInternalDestination } from "./routing-v1";
+export async function productRedirectV1(request: Request) {
+  const url = new URL(request.url);
+  const next = safeInternalDestination(url.searchParams.get("next") ?? (await cookies()).get("cpg-auth-next")?.value);
+  const entry = await getPlayerEntryV1(next);
+  const response = NextResponse.redirect(new URL(entry.destination, url.origin));
+  if (entry.destination.startsWith("/protected")) response.cookies.delete("cpg-auth-next");
+  else response.cookies.set("cpg-auth-next", next, { httpOnly: true, sameSite: "lax", secure: url.protocol === "https:", path: "/", maxAge: 3600 });
+  return response;
+}

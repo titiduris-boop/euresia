@@ -22,6 +22,7 @@ registerHooks({
   resolve(specifier, context, nextResolve) {
     if (specifier === "next/link") return nextResolve("next/link.js", context);
     const mocks: Record<string, string> = {
+      "next/headers": "export const cookies = async () => ({get: () => undefined});",
       "next/navigation": 'export const redirect = path => { throw new Error("redirect:" + path); };',
       "@/lib/progression/player-knowledge-v1": "export const getPlayerKnowledgeV1 = async () => { const s = globalThis.__homeTest; s.knowledgeCalls++; return s.knowledge; };",
       "@/lib/progression/player-progression-v1": "export const getPlayerProgressionV1 = async () => { const s = globalThis.__homeTest; s.progressionCalls++; return s.progression; };",
@@ -30,7 +31,7 @@ registerHooks({
         from: table => {
           const chain = { select: () => chain, eq: () => chain, limit: () => chain,
             maybeSingle: async () => { const s = globalThis.__homeTest;
-              return table === "user_onboarding_profiles"
+              return table === "profiles" ? {data: {username: "HomePlayer"}, error: null} : table === "user_onboarding_profiles"
                 ? {data: s.onboarding, error: s.onboardingError}
                 : {data: s.diagnostic, error: s.diagnosticError}; } };
           return chain;

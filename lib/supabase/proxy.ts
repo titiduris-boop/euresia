@@ -1,5 +1,6 @@
 import { createServerClient } from "@supabase/ssr";
 import { NextResponse, type NextRequest } from "next/server";
+import { safeInternalDestination } from "@/lib/auth/routing-v1";
 import { hasEnvVars } from "../utils";
 
 export async function updateSession(request: NextRequest) {
@@ -47,16 +48,40 @@ export async function updateSession(request: NextRequest) {
   const { data } = await supabase.auth.getClaims();
   const user = data?.claims;
 
-  if (
-    request.nextUrl.pathname !== "/" &&
-    !user &&
-    !request.nextUrl.pathname.startsWith("/login") &&
-    !request.nextUrl.pathname.startsWith("/auth")
-  ) {
-    // no user, potentially respond by redirecting the user to the login page
+  const path = request.nextUrl.pathname;
+  const product = path !== "/" && !path.startsWith("/auth/");
+  const jsonWithCookies = (error: string, status: number) => {
+    const response = NextResponse.json({ error }, { status });
+    supabaseResponse.cookies.getAll().forEach(cookie => response.cookies.set(cookie));
+    return response;
+  };
+  const redirectWithCookies = (pathname: string) => {
     const url = request.nextUrl.clone();
-    url.pathname = "/auth/login";
-    return NextResponse.redirect(url);
+    url.pathname = pathname;
+    url.search = "";
+    if (pathname === "/auth/login") url.searchParams.set("next", safeInternalDestination(path));
+    const response = NextResponse.redirect(url);
+    supabaseResponse.cookies.getAll().forEach(cookie => response.cookies.set(cookie));
+    if (pathname === "/auth/username") response.cookies.set("cpg-auth-next", safeInternalDestination(path), { httpOnly: true, sameSite: "lax", secure: request.nextUrl.protocol === "https:", path: "/", maxAge: 3600 });
+    return response;
+  };
+  if (product && !user) {
+    if (path.startsWith("/api/")) return jsonWithCookies("Authentification requise.", 401);
+    return redirectWithCookies("/auth/login");
+  }
+  if (product && user) {
+    // getUser validates the current identity before looking up its own profile.
+    const { data: { user: verified }, error } = await supabase.auth.getUser();
+    if (error || !verified) {
+      if (path.startsWith("/api/")) return jsonWithCookies("Authentification requise.", 401);
+      return redirectWithCookies("/auth/login");
+    }
+    const { data: profile, error: profileError } = await supabase.from("profiles").select("username").eq("id", verified.id).maybeSingle();
+    if (profileError) return jsonWithCookies("Profil indisponible.", 503);
+    if (!profile?.username) {
+      if (path.startsWith("/api/")) return jsonWithCookies("Choisis ton pseudo avant de continuer.", 403);
+      return redirectWithCookies("/auth/username");
+    }
   }
 
   // IMPORTANT: You *must* return the supabaseResponse object as it is.
