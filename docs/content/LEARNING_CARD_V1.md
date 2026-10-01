@@ -79,10 +79,12 @@ il exige la liste exacte des clés et l'égalité de chaque champ avec la source
 y compris l'alias et le mémo facultatif. Un payload enrichi avec des clés privées,
 un champ manquant ou une version inconnue échoue à l'audit.
 
-Cette compatibilité permet la review et le déploiement UI avant toute
-resynchronisation. **Les Missions distantes restent legacy tant qu'une
-synchronisation séparée n'a pas été autorisée et effectuée.** Step 24A n'en effectue
-aucune, même en dry-run distant.
+Cette compatibilité a permis de reviewer l'UI avant resynchronisation. Après
+validation du dry-run (50 Missions inchangées, 50 steps Discovery à mettre à jour,
+150 steps inchangés, 0 échec), les 50 Discovery ont été synchronisées sur
+`culture-point-g-dev`. Aucun changement de Mission, d'interaction ou de structure
+n'a été effectué. Cette synchronisation concerne uniquement l'environnement de
+développement ; aucune production n'est concernée.
 
 ## Flow et présentation
 
@@ -94,14 +96,16 @@ Sur mobile (largeur inférieure à `md`), la découverte contient trois panneaux
 internes :
 
 1. Titre, À retenir et `coreIdea` ; compteur 1 / 3 ; CTA « Comprendre ».
-2. Titre, Comprendre et `explanation` ; compteur 2 / 3 ; CTA « Voir le contexte »
-   et bouton « Retour ».
+2. Comprendre et `explanation` ; compteur 2 / 3 ; CTA « Voir le contexte »
+   et bouton « Retour ». Le titre complet n'est pas répété.
 3. Contexte, Pourquoi c'est important et Mémo facultatif ; compteur 3 / 3 ;
-   CTA « Continuer vers la compréhension » et bouton « Retour ».
+   CTA « Continuer vers la compréhension » et bouton « Retour ». Le titre complet
+   n'est pas répété.
 
 Seul le dernier CTA appelle `onContinue` de la Mission. Les autres boutons
 modifient uniquement un état UI local, sans navigation de page, fetch ou écriture.
-Le focus revient au titre du panneau après une transition. Les textes restent
+Après une transition, le focus revient sur le heading pédagogique pertinent :
+« Comprendre » au panneau 2 et « Contexte » au panneau 3. Les textes restent
 intégraux ; la longueur du troisième panneau dépend du contenu éditorial.
 
 À partir de `md`, la fiche complète montre toutes les sections et le CTA final.
