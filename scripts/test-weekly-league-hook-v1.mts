@@ -31,12 +31,12 @@ const originalRpc = admin.rpc;
 try {
   (admin as unknown as { rpc: unknown }).rpc = (name: string, params: Record<string, unknown>) => {
     assert.equal(name, "get_weekly_league_v1"); assert.deepEqual(params, { p_user_id: "player" });
-    return Promise.resolve({ data: { tierLevel: null, standings: [{userId: "secret-user", displayName: "Camille", rank: 1, leaguePoints: 25, isCurrentUser: true, zone: "maintien"}] }, error: null });
+    return Promise.resolve({ data: { tierLevel: null, standings: [{userId: "00000000-0000-0000-0000-000000000010", email: "private@example.test", displayName: "Joueur 02", rank: 1, leaguePoints: 25, isCurrentUser: true, zone: "maintien"}] }, error: null });
   };
   const publicLeague = await getWeeklyLeagueV1();
   assert.equal(publicLeague.tierLevel, null);
-  assert.equal(publicLeague.standings[0].displayName, "Camille");
-  assert.ok(!JSON.stringify(publicLeague).includes("secret-user"));
+  assert.deepEqual(publicLeague.standings[0], { displayName: "Joueur 02", leaguePoints: 25, rank: 1, isCurrentUser: true, zone: "maintien" });
+  assert.doesNotMatch(JSON.stringify(publicLeague), /email|@|userId|[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}/i);
   state.user = null;
   await assert.rejects(getWeeklyLeagueV1, /Authentication required/);
 } finally { admin.rpc = originalRpc; }

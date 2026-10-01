@@ -185,15 +185,11 @@ begin
   select coalesce(jsonb_agg(jsonb_build_object(
     'rank', r.rank, 'leaguePoints', r.league_points,
     'userId', r.user_id,
-    'displayName', case when nullif(btrim(p.display_name), '') is not null
-      and p.display_name !~ '[@[:cntrl:]]'
-      and p.display_name !~* '[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}'
-      then left(btrim(p.display_name), 80) else 'Joueur ' || lpad(r.seat_number::text, 2, '0') end,
+    'displayName', 'Joueur ' || lpad(r.seat_number::text, 2, '0'),
     'isCurrentUser', r.user_id = p_user_id,
     'zone', case when r.participants < 10 then 'maintien' when r.rank <= 3 then 'promotion'
       when r.rank > r.participants - 3 then 'relegation' else 'maintien' end
-  ) order by r.rank), '[]'::jsonb) into v_rows from public.league_group_ranking_v1(v_group) r
-    left join public.profiles p on p.id = r.user_id;
+  ) order by r.rank), '[]'::jsonb) into v_rows from public.league_group_ranking_v1(v_group) r;
   return jsonb_build_object('startsAt', v_start, 'endsAt', v_start + interval '168 hours',
     'tierLevel', v_tier, 'participants', jsonb_array_length(v_rows), 'standings', v_rows);
 end $$;

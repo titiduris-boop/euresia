@@ -25,6 +25,36 @@ try {
   try {
     await exec('docker', ['exec', name, 'psql', '-U', 'postgres', '-v', 'ON_ERROR_STOP=1', '-f', '/workspace/scripts/test-weekly-leagues-v1.sql']);
   } catch (error) { console.error(error.stdout, error.stderr); throw error; }
+  // Replay the versioned Weekly League prerequisite chain in an empty database. Only Supabase
+  // auth primitives are supplied by the harness; all public schema comes from repo SQL.
+  await sql('create database schema_replay');
+  const migrations = [
+    '20260928125140_core_foundation.sql',
+    '20260928130051_learning_state_foundation.sql',
+    '20260928132024_interaction_security_foundation.sql',
+    '20260928133416_seed_first_learning_content.sql',
+    '20260928171801_mission_foundation.sql',
+    '20260928173056_mission_runs.sql',
+    '20260928174217_xp_foundation.sql',
+    '20260928180328_streak_foundation.sql',
+    '20260928181731_session_engine_foundation.sql',
+    '20260928182349_session_lifecycle.sql',
+    '20261001150000_weekly_leagues_v1.sql',
+  ];
+  try {
+    await exec('docker', ['exec', name, 'psql', '-U', 'postgres', '-d', 'schema_replay', '-v', 'ON_ERROR_STOP=1',
+      '-c', 'create schema auth; create table auth.users(id uuid primary key); create function auth.uid() returns uuid language sql as $$ select null::uuid $$;',
+      ...migrations.flatMap(file => ['-f', `/workspace/supabase/migrations/${file}`]),
+      '-c', `insert into auth.users values ('00000000-0000-0000-0000-000000000001');
+        insert into learning_sessions(id,user_id,status,completed_at,engine_version)
+        values ('00000000-0000-0000-0000-000000000002','00000000-0000-0000-0000-000000000001','completed','2026-10-01T12:00Z','v1');
+        select * from ensure_express_session_league_points_v1('00000000-0000-0000-0000-000000000001','00000000-0000-0000-0000-000000000002');
+        do $$ begin
+          if get_weekly_league_v1('00000000-0000-0000-0000-000000000001','2026-10-01T12:00Z')->'standings'->0->>'displayName' is distinct from 'Joueur 01'
+          then raise exception 'Versioned schema identity replay failed'; end if;
+        end $$;`]);
+  } catch (error) { console.error(error.stdout, error.stderr); throw error; }
+  console.log('PostgreSQL: versioned Weekly League prerequisites replayed; Joueur 01 read OK');
   console.log('PostgreSQL: economy, UTC boundaries, tiers, ranking, privacy and permissions OK');
   // Same event many simultaneous requests, including a response discarded like a timeout.
   await sql(`select test_session(4001,40,'2026-11-02T12:00Z')`);

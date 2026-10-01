@@ -101,18 +101,18 @@ Les zones de la semaine restent provisoires jusqu’à la fin de saison.
 
 ## Identité publique et privacy
 
-Le profil existant dispose de `profiles.display_name`. Aucun système de création,
-réservation, édition ou modération de pseudo n’est ajouté dans ce Step.
-La RPC de lecture prévoit par ligne `userId` interne, `displayName` public,
-`leaguePoints`, `rank`, `isCurrentUser`, `zone`. Le nom public existant est utilisé
-quand il est renseigné, avec une limite d’affichage de 80 caractères. Les valeurs
-vides, avec `@`, caractères de contrôle ou motif UUID utilisent le fallback.
-Aucune auth metadata ou adresse email n’est lue.
+**Identité Step 22 :** `Joueur XX` temporaire, calculé uniquement depuis le siège
+stable du groupe : `Joueur 01`, `Joueur 02`… La migration Weekly League ne dépend
+ni de `public.profiles` ni de `display_name`. Aucun profil, auth metadata ou email
+n’est lu pour produire le nom.
 
-**Fallback temporaire documenté :** `Joueur 01`… à partir du siège stable du groupe.
-Ce n’est pas une identité sociale définitive. Le contrat et les composants
-utilisent `displayName`, donc l’arrivée de vrais usernames ne requiert pas de
-refonte du leaderboard. Le joueur courant est toujours affiché **Toi**.
+La RPC conserve `userId` interne côté serveur. Le contrat public reste exactement
+`displayName`, `leaguePoints`, `rank`, `isCurrentUser`, `zone` par ligne.
+Le joueur courant est toujours affiché **Toi** côté UI.
+
+**Step 23 — Auth & Public Identity V1** remplacera cette source temporaire par le
+`username` public obligatoire, sans modifier le contrat ni les composants League.
+L’email restera privé ; Google OAuth et l’identité publique relèvent de Step 23.
 
 `WeeklyLeagueFactsV1` conserve l’identité sur le serveur. La projection explicite
 `presentWeeklyLeagueV1` retire tous les `userId` avant les props/RSC/HTML. Aucun ID
@@ -191,11 +191,23 @@ PostgreSQL réel : 25/10/5/0/0, lendemain, 280 hebdomadaires, lundi UTC sous aut
 fuseau SQL, event unique, completion/type/propriété, Mission isolée sans LP,
 ordre de traitement inversé, groupes/sièges/memberships, 9/10/20 participants,
 top/bottom/middle, paliers 1/5, vraie relégation, petite cohorte, semaine manquée,
-absence de double promotion, tie-break rejoint/ID, noms publics/fallbacks, RLS et
+absence de double promotion, tie-break rejoint/ID, labels temporaires `Joueur XX`, RLS et
 permissions effectives (y compris SET ROLE authenticated et service_role), rejet
 de mutation. Deux vraies completions avec 0/3 et 3/3, difficulté 1/5, XP 15/999 et
 streak 1/99 reçoivent les mêmes LP sans modifier les autres faits. Le SQL fonctionne
-sans tables KR/Mastery/premium, et son audit de dépendances les exclut explicitement.
+sans `public.profiles` ni tables KR/Mastery/premium, et son audit de dépendances
+les exclut explicitement. La fixture utilise la migration core versionnée, puis
+retire le profil historique avant d’appliquer Weekly League ; elle ne crée aucun
+profil artificiel. Une seconde base vide rejoue la chaîne de migrations versionnées
+nécessaire à Weekly League et vérifie attribution et lecture `Joueur 01`. Seules les
+primitives Auth Supabase sont fournies par le harness pour cette reproduction du
+schéma public.
+Le payload UI est testé sans email ni UUID, avec les cinq champs publics exacts.
+Ce test reproduit les prérequis de Weekly League, pas l’historique intégral : un
+rejeu intégral sur base vide s’arrête dans l’ancienne migration
+`20260929111822_deduplicate_bastille_knowledge_node.sql`, qui attend un Knowledge
+Node canonique absent des seeds versionnés. Cette limite distincte reste hors
+périmètre de la correction Step 22.
 
 Concurrence réelle : huit ensure simultanés du même événement, réponse ignorée puis
 retry, cinq Sessions du même jour, 21 arrivées concurrentes avec résultat 20+1,
@@ -215,8 +227,9 @@ PLAYWRIGHT_BROWSERS_PATH=<cache-chromium> node scripts/check-weekly-league-brows
 
 Les vrais composants rendus avec CSS/font de production sont contrôlés en 390 px
 light/dark et 1440 px light/dark, sur cinq états (0/1/9/10/20). Aucun overflow,
-cibles interactives >=44 px, focus visible, titres structurés, nom très long
-lisible. Contraste texte minimum mesuré : 5,43:1 en clair, 8,33:1 en sombre.
+cibles interactives >=44 px, focus visible et titres structurés. Les fixtures
+League utilisent désormais les labels temporaires `Joueur XX`. Contraste texte
+minimum mesuré : 5,43:1 en clair, 8,33:1 en sombre.
 Captures inspectées dans `/tmp/cpg-step22-preview`. Ces fixtures ne remplacent pas
 un parcours authentifié ni l’hydratation du menu thème du layout partagé.
 

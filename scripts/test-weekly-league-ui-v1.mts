@@ -9,7 +9,7 @@ const base: WeeklyLeagueV1 = { startsAt: "2026-09-28T00:00Z", endsAt: "2026-10-0
 const pages: Record<string,string> = {};
 for (const size of [0,1,9,10,20]) {
   const league: WeeklyLeagueV1 = { ...base, tierLevel: size ? 1 : null, participants: size,
-    standings: Array.from({length:size},(_,i) => ({rank:i+1, leaguePoints:95-i*5, displayName:i===0 ? "Nom public" : i===1 ? "UnNomPublicTrèsLongSansEspacesQuiDoitResterLisibleMêmeSurUnÉcranÉtroit" : `Joueur ${String(i+1).padStart(2,"0")}`, isCurrentUser:i===0,
+    standings: Array.from({length:size},(_,i) => ({rank:i+1, leaguePoints:95-i*5, displayName:`Joueur ${String(i+1).padStart(2,"0")}`, isCurrentUser:i===0,
       zone:size<10 ? "maintien" : i<3 ? "promotion" : i>=size-3 ? "relegation" : "maintien"})) };
   const html = renderToStaticMarkup(React.createElement(WeeklyLeagueOverview,{league}));
   pages[`/league-${size}`]=html;
@@ -20,11 +20,14 @@ for (const size of [0,1,9,10,20]) {
     assert.equal((html.match(/aria-current="true"/g)??[]).length,1);
     assert.match(html,/Toi/); assert.match(html,/Palier 1/);
     assert.equal((html.match(/league-ranking-row/g)??[]).length,size);
+    assert.doesNotMatch(html,/>Joueur 01</);
+    if(size>1) assert.match(html,/>Joueur 02</);
     if(size<10) { assert.match(html,/groupe est trop petit/); assert.doesNotMatch(html,/>Promotion<|>Relégation</); }
     else { assert.match(html,/>Promotion</); assert.match(html,/>Maintien</); assert.match(html,/>Relégation</); }
   }
 }
 const sql = readFileSync("supabase/migrations/20261001150000_weekly_leagues_v1.sql","utf8");
+assert.doesNotMatch(sql,/\bprofiles\b|\bdisplay_name\b/i);
 assert.doesNotMatch(sql,/correct_answers|knowledge_rating|mastery|confidence|xp_events|user_streaks|premium|difficulty/i);
 const client = readFileSync("components/express-session-continue.tsx","utf8");
 assert.match(client,/completion\.leaguePointsAwarded/);

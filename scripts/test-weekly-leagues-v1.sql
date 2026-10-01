@@ -5,8 +5,7 @@ create role service_role;
 create schema auth;
 create table auth.users(id uuid primary key);
 create function auth.uid() returns uuid language sql as $$ select null::uuid $$;
-create function public.set_updated_at() returns trigger language plpgsql as $$ begin new.updated_at := now(); return new; end $$;
-create table public.profiles(id uuid primary key references auth.users(id), display_name text);
+\ir ../supabase/migrations/20260928125140_core_foundation.sql
 create table public.missions(id uuid primary key);
 create table public.attempts(id uuid primary key, created_at timestamptz default now());
 create table public.mission_steps(id uuid primary key);
@@ -15,6 +14,10 @@ create table public.mission_steps(id uuid primary key);
 \ir ../supabase/migrations/20260928182349_session_lifecycle.sql
 \ir ../supabase/migrations/20260928174217_xp_foundation.sql
 \ir ../supabase/migrations/20260928180328_streak_foundation.sql
+-- Remove the versioned legacy profile system before applying Weekly League.
+drop trigger on_auth_user_created on auth.users;
+drop function public.handle_new_user();
+drop table public.profiles;
 \ir ../supabase/migrations/20261001150000_weekly_leagues_v1.sql
 create function public.test_uuid(n integer) returns uuid language sql immutable as $$ select ('00000000-0000-0000-0000-' || lpad(n::text,12,'0'))::uuid $$;
 insert into auth.users select test_uuid(n) from generate_series(1,100) n;
@@ -111,12 +114,27 @@ set role service_role;
 select get_weekly_league_v1('00000000-0000-0000-0000-000000000010','2026-10-19T00:00Z');
 select * from ensure_express_session_league_points_v1('00000000-0000-0000-0000-000000000010','00000000-0000-0000-0000-000000003001');
 reset role;
--- Existing public names, blank/email/UUID fallback; no auth metadata is read.
-insert into profiles(id,display_name) values
-(test_uuid(10),'Camille'),(test_uuid(11),'private@example.test'),
-(test_uuid(12),'00000000-0000-0000-0000-000000000012'),(test_uuid(13),'   ');
-select test_assert(exists(select 1 from jsonb_array_elements(get_weekly_league_v1(test_uuid(10),'2026-09-29T00:00Z')->'standings') r where r->>'displayName'='Camille'),'public display name');
-select test_assert(not exists(select 1 from jsonb_array_elements(get_weekly_league_v1(test_uuid(10),'2026-09-29T00:00Z')->'standings') r where r->>'displayName' ~ '(@|00000000)'),'name privacy fallback');
+-- Step 22 identity is the stable seat label, even when ranking differs from seats.
+select test_assert(to_regclass('public.profiles') is null,'no profile table required');
+select test_assert(pg_get_functiondef('get_weekly_league_v1(uuid,timestamptz)'::regprocedure) !~* '(profiles|display_name|email)','no profile identity dependency');
+do $$ declare payload jsonb; g uuid; begin
+ payload := get_weekly_league_v1(test_uuid(10),'2026-09-29T00:00Z');
+ select group_id into g from league_memberships where user_id=test_uuid(10)
+   and season_id=(select id from league_seasons where starts_at='2026-09-28T00:00Z');
+ perform test_assert(not exists(
+   select 1 from jsonb_array_elements(payload->'standings') row
+   join league_group_ranking_v1(g) ranking on ranking.user_id=(row->>'userId')::uuid
+   where row->>'displayName' <> 'Joueur ' || lpad(ranking.seat_number::text,2,'0')
+ ),'Joueur XX from stable seat');
+ perform test_assert(payload::text !~* '(email|@|metadata)','no email in RPC payload');
+ -- Mirror the UI projection: internal userId is removed before browser delivery.
+ perform test_assert(not exists(
+   select 1 from jsonb_array_elements(payload->'standings') row
+   where (row - 'userId')::text ~* '[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}'
+     or (select array_agg(key order by key) from jsonb_object_keys(row - 'userId') key)
+       <> array['displayName','isCurrentUser','leaguePoints','rank','zone']
+ ),'exact public contract without UUID');
+end $$;
 -- Full-week maximum: 3 sessions per UTC day, independent of XP/KR/streak facts.
 select test_session(6000+n,80,'2026-12-07T00:00Z'::timestamptz + ((n-1)/3) * interval '1 day' + n * interval '1 minute') from generate_series(1,21) n;
 select test_award(6000+n,80,case (n-1)%3 when 0 then 25 when 1 then 10 else 5 end) from generate_series(1,21) n;
