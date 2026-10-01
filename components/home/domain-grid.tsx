@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { CSSProperties } from "react";
 import { getHomeDomainAppearance, presentHomeRating } from "@/lib/progression/home-presentation-v1";
 import type { PlayerProgressionV1 } from "@/lib/progression/player-progression-model-v1";
@@ -21,6 +22,7 @@ export function DomainGrid({ domains }: { domains: PlayerProgressionV1["domains"
           );
         })}
       </ul>
+      <Link href="/protected/brain" className="progression-link mt-4">Explorer mon cerveau</Link>
     </section>
   );
 }

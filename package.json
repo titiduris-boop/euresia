@@ -8,7 +8,11 @@
     "test:session-engine": "node scripts/test-session-engine-v1.mjs",
     "test:player-progression": "node scripts/test-player-progression-v1.mts",
     "test:home": "node scripts/test-home-v1.mts",
-    "test:rating-history": "node scripts/test-rating-history-v1.mts"
+    "test:rating-history": "node scripts/test-rating-history-v1.mts",
+    "test:knowledge": "node scripts/test-knowledge-v1.mts",
+    "test:brain": "node scripts/test-brain-v1.mts",
+    "test:player-progression-v1": "node scripts/test-player-progression-all-v1.mjs",
+    "audit:trainable-knowledge": "node scripts/audit-trainable-knowledge-v1.mjs"
   },
   "dependencies": {
     "@radix-ui/react-checkbox": "^1.3.1",

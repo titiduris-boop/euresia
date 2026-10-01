@@ -36,7 +36,7 @@ export function RatingHistoryChart({ points }: { points: readonly RatingHistoryP
         <p>{summary}</p>
       </figcaption>
       <details className="mt-4 text-sm">
-        <summary className="w-fit max-w-full cursor-pointer whitespace-normal break-words rounded-sm underline underline-offset-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring">Consulter les estimations affichées</summary>
+        <summary className="min-h-11 w-fit max-w-full cursor-pointer whitespace-normal break-words rounded-sm py-3 underline underline-offset-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring">Consulter les estimations affichées</summary>
         <ol tabIndex={0} aria-label="Estimations affichées" className="mt-3 max-h-60 space-y-2 overflow-y-auto rounded-sm px-1 text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring">
           {points.map((point, index) => <li key={index} className="flex flex-wrap justify-between gap-x-4 gap-y-1">
             <time dateTime={point.date}>{formatRatingDate(point.date)}</time>

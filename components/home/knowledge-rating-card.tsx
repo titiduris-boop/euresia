@@ -27,7 +27,7 @@ export function KnowledgeRatingCard({ rating }: { rating: PlayerProgressionV1["k
             Tes sessions permettront de construire ton estimation.
           </p>
         )}
-        <Link href="/protected/progression" className="mt-5 inline-block rounded-sm text-sm underline underline-offset-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background">
+        <Link href="/protected/progression" className="progression-link mt-5">
           Voir ma progression
         </Link>
       </CardContent>
