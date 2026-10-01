@@ -46,12 +46,12 @@ for (const [path, html] of Object.entries(pages)) {
   assert.equal((html.match(/<h1\b/g) ?? []).length, 1, path);
   assert.doesNotMatch(html, /technical-|12345678-1234|mastery|confidence|Supabase|Next\.js|TODO|debug/i);
   for (const [, href] of html.matchAll(/href="([^"]*)"/g)) {
-    assert.ok(pages[href] || href.startsWith("/protected/knowledge/train/"), `${path}: unresolved destination ${href}`);
+    assert.ok(pages[href] || href.startsWith("/protected/knowledge/train/") || href === "/protected/league", `${path}: unresolved destination ${href}`);
   }
 }
 const home = pages["/protected"];
 assert.equal((home.match(/<button/g) ?? []).length, 1);
-assert.equal((home.match(/href=/g) ?? []).length, 3);
+assert.equal((home.match(/href=/g) ?? []).length, 4);
 const order = ["Ta session du jour", "Knowledge Rating", "Mes domaines", "Ce qui mérite ton attention", "Ta régularité"];
 for (let i = 1; i < order.length; i++) assert.ok(home.indexOf(order[i - 1]) < home.indexOf(order[i]));
 assert.ok(existsSync(new URL("app/protected/knowledge/train/[...nodePath]/page.tsx", root)));

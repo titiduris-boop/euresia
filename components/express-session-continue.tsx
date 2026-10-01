@@ -70,6 +70,7 @@ type ExpressInProgressResponse = {
 
 type ExpressCompletedResponse = ExpressSessionRewards & {
   missions: ExpressMissionSummary[];
+  leaguePointsAwarded: number;
   sessionId: string;
 
   sessionStatus:
@@ -258,6 +259,15 @@ export function ExpressSessionContinue({
             <p className="mt-2 text-sm text-muted-foreground">
               Les XP reflètent ton activité. Le Knowledge Rating mesure tes connaissances.
             </p>
+          </section>
+
+          <section aria-labelledby="session-league-title" className="rounded-lg border p-4">
+            <h2 id="session-league-title" className="text-sm text-muted-foreground">League Points de cette session</h2>
+            {completion.leaguePointsAwarded > 0 ? (
+              <p className="mt-1 text-xl font-semibold">+{completion.leaguePointsAwarded} LP</p>
+            ) : (
+              <p className="mt-2 text-sm">Plafond de League Points du jour atteint.</p>
+            )}
           </section>
 
           <section aria-labelledby="session-streak-title" className="space-y-1">

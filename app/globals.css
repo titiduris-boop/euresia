@@ -116,3 +116,10 @@
   .home-xp-progress::-webkit-progress-value { background: var(--brand-primary); border-radius: 9999px; }
   .home-xp-progress::-moz-progress-bar { background: var(--brand-primary); border-radius: 9999px; }
 }
+
+@layer components {
+  .league-current-row {
+    border-color: var(--brand-primary);
+    box-shadow: inset 3px 0 0 var(--brand-primary);
+  }
+}

@@ -1,3 +1,4 @@
+import { ensureExpressSessionLeaguePointsV1 } from "@/lib/gamification/weekly-league-v1";
 import { buildExpressMissionSummaries } from "@/lib/learning/express-session-presentation";
 import { getExpressSessionRewards } from "@/lib/gamification/express-session-rewards-v1";
 
@@ -427,6 +428,12 @@ export async function POST(
         }
       }
 
+      // Isolated reward hook: completion is already authoritative in the database.
+      // Repeated /next repairs an interrupted attribution without rewriting facts.
+      const leaguePointsAwarded = await ensureExpressSessionLeaguePointsV1({
+        admin, userId: user.id, sessionId: session.id,
+      });
+
       const totalCorrect =
         sessionRuns.reduce(
           (
@@ -476,6 +483,7 @@ export async function POST(
 
       return NextResponse.json({
         ...rewards,
+        leaguePointsAwarded,
         sessionId:
           session.id,
 
