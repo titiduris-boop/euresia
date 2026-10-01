@@ -13,7 +13,8 @@
     "test:brain": "node scripts/test-brain-v1.mts",
     "test:player-progression-v1": "node scripts/test-player-progression-all-v1.mjs",
     "audit:trainable-knowledge": "node scripts/audit-trainable-knowledge-v1.mjs",
-    "test:weekly-leagues-v1": "node scripts/test-weekly-leagues-all-v1.mjs"
+    "test:weekly-leagues-v1": "node scripts/test-weekly-leagues-all-v1.mjs",
+    "test:auth-public-identity-v1": "node scripts/test-auth-public-identity-all-v1.mjs"
   },
   "dependencies": {
     "@radix-ui/react-checkbox": "^1.3.1",

@@ -11,7 +11,8 @@ export const state = {
   facts: null as PlayerKnowledgeFactsV1 | null,
   progressionFacts: null as PlayerProgressionFactsV1 | null,
   calls: [] as { name: string; p_user_id: string }[],
-  onboarding: true, diagnostic: true,
+  claimResult: "claimed",
+  onboarding: true, diagnostic: true, username: "Player_21" as string | null,
 };
 (globalThis as Record<string, unknown>).__step21 = state;
 const root = new URL("../", import.meta.url);
@@ -20,18 +21,19 @@ registerHooks({
     if (specifier === "next/link") return nextResolve("next/link.js", context);
     const mocks: Record<string, string> = {
       "server-only": "export {};",
+      "next/headers": "export const cookies = async () => ({get: () => undefined});",
       "next/navigation": `export const redirect = path => {throw new Error('redirect:' + path)};
         export const notFound = () => {throw new Error('notFound')};`,
       "@/lib/supabase/server": `export const createClient = async () => ({
         auth: {getUser: async () => ({data: {user: globalThis.__step21.user}, error: globalThis.__step21.authError})},
         from: table => { const chain = {select: () => chain, eq: () => chain, limit: () => chain,
-          maybeSingle: async () => ({data: table === 'user_onboarding_profiles'
+          maybeSingle: async () => ({data: table === 'profiles' ? {username: globalThis.__step21.username} : table === 'user_onboarding_profiles'
             ? (globalThis.__step21.onboarding ? {completed_at: '2026-10-01'} : null)
             : (globalThis.__step21.diagnostic ? {id: 'diagnostic'} : null)})}; return chain; }
       });`,
       "@/lib/supabase/admin": `export const createAdminClient = () => ({rpc: async (name, args) => {
         const s = globalThis.__step21; s.calls.push({name, ...args});
-        return {data: name === 'get_player_progression_facts_v1' ? s.progressionFacts : s.facts, error: s.rpcError};
+        return {data: name === 'claim_username_v1' ? s.claimResult : name === 'get_player_progression_facts_v1' ? s.progressionFacts : s.facts, error: s.rpcError};
       }});`,
     };
     if (mocks[specifier]) return {url: `data:text/javascript,${encodeURIComponent(mocks[specifier])}`, shortCircuit: true};
