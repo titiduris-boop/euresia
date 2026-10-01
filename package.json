@@ -5,6 +5,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint .",
+    "test:learning-cards-v1": "node scripts/test-learning-cards-v1.mts",
     "test:session-engine": "node scripts/test-session-engine-v1.mjs",
     "test:player-progression": "node scripts/test-player-progression-v1.mts",
     "test:home": "node scripts/test-home-v1.mts",
