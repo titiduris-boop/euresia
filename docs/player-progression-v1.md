@@ -188,3 +188,67 @@ lint ciblé, TypeScript final et `git diff --check` réussis. EXPLAIN confirme u
 Index Scan sur `user_rating_history_progression_idx` avec les trois clés de filtre,
 sans tri supplémentaire pour la fenêtre de domaine. Le conteneur jetable a été
 arrêté et supprimé. Aucun commit ni migration distante.
+
+## Home V1 — Step 21B
+
+`app/protected/page.tsx` conserve les guards auth, onboarding et Diagnostic, puis
+appelle `getPlayerProgressionV1()`. Les anciennes lectures directes XP, streak,
+ratings et états ont été supprimées. `components/home/home-overview.tsx` compose
+l’ordre mobile : header, Session du jour (unique action dominante), Knowledge
+Rating, sept domaines actifs, attention, niveau/XP et streak. Les domaines restent
+visibles sans KR global. Aucun lien de détail domaine ou Mon cerveau n’est ajouté.
+
+`home-presentation-v1.ts` est un helper pur de présentation. Il conserve les faits
+et deltas 21A, mais masque les deltas si le dernier snapshot n’est pas aligné avec
+le rating courant, ou si les versions de modèles comparées diffèrent. Le précédent
+et le Diagnostic sont filtrés séparément ; Home affiche seulement le delta depuis
+la dernière estimation comparable, en unités KR. Les statuts viennent du read model.
+
+À revoir et Fragile sont prioritaires. En apprentissage et Maîtrisé sont discrets.
+Aucune addition des compteurs transversaux ; une connaissance maîtrisée peut aussi
+être à revoir. Le streak affiché est celui persisté, contextualisé par sa dernière
+activité, sans changement du calcul de régularité.
+
+DA V0 : Plus Jakarta Sans via next/font/google, metadata Culture Point G, HTML
+français, thème clair ivoire et sombre bleu nuit. `app/globals.css` centralise la
+marque validée #7C3AED, les surfaces et les sept teintes sémantiques de domaine.
+**Les hex des domaines, les surfaces et les paliers d’intensité sont provisoires :
+ils seront remplacés par les valeurs Figma finales de Mathis.** La teinte dépend
+du slug produit ; l’intensité décorative dépend des états persistés : aucun état
+vu, connaissances en développement, ou au moins la moitié des connaissances vues
+maîtrisées. Ce seuil visuel V0 ne mesure pas la couverture du catalogue ni un
+pourcentage de culture ; noms, KR et statuts restent lisibles indépendamment de
+la couleur. Aucun Mastery/Confidence brut affiché, aucun moteur modifié.
+
+Le layout protégé retire la navigation/footer starter (Deploy, email et promotion
+Supabase) et garde thème et déconnexion discrets. Les autres routes starter hors
+Home ne font pas partie de ce lot. Le launcher Express reçoit une variante Home ;
+POST, reprise, lifecycle et `window.location.replace` restent inchangés.
+
+Vérification 21B :
+
+```sh
+npm run test:player-progression
+npm run test:home
+npm run test:session-engine
+npm run build
+npx eslint app/protected/page.tsx app/protected/layout.tsx app/layout.tsx components/home components/express-session-launcher.tsx components/logout-button.tsx components/theme-switcher.tsx components/ui/button.tsx lib/progression/home-presentation-v1.ts scripts/test-home-v1.mts
+git diff --check
+```
+
+Les tests Home utilisent le rendu HTML réel et des assertions ciblées, sans
+snapshots UI ni nouvelle dépendance : KR absent/initial/établi, versions KR
+incompatibles, révisions 0/>0, domaine sans rating, sept domaines ordonnés et une
+seule action principale. Ils ne remplacent pas une vérification visuelle navigateur.
+À valider humainement : 390 px et 1440 px en clair/sombre, absence d’overflow,
+lisibilité des longs noms, hiérarchie du CTA, focus/clavier, et reprise Express
+avec Retour/Suivant/rafraîchissement selon le protocole Step 20.
+
+Résultat local 21B : Player Progression, Home (y compris les guards serveur) et les
+dix suites Session Engine passent, ainsi que le lint ciblé et `git diff --check`.
+`npm run build` Turbopack réussit : compilation, TypeScript et génération des
+31 pages. Contrastes calculés : minimum des textes/domaines 5,22:1 en clair et
+6,07:1 en sombre ; blanc sur CTA violet 5,70:1. La fonction `startSession` du
+launcher est inchangée octet pour octet. Aucun navigateur disponible pour certifier
+le rendu/overflow ou le bfcache : la revue visuelle ci-dessus reste nécessaire.
+Aucun commit ni changement de migration.

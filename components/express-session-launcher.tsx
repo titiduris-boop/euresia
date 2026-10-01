@@ -23,7 +23,7 @@ type ExpressSessionResponse = {
   resumed: boolean;
 };
 
-export function ExpressSessionLauncher() {
+export function ExpressSessionLauncher({ variant = "default" }: { variant?: "default" | "home" }) {
   const [
     isLoading,
     setIsLoading,
@@ -84,15 +84,15 @@ export function ExpressSessionLauncher() {
   }
 
   return (
-    <Card>
+    <Card className={variant === "home" ? "home-session-card shadow-none" : undefined}>
       <CardHeader>
-        <CardDescription>
-          Environ 3 minutes
-        </CardDescription>
-
-        <CardTitle className="text-3xl">
-          ⚡ Ta session du jour
+        <CardTitle className="text-2xl sm:text-3xl">
+          <h2>⚡ Ta session du jour</h2>
         </CardTitle>
+
+        <CardDescription>
+          Environ 3 min
+        </CardDescription>
       </CardHeader>
 
       <CardContent className="space-y-5">
@@ -103,15 +103,16 @@ export function ExpressSessionLauncher() {
         </p>
 
         {error && (
-          <p className="text-sm text-red-500">
+          <p role="alert" className="text-sm font-medium text-foreground">
             {error}
           </p>
         )}
 
         <Button
-          className="w-full"
+          className="min-h-12 w-full text-base"
           size="lg"
           disabled={isLoading}
+          aria-busy={isLoading}
           onClick={() => {
             void startSession();
           }}

@@ -6,7 +6,8 @@
     "start": "next start",
     "lint": "eslint .",
     "test:session-engine": "node scripts/test-session-engine-v1.mjs",
-    "test:player-progression": "node scripts/test-player-progression-v1.mts"
+    "test:player-progression": "node scripts/test-player-progression-v1.mts",
+    "test:home": "node scripts/test-home-v1.mts"
   },
   "dependencies": {
     "@radix-ui/react-checkbox": "^1.3.1",
