@@ -18,6 +18,7 @@ const serverState = {
 (globalThis as Record<string, unknown>).__homeTest = serverState;
 registerHooks({
   resolve(specifier, context, nextResolve) {
+    if (specifier === "next/link") return nextResolve("next/link.js", context);
     const mocks: Record<string, string> = {
       "next/navigation": 'export const redirect = path => { throw new Error("redirect:" + path); };',
       "@/lib/progression/player-progression-v1": "export const getPlayerProgressionV1 = async () => { const s = globalThis.__homeTest; s.progressionCalls++; return s.progression; };",
@@ -69,6 +70,8 @@ assert.equal((emptyHtml.match(/home-domain-card/g) ?? []).length, 7);
 assert.match(emptyHtml, /Aucune révision en attente/);
 assert.doesNotMatch(emptyHtml, /connaissances à revoir|depuis la dernière estimation/);
 assert.equal((emptyHtml.match(/<button/g) ?? []).length, 1, "Only the session action in Home content");
+assert.match(emptyHtml, /href="\/protected\/progression"[^>]*>Voir ma progression/);
+assert.equal((emptyHtml.match(/href=/g) ?? []).length, 1, "Secondary progression link only; no domain destinations");
 let lastPosition = -1;
 for (const domain of example.domains) {
   const position = emptyHtml.indexOf(domain.name.replaceAll("&", "&amp;"));

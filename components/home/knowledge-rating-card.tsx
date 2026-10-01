@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Card, CardContent, CardHeader } from "@/components/ui/card";
 import { formatHomeDelta, presentHomeRating } from "@/lib/progression/home-presentation-v1";
 import type { PlayerProgressionV1 } from "@/lib/progression/player-progression-model-v1";
@@ -26,6 +27,9 @@ export function KnowledgeRatingCard({ rating }: { rating: PlayerProgressionV1["k
             Tes sessions permettront de construire ton estimation.
           </p>
         )}
+        <Link href="/protected/progression" className="mt-5 inline-block rounded-sm text-sm underline underline-offset-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background">
+          Voir ma progression
+        </Link>
       </CardContent>
     </Card>
   );
