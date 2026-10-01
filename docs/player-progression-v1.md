@@ -252,3 +252,73 @@ dix suites Session Engine passent, ainsi que le lint ciblé et `git diff --check
 launcher est inchangée octet pour octet. Aucun navigateur disponible pour certifier
 le rendu/overflow ou le bfcache : la revue visuelle ci-dessus reste nécessaire.
 Aucun commit ni changement de migration.
+
+## Historique KR — Step 21C
+
+`/protected/progression` est accessible par le lien secondaire « Voir ma
+progression » dans la carte KR de Home. Session Express conserve son unique
+action dominante. La page utilise exclusivement `getPlayerProgressionV1()` pour
+les données de progression. `require-player-entry-v1.ts` partage les guards
+serveur de Home et de cette page : auth → onboarding → Diagnostic terminé.
+Les erreurs de lecture remontent ; elles ne deviennent pas un état vide.
+
+`rating-history-presentation-v1.ts` est un helper pur de présentation :
+
+- Trie une copie des snapshots par date puis ID, comme le read model.
+- Exige un rating courant non NULL égal au **dernier** snapshot. Il ne recherche
+  jamais un ancien snapshot de même valeur et n’invente pas de point courant.
+- Sélectionne uniquement le segment final **contigu** de la même `modelVersion`.
+  Même si une ancienne version revient, les segments séparés ne sont pas reliés.
+- Calcule le delta depuis le précédent uniquement dans ce segment, à deux
+  décimales. Zéro est « Stable » ; hausse et baisse sont du texte neutre.
+- Signale les changements de calcul visibles dans la fenêtre ou via le Diagnostic
+  initial conservé hors fenêtre. Aucune comparaison entre modèles différents.
+- Ne change ni les faits, ni les helpers/deltas 21A/21B, ni les moteurs.
+
+Le contrat `modelVersion: "v1"` du read model est distinct des versions du moteur
+de rating portées par les snapshots. Le courant ne contient pas de version de
+calcul : l’alignement vérifiable dans le contrat V1 reste l’égalité du rating avec
+le dernier snapshot. La fenêtre de 100 estimations suffit ; `hasMore` produit une
+note d’historique récent/partiel, sans pagination ni nouvelle requête.
+
+Le SVG est un composant de présentation et reçoit seulement dates et ratings
+sélectionnés. Chaque point est réel ; la liaison est droite, sans lissage.
+L’échelle reste fixe de 0 à 1 000 KR pour ne pas amplifier les petits ajustements.
+L’axe horizontal représente les estimations successives espacées régulièrement,
+explicitement indiqué ; il ne prétend pas représenter le temps écoulé.
+Un snapshot produit un point seul ; aucun rating, aucun historique ou un courant
+désaligné produisent un état expliqué sans courbe. Le rating courant reste visible.
+Titre/description SVG, résumé textuel, valeurs clés et liste dépliable de toutes
+les estimations affichées rendent l’information accessible hors du graphique.
+
+Les sept domaines conservent l’ordre produit fourni par le read model. Chaque
+carte présente nom, KR/statut et variation comparable ou « Pas assez de recul ».
+Les cartes ne sont pas des liens. Les teintes et intensités réutilisent exactement
+les tokens Home 21B ; aucun vert/rouge de jugement, classement ou nouveau token.
+XP, streak, Mon cerveau et détails thème/sujet restent hors de cette page.
+
+Validation locale :
+
+```sh
+npm run test:player-progression
+npm run test:home
+npm run test:rating-history
+npm run test:session-engine
+npm run build
+npx eslint app/protected/page.tsx app/protected/progression/page.tsx components/home/knowledge-rating-card.tsx components/progression lib/progression/rating-history-presentation-v1.ts lib/progression/require-player-entry-v1.ts scripts/test-home-v1.mts scripts/test-rating-history-v1.mts
+git diff --check
+```
+
+La suite historique vérifie les cas absents/uniques/multiples, l’alignement du
+courant, la contiguïté avec retour de version, les deltas positifs/négatifs/nuls,
+les dates identiques, le Diagnostic ancien hors fenêtre, les 100 points réels,
+les notes nécessaires seulement, sept domaines ordonnés et sans rating, les
+guards réels de la route et l’absence d’IDs techniques dans le HTML rendu.
+Le rendu HTML ne certifie pas la mise en page dans un navigateur.
+
+Revue humaine attendue à **390 px dark, 390 px light, 1440 px dark et 1440 px
+light** : compréhension immédiate de l’évolution, absence d’effet trading,
+lisibilité de la courbe (y compris petits ajustements et 100 points), densité des
+sept domaines, hiérarchie KR > détails, note de changement de calcul comprise,
+absence d’overflow et focus/clavier sur les liens et la liste dépliable.
+Aucune migration, dépendance chart ou commit.

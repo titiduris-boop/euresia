@@ -1,0 +1,37 @@
+import { Card, CardContent, CardHeader } from "@/components/ui/card";
+import { presentHomeRating } from "@/lib/progression/home-presentation-v1";
+import { formatRatingDate, presentRatingHistory } from "@/lib/progression/rating-history-presentation-v1";
+import type { PlayerProgressionV1 } from "@/lib/progression/player-progression-model-v1";
+import { RatingHistoryChart } from "./rating-history-chart";
+import { RatingTrend } from "./rating-trend";
+
+export function GlobalRatingHistory({ rating }: { rating: PlayerProgressionV1["knowledgeRating"] }) {
+  const current = presentHomeRating(rating);
+  const history = presentRatingHistory(rating);
+  return (
+    <Card className="shadow-none">
+      <CardHeader>
+        <h2 className="text-base font-semibold">Knowledge Rating</h2>
+        <p className="text-sm text-muted-foreground">Ton niveau de culture générale estimé</p>
+      </CardHeader>
+      <CardContent>
+        <p className="text-6xl font-bold tracking-tight tabular-nums">{current.value}</p>
+        <p className="mt-3 text-sm font-medium">{current.status}</p>
+        <p className="mt-3 text-sm leading-relaxed text-muted-foreground">Cette estimation se précise au fil de tes sessions. Une baisse peut aussi refléter une meilleure connaissance de ton niveau.</p>
+        <section aria-labelledby="recent-rating-title" className="mt-8 border-t pt-6">
+          <h2 id="recent-rating-title" className="mb-4 text-lg font-semibold">Évolution récente</h2>
+          {history.emptyMessage && <p className="mb-4 text-sm leading-relaxed text-muted-foreground">{history.emptyMessage}</p>}
+          <RatingHistoryChart points={history.points} />
+          <dl className="mt-5 grid gap-4 text-sm sm:grid-cols-2">
+            <div><dt className="text-muted-foreground">Rating actuel</dt><dd className="mt-1 font-medium tabular-nums">{current.value}{rating.rating !== null && " KR"}</dd></div>
+            <div><dt className="text-muted-foreground">Depuis la dernière estimation comparable</dt><dd className="mt-1"><RatingTrend delta={history.delta} /></dd></div>
+            {history.lastEstimateDate && <div><dt className="text-muted-foreground">Dernière estimation enregistrée</dt><dd className="mt-1"><time dateTime={history.lastEstimateDate}>{formatRatingDate(history.lastEstimateDate)}</time></dd></div>}
+            {history.points.length > 0 && <div><dt className="text-muted-foreground">Estimations comparables récentes</dt><dd className="mt-1 tabular-nums">{history.points.length}</dd></div>}
+          </dl>
+          {history.hasModelChange && <p className="mt-5 text-xs leading-relaxed text-muted-foreground">Le mode de calcul de ton rating a évolué. L’évolution affichée compare uniquement les estimations calculées de la même façon.</p>}
+          {history.hasMore && <p className="mt-3 text-xs leading-relaxed text-muted-foreground">Cet historique est récent et partiel : seules les 100 dernières estimations enregistrées sont disponibles ici.</p>}
+        </section>
+      </CardContent>
+    </Card>
+  );
+}
