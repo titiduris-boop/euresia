@@ -71,7 +71,7 @@ assert.match(emptyHtml, /Aucune révision en attente/);
 assert.doesNotMatch(emptyHtml, /connaissances à revoir|depuis la dernière estimation/);
 assert.equal((emptyHtml.match(/<button/g) ?? []).length, 1, "Only the session action in Home content");
 assert.match(emptyHtml, /href="\/protected\/progression"[^>]*>Voir ma progression/);
-assert.equal((emptyHtml.match(/href=/g) ?? []).length, 1, "Secondary progression link only; no domain destinations");
+assert.equal((emptyHtml.match(/href=/g) ?? []).length, 3, "Secondary progression, knowledge and brain links");
 let lastPosition = -1;
 for (const domain of example.domains) {
   const position = emptyHtml.indexOf(domain.name.replaceAll("&", "&amp;"));

@@ -3,7 +3,7 @@ import "server-only";
 import { redirect } from "next/navigation";
 import { createClient } from "@/lib/supabase/server";
 
-/** Shared only by Home and progression; preserves the existing entry flow. */
+/** Shared by Step 21 pages; preserves the existing entry flow. */
 export async function requirePlayerEntryV1() {
   const supabase = await createClient();
   const { data: { user }, error: authError } = await supabase.auth.getUser();

@@ -1,4 +1,7 @@
-# Player Progression V1 — Step 21A
+# Player Progression V1 — Step 21A à 21F
+
+Les sections 21A/21B/21C conservent le contexte de chaque livraison. La navigation
+finale et les consommateurs désormais implémentés sont décrits en 21D/21E/21F.
 
 ## Périmètre et sources de vérité
 
@@ -322,3 +325,203 @@ lisibilité de la courbe (y compris petits ajustements et 100 points), densité 
 sept domaines, hiérarchie KR > détails, note de changement de calcul comprise,
 absence d’overflow et focus/clavier sur les liens et la liste dépliable.
 Aucune migration, dépendance chart ou commit.
+
+## Ma connaissance / révisions — Step 21D
+
+`/protected/knowledge` est accessible depuis « Ce qui mérite ton attention » de
+Home. Les guards auth → onboarding → Diagnostic précèdent la lecture serveur.
+Le filtre est un paramètre URL (`review`, `fragile`, `learning`, `mastered`, `all`) ;
+une valeur absente/invalide sélectionne Tous. Les liens sont utilisables au clavier,
+le filtre actif a `aria-current="page"`. Aucun moteur de recherche ajouté.
+
+`getPlayerKnowledgeV1()` authentifie le joueur, appelle une seule RPC et contrôle
+l’identité du résultat. React `cache` réutilise une lecture identique dans une
+requête serveur, sans cache persistant entre joueurs. Les erreurs remontent.
+`player-knowledge-model-v1.ts` assemble explicitement les champs permis :
+
+- Node interne, slug, titre, domaine actif/inactif, thème et chapitre ;
+- état persisté traduit en Maîtrisé, Fragile ou En apprentissage ;
+- `reviewDue`, dates `lastSeenAt` et `nextReviewAt` ;
+- disponibilité et Mission/session internes pour la navigation uniquement.
+
+À revoir est transversal et ne remplace jamais l’état. Son prédicat reste
+`nextReviewAt <= asOf` ; NULL/futur ne sont pas dus. Les dates affichées sont
+calendaires en UTC, comme l’historique KR, sans promesse d’heure personnalisée.
+La page affiche le résumé réel, le domaine/thème, l’état textuel, la dernière
+activité et la prochaine révision future. Aucun Mastery/Confidence brut, UUID ou
+compteur de tentatives approximatif n’est affiché.
+
+Le tri suit : à revoir maintenant → fragile → en apprentissage → maîtrisé.
+Dans chaque groupe : ordre domaine/thème/chapitre, puis slugs et ID interne pour
+départager ; aucun classement meilleur/pire. Les filtres conservent cet ordre.
+Le modèle charge uniquement les Nodes ayant un état du joueur, sans transférer
+le catalogue inédit. Les contenus dévalidés et domaines inactifs conservent leurs
+états vus mais perdent l’entraînement. Les Nodes physiquement supprimés n’ont
+plus d’état grâce à la FK `ON DELETE CASCADE` ; aucune connaissance fantôme créée.
+
+### Entraînement ciblé
+
+« S’entraîner » apparaît uniquement pour une Mission canonique validée : même
+slug et chapitre que le Node validé, domaine actif, découverte et trois rôles
+interactifs avec des interactions validées appartenant au même Node. La lecture
+est volontairement conservatrice sur la forme produite par la Factory.
+Une Mission absente/invalide affiche « Entraînement indisponible pour le moment ».
+
+Le lien utilise les quatre slugs domaine/thème/chapitre/Node, sans UUID dans le
+HTML de cette page. `/protected/knowledge/train/[...nodePath]` revalide les guards
+et la présence de cette connaissance dans la lecture du joueur. C’est uniquement
+une passerelle de navigation, sans création de run ni écriture :
+
+- Mission isolée → route existante `/missions/[missionId]` ; son runner utilise
+  les APIs existantes start/answers/complete, puis « Terminer » revient à Home.
+- Mission présente dans un slot pending/in_progress d’une Session Express active
+  du joueur → `/express/continue?sessionId=…`, qui reprend le prochain slot permis.
+  La page explique cette reprise : un entraînement ne saute pas les slots antérieurs.
+
+Les IDs de transport restent internes jusqu’à la redirection vers les routes
+historiques ; leur présence dans ces URLs/API existantes n’est pas un affichage
+produit. Aucun XP/KR/état n’est écrit directement par la nouvelle interface.
+L’économie 15 XP, le cooldown de 24 h, le streak et l’apprentissage demeurent
+ceux du lifecycle gelé. Un entraînement peut apprendre sans gagner d’XP.
+La disponibilité est un snapshot ; les routes Mission restent autoritaires si
+le contenu ou la session change après la lecture.
+
+### Migration 21D
+
+`20261001130000_player_knowledge_read_v1.sql` ajoute seulement
+`get_player_knowledge_facts_v1(uuid,timestamptz)` : SQL `STABLE`, `SECURITY INVOKER`,
+search path vide, tables qualifiées, EXECUTE réservé à `service_role` et révoqué
+à PUBLIC/anon/authenticated. Aucune table dérivée, index superflu, écriture ni
+modification de la RPC 21A. Cette lecture détaillée est nécessaire car 21A ne
+transfère que des agrégats. La sélection ne contient aucun Mastery/Confidence.
+La disponibilité canonique ne change ni le catalogue ni les poids du planner.
+
+## Mon cerveau foundation — Step 21E
+
+`/protected/brain` : titre « 🧠 Mon cerveau », sous-titre « Ton niveau de culture
+générale en un coup d’œil. ». Une seule lecture 21A suffit à ses sept domaines
+actifs : nom, teinte sémantique, KR/statut, vues, maîtrisées, fragiles, en
+apprentissage et à revoir. Un domaine sans rating affiche « — KR / Pas encore
+estimé » ; sans état vu, il affiche zéro et « Aucune connaissance vue ».
+
+`presentBrainDomains()` produit `BrainDomainPresentationV1` : slug, nom, lien,
+rating présenté, compteurs, token couleur, intensité et libellé textuel. Aucun ID,
+géométrie, métrique brute ou pourcentage ajouté. Les paliers décoratifs reprennent
+21B : aucune connaissance vue, connaissances en développement, connaissances
+consolidées (au moins la moitié des Nodes vus maîtrisés). Ce palier est calculé
+sur les états produit et reste explicité par un texte ; il ne mesure pas une
+couverture du domaine. La couleur n’est jamais l’unique information.
+
+`/protected/brain/[domainSlug]` vérifie un domaine réellement actif, affiche KR et
+résumé, puis les thèmes rencontrés, ordonnés selon la taxonomie. Chaque thème
+présente uniquement les compteurs d’états réels des Nodes vus, sans faux « % de
+maîtrise ». Les thèmes sans connaissance vue ne sont pas chargés par anticipation.
+Un domaine inconnu/inactif retourne 404 avant la lecture détaillée des Nodes.
+Le détail utilise une lecture 21A et une lecture 21D ; le `asOf` 21A est transmis
+à 21D pour une frontière temporelle de révision identique. Chaque RPC a son
+snapshot SQL : une activité concurrente peut faire évoluer les états entre les
+deux lectures. Elles ne constituent pas une transaction globale et le modèle
+n’invente pas une synchronisation atomique avec les écritures du moteur.
+
+**VISUAL PLACEHOLDER UNTIL FIGMA BRAIN ASSET.**
+
+`BrainDomainModules` est le renderer remplaçable : cartes abstraites aujourd’hui,
+sept zones Figma plus tard, avec le même contrat. Aucune anatomie ni coordonnées
+de zones finales, aucun PNG. Les tokens CSS des domaines 21B et leurs intensités
+restent provisoires en attendant Mathis. La requête serveur et les règles métier
+ne dépendent pas du futur asset. Aucune migration spécifique 21E.
+
+## Hardening et navigation finale — Step 21F
+
+Home garde l’ordre : Session du jour → KR → domaines → attention → XP/streak.
+« Jouer » reste son seul bouton/action dominante. Trois liens secondaires intégrés
+aux sections conduisent à Progression, Ma connaissance et Mon cerveau.
+
+| Parcours | Question produit | Retour |
+| --- | --- | --- |
+| Home | Que dois-je faire maintenant ? | — |
+| Home → Progression | Comment mon niveau évolue-t-il ? | Accueil |
+| Home → Ma connaissance → filtre → entraînement disponible | Qu’est-ce que je sais / dois revoir ? | Accueil ; fin de Mission isolée vers Home |
+| Home → Mon cerveau → domaine | Dans quels domaines se situe ma connaissance ? | Mon cerveau et Accueil |
+
+KR reste une estimation de niveau réel, XP une mesure d’activité/progression de
+compte, streak une mesure de régularité. Mastery/Confidence demeurent internes.
+Les historiques 21C gardent leurs segments comparables de même modelVersion.
+Les nouveaux modules sont des composants serveur : aucune lecture navigateur
+autoritaire ni nouveau client de données. Les liens ont des cibles tactiles de
+44 px et un focus visible ; le contrôle dépliable de l’historique a aussi été
+agrandi. Les SVG KR conservent leur nom/description accessibles et leur liste.
+L’audit Step 21 ne trouve ni logs debug, TODO temporaires, UI starter ou IDs
+affichés. Les `console.error` utiles et le Session Engine restent inchangés.
+
+### Validation finale reproductible
+
+```sh
+npm run test:player-progression-v1
+npm run test:session-engine
+npm run build
+npx eslint app/protected components/home components/progression components/knowledge components/brain lib/progression scripts/test-home-v1.mts scripts/test-knowledge-v1.mts scripts/test-brain-v1.mts scripts/test-progression-hardening-v1.mts scripts/player-progression-test-runtime.mts scripts/test-player-progression-all-v1.mjs scripts/check-progression-browser-v1.mjs
+npx tsc --noEmit
+git diff --check
+```
+
+La commande finale lance six processus isolés : 21A, 21B, 21C, 21D, 21E, 21F.
+Elle fonctionne sans Docker, réseau, secrets ou Supabase distant. 21D couvre
+vide/états/échéance exacte/futur/filtres/tri/taxonomie/HTML sûr/disponibilité,
+auth/isolation/erreurs et les vraies routes serveur de navigation. 21E couvre
+sept domaines sans rating/états, compteurs thèmes, tokens, contrat remplaçable,
+longs noms, absence de pourcentage et guards. 21F audite les destinations rendues,
+la hiérarchie Home, les titres et le nettoyage.
+
+La fixture PostgreSQL reste **séparée**, exclusivement sur une base vide jetable :
+
+```sh
+docker run --detach --rm --name cpg-step21-final -e POSTGRES_HOST_AUTH_METHOD=trust -v "$PWD:/workspace:ro" postgres:17
+# Attendre que PostgreSQL soit prêt.
+docker exec cpg-step21-final psql -U postgres -v ON_ERROR_STOP=1 -f /workspace/scripts/test-player-knowledge-v1.sql
+docker stop cpg-step21-final
+```
+
+Elle inclut les scénarios SQL 21A et vérifie réellement les jointures, permissions,
+isolation, contrat canonique, session active, interaction dévalidée/mauvais Node,
+domaine inactif et suppression physique. Exécutée avec succès sur PostgreSQL 17
+local ; conteneur arrêté/supprimé. Aucune migration distante appliquée.
+
+Un contrôle navigateur optionnel consomme les rendus des vrais composants et le
+CSS/font de production, sans ajouter Playwright aux dépendances du projet :
+
+```sh
+node scripts/test-progression-hardening-v1.mts --write-preview
+PLAYWRIGHT_BROWSERS_PATH=<installed-browser-cache> node scripts/check-progression-browser-v1.mjs <installed-playwright-module-path>
+```
+
+Les artefacts sont écrits dans `/tmp/cpg-step21-preview`, jamais dans une route
+debug de production. Les parcours utilisent des pages de fixture rendues, pas une
+connexion Supabase : ils vérifient les liens, filtres, mise en page et accessibilité,
+sans prétendre valider un entraînement authentifié réel ni la restauration bfcache.
+
+Résultat final local 21D–21F : les six suites Player Progression et les dix suites
+Session Engine passent. Lint ciblé, TypeScript et `git diff --check` réussis.
+`npm run build` Turbopack réussit : compilation, vérification TypeScript et
+génération des 36 pages. Session Engine, Mastery/Confidence, KR, XP et spaced
+repetition inchangés ; aucune dépendance ajoutée et aucun commit.
+
+Chromium a vérifié les 16 vues/filtres de fixture en **390 px light, 390 px dark,
+1440 px light et 1440 px dark** : aucune largeur excédant le viewport, aucun
+overflow de contenu, longs noms lisibles, hiérarchie des titres, labels SVG
+résolus, premier contrôle clavier avec focus visible, liens/boutons/summary de
+44 px minimum. Parcours Home → Progression → Home, Home → connaissance → filtre
+→ Home et Home → cerveau → domaine → cerveau → Home réussis. Le lien entraînement
+est présent dans le filtre dû ; ses redirections serveur sont testées par 21D,
+sans exécuter un run dans ces previews. Contraste texte minimal calculé :
+**5,25:1 en clair, 5,70:1 en sombre**. Captures inspectées dans
+`/tmp/cpg-step21-preview`. Les previews rendent le contenu Step 21 ; elles ne
+certifient pas l’hydratation du menu de thème/déconnexion du layout partagé.
+
+Validation humaine restante : acceptation du ressenti produit/DA provisoire,
+compréhension des états et de l’intensité, entraînement authentifié (Mission
+isolée et reprise de Session active), Retour/Suivant/rafraîchissement/bfcache,
+menu thème/déconnexion et lecture assistée. Mathis doit encore fournir l’asset
+cerveau, les sept géométries et les tokens finaux. Ces limites ne sont pas
+présentées comme des fonctionnalités livrées. La migration devra être appliquée
+par le processus habituel avant l’utilisation des nouvelles routes à distance.

@@ -81,6 +81,12 @@
 }
 
 @layer components {
+  .progression-link {
+    @apply inline-flex min-h-11 items-center rounded-md text-sm underline underline-offset-4;
+  }
+  .progression-link:focus-visible {
+    @apply outline outline-2 outline-offset-4 outline-ring;
+  }
   .home-session-card {
     border-color: color-mix(in srgb, var(--brand-primary) 35%, hsl(var(--border)));
   }

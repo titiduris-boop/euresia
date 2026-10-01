@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Card, CardContent, CardHeader } from "@/components/ui/card";
 import { presentKnowledgeAttention } from "@/lib/progression/home-presentation-v1";
 import type { PlayerProgressionV1 } from "@/lib/progression/player-progression-model-v1";
@@ -17,6 +18,7 @@ export function KnowledgeAttentionCard({ knowledge }: { knowledge: PlayerProgres
         {knowledge.reviewDueCount > 0 && (
           <p className="mt-3 text-xs leading-5 text-muted-foreground">Une connaissance maîtrisée peut aussi être à revoir.</p>
         )}
+        <Link href="/protected/knowledge" className="progression-link mt-4">Voir ma connaissance</Link>
       </CardContent>
     </Card>
   );
