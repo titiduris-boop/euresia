@@ -18,7 +18,7 @@ import {
 // One approved Knowledge Node becomes:
 //
 // Mission
-//   1. discovery      -> core_idea
+//   1. discovery      -> Learning Card V1 built from the approved Knowledge Node
 //   2. comprehension  -> interaction #1
 //   3. reactivation   -> interaction #2
 //   4. challenge      -> interaction #3

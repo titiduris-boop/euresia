@@ -1,5 +1,7 @@
 "use client";
 
+import { DiscoveryCard, type DiscoveryPayload } from "@/components/learning/learning-card-v1";
+
 import { ExpressMissionContext } from "@/components/express-mission-context";
 import { type ExpressMissionContext as SessionContext } from "@/lib/learning/express-session-presentation";
 
@@ -59,11 +61,7 @@ export type MissionRunnerStep = {
   position: number;
   role: MissionRole;
 
-  publicPayload: {
-    eyebrow?: string;
-    title?: string;
-    body?: string;
-  };
+  publicPayload: DiscoveryPayload;
 
   interaction:
     | Interaction
@@ -1137,48 +1135,10 @@ export function MissionRunner({
 
       {currentStep.role ===
         "discovery" && (
-        <Card>
-          <CardHeader>
-            {currentStep
-              .publicPayload
-              .eyebrow && (
-              <CardDescription>
-                {
-                  currentStep
-                    .publicPayload
-                    .eyebrow
-                }
-              </CardDescription>
-            )}
-
-            <CardTitle className="text-3xl">
-              {
-                currentStep
-                  .publicPayload
-                  .title
-              }
-            </CardTitle>
-          </CardHeader>
-
-          <CardContent className="space-y-6">
-            <p className="leading-7 text-muted-foreground">
-              {
-                currentStep
-                  .publicPayload
-                  .body
-              }
-            </p>
-
-            <Button
-              className="w-full"
-              onClick={
-                goNext
-              }
-            >
-              Continuer
-            </Button>
-          </CardContent>
-        </Card>
+        <DiscoveryCard
+          payload={currentStep.publicPayload}
+          onContinue={goNext}
+        />
       )}
 
       {/* Interaction */}

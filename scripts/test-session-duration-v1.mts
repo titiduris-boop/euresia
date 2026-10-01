@@ -35,7 +35,16 @@ for (const mission of tables.missions) {
   assert.deepEqual(steps.map(step => step.role), ["discovery", "comprehension", "reactivation", "challenge"]);
   assert.deepEqual(steps.map(step => step.position), [1,2,3,4]);
   assert.equal(steps[0].interaction_id, null);
-  assert.deepEqual(steps[0].public_payload, { body: content.core_idea });
+  // Discovery intentionally evolves to Learning Card V1; duration/order stay frozen.
+  const payload = steps[0].public_payload;
+  assert.equal(payload.kind, "learning_card_v1");
+  assert.equal(payload.title, content.title);
+  assert.equal(payload.body, content.core_idea);
+  assert.equal(payload.coreIdea, content.core_idea);
+  assert.equal(payload.explanation, content.explanation);
+  assert.equal(payload.context, content.context);
+  assert.equal(payload.whyItMatters, content.why_it_matters);
+  assert.equal(payload.memoryHook, content.memory_hook ?? undefined);
   assert.deepEqual(steps.slice(1).map(step => step.interaction_id), content.interactions.map((interaction: { slug: string }) => interaction.slug));
 }
 assert.equal(tables.missions.slice(0,3).reduce((sum,row) => sum + Number(row.estimated_duration_seconds), 0), 180);

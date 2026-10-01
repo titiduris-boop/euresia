@@ -25,8 +25,37 @@ export function editorialErrors(content) {
 export function buildFactorySteps(content, interactions) {
   return FACTORY_ROLES.map((role, index) => ({position: index + 1, role,
     interaction_id: index === 0 ? null : interactions[index - 1].id,
-    public_payload: index === 0 ? {body: content.core_idea} : {},
+    public_payload: index === 0 ? buildLearningCardPayloadV1(content) : {},
   }));
+}
+
+// Explicit public allowlist: never copy interactions, solutions or review metadata.
+export function buildLearningCardPayloadV1(content) {
+  return {
+    kind: "learning_card_v1",
+    title: content.title,
+    coreIdea: content.core_idea,
+    explanation: content.explanation,
+    context: content.context,
+    whyItMatters: content.why_it_matters,
+    // Existing trainable-knowledge SQL checks this legacy alias.
+    body: content.core_idea,
+    ...(typeof content.memory_hook === "string" && content.memory_hook.trim()
+      ? {memoryHook: content.memory_hook} : {}),
+  };
+}
+
+function discoveryPayloadMatches(content, payload) {
+  if (!payload || typeof payload !== "object" || Array.isArray(payload)) return false;
+  // Persisted V1 discoveries remain valid until an explicitly authorized sync.
+  if (payload.kind === undefined) {
+    return payload.body === content.core_idea
+      && Object.keys(payload).every((key) => ["body", "title", "eyebrow"].includes(key));
+  }
+  const expected = buildLearningCardPayloadV1(content);
+  return Object.keys(payload).length === Object.keys(expected).length
+    && Object.entries(expected).every(([key, value]) =>
+      typeof value === "string" && value.trim().length > 0 && payload[key] === value);
 }
 
 // One strict contract shared by the Factory and coverage audit. No state/rating writes.
@@ -45,7 +74,7 @@ export function factoryMissionErrors(content, node, mission, steps, interactions
       errors.push(`Expected ${role} at position ${index + 1}`); continue;
     }
     if (index === 0) {
-      if (step.interaction_id !== null || step.public_payload?.body !== content.core_idea) errors.push("Invalid discovery payload/link");
+      if (step.interaction_id !== null || !discoveryPayloadMatches(content, step.public_payload)) errors.push("Invalid discovery payload/link");
       continue;
     }
     const interaction = interactions.find((i) => i.id === step.interaction_id);
