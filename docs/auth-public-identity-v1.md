@@ -12,7 +12,7 @@ Le flow précédent vérifiait onboarding puis diagnostic dans `/start` et le gu
 
 L’email sert uniquement à l’authentification. Il n’est pas ajouté à `profiles`, aux payloads League, aux fallbacks, aux URL, aux logs ou aux props produit. Le helper serveur `getCurrentPublicIdentityV1()` renvoie uniquement `userId` interne, `username` nullable et `identityComplete`. Il ne transporte pas l’email. Aucune page compte/public profile ni API de recherche de joueurs n’est créée.
 
-`display_name` historique reste conservé mais n’est pas une source d’identité publique. Le starter `AuthButton` n’affiche plus l’email.
+`display_name` historique reste conservé mais n’est pas une source d’identité publique. Le composant starter `AuthButton`, devenu obsolète après la consolidation du flow Auth, a été supprimé du dépôt lors du cleanup post-Step 23.
 
 ## Règles username V1
 
@@ -158,7 +158,6 @@ Fichiers modifiés :
 - `app/auth/update-password/page.tsx`
 - `app/page.tsx`
 - `app/start/page.tsx`
-- `components/auth-button.tsx`
 - `components/forgot-password-form.tsx`
 - `components/login-form.tsx`
 - `components/logout-button.tsx`
