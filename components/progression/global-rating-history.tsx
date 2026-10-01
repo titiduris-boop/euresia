@@ -22,7 +22,7 @@ export function GlobalRatingHistory({ rating }: { rating: PlayerProgressionV1["k
           <h2 id="recent-rating-title" className="mb-4 text-lg font-semibold">Évolution récente</h2>
           {history.emptyMessage && <p className="mb-4 text-sm leading-relaxed text-muted-foreground">{history.emptyMessage}</p>}
           <RatingHistoryChart points={history.points} />
-          <dl className="mt-5 grid gap-4 text-sm sm:grid-cols-2">
+          <dl className="mt-5 grid min-w-0 grid-cols-1 gap-4 whitespace-normal break-words text-sm sm:grid-cols-2">
             <div><dt className="text-muted-foreground">Rating actuel</dt><dd className="mt-1 font-medium tabular-nums">{current.value}{rating.rating !== null && " KR"}</dd></div>
             <div><dt className="text-muted-foreground">Depuis la dernière estimation comparable</dt><dd className="mt-1"><RatingTrend delta={history.delta} /></dd></div>
             {history.lastEstimateDate && <div><dt className="text-muted-foreground">Dernière estimation enregistrée</dt><dd className="mt-1"><time dateTime={history.lastEstimateDate}>{formatRatingDate(history.lastEstimateDate)}</time></dd></div>}

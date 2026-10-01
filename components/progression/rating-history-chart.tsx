@@ -14,8 +14,9 @@ export function RatingHistoryChart({ points }: { points: readonly RatingHistoryP
     y: 148 - point.rating * 128 / 1000,
   }));
   return (
-    <figure>
-      <svg viewBox="0 0 360 172" role="img" aria-labelledby={`${id}-title ${id}-description`} className="mx-auto block w-full max-w-2xl">
+    <figure className="min-w-0">
+      {/* Extra left gutter keeps the four-digit Y label inside the SVG viewport. */}
+      <svg viewBox="-16 0 376 172" role="img" aria-labelledby={`${id}-title ${id}-description`} className="mx-auto block w-full max-w-2xl">
         <title id={`${id}-title`}>Évolution récente du Knowledge Rating</title>
         <desc id={`${id}-description`}>{summary} Échelle de 0 à 1 000 KR. Les points sont espacés par ordre d’estimation, pas selon le temps écoulé.</desc>
         {[0, 500, 1000].map((value) => {
@@ -30,12 +31,12 @@ export function RatingHistoryChart({ points }: { points: readonly RatingHistoryP
           <title>{`${formatRatingDate(points[index].date)} : ${points[index].rating.toLocaleString("fr-FR")} KR`}</title>
         </circle>)}
       </svg>
-      <figcaption className="mt-2 space-y-2 text-sm leading-relaxed text-muted-foreground">
+      <figcaption className="mt-2 space-y-2 whitespace-normal break-words text-sm leading-relaxed text-muted-foreground">
         <p className="text-xs">Estimations successives · espacement régulier · échelle de 0 à 1 000 KR</p>
         <p>{summary}</p>
       </figcaption>
       <details className="mt-4 text-sm">
-        <summary className="w-fit cursor-pointer rounded-sm underline underline-offset-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring">Consulter les estimations affichées</summary>
+        <summary className="w-fit max-w-full cursor-pointer whitespace-normal break-words rounded-sm underline underline-offset-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring">Consulter les estimations affichées</summary>
         <ol tabIndex={0} aria-label="Estimations affichées" className="mt-3 max-h-60 space-y-2 overflow-y-auto rounded-sm px-1 text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring">
           {points.map((point, index) => <li key={index} className="flex flex-wrap justify-between gap-x-4 gap-y-1">
             <time dateTime={point.date}>{formatRatingDate(point.date)}</time>
