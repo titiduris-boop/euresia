@@ -45,7 +45,7 @@ Modèle final : `id`, `display_name`, `created_at`, `updated_at`, `timezone`, `u
 
 Aucun historique KR, XP, streak, mission, knowledge, diagnostic ou League n’est réécrit. Aucune migration Step 20/21/22 n’est modifiée. La colonne doit rester nullable puisque chaque nouvel utilisateur est créé avant de choisir son pseudo. Un futur NOT NULL nécessiterait aussi de revoir ce cycle de création, même après migration des anciens comptes.
 
-La migration n’a pas été appliquée à une base distante. Pour livrer, appliquer la migration et déployer le code de manière coordonnée : le code lit la nouvelle colonne et le proxy refuse l’accès en cas de lecture indisponible.
+Step 23 a été appliqué sur `culture-point-g-dev` : la migration `20261001160000_auth_public_identity_v1.sql` a réussi. Un ancien compte réel a été smoke-testé : le claim du username fonctionne, le username reste conservé après refresh et logout/login sans être redemandé, et les historiques ainsi que la Weekly League sont préservés (130 LP, même classement et même membership). Cette validation concerne l’environnement de développement ; elle ne signifie pas qu’un environnement de production existe déjà.
 
 ## Email/password
 
@@ -213,4 +213,6 @@ Fichiers créés :
 - Chromium offline, 5 formulaires × 2 largeurs × 2 thèmes : PASS. Contraste texte minimum mesuré : 5,70:1. Captures et contrôle visuel réalisés.
 - Audit diff : aucune modification des migrations appliquées ou des engines/économies frozen ; aucun secret Google, mot de passe loggé, metadata auth affichée ou écriture navigateur username.
 
-Ces résultats concernent l’environnement local. Aucun commit, aucune migration distante, aucune configuration Google distante et aucun test d’email/Google réel n’ont été effectués. La validation d’un ancien compte réel et la checklist A–K restent à réaliser après migration/configuration manuelles.
+Déjà réalisé : tests automatisés locaux PASS, migration Step 23 réussie sur `culture-point-g-dev`, smoke d’un ancien compte réel, claim username, refresh et logout/login sans nouvelle demande de username, conservation des données historiques et de la Weekly League à 130 LP avec le même classement et le même membership ; le joueur courant reste affiché « Toi ». Le commit et le push des changements Step 23 sur la branche ont été réalisés.
+
+Reste volontairement différé : configuration Google OAuth réelle et smoke Google (Google n’est pas configuré ni testé, et son bouton reste masqué par défaut), validation finale de la cohérence des redirects forgot/reset password entre Codespaces et localhost (known issue, malgré un flow globalement fonctionnel), et environnement de production. Le merge et le freeze de Step 23 restent soumis à la review finale.
