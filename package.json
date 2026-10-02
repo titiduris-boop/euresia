@@ -15,7 +15,11 @@
     "test:player-progression-v1": "node scripts/test-player-progression-all-v1.mjs",
     "audit:trainable-knowledge": "node scripts/audit-trainable-knowledge-v1.mjs",
     "test:weekly-leagues-v1": "node scripts/test-weekly-leagues-all-v1.mjs",
-    "test:auth-public-identity-v1": "node scripts/test-auth-public-identity-all-v1.mjs"
+    "test:auth-public-identity-v1": "node scripts/test-auth-public-identity-all-v1.mjs",
+    "test:content-model-v2": "node scripts/test-content-model-v2.mts",
+    "test:learning-cards-v2": "node scripts/test-learning-cards-v2.mts",
+    "test:content-quality-v2": "node scripts/test-content-quality-v2.mts",
+    "audit:content-quality-v2": "node scripts/audit-content-quality-v2.mjs --check --report"
   },
   "dependencies": {
     "@radix-ui/react-dropdown-menu": "^2.1.14",

@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.0",
+  "slug": "separation-pouvoirs-principe",
+  "title": "Le principe de séparation des pouvoirs",
+  "domain": "Politique & Institutions",
+  "theme": "Principes constitutionnels",
+  "chapter": "La répartition des fonctions publiques",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 2,
+  "importance": 5,
+  "core_idea": "La séparation des pouvoirs distingue les fonctions législative, exécutive et judiciaire pour limiter la concentration et les abus de pouvoir.",
+  "explanation": "La fonction législative élabore et vote les lois ; l’exécutive les met en œuvre ; la judiciaire tranche les litiges selon le droit. Leur distinction doit permettre de limiter les abus et de préserver les libertés.",
+  "context": "La séparation ne signifie pas un isolement complet. Des relations et des contrôles entre les pouvoirs peuvent contribuer à leur équilibre.",
+  "why_it_matters": "Ce principe fournit un repère civique pour comprendre les fonctions des institutions, sans juger un responsable ou un gouvernement particulier.",
+  "key_points": [
+    "La fonction législative porte sur l’élaboration et le vote des lois.",
+    "La fonction exécutive porte sur leur mise en œuvre.",
+    "La fonction judiciaire tranche les litiges selon le droit.",
+    "La distinction des fonctions peut s’accompagner de contrôles réciproques."
+  ],
+  "memory_hook": "Légiférer, exécuter, juger.",
+  "connections": [
+    "controle-constitutionnalite-article-61"
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  },
+  "sources": [
+    {
+      "title": "La séparation des pouvoirs",
+      "publisher": "Éducation nationale — PodEduc / Les clés de la République",
+      "url": "https://pod.phm.education.gouv.fr/video/156923-la-separation-des-pouvoirsmp4/",
+      "accessed_at": "2026-10-02"
+    }
+  ],
+  "common_misconception": {
+    "claim": "Séparer les pouvoirs signifie les isoler totalement.",
+    "correction": "Leurs relations et leurs contrôles peuvent participer à un équilibre limitant les abus."
+  },
+  "interactions": [
+    {
+      "slug": "separation-pouvoirs-principe-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Quel objectif justifie la séparation des pouvoirs ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Confier toutes les décisions à une seule autorité"
+        },
+        {
+          "id": "b",
+          "text": "Limiter les abus liés à la concentration du pouvoir"
+        },
+        {
+          "id": "c",
+          "text": "Supprimer la fonction judiciaire"
+        },
+        {
+          "id": "d",
+          "text": "Interdire toute relation entre les institutions"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "b"
+      },
+      "correction": "Distinguer les fonctions et organiser des contre-pouvoirs aide à limiter les abus ; il ne s’agit pas de supprimer leurs relations."
+    },
+    {
+      "slug": "separation-pouvoirs-principe-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "La séparation des pouvoirs impose que les pouvoirs n’aient aucun rapport entre eux.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. Ils peuvent entretenir des relations et se contrôler ; la séparation vise un équilibre qui empêche la concentration du pouvoir."
+    },
+    {
+      "slug": "separation-pouvoirs-principe-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": "Quelle fonction est chargée de trancher les litiges selon le droit ?",
+      "solution": {
+        "accepted_answers": [
+          "judiciaire",
+          "la fonction judiciaire",
+          "fonction judiciaire",
+          "le pouvoir judiciaire",
+          "pouvoir judiciaire"
+        ]
+      },
+      "correction": "La fonction judiciaire tranche les litiges. Elle se distingue du vote des lois et de leur mise en œuvre."
+    }
+  ]
+}

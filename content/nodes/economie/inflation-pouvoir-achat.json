@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "2.0",
   "slug": "inflation-pouvoir-achat",
   "title": "Inflation et pouvoir d'achat",
   "domain": "Économie",
@@ -79,5 +79,13 @@
       },
       "correction": "On parle de pouvoir d'achat. Il dépend à la fois du niveau des revenus et de celui des prix."
     }
+  ],
+  "key_points": [
+    "L’inflation désigne une hausse générale du niveau des prix.",
+    "Les prix ne montent pas tous dans les mêmes proportions.",
+    "Si le revenu progresse moins vite que les prix, le pouvoir d’achat diminue."
+  ],
+  "connections": [
+    "taux-directeurs-banque-centrale"
   ]
 }

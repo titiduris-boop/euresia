@@ -1,3 +1,5 @@
+> Le modèle V2 est documenté dans [CONTENT_MODEL_V2.md](CONTENT_MODEL_V2.md). V1 reste compatible.
+
 # Culture Point G — Content Model V1
 
 ## 1. Principe

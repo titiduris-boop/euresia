@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
+import { validateV2Fields } from "./catalog-v2.mjs";
 
 export const FACTORY_ROLES = ["discovery", "comprehension", "reactivation", "challenge"];
 
@@ -11,6 +12,7 @@ export function loadApprovedContent(root = path.resolve("content/nodes")) {
 
 export function editorialErrors(content) {
   const errors = [];
+  if (content.schema_version === "2.0") errors.push(...validateV2Fields(content));
   for (const field of ["slug", "title", "core_idea"]) {
     if (typeof content[field] !== "string" || !content[field].trim()) errors.push(`Missing ${field}`);
   }
@@ -23,10 +25,28 @@ export function editorialErrors(content) {
 }
 
 export function buildFactorySteps(content, interactions) {
+  const errors = editorialErrors(content);
+  if (errors.length) throw new Error(errors.join("; "));
+  if (interactions.length !== 3 || new Set(interactions.map(i => i.id)).size !== 3
+    || interactions.some((i, index) => !i.id || i.slug !== content.interactions[index].slug)) {
+    throw new Error("Expected three distinct interactions in editorial order");
+  }
   return FACTORY_ROLES.map((role, index) => ({position: index + 1, role,
     interaction_id: index === 0 ? null : interactions[index - 1].id,
-    public_payload: index === 0 ? buildLearningCardPayloadV1(content) : {},
+    public_payload: index === 0 ? buildLearningCardPayload(content) : {},
   }));
+}
+
+export function buildLearningCardPayload(content) {
+  const base = buildLearningCardPayloadV1(content);
+  if (content.schema_version !== "2.0") return base;
+  const errors = validateV2Fields(content);
+  if (errors.length || !Array.isArray(content.key_points)) throw new Error(errors.join("; ") || "Missing key_points");
+  return { ...base, kind: "learning_card_v2", keyPoints: [...content.key_points],
+    ...(content.common_misconception ? { misconception: {
+      claim: content.common_misconception.claim, correction: content.common_misconception.correction,
+    }} : {}),
+  };
 }
 
 // Explicit public allowlist: never copy interactions, solutions or review metadata.
@@ -52,10 +72,17 @@ function discoveryPayloadMatches(content, payload) {
     return payload.body === content.core_idea
       && Object.keys(payload).every((key) => ["body", "title", "eyebrow"].includes(key));
   }
-  const expected = buildLearningCardPayloadV1(content);
+  if (!["learning_card_v1", "learning_card_v2"].includes(payload.kind)) return false;
+  if (payload.kind === "learning_card_v2" && content.schema_version !== "2.0") return false;
+  let expected;
+  try {
+    expected = payload.kind === "learning_card_v1" ? buildLearningCardPayloadV1(content) : buildLearningCardPayload(content);
+  } catch {
+    return false;
+  }
   return Object.keys(payload).length === Object.keys(expected).length
     && Object.entries(expected).every(([key, value]) =>
-      typeof value === "string" && value.trim().length > 0 && payload[key] === value);
+      JSON.stringify(payload[key]) === JSON.stringify(value));
 }
 
 // One strict contract shared by the Factory and coverage audit. No state/rating writes.
@@ -78,6 +105,8 @@ export function factoryMissionErrors(content, node, mission, steps, interactions
       continue;
     }
     const interaction = interactions.find((i) => i.id === step.interaction_id);
+    if (!step.public_payload || typeof step.public_payload !== "object" || Array.isArray(step.public_payload)
+      || Object.keys(step.public_payload).length !== 0) errors.push(`Unexpected ${role} public payload`);
     if (!interaction || interaction.validation_status !== "validated"
       || interaction.knowledge_node_id !== node?.id || interaction.slug !== content.interactions?.[index - 1]?.slug) {
       errors.push(`Invalid ${role} interaction: expected validated editorial interaction of the same Node`);

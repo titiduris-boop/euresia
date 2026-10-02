@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "2.0",
   "slug": "navette-parlementaire",
   "title": "La navette parlementaire",
   "domain": "Politique & Institutions",
@@ -79,5 +79,11 @@
       },
       "correction": "Ces allers-retours sont appelés la navette parlementaire."
     }
-  ]
+  ],
+  "key_points": [
+    "Un texte circule entre l’Assemblée nationale et le Sénat.",
+    "Les points de désaccord font l’objet de lectures successives.",
+    "Une commission mixte paritaire peut rechercher un compromis."
+  ],
+  "connections": []
 }

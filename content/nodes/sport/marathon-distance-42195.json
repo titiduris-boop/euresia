@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "2.0",
   "slug": "marathon-distance-42195",
   "title": "La distance du marathon",
   "domain": "Sport",
@@ -80,5 +80,13 @@
       },
       "correction": "Un marathon mesure officiellement 42,195 kilomètres."
     }
+  ],
+  "key_points": [
+    "La distance officielle du marathon est de 42,195 kilomètres.",
+    "Le marathon olympique de 1896 faisait environ 40 kilomètres.",
+    "La distance moderne est standardisée après les premiers Jeux modernes."
+  ],
+  "connections": [
+    "premiers-jeux-olympiques-modernes-athenes-1896"
   ]
 }

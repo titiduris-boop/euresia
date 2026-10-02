@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "2.0",
   "slug": "offre-demande-prix",
   "title": "Le mécanisme de l'offre et de la demande",
   "domain": "Économie",
@@ -79,5 +79,11 @@
       },
       "correction": "On parle de l'offre. Elle décrit les quantités que les producteurs ou vendeurs souhaitent proposer à différents niveaux de prix."
     }
-  ]
+  ],
+  "key_points": [
+    "La demande décrit les quantités que les acheteurs souhaitent acquérir à différents prix.",
+    "L’offre décrit les quantités que les producteurs souhaitent vendre.",
+    "Dans le modèle simple, l’équilibre correspond à l’égalité des quantités offertes et demandées."
+  ],
+  "connections": []
 }

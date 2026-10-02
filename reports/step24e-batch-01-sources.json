@@ -1,0 +1,255 @@
+{
+  "step": "24E",
+  "batch": "01",
+  "verified_at": "2026-10-02",
+  "verification_method": "Pages ouvertes sur le Web et passages lus ; vérification documentaire par Codex, sans approval éditoriale humaine.",
+  "verified_subjects": 10,
+  "created_nodes": 10,
+  "failed_subjects": [],
+  "nodes": [
+    {
+      "slug": "mercure-planete-plus-proche-soleil",
+      "sources": [
+        {
+          "title": "Mercury Facts",
+          "publisher": "NASA Science",
+          "url": "https://science.nasa.gov/mercury/facts/",
+          "accessed_at": "2026-10-02"
+        }
+      ],
+      "verification": {
+        "result": "VERIFIED",
+        "location": "Introduction; Size and Distance; Orbit and Rotation",
+        "support": "Première planète depuis le Soleil, environ 58 millions de km, révolution de 88 jours ; Vénus plus chaude."
+      }
+    },
+    {
+      "slug": "vitesse-lumiere-vide",
+      "sources": [
+        {
+          "title": "SI base unit: metre (m)",
+          "publisher": "Bureau international des poids et mesures (BIPM)",
+          "url": "https://www.bipm.org/en/si-base-units/metre",
+          "accessed_at": "2026-10-02"
+        }
+      ],
+      "verification": {
+        "result": "VERIFIED",
+        "location": "Définition du mètre et relation exacte c",
+        "support": "c = 299 792 458 m/s exactement ; mètre défini à partir de c et de la seconde."
+      }
+    },
+    {
+      "slug": "dorsale-medio-atlantique-divergence-plaques",
+      "sources": [
+        {
+          "title": "Where do earthquakes occur?",
+          "publisher": "U.S. Geological Survey (USGS)",
+          "url": "https://www.usgs.gov/faqs/where-do-earthquakes-occur?cat=Health&page=2&rc=1",
+          "accessed_at": "2026-10-02"
+        }
+      ],
+      "verification": {
+        "result": "VERIFIED",
+        "location": "Troisième ceinture sismique",
+        "support": "Dorsale sous-marine, plaques qui s’écartent, Islande sur la dorsale."
+      }
+    },
+    {
+      "slug": "empire-romain-occident-476",
+      "sources": [
+        {
+          "title": "HIST 210 — Lecture 6: Transformation of the Roman Empire",
+          "publisher": "Yale University — Paul Freedman",
+          "url": "https://openmedia.yale.edu/projects/iphone/departments/hist/hist210/transcript06.html",
+          "accessed_at": "2026-10-02"
+        }
+      ],
+      "verification": {
+        "result": "VERIFIED",
+        "location": "Chapitre 1 et chapitre 2 du cours",
+        "support": "476 explicitement conventionnelle, déposition par Odoacre ; survie de l’Orient, persistance du latin et transformation progressive."
+      }
+    },
+    {
+      "slug": "renaissance-humanisme-redecouverte-antiquite",
+      "sources": [
+        {
+          "title": "Renaissance and Humanism in Europe in the 15th and 16th centuries",
+          "publisher": "Musée protestant",
+          "url": "https://museeprotestant.org/en/notice/renaissance-and-humanism-in-europe-in-the-15th-and-16th-centuries/",
+          "accessed_at": "2026-10-02"
+        }
+      ],
+      "verification": {
+        "result": "VERIFIED",
+        "location": "A multifaceted, open approach; humanism in Europe",
+        "support": "Textes gréco-latins, éducation, philologues et traductions depuis les textes originaux ; fiche limitée à ces passages."
+      }
+    },
+    {
+      "slug": "monnaie-trois-fonctions",
+      "sources": [
+        {
+          "title": "What is money?",
+          "publisher": "Banque centrale européenne (BCE)",
+          "url": "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me-more/html/what_is_money.en.html",
+          "accessed_at": "2026-10-02"
+        }
+      ],
+      "verification": {
+        "result": "VERIFIED",
+        "location": "How money is used",
+        "support": "Moyen d’échange, unité de compte et réserve de valeur sont les trois fonctions décrites."
+      }
+    },
+    {
+      "slug": "elasticite-prix-demande",
+      "sources": [
+        {
+          "title": "5.1 Price Elasticity of Demand and Price Elasticity of Supply",
+          "publisher": "OpenStax — Principles of Economics 3e, Rice University",
+          "url": "https://openstax.org/books/principles-economics-3e/pages/5-1-price-elasticity-of-demand-and-price-elasticity-of-supply",
+          "accessed_at": "2026-10-02"
+        }
+      ],
+      "verification": {
+        "result": "VERIFIED",
+        "location": "Définition et tableau 5.1",
+        "support": "Rapport des variations en pourcentage ; catégories élastique et inélastique en valeur absolue."
+      }
+    },
+    {
+      "slug": "separation-pouvoirs-principe",
+      "sources": [
+        {
+          "title": "La séparation des pouvoirs",
+          "publisher": "Éducation nationale — PodEduc / Les clés de la République",
+          "url": "https://pod.phm.education.gouv.fr/video/156923-la-separation-des-pouvoirsmp4/",
+          "accessed_at": "2026-10-02"
+        }
+      ],
+      "verification": {
+        "result": "VERIFIED",
+        "location": "Transcription pédagogique : les trois pouvoirs",
+        "support": "Fonctions législative, exécutive, judiciaire, prévention des abus, contrôles et impossibilité d’un isolement complet."
+      }
+    },
+    {
+      "slug": "parlement-francais-deux-chambres",
+      "sources": [
+        {
+          "title": "Fiche de synthèse n°1 : L’Assemblée nationale et le Sénat – Caractères généraux du Parlement",
+          "publisher": "Assemblée nationale",
+          "url": "https://www.assemblee-nationale.fr/dyn/synthese/assemblee-nationale-generalites/l-assemblee-nationale-et-le-senat-caracteres-generaux-du-parlement",
+          "accessed_at": "2026-10-02"
+        }
+      ],
+      "verification": {
+        "result": "VERIFIED",
+        "location": "Introduction de la fiche de synthèse",
+        "support": "Deux chambres, suffrage direct/indirect et représentation des collectivités territoriales."
+      }
+    },
+    {
+      "slug": "basketball-24-secondes-possession",
+      "sources": [
+        {
+          "title": "Official Basketball Rules 2024, article 29 (pp. 32–34)",
+          "publisher": "FIBA",
+          "url": "https://assets.fiba.basketball/image/upload/documents-corporate-fiba-official-rules-2024-v10a.pdf",
+          "accessed_at": "2026-10-02"
+        }
+      ],
+      "verification": {
+        "result": "VERIFIED",
+        "location": "Article 29.1.1 et 29.2.7, pages imprimées 32–34",
+        "support": "24 secondes ; départ avant signal puis anneau/panier ; reprise par la même équipe après anneau : 14 secondes."
+      }
+    }
+  ],
+  "notes": [
+    "Slug humanisme normalisé sans accent pour le contrat kebab-case.",
+    "USGS ridge.html inaccessible via le navigateur ; autre page officielle USGS ouverte confirmant le même sujet.",
+    "PDF pédagogique du Met inaccessible ; page du Musée protestant ouverte confirmant les textes gréco-latins et l’éducation.",
+    "Pages Vie publique non exploitables ; transcription PodEduc du ministère de l’Éducation nationale ouverte.",
+    "FIBA : référence explicite au règlement 2024, basketball à cinq ; aucune généralisation à toutes les compétitions."
+  ],
+  "quality_audit": {
+    "nodes": 60,
+    "approved": 50,
+    "pending": 10,
+    "errors": 0,
+    "warnings": 28,
+    "info": 109,
+    "approved_hard_errors": 0,
+    "new_batch_warnings": 0
+  },
+  "validation": {
+    "node scripts/validate-all-content.mjs": "PASS",
+    "npm run test:content-model-v2": "PASS",
+    "npm run test:learning-cards-v1": "PASS",
+    "npm run test:learning-cards-v2": "PASS",
+    "npm run test:content-quality-v2": "PASS",
+    "npm run audit:content-quality-v2": "PASS",
+    "npm run test:session-engine": "PASS",
+    "npm run test:player-progression-v1": "PASS",
+    "npm run test:weekly-leagues-v1": "PASS",
+    "npm run test:auth-public-identity-v1": "PASS",
+    "npm run lint": "PASS",
+    "npm run build -- --webpack": "PASS",
+    "git diff --check": "PASS",
+    "npm run build": "BLOCKED: Turbopack creating new process / binding to a port / Operation not permitted ; même restriction après relance hors sandbox. Webpack PASS, TypeScript PASS."
+  },
+  "validation_notes": [
+    "Test modèle relancé hors sandbox après spawnSync git EPERM.",
+    "Player Progression relancé hors sandbox après spawnSync Node EPERM.",
+    "Weekly Leagues et Auth & Public Identity relancés avec accès Docker ; conteneurs PostgreSQL locaux jetables sans réseau. SQL de test et replay des schémas existants uniquement ; aucune migration créée ou déployée sur Supabase.",
+    "Dry-run initial interrompu après erreurs de lecture réseau sandbox ; relance hors sandbox réussie."
+  ],
+  "mission_factory_dry_run": {
+    "command": "node scripts/sync-missions.mjs --dry-run",
+    "exit_code": 0,
+    "metrics": {
+      "Approved nodes": 50,
+      "Missions created": 0,
+      "Missions updated": 0,
+      "Missions unchanged": 50,
+      "Steps created": 0,
+      "Steps updated": 50,
+      "Steps unchanged": 150,
+      "Failures": 0
+    },
+    "pending_processed": 0,
+    "database_writes": 0,
+    "meaning": "Compteurs prévisionnels, aucune application des mises à jour."
+  },
+  "catalogue": {
+    "total": 60,
+    "approved": 50,
+    "pending": 10,
+    "creation_gap_to_350": 290,
+    "approval_gap_to_350": 300,
+    "distribution": {
+      "Histoire": 9,
+      "Géographie": 9,
+      "Sciences": 10,
+      "Arts & Culture": 9,
+      "Économie": 8,
+      "Politique & Institutions": 8,
+      "Sport": 7
+    }
+  },
+  "scale_plan": [
+    "content/catalog-scale-plan-v2.json",
+    "docs/content/CONTENT_SCALE_PLAN_V2.md"
+  ],
+  "preservation": {
+    "preexisting_files_checked": 114,
+    "byte_identical": true,
+    "branch": "feat/content-system-scale-v2-24b-e",
+    "commit": false,
+    "push": false,
+    "remote_sync": false
+  }
+}

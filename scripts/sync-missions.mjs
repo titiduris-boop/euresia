@@ -1,4 +1,6 @@
 import { buildFactorySteps, editorialErrors, factoryMissionErrors } from "./content/mission-factory-v1.mjs";
+import { loadContentCatalog } from "./content/catalog-v2.mjs";
+import { auditQuality } from "./content/quality-gates-v2.mjs";
 import fs from "node:fs";
 import path from "node:path";
 
@@ -7,7 +9,7 @@ import {
 } from "@supabase/supabase-js";
 
 // ============================================================
-// Culture Point G — Mission Factory V1
+// Culture Point G — Mission Factory V2
 // ============================================================
 //
 // Source of truth:
@@ -18,7 +20,7 @@ import {
 // One approved Knowledge Node becomes:
 //
 // Mission
-//   1. discovery      -> Learning Card V1 built from the approved Knowledge Node
+//   1. discovery      -> Learning Card V2 (V1 fallback) built from the approved Knowledge Node
 //   2. comprehension  -> interaction #1
 //   3. reactivation   -> interaction #2
 //   4. challenge      -> interaction #3
@@ -263,6 +265,14 @@ if (
 // Stats
 // ------------------------------------------------------------
 
+// Fail before any database request/write if approved content has hard errors.
+const quality = auditQuality(loadContentCatalog().map(entry => entry.content));
+const hardErrors = quality.issues.filter(issue => issue.severity === "ERROR" && issue.status === "approved");
+if (hardErrors.length) {
+  console.error(hardErrors.map(issue => `${issue.slug}: ${issue.code}: ${issue.message}`).join("\n"));
+  process.exit(1);
+}
+
 const stats = {
   approvedNodes: 0,
 
@@ -289,7 +299,7 @@ console.log(
 );
 
 console.log(
-  "🎮 CULTURE POINT G — MISSION FACTORY V1",
+  "🎮 CULTURE POINT G — MISSION FACTORY V2",
 );
 
 console.log(

@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "2.0",
   "slug": "meridien-greenwich-longitude-zero",
   "title": "Le méridien de Greenwich",
   "domain": "Géographie",
@@ -78,5 +78,11 @@
       },
       "correction": "Le méridien origine historique passe par l'Observatoire royal de Greenwich, à Londres."
     }
-  ]
+  ],
+  "key_points": [
+    "Un méridien est une ligne imaginaire reliant les pôles.",
+    "Greenwich est choisi comme méridien origine en 1884.",
+    "La longitude situe un lieu à l’est ou à l’ouest de cette référence."
+  ],
+  "connections": []
 }

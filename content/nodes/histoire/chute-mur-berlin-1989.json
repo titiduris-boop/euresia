@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "2.0",
   "slug": "chute-mur-berlin-1989",
   "title": "La chute du mur de Berlin en 1989",
   "domain": "Histoire",
@@ -79,5 +79,15 @@
       },
       "correction": "L'ouverture des points de passage intervient le 9 novembre 1989."
     }
-  ]
+  ],
+  "key_points": [
+    "Le mur sépare Berlin-Ouest du territoire est-allemand à partir de 1961.",
+    "Les passages du mur s’ouvrent le 9 novembre 1989.",
+    "L’Allemagne est officiellement réunifiée le 3 octobre 1990."
+  ],
+  "connections": [],
+  "common_misconception": {
+    "claim": "La chute du mur correspond à la réunification immédiate de l’Allemagne.",
+    "correction": "Les passages s’ouvrent le 9 novembre 1989 ; la réunification officielle intervient le 3 octobre 1990."
+  }
 }

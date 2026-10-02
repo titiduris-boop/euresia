@@ -1,0 +1,90 @@
+{
+  "schema_version": "2.0",
+  "slug": "vitesse-lumiere-vide",
+  "title": "La vitesse de la lumière dans le vide",
+  "domain": "Sciences",
+  "theme": "Physique",
+  "chapter": "Constantes et unités",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 2,
+  "importance": 5,
+  "core_idea": "La vitesse de la lumière dans le vide, notée c, est une constante fondamentale fixée exactement à 299 792 458 mètres par seconde dans le Système international.",
+  "explanation": "Cette valeur est exacte dans le Système international d’unités. Elle sert à définir le mètre à partir de la seconde. Pour un ordre de grandeur, on retient environ 300 000 kilomètres par seconde.",
+  "context": "Le mot « vide » fait partie de la définition de c. La valeur exacte ne doit pas être présentée comme une vitesse identique dans tous les milieux.",
+  "why_it_matters": "Ce repère relie une constante physique à l’unité de longueur utilisée au quotidien.",
+  "key_points": [
+    "La lettre c désigne la vitesse de la lumière dans le vide.",
+    "La valeur exacte est 299 792 458 m/s.",
+    "Le mètre est défini à partir de cette constante et de la seconde."
+  ],
+  "memory_hook": "c : environ 300 000 km/s dans le vide.",
+  "connections": [
+    "spectre-electromagnetique-lumiere-visible"
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  },
+  "sources": [
+    {
+      "title": "SI base unit: metre (m)",
+      "publisher": "Bureau international des poids et mesures (BIPM)",
+      "url": "https://www.bipm.org/en/si-base-units/metre",
+      "accessed_at": "2026-10-02"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "vitesse-lumiere-vide-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Quel ordre de grandeur correspond à c ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "300 000 mètres par seconde"
+        },
+        {
+          "id": "b",
+          "text": "300 000 kilomètres par seconde"
+        },
+        {
+          "id": "c",
+          "text": "300 000 kilomètres par heure"
+        },
+        {
+          "id": "d",
+          "text": "300 kilomètres par heure"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "b"
+      },
+      "correction": "299 792 458 m/s correspondent à environ 300 000 km/s : il faut distinguer mètres et kilomètres."
+    },
+    {
+      "slug": "vitesse-lumiere-vide-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Dans le SI, la valeur numérique de c est une mesure approximative révisée chaque année.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. La valeur de c est fixée exactement dans le SI ; elle intervient dans la définition du mètre."
+    },
+    {
+      "slug": "vitesse-lumiere-vide-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": "Quelle unité de longueur du SI est définie à partir de c et de la seconde ?",
+      "solution": {
+        "accepted_answers": [
+          "mètre",
+          "le mètre"
+        ]
+      },
+      "correction": "Le mètre est défini en fixant la valeur de c, exprimée en mètres par seconde, à 299 792 458."
+    }
+  ]
+}

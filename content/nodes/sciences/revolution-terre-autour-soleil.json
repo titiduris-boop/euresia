@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "2.0",
   "slug": "revolution-terre-autour-soleil",
   "title": "La révolution de la Terre autour du Soleil",
   "domain": "Sciences",
@@ -78,5 +78,15 @@
       },
       "correction": "La Terre effectue sa révolution autour du Soleil. Un tour complet dure environ 365,25 jours, à distinguer de la rotation quotidienne sur elle-même."
     }
-  ]
+  ],
+  "key_points": [
+    "La révolution terrestre dure environ 365,25 jours.",
+    "La rotation sur elle-même dure environ 24 heures.",
+    "Les saisons dépendent principalement de l’inclinaison de l’axe terrestre pendant la révolution."
+  ],
+  "connections": [],
+  "common_misconception": {
+    "claim": "Les saisons viennent principalement de la variation de distance au Soleil.",
+    "correction": "Les saisons sont principalement liées à l’inclinaison de l’axe terrestre pendant sa révolution."
+  }
 }

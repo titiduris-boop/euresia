@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "2.0",
   "slug": "adn-structure-double-helice",
   "title": "La structure en double hélice de l'ADN",
   "domain": "Sciences",
@@ -80,5 +80,11 @@
       },
       "correction": "La structure caractéristique de l'ADN est appelée double hélice, souvent comparée à une échelle torsadée."
     }
-  ]
+  ],
+  "key_points": [
+    "L’ADN possède deux brins enroulés en double hélice.",
+    "Les bases s’apparient selon les couples A-T et C-G.",
+    "La complémentarité des brins permet leur copie lors de la réplication."
+  ],
+  "connections": []
 }

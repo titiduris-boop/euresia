@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "2.0",
   "slug": "mousson-renversement-saisonnier-vents",
   "title": "Le fonctionnement de la mousson",
   "domain": "Géographie",
@@ -80,5 +80,15 @@
       },
       "correction": "Le contraste de réchauffement entre les terres continentales et les océans contribue à modifier les pressions et la direction saisonnière des vents."
     }
-  ]
+  ],
+  "key_points": [
+    "La mousson désigne d’abord un changement saisonnier des vents.",
+    "Les contrastes thermiques entre continents et océans modifient les pressions.",
+    "La mousson d’été apporte souvent de l’air humide et des précipitations."
+  ],
+  "connections": [],
+  "common_misconception": {
+    "claim": "La mousson désigne seulement de fortes pluies.",
+    "correction": "La mousson est d’abord un régime saisonnier de vents ; les fortes pluies en sont une conséquence fréquente dans certaines régions."
+  }
 }

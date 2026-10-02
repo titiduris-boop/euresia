@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "2.0",
   "slug": "tie-break-tennis",
   "title": "Le fonctionnement du tie-break au tennis",
   "domain": "Sport",
@@ -80,5 +80,11 @@
       },
       "correction": "Dans le format standard, le tie-break commence généralement lorsque le score du set atteint six jeux partout."
     }
-  ]
+  ],
+  "key_points": [
+    "Un tie-break standard commence généralement à six jeux partout.",
+    "Il faut au moins sept points et deux points d’écart pour le gagner.",
+    "À six points partout, le jeu décisif continue jusqu’à cet écart."
+  ],
+  "connections": []
 }

@@ -1,0 +1,982 @@
+{
+  "version": "2.0",
+  "nodes": 60,
+  "approved": 50,
+  "pending": 10,
+  "domains": {
+    "Arts & Culture": 9,
+    "Économie": 8,
+    "Géographie": 9,
+    "Histoire": 9,
+    "Politique & Institutions": 8,
+    "Sciences": 10,
+    "Sport": 7
+  },
+  "counts": {
+    "ERROR": 0,
+    "WARNING": 28,
+    "INFO": 109
+  },
+  "approvedHardErrors": 0,
+  "issues": [
+    {
+      "slug": "adn-structure-double-helice",
+      "status": "approved",
+      "severity": "WARNING",
+      "code": "REDUNDANT_ANSWERS",
+      "message": "Accepted answers include normalized duplicates"
+    },
+    {
+      "slug": "adn-structure-double-helice",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "HUMAN_FACT_CHECK",
+      "message": "Source URLs and automated checks do not establish factual accuracy or approval"
+    },
+    {
+      "slug": "adn-structure-double-helice",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "NO_MISCONCEPTION",
+      "message": "Optional misconception absent; do not invent one"
+    },
+    {
+      "slug": "avantage-comparatif",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "HUMAN_FACT_CHECK",
+      "message": "Source URLs and automated checks do not establish factual accuracy or approval"
+    },
+    {
+      "slug": "avantage-comparatif",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "NO_MISCONCEPTION",
+      "message": "Optional misconception absent; do not invent one"
+    },
+    {
+      "slug": "basketball-24-secondes-possession",
+      "status": "pending",
+      "severity": "INFO",
+      "code": "HUMAN_FACT_CHECK",
+      "message": "Source URLs and automated checks do not establish factual accuracy or approval"
+    },
+    {
+      "slug": "ceinture-feu-pacifique",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "HUMAN_FACT_CHECK",
+      "message": "Source URLs and automated checks do not establish factual accuracy or approval"
+    },
+    {
+      "slug": "ceinture-feu-pacifique",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "NO_MISCONCEPTION",
+      "message": "Optional misconception absent; do not invent one"
+    },
+    {
+      "slug": "chute-constantinople-1453",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "HUMAN_FACT_CHECK",
+      "message": "Source URLs and automated checks do not establish factual accuracy or approval"
+    },
+    {
+      "slug": "chute-constantinople-1453",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "NO_MISCONCEPTION",
+      "message": "Optional misconception absent; do not invent one"
+    },
+    {
+      "slug": "chute-mur-berlin-1989",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "HUMAN_FACT_CHECK",
+      "message": "Source URLs and automated checks do not establish factual accuracy or approval"
+    },
+    {
+      "slug": "code-hammurabi-babylone",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "HUMAN_FACT_CHECK",
+      "message": "Source URLs and automated checks do not establish factual accuracy or approval"
+    },
+    {
+      "slug": "code-hammurabi-babylone",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "NO_MISCONCEPTION",
+      "message": "Optional misconception absent; do not invent one"
+    },
+    {
+      "slug": "conference-bandung-1955",
+      "status": "approved",
+      "severity": "WARNING",
+      "code": "REDUNDANT_ANSWERS",
+      "message": "Accepted answers include normalized duplicates"
+    },
+    {
+      "slug": "conference-bandung-1955",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "HUMAN_FACT_CHECK",
+      "message": "Source URLs and automated checks do not establish factual accuracy or approval"
+    },
+    {
+      "slug": "conference-bandung-1955",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "NO_MISCONCEPTION",
+      "message": "Optional misconception absent; do not invent one"
+    },
+    {
+      "slug": "controle-constitutionnalite-article-61",
+      "status": "approved",
+      "severity": "WARNING",
+      "code": "REDUNDANT_ANSWERS",
+      "message": "Accepted answers include normalized duplicates"
+    },
+    {
+      "slug": "controle-constitutionnalite-article-61",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "HUMAN_FACT_CHECK",
+      "message": "Source URLs and automated checks do not establish factual accuracy or approval"
+    },
+    {
+      "slug": "controle-constitutionnalite-article-61",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "NO_MISCONCEPTION",
+      "message": "Optional misconception absent; do not invent one"
+    },
+    {
+      "slug": "courant-de-conscience-litterature",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "HUMAN_FACT_CHECK",
+      "message": "Source URLs and automated checks do not establish factual accuracy or approval"
+    },
+    {
+      "slug": "courant-de-conscience-litterature",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "NO_MISCONCEPTION",
+      "message": "Optional misconception absent; do not invent one"
+    },
+    {
+      "slug": "cubisme-picasso-braque",
+      "status": "approved",
+      "severity": "WARNING",
+      "code": "REDUNDANT_ANSWERS",
+      "message": "Accepted answers include normalized duplicates"
+    },
+    {
+      "slug": "cubisme-picasso-braque",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "HUMAN_FACT_CHECK",
+      "message": "Source URLs and automated checks do not establish factual accuracy or approval"
+    },
+    {
+      "slug": "cubisme-picasso-braque",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "NO_MISCONCEPTION",
+      "message": "Optional misconception absent; do not invent one"
+    },
+    {
+      "slug": "dorsale-medio-atlantique-divergence-plaques",
+      "status": "pending",
+      "severity": "INFO",
+      "code": "HUMAN_FACT_CHECK",
+      "message": "Source URLs and automated checks do not establish factual accuracy or approval"
+    },
+    {
+      "slug": "dorsale-medio-atlantique-divergence-plaques",
+      "status": "pending",
+      "severity": "INFO",
+      "code": "NO_MISCONCEPTION",
+      "message": "Optional misconception absent; do not invent one"
+    },
+    {
+      "slug": "echelle-ph-logarithmique",
+      "status": "approved",
+      "severity": "WARNING",
+      "code": "REDUNDANT_ANSWERS",
+      "message": "Accepted answers include normalized duplicates"
+    },
+    {
+      "slug": "echelle-ph-logarithmique",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "HUMAN_FACT_CHECK",
+      "message": "Source URLs and automated checks do not establish factual accuracy or approval"
+    },
+    {
+      "slug": "echelle-ph-logarithmique",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "NO_MISCONCEPTION",
+      "message": "Optional misconception absent; do not invent one"
+    },
+    {
+      "slug": "elasticite-prix-demande",
+      "status": "pending",
+      "severity": "INFO",
+      "code": "HUMAN_FACT_CHECK",
+      "message": "Source URLs and automated checks do not establish factual accuracy or approval"
+    },
+    {
+      "slug": "empire-romain-occident-476",
+      "status": "pending",
+      "severity": "INFO",
+      "code": "HUMAN_FACT_CHECK",
+      "message": "Source URLs and automated checks do not establish factual accuracy or approval"
+    },
+    {
+      "slug": "entropie-seconde-loi-thermodynamique",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "HUMAN_FACT_CHECK",
+      "message": "Source URLs and automated checks do not establish factual accuracy or approval"
+    },
+    {
+      "slug": "entropie-seconde-loi-thermodynamique",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "NO_MISCONCEPTION",
+      "message": "Optional misconception absent; do not invent one"
+    },
+    {
+      "slug": "equateur-hemispheres-terre",
+      "status": "approved",
+      "severity": "WARNING",
+      "code": "REDUNDANT_ANSWERS",
+      "message": "Accepted answers include normalized duplicates"
+    },
+    {
+      "slug": "equateur-hemispheres-terre",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "HUMAN_FACT_CHECK",
+      "message": "Source URLs and automated checks do not establish factual accuracy or approval"
+    },
+    {
+      "slug": "equateur-hemispheres-terre",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "NO_MISCONCEPTION",
+      "message": "Optional misconception absent; do not invent one"
+    },
+    {
+      "slug": "formation-himalaya-collision-plaques",
+      "status": "approved",
+      "severity": "WARNING",
+      "code": "REDUNDANT_ANSWERS",
+      "message": "Accepted answers include normalized duplicates"
+    },
+    {
+      "slug": "formation-himalaya-collision-plaques",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "HUMAN_FACT_CHECK",
+      "message": "Source URLs and automated checks do not establish factual accuracy or approval"
+    },
+    {
+      "slug": "formation-himalaya-collision-plaques",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "NO_MISCONCEPTION",
+      "message": "Optional misconception absent; do not invent one"
+    },
+    {
+      "slug": "fosbury-flop-saut-hauteur",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "HUMAN_FACT_CHECK",
+      "message": "Source URLs and automated checks do not establish factual accuracy or approval"
+    },
+    {
+      "slug": "fosbury-flop-saut-hauteur",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "NO_MISCONCEPTION",
+      "message": "Optional misconception absent; do not invent one"
+    },
+    {
+      "slug": "gouvernement-politique-nation-article-20",
+      "status": "approved",
+      "severity": "WARNING",
+      "code": "REDUNDANT_ANSWERS",
+      "message": "Accepted answers include normalized duplicates"
+    },
+    {
+      "slug": "gouvernement-politique-nation-article-20",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "HUMAN_FACT_CHECK",
+      "message": "Source URLs and automated checks do not establish factual accuracy or approval"
+    },
+    {
+      "slug": "gouvernement-politique-nation-article-20",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "NO_MISCONCEPTION",
+      "message": "Optional misconception absent; do not invent one"
+    },
+    {
+      "slug": "impressionnisme-lumiere-instant",
+      "status": "approved",
+      "severity": "WARNING",
+      "code": "REDUNDANT_ANSWERS",
+      "message": "Accepted answers include normalized duplicates"
+    },
+    {
+      "slug": "impressionnisme-lumiere-instant",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "HUMAN_FACT_CHECK",
+      "message": "Source URLs and automated checks do not establish factual accuracy or approval"
+    },
+    {
+      "slug": "impressionnisme-lumiere-instant",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "NO_MISCONCEPTION",
+      "message": "Optional misconception absent; do not invent one"
+    },
+    {
+      "slug": "inflation-pouvoir-achat",
+      "status": "approved",
+      "severity": "WARNING",
+      "code": "REDUNDANT_ANSWERS",
+      "message": "Accepted answers include normalized duplicates"
+    },
+    {
+      "slug": "inflation-pouvoir-achat",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "HUMAN_FACT_CHECK",
+      "message": "Source URLs and automated checks do not establish factual accuracy or approval"
+    },
+    {
+      "slug": "inflation-pouvoir-achat",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "NO_MISCONCEPTION",
+      "message": "Optional misconception absent; do not invent one"
+    },
+    {
+      "slug": "interets-composes",
+      "status": "approved",
+      "severity": "WARNING",
+      "code": "REDUNDANT_ANSWERS",
+      "message": "Accepted answers include normalized duplicates"
+    },
+    {
+      "slug": "interets-composes",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "HUMAN_FACT_CHECK",
+      "message": "Source URLs and automated checks do not establish factual accuracy or approval"
+    },
+    {
+      "slug": "interets-composes",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "NO_MISCONCEPTION",
+      "message": "Optional misconception absent; do not invent one"
+    },
+    {
+      "slug": "invention-imprimerie-gutenberg",
+      "status": "approved",
+      "severity": "WARNING",
+      "code": "REDUNDANT_ANSWERS",
+      "message": "Accepted answers include normalized duplicates"
+    },
+    {
+      "slug": "invention-imprimerie-gutenberg",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "HUMAN_FACT_CHECK",
+      "message": "Source URLs and automated checks do not establish factual accuracy or approval"
+    },
+    {
+      "slug": "invention-imprimerie-gutenberg",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "NO_MISCONCEPTION",
+      "message": "Optional misconception absent; do not invent one"
+    },
+    {
+      "slug": "magna-carta-1215",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "HUMAN_FACT_CHECK",
+      "message": "Source URLs and automated checks do not establish factual accuracy or approval"
+    },
+    {
+      "slug": "magna-carta-1215",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "NO_MISCONCEPTION",
+      "message": "Optional misconception absent; do not invent one"
+    },
+    {
+      "slug": "maillot-jaune-tour-france",
+      "status": "approved",
+      "severity": "WARNING",
+      "code": "REDUNDANT_ANSWERS",
+      "message": "Accepted answers include normalized duplicates"
+    },
+    {
+      "slug": "maillot-jaune-tour-france",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "HUMAN_FACT_CHECK",
+      "message": "Source URLs and automated checks do not establish factual accuracy or approval"
+    },
+    {
+      "slug": "maillot-jaune-tour-france",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "NO_MISCONCEPTION",
+      "message": "Optional misconception absent; do not invent one"
+    },
+    {
+      "slug": "marathon-distance-42195",
+      "status": "approved",
+      "severity": "WARNING",
+      "code": "REDUNDANT_ANSWERS",
+      "message": "Accepted answers include normalized duplicates"
+    },
+    {
+      "slug": "marathon-distance-42195",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "HUMAN_FACT_CHECK",
+      "message": "Source URLs and automated checks do not establish factual accuracy or approval"
+    },
+    {
+      "slug": "marathon-distance-42195",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "NO_MISCONCEPTION",
+      "message": "Optional misconception absent; do not invent one"
+    },
+    {
+      "slug": "mercure-planete-plus-proche-soleil",
+      "status": "pending",
+      "severity": "INFO",
+      "code": "HUMAN_FACT_CHECK",
+      "message": "Source URLs and automated checks do not establish factual accuracy or approval"
+    },
+    {
+      "slug": "meridien-greenwich-longitude-zero",
+      "status": "approved",
+      "severity": "WARNING",
+      "code": "REDUNDANT_ANSWERS",
+      "message": "Accepted answers include normalized duplicates"
+    },
+    {
+      "slug": "meridien-greenwich-longitude-zero",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "HUMAN_FACT_CHECK",
+      "message": "Source URLs and automated checks do not establish factual accuracy or approval"
+    },
+    {
+      "slug": "meridien-greenwich-longitude-zero",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "NO_MISCONCEPTION",
+      "message": "Optional misconception absent; do not invent one"
+    },
+    {
+      "slug": "monnaie-trois-fonctions",
+      "status": "pending",
+      "severity": "INFO",
+      "code": "HUMAN_FACT_CHECK",
+      "message": "Source URLs and automated checks do not establish factual accuracy or approval"
+    },
+    {
+      "slug": "monnaie-trois-fonctions",
+      "status": "pending",
+      "severity": "INFO",
+      "code": "NO_MISCONCEPTION",
+      "message": "Optional misconception absent; do not invent one"
+    },
+    {
+      "slug": "motion-censure-assemblee-nationale",
+      "status": "approved",
+      "severity": "WARNING",
+      "code": "REDUNDANT_ANSWERS",
+      "message": "Accepted answers include normalized duplicates"
+    },
+    {
+      "slug": "motion-censure-assemblee-nationale",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "HUMAN_FACT_CHECK",
+      "message": "Source URLs and automated checks do not establish factual accuracy or approval"
+    },
+    {
+      "slug": "motion-censure-assemblee-nationale",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "NO_MISCONCEPTION",
+      "message": "Optional misconception absent; do not invent one"
+    },
+    {
+      "slug": "mousson-renversement-saisonnier-vents",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "HUMAN_FACT_CHECK",
+      "message": "Source URLs and automated checks do not establish factual accuracy or approval"
+    },
+    {
+      "slug": "navette-parlementaire",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "HUMAN_FACT_CHECK",
+      "message": "Source URLs and automated checks do not establish factual accuracy or approval"
+    },
+    {
+      "slug": "navette-parlementaire",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "NO_MISCONCEPTION",
+      "message": "Optional misconception absent; do not invent one"
+    },
+    {
+      "slug": "neuvieme-symphonie-beethoven",
+      "status": "approved",
+      "severity": "WARNING",
+      "code": "REDUNDANT_ANSWERS",
+      "message": "Accepted answers include normalized duplicates"
+    },
+    {
+      "slug": "neuvieme-symphonie-beethoven",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "HUMAN_FACT_CHECK",
+      "message": "Source URLs and automated checks do not establish factual accuracy or approval"
+    },
+    {
+      "slug": "neuvieme-symphonie-beethoven",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "NO_MISCONCEPTION",
+      "message": "Optional misconception absent; do not invent one"
+    },
+    {
+      "slug": "nil-mer-mediterranee",
+      "status": "approved",
+      "severity": "WARNING",
+      "code": "REDUNDANT_ANSWERS",
+      "message": "Accepted answers include normalized duplicates"
+    },
+    {
+      "slug": "nil-mer-mediterranee",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "HUMAN_FACT_CHECK",
+      "message": "Source URLs and automated checks do not establish factual accuracy or approval"
+    },
+    {
+      "slug": "nil-mer-mediterranee",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "NO_MISCONCEPTION",
+      "message": "Optional misconception absent; do not invent one"
+    },
+    {
+      "slug": "odyssee-homere",
+      "status": "approved",
+      "severity": "WARNING",
+      "code": "REDUNDANT_ANSWERS",
+      "message": "Accepted answers include normalized duplicates"
+    },
+    {
+      "slug": "odyssee-homere",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "HUMAN_FACT_CHECK",
+      "message": "Source URLs and automated checks do not establish factual accuracy or approval"
+    },
+    {
+      "slug": "odyssee-homere",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "NO_MISCONCEPTION",
+      "message": "Optional misconception absent; do not invent one"
+    },
+    {
+      "slug": "offre-demande-prix",
+      "status": "approved",
+      "severity": "WARNING",
+      "code": "REDUNDANT_ANSWERS",
+      "message": "Accepted answers include normalized duplicates"
+    },
+    {
+      "slug": "offre-demande-prix",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "HUMAN_FACT_CHECK",
+      "message": "Source URLs and automated checks do not establish factual accuracy or approval"
+    },
+    {
+      "slug": "offre-demande-prix",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "NO_MISCONCEPTION",
+      "message": "Optional misconception absent; do not invent one"
+    },
+    {
+      "slug": "origines-jazz-nouvelle-orleans",
+      "status": "approved",
+      "severity": "WARNING",
+      "code": "REDUNDANT_ANSWERS",
+      "message": "Accepted answers include normalized duplicates"
+    },
+    {
+      "slug": "origines-jazz-nouvelle-orleans",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "HUMAN_FACT_CHECK",
+      "message": "Source URLs and automated checks do not establish factual accuracy or approval"
+    },
+    {
+      "slug": "origines-jazz-nouvelle-orleans",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "NO_MISCONCEPTION",
+      "message": "Optional misconception absent; do not invent one"
+    },
+    {
+      "slug": "parlement-francais-deux-chambres",
+      "status": "pending",
+      "severity": "INFO",
+      "code": "HUMAN_FACT_CHECK",
+      "message": "Source URLs and automated checks do not establish factual accuracy or approval"
+    },
+    {
+      "slug": "parlement-francais-deux-chambres",
+      "status": "pending",
+      "severity": "INFO",
+      "code": "NO_MISCONCEPTION",
+      "message": "Optional misconception absent; do not invent one"
+    },
+    {
+      "slug": "perspective-lineaire-renaissance",
+      "status": "approved",
+      "severity": "WARNING",
+      "code": "REDUNDANT_ANSWERS",
+      "message": "Accepted answers include normalized duplicates"
+    },
+    {
+      "slug": "perspective-lineaire-renaissance",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "HUMAN_FACT_CHECK",
+      "message": "Source URLs and automated checks do not establish factual accuracy or approval"
+    },
+    {
+      "slug": "perspective-lineaire-renaissance",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "NO_MISCONCEPTION",
+      "message": "Optional misconception absent; do not invent one"
+    },
+    {
+      "slug": "photosynthese-energie-lumineuse",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "HUMAN_FACT_CHECK",
+      "message": "Source URLs and automated checks do not establish factual accuracy or approval"
+    },
+    {
+      "slug": "pib-mesure-production",
+      "status": "approved",
+      "severity": "WARNING",
+      "code": "REDUNDANT_ANSWERS",
+      "message": "Accepted answers include normalized duplicates"
+    },
+    {
+      "slug": "pib-mesure-production",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "HUMAN_FACT_CHECK",
+      "message": "Source URLs and automated checks do not establish factual accuracy or approval"
+    },
+    {
+      "slug": "premier-ministre-dirige-action-gouvernement",
+      "status": "approved",
+      "severity": "WARNING",
+      "code": "REDUNDANT_ANSWERS",
+      "message": "Accepted answers include normalized duplicates"
+    },
+    {
+      "slug": "premier-ministre-dirige-action-gouvernement",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "HUMAN_FACT_CHECK",
+      "message": "Source URLs and automated checks do not establish factual accuracy or approval"
+    },
+    {
+      "slug": "premier-ministre-dirige-action-gouvernement",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "NO_MISCONCEPTION",
+      "message": "Optional misconception absent; do not invent one"
+    },
+    {
+      "slug": "premieres-projections-lumiere-1895",
+      "status": "approved",
+      "severity": "WARNING",
+      "code": "REDUNDANT_ANSWERS",
+      "message": "Accepted answers include normalized duplicates"
+    },
+    {
+      "slug": "premieres-projections-lumiere-1895",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "HUMAN_FACT_CHECK",
+      "message": "Source URLs and automated checks do not establish factual accuracy or approval"
+    },
+    {
+      "slug": "premieres-projections-lumiere-1895",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "NO_MISCONCEPTION",
+      "message": "Optional misconception absent; do not invent one"
+    },
+    {
+      "slug": "premiers-jeux-olympiques-modernes-athenes-1896",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "HUMAN_FACT_CHECK",
+      "message": "Source URLs and automated checks do not establish factual accuracy or approval"
+    },
+    {
+      "slug": "premiers-jeux-olympiques-modernes-athenes-1896",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "NO_MISCONCEPTION",
+      "message": "Optional misconception absent; do not invent one"
+    },
+    {
+      "slug": "prise-bastille-14-juillet-1789",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "HUMAN_FACT_CHECK",
+      "message": "Source URLs and automated checks do not establish factual accuracy or approval"
+    },
+    {
+      "slug": "prise-bastille-14-juillet-1789",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "NO_MISCONCEPTION",
+      "message": "Optional misconception absent; do not invent one"
+    },
+    {
+      "slug": "qpc-article-61-1",
+      "status": "approved",
+      "severity": "WARNING",
+      "code": "REDUNDANT_ANSWERS",
+      "message": "Accepted answers include normalized duplicates"
+    },
+    {
+      "slug": "qpc-article-61-1",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "HUMAN_FACT_CHECK",
+      "message": "Source URLs and automated checks do not establish factual accuracy or approval"
+    },
+    {
+      "slug": "qpc-article-61-1",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "NO_MISCONCEPTION",
+      "message": "Optional misconception absent; do not invent one"
+    },
+    {
+      "slug": "reforme-protestante-1517-luther",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "HUMAN_FACT_CHECK",
+      "message": "Source URLs and automated checks do not establish factual accuracy or approval"
+    },
+    {
+      "slug": "reforme-protestante-1517-luther",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "NO_MISCONCEPTION",
+      "message": "Optional misconception absent; do not invent one"
+    },
+    {
+      "slug": "regle-hors-jeu-football",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "HUMAN_FACT_CHECK",
+      "message": "Source URLs and automated checks do not establish factual accuracy or approval"
+    },
+    {
+      "slug": "regle-hors-jeu-football",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "NO_MISCONCEPTION",
+      "message": "Optional misconception absent; do not invent one"
+    },
+    {
+      "slug": "renaissance-humanisme-redecouverte-antiquite",
+      "status": "pending",
+      "severity": "INFO",
+      "code": "HUMAN_FACT_CHECK",
+      "message": "Source URLs and automated checks do not establish factual accuracy or approval"
+    },
+    {
+      "slug": "renaissance-humanisme-redecouverte-antiquite",
+      "status": "pending",
+      "severity": "INFO",
+      "code": "NO_MISCONCEPTION",
+      "message": "Optional misconception absent; do not invent one"
+    },
+    {
+      "slug": "revolution-terre-autour-soleil",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "HUMAN_FACT_CHECK",
+      "message": "Source URLs and automated checks do not establish factual accuracy or approval"
+    },
+    {
+      "slug": "sahel-zone-transition-climatique",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "HUMAN_FACT_CHECK",
+      "message": "Source URLs and automated checks do not establish factual accuracy or approval"
+    },
+    {
+      "slug": "sahel-zone-transition-climatique",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "NO_MISCONCEPTION",
+      "message": "Optional misconception absent; do not invent one"
+    },
+    {
+      "slug": "selection-naturelle-variation-hereditaire",
+      "status": "approved",
+      "severity": "WARNING",
+      "code": "REDUNDANT_ANSWERS",
+      "message": "Accepted answers include normalized duplicates"
+    },
+    {
+      "slug": "selection-naturelle-variation-hereditaire",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "HUMAN_FACT_CHECK",
+      "message": "Source URLs and automated checks do not establish factual accuracy or approval"
+    },
+    {
+      "slug": "selection-naturelle-variation-hereditaire",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "NO_MISCONCEPTION",
+      "message": "Optional misconception absent; do not invent one"
+    },
+    {
+      "slug": "separation-pouvoirs-principe",
+      "status": "pending",
+      "severity": "INFO",
+      "code": "HUMAN_FACT_CHECK",
+      "message": "Source URLs and automated checks do not establish factual accuracy or approval"
+    },
+    {
+      "slug": "spectre-electromagnetique-lumiere-visible",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "HUMAN_FACT_CHECK",
+      "message": "Source URLs and automated checks do not establish factual accuracy or approval"
+    },
+    {
+      "slug": "spectre-electromagnetique-lumiere-visible",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "NO_MISCONCEPTION",
+      "message": "Optional misconception absent; do not invent one"
+    },
+    {
+      "slug": "taux-directeurs-banque-centrale",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "HUMAN_FACT_CHECK",
+      "message": "Source URLs and automated checks do not establish factual accuracy or approval"
+    },
+    {
+      "slug": "taux-directeurs-banque-centrale",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "NO_MISCONCEPTION",
+      "message": "Optional misconception absent; do not invent one"
+    },
+    {
+      "slug": "tie-break-tennis",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "HUMAN_FACT_CHECK",
+      "message": "Source URLs and automated checks do not establish factual accuracy or approval"
+    },
+    {
+      "slug": "tie-break-tennis",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "NO_MISCONCEPTION",
+      "message": "Optional misconception absent; do not invent one"
+    },
+    {
+      "slug": "transition-demographique",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "HUMAN_FACT_CHECK",
+      "message": "Source URLs and automated checks do not establish factual accuracy or approval"
+    },
+    {
+      "slug": "transition-demographique",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "NO_MISCONCEPTION",
+      "message": "Optional misconception absent; do not invent one"
+    },
+    {
+      "slug": "troisieme-loi-newton-action-reaction",
+      "status": "approved",
+      "severity": "WARNING",
+      "code": "REDUNDANT_ANSWERS",
+      "message": "Accepted answers include normalized duplicates"
+    },
+    {
+      "slug": "troisieme-loi-newton-action-reaction",
+      "status": "approved",
+      "severity": "INFO",
+      "code": "HUMAN_FACT_CHECK",
+      "message": "Source URLs and automated checks do not establish factual accuracy or approval"
+    },
+    {
+      "slug": "vitesse-lumiere-vide",
+      "status": "pending",
+      "severity": "INFO",
+      "code": "HUMAN_FACT_CHECK",
+      "message": "Source URLs and automated checks do not establish factual accuracy or approval"
+    },
+    {
+      "slug": "vitesse-lumiere-vide",
+      "status": "pending",
+      "severity": "INFO",
+      "code": "NO_MISCONCEPTION",
+      "message": "Optional misconception absent; do not invent one"
+    }
+  ]
+}
