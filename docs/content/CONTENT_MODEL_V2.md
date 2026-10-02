@@ -33,7 +33,9 @@ Les 50 fiches existantes conservent tous leurs champs approuvés, sources,
 interactions, corrections et reviews. Les points sont des reformulations locales
 du contenu approuvé. Les misconceptions reprennent une distinction déjà enseignée.
 Le test compare chaque champ original au commit de référence pour prévenir toute
-réécriture silencieuse. Les additions restent à reviewer comme diff éditorial.
+réécriture silencieuse ; depuis 24F, seule la déduplication exacte des accepted_answers
+selon la normalisation du moteur est admise. Les ensembles de réponses reconnues
+restent identiques. Les additions restent à reviewer comme diff éditorial.
 
 Exemple Berlin : séparation depuis 1961, ouverture des passages le 9 novembre
 1989, réunification officielle le 3 octobre 1990. La misconception distingue

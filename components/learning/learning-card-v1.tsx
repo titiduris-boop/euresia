@@ -102,7 +102,7 @@ function LearningSections({ sections, headingRef }: { sections: LearningSection[
 
 function ContinueButton({ onContinue }: { onContinue?: () => void }) {
   return (
-    <Button type="button" className="h-auto min-h-10 w-full whitespace-normal" onClick={onContinue}>
+    <Button type="button" className="h-auto min-h-11 w-full whitespace-normal" onClick={onContinue}>
       Continuer vers la compréhension
     </Button>
   );
@@ -140,11 +140,11 @@ export function LearningCardMobilePanel({ payload, panel, onAdvance, onBack, onC
       </CardContent>
       <CardFooter className="flex-col gap-2">
         {panel === 3 ? <ContinueButton onContinue={onContinue} /> : (
-          <Button type="button" className="h-auto min-h-10 w-full whitespace-normal" onClick={onAdvance}>
+          <Button type="button" className="h-auto min-h-11 w-full whitespace-normal" onClick={onAdvance}>
             {panel === 1 ? "Comprendre" : "Voir le contexte"}
           </Button>
         )}
-        {panel > 1 && <Button type="button" variant="ghost" onClick={onBack}>Retour</Button>}
+        {panel > 1 && <Button type="button" variant="ghost" className="min-h-11" onClick={onBack}>Retour</Button>}
       </CardFooter>
     </Card>
   );

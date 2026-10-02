@@ -19,7 +19,11 @@
     "test:content-model-v2": "node scripts/test-content-model-v2.mts",
     "test:learning-cards-v2": "node scripts/test-learning-cards-v2.mts",
     "test:content-quality-v2": "node scripts/test-content-quality-v2.mts",
-    "audit:content-quality-v2": "node scripts/audit-content-quality-v2.mjs --check"
+    "audit:content-quality-v2": "node scripts/audit-content-quality-v2.mjs --check",
+    "review:pending-content": "node scripts/review-pending-content-v1.mjs",
+    "audit:mission-duration-v2": "node scripts/audit-mission-duration-v2.mjs",
+    "alpha:content-readiness": "node scripts/alpha-content-readiness-v1.mjs",
+    "test:alpha-content-hardening-v1": "node scripts/test-alpha-content-hardening-v1.mts"
   },
   "dependencies": {
     "@radix-ui/react-dropdown-menu": "^2.1.14",

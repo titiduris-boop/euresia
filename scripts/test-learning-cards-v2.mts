@@ -54,3 +54,23 @@ const content = loadApprovedContent()[0].content;
 const html = renderToStaticMarkup(React.createElement(DiscoveryCard,{payload:buildLearningCardPayload({...content,key_points:['<script>x</script>','second','third']})}));
 assert.ok(!html.includes('<script>')); assert.ok(html.includes('&lt;script&gt;'));
 console.log('✅ Learning Card V2: mapping, strict allowlist, pending guard, mobile 3 panels, desktop, optional misconception, fallbacks and escaping');
+
+const { readFileSync } = await import('node:fs');
+const source = readFileSync(new URL('../components/learning/learning-card-v1.tsx', import.meta.url), 'utf8');
+assert.match(source, /min-w-0 break-words \[overflow-wrap:anywhere\]/);
+assert.doesNotMatch(source, /truncate|line-clamp|dangerouslySetInnerHTML|min-w-\[|w-\[|overflow-hidden/);
+assert.match(source, /headingRef.current\?\.focus\(\)/);
+assert.match(source, /tabIndex=\{headingRef && index === 0 \? -1 : undefined\}/);
+const payload = buildLearningCardPayload(content);
+for (const panel of [1, 2, 3] as const) {
+  const markup = renderToStaticMarkup(React.createElement(LearningCardMobilePanel, {payload, panel}));
+  assert.ok(markup.includes(panel === 1 ? '<h1' : '<h2'));
+  assert.ok(!markup.includes('https://'), 'Player card never renders sources URLs');
+  const buttons = [...markup.matchAll(/<button([^>]+)>/g)];
+  assert.ok(buttons.length);
+  for (const button of buttons) {
+    assert.match(button[1], /type="button"/);
+    assert.match(button[1], /min-h-11/, 'All card touch targets at least 44px');
+  }
+}
+console.log('Learning Card V2 static responsive, semantic, focus and 44px target checks PASS');

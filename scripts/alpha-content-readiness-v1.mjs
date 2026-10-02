@@ -1,0 +1,11 @@
+import { loadContentCatalog } from './content/catalog-v2.mjs';
+import { alphaReadiness, writeExplicitJson } from './content/alpha-hardening-v1.mjs';
+const report = alphaReadiness(loadContentCatalog().map(entry => entry.content));
+writeExplicitJson(report);
+console.log('ALPHA CONTENT READINESS V1');
+for (const field of ['catalogue', 'approved', 'pending', 'invalid', 'interactions', 'approvedInteractions', 'sources', 'validLearningCards', 'pendingTrainable', 'hardErrors', 'approvedHardErrors', 'warnings', 'warningCodes']) console.log(`${field}: ${JSON.stringify(report[field])}`);
+console.log(`Duration outliers: ${JSON.stringify(report.duration.outliers)}`);
+console.log(report.sourceVerification);
+for (const failure of report.failures) console.error(failure);
+console.log(report.result);
+process.exitCode = report.result === 'PASS' ? 0 : 1;

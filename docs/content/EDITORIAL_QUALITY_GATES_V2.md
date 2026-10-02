@@ -11,7 +11,7 @@ catalogue produisent les mêmes octets, même si l'ordre initial des Nodes chang
 | Niveau | Critères | Conséquence |
 | --- | --- | --- |
 | ERROR | Structure V1/V2, catalogue/connexions, 3 interactions, points V2 requis même pending, placeholders, URLs réservées, prompts et options QCM dupliqués | Bloque validation, approval/import via le validateur, et Factory pour approved |
-| WARNING | Points >240 caractères, explication >1800 caractères, réponses courtes normalisées redondantes, doublon probable | Review humaine ; aucun changement automatique |
+| WARNING | Points >240 caractères, explication >1800 caractères, réponses courtes redondantes selon le moteur (casse, accents, espaces), doublon probable | Review humaine ; aucun changement automatique |
 | INFO | Misconception ou mémo absent, rappel de fact-check humain | Information, aucun blocage |
 
 La détection de doublons probables compare les titres ou idées normalisés exacts,
@@ -23,8 +23,11 @@ signaler deux sujets distincts. Aucune fusion ni suppression automatique.
 Le rapport expose couverture par domaine, statuts, comptes par sévérité et
 approvedHardErrors. La cible de publication est zéro ERROR sur approved. Les
 28 avertissements initiaux concernent les variantes de réponses courtes devenant
-identiques après suppression des accents et de la ponctuation. Les solutions
-approuvées restent intégralement conservées ; les avertissements restent visibles.
+identiques après suppression des accents et de la ponctuation. Step 24F classe ces 28 cas : 30 entrées techniquement inutiles retirées de 19 fiches,
+sans changer l’ensemble des réponses reconnu par le moteur. Les variantes de ponctuation
+encore utiles sur 11 fiches sont conservées et expliquées par INFO
+`ACCEPTED_LINGUISTIC_VARIANTS`. La normalisation éditoriale ne sert plus à
+déclarer une réponse techniquement redondante. Voir `ALPHA_CONTENT_HARDENING_V1.md`.
 
 Les sources sont contrôlées structurellement, jamais déclarées vérifiées par cet
 audit. Les checks automatiques ne prouvent ni exactitude, ni traçabilité d'un fait,
