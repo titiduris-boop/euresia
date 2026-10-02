@@ -67,6 +67,7 @@ registerHooks({
     const mocks: Record<string,string> = {
       "server-only": "export {};",
       "next/navigation": "export const usePathname=()=>globalThis.__journeyMemory.pathname;export const redirect=path=>{throw new Error('redirect:'+path)};export const notFound=()=>{throw new Error('notFound')};",
+      "@/lib/progression/require-player-entry-v1": "export async function requirePlayerEntryV1(){return;}",
       "@/lib/supabase/server": `export const createClient=async()=>({auth:{getUser:async()=>({data:{user:globalThis.__journeyMemory.user}})},from:table=>{
         const s=globalThis.__journeyMemory;const filters=[];let single=false;const q={
           select:()=>q,eq:(...args)=>{s.filters.push(args);filters.push(row=>row[args[0]]===args[1]);return q;},
@@ -171,6 +172,7 @@ console.log("PASS real Mission page auth, ownership, completed session/slot, inv
 
 for (const route of ["brain","knowledge","progression","league"]) assert.ok(existsSync(new URL(`app/protected/${route}/page.tsx`,root)));
 assert.match(read("components/home/home-overview.tsx"),/<ExpressSessionLauncher/);
+for (const path of ["app/express/page.tsx","app/express/continue/page.tsx","app/missions/[missionId]/page.tsx"]) assert.match(read(path),/await requirePlayerEntryV1\(\)/,path);
 assert.match(read("app/express/continue/page.tsx"),/if \(!sessionId\)/);
 assert.match(read("components/express-session-continue.tsx"),/router\.replace/);
 assert.match(read("components/express-session-continue.tsx"),/Retour à l&apos;accueil/);
