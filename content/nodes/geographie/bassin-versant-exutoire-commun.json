@@ -1,0 +1,105 @@
+{
+  "schema_version": "2.0",
+  "slug": "bassin-versant-exutoire-commun",
+  "title": "Un bassin versant draine vers un même exutoire",
+  "domain": "Géographie",
+  "theme": "Hydrologie",
+  "chapter": "Les territoires de l’eau",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 2,
+  "importance": 5,
+  "core_idea": "Un bassin versant est un territoire dont les eaux de ruissellement convergent vers un même exutoire.",
+  "explanation": "Un bassin versant correspond à la surface drainée par un réseau de cours d’eau vers un point de sortie commun, appelé exutoire. Les lignes de partage des eaux séparent les territoires dont le ruissellement s’écoule vers des réseaux différents. La limite du bassin dépend donc du drainage, et non d’un découpage administratif.",
+  "context": "La notion présentée ici concerne les eaux de surface. Pour délimiter le territoire, on suit la destination des eaux de ruissellement et les lignes qui séparent les écoulements.",
+  "why_it_matters": "Le bassin versant fournit une unité géographique pour comprendre les liens entre des cours d’eau et le territoire qui les alimente.",
+  "memory_hook": "Un territoire, un réseau, une sortie commune.",
+  "key_points": [
+    "Le bassin correspond à un territoire drainé.",
+    "Les eaux rejoignent un même réseau et un exutoire commun.",
+    "Ses limites suivent les lignes de partage des eaux."
+  ],
+  "common_misconception": {
+    "claim": "Un bassin versant doit avoir les mêmes limites qu’une commune ou qu’un pays.",
+    "correction": "Ses limites suivent le partage des eaux ; elles peuvent coïncider avec une frontière administrative, sans en dépendre."
+  },
+  "connections": [],
+  "diagram": {
+    "type": "concept_map",
+    "nodes": [
+      "Territoire drainé",
+      "Exutoire commun",
+      "Partage des eaux"
+    ]
+  },
+  "sources": [
+    {
+      "title": "drainage basins — USGS Thesaurus",
+      "publisher": "U.S. Geological Survey (USGS)",
+      "url": "https://apps.usgs.gov/thesaurus/term-simple.php?code=331&thcode=3",
+      "accessed_at": "2026-10-02"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "bassin-versant-exutoire-commun-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Quel critère définit un bassin versant de surface ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un territoire situé partout à la même altitude"
+        },
+        {
+          "id": "b",
+          "text": "Un territoire drainé vers un même exutoire"
+        },
+        {
+          "id": "c",
+          "text": "Un territoire à l’intérieur d’une même frontière administrative"
+        },
+        {
+          "id": "d",
+          "text": "Un territoire ayant partout le même climat"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "b"
+      },
+      "correction": "Le drainage vers un exutoire commun définit le bassin. Une frontière, une altitude ou un climat partagé ne suffit pas à le délimiter."
+    },
+    {
+      "slug": "bassin-versant-exutoire-commun-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "La limite d’un bassin versant doit obligatoirement suivre une frontière administrative.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. La limite suit les lignes de partage des eaux. Une coïncidence avec une frontière est possible, mais elle n’est pas nécessaire."
+    },
+    {
+      "slug": "bassin-versant-exutoire-commun-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": "Comment appelle-t-on le territoire dont les eaux de ruissellement rejoignent un même exutoire ?",
+      "solution": {
+        "accepted_answers": [
+          "bassin versant",
+          "un bassin versant",
+          "le bassin versant",
+          "bassin de drainage",
+          "un bassin de drainage",
+          "bassin hydrographique",
+          "un bassin hydrographique"
+        ]
+      },
+      "correction": "Ce territoire est un bassin versant, aussi appelé bassin de drainage. Ses limites séparent les écoulements de surface dirigés vers des réseaux différents."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-10-02"
+  }
+}

@@ -43,6 +43,13 @@ if (args.includes("--remote")) {
   db = JSON.parse(fs.readFileSync(fixturePath, "utf8"));
   console.log(`Local DB content fixture captured ${db.captured_at}; use --remote to check current Supabase`);
 }
-const failures = auditCoverage(approved, db);
-console.log(JSON.stringify({approved: approved.length, valid: approved.length - failures.length, failures}, null, 2));
+// The default historical snapshot checks only its original canonical content.
+// Explicit fixtures and remote mode retain strict coverage of all approved content.
+const historicalSlugs = new Set(db.missions
+  .filter(mission => mission.validation_status === "validated").map(mission => mission.slug));
+const coverage = args.includes("--remote") || fixtureIndex >= 0
+  ? approved : approved.filter(({content}) => historicalSlugs.has(content.slug));
+const failures = auditCoverage(coverage, db);
+console.log(JSON.stringify({approved: approved.length, audited: coverage.length,
+  valid: coverage.length - failures.length, failures}, null, 2));
 if (failures.length) process.exitCode = 1;

@@ -1,0 +1,108 @@
+{
+  "schema_version": "2.0",
+  "slug": "productivite-horaire-valeur-ajoutee",
+  "title": "La productivité horaire apparente du travail",
+  "domain": "Économie",
+  "theme": "Production et croissance",
+  "chapter": "Mesurer la production par heure",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 5,
+  "core_idea": "La productivité horaire apparente du travail rapporte la valeur ajoutée en volume au nombre d’heures travaillées.",
+  "explanation": "La mesure horaire divise la valeur ajoutée en volume par le nombre d’heures travaillées. Elle rapporte ainsi la richesse créée à une quantité de travail. Elle est dite « apparente » parce que le résultat dépend de tous les facteurs de production et de leur combinaison, même si seul le travail figure au dénominateur.",
+  "context": "L’Insee distingue la productivité horaire, calculée avec les heures travaillées, de la productivité par tête, calculée avec le nombre de personnes en emploi. Le choix de la mesure doit être explicite.",
+  "why_it_matters": "Cet indicateur aide à comprendre les discussions sur l’efficacité productive sans attribuer tout le résultat à l’effort individuel des travailleurs.",
+  "memory_hook": "Par heure : valeur ajoutée en volume ÷ heures.",
+  "key_points": [
+    "La richesse créée est mesurée par la valeur ajoutée en volume.",
+    "La mesure horaire utilise le nombre d’heures travaillées.",
+    "« Apparente » rappelle l’influence de tous les facteurs de production."
+  ],
+  "common_misconception": {
+    "claim": "La productivité apparente mesure uniquement l’effort individuel des travailleurs.",
+    "correction": "Elle reflète aussi les autres facteurs de production et la manière dont ils sont combinés."
+  },
+  "connections": [],
+  "diagram": {
+    "type": "concept_map",
+    "nodes": [
+      "Valeur ajoutée en volume",
+      "Heures travaillées",
+      "Facteurs de production"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Productivité apparente du travail",
+      "publisher": "Insee",
+      "url": "https://www.insee.fr/fr/metadonnees/definition/c1977",
+      "accessed_at": "2026-10-02"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "productivite-horaire-valeur-ajoutee-qcm",
+      "type": "QCM",
+      "difficulty": 3,
+      "prompt": "Quel rapport définit la productivité horaire apparente du travail ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Chiffre d’affaires ÷ nombre d’habitants"
+        },
+        {
+          "id": "b",
+          "text": "Valeur ajoutée en volume ÷ heures travaillées"
+        },
+        {
+          "id": "c",
+          "text": "Salaires versés ÷ heures travaillées"
+        },
+        {
+          "id": "d",
+          "text": "Heures travaillées ÷ nombre de salariés"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "b"
+      },
+      "correction": "La productivité horaire rapporte la valeur ajoutée en volume aux heures travaillées. Le dénominateur mesure ici le travail en heures."
+    },
+    {
+      "slug": "productivite-horaire-valeur-ajoutee-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 3,
+      "prompt": "La productivité horaire apparente du travail dépend uniquement de l’effort individuel des travailleurs.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. Le mot « apparente » rappelle que la productivité dépend de tous les facteurs de production et de leur combinaison."
+    },
+    {
+      "slug": "productivite-horaire-valeur-ajoutee-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Par quelle quantité de travail divise-t-on la valeur ajoutée en volume pour obtenir la productivité horaire apparente ?",
+      "solution": {
+        "accepted_answers": [
+          "heures",
+          "les heures",
+          "heures travaillées",
+          "les heures travaillées",
+          "nombre d’heures travaillées",
+          "nombre d'heures travaillées",
+          "le nombre d’heures travaillées",
+          "le nombre d'heures travaillées",
+          "nombre d’heures",
+          "nombre d'heures"
+        ]
+      },
+      "correction": "On divise par le nombre d’heures travaillées. Diviser par le nombre de personnes en emploi correspondrait à une mesure par tête."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-10-02"
+  }
+}

@@ -1,8 +1,10 @@
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
-import { loadContentCatalog, validateV2Fields, catalogErrors } from './content/catalog-v2.mjs';
+import { loadContentCatalog, validateV2Fields, catalogErrors, normalizeText } from './content/catalog-v2.mjs';
 import { normalizeRuntimeAnswer } from './content/quality-gates-v2.mjs';
 import { validateContent } from './validate-content.mjs';
+import { isKnowledgeDiagramV1 } from '../lib/learning/knowledge-diagram-contract-v1.ts';
+import { buildLearningCardPayload } from './content/mission-factory-v1.mjs';
 const baseline = '8f5f5517a2a5cf9824e76284fcd8abfa9f62525f';
 const initialFiles = execFileSync('git', ['ls-tree', '-r', '--name-only', baseline, 'content/nodes'], {encoding:'utf8'}).trim().split('\n');
 assert.equal(initialFiles.length, 50);
@@ -56,6 +58,24 @@ for(const diagram of [null,{}, {type:'timeline',nodes:['Un']}, {type:'concept_ma
   {type:'concept_map',nodes:[{label:'Un',secret:true}]}
 ]) assert.ok(validateV2Fields({...node,diagram}).length);
 const withDiagram=catalogue.filter(({content})=>content.diagram!==undefined);
-assert.deepEqual(withDiagram.map(({content})=>content.slug),['regle-hors-jeu-football']);
-assert.deepEqual(withDiagram[0].content.diagram,validDiagram);
-console.log('PASS optional editorial diagram validation: strict public shape, 1–4 short labels; only offside source enriched');
+for (const {content} of withDiagram) {
+  const diagram = content.diagram;
+  assert.ok(isKnowledgeDiagramV1(diagram), `${content.slug}: valid public diagram shape and labels`);
+  assert.deepEqual(Object.keys(diagram).sort(), ['nodes', 'type']);
+  assert.equal(diagram.type, 'concept_map');
+  assert.ok(diagram.nodes.length >= 1 && diagram.nodes.length <= 4);
+  const fullPoints = new Set(content.key_points.map(normalizeText));
+  for (const label of diagram.nodes) {
+    assert.equal(typeof label, 'string');
+    assert.ok(label.trim().length > 0 && label.length <= 40);
+    assert.ok(label.trim().split(/\s+/u).length <= 6);
+    assert.ok(!fullPoints.has(normalizeText(label)), `${content.slug}: diagram labels must not copy complete key_points`);
+  }
+  const payload = buildLearningCardPayload(content);
+  assert.deepEqual(payload.diagram, diagram, `${content.slug}: public diagram preserves editorial labels`);
+  assert.deepEqual(payload.keyPoints, content.key_points, `${content.slug}: complete key_points remain separate`);
+}
+const offside = catalogue.find(({content}) => content.slug === 'regle-hors-jeu-football');
+assert.ok(offside, 'Historical offside Node retained');
+assert.deepEqual(offside.content.diagram, validDiagram);
+console.log(`PASS optional editorial diagrams: ${withDiagram.length} valid public concept maps, concise labels separate from full key_points, historical offside labels preserved`);

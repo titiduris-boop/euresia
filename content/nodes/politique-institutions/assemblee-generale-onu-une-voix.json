@@ -1,0 +1,112 @@
+{
+  "schema_version": "2.0",
+  "slug": "assemblee-generale-onu-une-voix",
+  "title": "À l’Assemblée générale de l’ONU, un membre a une voix",
+  "domain": "Politique & Institutions",
+  "theme": "Institutions internationales",
+  "chapter": "Le vote à l’ONU",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 2,
+  "importance": 4,
+  "core_idea": "À l’Assemblée générale des Nations unies, chaque membre dispose d’une voix selon l’article 18 de la Charte.",
+  "explanation": "L’article 18 de la Charte attribue une voix à chaque membre de l’Assemblée générale. Pour les questions importantes, une décision requiert une majorité des deux tiers des membres présents et votants. Pour les autres questions, la majorité des membres présents et votants suffit. Le nombre de voix par membre et le seuil d’adoption sont donc deux règles distinctes.",
+  "context": "Ces règles concernent l’Assemblée générale. L’article 19 prévoit une perte possible du droit de vote en cas d’arriérés de contributions, avec une exception possible lorsque le défaut de paiement résulte de circonstances indépendantes de la volonté du membre.",
+  "why_it_matters": "Ce principe permet de comprendre la représentation des États à l’ONU et de distinguer l’égalité des voix des majorités nécessaires pour adopter une décision.",
+  "memory_hook": "Une voix chacun ; le seuil dépend de la question.",
+  "key_points": [
+    "L’article 18 attribue une voix à chaque membre.",
+    "Les questions importantes requièrent deux tiers des présents et votants.",
+    "Les autres questions suivent la majorité des présents et votants."
+  ],
+  "common_misconception": {
+    "claim": "Un État plus peuplé dispose de plus de voix à l’Assemblée générale de l’ONU.",
+    "correction": "L’article 18 attribue une voix par membre, sans pondération par la population."
+  },
+  "connections": [],
+  "diagram": {
+    "type": "concept_map",
+    "nodes": [
+      "Une voix par membre",
+      "Questions importantes : deux tiers",
+      "Autres questions : majorité"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Charter of the United Nations — Chapter IV, Article 18",
+      "publisher": "ONU — Bureau des affaires juridiques",
+      "url": "https://legal.un.org/repertory/art18.shtml",
+      "accessed_at": "2026-10-02"
+    },
+    {
+      "title": "Charter of the United Nations — Chapter IV, Article 19",
+      "publisher": "ONU — Bureau des affaires juridiques",
+      "url": "https://legal.un.org/repertory/art19.shtml",
+      "accessed_at": "2026-10-02"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "assemblee-generale-onu-une-voix-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Selon l’article 18 de la Charte, comment les voix sont-elles attribuées à l’Assemblée générale de l’ONU ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Selon la population de chaque membre"
+        },
+        {
+          "id": "b",
+          "text": "Selon le produit intérieur brut de chaque membre"
+        },
+        {
+          "id": "c",
+          "text": "Selon la contribution financière de chaque membre"
+        },
+        {
+          "id": "d",
+          "text": "Une voix par membre"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "d"
+      },
+      "correction": "L’article 18 attribue une voix à chaque membre. La population, le PIB et la contribution financière ne servent pas à pondérer ces voix."
+    },
+    {
+      "slug": "assemblee-generale-onu-une-voix-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "À l’Assemblée générale de l’ONU, les décisions sur les questions importantes requièrent les deux tiers des membres présents et votants.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. L’article 18 fixe ce seuil pour les questions importantes. Il concerne les membres présents et votants, pas automatiquement tous les membres de l’ONU."
+    },
+    {
+      "slug": "assemblee-generale-onu-une-voix-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": "À l’Assemblée générale de l’ONU, quel seuil s’applique aux autres questions, hors questions importantes, parmi les membres présents et votants ?",
+      "solution": {
+        "accepted_answers": [
+          "majorité",
+          "la majorité",
+          "majorité simple",
+          "la majorité simple",
+          "une majorité simple",
+          "plus de la moitié",
+          "majorité des présents et votants",
+          "la majorité des présents et votants"
+        ]
+      },
+      "correction": "Pour les autres questions, la majorité des membres présents et votants suffit. Le seuil des deux tiers est réservé aux questions importantes."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-10-02"
+  }
+}

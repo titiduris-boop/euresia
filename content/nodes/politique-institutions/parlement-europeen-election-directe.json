@@ -1,0 +1,102 @@
+{
+  "schema_version": "2.0",
+  "slug": "parlement-europeen-election-directe",
+  "title": "Le Parlement européen est élu directement",
+  "domain": "Politique & Institutions",
+  "theme": "Citoyenneté et élections",
+  "chapter": "La représentation européenne",
+  "knowledge_type": "FACT",
+  "difficulty": 1,
+  "importance": 5,
+  "core_idea": "Les électeurs de l’Union européenne élisent directement le Parlement européen tous les cinq ans.",
+  "explanation": "Les électeurs choisissent directement les députés du Parlement européen. Cette élection a lieu tous les cinq ans. Les premières élections directes se sont tenues en 1979 : ce mode de représentation permet aux citoyens de participer au choix d’une institution de l’Union européenne.",
+  "context": "Le Parlement représente les citoyens de l’Union européenne. Il participe notamment à l’adoption de la législation avec le Conseil de l’Union européenne ; ces deux institutions ne doivent pas être confondues.",
+  "why_it_matters": "Identifier l’institution élue directement aide à comprendre le rôle du vote européen et à distinguer les principaux organes de l’Union.",
+  "memory_hook": "Parlement européen : vote direct, rythme de cinq ans.",
+  "key_points": [
+    "Les électeurs choisissent directement leurs représentants parlementaires.",
+    "Les élections ont lieu tous les cinq ans.",
+    "Les premières élections directes ont eu lieu en 1979."
+  ],
+  "connections": [],
+  "diagram": {
+    "type": "concept_map",
+    "nodes": [
+      "Élection directe",
+      "Tous les cinq ans",
+      "Depuis 1979"
+    ]
+  },
+  "sources": [
+    {
+      "title": "European Parliament",
+      "publisher": "Union européenne — Direction générale de la communication",
+      "url": "https://european-union.europa.eu/institutions-law-budget/institutions-and-bodies/search-all-eu-institutions-and-bodies/european-parliament_en",
+      "accessed_at": "2026-10-02"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "parlement-europeen-election-directe-qcm",
+      "type": "QCM",
+      "difficulty": 1,
+      "prompt": "Quelle institution de l’Union européenne est élue directement par les électeurs ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La Commission européenne"
+        },
+        {
+          "id": "b",
+          "text": "Le Conseil européen"
+        },
+        {
+          "id": "c",
+          "text": "Le Parlement européen"
+        },
+        {
+          "id": "d",
+          "text": "Le Conseil de l’Union européenne"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "c"
+      },
+      "correction": "Les électeurs élisent directement les députés du Parlement européen. Il s’agit de leur représentation parlementaire à l’échelle de l’Union."
+    },
+    {
+      "slug": "parlement-europeen-election-directe-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 1,
+      "prompt": "Les premières élections directes du Parlement européen ont eu lieu en 1979.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Le Parlement européen est élu directement depuis les élections de 1979."
+    },
+    {
+      "slug": "parlement-europeen-election-directe-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 1,
+      "prompt": "Combien d’années séparent deux élections européennes ordinaires ?",
+      "solution": {
+        "accepted_answers": [
+          "5",
+          "cinq",
+          "5 ans",
+          "cinq ans",
+          "5 années",
+          "cinq années",
+          "tous les cinq ans",
+          "tous les 5 ans"
+        ]
+      },
+      "correction": "Les élections ont lieu tous les cinq ans : cette durée est le rythme ordinaire du renouvellement parlementaire."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-10-02"
+  }
+}

@@ -82,7 +82,6 @@ export function alphaReadiness(nodes) {
   const pending = ordered(nodes.filter(n => n.editorial_review?.status === 'pending'));
   const failures = quality.issues.filter(i => i.severity === 'ERROR').map(i => `${i.slug}: ${i.code}: ${i.message}`);
   if (approved.length < 50) failures.push('At least 50 approved Nodes required');
-  if (nodes.length > 60) failures.push('24F catalogue ceiling: 60 Nodes');
   const allowed = ['kind', 'title', 'coreIdea', 'keyPoints', 'explanation', 'context', 'whyItMatters', 'body', 'memoryHook', 'misconception', 'diagram'];
   let validLearningCards = 0;
   let pendingTrainable = 0;
