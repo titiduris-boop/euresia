@@ -1,3 +1,4 @@
+import { requirePlayerEntryV1 } from "@/lib/progression/require-player-entry-v1";
 import {
   Suspense,
 } from "react";
@@ -35,6 +36,8 @@ function ContinueLoading() {
 async function ContinueContent({
   searchParams,
 }: PageProps) {
+  await requirePlayerEntryV1();
+
   const supabase =
     await createClient();
 
