@@ -27,6 +27,15 @@
     ]
   },
   {
+    "slug": "basketball-24-secondes-possession",
+    "core_idea": "Dans le basketball à cinq régi par les règles FIBA, une équipe qui prend le contrôle du ballon sur le terrain doit normalement tenter un tir dans les 24 secondes.",
+    "interaction_slugs": [
+      "basketball-24-secondes-possession-qcm",
+      "basketball-24-secondes-possession-vf",
+      "basketball-24-secondes-possession-short"
+    ]
+  },
+  {
     "slug": "bassin-versant-exutoire-commun",
     "core_idea": "Un bassin versant est un territoire dont les eaux de ruissellement convergent vers un même exutoire.",
     "interaction_slugs": [
@@ -108,12 +117,39 @@
     ]
   },
   {
+    "slug": "dorsale-medio-atlantique-divergence-plaques",
+    "core_idea": "La dorsale médio-atlantique marque une limite divergente, où des plaques tectoniques s’écartent.",
+    "interaction_slugs": [
+      "dorsale-medio-atlantique-divergence-plaques-qcm",
+      "dorsale-medio-atlantique-divergence-plaques-vf",
+      "dorsale-medio-atlantique-divergence-plaques-short"
+    ]
+  },
+  {
     "slug": "echelle-ph-logarithmique",
     "core_idea": "Le pH est défini à partir du logarithme décimal de l'activité des ions hydrogène : une variation d'une unité de pH correspond donc à un facteur dix sur cette grandeur.",
     "interaction_slugs": [
       "ph-logarithmique-qcm",
       "ph-echelle-lineaire-vf",
       "ph-ion-short"
+    ]
+  },
+  {
+    "slug": "elasticite-prix-demande",
+    "core_idea": "L’élasticité-prix de la demande mesure la sensibilité de la quantité demandée à une variation du prix.",
+    "interaction_slugs": [
+      "elasticite-prix-demande-qcm",
+      "elasticite-prix-demande-vf",
+      "elasticite-prix-demande-short"
+    ]
+  },
+  {
+    "slug": "empire-romain-occident-476",
+    "core_idea": "L’année 476 est conventionnellement retenue comme la fin de l’Empire romain d’Occident, à la suite de la déposition de Romulus Augustule par Odoacre.",
+    "interaction_slugs": [
+      "empire-romain-occident-476-qcm",
+      "empire-romain-occident-476-vf",
+      "empire-romain-occident-476-short"
     ]
   },
   {
@@ -252,12 +288,30 @@
     ]
   },
   {
+    "slug": "mercure-planete-plus-proche-soleil",
+    "core_idea": "Mercure est la planète du Système solaire dont l’orbite est la plus proche du Soleil.",
+    "interaction_slugs": [
+      "mercure-planete-plus-proche-soleil-qcm",
+      "mercure-planete-plus-proche-soleil-vf",
+      "mercure-planete-plus-proche-soleil-short"
+    ]
+  },
+  {
     "slug": "meridien-greenwich-longitude-zero",
     "core_idea": "Le méridien historique de Greenwich sert de référence internationale pour la longitude 0° et sépare conventionnellement les longitudes est et ouest.",
     "interaction_slugs": [
       "greenwich-longitude-qcm",
       "greenwich-est-ouest-vf",
       "greenwich-ville-short"
+    ]
+  },
+  {
+    "slug": "monnaie-trois-fonctions",
+    "core_idea": "La monnaie remplit traditionnellement trois fonctions : moyen d’échange, unité de compte et réserve de valeur.",
+    "interaction_slugs": [
+      "monnaie-trois-fonctions-qcm",
+      "monnaie-trois-fonctions-vf",
+      "monnaie-trois-fonctions-short"
     ]
   },
   {
@@ -339,6 +393,15 @@
       "parlement-europeen-election-directe-qcm",
       "parlement-europeen-election-directe-vf",
       "parlement-europeen-election-directe-short"
+    ]
+  },
+  {
+    "slug": "parlement-francais-deux-chambres",
+    "core_idea": "Le Parlement français est bicaméral : il comprend l’Assemblée nationale et le Sénat.",
+    "interaction_slugs": [
+      "parlement-francais-deux-chambres-qcm",
+      "parlement-francais-deux-chambres-vf",
+      "parlement-francais-deux-chambres-short"
     ]
   },
   {
@@ -450,6 +513,15 @@
     ]
   },
   {
+    "slug": "renaissance-humanisme-redecouverte-antiquite",
+    "core_idea": "L’humanisme de la Renaissance s’appuie notamment sur une étude renouvelée et la redécouverte des textes grecs et latins de l’Antiquité.",
+    "interaction_slugs": [
+      "renaissance-humanisme-redecouverte-antiquite-qcm",
+      "renaissance-humanisme-redecouverte-antiquite-vf",
+      "renaissance-humanisme-redecouverte-antiquite-short"
+    ]
+  },
+  {
     "slug": "revolution-terre-autour-soleil",
     "core_idea": "La Terre effectue une révolution complète autour du Soleil en environ 365,25 jours, durée qui constitue la base de notre année.",
     "interaction_slugs": [
@@ -474,6 +546,15 @@
       "selection-naturelle-condition-qcm",
       "selection-naturelle-besoin-vf",
       "selection-naturelle-generations-short"
+    ]
+  },
+  {
+    "slug": "separation-pouvoirs-principe",
+    "core_idea": "La séparation des pouvoirs distingue les fonctions législative, exécutive et judiciaire pour limiter la concentration et les abus de pouvoir.",
+    "interaction_slugs": [
+      "separation-pouvoirs-principe-qcm",
+      "separation-pouvoirs-principe-vf",
+      "separation-pouvoirs-principe-short"
     ]
   },
   {
@@ -528,6 +609,15 @@
       "newton-troisieme-loi-qcm",
       "newton-forces-annulent-vf",
       "newton-loi-numero-short"
+    ]
+  },
+  {
+    "slug": "vitesse-lumiere-vide",
+    "core_idea": "La vitesse de la lumière dans le vide, notée c, est une constante fondamentale fixée exactement à 299 792 458 mètres par seconde dans le Système international.",
+    "interaction_slugs": [
+      "vitesse-lumiere-vide-qcm",
+      "vitesse-lumiere-vide-vf",
+      "vitesse-lumiere-vide-short"
     ]
   },
   {
