@@ -1,3 +1,4 @@
+import { requirePlayerEntryV1 } from "@/lib/progression/require-player-entry-v1";
 import Link from "next/link";
 import { validMissionJourneyStepsV1 } from "@/lib/learning/mission-journey-v1";
 import { type ExpressMissionContext } from "@/lib/learning/express-session-presentation";
@@ -46,6 +47,7 @@ async function MissionContent({
   params,
   searchParams,
 }: PageProps) {
+  await requirePlayerEntryV1();
   const {
     missionId,
   } =
