@@ -19,7 +19,7 @@
     "test:content-model-v2": "node scripts/test-content-model-v2.mts",
     "test:learning-cards-v2": "node scripts/test-learning-cards-v2.mts",
     "test:content-quality-v2": "node scripts/test-content-quality-v2.mts",
-    "audit:content-quality-v2": "node scripts/audit-content-quality-v2.mjs --check --report"
+    "audit:content-quality-v2": "node scripts/audit-content-quality-v2.mjs --check"
   },
   "dependencies": {
     "@radix-ui/react-dropdown-menu": "^2.1.14",
