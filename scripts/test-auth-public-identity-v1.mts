@@ -5,6 +5,26 @@ import { renderToStaticMarkup } from "react-dom/server";
 import { state } from "./player-progression-test-runtime.mts";
 const { validateUsername, normalizeUsername, RESERVED_USERNAMES_V1, validatePassword, authErrorMessage } = await import("../lib/auth/identity-rules-v1.ts");
 const { destinationForEntryV1, safeInternalDestination, authCallbackUrl } = await import("../lib/auth/routing-v1.ts");
+const { publicRequestOriginV1 } = await import("../lib/auth/public-request-origin-v1.ts");
+const codespacesHost = "shiny-succotash-example-3000.app.github.dev";
+const originRequest = (host?: string, protocol?: string, url = "http://localhost:3000/auth/continue") => new Request(url, {
+  headers: { ...(host === undefined ? {} : { "x-forwarded-host": host }), ...(protocol === undefined ? {} : { "x-forwarded-proto": protocol }) },
+});
+assert.equal(publicRequestOriginV1(originRequest(), true), "http://localhost:3000");
+assert.equal(publicRequestOriginV1(originRequest(codespacesHost, "https"), true), `https://${codespacesHost}`);
+assert.equal(publicRequestOriginV1(originRequest(codespacesHost, "https"), false), "http://localhost:3000");
+assert.equal(publicRequestOriginV1(originRequest(codespacesHost, "https", "https://culture.example/auth/continue"), true), "https://culture.example");
+assert.equal(publicRequestOriginV1(new Request("http://localhost:3000", { headers: { host: codespacesHost } }), true), "http://localhost:3000");
+for (const host of ["evil.example", `${codespacesHost}.evil.example`, `evil@${codespacesHost}`, `${codespacesHost}/path`, `${codespacesHost}\\path`, `${codespacesHost}:443`, `${codespacesHost}?x=1`, `${codespacesHost}#x`, `${codespacesHost}, evil.example`, `https://${codespacesHost}`, "nested.name.app.github.dev", "-bad.app.github.dev", "bad-.app.github.dev", "bad_name.app.github.dev", `${"a".repeat(64)}.app.github.dev`, "app.github.dev", `${codespacesHost}.`, `%65${codespacesHost}`]) {
+  assert.equal(publicRequestOriginV1(originRequest(host, "https"), true), "http://localhost:3000", host);
+}
+for (const protocol of [undefined, "http", "https,http", "https, https", "HTTPS"]) {
+  assert.equal(publicRequestOriginV1(originRequest(codespacesHost, protocol), true), "http://localhost:3000");
+}
+for (const destination of ["/diagnostic", "/protected"]) {
+  assert.equal(new URL(destination, publicRequestOriginV1(originRequest(codespacesHost, "https"), true)).href, `https://${codespacesHost}${destination}`);
+}
+console.log("PASS public redirect origin: localhost, development Codespaces HTTPS, production and untrusted header rejection");
 const { submitAuthV1, startGoogleV1 } = await import("../lib/auth/auth-operations-v1.ts");
 const { verifyAuthCallbackV1 } = await import("../lib/auth/callback-v1.ts");
 for (const name of ["abc", "Titouan", "mathis42", "clara_75", "CultureKing", "a".repeat(20), "  Player_1  "]) assert.equal(validateUsername(name), null);
