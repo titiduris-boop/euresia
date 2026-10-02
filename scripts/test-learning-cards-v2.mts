@@ -46,14 +46,15 @@ for (const {content} of loadApprovedContent()) {
     assert.ok(disclosure.includes(escape(payload.explanation)));
     assert.ok(disclosure.includes(escape(payload.context)));
     assert.ok(disclosure.includes('Approfondir'));
-    if (panel === 1) { assert.ok(rendered.includes(escape(payload.coreIdea))); assert.ok(rendered.includes('aria-label="Carte conceptuelle"')); }
+    if (panel === 1) { assert.ok(rendered.includes(escape(payload.coreIdea))); }
+    assert.equal(rendered.includes('aria-label="Carte conceptuelle"'), panel === 1 && Boolean(payload.diagram));
     if (panel === 3) { assert.ok(rendered.includes(escape(payload.whyItMatters))); if (payload.memoryHook) assert.ok(rendered.includes(escape(payload.memoryHook))); }
 
     assert.equal(rendered.includes('aria-label="Points clés"'), panel === 2);
     if (panel === 2) for (const point of payload.keyPoints) assert.ok(rendered.includes(escape(point)));
     if (panel === 1) {
       if (payload.diagram) for (const label of payload.diagram.nodes) assert.ok(rendered.includes(escape(label)));
-      else assert.equal((rendered.match(/text-foreground">[^<]+<\/p>/g) ?? []).length, payload.keyPoints.length);
+      else assert.ok(!rendered.includes('knowledge-diagram-v1'));
     }
     assert.equal(rendered.includes('>Comprendre</h2>'), panel === 2);
     if (payload.misconception) {
@@ -121,7 +122,9 @@ for (const point of longPoints) {
 for (const label of editorial.diagram.nodes) assert.ok(seeing.includes(label));
 assert.deepEqual(editorial,beforeDiagram);
 const withoutDiagram = renderToStaticMarkup(React.createElement(LearningCardMobilePanel,{payload:{...editorial,diagram:undefined},panel:1}));
-assert.equal((withoutDiagram.match(/text-foreground">[^<]+<\/p>/g) ?? []).length, editorial.keyPoints.length);
+assert.ok(!withoutDiagram.includes('aria-label="Carte conceptuelle"'));
+assert.ok(!withoutDiagram.includes('<figure'));
+assert.ok(!withoutDiagram.includes('knowledge-map-links-v1'));
 for (const point of longPoints) assert.ok(!withoutDiagram.includes(point));
 assert.doesNotMatch(diagramSource,/line-clamp|truncate|text-ellipsis|overflow-hidden|max-h(?:eight|-)|\.slice\(|\.substring\(/);
 assert.match(diagramSource,/whitespace-pre-line/);
@@ -129,30 +132,70 @@ const diagramCss = readFileSync(new URL('../app/globals.css',import.meta.url),'u
   readFileSync(new URL('../app/globals.css',import.meta.url),'utf8').indexOf('  .knowledge-map-v1')
 );
 assert.match(diagramCss,/grid-template-columns: minmax\(0, 1fr\)/);
-console.log('PASS V3 separation: short editorial labels or condensed fallback; complete keyPoints only in Comprendre; no clipping');
+console.log('PASS V3 separation: valid editorial diagram only; complete keyPoints only in Comprendre; no clipping');
 
-// Regression: persisted discovery payloads may lack the new local diagram field.
+// Regression: missing or invalid persisted diagrams never produce a partial or synthetic map.
 const offside = loadApprovedContent().find(({content}) => content.slug === 'regle-hors-jeu-football')!.content;
 const offsidePayload = buildLearningCardPayload(offside);
-const { knowledgeDiagramLabelsV1 } = await import('../lib/learning/knowledge-diagram-contract-v1.ts');
-for (const diagram of [undefined, null, {}, {type:'concept_map',nodes:['',undefined,'Exceptions']},
-  {type:'concept_map',nodes:['Moment du ballon', 'x'.repeat(50), 'Exceptions']}]) {
-  const persisted = {...offsidePayload,diagram} as typeof offsidePayload;
-  const before = structuredClone(persisted);
-  assert.deepEqual(knowledgeDiagramLabelsV1(persisted), offside.diagram.nodes);
-  const first = renderToStaticMarkup(React.createElement(LearningCardMobilePanel,{payload:persisted,panel:1}));
-  const second = renderToStaticMarkup(React.createElement(LearningCardMobilePanel,{payload:persisted,panel:2}));
-  for (const label of offside.diagram.nodes) assert.ok(first.includes(label));
-  for (const point of persisted.keyPoints) {
-    const escaped = renderToStaticMarkup(React.createElement('p',null,point)).slice(3,-4);
-    assert.ok(!first.includes(escaped)); assert.ok(second.includes(escaped));
+const { isKnowledgeDiagramV1 } = await import('../lib/learning/knowledge-diagram-contract-v1.ts');
+const invalidDiagrams: unknown[] = [
+  undefined, null, {}, [], 'concept_map',
+  {type:'timeline',nodes:['Exceptions']},
+  {type:'concept_map',nodes:[]},
+  {type:'concept_map',nodes:['Un','Deux','Trois','Quatre','Cinq']},
+  {type:'concept_map',nodes:['',undefined,'Exceptions']},
+  {type:'concept_map',nodes:['Moment du ballon','   ','Exceptions']},
+  {type:'concept_map',nodes:['Moment du ballon', 'x'.repeat(41), 'Exceptions']},
+  {type:'concept_map',nodes:['un deux trois quatre cinq six sept']},
+  {type:'concept_map',nodes:['Première ligne\nDeuxième ligne']},
+  {type:'concept_map',nodes:['Autre label','', 'Exceptions']},
+  {type:'concept_map',nodes:['Exceptions'],secret:'PRIVATE_SENTINEL'},
+];
+for (const base of [payload, offsidePayload]) {
+  for (const diagram of invalidDiagrams) {
+    const persisted = {...base,diagram} as typeof base;
+    const before = structuredClone(persisted);
+    assert.equal(isKnowledgeDiagramV1(diagram), false);
+    const direct = renderToStaticMarkup(React.createElement(KnowledgeDiagramV1,persisted));
+    assert.equal(direct, '', 'Invalid diagrams render nothing, including for offside');
+    const discovery = renderToStaticMarkup(React.createElement(DiscoveryCard,{payload:persisted}));
+    assert.ok(!discovery.includes('<figure'));
+    for (const panel of [1,2,3] as const) {
+      const rendered = renderToStaticMarkup(React.createElement(LearningCardMobilePanel,{payload:persisted,panel}));
+      assert.ok(!rendered.includes('aria-label="Carte conceptuelle"'));
+      assert.ok(!rendered.includes('<figure'));
+      assert.ok(!rendered.includes('knowledge-map-links-v1'));
+      assert.ok(!rendered.includes('PRIVATE_SENTINEL'));
+      assert.equal(rendered.includes('aria-label="Points clés"'), panel === 2);
+      for (const point of persisted.keyPoints) {
+        const escaped = renderToStaticMarkup(React.createElement('p',null,point)).slice(3,-4);
+        assert.equal(rendered.includes(escaped), panel === 2);
+      }
+      if (panel === 1) {
+        const escapedCore = renderToStaticMarkup(React.createElement('p',null,persisted.coreIdea)).slice(3,-4);
+        assert.ok(rendered.includes(escapedCore), 'Core idea remains visible without a diagram');
+        assert.ok(rendered.includes('Approfondir'));
+        assert.ok(rendered.includes('Comprendre'));
+      }
+    }
+    assert.deepEqual(persisted,before);
   }
-  assert.deepEqual(persisted,before);
 }
-for (const keyPoints of [longPoints, ['', '   ', 'x'.repeat(80)], []]) {
-  const labels = knowledgeDiagramLabelsV1({title:'Autre concept',coreIdea:'Une idée complète',keyPoints});
-  for (const label of labels) { assert.ok(label.trim()); assert.ok(label.length <= 40); }
+for (const nodes of [['Un'], ['Un','Deux','Trois','Quatre'], ['<script>x</script>', 'x'.repeat(40), 'un deux trois quatre cinq six']]) {
+  const valid = {...payload,diagram:{type:'concept_map' as const,nodes}};
+  const before = structuredClone(valid);
+  assert.ok(isKnowledgeDiagramV1(valid.diagram));
+  for (const panel of [1,2,3] as const) {
+    const rendered = renderToStaticMarkup(React.createElement(LearningCardMobilePanel,{payload:valid,panel}));
+    assert.equal(rendered.includes('aria-label="Carte conceptuelle"'), panel === 1);
+    if (panel === 1) {
+      for (const label of nodes) {
+        const escaped = renderToStaticMarkup(React.createElement('p',null,label)).slice(3,-4);
+        assert.ok(rendered.includes(escaped), 'Valid editorial labels render exactly');
+      }
+      assert.ok(!rendered.includes('<script>'));
+    }
+  }
+  assert.deepEqual(valid,before);
 }
-assert.deepEqual(knowledgeDiagramLabelsV1({...offsidePayload,diagram:{type:'concept_map',nodes:['Autre label','', 'Exceptions']}}),
-  ['Autre label','Position seule ≠ infraction','Exceptions']);
-console.log('PASS missing/invalid persisted diagram: exact offside labels, nonempty concise fallback, complete Comprendre and no payload mutation');
+console.log('PASS diagram regression: valid editorial labels only; absent/invalid maps render nothing, including offside; complete points only in Comprendre; no mutation');

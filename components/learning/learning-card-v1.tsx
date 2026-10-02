@@ -249,7 +249,7 @@ export function LearningCardV3Panel({ payload, panel, onAdvance, onBack, onConti
         <section aria-label="L’essentiel" className="rounded-control bg-primary/5 p-3">
           <p className="whitespace-pre-line text-[15px] font-medium leading-6">{payload.coreIdea}</p>
         </section>
-        <KnowledgeDiagramV1 title={payload.title} coreIdea={payload.coreIdea} diagram={payload.diagram} keyPoints={payload.keyPoints} />
+        <KnowledgeDiagramV1 title={payload.title} coreIdea={payload.coreIdea} diagram={payload.diagram} />
       </>}
       {panel === 2 && <>
         <section aria-label="Points clés" className="grid gap-3 sm:grid-cols-2">
