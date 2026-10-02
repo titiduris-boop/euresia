@@ -1,3 +1,4 @@
+import { requirePlayerEntryV1 } from "@/lib/progression/require-player-entry-v1";
 import { hasActiveExpressSessionV1 } from "@/lib/learning/express-entry-v1";
 import Link from "next/link";
 import {
@@ -27,6 +28,8 @@ function ExpressLoading() {
 }
 
 async function ExpressContent() {
+  await requirePlayerEntryV1();
+
   const supabase =
     await createClient();
 
