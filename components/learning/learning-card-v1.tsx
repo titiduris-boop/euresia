@@ -54,6 +54,7 @@ type LearningSection = {
   label: string;
   text?: string;
   points?: string[];
+  misconception?: { claim: string; correction: string };
   emphasis?: boolean;
   memo?: boolean;
 };
@@ -63,27 +64,40 @@ type Panel = 1 | 2 | 3;
 function learningSections(payload: LearningCardPayload): LearningSection[] {
   return [
     { label: "À retenir", text: payload.coreIdea, emphasis: true },
-    { label: "Comprendre", text: payload.explanation },
     ...(payload.kind === "learning_card_v2" ? [
       { label: "Points clés", points: payload.keyPoints },
-      ...(payload.misconception ? [{ label: "Idée reçue", text: payload.misconception.claim },
-        { label: "Correction", text: payload.misconception.correction }] : []),
     ] : []),
+    { label: "Comprendre", text: payload.explanation },
     { label: "Contexte", text: payload.context },
     { label: "Pourquoi c'est important", text: payload.whyItMatters },
+    ...(payload.kind === "learning_card_v2" && payload.misconception ? [
+      { label: "À ne pas confondre", misconception: payload.misconception },
+    ] : []),
     { label: "Mémo", text: payload.memoryHook, memo: true },
   ];
 }
 
 function LearningSections({ sections, headingRef }: { sections: LearningSection[]; headingRef?: Ref<HTMLHeadingElement> }) {
-  return sections.filter(({ text, points }) => points || (typeof text === "string" && text.trim())).map(({ label, text, points, emphasis, memo }, index) => (
-    <section key={label} aria-label={label} className={emphasis ? "space-y-2 rounded-lg bg-muted p-4" : memo ? "space-y-2 rounded-lg border p-4" : "space-y-2"}>
-      <h2 ref={index === 0 ? headingRef : undefined} tabIndex={headingRef && index === 0 ? -1 : undefined}
-        className={`text-base font-semibold${headingRef && index === 0 ? " focus-visible:outline focus-visible:outline-2 focus-visible:outline-ring" : ""}`}>{label}</h2>
-      {points && <ul className="list-disc space-y-2 pl-5">{points.map((point, i) => <li key={i} className="leading-7">{point}</li>)}</ul>}
-      <p className={`whitespace-pre-line text-base leading-7${emphasis ? " font-medium" : ""}`}>{text}</p>
-    </section>
-  ));
+  return sections
+    .filter(({ text, points, misconception }) =>
+      (Array.isArray(points) && points.length > 0)
+      || misconception
+      || (typeof text === "string" && text.trim()))
+    .map(({ label, text, points, misconception, emphasis, memo }, index) => (
+      <section key={label} aria-label={label}
+        className={emphasis ? "space-y-2 rounded-lg bg-muted p-4" : misconception || memo ? "space-y-3 rounded-lg border p-4" : "space-y-2"}>
+        <h2 ref={index === 0 ? headingRef : undefined} tabIndex={headingRef && index === 0 ? -1 : undefined}
+          className={`text-base font-semibold${headingRef && index === 0 ? " focus-visible:outline focus-visible:outline-2 focus-visible:outline-ring" : ""}`}>{label}</h2>
+        {points && <ul className="list-disc space-y-2 pl-5">{points.map((point, i) => <li key={i} className="leading-7">{point}</li>)}</ul>}
+        {misconception && <>
+          <p className="text-base leading-7"><span className="font-medium">Idée reçue : </span>{misconception.claim}</p>
+          <p className="text-base leading-7"><span className="font-medium">Correction : </span>{misconception.correction}</p>
+        </>}
+        {typeof text === "string" && text.trim() && (
+          <p className={`whitespace-pre-line text-base leading-7${emphasis ? " font-medium" : ""}`}>{text}</p>
+        )}
+      </section>
+    ));
 }
 
 function ContinueButton({ onContinue }: { onContinue?: () => void }) {
@@ -104,8 +118,13 @@ export function LearningCardMobilePanel({ payload, panel, onAdvance, onBack, onC
   headingRef?: Ref<HTMLHeadingElement>;
 }) {
   const sections = learningSections(payload);
+  const understandIndex = sections.findIndex(section => section.label === "Comprendre");
   const contextIndex = sections.findIndex(section => section.label === "Contexte");
-  const visibleSections = panel === 1 ? sections.slice(0, 1) : panel === 2 ? sections.slice(1, contextIndex) : sections.slice(contextIndex);
+  const visibleSections = panel === 1
+    ? sections.slice(0, understandIndex)
+    : panel === 2
+      ? sections.slice(understandIndex, contextIndex)
+      : sections.slice(contextIndex);
   return (
     <Card className="min-w-0 break-words [overflow-wrap:anywhere]">
       <CardHeader>
