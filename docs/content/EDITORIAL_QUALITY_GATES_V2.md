@@ -1,10 +1,12 @@
 # Step 24D — Editorial Quality Gates V2
 
-`npm run audit:content-quality-v2` produit les rapports Markdown et JSON dans
-reports, puis échoue sur toute ERROR. L'audit pur prend un catalogue en mémoire,
-ne dépend ni du réseau ni de la date courante et trie Nodes et findings. Deux
-exécutions sur le même catalogue produisent les mêmes octets, même si l'ordre
-initial des Nodes change. Les fichiers de rapport sont des artefacts éditoriaux.
+`npm run audit:content-quality-v2` exécute l'audit sans écrire de fichier et échoue
+sur toute ERROR. Les sorties machine sont explicites :
+`node scripts/audit-content-quality-v2.mjs --json /tmp/content-quality-v2.json`
+et, si nécessaire, `--markdown <path>`. Aucun rapport tracked n'est régénéré à
+chaque audit. L'audit pur prend un catalogue en mémoire, ne dépend ni du réseau ni
+de la date courante et trie Nodes et findings. Deux exécutions sur le même
+catalogue produisent les mêmes octets, même si l'ordre initial des Nodes change.
 
 | Niveau | Critères | Conséquence |
 | --- | --- | --- |
