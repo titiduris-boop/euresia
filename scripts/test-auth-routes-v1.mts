@@ -68,6 +68,31 @@ state.diagnostic=true;state.returnTo="/protected/league";
 const completed=await continuation.GET(request("/auth/continue"));
 assert.equal(location(completed),"/protected/league");
 assert.match(completed.headers.get("set-cookie")!,/cpg-auth-next=;/);
+const previousNodeEnv = process.env.NODE_ENV;
+try {
+  process.env.NODE_ENV = "development";
+  state.returnTo = undefined;
+  const forwardedHost = "shiny-succotash-example-3000.app.github.dev";
+  const internalRequest = (host = forwardedHost) => new NextRequest("http://localhost:3000/auth/continue?next=https://evil.example", {
+    headers: { "x-forwarded-host": host, "x-forwarded-proto": "https" },
+  });
+  for (const destination of ["/onboarding", "/diagnostic", "/protected"]) {
+    state.onboarding = destination !== "/onboarding";
+    state.diagnostic = destination === "/protected";
+    assert.equal((await continuation.GET(internalRequest())).headers.get("location"), `https://${forwardedHost}${destination}`);
+  }
+  for (const host of ["evil.example", `${forwardedHost}/path`, `${forwardedHost}, evil.example`]) {
+    assert.equal((await continuation.GET(internalRequest(host))).headers.get("location"), "http://localhost:3000/protected");
+  }
+  assert.equal((await continuation.GET(new NextRequest("http://localhost:3000/auth/continue"))).headers.get("location"), "http://localhost:3000/protected");
+  process.env.NODE_ENV = "production";
+  assert.equal((await continuation.GET(internalRequest())).headers.get("location"), "http://localhost:3000/protected");
+} finally {
+  if (previousNodeEnv === undefined) delete process.env.NODE_ENV;
+  else process.env.NODE_ENV = previousNodeEnv;
+  state.onboarding = true; state.diagnostic = true; state.returnTo = "/protected/league";
+}
+console.log("PASS real /auth/continue redirects: development Codespaces, safe fallback, production and external next rejection");
 state.user=null;
 assert.equal(location(await callback.GET(request("/auth/callback?code=good"))),"/auth/error");
 assert.equal(location(await continuation.GET(request("/auth/continue"))),"/auth/login");
