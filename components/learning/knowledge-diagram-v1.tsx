@@ -1,11 +1,12 @@
-import { knowledgeDiagramLabelsV1, type KnowledgeDiagramV1Data } from "@/lib/learning/knowledge-diagram-contract-v1";
+import { isKnowledgeDiagramV1, type KnowledgeDiagramV1Data } from "@/lib/learning/knowledge-diagram-contract-v1";
 import { Network } from "lucide-react";
 
-export type KnowledgeDiagramDataV1 = { title: string; coreIdea: string; diagram?: KnowledgeDiagramV1Data; keyPoints?: readonly string[] };
+export type KnowledgeDiagramDataV1 = { title: string; coreIdea: string; diagram?: KnowledgeDiagramV1Data };
 
 /** A reading map only. Connections imply neither chronology nor causality. */
-export function KnowledgeDiagramV1({ title, coreIdea, diagram, keyPoints }: KnowledgeDiagramDataV1) {
-  const labels = knowledgeDiagramLabelsV1({ title, coreIdea, diagram, keyPoints });
+export function KnowledgeDiagramV1({ title, coreIdea, diagram }: KnowledgeDiagramDataV1) {
+  if (!isKnowledgeDiagramV1(diagram)) return null;
+  const labels = diagram.nodes;
   return <figure aria-label="Carte conceptuelle" className="knowledge-diagram-v1 relative min-w-0 rounded-[24px] border border-primary/10 bg-gradient-to-br from-primary/10 via-card to-primary/5 p-4 sm:p-6">
     <div className="knowledge-map-v1 relative grid min-w-0 gap-4 md:min-h-[200px]">
       <div className="knowledge-map-core-v1 relative z-10 mx-auto flex min-w-0 flex-col items-center gap-3 text-center">
