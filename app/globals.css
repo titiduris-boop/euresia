@@ -214,3 +214,98 @@
 @layer utilities {
   .bg-elevated, .bg-background-secondary { --muted-foreground: var(--surface-muted-foreground); }
 }
+
+/* STEP 26C-D — opt-in Mission / Learning / Brain surfaces. */
+/* Opt-in product surfaces. Foundation and Home declarations stay frozen. */
+@layer components {
+  .learning-design-v1 h1 { font-size: 20px; line-height: 1.35; }
+  .product-answer-v1 {
+    min-height: 44px;
+    transition: border-color var(--motion-fast), background-color var(--motion-fast);
+  }
+  .product-answer-v1[data-selected="true"] {
+    border-color: var(--brand-primary);
+    background: color-mix(in srgb, var(--brand-primary) 8%, var(--foundation-surface));
+    box-shadow: inset 3px 0 0 var(--brand-primary);
+  }
+  .product-answer-v1:focus-visible { outline: 2px solid var(--brand-primary); outline-offset: 3px; }
+  .product-answer-v1:disabled { cursor: default; }
+  .product-answer-v1:disabled[data-selected="true"] { opacity: 1; }
+  .product-feedback-v1[data-correct="true"] {
+    border-color: var(--domain-science);
+    background: color-mix(in srgb, var(--domain-science) 7%, var(--foundation-surface));
+  }
+  .product-feedback-v1[data-correct="false"] {
+    border-color: var(--domain-history);
+    background: color-mix(in srgb, var(--domain-history) 7%, var(--foundation-surface));
+  }
+}
+@layer components {
+  .brain-design-v1 .home-domain-card { min-height: 0; }
+  .brain-design-v1 .home-domain-icon { width: 32px; height: 32px; }
+  .brain-zone-v1 {
+    fill: var(--domain-color);
+    stroke: var(--domain-color);
+    stroke-width: 1;
+    fill-opacity: 0.18;
+    stroke-opacity: 0.65;
+    transition: fill-opacity var(--motion-normal);
+  }
+  .brain-zone-v1[data-strength="developing"] { fill-opacity: 0.45; }
+  .brain-zone-v1[data-strength="consolidated"] { fill-opacity: 0.8; }
+  .brain-zone-v1:hover { stroke-width: 2; }
+}
+
+/* STEP 26E — compact Brain counters; all existing facts remain visible. */
+@layer components {
+  .brain-design-v1 dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px 12px; font-size: 11px; }
+  .brain-design-v1 dl > div { display: flex; align-items: baseline; justify-content: space-between; gap: 4px; }
+  .brain-design-v1 dd { margin-top: 0; }
+}
+
+/* STEP 26D.1 — orbital Brain and local floating domain details. */
+@layer components {
+  .brain-stage-v2 { position: relative; width: 100%; height: 520px; max-width: 860px; margin-inline: auto; }
+  .brain-visual-v2 { position: absolute; left: 50%; top: 47%; transform: translate(-50%, -50%); width: 64%; max-width: 310px; }
+  .brain-control-v2 { position: absolute; left: var(--orbit-x); top: var(--orbit-y); transform: translate(-50%, -50%); width: 28%; max-width: 110px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; text-align: center; transition: border-color var(--motion-fast), background-color var(--motion-fast); }
+  .brain-control-v2 .home-domain-icon { width: 26px; height: 26px; }
+  .brain-control-v2[data-placement="left-top"] { --orbit-x: 26%; --orbit-y: 12%; }
+  .brain-control-v2[data-placement="left-middle"] { --orbit-x: 14%; --orbit-y: 44%; }
+  .brain-control-v2[data-placement="left-bottom"] { --orbit-x: 23%; --orbit-y: 76%; }
+  .brain-control-v2[data-placement="right-top"] { --orbit-x: 74%; --orbit-y: 12%; }
+  .brain-control-v2[data-placement="right-middle"] { --orbit-x: 86%; --orbit-y: 44%; }
+  .brain-control-v2[data-placement="right-bottom"] { --orbit-x: 77%; --orbit-y: 76%; }
+  .brain-control-v2[data-placement="bottom"] { --orbit-x: 50%; --orbit-y: 92%; }
+  .brain-control-v2[data-active="true"] { border-color: var(--domain-color); background: color-mix(in srgb, var(--domain-color) 9%, var(--foundation-surface)); }
+  .brain-popover-v2 { position: absolute; z-index: 20; left: 50%; top: 24%; transform: translateX(-50%); width: min(280px, 100%); }
+  .brain-popover-v2[data-placement$="bottom"] { top: 40%; }
+  .brain-mass-v2 { opacity: 0.45; transform-origin: center; transition: opacity var(--motion-normal), filter var(--motion-normal); }
+  .brain-mass-v2[data-strength="developing"] { opacity: 0.7; }
+  .brain-mass-v2[data-strength="consolidated"] { opacity: 0.95; }
+  .brain-mass-v2[data-muted="true"] { filter: saturate(0.55); opacity: 0.28; }
+  .brain-mass-v2[data-active="true"] { opacity: 1; stroke-width: 2; }
+  @media (min-width: 768px) {
+    .brain-stage-v2 { height: 640px; }
+    .brain-visual-v2 { width: 56%; max-width: 500px; }
+    .brain-control-v2 { max-width: 170px; width: 22%; }
+    .brain-control-v2[data-placement="left-top"] { --orbit-x: 30%; }
+    .brain-control-v2[data-placement="right-top"] { --orbit-x: 70%; }
+    .brain-popover-v2 { left: 32%; }
+    .brain-popover-v2[data-placement^="right"] { left: 68%; }
+    .brain-popover-v2[data-placement="bottom"] { left: 50%; top: 52%; }
+  }
+  .knowledge-map-v1 { grid-template-columns: minmax(0, 1fr); }
+  .knowledge-diagram-point-v1::before { content: ""; position: absolute; top: -16px; left: 50%; height: 16px; border-left: 1px solid var(--brand-link); opacity: 0.25; }
+  .knowledge-map-core-v1 { grid-column: 1 / -1; padding-block: 4px 12px; }
+  .knowledge-map-links-v1 { display: none; }
+  @media (min-width: 768px) {
+    .knowledge-map-v1 { grid-template-columns: minmax(0, 1fr) minmax(80px, 0.45fr) minmax(0, 1fr); min-height: 280px; align-items: center; gap: 20px 16px; }
+    .knowledge-map-core-v1 { grid-column: 2; grid-row: 1 / span 2; padding-block: 12px; }
+    .knowledge-diagram-point-v1::before { display: none; }
+    .knowledge-diagram-point-v1[data-side="left"] { grid-column: 1; }
+    .knowledge-diagram-point-v1[data-side="right"] { grid-column: 3; }
+    .knowledge-diagram-point-v1[data-row="top"] { grid-row: 1; }
+    .knowledge-diagram-point-v1[data-row="bottom"] { grid-row: 2; }
+    .knowledge-map-links-v1 { display: block; }
+  }
+}

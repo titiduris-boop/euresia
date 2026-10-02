@@ -1,3 +1,6 @@
+import { TrendingUp, Target } from "lucide-react";
+import type { CSSProperties } from "react";
+import { DomainNameIconV1, domainSlugFromNameV1 } from "@/components/design/domain-name-icon-v1";
 import {
   Suspense,
 } from "react";
@@ -26,7 +29,7 @@ import {
 function ResultLoading() {
   return (
     <main className="mx-auto flex min-h-screen max-w-3xl items-center px-5 py-10">
-      <p className="text-sm text-muted-foreground">
+      <p role="status" className="text-sm text-muted-foreground">
         Construction de ton profil...
       </p>
     </main>
@@ -331,8 +334,8 @@ async function DiagnosticResultContent() {
   // =======================================================
 
   return (
-    <main className="mx-auto min-h-screen max-w-3xl px-5 py-10">
-      <div className="space-y-6">
+    <main className="mx-auto min-h-screen max-w-[1000px] px-4 py-5 text-sm sm:px-6">
+      <div className="space-y-4">
 
         {/* Header */}
 
@@ -341,7 +344,7 @@ async function DiagnosticResultContent() {
             TON PROFIL CULTURE G
           </p>
 
-          <h1 className="mt-2 text-4xl font-bold tracking-tight">
+          <h1 className="mt-2 text-[28px] font-bold leading-tight tracking-tight">
             Voilà où tu en es.
           </h1>
 
@@ -356,12 +359,12 @@ async function DiagnosticResultContent() {
         {/* Global Rating */}
 
         <Card>
-          <CardHeader className="text-center">
+          <CardHeader className="p-4 text-center">
             <p className="text-sm text-muted-foreground">
               Knowledge Rating
             </p>
 
-            <CardTitle className="text-6xl">
+            <CardTitle className="text-4xl font-bold tabular-nums">
               {
                 globalRatingValue
               }
@@ -389,7 +392,7 @@ async function DiagnosticResultContent() {
             </div>
           </CardHeader>
 
-          <CardContent>
+          <CardContent className="px-4 pb-4">
             <div className="flex justify-between text-xs text-muted-foreground">
               <span>
                 0
@@ -402,7 +405,7 @@ async function DiagnosticResultContent() {
 
             <div className="mt-2 h-3 overflow-hidden rounded-full bg-muted">
               <div
-                className="h-full bg-foreground"
+                className="h-full bg-primary transition-[width] [transition-duration:var(--motion-normal)] motion-reduce:transition-none"
                 style={{
                   width:
                     `${globalProgress}%`,
@@ -422,13 +425,13 @@ async function DiagnosticResultContent() {
         {/* Domains */}
 
         <Card>
-          <CardHeader>
+          <CardHeader className="p-4">
             <CardTitle>
               Ton niveau par domaine
             </CardTitle>
           </CardHeader>
 
-          <CardContent>
+          <CardContent className="px-4 pb-4">
             <div className="divide-y rounded-xl border">
 
               {domains.map(
@@ -465,11 +468,13 @@ async function DiagnosticResultContent() {
                       key={
                         domain.id
                       }
-                      className="px-4 py-4"
+                      className="p-3"
+                      style={{ "--domain-color": `var(--domain-${domainSlugFromNameV1(domain.name)})` } as CSSProperties}
                     >
-                      <div className="flex items-center justify-between gap-4">
-                        <div>
-                          <p className="font-semibold">
+                      <div className="flex items-center gap-3">
+                        <DomainNameIconV1 name={domain.name} />
+                        <div className="min-w-0 flex-1">
+                          <p className="break-words font-semibold">
                             {
                               domain.name
                             }
@@ -486,7 +491,7 @@ async function DiagnosticResultContent() {
                           </p>
                         </div>
 
-                        <p className="text-2xl font-bold tabular-nums">
+                        <p className="shrink-0 text-xl font-bold tabular-nums">
                           {ratingValue ??
                             "—"}
                         </p>
@@ -496,7 +501,7 @@ async function DiagnosticResultContent() {
                         null && (
                         <div className="mt-3 h-2 overflow-hidden rounded-full bg-muted">
                           <div
-                            className="h-full bg-foreground"
+                            className="h-full bg-[var(--domain-color)] transition-[width] [transition-duration:var(--motion-normal)] motion-reduce:transition-none"
                             style={{
                               width:
                                 `${progress}%`,
@@ -521,9 +526,9 @@ async function DiagnosticResultContent() {
 
             {strongestDomain && (
               <Card>
-                <CardHeader>
+                <CardHeader className="p-4">
                   <p className="text-sm text-muted-foreground">
-                    💪 Point fort
+                    <TrendingUp aria-hidden="true" className="mr-1 inline size-4 text-brand-link" /> Point fort
                   </p>
 
                   <CardTitle>
@@ -533,7 +538,7 @@ async function DiagnosticResultContent() {
                   </CardTitle>
                 </CardHeader>
 
-                <CardContent>
+                <CardContent className="px-4 pb-4">
                   <p className="text-3xl font-bold">
                     {
                       strongestDomain.rating
@@ -551,9 +556,9 @@ async function DiagnosticResultContent() {
 
             {weakestDomain && (
               <Card>
-                <CardHeader>
+                <CardHeader className="p-4">
                   <p className="text-sm text-muted-foreground">
-                    🎯 Axe de progression
+                    <Target aria-hidden="true" className="mr-1 inline size-4 text-brand-link" /> Axe de progression
                   </p>
 
                   <CardTitle>
@@ -563,7 +568,7 @@ async function DiagnosticResultContent() {
                   </CardTitle>
                 </CardHeader>
 
-                <CardContent>
+                <CardContent className="px-4 pb-4">
                   <p className="text-3xl font-bold">
                     {
                       weakestDomain.rating
@@ -586,7 +591,7 @@ async function DiagnosticResultContent() {
         {/* Explanation */}
 
         <Card>
-          <CardContent className="pt-6">
+          <CardContent className="p-4">
             <p className="font-semibold">
               Ce n’est que le début.
             </p>

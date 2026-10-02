@@ -1,5 +1,6 @@
 "use client";
 
+import { Check, X, Circle, Flame, Sparkles } from "lucide-react";
 import { missionResumeIndexV1 } from "@/lib/learning/mission-journey-v1";
 import { DiscoveryCard, type DiscoveryPayload } from "@/components/learning/learning-card-v1";
 
@@ -196,13 +197,13 @@ function getStateLabel(
 ) {
   switch (state) {
     case "mastered":
-      return "🟢 Maîtrisé";
+      return "Maîtrisé";
 
     case "fragile":
-      return "🟡 Fragile";
+      return "Fragile";
 
     default:
-      return "🔵 En apprentissage";
+      return "En apprentissage";
   }
 }
 
@@ -465,7 +466,7 @@ export function MissionRunner({
   ) {
     return (
       <Card>
-        <CardHeader>
+        <CardHeader className="p-4">
           <CardDescription>
             {mission.title}
           </CardDescription>
@@ -492,7 +493,7 @@ export function MissionRunner({
   ) {
     return (
       <Card>
-        <CardHeader>
+        <CardHeader className="p-4">
           <CardTitle>
             Impossible de démarrer
             la mission
@@ -619,7 +620,7 @@ export function MissionRunner({
   }
 
   if (!currentStep && !isFinished) {
-    return <Card><CardHeader><CardTitle>Tes réponses sont enregistrées</CardTitle></CardHeader>
+    return <Card><CardHeader className="p-4"><CardTitle>Tes réponses sont enregistrées</CardTitle></CardHeader>
       <CardContent className="space-y-4">
         <p>Termine la mission pour poursuivre ton parcours.</p>
         {error && <p role="alert">{error}</p>}
@@ -650,20 +651,20 @@ export function MissionRunner({
       null;
 
     return (
-      <div className="space-y-6">
+      <div className="mission-design-v1 min-w-0 space-y-4 text-sm">
         <Card>
-          <CardHeader>
+          <CardHeader className="p-4">
             <CardDescription>
               Mission terminée
             </CardDescription>
 
-            <CardTitle className="text-3xl">
-              🎉 {mission.title}
+            <CardTitle className="text-[28px] leading-tight">
+              <Check aria-hidden="true" className="mb-2 size-6 text-brand-link" />{mission.title}
             </CardTitle>
           </CardHeader>
 
-          <CardContent className="space-y-6">
-            <div className="grid grid-cols-2 gap-4">
+          <CardContent className="space-y-4 px-4 pb-4">
+            <div className="grid grid-cols-1 gap-3 min-[375px]:grid-cols-2">
               <div className="rounded-lg border p-4">
                 <p className="text-sm text-muted-foreground">
                   Réponses
@@ -698,7 +699,7 @@ export function MissionRunner({
               </div>
             </div>
 
-            <div className="rounded-xl border p-5">
+            <div className="rounded-card border p-4">
               <div className="flex items-center justify-between gap-4">
                 <div>
                   <p className="text-sm text-muted-foreground">
@@ -706,7 +707,7 @@ export function MissionRunner({
                   </p>
 
                   <p className="mt-1 text-2xl font-semibold">
-                    +
+                    <Sparkles aria-hidden="true" className="mr-1 inline size-4 text-brand-link" />+
                     {
                       missionCompletion
                         .xpAwarded
@@ -760,7 +761,7 @@ export function MissionRunner({
 
                 <div className="h-3 overflow-hidden rounded-full bg-muted">
                   <div
-                    className="h-full bg-foreground transition-all duration-500"
+                    className="h-full bg-primary transition-[width] [transition-duration:var(--motion-reward)] motion-reduce:transition-none"
                     style={{
                       width: `${
                         missionCompletion
@@ -782,7 +783,7 @@ export function MissionRunner({
               </div>
             </div>
 
-            <div className="rounded-xl border p-5">
+            <div className="rounded-card border p-4">
               <div className="flex items-center justify-between gap-4">
                 <div>
                   <p className="text-sm text-muted-foreground">
@@ -790,7 +791,7 @@ export function MissionRunner({
                   </p>
 
                   <p className="mt-1 text-2xl font-semibold">
-                    🔥{" "}
+                    <Flame aria-hidden="true" className="inline size-5 text-brand-link" />{" "}
                     {
                       missionCompletion
                         .streak
@@ -824,22 +825,12 @@ export function MissionRunner({
                 {missionCompletion
                   .streak
                   .streakEventCreated
-                  ? "Journée validée 🔥"
+                  ? "Journée validée"
                   : "Journée déjà validée aujourd’hui"}
               </p>
             </div>
 
-            {finalLearningState && (
-              <div className="rounded-lg border p-4">
-                <p className="font-medium">
-                  Progression
-                </p>
 
-                <p className="mt-2 text-sm text-muted-foreground">
-                  {getStateLabel(finalLearningState.state)}
-                </p>
-              </div>
-            )}
 
             <Button
               className="min-h-11 h-auto w-full whitespace-normal"
@@ -1100,7 +1091,7 @@ export function MissionRunner({
   }
 
   return (
-    <div className="space-y-6">
+    <div className="mission-design-v1 min-w-0 space-y-4 text-sm">
       {sessionContext && <ExpressMissionContext context={sessionContext} />}
 
       {/* Header */}
@@ -1108,7 +1099,7 @@ export function MissionRunner({
       <div className="space-y-3">
         <div className="flex items-center justify-between gap-4">
           <div>
-            <p className="text-sm text-muted-foreground">
+            <p className="break-words text-[28px] font-bold leading-tight">
               {mission.title}
             </p>
 
@@ -1126,9 +1117,9 @@ export function MissionRunner({
           </div>
         </div>
 
-        <div className="h-2 overflow-hidden rounded-full bg-muted">
+        <div className="h-1 overflow-hidden rounded-full bg-muted" role="progressbar" aria-label="Étapes de la mission" aria-valuenow={currentIndex + 1} aria-valuemin={0} aria-valuemax={steps.length}>
           <div
-            className="h-full bg-foreground transition-all"
+            className="h-full bg-primary transition-[width] [transition-duration:var(--motion-normal)] motion-reduce:transition-none"
             style={{
               width:
                 `${progress}%`,
@@ -1153,12 +1144,12 @@ export function MissionRunner({
         "discovery" &&
         interaction && (
           <Card>
-            <CardHeader>
+            <CardHeader className="p-4">
               <CardDescription>
                 {interaction.interactionType === "short_answer" ? "Écris ta réponse" : "Choisis ta réponse"}
               </CardDescription>
 
-              <CardTitle className="text-2xl">
+              <CardTitle className="text-xl leading-snug">
                 {
                   interaction
                     .prompt
@@ -1166,7 +1157,7 @@ export function MissionRunner({
               </CardTitle>
             </CardHeader>
 
-            <CardContent className="space-y-5">
+            <CardContent className="space-y-4 px-4 pb-4">
               {/* QCM */}
 
               {interaction
@@ -1185,13 +1176,10 @@ export function MissionRunner({
                           option.id
                         }
                         type="button"
-                        variant={
-                          selectedOption ===
-                          option.id
-                            ? "default"
-                            : "outline"
-                        }
-                        className="min-h-11 h-auto justify-start whitespace-normal break-words px-4 py-4 text-left"
+                        variant="outline"
+                        aria-pressed={selectedOption === option.id}
+                        data-selected={selectedOption === option.id}
+                        className="product-answer-v1 min-h-11 h-auto justify-start whitespace-normal break-words px-4 py-3 text-left"
                         disabled={
                           Boolean(
                             result,
@@ -1211,9 +1199,9 @@ export function MissionRunner({
                           );
                         }}
                       >
-                        {
-                          option.label
-                        }
+                        <Circle aria-hidden="true" className="shrink-0" />
+                        {option.label}
+                        {selectedOption === option.id && <span className="sr-only">Réponse sélectionnée</span>}
                       </Button>
                     ),
                   )}
@@ -1228,12 +1216,10 @@ export function MissionRunner({
                 <div className="grid grid-cols-2 gap-3">
                   <Button
                     type="button"
-                    variant={
-                      booleanAnswer ===
-                      true
-                        ? "default"
-                        : "outline"
-                    }
+                    variant="outline"
+                    className="product-answer-v1"
+                    aria-pressed={booleanAnswer === true}
+                    data-selected={booleanAnswer === true}
                     disabled={
                       Boolean(
                         result,
@@ -1253,17 +1239,15 @@ export function MissionRunner({
                       );
                     }}
                   >
-                    Vrai
+                    <Circle aria-hidden="true" /> Vrai
                   </Button>
 
                   <Button
                     type="button"
-                    variant={
-                      booleanAnswer ===
-                      false
-                        ? "default"
-                        : "outline"
-                    }
+                    variant="outline"
+                    className="product-answer-v1"
+                    aria-pressed={booleanAnswer === false}
+                    data-selected={booleanAnswer === false}
                     disabled={
                       Boolean(
                         result,
@@ -1283,7 +1267,7 @@ export function MissionRunner({
                       );
                     }}
                   >
-                    Faux
+                    <Circle aria-hidden="true" /> Faux
                   </Button>
                 </div>
               )}
@@ -1365,11 +1349,12 @@ export function MissionRunner({
               {/* Feedback */}
 
               {result && (
-                <div className="space-y-4 rounded-lg border p-4">
-                  <p className="text-lg font-semibold">
+                <div role="status" aria-live="polite" className="product-feedback-v1 space-y-3 rounded-control border p-4" data-correct={result.isCorrect}>
+                  <p className="flex items-center gap-2 text-lg font-semibold">
+                    {result.isCorrect ? <Check aria-hidden="true" className="size-5" /> : <X aria-hidden="true" className="size-5" />}
                     {result.isCorrect
-                      ? "✅ Bonne réponse"
-                      : "❌ Pas encore"}
+                      ? "Bonne réponse"
+                      : "Pas tout à fait"}
                   </p>
 
                   {result

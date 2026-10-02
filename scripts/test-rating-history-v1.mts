@@ -74,6 +74,7 @@ function rating(values: number[], versions = values.map(() => "v0.1"), current: 
 const render = (value: Rating) => renderToStaticMarkup(React.createElement(ProgressionOverview, {
   progression: { ...example, knowledgeRating: value },
 }));
+const renderChart = (value: Rating) => renderToStaticMarkup(React.createElement(RatingHistoryChart, { points: presentRatingHistory(value).points }));
 const present = (values: number[], versions?: string[], current?: number | null) => presentRatingHistory(rating(values, versions, current));
 
 assert.deepEqual(present([356, 357, 351]).points.map((p) => p.rating), [356, 357, 351]);
@@ -105,8 +106,8 @@ initialRating.estimateStatus = "initial_estimate";
 initialRating.productStatus = "Estimation initiale";
 assert.match(render(initialRating), /Estimation initiale/);
 assert.match(render(rating([330, 350])), /Niveau établi/);
-assert.equal((render(rating([330])).match(/<circle/g) ?? []).length, 1);
-assert.doesNotMatch(render(rating([330])), /<polyline/);
+assert.equal((renderChart(rating([330])).match(/<circle/g) ?? []).length, 1);
+assert.doesNotMatch(renderChart(rating([330])), /<polyline/);
 assert.deepEqual(present([330, 350], undefined, 330).points, [], "Do not search for an older matching value");
 assert.equal(present([330, 350], undefined, 330).delta, null);
 assert.deepEqual(present([330, 350], undefined, null).points, []);
@@ -142,7 +143,7 @@ assert.match(chartHtml, /<figcaption/);
 assert.match(chartHtml, /<ol/);
 const longHistory = rating(Array.from({ length: 100 }, (_, index) => 330 + index % 3));
 longHistory.history.snapshots.forEach((snapshot, index) => { snapshot.date = new Date(Date.UTC(2026, 0, index + 1)).toISOString(); });
-assert.equal((render(longHistory).match(/<circle/g) ?? []).length, 100);
+assert.equal((renderChart(longHistory).match(/<circle/g) ?? []).length, 100);
 assert.doesNotMatch(render(longHistory), /NaN|Infinity/);
 console.log("✅ Chronology, version note including out-of-window diagnostic, partial history and accessible real-point SVG");
 

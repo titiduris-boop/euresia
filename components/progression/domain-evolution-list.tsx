@@ -1,3 +1,4 @@
+import { DomainIconV1 } from "@/components/design/domain-icon-v1";
 import type { CSSProperties } from "react";
 import { getHomeDomainAppearance, presentHomeRating } from "@/lib/progression/home-presentation-v1";
 import { presentRatingHistory } from "@/lib/progression/rating-history-presentation-v1";
@@ -18,11 +19,11 @@ export function DomainEvolutionList({ domains }: { domains: PlayerProgressionV1[
           const history = presentRatingHistory(domain);
           const appearance = getHomeDomainAppearance(domain);
           return (
-            <li key={domain.domainId} className="home-domain-card min-w-0 rounded-xl border p-5" data-strength={appearance.strength}
+            <li key={domain.domainId} className="home-domain-card min-w-0 rounded-card border p-4" data-strength={appearance.strength}
               style={{ "--domain-color": `var(${appearance.token})` } as CSSProperties}>
-              <span aria-hidden="true" className="home-domain-mark mb-3 block h-2 w-8 rounded-full" />
+              <DomainIconV1 slug={domain.slug} />
               <h3 className="break-words text-base font-semibold">{domain.name}</h3>
-              <p className="mt-3 text-3xl font-semibold tabular-nums">{current.value}<span className="text-sm font-normal">{domain.rating !== null && " KR"}</span></p>
+              <p className="mt-2 text-2xl font-semibold tabular-nums">{current.value}<span className="text-sm font-normal">{domain.rating !== null && " KR"}</span></p>
               <p className="mt-1 text-sm text-muted-foreground">{current.status}</p>
               <p className="mt-3"><RatingTrend delta={history.delta} />{history.delta !== null && <span className="block text-xs text-muted-foreground">depuis la dernière estimation comparable</span>}</p>
               {history.hasMore && <p className="mt-2 text-xs text-muted-foreground">Historique récent et partiel.</p>}

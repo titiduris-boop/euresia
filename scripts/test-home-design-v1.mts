@@ -69,8 +69,13 @@ assert.equal((launcher.match(/await fetch\(/g) ?? []).length, 1);
 const base = execFileSync("git", ["show", "HEAD:components/express-session-launcher.tsx"], { encoding: "utf8" });
 const action = (s: string) => s.slice(s.indexOf("  async function startSession()"), s.indexOf("\n  return ("));
 assert.equal(action(launcher), action(base));
-const allowed = new Set(["components/product-navigation-v1.tsx", "app/protected/layout.tsx", "scripts/test-alpha-player-journey-v1.mts", ...homePaths, "components/express-session-launcher.tsx", "app/globals.css", "package.json", "scripts/test-home-design-v1.mts", "scripts/test-design-foundations-v1.mts", "scripts/test-home-v1.mts", "docs/design/HOME_V1.md"]);
-const changed = execFileSync("git", ["diff", "--name-only", "HEAD"], { encoding: "utf8" });
-const added = execFileSync("git", ["ls-files", "--others", "--exclude-standard"], { encoding: "utf8" });
-for (const path of (changed + added).trim().split("\n").filter(Boolean)) assert.ok(allowed.has(path), `Home-only scope: ${path}`);
+// Scope of the current batch is owned by test-product-design-v1.
+const frozenHomePaths = [...homePaths, "components/product-navigation-v1.tsx", "app/protected/layout.tsx", "components/express-session-launcher.tsx", "app/protected/page.tsx", "app/layout.tsx"];
+for (const path of frozenHomePaths) {
+  assert.equal(read(path), execFileSync("git", ["show", `HEAD:${path}`], { encoding: "utf8" }), `Frozen 26B file: ${path}`);
+}
+const frozenCss = execFileSync("git", ["show", "HEAD:app/globals.css"], { encoding: "utf8" });
+assert.ok(css.startsWith(frozenCss), "Foundation/Home stylesheet retained byte-identically; only opt-in layers appended");
+const extension = css.slice(frozenCss.length);
+assert.doesNotMatch(extension, /(?:^|[}\n])\s*(?:\.home-[\w-]+|:root|\.dark|body|\*)\s*[{,]/, "No unscoped Home or Foundation overrides");
 console.log("PASS Home design: seven Lucide mappings, tokens, session states, KR/XP/streak, four links, one primary CTA, safe presentation and unchanged action");

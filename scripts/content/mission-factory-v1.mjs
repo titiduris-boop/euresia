@@ -43,6 +43,7 @@ export function buildLearningCardPayload(content) {
   const errors = validateV2Fields(content);
   if (errors.length || !Array.isArray(content.key_points)) throw new Error(errors.join("; ") || "Missing key_points");
   return { ...base, kind: "learning_card_v2", keyPoints: [...content.key_points],
+    ...(content.diagram ? { diagram: { type: content.diagram.type, nodes: [...content.diagram.nodes] } } : {}),
     ...(content.common_misconception ? { misconception: {
       claim: content.common_misconception.claim, correction: content.common_misconception.correction,
     }} : {}),
@@ -80,6 +81,8 @@ function discoveryPayloadMatches(content, payload) {
   } catch {
     return false;
   }
+  // Diagram is optional even in already persisted V2 discoveries. All other fields remain exact.
+  if (payload.kind === "learning_card_v2" && payload.diagram === undefined) delete expected.diagram;
   return Object.keys(payload).length === Object.keys(expected).length
     && Object.entries(expected).every(([key, value]) =>
       JSON.stringify(payload[key]) === JSON.stringify(value));

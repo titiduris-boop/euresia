@@ -1,0 +1,770 @@
+[
+  {
+    "panel": 1,
+    "variant": "editorial",
+    "width": 390,
+    "theme": "light",
+    "file": "panel-1-editorial-390-light.png",
+    "metrics": [
+      {
+        "text": "Moment du ballon",
+        "color": "rgb(17, 24, 39)",
+        "opacity": 1,
+        "width": 117.5625,
+        "height": 20,
+        "overflow": false,
+        "clamp": "none",
+        "withinBox": true,
+        "uncovered": true,
+        "display": "block",
+        "visibility": "visible"
+      },
+      {
+        "text": "Position seule ≠ infraction",
+        "color": "rgb(17, 24, 39)",
+        "opacity": 1,
+        "width": 170.328125,
+        "height": 20,
+        "overflow": false,
+        "clamp": "none",
+        "withinBox": true,
+        "uncovered": true,
+        "display": "block",
+        "visibility": "visible"
+      },
+      {
+        "text": "Exceptions",
+        "color": "rgb(17, 24, 39)",
+        "opacity": 1,
+        "width": 70.765625,
+        "height": 20,
+        "overflow": false,
+        "clamp": "none",
+        "withinBox": true,
+        "uncovered": true,
+        "display": "block",
+        "visibility": "visible"
+      }
+    ]
+  },
+  {
+    "panel": 2,
+    "variant": "editorial",
+    "width": 390,
+    "theme": "light",
+    "file": "panel-2-editorial-390-light.png",
+    "metrics": [
+      {
+        "text": "La position de hors-jeu s’évalue quand un coéquipier joue ou touche le ballon.",
+        "color": "rgb(17, 24, 39)",
+        "opacity": 1,
+        "width": 262,
+        "height": 72,
+        "overflow": false,
+        "clamp": "none",
+        "withinBox": true,
+        "uncovered": true,
+        "display": "block",
+        "visibility": "visible"
+      },
+      {
+        "text": "Une position de hors-jeu seule ne suffit pas à constituer une infraction.",
+        "color": "rgb(17, 24, 39)",
+        "opacity": 1,
+        "width": 262,
+        "height": 72,
+        "overflow": false,
+        "clamp": "none",
+        "withinBox": true,
+        "uncovered": true,
+        "display": "block",
+        "visibility": "visible"
+      },
+      {
+        "text": "Recevoir directement une touche, un corner ou un coup de pied de but ne crée pas d’infraction de hors-jeu.",
+        "color": "rgb(17, 24, 39)",
+        "opacity": 1,
+        "width": 262,
+        "height": 96,
+        "overflow": false,
+        "clamp": "none",
+        "withinBox": true,
+        "uncovered": true,
+        "display": "block",
+        "visibility": "visible"
+      }
+    ]
+  },
+  {
+    "panel": 1,
+    "variant": "persisted",
+    "width": 390,
+    "theme": "light",
+    "file": "panel-1-persisted-390-light.png",
+    "metrics": [
+      {
+        "text": "Moment du ballon",
+        "color": "rgb(17, 24, 39)",
+        "opacity": 1,
+        "width": 117.5625,
+        "height": 20,
+        "overflow": false,
+        "clamp": "none",
+        "withinBox": true,
+        "uncovered": true,
+        "display": "block",
+        "visibility": "visible"
+      },
+      {
+        "text": "Position seule ≠ infraction",
+        "color": "rgb(17, 24, 39)",
+        "opacity": 1,
+        "width": 170.328125,
+        "height": 20,
+        "overflow": false,
+        "clamp": "none",
+        "withinBox": true,
+        "uncovered": true,
+        "display": "block",
+        "visibility": "visible"
+      },
+      {
+        "text": "Exceptions",
+        "color": "rgb(17, 24, 39)",
+        "opacity": 1,
+        "width": 70.765625,
+        "height": 20,
+        "overflow": false,
+        "clamp": "none",
+        "withinBox": true,
+        "uncovered": true,
+        "display": "block",
+        "visibility": "visible"
+      }
+    ]
+  },
+  {
+    "panel": 2,
+    "variant": "persisted",
+    "width": 390,
+    "theme": "light",
+    "file": "panel-2-persisted-390-light.png",
+    "metrics": [
+      {
+        "text": "La position de hors-jeu s’évalue quand un coéquipier joue ou touche le ballon.",
+        "color": "rgb(17, 24, 39)",
+        "opacity": 1,
+        "width": 262,
+        "height": 72,
+        "overflow": false,
+        "clamp": "none",
+        "withinBox": true,
+        "uncovered": true,
+        "display": "block",
+        "visibility": "visible"
+      },
+      {
+        "text": "Une position de hors-jeu seule ne suffit pas à constituer une infraction.",
+        "color": "rgb(17, 24, 39)",
+        "opacity": 1,
+        "width": 262,
+        "height": 72,
+        "overflow": false,
+        "clamp": "none",
+        "withinBox": true,
+        "uncovered": true,
+        "display": "block",
+        "visibility": "visible"
+      },
+      {
+        "text": "Recevoir directement une touche, un corner ou un coup de pied de but ne crée pas d’infraction de hors-jeu.",
+        "color": "rgb(17, 24, 39)",
+        "opacity": 1,
+        "width": 262,
+        "height": 96,
+        "overflow": false,
+        "clamp": "none",
+        "withinBox": true,
+        "uncovered": true,
+        "display": "block",
+        "visibility": "visible"
+      }
+    ]
+  },
+  {
+    "panel": 1,
+    "variant": "editorial",
+    "width": 390,
+    "theme": "dark",
+    "file": "panel-1-editorial-390-dark.png",
+    "metrics": [
+      {
+        "text": "Moment du ballon",
+        "color": "rgb(248, 250, 252)",
+        "opacity": 1,
+        "width": 117.5625,
+        "height": 20,
+        "overflow": false,
+        "clamp": "none",
+        "withinBox": true,
+        "uncovered": true,
+        "display": "block",
+        "visibility": "visible"
+      },
+      {
+        "text": "Position seule ≠ infraction",
+        "color": "rgb(248, 250, 252)",
+        "opacity": 1,
+        "width": 170.328125,
+        "height": 20,
+        "overflow": false,
+        "clamp": "none",
+        "withinBox": true,
+        "uncovered": true,
+        "display": "block",
+        "visibility": "visible"
+      },
+      {
+        "text": "Exceptions",
+        "color": "rgb(248, 250, 252)",
+        "opacity": 1,
+        "width": 70.765625,
+        "height": 20,
+        "overflow": false,
+        "clamp": "none",
+        "withinBox": true,
+        "uncovered": true,
+        "display": "block",
+        "visibility": "visible"
+      }
+    ]
+  },
+  {
+    "panel": 2,
+    "variant": "editorial",
+    "width": 390,
+    "theme": "dark",
+    "file": "panel-2-editorial-390-dark.png",
+    "metrics": [
+      {
+        "text": "La position de hors-jeu s’évalue quand un coéquipier joue ou touche le ballon.",
+        "color": "rgb(248, 250, 252)",
+        "opacity": 1,
+        "width": 262,
+        "height": 72,
+        "overflow": false,
+        "clamp": "none",
+        "withinBox": true,
+        "uncovered": true,
+        "display": "block",
+        "visibility": "visible"
+      },
+      {
+        "text": "Une position de hors-jeu seule ne suffit pas à constituer une infraction.",
+        "color": "rgb(248, 250, 252)",
+        "opacity": 1,
+        "width": 262,
+        "height": 72,
+        "overflow": false,
+        "clamp": "none",
+        "withinBox": true,
+        "uncovered": true,
+        "display": "block",
+        "visibility": "visible"
+      },
+      {
+        "text": "Recevoir directement une touche, un corner ou un coup de pied de but ne crée pas d’infraction de hors-jeu.",
+        "color": "rgb(248, 250, 252)",
+        "opacity": 1,
+        "width": 262,
+        "height": 96,
+        "overflow": false,
+        "clamp": "none",
+        "withinBox": true,
+        "uncovered": true,
+        "display": "block",
+        "visibility": "visible"
+      }
+    ]
+  },
+  {
+    "panel": 1,
+    "variant": "persisted",
+    "width": 390,
+    "theme": "dark",
+    "file": "panel-1-persisted-390-dark.png",
+    "metrics": [
+      {
+        "text": "Moment du ballon",
+        "color": "rgb(248, 250, 252)",
+        "opacity": 1,
+        "width": 117.5625,
+        "height": 20,
+        "overflow": false,
+        "clamp": "none",
+        "withinBox": true,
+        "uncovered": true,
+        "display": "block",
+        "visibility": "visible"
+      },
+      {
+        "text": "Position seule ≠ infraction",
+        "color": "rgb(248, 250, 252)",
+        "opacity": 1,
+        "width": 170.328125,
+        "height": 20,
+        "overflow": false,
+        "clamp": "none",
+        "withinBox": true,
+        "uncovered": true,
+        "display": "block",
+        "visibility": "visible"
+      },
+      {
+        "text": "Exceptions",
+        "color": "rgb(248, 250, 252)",
+        "opacity": 1,
+        "width": 70.765625,
+        "height": 20,
+        "overflow": false,
+        "clamp": "none",
+        "withinBox": true,
+        "uncovered": true,
+        "display": "block",
+        "visibility": "visible"
+      }
+    ]
+  },
+  {
+    "panel": 2,
+    "variant": "persisted",
+    "width": 390,
+    "theme": "dark",
+    "file": "panel-2-persisted-390-dark.png",
+    "metrics": [
+      {
+        "text": "La position de hors-jeu s’évalue quand un coéquipier joue ou touche le ballon.",
+        "color": "rgb(248, 250, 252)",
+        "opacity": 1,
+        "width": 262,
+        "height": 72,
+        "overflow": false,
+        "clamp": "none",
+        "withinBox": true,
+        "uncovered": true,
+        "display": "block",
+        "visibility": "visible"
+      },
+      {
+        "text": "Une position de hors-jeu seule ne suffit pas à constituer une infraction.",
+        "color": "rgb(248, 250, 252)",
+        "opacity": 1,
+        "width": 262,
+        "height": 72,
+        "overflow": false,
+        "clamp": "none",
+        "withinBox": true,
+        "uncovered": true,
+        "display": "block",
+        "visibility": "visible"
+      },
+      {
+        "text": "Recevoir directement une touche, un corner ou un coup de pied de but ne crée pas d’infraction de hors-jeu.",
+        "color": "rgb(248, 250, 252)",
+        "opacity": 1,
+        "width": 262,
+        "height": 96,
+        "overflow": false,
+        "clamp": "none",
+        "withinBox": true,
+        "uncovered": true,
+        "display": "block",
+        "visibility": "visible"
+      }
+    ]
+  },
+  {
+    "panel": 1,
+    "variant": "editorial",
+    "width": 1440,
+    "theme": "light",
+    "file": "panel-1-editorial-1440-light.png",
+    "metrics": [
+      {
+        "text": "Moment du ballon",
+        "color": "rgb(17, 24, 39)",
+        "opacity": 1,
+        "width": 117.5625,
+        "height": 20,
+        "overflow": false,
+        "clamp": "none",
+        "withinBox": true,
+        "uncovered": true,
+        "display": "block",
+        "visibility": "visible"
+      },
+      {
+        "text": "Position seule ≠ infraction",
+        "color": "rgb(17, 24, 39)",
+        "opacity": 1,
+        "width": 170.328125,
+        "height": 20,
+        "overflow": false,
+        "clamp": "none",
+        "withinBox": true,
+        "uncovered": true,
+        "display": "block",
+        "visibility": "visible"
+      },
+      {
+        "text": "Exceptions",
+        "color": "rgb(17, 24, 39)",
+        "opacity": 1,
+        "width": 70.765625,
+        "height": 20,
+        "overflow": false,
+        "clamp": "none",
+        "withinBox": true,
+        "uncovered": true,
+        "display": "block",
+        "visibility": "visible"
+      }
+    ]
+  },
+  {
+    "panel": 2,
+    "variant": "editorial",
+    "width": 1440,
+    "theme": "light",
+    "file": "panel-2-editorial-1440-light.png",
+    "metrics": [
+      {
+        "text": "La position de hors-jeu s’évalue quand un coéquipier joue ou touche le ballon.",
+        "color": "rgb(17, 24, 39)",
+        "opacity": 1,
+        "width": 291,
+        "height": 72,
+        "overflow": false,
+        "clamp": "none",
+        "withinBox": true,
+        "uncovered": true,
+        "display": "block",
+        "visibility": "visible"
+      },
+      {
+        "text": "Une position de hors-jeu seule ne suffit pas à constituer une infraction.",
+        "color": "rgb(17, 24, 39)",
+        "opacity": 1,
+        "width": 291,
+        "height": 48,
+        "overflow": false,
+        "clamp": "none",
+        "withinBox": true,
+        "uncovered": true,
+        "display": "block",
+        "visibility": "visible"
+      },
+      {
+        "text": "Recevoir directement une touche, un corner ou un coup de pied de but ne crée pas d’infraction de hors-jeu.",
+        "color": "rgb(17, 24, 39)",
+        "opacity": 1,
+        "width": 291,
+        "height": 72,
+        "overflow": false,
+        "clamp": "none",
+        "withinBox": true,
+        "uncovered": true,
+        "display": "block",
+        "visibility": "visible"
+      }
+    ]
+  },
+  {
+    "panel": 1,
+    "variant": "persisted",
+    "width": 1440,
+    "theme": "light",
+    "file": "panel-1-persisted-1440-light.png",
+    "metrics": [
+      {
+        "text": "Moment du ballon",
+        "color": "rgb(17, 24, 39)",
+        "opacity": 1,
+        "width": 117.5625,
+        "height": 20,
+        "overflow": false,
+        "clamp": "none",
+        "withinBox": true,
+        "uncovered": true,
+        "display": "block",
+        "visibility": "visible"
+      },
+      {
+        "text": "Position seule ≠ infraction",
+        "color": "rgb(17, 24, 39)",
+        "opacity": 1,
+        "width": 170.328125,
+        "height": 20,
+        "overflow": false,
+        "clamp": "none",
+        "withinBox": true,
+        "uncovered": true,
+        "display": "block",
+        "visibility": "visible"
+      },
+      {
+        "text": "Exceptions",
+        "color": "rgb(17, 24, 39)",
+        "opacity": 1,
+        "width": 70.765625,
+        "height": 20,
+        "overflow": false,
+        "clamp": "none",
+        "withinBox": true,
+        "uncovered": true,
+        "display": "block",
+        "visibility": "visible"
+      }
+    ]
+  },
+  {
+    "panel": 2,
+    "variant": "persisted",
+    "width": 1440,
+    "theme": "light",
+    "file": "panel-2-persisted-1440-light.png",
+    "metrics": [
+      {
+        "text": "La position de hors-jeu s’évalue quand un coéquipier joue ou touche le ballon.",
+        "color": "rgb(17, 24, 39)",
+        "opacity": 1,
+        "width": 291,
+        "height": 72,
+        "overflow": false,
+        "clamp": "none",
+        "withinBox": true,
+        "uncovered": true,
+        "display": "block",
+        "visibility": "visible"
+      },
+      {
+        "text": "Une position de hors-jeu seule ne suffit pas à constituer une infraction.",
+        "color": "rgb(17, 24, 39)",
+        "opacity": 1,
+        "width": 291,
+        "height": 48,
+        "overflow": false,
+        "clamp": "none",
+        "withinBox": true,
+        "uncovered": true,
+        "display": "block",
+        "visibility": "visible"
+      },
+      {
+        "text": "Recevoir directement une touche, un corner ou un coup de pied de but ne crée pas d’infraction de hors-jeu.",
+        "color": "rgb(17, 24, 39)",
+        "opacity": 1,
+        "width": 291,
+        "height": 72,
+        "overflow": false,
+        "clamp": "none",
+        "withinBox": true,
+        "uncovered": true,
+        "display": "block",
+        "visibility": "visible"
+      }
+    ]
+  },
+  {
+    "panel": 1,
+    "variant": "editorial",
+    "width": 1440,
+    "theme": "dark",
+    "file": "panel-1-editorial-1440-dark.png",
+    "metrics": [
+      {
+        "text": "Moment du ballon",
+        "color": "rgb(248, 250, 252)",
+        "opacity": 1,
+        "width": 117.5625,
+        "height": 20,
+        "overflow": false,
+        "clamp": "none",
+        "withinBox": true,
+        "uncovered": true,
+        "display": "block",
+        "visibility": "visible"
+      },
+      {
+        "text": "Position seule ≠ infraction",
+        "color": "rgb(248, 250, 252)",
+        "opacity": 1,
+        "width": 170.328125,
+        "height": 20,
+        "overflow": false,
+        "clamp": "none",
+        "withinBox": true,
+        "uncovered": true,
+        "display": "block",
+        "visibility": "visible"
+      },
+      {
+        "text": "Exceptions",
+        "color": "rgb(248, 250, 252)",
+        "opacity": 1,
+        "width": 70.765625,
+        "height": 20,
+        "overflow": false,
+        "clamp": "none",
+        "withinBox": true,
+        "uncovered": true,
+        "display": "block",
+        "visibility": "visible"
+      }
+    ]
+  },
+  {
+    "panel": 2,
+    "variant": "editorial",
+    "width": 1440,
+    "theme": "dark",
+    "file": "panel-2-editorial-1440-dark.png",
+    "metrics": [
+      {
+        "text": "La position de hors-jeu s’évalue quand un coéquipier joue ou touche le ballon.",
+        "color": "rgb(248, 250, 252)",
+        "opacity": 1,
+        "width": 291,
+        "height": 72,
+        "overflow": false,
+        "clamp": "none",
+        "withinBox": true,
+        "uncovered": true,
+        "display": "block",
+        "visibility": "visible"
+      },
+      {
+        "text": "Une position de hors-jeu seule ne suffit pas à constituer une infraction.",
+        "color": "rgb(248, 250, 252)",
+        "opacity": 1,
+        "width": 291,
+        "height": 48,
+        "overflow": false,
+        "clamp": "none",
+        "withinBox": true,
+        "uncovered": true,
+        "display": "block",
+        "visibility": "visible"
+      },
+      {
+        "text": "Recevoir directement une touche, un corner ou un coup de pied de but ne crée pas d’infraction de hors-jeu.",
+        "color": "rgb(248, 250, 252)",
+        "opacity": 1,
+        "width": 291,
+        "height": 72,
+        "overflow": false,
+        "clamp": "none",
+        "withinBox": true,
+        "uncovered": true,
+        "display": "block",
+        "visibility": "visible"
+      }
+    ]
+  },
+  {
+    "panel": 1,
+    "variant": "persisted",
+    "width": 1440,
+    "theme": "dark",
+    "file": "panel-1-persisted-1440-dark.png",
+    "metrics": [
+      {
+        "text": "Moment du ballon",
+        "color": "rgb(248, 250, 252)",
+        "opacity": 1,
+        "width": 117.5625,
+        "height": 20,
+        "overflow": false,
+        "clamp": "none",
+        "withinBox": true,
+        "uncovered": true,
+        "display": "block",
+        "visibility": "visible"
+      },
+      {
+        "text": "Position seule ≠ infraction",
+        "color": "rgb(248, 250, 252)",
+        "opacity": 1,
+        "width": 170.328125,
+        "height": 20,
+        "overflow": false,
+        "clamp": "none",
+        "withinBox": true,
+        "uncovered": true,
+        "display": "block",
+        "visibility": "visible"
+      },
+      {
+        "text": "Exceptions",
+        "color": "rgb(248, 250, 252)",
+        "opacity": 1,
+        "width": 70.765625,
+        "height": 20,
+        "overflow": false,
+        "clamp": "none",
+        "withinBox": true,
+        "uncovered": true,
+        "display": "block",
+        "visibility": "visible"
+      }
+    ]
+  },
+  {
+    "panel": 2,
+    "variant": "persisted",
+    "width": 1440,
+    "theme": "dark",
+    "file": "panel-2-persisted-1440-dark.png",
+    "metrics": [
+      {
+        "text": "La position de hors-jeu s’évalue quand un coéquipier joue ou touche le ballon.",
+        "color": "rgb(248, 250, 252)",
+        "opacity": 1,
+        "width": 291,
+        "height": 72,
+        "overflow": false,
+        "clamp": "none",
+        "withinBox": true,
+        "uncovered": true,
+        "display": "block",
+        "visibility": "visible"
+      },
+      {
+        "text": "Une position de hors-jeu seule ne suffit pas à constituer une infraction.",
+        "color": "rgb(248, 250, 252)",
+        "opacity": 1,
+        "width": 291,
+        "height": 48,
+        "overflow": false,
+        "clamp": "none",
+        "withinBox": true,
+        "uncovered": true,
+        "display": "block",
+        "visibility": "visible"
+      },
+      {
+        "text": "Recevoir directement une touche, un corner ou un coup de pied de but ne crée pas d’infraction de hors-jeu.",
+        "color": "rgb(248, 250, 252)",
+        "opacity": 1,
+        "width": 291,
+        "height": 72,
+        "overflow": false,
+        "clamp": "none",
+        "withinBox": true,
+        "uncovered": true,
+        "display": "block",
+        "visibility": "visible"
+      }
+    ]
+  }
+]

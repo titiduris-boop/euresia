@@ -79,3 +79,9 @@ Les rapports et plans sont calculés localement, sans table supplémentaire.
 Une fiche pending n'est jamais trainable : loader approved, guard de publication
 et guard Factory sont conservés. Validation automatique ≠ vérité factuelle ≠
 approval humaine. L'IA n'est jamais une source.
+
+### Optional Learning V3 diagram
+
+`diagram` is optional: `{ "type": "concept_map", "nodes": ["Moment du ballon", "Position seule ≠ infraction", "Exceptions"] }`.
+It contains 1–4 non-empty, single-line editorial labels, at most 40 characters and six words each; only `type` and `nodes` are accepted. Labels summarize existing content and require editorial review, never automatic truncation or generated summaries. The public builder copies only this validated shape and its labels.
+Panel 1 shows title/coreIdea and these short labels. Without a diagram, it shows three numbered visual markers, never the keyPoint sentences. Panel 2 retains complete keyPoints and optional misconception; Panel 3 retains importance/memoryHook. Explanation and context remain complete in Approfondir. Only the football offside source currently has a diagram; its three labels correspond to the existing timing, position/infraction distinction and direct-restart exceptions. No other editorial field changed. Existing persisted V1/V2 payloads remain supported; no database migration or remote synchronization performed. Updating the local source does not update previously persisted Mission payloads.

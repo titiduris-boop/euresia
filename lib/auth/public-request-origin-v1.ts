@@ -1,7 +1,7 @@
-/** Only the development Codespaces proxy may override an internal localhost origin. */
+/** Only the development Codespaces proxy may override an internal development origin. */
 export function publicRequestOriginV1(request: Pick<Request, "url" | "headers">, isDevelopment: boolean): string {
   const url = new URL(request.url);
-  if (!isDevelopment || url.hostname !== "localhost") return url.origin;
+  if (!isDevelopment || !["localhost", "127.0.0.1", "0.0.0.0"].includes(url.hostname)) return url.origin;
 
   const host = request.headers.get("x-forwarded-host");
   const protocol = request.headers.get("x-forwarded-proto");
