@@ -1,7 +1,9 @@
 import { updateSession } from "@/lib/supabase/proxy";
-import { type NextRequest } from "next/server";
+import { NextResponse, type NextRequest } from "next/server";
 
 export async function proxy(request: NextRequest) {
+  // Isolated design review: no auth/database access; page returns 404 in production.
+  if (request.nextUrl.pathname === "/dev/design-system") return NextResponse.next();
   return await updateSession(request);
 }
 

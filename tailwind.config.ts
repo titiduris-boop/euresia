@@ -13,9 +13,16 @@ export default {
     extend: {
       colors: {
         background: "hsl(var(--background))",
+        "background-secondary": "var(--foundation-background-secondary)",
+        elevated: "var(--foundation-surface-elevated)",
+        "brand-hover": "var(--brand-hover)",
+        "brand-link": "var(--brand-link)",
+        "brand-action-hover": "var(--brand-action-hover)",
+        "text-weak": "var(--foundation-text-weak)",
         foreground: "hsl(var(--foreground))",
         card: {
           DEFAULT: "hsl(var(--card))",
+          border: "var(--foundation-card-border-color)",
           foreground: "hsl(var(--card-foreground))",
         },
         popover: {
@@ -53,7 +60,12 @@ export default {
           "5": "hsl(var(--chart-5))",
         },
       },
+      boxShadow: { card: "var(--shadow-card)", elevated: "var(--shadow-elevated)", brand: "var(--glow-brand)" },
       borderRadius: {
+        control: "var(--radius-control)",
+        card: "var(--radius-card)",
+        hero: "var(--radius-hero)",
+        pill: "var(--radius-pill)",
         lg: "var(--radius)",
         md: "calc(var(--radius) - 2px)",
         sm: "calc(var(--radius) - 4px)",
