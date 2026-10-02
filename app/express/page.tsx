@@ -1,3 +1,6 @@
+import { requirePlayerEntryV1 } from "@/lib/progression/require-player-entry-v1";
+import { hasActiveExpressSessionV1 } from "@/lib/learning/express-entry-v1";
+import Link from "next/link";
 import {
   Suspense,
 } from "react";
@@ -25,6 +28,8 @@ function ExpressLoading() {
 }
 
 async function ExpressContent() {
+  await requirePlayerEntryV1();
+
   const supabase =
     await createClient();
 
@@ -40,14 +45,15 @@ async function ExpressContent() {
   }
 
   return (
-    <ExpressSessionLauncher />
+    <ExpressSessionLauncher hasActiveSession={await hasActiveExpressSessionV1()} />
   );
 }
 
 export default function ExpressPage() {
   return (
     <main className="mx-auto flex min-h-screen max-w-xl items-center px-5 py-10">
-      <div className="w-full">
+      <div className="w-full space-y-4">
+        <Link href="/protected" className="progression-link">Retour à l’accueil</Link>
         <Suspense
           fallback={
             <ExpressLoading />

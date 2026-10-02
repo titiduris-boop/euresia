@@ -23,7 +23,8 @@
     "review:pending-content": "node scripts/review-pending-content-v1.mjs",
     "audit:mission-duration-v2": "node scripts/audit-mission-duration-v2.mjs",
     "alpha:content-readiness": "node scripts/alpha-content-readiness-v1.mjs",
-    "test:alpha-content-hardening-v1": "node scripts/test-alpha-content-hardening-v1.mts"
+    "test:alpha-content-hardening-v1": "node scripts/test-alpha-content-hardening-v1.mts",
+    "test:alpha-player-journey-v1": "node scripts/test-alpha-player-journey-v1.mts"
   },
   "dependencies": {
     "@radix-ui/react-dropdown-menu": "^2.1.14",

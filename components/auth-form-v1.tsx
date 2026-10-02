@@ -1,5 +1,5 @@
 "use client";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { createClient } from "@/lib/supabase/client";
 import { submitAuthV1, startGoogleV1, type AuthModeV1 } from "@/lib/auth/auth-operations-v1";
@@ -12,6 +12,10 @@ import { Card, CardContent, CardHeader } from "@/components/ui/card";
 const titles = { login: "Connexion", signup: "Créer ton compte", forgot: "Mot de passe oublié", update: "Nouveau mot de passe" };
 const actions = { login: "Se connecter", signup: "Créer mon compte", forgot: "Envoyer le lien", update: "Enregistrer le mot de passe" };
 export function AuthFormV1({ mode }: { mode: AuthModeV1 }) {
+  const pending = useRef(false);
+  const [returnTo, setReturnTo] = useState("/protected");
+  useEffect(() => { setReturnTo(safeInternalDestination(new URL(window.location.href).searchParams.get("next"))); }, []);
+  const entryLink = (path: string) => `${path}?next=${encodeURIComponent(returnTo)}`;
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [confirmation, setConfirmation] = useState("");
@@ -25,17 +29,18 @@ export function AuthFormV1({ mode }: { mode: AuthModeV1 }) {
     (mode === "login" || mode === "signup");
   const next = () => safeInternalDestination(new URL(window.location.href).searchParams.get("next"));
   async function submit(event: React.FormEvent) {
-    event.preventDefault(); setBusy(true); setError(null);
+    event.preventDefault(); if (pending.current) return; pending.current = true; setBusy(true); setError(null);
     const result = await submitAuthV1(createClient().auth, mode, { email, password, confirmation, origin: window.location.origin, next: next() });
     if (result.error) setError(result.error);
     if (result.sent) setSent(true);
-    if (result.destination) window.location.assign(result.destination === "/auth/continue" ? `${result.destination}?next=${encodeURIComponent(next())}` : result.destination);
-    setBusy(false);
+    if (result.destination) window.location.assign(["/auth/continue", "/auth/sign-up-success"].includes(result.destination) ? `${result.destination}?next=${encodeURIComponent(next())}` : result.destination);
+    pending.current = false; setBusy(false);
   }
   async function googleLogin() {
+    if (pending.current) return; pending.current = true;
     setBusy(true); setError(null);
     const message = await startGoogleV1(createClient().auth, window.location.origin, next());
-    if (message) { setError(message); setBusy(false); }
+    if (message) { pending.current = false; setError(message); setBusy(false); }
   }
   return <Card><CardHeader><h1 className="text-2xl font-semibold">{titles[mode]}</h1></CardHeader><CardContent className="space-y-4">
     {sent ? <p role="status" className="text-sm leading-6">Si un compte correspond à cette adresse, tu recevras un lien pour réinitialiser ton mot de passe.</p> : <form onSubmit={submit} className="space-y-4">
@@ -47,8 +52,8 @@ export function AuthFormV1({ mode }: { mode: AuthModeV1 }) {
       <Button className="w-full min-h-11" disabled={busy} type="submit">{busy ? "Un instant…" : actions[mode]}</Button>
     </form>}
     {google && <><p className="text-center text-sm text-muted-foreground">ou</p><Button className="w-full min-h-11" variant="outline" disabled={busy} onClick={googleLogin}>Continuer avec Google</Button></>}
-    {mode === "login" && <><Link className="progression-link" href="/auth/forgot-password">Mot de passe oublié ?</Link><p className="text-sm">Pas encore de compte ? <Link className="progression-link" href="/auth/sign-up">Créer un compte</Link></p></>}
-    {mode === "signup" && <p className="text-sm">Déjà un compte ? <Link className="progression-link" href="/auth/login">Se connecter</Link></p>}
-    {(mode === "forgot" || mode === "update") && <Link className="progression-link" href="/auth/login">Retour à la connexion</Link>}
+    {mode === "login" && <><Link className="progression-link" href="/auth/forgot-password">Mot de passe oublié ?</Link><p className="text-sm">Pas encore de compte ? <Link className="progression-link" href={entryLink("/auth/sign-up")}>Créer un compte</Link></p></>}
+    {mode === "signup" && <p className="text-sm">Déjà un compte ? <Link className="progression-link" href={entryLink("/auth/login")}>Se connecter</Link></p>}
+    {(mode === "forgot" || mode === "update") && <Link className="progression-link" href={entryLink("/auth/login")}>Retour à la connexion</Link>}
   </CardContent></Card>;
 }

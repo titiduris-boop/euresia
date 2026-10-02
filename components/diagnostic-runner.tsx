@@ -276,6 +276,7 @@ export function DiagnosticRunner({
           {
             method:
               "POST",
+            signal: AbortSignal.timeout(20_000),
           },
         );
 
@@ -405,11 +406,7 @@ export function DiagnosticRunner({
               Voir mon profil
             </Button>
 
-            <p className="text-center text-xs text-muted-foreground">
-              Le vrai écran de résultat
-              détaillé arrivera au
-              Checkpoint 18D.
-            </p>
+
           </CardContent>
         </Card>
       </main>
@@ -548,6 +545,7 @@ const item =
           {
             method:
               "POST",
+            signal: AbortSignal.timeout(20_000),
 
             headers: {
               "Content-Type":

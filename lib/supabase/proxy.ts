@@ -43,7 +43,7 @@ export async function updateSession(request: NextRequest) {
   const user = data?.claims;
 
   const path = request.nextUrl.pathname;
-  const product = path !== "/" && !path.startsWith("/auth/");
+  const product = path !== "/" && path !== "/start" && !path.startsWith("/auth/");
   const jsonWithCookies = (error: string, status: number) => {
     const response = NextResponse.json({ error }, { status });
     supabaseResponse.cookies.getAll().forEach(cookie => response.cookies.set(cookie));
@@ -71,7 +71,11 @@ export async function updateSession(request: NextRequest) {
       return redirectWithCookies("/auth/login");
     }
     const { data: profile, error: profileError } = await supabase.from("profiles").select("username").eq("id", verified.id).maybeSingle();
-    if (profileError) return jsonWithCookies("Profil indisponible.", 503);
+    if (profileError) {
+      if (path.startsWith("/api/")) return jsonWithCookies("Profil indisponible.", 503);
+      // Let the server entry guard raise into the French retry boundary for pages.
+      return supabaseResponse;
+    }
     if (!profile?.username) {
       if (path.startsWith("/api/")) return jsonWithCookies("Choisis ton pseudo avant de continuer.", 403);
       return redirectWithCookies("/auth/username");
@@ -91,5 +95,8 @@ export async function updateSession(request: NextRequest) {
   // If this is not done, you may be causing the browser and server to go out
   // of sync and terminate the user's session prematurely!
 
+  if (user && ["/onboarding", "/diagnostic"].includes(path) && request.nextUrl.searchParams.has("next") && !request.headers.has("next-router-prefetch")) {
+    supabaseResponse.cookies.set("cpg-auth-next", safeInternalDestination(request.nextUrl.searchParams.get("next")), { httpOnly: true, sameSite: "lax", secure: request.nextUrl.protocol === "https:", path: "/", maxAge: 3600 });
+  }
   return supabaseResponse;
 }

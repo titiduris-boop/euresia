@@ -29,9 +29,9 @@ registerHooks({
       "@/lib/supabase/server": `export const createClient = async () => ({
         auth: { getUser: async () => ({data: {user: globalThis.__homeTest.user}}) },
         from: table => {
-          const chain = { select: () => chain, eq: () => chain, limit: () => chain,
+          const chain = { select: () => chain, eq: () => chain, limit: () => chain, in: () => chain, order: () => chain,
             maybeSingle: async () => { const s = globalThis.__homeTest;
-              return table === "profiles" ? {data: {username: "HomePlayer"}, error: null} : table === "user_onboarding_profiles"
+              return table === "learning_sessions" ? {data: null, error: null} : table === "profiles" ? {data: {username: "HomePlayer"}, error: null} : table === "user_onboarding_profiles"
                 ? {data: s.onboarding, error: s.onboardingError}
                 : {data: s.diagnostic, error: s.diagnosticError}; } };
           return chain;

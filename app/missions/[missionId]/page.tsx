@@ -1,3 +1,6 @@
+import { requirePlayerEntryV1 } from "@/lib/progression/require-player-entry-v1";
+import Link from "next/link";
+import { validMissionJourneyStepsV1 } from "@/lib/learning/mission-journey-v1";
 import { type ExpressMissionContext } from "@/lib/learning/express-session-presentation";
 
 import {
@@ -44,6 +47,7 @@ async function MissionContent({
   params,
   searchParams,
 }: PageProps) {
+  await requirePlayerEntryV1();
   const {
     missionId,
   } =
@@ -89,7 +93,7 @@ async function MissionContent({
   if (sessionId) {
     const { data: session, error: sessionError } = await supabase
       .from("learning_sessions")
-      .select("id")
+      .select("id, status")
       .eq("id", sessionId)
       .eq("user_id", user.id)
       .eq("session_type", "express")
@@ -99,6 +103,7 @@ async function MissionContent({
 
     if (sessionError) throw new Error("Unable to load Express session");
     if (!session) redirect("/express");
+    if (session.status === "completed") redirect(`/express/continue?sessionId=${encodeURIComponent(sessionId)}`);
 
     const { data: slots, error: slotsError } = await supabase
       .from("session_slots")
@@ -356,13 +361,7 @@ async function MissionContent({
       },
     );
 
-  const invalidMission =
-    steps.some(
-      (step) =>
-        step.role !==
-          "discovery" &&
-        !step.interaction,
-    );
+  const invalidMission = !validMissionJourneyStepsV1(steps);
 
   if (
     invalidMission
@@ -370,6 +369,20 @@ async function MissionContent({
     throw new Error(
       "Mission contains an invalid step",
     );
+  }
+
+  // Restore position from this player's persisted answers, without replaying scored attempts.
+  let resumeQuery = supabase.from("mission_runs").select("id").eq("user_id", user.id)
+    .eq("mission_id", mission.id).eq("status", "in_progress");
+  resumeQuery = sessionId ? resumeQuery.eq("learning_session_id", sessionId) : resumeQuery.is("learning_session_id", null);
+  const { data: resumeRun, error: resumeError } = await resumeQuery.order("started_at", { ascending: false }).limit(1).maybeSingle();
+  if (resumeError) throw new Error("Unable to restore Mission position");
+  let resume: { missionRunId: string; answeredStepIds: string[] } | null = null;
+  if (resumeRun) {
+    const { data: answers, error: answersError } = await supabase.from("attempts").select("mission_step_id")
+      .eq("user_id", user.id).eq("mission_run_id", resumeRun.id);
+    if (answersError) throw new Error("Unable to restore Mission answers");
+    resume = { missionRunId: resumeRun.id, answeredStepIds: (answers ?? []).map(answer => answer.mission_step_id).filter((id): id is string => typeof id === "string") };
   }
 
   return (
@@ -389,6 +402,7 @@ async function MissionContent({
             .estimated_duration_seconds,
       }}
       steps={steps}
+      resume={resume}
       sessionId={sessionId}
       sessionContext={sessionContext}
     />
@@ -399,7 +413,8 @@ export default function MissionPage(
   props: PageProps,
 ) {
   return (
-    <main className="mx-auto min-h-screen max-w-2xl px-5 py-8">
+    <main className="mx-auto min-h-screen max-w-2xl space-y-4 px-5 py-8">
+      <Link className="progression-link" href="/protected">Retour à l’accueil</Link>
       <Suspense
         fallback={
           <MissionLoading />

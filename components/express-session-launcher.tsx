@@ -2,6 +2,7 @@
 
 import {
   useState,
+  useRef,
 } from "react";
 
 import {
@@ -23,7 +24,8 @@ type ExpressSessionResponse = {
   resumed: boolean;
 };
 
-export function ExpressSessionLauncher({ variant = "default" }: { variant?: "default" | "home" }) {
+export function ExpressSessionLauncher({ variant = "default", hasActiveSession = false }: { variant?: "default" | "home"; hasActiveSession?: boolean }) {
+  const launchPending = useRef(false);
   const [
     isLoading,
     setIsLoading,
@@ -37,10 +39,11 @@ export function ExpressSessionLauncher({ variant = "default" }: { variant?: "def
   >(null);
 
   async function startSession() {
-    if (isLoading) {
+    if (launchPending.current) {
       return;
     }
 
+    launchPending.current = true;
     setIsLoading(true);
     setError(null);
 
@@ -50,6 +53,7 @@ export function ExpressSessionLauncher({ variant = "default" }: { variant?: "def
           "/api/sessions/express-v1",
           {
             method: "POST",
+            signal: AbortSignal.timeout(20_000),
           },
         );
 
@@ -79,6 +83,7 @@ export function ExpressSessionLauncher({ variant = "default" }: { variant?: "def
       console.error("Unable to prepare Express session", err);
       setError("Impossible de préparer la session. Réessaie dans un instant.");
 
+      launchPending.current = false;
       setIsLoading(false);
     }
   }
@@ -91,7 +96,7 @@ export function ExpressSessionLauncher({ variant = "default" }: { variant?: "def
         </CardTitle>
 
         <CardDescription>
-          Environ 3 min
+          Une courte session
         </CardDescription>
       </CardHeader>
 
@@ -101,6 +106,8 @@ export function ExpressSessionLauncher({ variant = "default" }: { variant?: "def
           tu dois consolider, apprendre
           ou découvrir maintenant.
         </p>
+
+        <p className="text-sm text-muted-foreground">{hasActiveSession ? "Ta session en cours t’attend. Tu reprendras la mission à poursuivre." : "Si une session est déjà en cours, elle sera reprise automatiquement."}</p>
 
         {error && (
           <p role="alert" className="text-sm font-medium text-foreground">
@@ -119,7 +126,7 @@ export function ExpressSessionLauncher({ variant = "default" }: { variant?: "def
         >
           {isLoading
             ? "Préparation..."
-            : "Jouer"}
+            : hasActiveSession ? "Reprendre ma session" : "Jouer"}
         </Button>
       </CardContent>
     </Card>
