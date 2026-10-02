@@ -138,6 +138,8 @@ async function OnboardingContent() {
     );
   }
 
+  if (onboardingResult.data?.completed_at) redirect("/auth/continue");
+
   const domains =
     (
       domainsResult.data ??

@@ -6,7 +6,7 @@ import { KnowledgeOverview } from "@/components/knowledge/knowledge-overview";
 
 type Props = { searchParams: Promise<{ filter?: string | string[] }> };
 async function KnowledgeContent({ searchParams }: Props) {
-  await requirePlayerEntryV1();
+  await requirePlayerEntryV1("/protected/knowledge");
   const query = await searchParams;
   return <KnowledgeOverview knowledge={await getPlayerKnowledgeV1()} filter={parseKnowledgeFilter(query.filter)} />;
 }

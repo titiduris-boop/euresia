@@ -1,0 +1,198 @@
+import assert from "node:assert/strict";
+import { existsSync, readFileSync, readdirSync } from "node:fs";
+import { registerHooks } from "node:module";
+import { fileURLToPath, pathToFileURL } from "node:url";
+import ts from "typescript";
+import React from "react";
+import { renderToStaticMarkup } from "react-dom/server";
+import { safeInternalDestination, destinationForEntryV1 } from "../lib/auth/routing-v1.ts";
+import { validMissionJourneyStepsV1, missionResumeIndexV1 } from "../lib/learning/mission-journey-v1.ts";
+
+const root = new URL("../", import.meta.url);
+const read = (path: string) => readFileSync(new URL(path, root), "utf8");
+const parse = (path: string) => ts.createSourceFile(path, read(path), ts.ScriptTarget.Latest, true, ts.ScriptKind.TSX);
+function nodes(file: ts.Node): ts.Node[] {
+  const found: ts.Node[] = []; const visit = (node: ts.Node) => { found.push(node); ts.forEachChild(node, visit); }; visit(file); return found;
+}
+for (const path of ["app/page.tsx", "app/start/page.tsx"]) {
+  assert.ok(nodes(parse(path)).some(node => ts.isCallExpression(node) && node.expression.getText() === "redirect" && node.arguments[0]?.getText() === '"/auth/continue"'), path);
+}
+const complete = { authenticated: true, username: "Player", onboarding: true, diagnostic: true };
+for (const next of ["/protected", "/protected/brain", "/protected/knowledge", "/protected/progression", "/protected/league", "/protected/brain/science"]) {
+  assert.equal(safeInternalDestination(next), next);
+  for (const [state, expected] of [
+    [{ ...complete, authenticated: false }, "/auth/login"],
+    [{ ...complete, username: null }, "/auth/username"],
+    [{ ...complete, onboarding: false }, "/onboarding"],
+    [{ ...complete, diagnostic: false }, "/diagnostic"],
+  ] as const) {
+    const destination = new URL(destinationForEntryV1(state, next), "https://local.invalid");
+    assert.equal(destination.pathname, expected);
+    assert.equal(destination.searchParams.get("next") ?? "/protected", next);
+  }
+  assert.equal(destinationForEntryV1(complete, next), next);
+}
+for (const next of [null, "", "//evil.com", "https://evil.com", "javascript:alert(1)", "/protected/../auth/login", "/protected%2fleague", "/protected\\league", "/protected?next=https://evil.com", "/protected#x", "/auth/continue", "/express/continue?sessionId=x", "/protected\n/league", "/protected//league"]) {
+  assert.equal(safeInternalDestination(next), "/protected");
+}
+console.log("PASS central entry, prerequisite order, safe destinations and open redirect rejection");
+
+const steps = ["discovery", "comprehension", "reactivation", "challenge"].map((role, index) => ({
+  id: `step-${index}`, role, position: index + 1,
+  interaction: index === 0 ? null : { interactionType: ["qcm", "true_false", "short_answer"][index - 1], publicPayload: { options: [{id: "a", label: "A"}, {id: "b", label: "B"}] } },
+}));
+assert.equal(validMissionJourneyStepsV1(steps), true);
+for (const invalid of [[], steps.slice(1), steps.map(s => ({...s, position: 1})), steps.map(s => ({...s, role: "bad"})), steps.map(s => ({...s, interaction: null})), steps.map(s => ({...s, interaction: s.interaction ? {...s.interaction, interactionType: "bad"} : null})), steps.map(s => ({...s, interaction: s.interaction ? {...s.interaction, publicPayload: {options: []}} : null}))]) {
+  assert.equal(validMissionJourneyStepsV1(invalid), false);
+}
+assert.equal(missionResumeIndexV1(steps, []), 0);
+assert.equal(missionResumeIndexV1(steps, ["foreign"]), 0);
+assert.equal(missionResumeIndexV1(steps, ["step-1"]), 2);
+assert.equal(missionResumeIndexV1(steps, ["step-1", "step-2"]), 3);
+assert.equal(missionResumeIndexV1(steps, ["step-1", "step-2", "step-3"]), 4);
+assert.equal(missionResumeIndexV1(steps, ["step-3"]), 1);
+console.log("PASS Mission validity, three interaction types and persisted resume positions");
+
+// Real components with deterministic hooks: exercise same-tick double click and recovery.
+const hookState: unknown[] = []; let cursor = 0;
+const hooks = {
+  useState(initial: unknown) { const index = cursor++; if (!(index in hookState)) hookState[index] = typeof initial === "function" ? initial() : initial;
+    return [hookState[index], (value: unknown) => { hookState[index] = typeof value === "function" ? value(hookState[index]) : value; }]; },
+  useRef(initial: unknown) { const index = cursor++; if (!(index in hookState)) hookState[index] = { current: initial }; return hookState[index]; },
+};
+const memory = { user: {id: "player"} as {id: string} | null, active: false, fail: false, filters: [] as unknown[][], rows: null as Record<string, Record<string, unknown>[]> | null, pathname: "/protected/brain/science" };
+Object.assign(globalThis, { __journeyHooks: hooks, __journeyReact: React, __journeyMemory: memory });
+registerHooks({
+  resolve(specifier, context, next) {
+    const mocks: Record<string,string> = {
+      "server-only": "export {};",
+      "next/navigation": "export const usePathname=()=>globalThis.__journeyMemory.pathname;export const redirect=path=>{throw new Error('redirect:'+path)};export const notFound=()=>{throw new Error('notFound')};",
+      "@/lib/supabase/server": `export const createClient=async()=>({auth:{getUser:async()=>({data:{user:globalThis.__journeyMemory.user}})},from:table=>{
+        const s=globalThis.__journeyMemory;const filters=[];let single=false;const q={
+          select:()=>q,eq:(...args)=>{s.filters.push(args);filters.push(row=>row[args[0]]===args[1]);return q;},
+          is:(key,value)=>{filters.push(row=>(row[key]??null)===value);return q;},
+          in:(...args)=>{s.filters.push(args);filters.push(row=>args[1].includes(row[args[0]]));return q;},
+          order:()=>q,limit:()=>q,single:()=>{single=true;return q;},maybeSingle:()=>{single=true;return q;},
+          then:resolve=>{const rows=s.rows?(s.rows[table]??[]).filter(row=>filters.every(f=>f(row))):s.active?[{id:'active'}]:[];
+            return Promise.resolve({data:single?rows[0]??null:rows,error:s.fail?new Error('offline'):null}).then(resolve);}
+        };return q; }});`,
+    };
+    if (specifier === "react" && context.parentURL?.endsWith("express-session-launcher.tsx")) return {url: "data:text/javascript,"+encodeURIComponent("export const useState=globalThis.__journeyHooks.useState;export const useRef=globalThis.__journeyHooks.useRef;"), shortCircuit:true};
+    if (mocks[specifier]) return {url: "data:text/javascript,"+encodeURIComponent(mocks[specifier]), shortCircuit:true};
+    if (specifier === "next/link") return next("next/link.js", context);
+    const url = specifier.startsWith("@/") ? new URL(specifier.slice(2),root) : specifier.startsWith(".") ? new URL(specifier,context.parentURL) : null;
+    if (url && !existsSync(fileURLToPath(url))) for (const ext of [".ts", ".tsx"]) if (existsSync(fileURLToPath(url)+ext)) return {url:pathToFileURL(fileURLToPath(url)+ext).href,shortCircuit:true};
+    return next(specifier,context);
+  },
+  load(url, context, next) {
+    if (url.endsWith(".tsx")) return {format:"module", source:ts.transpileModule(readFileSync(fileURLToPath(url),"utf8"),{compilerOptions:{jsx:ts.JsxEmit.ReactJSX,module:ts.ModuleKind.ESNext}}).outputText,shortCircuit:true};
+    return next(url,context);
+  },
+});
+const { default: SignupConfirmation } = await import("../app/auth/sign-up-success/page.tsx");
+for (const [next, expected] of [["/protected/league", "/protected/league"], ["https://evil.com", "/protected"]]) {
+  const boundary = SignupConfirmation({searchParams: Promise.resolve({next})}) as React.ReactElement<{children:React.ReactElement}>;
+  const child = boundary.props.children;
+  const content = await (child.type as (props: unknown)=>Promise<React.ReactElement>)(child.props);
+  assert.ok(renderToStaticMarkup(content).includes(`href="/auth/login?next=${encodeURIComponent(expected)}"`));
+}
+console.log("PASS Signup confirmation retains only a safe return destination");
+const { ExpressSessionLauncher } = await import("../components/express-session-launcher.tsx");
+function button(element: React.ReactNode): React.ReactElement<{onClick:()=>void; disabled:boolean}> | undefined {
+  if (!React.isValidElement(element)) return undefined;
+  const props = element.props as {onClick?:()=>void; children?:React.ReactNode};
+  if (props.onClick) return element as React.ReactElement<{onClick:()=>void; disabled:boolean}>;
+  for (const child of React.Children.toArray(props.children)) { const found = button(child); if (found) return found; }
+}
+const launch = () => { cursor=0; return ExpressSessionLauncher({variant:"home",hasActiveSession:true}); };
+let requests=0; let resolveRequest: (value: Response)=>void = () => {};
+const replacements: string[]=[];
+const oldFetch=globalThis.fetch;
+Object.assign(globalThis,{window:{location:{replace:(url:string)=>replacements.push(url)}}});
+globalThis.fetch=async()=>{requests++;return await new Promise<Response>(resolve=>{resolveRequest=resolve;});};
+const action=button(launch())!;
+assert.match(renderToStaticMarkup(launch()), /Reprendre ma session/);
+action.props.onClick();action.props.onClick();assert.equal(requests,1);
+assert.equal(button(launch())!.props.disabled,true);
+resolveRequest(Response.json({sessionId:"owned",status:"in_progress",engineVersion:"v1",resumed:true}));
+await new Promise(resolve=>setImmediate(resolve));
+assert.deepEqual(replacements,["/express/continue?sessionId=owned"]);
+hookState.length=0;requests=0;
+globalThis.fetch=async()=>{requests++;throw new Error("network");};
+const originalError=console.error;console.error=()=>{};
+try { button(launch())!.props.onClick();await new Promise(resolve=>setImmediate(resolve));
+  assert.equal(button(launch())!.props.disabled,false);
+  assert.match(renderToStaticMarkup(launch()),/Impossible de préparer/);
+  button(launch())!.props.onClick();await new Promise(resolve=>setImmediate(resolve));assert.equal(requests,2);
+} finally { globalThis.fetch=oldFetch;console.error=originalError; }
+const {hasActiveExpressSessionV1}=await import("../lib/learning/express-entry-v1.ts");
+assert.equal(await hasActiveExpressSessionV1(),false);memory.active=true;assert.equal(await hasActiveExpressSessionV1(),true);
+assert.ok(memory.filters.some(args=>args[0]==="user_id" && args[1]==="player"));
+assert.ok(memory.filters.some(args=>args[0]==="engine_version" && args[1]==="v1"));
+memory.user=null;assert.equal(await hasActiveExpressSessionV1(),false);
+const { ProductNavigationV1, PRODUCT_DESTINATIONS_V1 } = await import("../components/product-navigation-v1.tsx");
+assert.equal(PRODUCT_DESTINATIONS_V1.length,5);
+const nav=renderToStaticMarkup(React.createElement(ProductNavigationV1));
+assert.match(nav,/<a(?=[^>]*href="\/protected\/brain")(?=[^>]*aria-current="page")[^>]*>/);
+assert.equal((nav.match(/aria-current="page"/g)??[]).length,1);
+assert.match(nav,/font-bold underline/);
+console.log("PASS real launcher double click, loading/error/retry, read-only ownership and nested active navigation");
+
+// Exercise the real async Mission page, including ownership, slot order and resume snapshot.
+const { default: MissionPage } = await import("../app/missions/[missionId]/page.tsx");
+memory.user = { id: "player" };
+memory.rows = {
+  learning_sessions: [{id:"session-a",user_id:"player",session_type:"express",engine_version:"v1",status:"in_progress"}],
+  session_slots: [{mission_id:"done",position:1,intention:"review",status:"completed",learning_session_id:"session-a"}, {mission_id:"mission-a",position:2,intention:"discovery",status:"in_progress",learning_session_id:"session-a"}],
+  missions: [{id:"mission-a",title:"Mission",description:null,estimated_duration_seconds:60,validation_status:"validated"}],
+  mission_steps: steps.map(step=>({id:step.id,mission_id:"mission-a",position:step.position,role:step.role,interaction_id:step.interaction?`interaction-${step.position}`:null,public_payload:{body:"Discovery"}})),
+  interactions: steps.filter(step=>step.interaction).map(step=>({id:`interaction-${step.position}`,interaction_type:step.interaction!.interactionType,prompt:"Question",public_payload:step.interaction!.publicPayload,base_difficulty:1,validation_status:"validated"})),
+  mission_runs: [{id:"run-a",user_id:"player",mission_id:"mission-a",status:"in_progress",learning_session_id:"session-a"}],
+  attempts: [{user_id:"player",mission_run_id:"run-a",mission_step_id:"step-1"}, {user_id:"other",mission_run_id:"run-a",mission_step_id:"step-2"}],
+};
+async function loadMission(missionId="mission-a",sessionId="session-a") {
+  const props={params:Promise.resolve({missionId}),searchParams:Promise.resolve({sessionId})};
+  const page=MissionPage(props) as React.ReactElement<{children:React.ReactNode}>;
+  const boundary=React.Children.toArray(page.props.children)[1] as React.ReactElement<{children:React.ReactElement}>;
+  const child=boundary.props.children;
+  return await (child.type as (props: unknown)=>Promise<React.ReactElement<{resume:{missionRunId:string;answeredStepIds:string[]}}>>)(child.props);
+}
+assert.deepEqual((await loadMission()).props.resume,{missionRunId:"run-a",answeredStepIds:["step-1"]});
+await assert.rejects(loadMission("done"),/redirect:\/express\/continue/);
+await assert.rejects(loadMission("mission-a","foreign"),/redirect:\/express$/);
+memory.rows.learning_sessions[0].status="completed";
+await assert.rejects(loadMission(),/redirect:\/express\/continue/);
+memory.rows.learning_sessions[0].status="in_progress";
+const savedSteps=memory.rows.mission_steps;memory.rows.mission_steps=[];
+await assert.rejects(loadMission(),/invalid step/);memory.rows.mission_steps=savedSteps;
+memory.user=null;await assert.rejects(loadMission(),/redirect:\/auth\/login/);
+console.log("PASS real Mission page auth, ownership, completed session/slot, invalid steps and own persisted answers");
+
+
+for (const route of ["brain","knowledge","progression","league"]) assert.ok(existsSync(new URL(`app/protected/${route}/page.tsx`,root)));
+assert.match(read("components/home/home-overview.tsx"),/<ExpressSessionLauncher/);
+assert.match(read("app/express/continue/page.tsx"),/if \(!sessionId\)/);
+assert.match(read("components/express-session-continue.tsx"),/router\.replace/);
+assert.match(read("components/express-session-continue.tsx"),/Retour à l&apos;accueil/);
+const mission=read("app/missions/[missionId]/page.tsx");
+for (const guard of ['.eq("user_id", user.id)', '.eq("engine_version", "v1")', 'currentSlot.mission_id !== missionId', 'validMissionJourneyStepsV1(steps)', '.eq("mission_run_id", resumeRun.id)']) assert.ok(mission.includes(guard),guard);
+const runner=read("components/mission-runner.tsx");
+assert.match(runner,/window\.location\.replace[^;]+;\s*return;/);
+for (const type of ['"qcm"','"true_false"','"short_answer"']) assert.ok(runner.includes(type));
+assert.match(runner,/answerPending\.current/);assert.match(runner,/completionPending\.current/);assert.match(runner,/setStartRetry/);
+assert.match(read("components/learning/learning-card-v1.tsx"),/panel === 3 \? <ContinueButton/);
+assert.match(read("components/learning/learning-card-v1.tsx"),/headingRef\.current\?\.focus/);
+for (const path of ["components/product-navigation-v1.tsx","app/error.tsx","components/express-session-launcher.tsx"]) assert.match(read(path),/min-h-(11|12)/);
+// AST audit visible text, including JSX expressions; technical logs and server throws are allowed.
+for (const directory of ["app","components"]) for (const relative of readdirSync(new URL(directory+"/",root),{recursive:true})) {
+  const path=`${directory}/${relative}`;if(!path.endsWith(".tsx"))continue;
+  const file=parse(path);
+  for(const node of nodes(file)) {
+    if(ts.isJsxAttribute(node)) assert.notEqual(node.name.getText(),"dangerouslySetInnerHTML",path);
+    if(ts.isPropertyAccessExpression(node)) assert.notEqual(node.getText(),"window.innerWidth",path);
+    if(ts.isJsxText(node) || (ts.isStringLiteral(node) && ts.isJsxExpression(node.parent))) assert.doesNotMatch(node.getText(),/Unable to load|Invalid mission|Internal Server Error|[a-f0-9]{8}-[a-f0-9]{4}-[a-f0-9]{4}/i,path);
+  }
+}
+for(const path of ["components/express-session-launcher.tsx","components/express-session-continue.tsx","components/mission-runner.tsx","components/onboarding-flow.tsx","components/diagnostic-runner.tsx"]) assert.match(read(path),/AbortSignal\.timeout\(20_000\)/);
+console.log("PASS routes, ownership/sequencing guards, completion, Learning Card integration, French copy and new touch targets");
+console.log("Alpha Player Journey V1: all local checks passed (no remote transport)");

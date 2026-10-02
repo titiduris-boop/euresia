@@ -6,7 +6,7 @@ import { presentBrainDomains } from "@/lib/progression/brain-presentation-v1";
 import { BrainOverview } from "@/components/brain/brain-overview";
 
 async function BrainContent() {
-  await requirePlayerEntryV1();
+  await requirePlayerEntryV1("/protected/brain");
   const progression = await getPlayerProgressionV1();
   const knowledge = await getPlayerKnowledgeV1(progression.asOf);
   return <BrainOverview domains={presentBrainDomains(progression, knowledge)} />;

@@ -133,6 +133,7 @@ export function OnboardingFlow({
   }
 
   async function completeOnboarding() {
+    if (isSubmitting) return;
     if (!motivation) {
       setStep(1);
 
@@ -153,6 +154,7 @@ export function OnboardingFlow({
           {
             method:
               "POST",
+            signal: AbortSignal.timeout(20_000),
 
             headers: {
               "Content-Type":
@@ -180,12 +182,6 @@ export function OnboardingFlow({
             "Unable to save onboarding",
         );
       }
-
-      // Temporary destination.
-      //
-      // Checkpoint 18E will replace this with:
-      //
-      // onboarding -> diagnostic -> Home
 
       router.push(
         "/start",

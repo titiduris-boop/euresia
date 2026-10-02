@@ -5,8 +5,8 @@ import { getPlayerKnowledgeV1 } from "@/lib/progression/player-knowledge-v1";
 
 type Props = { params: Promise<{ nodePath: string[] }> };
 async function TrainingContent({ params }: Props) {
-  await requirePlayerEntryV1();
   const { nodePath } = await params;
+  await requirePlayerEntryV1(`/protected/knowledge/train/${nodePath.join("/")}`);
   if (nodePath.length !== 4) notFound();
   const knowledge = await getPlayerKnowledgeV1();
   const node = knowledge.nodes.find((n) => n.domain.slug === nodePath[0] && n.theme.slug === nodePath[1]

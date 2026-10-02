@@ -8,8 +8,8 @@ import { BrainDomainOverview } from "@/components/brain/brain-domain-overview";
 
 type Props = { params: Promise<{ domainSlug: string }> };
 async function BrainDomainContent({ params }: Props) {
-  await requirePlayerEntryV1();
   const { domainSlug } = await params;
+  await requirePlayerEntryV1(`/protected/brain/${domainSlug}`);
   const progression = await getPlayerProgressionV1();
   if (!progression.domains.some((d) => d.slug === domainSlug)) notFound();
   const knowledge = await getPlayerKnowledgeV1(progression.asOf);

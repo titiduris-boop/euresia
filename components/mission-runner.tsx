@@ -1,5 +1,6 @@
 "use client";
 
+import { missionResumeIndexV1 } from "@/lib/learning/mission-journey-v1";
 import { DiscoveryCard, type DiscoveryPayload } from "@/components/learning/learning-card-v1";
 
 import { ExpressMissionContext } from "@/components/express-mission-context";
@@ -160,6 +161,7 @@ type MissionCompletionResponse = {
 };
 
 type Props = {
+  resume?: { missionRunId: string; answeredStepIds: string[] } | null;
   mission: Mission;
 
   steps:
@@ -209,6 +211,7 @@ export function MissionRunner({
   steps,
   sessionId = null,
   sessionContext = null,
+  resume = null,
 }: Props) {
   const [
     missionRunId,
@@ -236,7 +239,7 @@ export function MissionRunner({
     currentIndex,
     setCurrentIndex,
   ] =
-    useState(0);
+    useState(() => missionResumeIndexV1(steps, resume?.answeredStepIds ?? []));
 
   const [
     isFinished,
@@ -310,6 +313,10 @@ export function MissionRunner({
       string | null
     >(null);
 
+  const [startRetry, setStartRetry] = useState(0);
+  const answerPending = useRef(false);
+  const completionPending = useRef(false);
+
   const startedAtRef =
     useRef<number>(
       Date.now(),
@@ -342,6 +349,7 @@ export function MissionRunner({
             {
               method:
                 "POST",
+              signal: AbortSignal.timeout(20_000),
 
               headers: {
                 "Content-Type":
@@ -381,6 +389,7 @@ export function MissionRunner({
           const startData =
             data as MissionStartResponse;
 
+          if (resume && resume.missionRunId !== startData.missionRunId) setCurrentIndex(0);
           setMissionRunId(
             startData
               .missionRunId,
@@ -412,6 +421,8 @@ export function MissionRunner({
     };
   }, [
     mission.id,
+    startRetry,
+    resume,
   ]);
 
   // -------------------------------------------------------
@@ -488,24 +499,14 @@ export function MissionRunner({
           </CardTitle>
         </CardHeader>
 
-        <CardContent>
-          <p className="text-sm text-red-500">
+        <CardContent className="space-y-4">
+          <p role="alert" className="text-sm text-red-500">
             {startError ??
               "Impossible de démarrer la mission."}
           </p>
+          <Button className="min-h-11 w-full" onClick={() => { setIsStartingMission(true); setStartRetry(value => value + 1); }}>Réessayer</Button>
         </CardContent>
       </Card>
-    );
-  }
-
-  if (
-    !currentStep
-  ) {
-    return (
-      <p>
-        Cette mission ne contient
-        aucune étape.
-      </p>
     );
   }
 
@@ -527,12 +528,14 @@ export function MissionRunner({
 
   async function completeMission() {
     if (
-      isCompleting ||
+      completionPending.current ||
       !missionRunId
     ) {
       return;
     }
 
+    let navigating = false;
+    completionPending.current = true;
     setIsCompleting(
       true,
     );
@@ -548,6 +551,7 @@ export function MissionRunner({
           {
             method:
               "POST",
+            signal: AbortSignal.timeout(20_000),
 
             headers: {
               "Content-Type":
@@ -591,7 +595,9 @@ export function MissionRunner({
         data as MissionCompletionResponse;
 
       if (sessionId) {
+        navigating = true;
         window.location.replace(`/express/continue?sessionId=${encodeURIComponent(sessionId)}`);
+        return;
       }
 
       setMissionCompletion(
@@ -605,10 +611,22 @@ export function MissionRunner({
       console.error("Mission request failed", err);
       setError("Impossible de terminer la mission. Réessaie dans un instant.");
     } finally {
-      setIsCompleting(
-        false,
-      );
+      if (!navigating) {
+        completionPending.current = false;
+        setIsCompleting(false);
+      }
     }
+  }
+
+  if (!currentStep && !isFinished) {
+    return <Card><CardHeader><CardTitle>Tes réponses sont enregistrées</CardTitle></CardHeader>
+      <CardContent className="space-y-4">
+        <p>Termine la mission pour poursuivre ton parcours.</p>
+        {error && <p role="alert">{error}</p>}
+        <Button className="min-h-11 w-full whitespace-normal h-auto" disabled={isCompleting} onClick={() => { void completeMission(); }}>
+          {isCompleting ? "Finalisation…" : "Terminer la mission"}
+        </Button>
+      </CardContent></Card>;
   }
 
   // -------------------------------------------------------
@@ -619,24 +637,6 @@ export function MissionRunner({
     isFinished &&
     missionCompletion
   ) {
-    if (sessionId) {
-      return (
-        <div className="space-y-4" role="status">
-          {sessionContext && <ExpressMissionContext context={sessionContext} />}
-          <Card>
-            <CardHeader>
-              <CardTitle>Mission terminée</CardTitle>
-              <CardDescription>
-                {sessionContext && sessionContext.position === sessionContext.totalSlots
-                  ? "Préparation du bilan de ta session…"
-                  : "Préparation de ta prochaine mission…"}
-              </CardDescription>
-            </CardHeader>
-          </Card>
-        </div>
-      );
-    }
-
     const finalLearningState =
       [
         ...attemptResults,
@@ -842,7 +842,7 @@ export function MissionRunner({
             )}
 
             <Button
-              className="w-full"
+              className="min-h-11 h-auto w-full whitespace-normal"
               onClick={() => {
                 window.location.href =
                   sessionId
@@ -865,6 +865,8 @@ export function MissionRunner({
   // -------------------------------------------------------
   // Current interaction
   // -------------------------------------------------------
+
+  if (!currentStep) return null;
 
   const interaction =
     currentStep.interaction;
@@ -937,13 +939,15 @@ export function MissionRunner({
     if (
       !interaction ||
       !resolvedCanSubmit ||
-      isLoading ||
+      answerPending.current ||
+      error ||
       result ||
       !missionRunId
     ) {
       return;
     }
 
+    answerPending.current = true;
     setIsLoading(
       true,
     );
@@ -1006,6 +1010,7 @@ export function MissionRunner({
           {
             method:
               "POST",
+            signal: AbortSignal.timeout(20_000),
 
             headers: {
               "Content-Type":
@@ -1085,8 +1090,9 @@ export function MissionRunner({
       }
     } catch (err) {
       console.error("Mission request failed", err);
-      setError("Impossible de valider la réponse. Réessaie dans un instant.");
+      setError("Impossible de confirmer l’enregistrement de ta réponse. Reprends la mission pour vérifier où tu en es.");
     } finally {
+      answerPending.current = false;
       setIsLoading(
         false,
       );
@@ -1185,7 +1191,7 @@ export function MissionRunner({
                             ? "default"
                             : "outline"
                         }
-                        className="h-auto justify-start whitespace-normal break-words px-4 py-4 text-left"
+                        className="min-h-11 h-auto justify-start whitespace-normal break-words px-4 py-4 text-left"
                         disabled={
                           Boolean(
                             result,
@@ -1288,6 +1294,7 @@ export function MissionRunner({
                 .interactionType ===
                 "short_answer" && (
                 <Input
+                  aria-label={interaction.prompt}
                   value={
                     shortAnswer
                   }
@@ -1333,7 +1340,7 @@ export function MissionRunner({
                   .interactionType ===
                   "short_answer" && (
                   <Button
-                    className="w-full"
+                    className="min-h-11 h-auto w-full whitespace-normal"
                     disabled={
                       !canSubmit ||
                       isLoading
@@ -1349,10 +1356,11 @@ export function MissionRunner({
                 )}
 
               {error && (
-                <p className="text-sm text-red-500">
+                <p role="alert" className="text-sm text-red-500">
                   {error}
                 </p>
               )}
+              {error && !result && <Button className="min-h-11 h-auto w-full whitespace-normal" onClick={() => window.location.reload()}>Reprendre la mission</Button>}
 
               {/* Feedback */}
 
@@ -1394,7 +1402,7 @@ export function MissionRunner({
                   )}
 
                   {result.isCorrect && error && (
-                    <Button className="w-full" disabled={isCompleting}
+                    <Button className="min-h-11 h-auto w-full whitespace-normal" disabled={isCompleting}
                       onClick={() => { void completeMission(); }}>
                       {isCompleting ? "Finalisation..." : "Réessayer de terminer la mission"}
                     </Button>
@@ -1402,7 +1410,7 @@ export function MissionRunner({
 
                   {!result.isCorrect && (
                     <Button
-                      className="w-full"
+                      className="min-h-11 h-auto w-full whitespace-normal"
                       disabled={
                         isCompleting
                       }

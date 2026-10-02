@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { ExpressSessionSummary } from "@/components/express-session-summary";
 import { type ExpressMissionSummary } from "@/lib/learning/express-session-presentation";
 import type { ExpressSessionRewards } from "@/lib/gamification/express-session-rewards-v1";
@@ -143,6 +144,7 @@ export function ExpressSessionContinue({
             {
               method:
                 "POST",
+              signal: AbortSignal.timeout(20_000),
 
               headers: {
                 "Content-Type":
@@ -295,12 +297,12 @@ export function ExpressSessionContinue({
           </section>
 
           <details className="text-sm text-muted-foreground">
-            <summary className="cursor-pointer">Bilan des réponses</summary>
+            <summary className="min-h-11 cursor-pointer py-3">Bilan des réponses</summary>
             <p className="mt-2">{completion.correctAnswers} sur {completion.totalAnswers} réponses correctes · {successRate}% de réussite</p>
           </details>
 
           <Button
-            className="w-full"
+            className="min-h-11 w-full whitespace-normal h-auto"
             size="lg"
             onClick={() => {
               router.push(
@@ -328,13 +330,14 @@ export function ExpressSessionContinue({
         </CardHeader>
 
         <CardContent className="space-y-5">
-          <p className="text-sm text-red-500">
+          <p role="alert" className="text-sm text-red-500">
             {error}
           </p>
 
           <Button
-            className="w-full"
+            className="min-h-11 w-full whitespace-normal h-auto"
             onClick={() => {
+              setError(null);
               setRetryToken(
                 (value) =>
                   value + 1,
@@ -343,6 +346,7 @@ export function ExpressSessionContinue({
           >
             Réessayer
           </Button>
+          <Link className="progression-link" href="/protected">Retour à l’accueil</Link>
         </CardContent>
       </Card>
     );

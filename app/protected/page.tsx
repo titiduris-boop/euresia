@@ -1,3 +1,4 @@
+import { hasActiveExpressSessionV1 } from "@/lib/learning/express-entry-v1";
 import { Suspense } from "react";
 import { HomeOverview } from "@/components/home/home-overview";
 import { getPlayerProgressionV1 } from "@/lib/progression/player-progression-v1";
@@ -17,7 +18,7 @@ async function HomeContent() {
   await requirePlayerEntryV1();
   const progression = await getPlayerProgressionV1();
   const knowledge = await getPlayerKnowledgeV1(progression.asOf);
-  return <HomeOverview progression={presentProductKnowledgeCounts(progression, knowledge)} />;
+  return <HomeOverview progression={presentProductKnowledgeCounts(progression, knowledge)} hasActiveSession={await hasActiveExpressSessionV1()} />;
 }
 
 export default function ProtectedPage() {
