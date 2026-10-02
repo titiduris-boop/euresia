@@ -19,10 +19,15 @@ données joueur ne sont exposés. Les points et la misconception sont validés a
 construction. Aucun champ n'est généré ; aucune mutation des Nodes.
 
 DiscoveryCard reconnaît V2 puis V1, puis le legacy body/title/eyebrow. Les textes
-sont échappés par React. Mobile conserve trois panneaux : idée essentielle,
-explication + points clés + misconception facultative, contexte + importance +
-mémo. Desktop montre la fiche entière. Focus, boutons Retour et continuation de
-Mission restent ceux de V1. Une misconception absente n'a aucune section.
+sont échappés par React. Mobile conserve trois panneaux :
+1. idée essentielle + points clés ;
+2. explication ;
+3. contexte + importance + misconception facultative sous « À ne pas confondre »
+   + mémo.
+Desktop montre la fiche entière dans l'ordre : À retenir, Points clés, Comprendre,
+Contexte, Pourquoi c'est important, À ne pas confondre, Mémo. Focus, boutons
+Retour et continuation de Mission restent ceux de V1. Une misconception absente
+n'a aucune section.
 
 L'audit `factoryMissionErrors` contrôle les clés et valeurs exactes (y compris
 les tableaux et l'objet misconception), les liens, rôles, positions et payloads
