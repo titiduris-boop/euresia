@@ -182,7 +182,7 @@ de durée restent intacts. Le rapport analytique n’est relié à aucun de ces 
 `npm run alpha:content-readiness` ou
 `node scripts/alpha-content-readiness-v1.mjs --json /tmp/alpha-readiness.json`.
 
-Gate local déterministe : au moins 50 approved, plafond 60 pour 24F, structure
+Gate local déterministe : au moins 50 approved, structure
 valide, hard errors nuls, slugs et interactions uniques, connections existantes,
 sources non placeholder, trois interactions runtime et solutions/corrections
 valides ; toutes les approved produisent un payload V2 via l’allowlist et des steps
@@ -191,7 +191,7 @@ Il agrège l’audit de durée pur et liste les outliers. Aucun accès DB/résea
 Les tests injectent sources placeholder, liens absents, doublons, mauvais points,
 solution invalide, format runtime inconnu, correction vide et seuil approved insuffisant.
 
-Résultat local : **PASS**, 60 catalogue, 50 approved, 10 pending, 0 invalid,
+Résultat local au checkpoint 24F : **PASS**, 60 catalogue, 50 approved, 10 pending, 0 invalid,
 180 interactions (150 approved), 61 sources, 50 Learning Cards valides,
 0 pending trainable, 0 hard errors, 0 warning, 3 outliers analytiques.
 Les warnings sont comptés par code et ne constituent pas automatiquement un FAIL.
