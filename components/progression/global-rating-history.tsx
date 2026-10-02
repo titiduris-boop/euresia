@@ -10,15 +10,15 @@ export function GlobalRatingHistory({ rating }: { rating: PlayerProgressionV1["k
   const history = presentRatingHistory(rating);
   return (
     <Card className="shadow-none">
-      <CardHeader>
+      <CardHeader className="p-4">
         <h2 className="text-base font-semibold">Knowledge Rating</h2>
         <p className="text-sm text-muted-foreground">Ton niveau de culture générale estimé</p>
       </CardHeader>
-      <CardContent>
-        <p className="text-6xl font-bold tracking-tight tabular-nums">{current.value}</p>
+      <CardContent className="px-4 pb-4">
+        <p className="text-4xl font-bold tracking-tight tabular-nums">{current.value}</p>
         <p className="mt-3 text-sm font-medium">{current.status}</p>
         <p className="mt-3 text-sm leading-relaxed text-muted-foreground">Cette estimation se précise au fil de tes sessions. Une baisse peut aussi refléter une meilleure connaissance de ton niveau.</p>
-        <section aria-labelledby="recent-rating-title" className="mt-8 border-t pt-6">
+        <section aria-labelledby="recent-rating-title" className="mt-4 border-t pt-4">
           <h2 id="recent-rating-title" className="mb-4 text-lg font-semibold">Évolution récente</h2>
           {history.emptyMessage && <p className="mb-4 text-sm leading-relaxed text-muted-foreground">{history.emptyMessage}</p>}
           <RatingHistoryChart points={history.points} />

@@ -1,3 +1,4 @@
+import { publicRequestOriginV1 } from "@/lib/auth/public-request-origin-v1";
 import { createServerClient } from "@supabase/ssr";
 import { NextResponse, type NextRequest } from "next/server";
 import { safeInternalDestination } from "@/lib/auth/routing-v1";
@@ -50,13 +51,13 @@ export async function updateSession(request: NextRequest) {
     return response;
   };
   const redirectWithCookies = (pathname: string) => {
-    const url = request.nextUrl.clone();
-    url.pathname = pathname;
-    url.search = "";
-    if (pathname === "/auth/login") url.searchParams.set("next", safeInternalDestination(path));
-    const response = NextResponse.redirect(url);
+    const origin = publicRequestOriginV1(request, process.env.NODE_ENV === "development");
+    const publicUrl = new URL(pathname, origin);
+
+    if (pathname === "/auth/login") publicUrl.searchParams.set("next", safeInternalDestination(path));
+    const response = NextResponse.redirect(publicUrl);
     supabaseResponse.cookies.getAll().forEach(cookie => response.cookies.set(cookie));
-    if (pathname === "/auth/username") response.cookies.set("cpg-auth-next", safeInternalDestination(path), { httpOnly: true, sameSite: "lax", secure: request.nextUrl.protocol === "https:", path: "/", maxAge: 3600 });
+    if (pathname === "/auth/username") response.cookies.set("cpg-auth-next", safeInternalDestination(path), { httpOnly: true, sameSite: "lax", secure: publicRequestOriginV1(request, process.env.NODE_ENV === "development").startsWith("https:"), path: "/", maxAge: 3600 });
     return response;
   };
   if (product && !user) {
@@ -96,7 +97,7 @@ export async function updateSession(request: NextRequest) {
   // of sync and terminate the user's session prematurely!
 
   if (user && ["/onboarding", "/diagnostic"].includes(path) && request.nextUrl.searchParams.has("next") && !request.headers.has("next-router-prefetch")) {
-    supabaseResponse.cookies.set("cpg-auth-next", safeInternalDestination(request.nextUrl.searchParams.get("next")), { httpOnly: true, sameSite: "lax", secure: request.nextUrl.protocol === "https:", path: "/", maxAge: 3600 });
+    supabaseResponse.cookies.set("cpg-auth-next", safeInternalDestination(request.nextUrl.searchParams.get("next")), { httpOnly: true, sameSite: "lax", secure: publicRequestOriginV1(request, process.env.NODE_ENV === "development").startsWith("https:"), path: "/", maxAge: 3600 });
   }
   return supabaseResponse;
 }

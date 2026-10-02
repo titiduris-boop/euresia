@@ -1,3 +1,4 @@
+import { isKnowledgeDiagramV1 } from "../../lib/learning/knowledge-diagram-contract-v1.ts";
 import fs from "node:fs";
 import path from "node:path";
 
@@ -21,6 +22,7 @@ export function validateV2Fields(node) {
       if (normalized.includes(normalizeText(node.core_idea))) errors.push("key_points must not repeat core_idea verbatim");
     }
   }
+  if (node.diagram !== undefined && !isKnowledgeDiagramV1(node.diagram)) errors.push("diagram must be exactly {type: concept_map, nodes: 1–4 non-empty labels of at most 40 characters and 6 words}");
   if (node.common_misconception !== undefined) {
     const m = node.common_misconception;
     if (!m || typeof m !== "object" || Array.isArray(m) || Object.keys(m).sort().join(",") !== "claim,correction"

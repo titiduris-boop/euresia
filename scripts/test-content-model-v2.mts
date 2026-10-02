@@ -45,3 +45,17 @@ for (const {content} of catalogue) {
   assert.equal(content.schema_version,'2.0');
 }
 console.log(`Content Model V2 PASS: ${catalogue.length} nodes; all 50 approved originals preserved except runtime-equivalent answer deduplication against ${baseline}; V1 compatibility and invalid fixtures`);
+
+assert.deepEqual(validateV2Fields({...node,diagram:undefined}), []);
+const validDiagram={type:'concept_map',nodes:['Moment du ballon','Position seule ≠ infraction','Exceptions']};
+assert.deepEqual(validateV2Fields({...node,diagram:validDiagram}), []);
+for(const diagram of [null,{}, {type:'timeline',nodes:['Un']}, {type:'concept_map',nodes:[]},
+  {type:'concept_map',nodes:['1','2','3','4','5']}, {type:'concept_map',nodes:[' ']},
+  {type:'concept_map',nodes:['x'.repeat(41)]}, {type:'concept_map',nodes:['un deux trois quatre cinq six sept']},
+  {type:'concept_map',nodes:['deux\nlignes']}, {...validDiagram,secret:'PRIVATE_SENTINEL'},
+  {type:'concept_map',nodes:[{label:'Un',secret:true}]}
+]) assert.ok(validateV2Fields({...node,diagram}).length);
+const withDiagram=catalogue.filter(({content})=>content.diagram!==undefined);
+assert.deepEqual(withDiagram.map(({content})=>content.slug),['regle-hors-jeu-football']);
+assert.deepEqual(withDiagram[0].content.diagram,validDiagram);
+console.log('PASS optional editorial diagram validation: strict public shape, 1–4 short labels; only offside source enriched');

@@ -1,5 +1,9 @@
 "use client";
 
+import { Check, X, Circle } from "lucide-react";
+import { Input } from "@/components/ui/input";
+import { DomainNameIconV1 } from "@/components/design/domain-name-icon-v1";
+
 import {
   useEffect,
   useRef,
@@ -331,8 +335,8 @@ export function DiagnosticRunner({
     !diagnostic
   ) {
     return (
-      <main className="mx-auto flex min-h-screen max-w-2xl items-center px-5 py-10">
-        <p className="text-sm text-muted-foreground">
+      <main className="mx-auto flex min-h-screen max-w-[800px] items-center px-4 py-5 text-sm sm:px-6">
+        <p role="status" className="text-sm text-muted-foreground">
           Préparation de ton diagnostic...
         </p>
       </main>
@@ -344,16 +348,16 @@ export function DiagnosticRunner({
     !diagnostic
   ) {
     return (
-      <main className="mx-auto flex min-h-screen max-w-2xl items-center px-5 py-10">
+      <main className="mx-auto flex min-h-screen max-w-[800px] items-center px-4 py-5 text-sm sm:px-6">
         <Card className="w-full">
-          <CardHeader>
+          <CardHeader className="p-4">
             <CardTitle>
               Diagnostic indisponible
             </CardTitle>
           </CardHeader>
 
-          <CardContent className="space-y-4">
-            <p className="text-muted-foreground">
+          <CardContent className="space-y-4 px-4 pb-4">
+            <p role="alert" className="text-muted-foreground">
               {error}
             </p>
 
@@ -374,9 +378,9 @@ export function DiagnosticRunner({
     completed
   ) {
     return (
-      <main className="mx-auto flex min-h-screen max-w-2xl items-center px-5 py-10">
+      <main className="mx-auto flex min-h-screen max-w-[800px] items-center px-4 py-5 text-sm sm:px-6">
         <Card className="w-full">
-          <CardHeader>
+          <CardHeader className="p-4">
             <p className="text-sm text-muted-foreground">
               Diagnostic terminé
             </p>
@@ -386,7 +390,7 @@ export function DiagnosticRunner({
             </CardTitle>
           </CardHeader>
 
-          <CardContent className="space-y-5">
+          <CardContent className="space-y-4 px-4 pb-4">
             <p className="text-muted-foreground">
               Culture Point G dispose
               maintenant de ses premières
@@ -637,16 +641,14 @@ const item =
   }
 
   return (
-    <main className="mx-auto min-h-screen max-w-2xl px-5 py-10">
-      <div className="space-y-6">
+    <main className="mx-auto min-h-screen max-w-[800px] px-4 py-5 text-sm sm:px-6">
+      <div className="space-y-4">
 
         {/* Header */}
 
         <div>
           <div className="flex items-center justify-between text-sm">
-            <p className="font-medium">
-              Diagnostic Culture Point G
-            </p>
+            <h1 className="text-[28px] font-bold leading-tight">Diagnostic</h1>
 
             <p className="text-muted-foreground">
               {
@@ -659,9 +661,9 @@ const item =
             </p>
           </div>
 
-          <div className="mt-3 h-2 overflow-hidden rounded-full bg-muted">
+          <div className="mt-3 h-1 overflow-hidden rounded-full bg-muted" role="progressbar" aria-label="Réponses enregistrées" aria-valuenow={diagnostic.answeredCount} aria-valuemin={0} aria-valuemax={diagnostic.targetQuestionCount}>
             <div
-              className="h-full bg-foreground transition-all"
+              className="h-full bg-primary transition-[width] [transition-duration:var(--motion-normal)] motion-reduce:transition-none"
               style={{
                 width: `${progress}%`,
               }}
@@ -672,19 +674,17 @@ const item =
         {/* Question */}
 
         <Card>
-          <CardHeader>
-            <p className="text-sm text-muted-foreground">
-              {domainName}
-            </p>
+          <CardHeader className="p-4">
+            <div className="flex items-center gap-2 text-sm text-muted-foreground"><DomainNameIconV1 name={domainName} />{domainName}</div>
 
-            <CardTitle className="text-2xl leading-snug">
+            <CardTitle className="text-xl leading-snug">
               {
                 interaction.prompt
               }
             </CardTitle>
           </CardHeader>
 
-          <CardContent className="space-y-5">
+          <CardContent className="space-y-4 px-4 pb-4">
 
             {/* QCM */}
 
@@ -705,6 +705,8 @@ const item =
                           option.id
                         }
                         type="button"
+                        aria-pressed={selected}
+                        data-selected={selected}
                         disabled={
                           Boolean(
                             feedback,
@@ -720,9 +722,9 @@ const item =
                           );
                         }}
                         className={[
-                          "w-full rounded-xl border p-4 text-left transition",
+                          "product-answer-v1 flex min-h-11 w-full items-center gap-3 rounded-control border bg-card p-3 text-left disabled:opacity-60",
                           selected
-                            ? "border-foreground bg-muted"
+                            ? "border-primary bg-primary/5"
                             : "hover:bg-muted/50",
                           feedback
                             ? "cursor-default"
@@ -731,7 +733,7 @@ const item =
                           " ",
                         )}
                       >
-                        <span className="font-medium">
+                        <Circle aria-hidden="true" className="size-4 shrink-0" /><span className="font-medium">
                           {
                             option.label
                           }
@@ -750,6 +752,8 @@ const item =
               <div className="grid grid-cols-2 gap-3">
                 <button
                   type="button"
+                  aria-pressed={booleanAnswer === true}
+                  data-selected={booleanAnswer === true}
                   disabled={
                     Boolean(
                       feedback,
@@ -764,20 +768,22 @@ const item =
                     );
                   }}
                   className={[
-                    "rounded-xl border p-5 font-semibold transition",
+                    "product-answer-v1 flex min-h-11 items-center justify-center gap-2 rounded-control border bg-card p-3 font-semibold disabled:opacity-60",
                     booleanAnswer ===
                     true
-                      ? "border-foreground bg-muted"
+                      ? "border-primary bg-primary/5"
                       : "hover:bg-muted/50",
                   ].join(
                     " ",
                   )}
                 >
-                  Vrai
+                  <Circle aria-hidden="true" className="size-4" /> Vrai
                 </button>
 
                 <button
                   type="button"
+                  aria-pressed={booleanAnswer === false}
+                  data-selected={booleanAnswer === false}
                   disabled={
                     Boolean(
                       feedback,
@@ -792,16 +798,16 @@ const item =
                     );
                   }}
                   className={[
-                    "rounded-xl border p-5 font-semibold transition",
+                    "product-answer-v1 flex min-h-11 items-center justify-center gap-2 rounded-control border bg-card p-3 font-semibold disabled:opacity-60",
                     booleanAnswer ===
                     false
-                      ? "border-foreground bg-muted"
+                      ? "border-primary bg-primary/5"
                       : "hover:bg-muted/50",
                   ].join(
                     " ",
                   )}
                 >
-                  Faux
+                  <Circle aria-hidden="true" className="size-4" /> Faux
                 </button>
               </div>
             )}
@@ -810,7 +816,8 @@ const item =
 
             {interactionType ===
               "short_answer" && (
-              <input
+              <Input
+                aria-label={interaction.prompt}
                 type="text"
                 value={
                   shortAnswer
@@ -845,18 +852,19 @@ const item =
                   }
                 }}
                 placeholder="Ta réponse..."
-                className="w-full rounded-xl border bg-background px-4 py-3 outline-none focus:ring-2 focus:ring-ring"
+                className="text-[15px]"
               />
             )}
 
             {/* Feedback */}
 
             {feedback && (
-              <div className="rounded-xl border p-4">
-                <p className="text-lg font-semibold">
+              <div role="status" aria-live="polite" className="product-feedback-v1 rounded-control border p-4" data-correct={feedback.isCorrect}>
+                <p className="flex items-center gap-2 text-lg font-semibold">
+                  {feedback.isCorrect ? <Check aria-hidden="true" className="size-5" /> : <X aria-hidden="true" className="size-5" />}
                   {feedback.isCorrect
-                    ? "✅ Bonne réponse"
-                    : "❌ Pas cette fois"}
+                    ? "Bonne réponse"
+                    : "Pas tout à fait"}
                 </p>
 
                 {feedback.explanation && (
@@ -884,7 +892,7 @@ const item =
             )}
 
             {error && (
-              <p className="text-sm text-destructive">
+              <p role="alert" className="text-sm text-destructive">
                 {error}
               </p>
             )}

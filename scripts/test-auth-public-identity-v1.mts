@@ -154,3 +154,15 @@ if (process.argv.includes("--write-preview")) {
  }
  writeFileSync("/tmp/cpg-step23-preview/routes.json", JSON.stringify(routes));
 }
+
+for (const internal of ["localhost", "127.0.0.1", "0.0.0.0"]) {
+  const url = `http://${internal}:3000/auth/continue`;
+  assert.equal(publicRequestOriginV1(originRequest(codespacesHost, "https", url), true), `https://${codespacesHost}`);
+  assert.equal(publicRequestOriginV1(originRequest(codespacesHost, "https", url), false), `http://${internal}:3000`);
+  for (const host of ["evil.example", `${codespacesHost}:443`, `user@${codespacesHost}`, `${codespacesHost}/path`, `${codespacesHost},proxy`, `two.labels.app.github.dev`, "-bad.app.github.dev"]) {
+    assert.equal(publicRequestOriginV1(originRequest(host, "https", url), true), `http://${internal}:3000`);
+  }
+  for (const protocol of ["http", "ftp", "https,http", "https:"]) assert.equal(publicRequestOriginV1(originRequest(codespacesHost, protocol, url), true), `http://${internal}:3000`);
+}
+assert.equal(publicRequestOriginV1(originRequest("other.app.github.dev", "https", `https://${codespacesHost}/auth/continue`), true), `https://${codespacesHost}`);
+console.log("PASS 26F-0: all internal development hosts, strict Codespaces proxy validation, public origin preservation and production isolation");

@@ -9,6 +9,7 @@ import type { PlayerKnowledgeFactsV1 } from "../lib/progression/player-knowledge
 const { buildPlayerProgressionV1 } = await import("../lib/progression/player-progression-model-v1.ts");
 const { buildPlayerKnowledgeV1 } = await import("../lib/progression/player-knowledge-model-v1.ts");
 const { presentBrainDomains, presentBrainThemes } = await import("../lib/progression/brain-presentation-v1.ts");
+const { BrainDomainContextV2 } = await import("../components/brain/brain-explorer-v2.tsx");
 const { BrainOverview } = await import("../components/brain/brain-overview.tsx");
 const { BrainDomainOverview } = await import("../components/brain/brain-domain-overview.tsx");
 const example: PlayerProgressionV1 = JSON.parse(readFileSync(new URL("../docs/player-progression-v1.example.json", import.meta.url), "utf8"));
@@ -33,12 +34,13 @@ for (const domain of domains) {
   assert.equal(domain.intensityLabel, "Aucune connaissance vue");
 }
 const html = renderToStaticMarkup(React.createElement(BrainOverview, {domains}));
-assert.equal((html.match(/home-domain-card/g) ?? []).length, 7);
-for (const domain of domains) assert.ok(html.includes(`href="${domain.href}"`));
+assert.equal((html.match(/data-domain=/g) ?? []).length, 7);
+assert.doesNotMatch(html, /<dl|Vues|À revoir<|Maîtrisées/);
+for (const domain of domains) assert.ok(renderToStaticMarkup(React.createElement(BrainDomainContextV2, {domain})).includes(`href="${domain.href}"`));
 assert.match(html, /Politique &amp; Institutions/);
 assert.match(html, /Arts &amp; Culture/);
 assert.match(html, /Ton niveau de culture générale en un coup d’œil/);
-assert.doesNotMatch(html, /%|<svg|<img|domainId|mastery|confidence|[0-9a-f]{8}-[0-9a-f-]{27}/i);
+assert.doesNotMatch(html, /<img|<image|domainId|mastery|confidence|[0-9a-f]{8}-[0-9a-f-]{27}/i);
 assert.doesNotMatch(JSON.stringify(domains), /domainId|evidenceCount|snapshots/);
 const knowledgeFacts: PlayerKnowledgeFactsV1 = {user_id: "player", as_of: facts.as_of, nodes: []};
 const base = {knowledge_node_id: "technical-node", slug: "node", title: "Connaissance",
@@ -66,7 +68,10 @@ assert.doesNotMatch(detailHtml, /%|technical-|mastery|confidence/i);
 assert.match(renderToStaticMarkup(React.createElement(BrainDomainOverview, {domain: domains[0], themes: []})), /pas encore rencontré/);
 const renderer = readFileSync(new URL("../components/brain/brain-domain-modules.tsx", import.meta.url), "utf8");
 assert.match(renderer, /VISUAL PLACEHOLDER UNTIL FIGMA BRAIN ASSET/);
-assert.doesNotMatch(renderer, /<svg|<path|<img|\.png|polygon|clipPath/i);
+assert.doesNotMatch(renderer, /<img|<image|\.png|clipPath/i);
+assert.match(html, /<svg[^>]*aria-hidden="true"/);
+assert.equal((html.match(/data-zone=/g) ?? []).length, 7);
+assert.doesNotMatch(html.replace(/<[^>]*>/g, ""), /%/);
 
 state.facts = knowledgeFacts; state.progressionFacts = facts;
 const {default: Page} = await import("../app/protected/brain/page.tsx");

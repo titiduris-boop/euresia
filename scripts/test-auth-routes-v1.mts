@@ -121,3 +121,37 @@ state.username=null;
 assert.equal((await updateSession(request("/auth/username"))).status,200);
 assert.equal((await updateSession(request("/auth/update-password"))).status,200);
 console.log("Step 23 real route/proxy handlers: callback, confirmation, recovery, sanitized next, product states, server ownership, cookie preservation, anonymous and legacy API guards passed");
+
+const savedEnvironment = process.env.NODE_ENV;
+try {
+  process.env.NODE_ENV = "development";
+  const host = "demo-codespace-3000.app.github.dev";
+  for (const internal of ["localhost", "127.0.0.1", "0.0.0.0"]) {
+    const req = (path: string) => new NextRequest(`http://${internal}:3000${path}`, { headers: { "x-forwarded-host": host, "x-forwarded-proto": "https" } });
+    const publicLocation = (response: Response, path: string) => {
+      const target = new URL(response.headers.get("location")!);
+      assert.equal(target.origin, `https://${host}`); assert.equal(target.pathname, path);
+      assert.ok(!["localhost", "127.0.0.1", "0.0.0.0"].includes(target.hostname));
+    };
+    state.user = { id: "server-user" }; state.username = null; state.returnTo = undefined;
+    state.onboarding = true; state.diagnostic = true;
+    publicLocation(await continuation.GET(req("/auth/continue")), "/auth/username");
+    publicLocation(await updateSession(req("/protected")), "/auth/username");
+    state.username = "ChosenPlayer"; state.onboarding = false;
+    publicLocation(await continuation.GET(req("/auth/continue")), "/onboarding");
+    state.onboarding = true; state.diagnostic = false;
+    publicLocation(await continuation.GET(req("/auth/continue")), "/diagnostic");
+    state.diagnostic = true;
+    publicLocation(await continuation.GET(req("/auth/continue")), "/protected");
+    publicLocation(await callback.GET(req("/auth/callback?code=good")), "/protected");
+    publicLocation(await callback.GET(req("/auth/callback?code=good&recovery=1")), "/auth/update-password");
+    publicLocation(await callback.GET(req("/auth/callback")), "/auth/error");
+    publicLocation(await confirm.GET(req("/auth/confirm?token_hash=valid&type=signup")), "/protected");
+    publicLocation(await confirm.GET(req("/auth/confirm")), "/auth/error");
+    state.user = null;
+    publicLocation(await updateSession(req("/protected")), "/auth/login");
+  }
+} finally {
+  if (savedEnvironment === undefined) delete process.env.NODE_ENV; else process.env.NODE_ENV = savedEnvironment;
+}
+console.log("PASS 26F-0 real handlers: login/username/onboarding/diagnostic entry, callback/confirm/error/recovery and proxy retain Codespaces origin");

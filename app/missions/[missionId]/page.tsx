@@ -413,7 +413,7 @@ export default function MissionPage(
   props: PageProps,
 ) {
   return (
-    <main className="mx-auto min-h-screen max-w-2xl space-y-4 px-5 py-8">
+    <main className="mx-auto min-h-screen max-w-[800px] space-y-4 px-4 py-5 sm:px-6">
       <Link className="progression-link" href="/protected">Retour à l’accueil</Link>
       <Suspense
         fallback={

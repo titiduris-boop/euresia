@@ -1,5 +1,8 @@
 "use client";
 
+import { Check } from "lucide-react";
+import { DomainNameIconV1 } from "@/components/design/domain-name-icon-v1";
+
 import {
   useState,
 } from "react";
@@ -204,16 +207,14 @@ export function OnboardingFlow({
   }
 
   return (
-    <main className="mx-auto flex min-h-screen max-w-2xl items-center px-5 py-10">
+    <main className="mx-auto flex min-h-screen max-w-[800px] items-center px-4 py-5 text-sm sm:px-6">
       <div className="w-full">
 
         {/* Progress */}
 
-        <div className="mb-6">
+        <div className="mb-4">
           <div className="flex items-center justify-between text-sm">
-            <p className="font-medium">
-              Culture Point G
-            </p>
+            <h1 className="text-lg font-bold">Culture Point G</h1>
 
             <p className="text-muted-foreground">
               {step} / 2
@@ -221,12 +222,12 @@ export function OnboardingFlow({
           </div>
 
           <div className="mt-3 grid grid-cols-2 gap-2">
-            <div className="h-2 rounded-full bg-foreground" />
+            <div className="h-2 rounded-full bg-primary" />
 
             <div
               className={
                 step === 2
-                  ? "h-2 rounded-full bg-foreground"
+                  ? "h-2 rounded-full bg-primary"
                   : "h-2 rounded-full bg-muted"
               }
             />
@@ -239,12 +240,12 @@ export function OnboardingFlow({
 
         {step === 1 && (
           <Card>
-            <CardHeader>
+            <CardHeader className="p-4">
               <p className="text-sm text-muted-foreground">
                 Faisons connaissance
               </p>
 
-              <CardTitle className="text-3xl">
+              <CardTitle className="text-[28px] leading-tight">
                 Pourquoi veux-tu développer ta culture générale ?
               </CardTitle>
 
@@ -255,7 +256,7 @@ export function OnboardingFlow({
               </p>
             </CardHeader>
 
-            <CardContent className="space-y-3">
+            <CardContent className="space-y-3 px-4 pb-4">
 
               {ONBOARDING_MOTIVATIONS.map(
                 (option) => {
@@ -269,6 +270,8 @@ export function OnboardingFlow({
                         option.value
                       }
                       type="button"
+                      aria-pressed={selected}
+                      data-selected={selected}
                       onClick={() => {
                         setMotivation(
                           option.value,
@@ -279,15 +282,16 @@ export function OnboardingFlow({
                         );
                       }}
                       className={[
-                        "w-full rounded-xl border p-4 text-left transition",
+                        "product-answer-v1 min-h-11 w-full rounded-control border bg-card p-3 text-left",
                         selected
-                          ? "border-foreground bg-muted"
+                          ? "border-primary bg-primary/5"
                           : "hover:bg-muted/50",
                       ].join(
                         " ",
                       )}
                     >
-                      <p className="font-semibold">
+                      <p className="flex items-center gap-2 font-semibold">
+                        {selected && <Check aria-hidden="true" className="size-4" />}
                         {
                           option.label
                         }
@@ -304,7 +308,7 @@ export function OnboardingFlow({
               )}
 
               {error && (
-                <p className="text-sm text-destructive">
+                <p role="alert" className="text-sm text-destructive">
                   {error}
                 </p>
               )}
@@ -338,12 +342,12 @@ export function OnboardingFlow({
 
         {step === 2 && (
           <Card>
-            <CardHeader>
+            <CardHeader className="p-4">
               <p className="text-sm text-muted-foreground">
                 Tes préférences
               </p>
 
-              <CardTitle className="text-3xl">
+              <CardTitle className="text-[28px] leading-tight">
                 Quels domaines t’intéressent le plus ?
               </CardTitle>
 
@@ -354,7 +358,7 @@ export function OnboardingFlow({
               </p>
             </CardHeader>
 
-            <CardContent className="space-y-5">
+            <CardContent className="space-y-4 px-4 pb-4">
 
               <div className="grid gap-3 sm:grid-cols-2">
                 {domains.map(
@@ -380,6 +384,8 @@ export function OnboardingFlow({
                           domain.id
                         }
                         type="button"
+                        aria-pressed={selected}
+                        data-selected={selected}
                         disabled={
                           selectionBlocked
                         }
@@ -389,9 +395,9 @@ export function OnboardingFlow({
                           )
                         }
                         className={[
-                          "flex min-h-24 items-center justify-between gap-4 rounded-xl border p-4 text-left transition",
+                          "product-answer-v1 flex min-h-11 items-center justify-between gap-3 rounded-control border bg-card p-3 text-left",
                           selected
-                            ? "border-foreground bg-muted"
+                            ? "border-primary bg-primary/5"
                             : "hover:bg-muted/50",
                           selectionBlocked
                             ? "cursor-not-allowed opacity-45"
@@ -400,14 +406,14 @@ export function OnboardingFlow({
                           " ",
                         )}
                       >
-                        <span className="font-semibold">
+                        <DomainNameIconV1 name={domain.name} /><span className="min-w-0 flex-1 break-words font-semibold">
                           {
                             domain.name
                           }
                         </span>
 
                         {selected && (
-                          <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-foreground text-sm font-bold text-background">
+                          <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-primary text-sm font-bold text-primary-foreground">
                             {
                               selectionIndex +
                               1
@@ -437,7 +443,7 @@ export function OnboardingFlow({
               </div>
 
               {error && (
-                <p className="text-sm text-destructive">
+                <p role="alert" className="text-sm text-destructive">
                   {error}
                 </p>
               )}
@@ -446,7 +452,7 @@ export function OnboardingFlow({
                 <Button
                   type="button"
                   variant="outline"
-                  className="flex-1"
+                  className="min-w-0 flex-1 h-auto whitespace-normal"
                   disabled={
                     isSubmitting
                   }
@@ -465,7 +471,7 @@ export function OnboardingFlow({
 
                 <Button
                   type="button"
-                  className="flex-1"
+                  className="min-w-0 flex-1 h-auto whitespace-normal"
                   disabled={
                     isSubmitting
                   }
