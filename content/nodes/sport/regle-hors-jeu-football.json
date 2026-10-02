@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "2.0",
   "slug": "regle-hors-jeu-football",
   "title": "Le principe du hors-jeu au football",
   "domain": "Sport",
@@ -79,5 +79,11 @@
       },
       "correction": "Le hors-jeu est défini par la Loi 11 des Lois du Jeu de l'IFAB."
     }
-  ]
+  ],
+  "key_points": [
+    "La position de hors-jeu s’évalue quand un coéquipier joue ou touche le ballon.",
+    "Une position de hors-jeu seule ne suffit pas à constituer une infraction.",
+    "Recevoir directement une touche, un corner ou un coup de pied de but ne crée pas d’infraction de hors-jeu."
+  ],
+  "connections": []
 }

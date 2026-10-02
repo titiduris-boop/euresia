@@ -1,0 +1,96 @@
+{
+  "schema_version": "2.0",
+  "slug": "empire-romain-occident-476",
+  "title": "476 : une fin conventionnelle de l’Empire romain d’Occident",
+  "domain": "Histoire",
+  "theme": "Antiquité tardive",
+  "chapter": "Transformations du monde romain",
+  "knowledge_type": "FACT",
+  "difficulty": 2,
+  "importance": 5,
+  "core_idea": "L’année 476 est conventionnellement retenue comme la fin de l’Empire romain d’Occident, à la suite de la déposition de Romulus Augustule par Odoacre.",
+  "explanation": "Odoacre dépose Romulus Augustule sans installer un nouvel empereur en Occident. Cette date politique fournit un repère chronologique, mais la transformation du monde romain se déroule sur une période plus longue.",
+  "context": "L’Empire d’Orient survit. En Occident, la langue latine et des héritages romains continuent après 476 ; leur maintien et leurs transformations ne signifient pas que le pouvoir impérial occidental subsiste.",
+  "why_it_matters": "Ce repère apprend à distinguer une date conventionnelle d’une transformation historique progressive.",
+  "key_points": [
+    "Odoacre dépose Romulus Augustule en 476.",
+    "Le pouvoir impérial d’Orient survit à cette rupture occidentale.",
+    "Des héritages romains persistent après la fin politique en Occident."
+  ],
+  "memory_hook": "476 : rupture politique en Occident, héritages qui continuent.",
+  "connections": [
+    "chute-constantinople-1453"
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  },
+  "sources": [
+    {
+      "title": "HIST 210 — Lecture 6: Transformation of the Roman Empire",
+      "publisher": "Yale University — Paul Freedman",
+      "url": "https://openmedia.yale.edu/projects/iphone/departments/hist/hist210/transcript06.html",
+      "accessed_at": "2026-10-02"
+    }
+  ],
+  "common_misconception": {
+    "claim": "476 marque la disparition immédiate de toute civilisation romaine.",
+    "correction": "C’est une date conventionnelle de rupture politique en Occident ; les héritages romains se transforment et persistent."
+  },
+  "interactions": [
+    {
+      "slug": "empire-romain-occident-476-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Quel événement explique le choix conventionnel de 476 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La fondation de Rome"
+        },
+        {
+          "id": "b",
+          "text": "La déposition de Romulus Augustule par Odoacre"
+        },
+        {
+          "id": "c",
+          "text": "La prise de Constantinople"
+        },
+        {
+          "id": "d",
+          "text": "Le couronnement de Charlemagne"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "b"
+      },
+      "correction": "La déposition de Romulus Augustule sert de repère pour la fin politique de l’Empire d’Occident. Elle ne résume pas toutes les transformations de cette période."
+    },
+    {
+      "slug": "empire-romain-occident-476-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "En 476, la langue latine et tout héritage romain disparaissent immédiatement en Occident.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. Des héritages romains persistent. Une rupture du pouvoir politique ne supprime pas d’un coup une langue et une culture."
+    },
+    {
+      "slug": "empire-romain-occident-476-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": "Quelle partie de l’Empire romain survit à la rupture occidentale de 476 : l’Orient ou l’Occident ?",
+      "solution": {
+        "accepted_answers": [
+          "Orient",
+          "l’Orient",
+          "Empire romain d’Orient",
+          "l’Empire romain d’Orient"
+        ]
+      },
+      "correction": "L’Empire d’Orient survit. La date de 476 concerne conventionnellement la fin de l’Empire d’Occident."
+    }
+  ]
+}

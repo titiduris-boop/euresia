@@ -37,7 +37,7 @@ for (const mission of tables.missions) {
   assert.equal(steps[0].interaction_id, null);
   // Discovery intentionally evolves to Learning Card V1; duration/order stay frozen.
   const payload = steps[0].public_payload;
-  assert.equal(payload.kind, "learning_card_v1");
+  assert.equal(payload.kind, content.schema_version === "2.0" ? "learning_card_v2" : "learning_card_v1");
   assert.equal(payload.title, content.title);
   assert.equal(payload.body, content.core_idea);
   assert.equal(payload.coreIdea, content.core_idea);

@@ -1,0 +1,95 @@
+{
+  "schema_version": "2.0",
+  "slug": "elasticite-prix-demande",
+  "title": "L’élasticité-prix de la demande",
+  "domain": "Économie",
+  "theme": "Marchés",
+  "chapter": "La sensibilité au prix",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "L’élasticité-prix de la demande mesure la sensibilité de la quantité demandée à une variation du prix.",
+  "explanation": "Elle compare une variation de quantité demandée en pourcentage à une variation de prix en pourcentage. On utilise souvent sa valeur absolue : au-dessus de 1, la demande est dite élastique ; en dessous de 1, elle est dite inélastique.",
+  "context": "Une demande élastique réagit proportionnellement plus au changement de prix. Le terme « inélastique » indique une faible sensibilité relative, et non nécessairement une quantité inchangée.",
+  "why_it_matters": "Cette notion précise l’ampleur d’une réaction au prix, au-delà de sa seule direction.",
+  "key_points": [
+    "Le calcul compare deux variations exprimées en pourcentage.",
+    "En valeur absolue, une élasticité supérieure à 1 indique une demande élastique.",
+    "Une élasticité inférieure à 1 indique une réaction proportionnellement plus faible."
+  ],
+  "memory_hook": "Élasticité : de combien la quantité réagit au prix.",
+  "connections": [
+    "offre-demande-prix"
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  },
+  "sources": [
+    {
+      "title": "5.1 Price Elasticity of Demand and Price Elasticity of Supply",
+      "publisher": "OpenStax — Principles of Economics 3e, Rice University",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/5-1-price-elasticity-of-demand-and-price-elasticity-of-supply",
+      "accessed_at": "2026-10-02"
+    }
+  ],
+  "common_misconception": {
+    "claim": "Une demande inélastique implique toujours une quantité demandée constante.",
+    "correction": "Inélastique signifie une sensibilité proportionnellement faible ; seule une élasticité nulle traduit une absence de réaction."
+  },
+  "interactions": [
+    {
+      "slug": "elasticite-prix-demande-qcm",
+      "type": "QCM",
+      "difficulty": 3,
+      "prompt": "Quelles variations compare l’élasticité-prix de la demande ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Quantité demandée et prix, en pourcentage"
+        },
+        {
+          "id": "b",
+          "text": "Revenu et épargne, en euros"
+        },
+        {
+          "id": "c",
+          "text": "Prix et coût total, en euros"
+        },
+        {
+          "id": "d",
+          "text": "Quantité offerte et nombre de producteurs"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Elle rapporte la variation en pourcentage de la quantité demandée à celle du prix : ce sont des variations relatives."
+    },
+    {
+      "slug": "elasticite-prix-demande-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 3,
+      "prompt": "Une demande dite inélastique ne réagit jamais à une variation du prix.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. Une élasticité inférieure à 1 en valeur absolue traduit une réaction proportionnellement plus faible ; elle peut être non nulle."
+    },
+    {
+      "slug": "elasticite-prix-demande-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Comment qualifie-t-on une demande dont l’élasticité-prix vaut 2 en valeur absolue ?",
+      "solution": {
+        "accepted_answers": [
+          "élastique",
+          "demande élastique",
+          "une demande élastique"
+        ]
+      },
+      "correction": "Elle est élastique : une valeur absolue supérieure à 1 indique une réaction de la quantité proportionnellement plus forte que celle du prix."
+    }
+  ]
+}

@@ -17,13 +17,20 @@ export type LearningCardPayloadV1 = {
   memoryHook?: string;
 };
 
+export type LearningCardPayloadV2 = Omit<LearningCardPayloadV1, "kind"> & {
+  kind: "learning_card_v2";
+  keyPoints: string[];
+  misconception?: { claim: string; correction: string };
+};
+type LearningCardPayload = LearningCardPayloadV1 | LearningCardPayloadV2;
+
 export type LegacyDiscoveryPayload = {
   eyebrow?: string;
   title?: string;
   body?: string;
 };
 
-export type DiscoveryPayload = LearningCardPayloadV1 | LegacyDiscoveryPayload;
+export type DiscoveryPayload = LearningCardPayload | LegacyDiscoveryPayload;
 
 function isLearningCardV1(payload: Record<string, unknown>): payload is LearningCardPayloadV1 {
   return payload.kind === "learning_card_v1"
@@ -32,33 +39,65 @@ function isLearningCardV1(payload: Record<string, unknown>): payload is Learning
     && (payload.memoryHook === undefined || typeof payload.memoryHook === "string");
 }
 
+function isLearningCardV2(payload: Record<string, unknown>): payload is LearningCardPayloadV2 {
+  return payload.kind === "learning_card_v2"
+    && isLearningCardV1({ ...payload, kind: "learning_card_v1" })
+    && Array.isArray(payload.keyPoints) && payload.keyPoints.length >= 3 && payload.keyPoints.length <= 4
+    && payload.keyPoints.every(point => typeof point === "string" && point.trim().length > 0)
+    && (payload.misconception === undefined || (payload.misconception !== null
+      && typeof payload.misconception === "object"
+      && "claim" in payload.misconception && typeof payload.misconception.claim === "string" && payload.misconception.claim.trim().length > 0
+      && "correction" in payload.misconception && typeof payload.misconception.correction === "string" && payload.misconception.correction.trim().length > 0));
+}
+
 type LearningSection = {
   label: string;
   text?: string;
+  points?: string[];
+  misconception?: { claim: string; correction: string };
   emphasis?: boolean;
   memo?: boolean;
 };
 
 type Panel = 1 | 2 | 3;
 
-function learningSections(payload: LearningCardPayloadV1): LearningSection[] {
+function learningSections(payload: LearningCardPayload): LearningSection[] {
   return [
     { label: "À retenir", text: payload.coreIdea, emphasis: true },
+    ...(payload.kind === "learning_card_v2" ? [
+      { label: "Points clés", points: payload.keyPoints },
+    ] : []),
     { label: "Comprendre", text: payload.explanation },
     { label: "Contexte", text: payload.context },
     { label: "Pourquoi c'est important", text: payload.whyItMatters },
+    ...(payload.kind === "learning_card_v2" && payload.misconception ? [
+      { label: "À ne pas confondre", misconception: payload.misconception },
+    ] : []),
     { label: "Mémo", text: payload.memoryHook, memo: true },
   ];
 }
 
 function LearningSections({ sections, headingRef }: { sections: LearningSection[]; headingRef?: Ref<HTMLHeadingElement> }) {
-  return sections.filter(({ text }) => typeof text === "string" && text.trim()).map(({ label, text, emphasis, memo }, index) => (
-    <section key={label} aria-label={label} className={emphasis ? "space-y-2 rounded-lg bg-muted p-4" : memo ? "space-y-2 rounded-lg border p-4" : "space-y-2"}>
-      <h2 ref={index === 0 ? headingRef : undefined} tabIndex={headingRef && index === 0 ? -1 : undefined}
-        className={`text-base font-semibold${headingRef && index === 0 ? " focus-visible:outline focus-visible:outline-2 focus-visible:outline-ring" : ""}`}>{label}</h2>
-      <p className={`whitespace-pre-line text-base leading-7${emphasis ? " font-medium" : ""}`}>{text}</p>
-    </section>
-  ));
+  return sections
+    .filter(({ text, points, misconception }) =>
+      (Array.isArray(points) && points.length > 0)
+      || misconception
+      || (typeof text === "string" && text.trim()))
+    .map(({ label, text, points, misconception, emphasis, memo }, index) => (
+      <section key={label} aria-label={label}
+        className={emphasis ? "space-y-2 rounded-lg bg-muted p-4" : misconception || memo ? "space-y-3 rounded-lg border p-4" : "space-y-2"}>
+        <h2 ref={index === 0 ? headingRef : undefined} tabIndex={headingRef && index === 0 ? -1 : undefined}
+          className={`text-base font-semibold${headingRef && index === 0 ? " focus-visible:outline focus-visible:outline-2 focus-visible:outline-ring" : ""}`}>{label}</h2>
+        {points && <ul className="list-disc space-y-2 pl-5">{points.map((point, i) => <li key={i} className="leading-7">{point}</li>)}</ul>}
+        {misconception && <>
+          <p className="text-base leading-7"><span className="font-medium">Idée reçue : </span>{misconception.claim}</p>
+          <p className="text-base leading-7"><span className="font-medium">Correction : </span>{misconception.correction}</p>
+        </>}
+        {typeof text === "string" && text.trim() && (
+          <p className={`whitespace-pre-line text-base leading-7${emphasis ? " font-medium" : ""}`}>{text}</p>
+        )}
+      </section>
+    ));
 }
 
 function ContinueButton({ onContinue }: { onContinue?: () => void }) {
@@ -71,7 +110,7 @@ function ContinueButton({ onContinue }: { onContinue?: () => void }) {
 
 // Pure panel presentation, also exercised by the static rendering suite.
 export function LearningCardMobilePanel({ payload, panel, onAdvance, onBack, onContinue, headingRef }: {
-  payload: LearningCardPayloadV1;
+  payload: LearningCardPayload;
   panel: Panel;
   onAdvance?: () => void;
   onBack?: () => void;
@@ -79,7 +118,13 @@ export function LearningCardMobilePanel({ payload, panel, onAdvance, onBack, onC
   headingRef?: Ref<HTMLHeadingElement>;
 }) {
   const sections = learningSections(payload);
-  const visibleSections = panel === 1 ? sections.slice(0, 1) : panel === 2 ? sections.slice(1, 2) : sections.slice(2);
+  const understandIndex = sections.findIndex(section => section.label === "Comprendre");
+  const contextIndex = sections.findIndex(section => section.label === "Contexte");
+  const visibleSections = panel === 1
+    ? sections.slice(0, understandIndex)
+    : panel === 2
+      ? sections.slice(understandIndex, contextIndex)
+      : sections.slice(contextIndex);
   return (
     <Card className="min-w-0 break-words [overflow-wrap:anywhere]">
       <CardHeader>
@@ -105,7 +150,7 @@ export function LearningCardMobilePanel({ payload, panel, onAdvance, onBack, onC
   );
 }
 
-export function LearningCardV1({ payload, onContinue }: { payload: LearningCardPayloadV1; onContinue?: () => void }) {
+export function LearningCardV1({ payload, onContinue }: { payload: LearningCardPayload; onContinue?: () => void }) {
   const [panel, setPanel] = useState<Panel>(1);
   const headingRef = useRef<HTMLHeadingElement>(null);
   const shouldFocus = useRef(false);
@@ -149,6 +194,7 @@ export function LearningCardV1({ payload, onContinue }: { payload: LearningCardP
 export function DiscoveryCard({ payload, onContinue }: { payload: unknown; onContinue?: () => void }) {
   const value = payload && typeof payload === "object" && !Array.isArray(payload)
     ? payload as Record<string, unknown> : {};
+  if (isLearningCardV2(value)) return <LearningCardV2 payload={value} onContinue={onContinue} />;
   if (isLearningCardV1(value)) return <LearningCardV1 payload={value} onContinue={onContinue} />;
 
   return (
@@ -165,4 +211,8 @@ export function DiscoveryCard({ payload, onContinue }: { payload: unknown; onCon
       <CardFooter><ContinueButton onContinue={onContinue} /></CardFooter>
     </Card>
   );
+}
+
+export function LearningCardV2({ payload, onContinue }: { payload: LearningCardPayloadV2; onContinue?: () => void }) {
+  return <LearningCardV1 payload={payload} onContinue={onContinue} />;
 }

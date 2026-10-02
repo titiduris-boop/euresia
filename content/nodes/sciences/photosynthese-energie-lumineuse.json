@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "2.0",
   "slug": "photosynthese-energie-lumineuse",
   "title": "Le principe de la photosynthèse",
   "domain": "Sciences",
@@ -80,5 +80,15 @@
       },
       "correction": "La photosynthèse se déroule principalement dans les chloroplastes, organites contenant notamment la chlorophylle."
     }
-  ]
+  ],
+  "key_points": [
+    "Chez les plantes et les algues, la photosynthèse se déroule principalement dans les chloroplastes.",
+    "La chlorophylle absorbe une partie de l’énergie lumineuse.",
+    "Dans la photosynthèse oxygénique, l’oxygène libéré provient de l’eau."
+  ],
+  "connections": [],
+  "common_misconception": {
+    "claim": "L’oxygène libéré par la photosynthèse oxygénique vient du dioxyde de carbone.",
+    "correction": "Dans la photosynthèse oxygénique, l’oxygène libéré provient de la transformation de l’eau."
+  }
 }

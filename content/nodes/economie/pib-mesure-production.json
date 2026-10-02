@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "2.0",
   "slug": "pib-mesure-production",
   "title": "Ce que mesure le PIB",
   "domain": "Économie",
@@ -79,5 +79,15 @@
       },
       "correction": "PIB signifie « produit intérieur brut », un agrégat central de la comptabilité nationale."
     }
-  ]
+  ],
+  "key_points": [
+    "Le PIB mesure l’activité de production sur un territoire pendant une période.",
+    "Il peut être calculé par la production, les dépenses ou les revenus.",
+    "Le PIB ne résume ni le bien-être ni la répartition des revenus."
+  ],
+  "connections": [],
+  "common_misconception": {
+    "claim": "Le PIB mesure complètement le bien-être d’une population.",
+    "correction": "Le PIB mesure l’activité de production ; il ne résume pas le bien-être, la répartition des revenus ou la qualité de l’environnement."
+  }
 }

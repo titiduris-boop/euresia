@@ -1,0 +1,90 @@
+{
+  "schema_version": "2.0",
+  "slug": "parlement-francais-deux-chambres",
+  "title": "Les deux chambres du Parlement français",
+  "domain": "Politique & Institutions",
+  "theme": "Le Parlement",
+  "chapter": "Le bicamérisme français",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 1,
+  "importance": 5,
+  "core_idea": "Le Parlement français est bicaméral : il comprend l’Assemblée nationale et le Sénat.",
+  "explanation": "Le bicamérisme désigne un Parlement composé de deux chambres. L’Assemblée nationale est élue au suffrage universel direct ; le Sénat au suffrage universel indirect.",
+  "context": "Le Sénat représente les collectivités territoriales de la République. Les deux chambres appartiennent au Parlement ; le Gouvernement est une institution distincte.",
+  "why_it_matters": "Identifier ces deux chambres permet de situer les députés et les sénateurs dans l’organisation des institutions.",
+  "key_points": [
+    "L’Assemblée nationale et le Sénat sont les deux chambres parlementaires.",
+    "L’Assemblée nationale est élue au suffrage universel direct.",
+    "Le Sénat est élu au suffrage universel indirect et représente les collectivités territoriales."
+  ],
+  "memory_hook": "Parlement : Assemblée nationale + Sénat.",
+  "connections": [
+    "navette-parlementaire"
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  },
+  "sources": [
+    {
+      "title": "Fiche de synthèse n°1 : L’Assemblée nationale et le Sénat – Caractères généraux du Parlement",
+      "publisher": "Assemblée nationale",
+      "url": "https://www.assemblee-nationale.fr/dyn/synthese/assemblee-nationale-generalites/l-assemblee-nationale-et-le-senat-caracteres-generaux-du-parlement",
+      "accessed_at": "2026-10-02"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "parlement-francais-deux-chambres-qcm",
+      "type": "QCM",
+      "difficulty": 1,
+      "prompt": "Quelle paire constitue le Parlement français ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Assemblée nationale et Gouvernement"
+        },
+        {
+          "id": "b",
+          "text": "Sénat et Conseil constitutionnel"
+        },
+        {
+          "id": "c",
+          "text": "Assemblée nationale et Sénat"
+        },
+        {
+          "id": "d",
+          "text": "Gouvernement et présidence de la République"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "c"
+      },
+      "correction": "Le Parlement réunit l’Assemblée nationale et le Sénat : c’est le sens du bicamérisme français."
+    },
+    {
+      "slug": "parlement-francais-deux-chambres-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 1,
+      "prompt": "Les deux chambres du Parlement français sont élues au suffrage universel direct.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. L’Assemblée nationale est élue au suffrage direct, tandis que le Sénat est élu au suffrage indirect."
+    },
+    {
+      "slug": "parlement-francais-deux-chambres-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 1,
+      "prompt": "Quelle chambre parlementaire représente les collectivités territoriales de la République ?",
+      "solution": {
+        "accepted_answers": [
+          "Sénat",
+          "le Sénat"
+        ]
+      },
+      "correction": "Le Sénat représente les collectivités territoriales. Il forme avec l’Assemblée nationale les deux chambres du Parlement."
+    }
+  ]
+}

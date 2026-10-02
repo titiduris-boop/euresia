@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "2.0",
   "slug": "troisieme-loi-newton-action-reaction",
   "title": "La troisième loi de Newton",
   "domain": "Sciences",
@@ -85,5 +85,15 @@
       },
       "correction": "Il s'agit de la troisième loi de Newton. Elle décrit les forces réciproques exercées par deux objets qui interagissent."
     }
-  ]
+  ],
+  "key_points": [
+    "Les forces d’action-réaction apparaissent simultanément par paires.",
+    "Elles ont la même intensité et des directions opposées.",
+    "Elles agissent sur deux objets différents et ne s’annulent pas sur un même objet."
+  ],
+  "connections": [],
+  "common_misconception": {
+    "claim": "Les forces d’action-réaction se compensent sur le même objet.",
+    "correction": "Les deux forces s’appliquent sur deux objets différents : elles ne s’annulent pas sur un même objet."
+  }
 }

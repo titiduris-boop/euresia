@@ -1,0 +1,90 @@
+{
+  "schema_version": "2.0",
+  "slug": "monnaie-trois-fonctions",
+  "title": "Les trois fonctions de la monnaie",
+  "domain": "Économie",
+  "theme": "Monnaie",
+  "chapter": "Les usages de la monnaie",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 1,
+  "importance": 5,
+  "core_idea": "La monnaie remplit traditionnellement trois fonctions : moyen d’échange, unité de compte et réserve de valeur.",
+  "explanation": "Comme moyen d’échange, elle permet de payer. Comme unité de compte, elle permet d’exprimer et de comparer les prix. Comme réserve de valeur, elle peut être conservée pour un usage ultérieur.",
+  "context": "Ces fonctions décrivent des usages distincts. Afficher un prix et effectuer le paiement mobilisent deux fonctions différentes, même si l’on emploie la même monnaie.",
+  "why_it_matters": "Ces trois repères permettent de comprendre ce que fait la monnaie au-delà de sa forme matérielle.",
+  "key_points": [
+    "Le moyen d’échange sert à effectuer des paiements.",
+    "L’unité de compte sert à exprimer et comparer les prix.",
+    "La réserve de valeur permet de conserver de la monnaie pour plus tard."
+  ],
+  "memory_hook": "Payer, comparer, conserver.",
+  "connections": [
+    "inflation-pouvoir-achat"
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  },
+  "sources": [
+    {
+      "title": "What is money?",
+      "publisher": "Banque centrale européenne (BCE)",
+      "url": "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me-more/html/what_is_money.en.html",
+      "accessed_at": "2026-10-02"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "monnaie-trois-fonctions-qcm",
+      "type": "QCM",
+      "difficulty": 1,
+      "prompt": "Un magasin exprime tous ses prix en euros. Quelle fonction cela illustre-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La réserve de valeur"
+        },
+        {
+          "id": "b",
+          "text": "L’unité de compte"
+        },
+        {
+          "id": "c",
+          "text": "Le moyen d’échange"
+        },
+        {
+          "id": "d",
+          "text": "La fixation d’un taux directeur"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "b"
+      },
+      "correction": "L’euro sert ici d’unité de compte : les prix sont exprimés dans une même unité et peuvent être comparés."
+    },
+    {
+      "slug": "monnaie-trois-fonctions-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 1,
+      "prompt": "Utiliser de la monnaie pour payer un achat illustre sa fonction de moyen d’échange.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Le paiement mobilise la fonction de moyen d’échange ; exprimer le prix relève de l’unité de compte."
+    },
+    {
+      "slug": "monnaie-trois-fonctions-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 1,
+      "prompt": "Quelle fonction est mobilisée quand on conserve de la monnaie pour l’utiliser plus tard ?",
+      "solution": {
+        "accepted_answers": [
+          "réserve de valeur",
+          "la réserve de valeur"
+        ]
+      },
+      "correction": "La réserve de valeur correspond à la conservation de monnaie pour un usage ultérieur, distinct du paiement immédiat."
+    }
+  ]
+}

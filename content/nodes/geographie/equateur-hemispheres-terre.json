@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "2.0",
   "slug": "equateur-hemispheres-terre",
   "title": "L'équateur et les deux hémisphères",
   "domain": "Géographie",
@@ -80,5 +80,13 @@
       },
       "correction": "Il s'agit de l'équateur. Cette ligne imaginaire constitue le parallèle de référence et correspond à une latitude de 0°."
     }
+  ],
+  "key_points": [
+    "L’équateur est un cercle imaginaire à égale distance des pôles.",
+    "Sa latitude est de 0°.",
+    "Il sert de référence pour mesurer les latitudes vers le nord et le sud."
+  ],
+  "connections": [
+    "meridien-greenwich-longitude-zero"
   ]
 }

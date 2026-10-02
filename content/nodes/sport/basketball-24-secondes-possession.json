@@ -1,0 +1,95 @@
+{
+  "schema_version": "2.0",
+  "slug": "basketball-24-secondes-possession",
+  "title": "Le délai de tir de 24 secondes en basketball FIBA",
+  "domain": "Sport",
+  "theme": "Basketball",
+  "chapter": "Le chronomètre des tirs",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 2,
+  "importance": 4,
+  "core_idea": "Dans le basketball à cinq régi par les règles FIBA, une équipe qui prend le contrôle du ballon sur le terrain doit normalement tenter un tir dans les 24 secondes.",
+  "explanation": "Le ballon doit quitter les mains du tireur avant le signal du chronomètre des tirs, puis toucher l’anneau ou entrer dans le panier. Il n’est donc pas nécessaire que le panier soit marqué avant le signal.",
+  "context": "La fiche se réfère à l’article 29 du règlement FIBA 2024. Le délai n’est pas remis à 24 secondes dans toutes les situations : après contact avec l’anneau, si la même équipe reprend le contrôle, il est remis à 14 secondes.",
+  "why_it_matters": "Ce repère permet de comprendre pourquoi une équipe doit tirer rapidement et pourquoi le compteur peut afficher 14 secondes après un rebond offensif.",
+  "key_points": [
+    "Le délai normal pour tenter un tir est de 24 secondes dans ce cadre FIBA.",
+    "Le ballon doit quitter les mains du tireur avant le signal.",
+    "Après son départ, le ballon doit toucher l’anneau ou entrer dans le panier.",
+    "Après contact avec l’anneau et récupération par la même équipe, le compteur repart à 14 secondes."
+  ],
+  "memory_hook": "24 pour tirer ; 14 après anneau et récupération offensive.",
+  "connections": [],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  },
+  "sources": [
+    {
+      "title": "Official Basketball Rules 2024, article 29 (pp. 32–34)",
+      "publisher": "FIBA",
+      "url": "https://assets.fiba.basketball/image/upload/documents-corporate-fiba-official-rules-2024-v10a.pdf",
+      "accessed_at": "2026-10-02"
+    }
+  ],
+  "common_misconception": {
+    "claim": "Chaque récupération du ballon donne toujours 24 nouvelles secondes.",
+    "correction": "La même équipe qui récupère après contact avec l’anneau bénéficie d’une remise à 14 secondes selon l’article 29."
+  },
+  "interactions": [
+    {
+      "slug": "basketball-24-secondes-possession-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Quel délai normal les règles FIBA donnent-elles à une équipe prenant le contrôle du ballon sur le terrain pour tenter un tir ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "8 secondes"
+        },
+        {
+          "id": "b",
+          "text": "14 secondes"
+        },
+        {
+          "id": "c",
+          "text": "24 secondes"
+        },
+        {
+          "id": "d",
+          "text": "30 secondes"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "c"
+      },
+      "correction": "Le délai normal est de 24 secondes. Des situations particulières prévues à l’article 29 donnent lieu à une remise à 14 secondes."
+    },
+    {
+      "slug": "basketball-24-secondes-possession-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Un tir doit obligatoirement être entré dans le panier avant le signal des 24 secondes pour respecter ce délai.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. Le ballon doit quitter les mains avant le signal, puis toucher l’anneau ou entrer dans le panier. Le signal peut retentir pendant son trajet."
+    },
+    {
+      "slug": "basketball-24-secondes-possession-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": "Après un tir qui touche l’anneau, la même équipe récupère le ballon. À combien de secondes le chronomètre des tirs est-il remis selon la FIBA ?",
+      "solution": {
+        "accepted_answers": [
+          "14",
+          "14 secondes",
+          "quatorze",
+          "quatorze secondes"
+        ]
+      },
+      "correction": "Il est remis à 14 secondes lorsque la même équipe reprend le contrôle après contact avec l’anneau, et non à un nouveau délai de 24 secondes."
+    }
+  ]
+}

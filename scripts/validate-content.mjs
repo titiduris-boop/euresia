@@ -1,5 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
+import { pathToFileURL } from "node:url";
+import { loadContentCatalog, catalogErrors, validateV2Fields } from "./content/catalog-v2.mjs";
 
 const ALLOWED_DOMAINS = new Set([
   "Histoire",
@@ -524,17 +526,16 @@ function validateInteractions(
   );
 }
 
-function validateContent(
+export function validateContent(
   content,
 ) {
   const errors = [];
 
   if (
-    content?.schema_version !==
-    "1.0"
+    !["1.0", "2.0"].includes(content?.schema_version)
   ) {
     errors.push(
-      'schema_version must be "1.0"',
+      'schema_version must be "1.0" or "2.0"',
     );
   }
 
@@ -672,10 +673,11 @@ function validateContent(
     errors,
   );
 
+  if (content?.schema_version === "2.0") errors.push(...validateV2Fields(content));
   return errors;
 }
 
-function main() {
+async function main() {
   const filePath =
     process.argv[2];
 
@@ -732,10 +734,17 @@ function main() {
     process.exit(1);
   }
 
-  const errors =
-    validateContent(
-      content,
-    );
+  const catalogue = loadContentCatalog();
+  // Replace the on-disk version for temporary approval files and standalone checks.
+  const originalPath = absolutePath.replace(/\.review-tmp$/, "");
+  const contents = catalogue.filter(({file}) => file !== originalPath).map(({content: node}) => node);
+  contents.push(content);
+  const { auditQuality } = await import('./content/quality-gates-v2.mjs');
+  const errors = [...new Set([
+    ...validateContent(content),
+    ...catalogErrors(contents).filter(issue => issue.slug === content.slug).map(issue => issue.message),
+    ...auditQuality(contents).issues.filter(issue => issue.slug === content.slug && issue.severity === 'ERROR').map(issue => `${issue.code}: ${issue.message}`),
+  ])];
 
   if (
     errors.length > 0
@@ -793,4 +802,4 @@ function main() {
   );
 }
 
-main();
+if (process.argv[1] && import.meta.url === pathToFileURL(path.resolve(process.argv[1])).href) main();

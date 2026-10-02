@@ -1,0 +1,93 @@
+{
+  "schema_version": "2.0",
+  "slug": "renaissance-humanisme-redecouverte-antiquite",
+  "title": "L’humanisme et les textes antiques",
+  "domain": "Arts & Culture",
+  "theme": "Histoire des idées",
+  "chapter": "L’humanisme de la Renaissance",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 2,
+  "importance": 5,
+  "core_idea": "L’humanisme de la Renaissance s’appuie notamment sur une étude renouvelée et la redécouverte des textes grecs et latins de l’Antiquité.",
+  "explanation": "Les humanistes travaillent les textes anciens et leur langue. Ce retour aux sources nourrit la réflexion et l’éducation. Il ne définit pas à lui seul tous les arts ni tous les changements de la Renaissance.",
+  "context": "L’intérêt pour les lettres antiques participe à un mouvement intellectuel plus large. L’humanisme ne se réduit pas à l’admiration des bâtiments ou des sculptures antiques.",
+  "why_it_matters": "Cette distinction aide à comprendre un courant intellectuel sans le confondre avec l’ensemble d’une période artistique.",
+  "key_points": [
+    "Les textes grecs et latins sont des références majeures pour les humanistes.",
+    "L’étude des langues accompagne le travail sur les textes.",
+    "L’éducation fait partie des préoccupations de ce courant intellectuel."
+  ],
+  "memory_hook": "Humanisme : revenir aux textes pour nourrir la pensée.",
+  "connections": [
+    "invention-imprimerie-gutenberg",
+    "odyssee-homere"
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  },
+  "sources": [
+    {
+      "title": "Renaissance and Humanism in Europe in the 15th and 16th centuries",
+      "publisher": "Musée protestant",
+      "url": "https://museeprotestant.org/en/notice/renaissance-and-humanism-in-europe-in-the-15th-and-16th-centuries/",
+      "accessed_at": "2026-10-02"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "renaissance-humanisme-redecouverte-antiquite-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Quelle démarche illustre le mieux l’humanisme de la Renaissance ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Étudier à nouveau des textes grecs et latins"
+        },
+        {
+          "id": "b",
+          "text": "Copier uniquement les fortifications médiévales"
+        },
+        {
+          "id": "c",
+          "text": "Écarter les textes anciens de l’enseignement"
+        },
+        {
+          "id": "d",
+          "text": "Limiter l’étude de l’Antiquité aux bâtiments"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "L’humanisme accorde une place importante aux textes et aux langues antiques, qui nourrissent la pensée et l’éducation."
+    },
+    {
+      "slug": "renaissance-humanisme-redecouverte-antiquite-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "L’humanisme suffit à définir tous les phénomènes artistiques de la Renaissance.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. C’est un courant intellectuel : son travail sur les textes ne résume pas l’ensemble des arts et des transformations de la Renaissance."
+    },
+    {
+      "slug": "renaissance-humanisme-redecouverte-antiquite-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": "Quel domaine de formation des personnes les humanistes cherchent-ils notamment à renouveler ?",
+      "solution": {
+        "accepted_answers": [
+          "éducation",
+          "l’éducation",
+          "enseignement",
+          "l’enseignement"
+        ]
+      },
+      "correction": "L’éducation fait partie de leurs préoccupations. Le travail sur les textes anciens nourrit aussi une réflexion sur la formation des personnes."
+    }
+  ]
+}

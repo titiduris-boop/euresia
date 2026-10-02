@@ -1,0 +1,334 @@
+{
+  "step": "24E",
+  "checkpoint": "batch-01",
+  "as_of": "2026-10-02",
+  "target_total": 350,
+  "batch_size": 10,
+  "current_total": 60,
+  "approved": 50,
+  "pending": 10,
+  "inventory_gap": 290,
+  "approved_gap": 300,
+  "remaining_creation_batches": 29,
+  "policy": [
+    "Au plus 10 nouveaux sujets par batch ; aucun remplacement silencieux en cas de source non vérifiée.",
+    "Source ouverte et soutien du fait central vérifié avant création.",
+    "Toute nouvelle fiche reste pending, reviewed_by et reviewed_at à null.",
+    "Review éditoriale humaine obligatoire avant approval ; sourcing Codex ne vaut pas approval.",
+    "Validation et audit sans hard error avant passage au batch suivant.",
+    "Aucune génération des 290 fiches restantes à ce checkpoint."
+  ],
+  "difficulty_target_per_domain": {
+    "1": 10,
+    "2": 15,
+    "3": 15,
+    "4": 7,
+    "5": 3
+  },
+  "importance_target_per_domain": {
+    "3": 5,
+    "4": 20,
+    "5": 25
+  },
+  "allocation_note": "Cibles éditoriales indicatives pour 50 fiches par domaine, pas des quotas automatiques : ne pas modifier une difficulté ou une importance pour équilibrer les comptes.",
+  "domains": [
+    {
+      "domain": "Histoire",
+      "current": 9,
+      "approved": 8,
+      "pending": 1,
+      "target": 50,
+      "gap": 41,
+      "approved_gap": 42,
+      "difficulty": {
+        "2": 4,
+        "3": 3,
+        "4": 1,
+        "5": 1
+      },
+      "importance": {
+        "3": 1,
+        "4": 2,
+        "5": 6
+      },
+      "current_themes": {
+        "Antiquité tardive": 1,
+        "Décolonisation": 1,
+        "Guerre froide": 1,
+        "Histoire du livre": 1,
+        "Mondes antiques": 1,
+        "Moyen Âge": 1,
+        "Moyen Âge et Renaissance": 1,
+        "Réformes religieuses": 1,
+        "Révolution française": 1
+      },
+      "principal_themes": [
+        "Antiquité et civilisations",
+        "Moyen Âge",
+        "Époque moderne",
+        "Révolutions et industrialisation",
+        "Histoire contemporaine et décolonisations"
+      ],
+      "underrepresented": [
+        "Histoire de l’Afrique, de l’Asie et des Amériques",
+        "Histoire sociale, économique et des sciences",
+        "Repères structurants antérieurs au XIXe siècle"
+      ]
+    },
+    {
+      "domain": "Géographie",
+      "current": 9,
+      "approved": 8,
+      "pending": 1,
+      "target": 50,
+      "gap": 41,
+      "approved_gap": 42,
+      "difficulty": {
+        "1": 2,
+        "2": 3,
+        "3": 2,
+        "4": 2
+      },
+      "importance": {
+        "4": 6,
+        "5": 3
+      },
+      "current_themes": {
+        "Afrique": 1,
+        "Climats": 1,
+        "Fleuves du monde": 1,
+        "Population": 1,
+        "Reliefs et tectonique": 1,
+        "Repères terrestres": 2,
+        "Risques naturels": 1,
+        "Tectonique": 1
+      },
+      "principal_themes": [
+        "Repères et cartes",
+        "Reliefs et tectonique",
+        "Climats et milieux",
+        "Populations et urbanisation",
+        "Régions du monde"
+      ],
+      "underrepresented": [
+        "Océans et hydrologie hors du Nil",
+        "Géographie humaine et villes",
+        "Amériques, Asie et Océanie hors des seuls risques naturels"
+      ]
+    },
+    {
+      "domain": "Sciences",
+      "current": 10,
+      "approved": 8,
+      "pending": 2,
+      "target": 50,
+      "gap": 40,
+      "approved_gap": 42,
+      "difficulty": {
+        "1": 1,
+        "2": 3,
+        "3": 3,
+        "4": 1,
+        "5": 2
+      },
+      "importance": {
+        "4": 4,
+        "5": 6
+      },
+      "current_themes": {
+        "Astronomie": 2,
+        "Biologie végétale": 1,
+        "Chimie": 1,
+        "Génétique": 1,
+        "Physique": 3,
+        "Thermodynamique": 1,
+        "Évolution": 1
+      },
+      "principal_themes": [
+        "Physique et unités",
+        "Astronomie",
+        "Chimie",
+        "Biologie et évolution",
+        "Écologie et méthode scientifique"
+      ],
+      "underrepresented": [
+        "Chimie au-delà du pH",
+        "Écologie et cycles naturels",
+        "Méthode scientifique et mesure",
+        "Fonctions du vivant hors génétique et photosynthèse"
+      ]
+    },
+    {
+      "domain": "Arts & Culture",
+      "current": 9,
+      "approved": 8,
+      "pending": 1,
+      "target": 50,
+      "gap": 41,
+      "approved_gap": 42,
+      "difficulty": {
+        "1": 2,
+        "2": 3,
+        "3": 2,
+        "4": 2
+      },
+      "importance": {
+        "3": 1,
+        "4": 3,
+        "5": 5
+      },
+      "current_themes": {
+        "Art moderne": 1,
+        "Cinéma": 1,
+        "Histoire de la musique": 1,
+        "Histoire des idées": 1,
+        "Littérature antique": 1,
+        "Musique classique": 1,
+        "Peinture moderne": 1,
+        "Renaissance": 1,
+        "Techniques narratives": 1
+      },
+      "principal_themes": [
+        "Arts visuels et architecture",
+        "Littératures",
+        "Musique",
+        "Cinéma",
+        "Histoire des idées et patrimoine"
+      ],
+      "underrepresented": [
+        "Cultures et œuvres hors Europe occidentale",
+        "Architecture",
+        "Théâtre et arts de la scène",
+        "Littératures hors des seuls Homère et courant de conscience"
+      ]
+    },
+    {
+      "domain": "Économie",
+      "current": 8,
+      "approved": 6,
+      "pending": 2,
+      "target": 50,
+      "gap": 42,
+      "approved_gap": 44,
+      "difficulty": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 2
+      },
+      "importance": {
+        "4": 4,
+        "5": 4
+      },
+      "current_themes": {
+        "Commerce international": 1,
+        "Finance": 1,
+        "Macroéconomie": 1,
+        "Marchés": 2,
+        "Monnaie": 1,
+        "Politique monétaire": 1,
+        "Prix": 1
+      },
+      "principal_themes": [
+        "Marchés et prix",
+        "Monnaie et finance",
+        "Production et croissance",
+        "Travail et revenus",
+        "Échanges et politiques économiques"
+      ],
+      "underrepresented": [
+        "Emploi et chômage",
+        "Entreprises et productivité",
+        "Finances publiques et fiscalité",
+        "Externalités et biens publics"
+      ]
+    },
+    {
+      "domain": "Politique & Institutions",
+      "current": 8,
+      "approved": 6,
+      "pending": 2,
+      "target": 50,
+      "gap": 42,
+      "approved_gap": 44,
+      "difficulty": {
+        "1": 1,
+        "2": 2,
+        "3": 2,
+        "4": 2,
+        "5": 1
+      },
+      "importance": {
+        "4": 1,
+        "5": 7
+      },
+      "current_themes": {
+        "Conseil constitutionnel": 2,
+        "Contrôle parlementaire": 1,
+        "Le Gouvernement": 1,
+        "Le Parlement": 2,
+        "Le Premier ministre": 1,
+        "Principes constitutionnels": 1
+      },
+      "principal_themes": [
+        "Principes constitutionnels",
+        "Institutions françaises",
+        "Droit et justice",
+        "Citoyenneté et élections",
+        "Institutions européennes et internationales"
+      ],
+      "underrepresented": [
+        "Élections et participation civique",
+        "Institutions locales",
+        "Union européenne et organisations internationales",
+        "Droits fondamentaux hors contrôle constitutionnel"
+      ]
+    },
+    {
+      "domain": "Sport",
+      "current": 7,
+      "approved": 6,
+      "pending": 1,
+      "target": 50,
+      "gap": 43,
+      "approved_gap": 44,
+      "difficulty": {
+        "1": 2,
+        "2": 3,
+        "3": 2
+      },
+      "importance": {
+        "3": 1,
+        "4": 4,
+        "5": 2
+      },
+      "current_themes": {
+        "Athlétisme": 2,
+        "Basketball": 1,
+        "Cyclisme": 1,
+        "Football": 1,
+        "Olympisme": 1,
+        "Tennis": 1
+      },
+      "principal_themes": [
+        "Olympisme et histoire",
+        "Sports collectifs",
+        "Athlétisme",
+        "Sports de raquette",
+        "Sports aquatiques et gymnastique"
+      ],
+      "underrepresented": [
+        "Sports aquatiques",
+        "Gymnastique",
+        "Sports collectifs hors football et basketball",
+        "Sport féminin, paralympisme et règles transversales"
+      ]
+    }
+  ],
+  "next_batch_guidance": [
+    "Prioriser Sport (7), puis Économie et Politique & Institutions (8 chacun), tout en gardant une diversité de domaines.",
+    "Choisir les sujets dans les sous-représentations, comparer titres/idées/interactions au catalogue avant sourcing.",
+    "Chaque batch passe le même gate ; un sujet refusé reste tracé et ne compte pas comme une fiche créée.",
+    "Recalculer les comptes après chaque batch ; 29 batches de 10 n’est valable que si tous les sujets passent."
+  ]
+}

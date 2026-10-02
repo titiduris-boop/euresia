@@ -1,0 +1,96 @@
+{
+  "schema_version": "2.0",
+  "slug": "mercure-planete-plus-proche-soleil",
+  "title": "Mercure, première planète depuis le Soleil",
+  "domain": "Sciences",
+  "theme": "Astronomie",
+  "chapter": "Les planètes du Système solaire",
+  "knowledge_type": "FACT",
+  "difficulty": 1,
+  "importance": 5,
+  "core_idea": "Mercure est la planète du Système solaire dont l’orbite est la plus proche du Soleil.",
+  "explanation": "Mercure occupe le premier rang des planètes depuis le Soleil. Sa distance moyenne au Soleil est d’environ 58 millions de kilomètres. Elle effectue une révolution en environ 88 jours terrestres.",
+  "context": "La proximité du Soleil ne suffit pas à déterminer la température d’une planète : Vénus, avec son atmosphère dense, est plus chaude que Mercure.",
+  "why_it_matters": "Ce repère aide à situer les planètes et à distinguer distance au Soleil, durée de révolution et température.",
+  "key_points": [
+    "Mercure est à environ 58 millions de kilomètres du Soleil en moyenne.",
+    "Son tour du Soleil dure environ 88 jours terrestres.",
+    "Vénus est plus chaude malgré sa plus grande distance au Soleil."
+  ],
+  "memory_hook": "Mercure : première depuis le Soleil, mais pas la plus chaude.",
+  "connections": [
+    "revolution-terre-autour-soleil"
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  },
+  "sources": [
+    {
+      "title": "Mercury Facts",
+      "publisher": "NASA Science",
+      "url": "https://science.nasa.gov/mercury/facts/",
+      "accessed_at": "2026-10-02"
+    }
+  ],
+  "common_misconception": {
+    "claim": "La planète la plus proche du Soleil est forcément la plus chaude.",
+    "correction": "Vénus est plus chaude que Mercure grâce à son atmosphère dense."
+  },
+  "interactions": [
+    {
+      "slug": "mercure-planete-plus-proche-soleil-qcm",
+      "type": "QCM",
+      "difficulty": 1,
+      "prompt": "Quelle planète arrive en premier lorsqu’on part du Soleil vers les planètes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vénus"
+        },
+        {
+          "id": "b",
+          "text": "La Terre"
+        },
+        {
+          "id": "c",
+          "text": "Mercure"
+        },
+        {
+          "id": "d",
+          "text": "Mars"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "c"
+      },
+      "correction": "Mercure est la première planète depuis le Soleil ; sa distance moyenne à celui-ci est d’environ 58 millions de kilomètres."
+    },
+    {
+      "slug": "mercure-planete-plus-proche-soleil-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 1,
+      "prompt": "Être la planète la plus proche du Soleil fait de Mercure la planète la plus chaude.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. Vénus est plus chaude grâce à son atmosphère dense : la distance au Soleil ne détermine pas seule la température."
+    },
+    {
+      "slug": "mercure-planete-plus-proche-soleil-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 1,
+      "prompt": "Combien de jours terrestres environ dure une révolution de Mercure autour du Soleil ?",
+      "solution": {
+        "accepted_answers": [
+          "88",
+          "88 jours",
+          "88 jours terrestres",
+          "environ 88 jours"
+        ]
+      },
+      "correction": "Mercure accomplit un tour du Soleil en environ 88 jours terrestres. Il s’agit de sa révolution, et non de sa rotation sur elle-même."
+    }
+  ]
+}

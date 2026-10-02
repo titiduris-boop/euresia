@@ -1,0 +1,91 @@
+{
+  "schema_version": "2.0",
+  "slug": "dorsale-medio-atlantique-divergence-plaques",
+  "title": "La dorsale médio-atlantique, une limite divergente",
+  "domain": "Géographie",
+  "theme": "Tectonique",
+  "chapter": "Limites de plaques",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 2,
+  "importance": 5,
+  "core_idea": "La dorsale médio-atlantique marque une limite divergente, où des plaques tectoniques s’écartent.",
+  "explanation": "Cette dorsale est en grande partie sous-marine, dans l’océan Atlantique. Les plaques y s’éloignent l’une de l’autre. Elle est aussi une zone de séismes.",
+  "context": "L’Islande se situe sur la dorsale. Cet exemple aide à distinguer une limite divergente d’une limite où les plaques convergent.",
+  "why_it_matters": "Comprendre le mouvement relatif des plaques permet de lire une carte tectonique et de situer certaines zones sismiques.",
+  "key_points": [
+    "À une limite divergente, les plaques s’éloignent l’une de l’autre.",
+    "La majeure partie de la dorsale se trouve sous l’eau.",
+    "L’Islande se situe sur la dorsale médio-atlantique."
+  ],
+  "memory_hook": "Divergence : les plaques prennent leurs distances.",
+  "connections": [
+    "formation-himalaya-collision-plaques",
+    "ceinture-feu-pacifique"
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  },
+  "sources": [
+    {
+      "title": "Where do earthquakes occur?",
+      "publisher": "U.S. Geological Survey (USGS)",
+      "url": "https://www.usgs.gov/faqs/where-do-earthquakes-occur?cat=Health&page=2&rc=1",
+      "accessed_at": "2026-10-02"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "dorsale-medio-atlantique-divergence-plaques-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Quel mouvement caractérise les plaques de part et d’autre de la dorsale médio-atlantique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elles se rapprochent"
+        },
+        {
+          "id": "b",
+          "text": "Elles s’écartent"
+        },
+        {
+          "id": "c",
+          "text": "Elles restent immobiles"
+        },
+        {
+          "id": "d",
+          "text": "Elles coulissent sans s’écarter"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "b"
+      },
+      "correction": "La dorsale correspond à une limite divergente : les plaques s’écartent, au lieu de converger ou de seulement coulisser."
+    },
+    {
+      "slug": "dorsale-medio-atlantique-divergence-plaques-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "La majeure partie de la dorsale médio-atlantique est émergée.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. Elle est principalement sous-marine ; l’Islande constitue un repère émergé situé sur cette dorsale."
+    },
+    {
+      "slug": "dorsale-medio-atlantique-divergence-plaques-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": "Quel pays insulaire se situe sur la dorsale médio-atlantique ?",
+      "solution": {
+        "accepted_answers": [
+          "Islande",
+          "l’Islande"
+        ]
+      },
+      "correction": "L’Islande se trouve sur la dorsale médio-atlantique, une zone de divergence où des séismes se produisent."
+    }
+  ]
+}
