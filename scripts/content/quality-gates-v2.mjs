@@ -11,6 +11,25 @@ function similarity(a, b) {
   return union.size ? [...left].filter(word => right.has(word)).length / union.size : 0;
 }
 
+// Mirror app/api/attempts/route.ts without changing the frozen runtime.
+export const normalizeRuntimeAnswer = value => value.trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/\s+/g, ' ');
+
+export function classifyAcceptedAnswers(answers) {
+  const seen = new Map();
+  const technicalDuplicates = [];
+  const retained = [];
+  for (const answer of answers) {
+    const key = normalizeRuntimeAnswer(answer);
+    if (seen.has(key)) technicalDuplicates.push({ retained: seen.get(key), redundant: answer });
+    else { seen.set(key, answer); retained.push(answer); }
+  }
+  const linguisticVariants = [];
+  for (let i = 0; i < retained.length; i++) for (let j = i + 1; j < retained.length; j++) {
+    if (normalizeText(retained[i]) === normalizeText(retained[j])) linguisticVariants.push([retained[i], retained[j]]);
+  }
+  return { technicalDuplicates, linguisticVariants };
+}
+
 // Stable ordering and no wall clock, network, mutation or approval side effects.
 export function auditQuality(nodes) {
   const issues = [];
@@ -42,8 +61,9 @@ export function auditQuality(nodes) {
         if (new Set(options).size !== options.length) add(node, 'ERROR', 'DUPLICATE_OPTIONS', 'QCM options repeat after normalization');
       }
       if (interaction.type === 'SHORT_ANSWER' && Array.isArray(interaction.solution?.accepted_answers)) {
-        const answers = interaction.solution.accepted_answers.map(normalizeText);
-        if (new Set(answers).size !== answers.length) add(node, 'WARNING', 'REDUNDANT_ANSWERS', 'Accepted answers include normalized duplicates');
+        const { technicalDuplicates, linguisticVariants } = classifyAcceptedAnswers(interaction.solution.accepted_answers);
+        if (technicalDuplicates.length) add(node, 'WARNING', 'REDUNDANT_ANSWERS', `${interaction.slug}: duplicates under runtime normalization: ${JSON.stringify(technicalDuplicates)}`);
+        if (linguisticVariants.length) add(node, 'INFO', 'ACCEPTED_LINGUISTIC_VARIANTS', `${interaction.slug}: distinct runtime spellings intentionally accepted: ${JSON.stringify(linguisticVariants)}`);
       }
     }
     if (Array.isArray(node.key_points) && node.key_points.some(point => typeof point === 'string' && point.length > 240)) add(node, 'WARNING', 'LONG_KEY_POINT', 'A key point exceeds 240 characters');

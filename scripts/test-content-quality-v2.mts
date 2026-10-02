@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { auditQuality, renderQualityReport } from './content/quality-gates-v2.mjs';
+import { auditQuality, renderQualityReport, classifyAcceptedAnswers, normalizeRuntimeAnswer } from './content/quality-gates-v2.mjs';
 import { loadContentCatalog } from './content/catalog-v2.mjs';
 const nodes = loadContentCatalog().map(entry => entry.content);
 const before = structuredClone(nodes);
@@ -41,3 +41,25 @@ assert.ok(auditQuality([optional]).issues.some(i => i.severity === 'INFO' && i.c
 const verbose = {...optional,key_points:['x'.repeat(241),'second point','third point']};
 assert.ok(auditQuality([verbose]).issues.some(i => i.severity === 'WARNING' && i.code === 'LONG_KEY_POINT'));
 console.log('Quality Gates V2 PASS: approved zero errors, invalid fixtures, probable duplicates, deterministic report, optional fields and immutability');
+
+// Quality normalization must follow the actual correction engine, not editorial punctuation stripping.
+const { readFileSync } = await import('node:fs');
+const route = readFileSync(new URL('../app/api/attempts/route.ts', import.meta.url), 'utf8');
+const functionSource = route.split('function normalizeAnswer(')[1].split('function validateAnswer(')[0];
+const runtimeNormalize = new Function('value', functionSource.slice(functionSource.indexOf('{') + 1, functionSource.lastIndexOf('}')));
+for (const answer of [" ÉQUATEUR ", "l'équateur", 'l equateur', '42,195', '42.195', 'vingt-neuf', 'vingt neuf', 'a  b', "Conseil d’État", "Conseil d'Etat"]) {
+  assert.equal(normalizeRuntimeAnswer(answer), runtimeNormalize(answer));
+}
+assert.deepEqual(classifyAcceptedAnswers(['Équateur', 'equateur', 'EQUATEUR']).technicalDuplicates,
+  [{retained:'Équateur', redundant:'equateur'}, {retained:'Équateur', redundant:'EQUATEUR'}]);
+assert.deepEqual(classifyAcceptedAnswers(["l'équateur", 'l equateur']).linguisticVariants, [["l'équateur", 'l equateur']]);
+assert.equal(classifyAcceptedAnswers(['42,195', '42.195']).technicalDuplicates.length, 0);
+assert.equal(classifyAcceptedAnswers(['offre', "l'offre"]).technicalDuplicates.length, 0);
+const answersFixture = structuredClone(node);
+const short = answersFixture.interactions.find((i: {type: string}) => i.type === 'SHORT_ANSWER');
+short.solution.accepted_answers = ['Équateur', 'equateur'];
+assert.ok(auditQuality([answersFixture]).issues.some(i => i.code === 'REDUNDANT_ANSWERS' && i.severity === 'WARNING'));
+short.solution.accepted_answers = ["l'équateur", 'l equateur'];
+assert.ok(!auditQuality([answersFixture]).issues.some(i => i.code === 'REDUNDANT_ANSWERS'));
+assert.ok(auditQuality([answersFixture]).issues.some(i => i.code === 'ACCEPTED_LINGUISTIC_VARIANTS' && i.severity === 'INFO'));
+console.log('Runtime normalization parity and technical/linguistic distinction PASS');
