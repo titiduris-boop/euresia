@@ -34,11 +34,15 @@ for (const {content} of loadApprovedContent()) {
   for (const panel of [1,2,3] as const) {
     const rendered = renderToStaticMarkup(React.createElement(LearningCardMobilePanel,{payload,panel}));
     assert.ok(rendered.includes(`${panel} / 3`));
-    assert.equal(rendered.includes('aria-label="Points clés"'), panel === 2);
-    if (panel === 2) for (const point of payload.keyPoints) assert.ok(rendered.includes(escape(point)));
+    assert.equal(rendered.includes('aria-label="Points clés"'), panel === 1);
+    if (panel === 1) for (const point of payload.keyPoints) assert.ok(rendered.includes(escape(point)));
+    assert.equal(rendered.includes('aria-label="Comprendre"'), panel === 2);
     if (payload.misconception) {
-      assert.equal(rendered.includes('aria-label="Idée reçue"'), panel === 2);
-      if (panel === 2) assert.ok(rendered.includes(escape(payload.misconception.correction)));
+      assert.equal(rendered.includes('aria-label="À ne pas confondre"'), panel === 3);
+      if (panel === 3) {
+        assert.ok(rendered.includes(escape(payload.misconception.claim)));
+        assert.ok(rendered.includes(escape(payload.misconception.correction)));
+      }
     }
   }
   assert.deepEqual(content,before);
