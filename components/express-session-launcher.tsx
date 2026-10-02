@@ -1,5 +1,7 @@
 "use client";
 
+import { Zap } from "lucide-react";
+
 import {
   useState,
   useRef,
@@ -89,25 +91,28 @@ export function ExpressSessionLauncher({ variant = "default", hasActiveSession =
   }
 
   return (
-    <Card className={variant === "home" ? "home-session-card shadow-none" : undefined}>
-      <CardHeader>
+    <Card className={variant === "home" ? "home-session-card rounded-card bg-elevated shadow-elevated" : undefined}>
+      <CardHeader className={variant === "home" ? "space-y-1 p-4 pb-2 lg:p-5 lg:pb-3" : undefined}>
         <CardTitle className="text-2xl sm:text-3xl">
-          <h2>⚡ Ta session du jour</h2>
+          <h2 className={variant === "home" ? "flex items-center gap-2 text-xl leading-tight" : undefined}>
+            {variant === "home" ? <span className="home-session-icon inline-flex size-8 shrink-0 items-center justify-center rounded-control"><Zap aria-hidden="true" className="size-[18px]" /></span> : "⚡ "}
+            Ta session du jour
+          </h2>
         </CardTitle>
 
-        <CardDescription>
+        <CardDescription className={variant === "home" ? "sr-only" : undefined}>
           Une courte session
         </CardDescription>
       </CardHeader>
 
-      <CardContent className="space-y-5">
+      <CardContent className={variant === "home" ? "flex flex-col gap-2 p-4 pt-0 text-sm leading-[1.45] lg:p-5 lg:pt-0 lg:gap-3" : "space-y-5"}>
         <p className="text-muted-foreground">
           Une session adaptée à ce que
           tu dois consolider, apprendre
           ou découvrir maintenant.
         </p>
 
-        <p className="text-sm text-muted-foreground">{hasActiveSession ? "Ta session en cours t’attend. Tu reprendras la mission à poursuivre." : "Si une session est déjà en cours, elle sera reprise automatiquement."}</p>
+        <p className={variant === "home" ? "text-xs leading-snug text-muted-foreground" : "text-sm text-muted-foreground"}>{hasActiveSession ? "Ta session en cours t’attend. Tu reprendras la mission à poursuivre." : "Si une session est déjà en cours, elle sera reprise automatiquement."}</p>
 
         {error && (
           <p role="alert" className="text-sm font-medium text-foreground">
@@ -116,8 +121,8 @@ export function ExpressSessionLauncher({ variant = "default", hasActiveSession =
         )}
 
         <Button
-          className="min-h-12 w-full text-base"
-          size="lg"
+          className={variant === "home" ? "h-11 min-h-11 w-full py-2 text-sm" : "min-h-12 w-full text-base"}
+          size={variant === "home" ? "default" : "lg"}
           disabled={isLoading}
           aria-busy={isLoading}
           onClick={() => {

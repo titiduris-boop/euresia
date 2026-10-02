@@ -120,8 +120,34 @@
   .progression-link:focus-visible {
     @apply outline outline-2 outline-offset-4 outline-ring;
   }
+  /* Home density: preserve Foundation tokens and other product surfaces. */
+  .home-overview .home-domain-icon {
+    @apply size-8;
+  }
+  .home-overview .home-domain-icon svg {
+    width: 18px;
+    height: 18px;
+  }
+  .home-domain-card {
+    min-height: 120px;
+  }
+  .home-brain-teaser {
+    min-height: 64px;
+  }
+  @media (min-width: 1024px) {
+    .home-domain-card { min-height: 160px; row-gap: 0; }
+  }
   .home-session-card {
+    box-shadow: var(--shadow-elevated), var(--glow-brand);
     border-color: color-mix(in srgb, var(--brand-primary) 35%, hsl(var(--border)));
+  }
+  .home-session-icon {
+    color: var(--brand-link);
+    background: color-mix(in srgb, var(--brand-primary) 14%, var(--foundation-surface-elevated));
+  }
+  .home-domain-icon {
+    color: var(--domain-color);
+    background: color-mix(in srgb, var(--domain-color) 14%, var(--foundation-surface));
   }
   .home-domain-card {
     background: color-mix(in srgb, var(--domain-color) var(--domain-surface-mix), hsl(var(--card)));
