@@ -7,13 +7,17 @@ import {auditCoverage, catalogFromContent, loadApprovedContent} from "./content/
 
 const approved = loadApprovedContent();
 const original = JSON.parse(fs.readFileSync("scripts/fixtures/trainable-knowledge-db-v1.json", "utf8"));
-const content = approved[0].content;
+const historicalSlugs = new Set(original.missions
+  .filter(mission => mission.validation_status === "validated").map(mission => mission.slug));
+const historicalApproved = approved.filter(({content}) => historicalSlugs.has(content.slug));
+assert.ok(approved.length > 0, "Approved catalog must not be empty");
+assert.ok(historicalApproved.length > 0, "Historical regression coverage must not be empty");
+const content = historicalApproved[0].content;
 const node = original.knowledge_nodes.find((n) => n.slug === content.slug);
 const mission = original.missions.find((m) => m.slug === content.slug);
 const step = original.mission_steps.find((s) => s.mission_id === mission.id && s.position === 4);
 const interaction = original.interactions.find((i) => i.id === step.interaction_id);
-assert.equal(approved.length, 50);
-assert.deepEqual(auditCoverage(approved, original), []);
+assert.deepEqual(auditCoverage(historicalApproved, original), []);
 assert.deepEqual(catalogFromContent(approved), JSON.parse(fs.readFileSync("content/trainable-knowledge-catalog-v1.json", "utf8")));
 for (const mutate of [
   (db) => { db.knowledge_nodes = db.knowledge_nodes.filter((n) => n.id !== node.id); },
@@ -30,7 +34,7 @@ for (const mutate of [
   (db) => { db.mission_steps.find((s) => s.id === step.id).interaction_id = db.mission_steps.find((s) => s.mission_id === mission.id && s.position === 2).interaction_id; },
 ]) {
   const broken = structuredClone(original); mutate(broken);
-  assert.ok(auditCoverage(approved, broken).some((f) => f.slug === content.slug));
+  assert.ok(auditCoverage(historicalApproved, broken).some((f) => f.slug === content.slug));
 }
 const temp = fs.mkdtempSync(path.join(os.tmpdir(), "cpg-coverage-"));
 const brokenFixture = structuredClone(original);
@@ -46,6 +50,11 @@ try {
 // CLI must signal failure, not just print errors, and must never open a remote connection locally.
 const cli = spawnSync(process.execPath, ["scripts/audit-trainable-knowledge-v1.mjs"], {encoding: "utf8", env: {...process.env, NEXT_PUBLIC_SUPABASE_URL: "", SUPABASE_SECRET_KEY: ""}});
 assert.equal(cli.status, 0, cli.stderr);
+const localReport = JSON.parse(cli.stdout.slice(cli.stdout.indexOf("{")));
+assert.equal(localReport.approved, approved.length);
+assert.equal(localReport.audited, historicalApproved.length);
+assert.equal(localReport.valid, historicalApproved.length);
+assert.deepEqual(localReport.failures, []);
 const aliases = JSON.parse(fs.readFileSync("content/legacy-knowledge-aliases-v1.json", "utf8"));
 assert.equal(aliases.length, 1);
 const alias = aliases[0];
@@ -56,4 +65,4 @@ assert.match(fs.readFileSync("supabase/migrations/20260929111822_deduplicate_bas
 const sql = fs.readFileSync("supabase/migrations/20261001140000_trainable_player_knowledge_v1.sql", "utf8");
 assert.doesNotMatch(sql, /\b(insert|update|delete|alter table)\b/i);
 assert.doesNotMatch(sql.replace(/--[^\n]*/g, ""), /legacy|alias/i, "No historical state substitution or merging in RPC");
-console.log("✅ Canonical coverage: 50 valid Missions; missing/draft/broken/mixed/repeated/wrong-order/wrong-provenance failures; explicit Bastille alias is documentation only");
+console.log(`✅ Historical coverage: ${historicalApproved.length} valid Missions; ${approved.length} approved catalog entries; missing/draft/broken/mixed/repeated/wrong-order/wrong-provenance failures; explicit Bastille alias is documentation only`);

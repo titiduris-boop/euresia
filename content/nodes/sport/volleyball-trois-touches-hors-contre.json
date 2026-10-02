@@ -1,0 +1,106 @@
+{
+  "schema_version": "2.0",
+  "slug": "volleyball-trois-touches-hors-contre",
+  "title": "Au volleyball, trois touches en plus du contre",
+  "domain": "Sport",
+  "theme": "Sports collectifs",
+  "chapter": "Les touches de balle",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 2,
+  "importance": 4,
+  "core_idea": "Au volleyball en salle, une équipe dispose d’au plus trois touches pour renvoyer le ballon, en plus du contact de contre.",
+  "explanation": "Pour renvoyer le ballon chez l’adversaire, l’équipe peut utiliser une, deux ou trois touches. Le contact de contre, lorsqu’un joueur intercepte le ballon au-dessus du filet, est exclu de ce décompte. Après un contre, l’équipe dispose donc encore de trois touches ; le joueur qui a contré peut effectuer la première.",
+  "context": "Cette règle concerne le volleyball en salle et s’appuie sur les articles 9.1 et 14.4 du règlement FIVB 2025–2028. Il faut distinguer le contre des touches qui construisent ensuite le renvoi.",
+  "why_it_matters": "Ce repère aide à lire un échange et à comprendre pourquoi un contre suivi de trois touches reste une séquence autorisée.",
+  "memory_hook": "Le contre ne consomme pas les trois touches.",
+  "key_points": [
+    "Trois touches constituent un maximum, pas une obligation.",
+    "Un contact de contre ne compte pas dans ces trois touches.",
+    "Le joueur ayant contré peut effectuer la première touche suivante."
+  ],
+  "common_misconception": {
+    "claim": "Une équipe doit toucher le ballon exactement trois fois avant de le renvoyer.",
+    "correction": "Trois est un maximum : l’équipe peut renvoyer le ballon avant la troisième touche."
+  },
+  "connections": [],
+  "diagram": {
+    "type": "concept_map",
+    "nodes": [
+      "Trois touches maximum",
+      "Contre non compté",
+      "Renvoi du ballon"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Official Volleyball Rules 2025–2028 — §9.1 et §14.4.1–14.4.2",
+      "publisher": "FIVB",
+      "url": "https://www.fivb.com/wp-content/uploads/2025/01/FIVB-Volleyball_Rules2025_2028-EN-v05.pdf",
+      "accessed_at": "2026-10-02"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "volleyball-trois-touches-hors-contre-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Au volleyball en salle, qui peut effectuer la première touche de l’équipe après un contact de contre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uniquement un coéquipier qui n’a pas contré"
+        },
+        {
+          "id": "b",
+          "text": "Uniquement le joueur qui vient de contrer"
+        },
+        {
+          "id": "c",
+          "text": "Le joueur qui a contré ou un coéquipier"
+        },
+        {
+          "id": "d",
+          "text": "Aucun joueur : le ballon doit immédiatement être renvoyé"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "c"
+      },
+      "correction": "Le joueur qui a contré peut effectuer la première touche suivante, tout comme un coéquipier. Le contact de contre lui-même n’entre pas dans les trois touches d’équipe."
+    },
+    {
+      "slug": "volleyball-trois-touches-hors-contre-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Au volleyball en salle, une équipe doit toujours utiliser exactement trois touches avant de renvoyer le ballon.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. Les trois touches sont un maximum, pas une obligation ; un renvoi plus tôt est permis."
+    },
+    {
+      "slug": "volleyball-trois-touches-hors-contre-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": "Quel contact est exclu du décompte des trois touches d’équipe au volleyball en salle ?",
+      "solution": {
+        "accepted_answers": [
+          "contre",
+          "le contre",
+          "un contre",
+          "bloc",
+          "le bloc",
+          "un bloc",
+          "contact de contre",
+          "le contact de contre"
+        ]
+      },
+      "correction": "Le contact de contre ne compte pas comme une touche d’équipe. Le joueur ayant contré peut aussi effectuer la première touche suivante."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-10-02"
+  }
+}

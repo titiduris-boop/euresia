@@ -1,0 +1,105 @@
+{
+  "schema_version": "2.0",
+  "slug": "haiti-independance-1804",
+  "title": "Haïti proclame son indépendance en 1804",
+  "domain": "Histoire",
+  "theme": "Amériques et émancipations",
+  "chapter": "L’indépendance haïtienne",
+  "knowledge_type": "FACT",
+  "difficulty": 2,
+  "importance": 5,
+  "core_idea": "L’indépendance d’Haïti est proclamée le 1er janvier 1804 à Gonaïves sous la conduite de Jean-Jacques Dessalines.",
+  "explanation": "Le 1er janvier 1804, à Gonaïves, Jean-Jacques Dessalines proclame l’indépendance d’Haïti. L’acte de rupture avec la France est signé par Dessalines et plusieurs officiers. Ce repère associe une date, un lieu et un dirigeant, sans attribuer à Dessalines seul la rédaction ou la signature de l’acte.",
+  "context": "La proclamation marque l’issue de la lutte menée contre la domination coloniale française. Elle concerne l’indépendance proclamée : il faut distinguer cet événement d’une reconnaissance ultérieure par un autre État.",
+  "why_it_matters": "Ce repère ouvre l’histoire des indépendances aux Caraïbes et permet de situer Haïti dans l’histoire des émancipations coloniales.",
+  "memory_hook": "1804, jour de l’An : Haïti indépendante à Gonaïves.",
+  "key_points": [
+    "La proclamation date du 1er janvier 1804.",
+    "Elle a lieu à Gonaïves.",
+    "Dessalines porte l’acte de rupture avec la domination française."
+  ],
+  "connections": [],
+  "diagram": {
+    "type": "concept_map",
+    "nodes": [
+      "1er janvier 1804",
+      "Gonaïves",
+      "Jean-Jacques Dessalines"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Jean-Jacques Dessalines et l’Indépendance d’Haïti",
+      "publisher": "Bibliothèque nationale de France — Patrimoines partagés",
+      "url": "https://heritage.bnf.fr/france-ameriques/jean-jacques-dessalines-et-lindependance-dhaiti",
+      "accessed_at": "2026-10-02"
+    },
+    {
+      "title": "Parc national historique – Citadelle, Sans Souci, Ramiers",
+      "publisher": "UNESCO — Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/fr/list/180/",
+      "accessed_at": "2026-10-02"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "haiti-independance-1804-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Quel dirigeant conduit la proclamation de l’indépendance d’Haïti le 1er janvier 1804 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Jean-Jacques Dessalines"
+        },
+        {
+          "id": "b",
+          "text": "Toussaint Louverture"
+        },
+        {
+          "id": "c",
+          "text": "Henri Christophe"
+        },
+        {
+          "id": "d",
+          "text": "Simón Bolívar"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "La proclamation est conduite par Jean-Jacques Dessalines. L’acte de rupture avec la France porte sa signature et celles de plusieurs officiers."
+    },
+    {
+      "slug": "haiti-independance-1804-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "L’indépendance d’Haïti est proclamée le 1er janvier 1804.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Cette date correspond à la proclamation faite à Gonaïves sous la conduite de Dessalines."
+    },
+    {
+      "slug": "haiti-independance-1804-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": "Dans quelle ville l’indépendance d’Haïti est-elle proclamée le 1er janvier 1804 ?",
+      "solution": {
+        "accepted_answers": [
+          "Gonaïves",
+          "à Gonaïves",
+          "aux Gonaïves",
+          "les Gonaïves",
+          "la ville de Gonaïves"
+        ]
+      },
+      "correction": "La proclamation a lieu à Gonaïves. Associer ce lieu à la date du 1er janvier 1804 aide à situer l’événement."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-10-02"
+  }
+}

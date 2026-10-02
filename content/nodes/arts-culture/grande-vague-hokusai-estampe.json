@@ -1,0 +1,100 @@
+{
+  "schema_version": "2.0",
+  "slug": "grande-vague-hokusai-estampe",
+  "title": "La Grande Vague est une estampe de Hokusai",
+  "domain": "Arts & Culture",
+  "theme": "Arts visuels du Japon",
+  "chapter": "L’estampe japonaise",
+  "knowledge_type": "RELATION",
+  "difficulty": 1,
+  "importance": 4,
+  "core_idea": "La Grande Vague de Kanagawa est une estampe sur bois de Hokusai appartenant aux Trente-six vues du mont Fuji.",
+  "explanation": "Hokusai a conçu La Grande Vague de Kanagawa comme une estampe sur bois : l’image est imprimée sur papier à partir de bois gravés. Elle appartient à la série des Trente-six vues du mont Fuji. Le nom de l’artiste, la technique et la série permettent d’identifier précisément cette œuvre.",
+  "context": "Le Metropolitan Museum of Art conserve un exemplaire daté vers 1830–1832. Sa notice décrit une impression sur bois, avec encre et couleurs sur papier : il ne s’agit pas d’une peinture à l’huile sur toile.",
+  "why_it_matters": "Cette œuvre donne un repère majeur de l’art japonais et aide à distinguer une estampe imprimée d’une peinture sur toile.",
+  "memory_hook": "Hokusai : une vague imprimée, des vues du Fuji.",
+  "key_points": [
+    "L’artiste est Katsushika Hokusai.",
+    "La technique est l’impression à partir de bois gravés.",
+    "L’œuvre appartient aux Trente-six vues du mont Fuji."
+  ],
+  "common_misconception": {
+    "claim": "La Grande Vague de Hokusai est une peinture à l’huile sur toile.",
+    "correction": "C’est une estampe sur bois, imprimée avec encre et couleurs sur papier."
+  },
+  "connections": [],
+  "diagram": {
+    "type": "concept_map",
+    "nodes": [
+      "Katsushika Hokusai",
+      "Estampe sur bois",
+      "Vues du mont Fuji"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Under the Wave off Kanagawa (The Great Wave), from Thirty-six Views of Mount Fuji",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/39799",
+      "accessed_at": "2026-10-02"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "grande-vague-hokusai-estampe-qcm",
+      "type": "QCM",
+      "difficulty": 1,
+      "prompt": "Quelle technique est utilisée pour La Grande Vague de Kanagawa de Hokusai ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La peinture à l’huile sur toile"
+        },
+        {
+          "id": "b",
+          "text": "La fresque"
+        },
+        {
+          "id": "c",
+          "text": "L’estampe sur bois"
+        },
+        {
+          "id": "d",
+          "text": "La photographie"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "c"
+      },
+      "correction": "La notice du musée décrit une impression sur bois avec encre et couleurs sur papier. C’est une estampe, et non une peinture à l’huile."
+    },
+    {
+      "slug": "grande-vague-hokusai-estampe-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 1,
+      "prompt": "La Grande Vague de Kanagawa appartient à la série des Trente-six vues du mont Fuji.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. La notice du Metropolitan Museum of Art rattache l’œuvre à cette série de Hokusai."
+    },
+    {
+      "slug": "grande-vague-hokusai-estampe-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 1,
+      "prompt": "Quel artiste a conçu La Grande Vague de Kanagawa ?",
+      "solution": {
+        "accepted_answers": [
+          "Hokusai",
+          "Katsushika Hokusai"
+        ]
+      },
+      "correction": "Katsushika Hokusai est l’artiste de cette estampe sur bois appartenant aux Trente-six vues du mont Fuji."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-10-02"
+  }
+}

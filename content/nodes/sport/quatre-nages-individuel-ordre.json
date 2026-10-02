@@ -1,0 +1,106 @@
+{
+  "schema_version": "2.0",
+  "slug": "quatre-nages-individuel-ordre",
+  "title": "L’ordre du quatre nages individuel",
+  "domain": "Sport",
+  "theme": "Sports aquatiques",
+  "chapter": "Les épreuves de natation",
+  "knowledge_type": "SEQUENCE",
+  "difficulty": 2,
+  "importance": 4,
+  "core_idea": "En quatre nages individuel, les nages s’enchaînent dans l’ordre papillon, dos, brasse, nage libre.",
+  "explanation": "Une seule personne nage successivement le papillon, le dos, la brasse et la nage libre. Les quatre parties ont la même longueur : chacune représente un quart de la distance totale. Le relais quatre nages suit un autre ordre : dos, brasse, papillon, nage libre.",
+  "context": "Le règlement World Aquatics de février 2026 distingue le quatre nages individuel du relais. Dans ces épreuves, la nage libre peut être toute nage autre que le dos, la brasse ou le papillon ; le terme ne désigne donc pas obligatoirement le crawl.",
+  "why_it_matters": "Reconnaître cet enchaînement permet de suivre une course de natation et de comprendre pourquoi le relais ne commence pas comme l’épreuve individuelle.",
+  "memory_hook": "Individuel : Pa-Do-Bra-Libre ; relais : le dos ouvre.",
+  "key_points": [
+    "L’épreuve individuelle réunit quatre nages dans une seule course.",
+    "Chaque nage couvre un quart de la distance.",
+    "L’ordre du relais commence par le dos et diffère de l’individuel."
+  ],
+  "common_misconception": {
+    "claim": "Le quatre nages individuel commence par le dos, comme le relais.",
+    "correction": "L’individuel commence par le papillon ; seul le relais commence par le dos."
+  },
+  "connections": [],
+  "diagram": {
+    "type": "concept_map",
+    "nodes": [
+      "Papillon puis dos",
+      "Brasse puis nage libre",
+      "Un quart par nage"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Competition Regulations — février 2026, Part Two, §5.1 et §9.1–9.2",
+      "publisher": "World Aquatics",
+      "url": "https://resources.fina.org/fina/document/2026/02/18/e6815ecc-06d9-4f0b-98e9-4c441cf5e6a3/2026-02-18_World-Aquatics_CR-Final.pdf",
+      "accessed_at": "2026-10-02"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "quatre-nages-individuel-ordre-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Quel est l’ordre du quatre nages individuel ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dos → brasse → papillon → nage libre"
+        },
+        {
+          "id": "b",
+          "text": "Papillon → dos → brasse → nage libre"
+        },
+        {
+          "id": "c",
+          "text": "Papillon → brasse → dos → nage libre"
+        },
+        {
+          "id": "d",
+          "text": "Brasse → dos → papillon → nage libre"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "b"
+      },
+      "correction": "Le papillon ouvre l’épreuve individuelle, suivi du dos, de la brasse et de la nage libre. L’ordre dos, brasse, papillon, nage libre appartient au relais."
+    },
+    {
+      "slug": "quatre-nages-individuel-ordre-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Le quatre nages individuel et le relais quatre nages commencent tous deux par le dos.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. L’individuel commence par le papillon, tandis que le relais commence par le dos."
+    },
+    {
+      "slug": "quatre-nages-individuel-ordre-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": "Quelle fraction de la distance totale chaque nage couvre-t-elle en quatre nages individuel ?",
+      "solution": {
+        "accepted_answers": [
+          "un quart",
+          "quart",
+          "1/4",
+          "un quart de la distance",
+          "le quart",
+          "25 %",
+          "25%",
+          "vingt-cinq pour cent"
+        ]
+      },
+      "correction": "Chaque nage couvre un quart de la distance : les quatre parties sont de longueur égale."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-10-02"
+  }
+}

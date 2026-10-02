@@ -8,21 +8,27 @@ import { loadApprovedContent, buildFactorySteps } from './content/mission-factor
 import { alphaReadiness, auditMissionDuration, pendingReview, distribution, wordCount, writeExplicitJson } from './content/alpha-hardening-v1.mjs';
 const nodes = loadContentCatalog().map(e => e.content);
 const before = structuredClone(nodes);
+const approved = nodes.filter(n => n.editorial_review.status === 'approved');
+const pending = nodes.filter(n => n.editorial_review.status === 'pending');
 const report = alphaReadiness(nodes);
 assert.equal(report.result, 'PASS');
 assert.equal(report.catalogue, nodes.length);
-assert.equal(report.approved, nodes.filter(n => n.editorial_review.status === 'approved').length);
-assert.equal(report.pending, nodes.filter(n => n.editorial_review.status === 'pending').length);
+assert.equal(report.approved, approved.length);
+assert.equal(report.pending, pending.length);
+assert.equal(report.approved + report.pending, nodes.length);
 assert.ok(report.approved >= 50);
 assert.equal(report.pendingTrainable, 0);
-assert.equal(report.validLearningCards, 50);
-assert.equal(report.approvedInteractions, 150);
+assert.equal(report.validLearningCards, approved.length);
+assert.equal(report.approvedInteractions, approved.length * 3);
+assert.equal(report.interactions, nodes.length * 3);
+for (const node of nodes) assert.equal(node.interactions.length, 3, `${node.slug}: exactly three interactions`);
 assert.deepEqual(alphaReadiness([...nodes].reverse()), report);
 const review = pendingReview(nodes);
-assert.equal(review.pending.length, 10);
+assert.equal(review.pending.length, pending.length);
 assert.deepEqual(pendingReview([...nodes].reverse()), review);
 const trainable = new Set(loadApprovedContent().map(e => e.content.slug));
-for (const n of nodes.filter(n => n.editorial_review.status === 'pending')) {
+assert.deepEqual([...trainable].sort(), approved.map(n => n.slug).sort());
+for (const n of pending) {
   assert.ok(!trainable.has(n.slug));
   assert.throws(() => buildFactorySteps(n, n.interactions.map(i => ({id:i.slug,slug:i.slug}))));
   const entry = review.pending.find(p => p.slug === n.slug)!;
@@ -47,7 +53,8 @@ fails(n => {
   for (const node of approved.slice(49)) node.editorial_review = {status:'pending', reviewed_by:null, reviewed_at:null};
 });
 const duration = auditMissionDuration(nodes);
-assert.equal(duration.rows.length, 50);
+assert.equal(duration.rows.length, approved.length);
+assert.deepEqual(duration.rows.map(n => n.slug).sort(), approved.map(n => n.slug).sort());
 assert.deepEqual(auditMissionDuration([...nodes].reverse()), duration);
 assert.equal(wordCount("L'idée vingt-neuf 42,195"), 3);
 assert.deepEqual(distribution([4,1,3,2]), {min:1,median:2.5,p75:3,p90:4,max:4});

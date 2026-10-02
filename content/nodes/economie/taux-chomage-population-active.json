@@ -1,0 +1,110 @@
+{
+  "schema_version": "2.0",
+  "slug": "taux-chomage-population-active",
+  "title": "Le taux de chômage se rapporte aux actifs",
+  "domain": "Économie",
+  "theme": "Travail et revenus",
+  "chapter": "Lire les indicateurs du travail",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 2,
+  "importance": 5,
+  "core_idea": "Le taux de chômage mesure la proportion de chômeurs parmi la population active, composée des personnes en emploi et des chômeurs.",
+  "explanation": "Pour calculer un taux de chômage, on divise le nombre de chômeurs par la population active, puis on multiplie le résultat par cent. La population active réunit les personnes en emploi et les chômeurs. Diviser par la population totale donnerait une part de chômeurs dans la population, un indicateur différent.",
+  "context": "Le calcul doit conserver le même périmètre pour le numérateur et le dénominateur. Dans un exemple fictif de 90 personnes en emploi et 10 chômeurs, il y a 100 actifs : le taux de chômage est donc de 10 %.",
+  "why_it_matters": "Connaître le dénominateur évite de lire un taux de chômage comme une proportion de tous les habitants et permet de comparer des indicateurs correctement.",
+  "memory_hook": "Chômeurs ÷ actifs, puis × 100.",
+  "key_points": [
+    "Le numérateur est le nombre de chômeurs.",
+    "Le dénominateur comprend personnes en emploi et chômeurs.",
+    "La part de chômeurs dans toute la population est un autre indicateur."
+  ],
+  "common_misconception": {
+    "claim": "Le taux de chômage utilise tous les habitants comme dénominateur.",
+    "correction": "Il se calcule parmi les actifs, qui regroupent les personnes en emploi et les chômeurs."
+  },
+  "connections": [],
+  "diagram": {
+    "type": "concept_map",
+    "nodes": [
+      "Nombre de chômeurs",
+      "Population active",
+      "Rapport en pourcentage"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Taux de chômage",
+      "publisher": "Insee",
+      "url": "https://www.insee.fr/fr/metadonnees/definition/c1687",
+      "accessed_at": "2026-10-02"
+    },
+    {
+      "title": "Taux de chômage (BIT)",
+      "publisher": "Insee",
+      "url": "https://www.insee.fr/fr/metadonnees/definition/c1475",
+      "accessed_at": "2026-10-02"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "taux-chomage-population-active-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Quel dénominateur utilise-t-on pour calculer le taux de chômage ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La population active"
+        },
+        {
+          "id": "b",
+          "text": "La population totale"
+        },
+        {
+          "id": "c",
+          "text": "Les seuls salariés"
+        },
+        {
+          "id": "d",
+          "text": "Les seules personnes inactives"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "La population active comprend les personnes en emploi et les chômeurs. La population totale inclut aussi des personnes inactives et donne un autre indicateur."
+    },
+    {
+      "slug": "taux-chomage-population-active-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Le taux de chômage est la proportion de chômeurs dans toute la population.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. Le taux se rapporte à la population active ; la proportion dans la population totale est appelée part de chômage."
+    },
+    {
+      "slug": "taux-chomage-population-active-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": "Dans un exemple fictif, on compte 10 chômeurs parmi 100 actifs. Quel est le taux de chômage, en pourcentage ?",
+      "solution": {
+        "accepted_answers": [
+          "10",
+          "10%",
+          "10 %",
+          "dix",
+          "dix pour cent",
+          "10 pour cent"
+        ]
+      },
+      "correction": "Le calcul est 10 ÷ 100 × 100 = 10 %. Les 100 actifs constituent le dénominateur, pas uniquement les personnes en emploi."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-10-02"
+  }
+}

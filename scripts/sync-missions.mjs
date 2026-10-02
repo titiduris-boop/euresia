@@ -3,6 +3,7 @@ import { loadContentCatalog } from "./content/catalog-v2.mjs";
 import { auditQuality } from "./content/quality-gates-v2.mjs";
 import fs from "node:fs";
 import path from "node:path";
+import { isDeepStrictEqual } from "node:util";
 
 import {
   createClient,
@@ -199,8 +200,7 @@ function sameJson(
   right,
 ) {
   return (
-    JSON.stringify(left ?? {}) ===
-    JSON.stringify(right ?? {})
+    isDeepStrictEqual(left ?? {}, right ?? {})
   );
 }
 
