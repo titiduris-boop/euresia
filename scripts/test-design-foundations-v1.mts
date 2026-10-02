@@ -89,7 +89,8 @@ console.log("PASS AA body/secondary text on all foundation surfaces, primary and
 
 const changed = execFileSync("git", ["diff", "--name-only", "HEAD"], { encoding: "utf8" }).trim().split("\n");
 const added = execFileSync("git", ["ls-files", "--others", "--exclude-standard"], { encoding: "utf8" }).trim().split("\n");
-const allowed = new Set(["app/globals.css", "tailwind.config.ts", "components/ui/button.tsx", "components/ui/card.tsx", "components/ui/input.tsx", "app/dev/design-system/page.tsx", "app/dev/design-system/preview.tsx", "proxy.ts", "package.json", "scripts/test-design-foundations-v1.mts", "docs/design/DESIGN_SYSTEM_V1.md"]);
+// 26B extends the presentation scope; all frozen foundation assertions remain intact.
+const allowed = new Set(["components/product-navigation-v1.tsx", "app/protected/layout.tsx", "scripts/test-alpha-player-journey-v1.mts", "components/design/domain-icon-v1.tsx", "components/home/home-overview.tsx", "components/home/domain-grid.tsx", "components/home/knowledge-rating-card.tsx", "components/home/knowledge-attention-card.tsx", "components/home/player-progress-card.tsx", "components/express-session-launcher.tsx", "scripts/test-home-design-v1.mts", "scripts/test-home-v1.mts", "docs/design/HOME_V1.md", "app/globals.css", "tailwind.config.ts", "components/ui/button.tsx", "components/ui/card.tsx", "components/ui/input.tsx", "app/dev/design-system/page.tsx", "app/dev/design-system/preview.tsx", "proxy.ts", "package.json", "scripts/test-design-foundations-v1.mts", "docs/design/DESIGN_SYSTEM_V1.md"]);
 for (const path of new Set([...changed, ...added].filter(Boolean))) {
   assert.ok(allowed.has(path), `Out of checkpoint scope: ${path}`);
   if (!path.endsWith(".tsx")) continue;

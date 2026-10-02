@@ -131,12 +131,21 @@ assert.equal(await hasActiveExpressSessionV1(),false);memory.active=true;assert.
 assert.ok(memory.filters.some(args=>args[0]==="user_id" && args[1]==="player"));
 assert.ok(memory.filters.some(args=>args[0]==="engine_version" && args[1]==="v1"));
 memory.user=null;assert.equal(await hasActiveExpressSessionV1(),false);
-const { ProductNavigationV1, PRODUCT_DESTINATIONS_V1 } = await import("../components/product-navigation-v1.tsx");
-assert.equal(PRODUCT_DESTINATIONS_V1.length,5);
+const { ProductNavigationV1, PRODUCT_DESTINATIONS_V1, PRODUCT_NAVIGATION_ICONS_V1 } = await import("../components/product-navigation-v1.tsx");
+assert.deepEqual(PRODUCT_DESTINATIONS_V1, [
+  { href: "/protected", label: "Accueil" }, { href: "/protected/brain", label: "Brain" },
+  { href: "/protected/knowledge", label: "Knowledge" }, { href: "/protected/progression", label: "Progression" },
+  { href: "/protected/league", label: "League" },
+]);
+const { House, Brain, BookOpen, ChartNoAxesColumnIncreasing, Trophy } = await import("lucide-react");
+assert.deepEqual(PRODUCT_NAVIGATION_ICONS_V1, [House, Brain, BookOpen, ChartNoAxesColumnIncreasing, Trophy]);
 const nav=renderToStaticMarkup(React.createElement(ProductNavigationV1));
 assert.match(nav,/<a(?=[^>]*href="\/protected\/brain")(?=[^>]*aria-current="page")[^>]*>/);
 assert.equal((nav.match(/aria-current="page"/g)??[]).length,1);
-assert.match(nav,/font-bold underline/);
+assert.match(nav,/font-bold text-brand-link/);
+assert.match(nav,/fixed inset-x-0 bottom-0/);
+assert.match(nav,/lg:static/);
+assert.equal((nav.match(/<svg/g)??[]).length,5);
 console.log("PASS real launcher double click, loading/error/retry, read-only ownership and nested active navigation");
 
 // Exercise the real async Mission page, including ownership, slot order and resume snapshot.
