@@ -12,7 +12,7 @@ export function HomeOverview({ progression, hasActiveSession = false }: { progre
   return (
     <main className="mx-auto w-full home-overview max-w-[1240px] space-y-4 px-4 pb-5 pt-3 lg:space-y-6 lg:px-6 lg:pt-6">
       <header>
-        <EuresiaBrand variant="wordmark" eager sizes="124px" className="home-brand w-[124px] lg:hidden" />
+        <EuresiaBrand variant="wordmark" eager sizes="(min-width: 1024px) 1px, 124px" className="home-brand w-[124px] lg:hidden" />
         <h1 className="mt-2 max-w-xl text-[30px] font-extrabold leading-[1.12] tracking-tight lg:text-[36px]">Fais monter ton niveau.</h1>
         <p className="mt-2 text-sm lg:text-base leading-snug text-muted-foreground">Un peu de curiosité, chaque jour.</p>
       </header>

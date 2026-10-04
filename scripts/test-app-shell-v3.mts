@@ -58,6 +58,6 @@ const layout = readFileSync("app/protected/layout.tsx", "utf8");
 assert.match(layout, /<Suspense fallback=\{<SidebarPlayerSummarySkeletonV1 \/>\}><SidebarPlayerSummaryV1 \/><\/Suspense>/);
 const summarySource = readFileSync("components/navigation/sidebar-player-summary-v1.tsx", "utf8");
 assert.doesNotMatch(summarySource, /use client|fetch\(|email|setInterval|useEffect/);
-assert.match(summarySource, /progression\.xp\.playerProgress\.level/);
+assert.match(summarySource, /progression\.value\.xp\.playerProgress\.level/);
 assert.match(summarySource, /standings\.find\(row => row\.isCurrentUser\)/);
 console.log("PASS sidebar: public username, canonical level, French rank, unranked/null username, desktop-only bottom slot, five destinations and independent Suspense");

@@ -21,7 +21,7 @@ export function ProductNavigationV1({ children }: { children?: React.ReactNode }
 
 export function ProductNavigationLinksV1({ pathname = "", children }: { pathname?: string; children?: React.ReactNode }) {
   return <nav aria-label="Navigation produit" className="product-navigation-v1 fixed inset-x-0 bottom-0 z-50 grid grid-cols-5 border-t border-card-border bg-card px-2 h-[calc(64px+env(safe-area-inset-bottom))] pb-[env(safe-area-inset-bottom)] lg:inset-y-0 lg:right-auto lg:flex lg:w-[232px] lg:flex-col lg:gap-2 lg:border-t-0 lg:border-r lg:px-3 lg:pb-4 lg:pt-5 lg:h-screen">
-    <Link href="/protected" aria-label="Eurésia — Accueil" className="navigation-brand hidden lg:mb-4 lg:flex lg:justify-center"><EuresiaBrand variant="wordmark" eager sizes="180px" className="w-[180px]" /></Link>
+    <Link href="/protected" aria-label="Eurésia — Accueil" className="navigation-brand hidden lg:mb-4 lg:flex lg:justify-center"><EuresiaBrand variant="wordmark" eager sizes="(min-width: 1024px) 180px, 1px" className="w-[180px]" /></Link>
     {PRODUCT_DESTINATIONS_V1.map(({ href, label }, index) => {
       const Icon = PRODUCT_NAVIGATION_ICONS_V1[index];
       const active = href === "/protected" ? pathname === href : pathname === href || pathname.startsWith(`${href}/`);
