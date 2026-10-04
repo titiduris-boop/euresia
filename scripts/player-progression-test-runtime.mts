@@ -18,6 +18,7 @@ export const state = {
 const root = new URL("../", import.meta.url);
 registerHooks({
   resolve(specifier, context, nextResolve) {
+    if (specifier === "next/image") return { url: "data:text/javascript," + encodeURIComponent(`import mod from ${JSON.stringify(new URL('../node_modules/next/image.js', import.meta.url).href)}; export default mod.default;`), shortCircuit: true };
     if (specifier === "next/link") return nextResolve("next/link.js", context);
     const mocks: Record<string, string> = {
       "server-only": "export {};",

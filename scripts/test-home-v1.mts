@@ -16,21 +16,25 @@ const serverState = {
   progression: null as PlayerProgressionV1 | null,
   knowledge: null as import("../lib/progression/player-knowledge-model-v1.ts").PlayerKnowledgeV1 | null,
   knowledgeCalls: 0,
+  progressionGate: null as Promise<void> | null,
+  sessionReads: 0,
+  knowledgeAsOf: undefined as string | undefined,
 };
 (globalThis as Record<string, unknown>).__homeTest = serverState;
 registerHooks({
   resolve(specifier, context, nextResolve) {
+    if (specifier === "next/image") return { url: "data:text/javascript," + encodeURIComponent(`import mod from ${JSON.stringify(new URL('../node_modules/next/image.js', import.meta.url).href)}; export default mod.default;`), shortCircuit: true };
     if (specifier === "next/link") return nextResolve("next/link.js", context);
     const mocks: Record<string, string> = {
       "next/headers": "export const cookies = async () => ({get: () => undefined});",
       "next/navigation": 'export const redirect = path => { throw new Error("redirect:" + path); };',
-      "@/lib/progression/player-knowledge-v1": "export const getPlayerKnowledgeV1 = async () => { const s = globalThis.__homeTest; s.knowledgeCalls++; return s.knowledge; };",
-      "@/lib/progression/player-progression-v1": "export const getPlayerProgressionV1 = async () => { const s = globalThis.__homeTest; s.progressionCalls++; return s.progression; };",
+      "@/lib/progression/player-knowledge-v1": "export const getPlayerKnowledgeV1 = async (asOf) => { const s = globalThis.__homeTest; s.knowledgeCalls++; s.knowledgeAsOf = asOf; return s.knowledge; };",
+      "@/lib/progression/player-progression-v1": "export const getPlayerProgressionV1 = async () => { const s = globalThis.__homeTest; s.progressionCalls++; if(s.progressionGate) await s.progressionGate; return s.progression; };",
       "@/lib/supabase/server": `export const createClient = async () => ({
         auth: { getUser: async () => ({data: {user: globalThis.__homeTest.user}}) },
         from: table => {
           const chain = { select: () => chain, eq: () => chain, limit: () => chain, in: () => chain, order: () => chain,
-            maybeSingle: async () => { const s = globalThis.__homeTest;
+            maybeSingle: async () => { const s = globalThis.__homeTest; if(table === "learning_sessions") s.sessionReads++;
               return table === "learning_sessions" ? {data: null, error: null} : table === "profiles" ? {data: {username: "HomePlayer"}, error: null} : table === "user_onboarding_profiles"
                 ? {data: s.onboarding, error: s.onboardingError}
                 : {data: s.diagnostic, error: s.diagnosticError}; } };
@@ -165,3 +169,19 @@ assert.deepEqual(example, historicalBefore, "21A read model remains unchanged");
 assert.equal(serverState.knowledgeCalls, 1);
 assert.equal(serverState.progressionCalls, 1);
 console.log("✅ Real Home server page preserves auth/onboarding/Diagnostic guards and reads progression after guards");
+
+// Hold progression pending: active session must start independently, while knowledge waits for asOf.
+let releaseProgression!: () => void;
+serverState.progressionGate = new Promise<void>(resolve => { releaseProgression = resolve; });
+const priorSessions = serverState.sessionReads;
+const priorKnowledge = serverState.knowledgeCalls;
+const concurrentHome = loadHome();
+await new Promise(resolve => setImmediate(resolve));
+assert.equal(serverState.sessionReads, priorSessions + 1, "Active session runs while progression is pending");
+assert.equal(serverState.knowledgeCalls, priorKnowledge, "Knowledge waits for the progression snapshot");
+releaseProgression();
+await concurrentHome;
+assert.equal(serverState.knowledgeAsOf, example.asOf, "Exact snapshot asOf preserved");
+serverState.progressionGate = null;
+assert.doesNotMatch(emptyHtml, /Bonjour, place à la curiosité/);
+console.log("✅ Home independent session read overlaps progression; knowledge retains exact asOf");

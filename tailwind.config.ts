@@ -12,6 +12,10 @@ export default {
   theme: {
     extend: {
       colors: {
+        cosmic: "var(--foundation-background)",
+        deep: "var(--deep-surface)",
+        glass: "var(--glass-surface)",
+        "reward-gold": "var(--reward-gold)",
         background: "hsl(var(--background))",
         "background-secondary": "var(--foundation-background-secondary)",
         elevated: "var(--foundation-surface-elevated)",
@@ -60,6 +64,7 @@ export default {
           "5": "hsl(var(--chart-5))",
         },
       },
+      backgroundImage: { "primary-gradient": "var(--primary-gradient)", cosmic: "var(--cosmic-background)" },
       boxShadow: { card: "var(--shadow-card)", elevated: "var(--shadow-elevated)", brand: "var(--glow-brand)" },
       borderRadius: {
         control: "var(--radius-control)",

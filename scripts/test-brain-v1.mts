@@ -40,7 +40,7 @@ for (const domain of domains) assert.ok(renderToStaticMarkup(React.createElement
 assert.match(html, /Politique &amp; Institutions/);
 assert.match(html, /Arts &amp; Culture/);
 assert.match(html, /Ton niveau de culture générale en un coup d’œil/);
-assert.doesNotMatch(html, /<img|<image|domainId|mastery|confidence|[0-9a-f]{8}-[0-9a-f-]{27}/i);
+assert.doesNotMatch(html, /domainId|mastery|confidence|[0-9a-f]{8}-[0-9a-f-]{27}/i);
 assert.doesNotMatch(JSON.stringify(domains), /domainId|evidenceCount|snapshots/);
 const knowledgeFacts: PlayerKnowledgeFactsV1 = {user_id: "player", as_of: facts.as_of, nodes: []};
 const base = {knowledge_node_id: "technical-node", slug: "node", title: "Connaissance",
@@ -64,13 +64,14 @@ const detailHtml = renderToStaticMarkup(React.createElement(BrainDomainOverview,
 assert.match(detailHtml, /href="\/protected\/brain"/);
 assert.match(detailHtml, /href="\/protected"/);
 assert.match(detailHtml, /Histoire de France/);
-assert.doesNotMatch(detailHtml, /%|technical-|mastery|confidence/i);
+assert.doesNotMatch(detailHtml, /technical-|mastery|confidence/i);
+assert.doesNotMatch(detailHtml.replace(/<[^>]*>/g, ""), /%/);
 assert.match(renderToStaticMarkup(React.createElement(BrainDomainOverview, {domain: domains[0], themes: []})), /pas encore rencontré/);
 const renderer = readFileSync(new URL("../components/brain/brain-domain-modules.tsx", import.meta.url), "utf8");
-assert.match(renderer, /VISUAL PLACEHOLDER UNTIL FIGMA BRAIN ASSET/);
+assert.match(renderer, /DomainIconV1/);
 assert.doesNotMatch(renderer, /<img|<image|\.png|clipPath/i);
-assert.match(html, /<svg[^>]*aria-hidden="true"/);
-assert.equal((html.match(/data-zone=/g) ?? []).length, 7);
+assert.match(html, /brain-global.webp/);
+assert.equal((html.match(/data-zone=/g) ?? []).length, 0);
 assert.doesNotMatch(html.replace(/<[^>]*>/g, ""), /%/);
 
 state.facts = knowledgeFacts; state.progressionFacts = facts;

@@ -1,7 +1,7 @@
 import "server-only";
 
 import { createAdminClient } from "@/lib/supabase/admin";
-import { createClient } from "@/lib/supabase/server";
+import { getRequestUserV1 } from "@/lib/auth/request-user-v1";
 
 export type WeeklyLeagueV1 = {
   startsAt: string;
@@ -50,8 +50,7 @@ export async function ensureExpressSessionLeaguePointsV1({ admin, userId, sessio
 
 /** Authenticated identity only: no caller-supplied group or player identifier. */
 export async function getWeeklyLeagueV1(): Promise<WeeklyLeagueV1> {
-  const supabase = await createClient();
-  const { data: { user }, error: authError } = await supabase.auth.getUser();
+  const { data: { user }, error: authError } = await getRequestUserV1();
   if (authError) throw authError;
   if (!user) throw new Error("Authentication required for weekly league");
   const { data, error } = await createAdminClient().rpc("get_weekly_league_v1", { p_user_id: user.id });

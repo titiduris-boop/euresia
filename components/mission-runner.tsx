@@ -652,7 +652,7 @@ export function MissionRunner({
 
     return (
       <div className="mission-design-v1 min-w-0 space-y-4 text-sm">
-        <Card>
+        <Card className="euresia-session-completion">
           <CardHeader className="p-4">
             <CardDescription>
               Mission terminée
@@ -1117,7 +1117,7 @@ export function MissionRunner({
           </div>
         </div>
 
-        <div className="h-1 overflow-hidden rounded-full bg-muted" role="progressbar" aria-label="Étapes de la mission" aria-valuenow={currentIndex + 1} aria-valuemin={0} aria-valuemax={steps.length}>
+        <div className="euresia-session-progress h-2 overflow-hidden rounded-full bg-muted" role="progressbar" aria-label="Étapes de la mission" aria-valuenow={currentIndex + 1} aria-valuemin={0} aria-valuemax={steps.length}>
           <div
             className="h-full bg-primary transition-[width] [transition-duration:var(--motion-normal)] motion-reduce:transition-none"
             style={{

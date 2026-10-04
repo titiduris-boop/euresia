@@ -17,7 +17,7 @@ assert.equal(light.get("--brand-primary"), "#7C3AED");
 assert.equal(light.get("--brand-hover"), "#8B5CF6");
 const palettes = [
   [light, ["#F7F5F0", "#F0EDF7", "#FFFFFF", "#F0EDF7", "#111827", "#667085", "#667085", "#E3DFEA"]],
-  [dark, ["#070B17", "#0B1020", "#121827", "#182033", "#F8FAFC", "#AAB0BE", "#727C91", "#293247"]],
+  [dark, ["#060A19", "#0B1230", "#101932", "#182343", "#F8FAFC", "#B1BDD6", "#91A1C1", "#33466B"]],
 ] as const;
 const keys = ["background", "background-secondary", "surface", "surface-elevated", "text-primary", "text-secondary", "text-weak", "border-color"];
 const hslRgb = (value: string) => {
@@ -35,7 +35,7 @@ for (const [palette, expected] of palettes) {
 }
 assert.deepEqual(hslRgb(light.get("--brand-primary-hsl")!), rgb("#7C3AED"));
 assert.equal(declarations(".foundation-preview-light").get("--foundation-background"), "#F7F5F0");
-for (const [token, value] of Object.entries({ "radius-control": "0.75rem", "radius-card": "1.125rem", "radius-hero": "1.375rem", "radius-pill": "9999px", "motion-fast": "140ms", "motion-normal": "220ms", "motion-reward": "600ms" })) assert.equal(light.get(`--${token}`), value);
+for (const [token, value] of Object.entries({ "radius-control": "0.75rem", "radius-card": "1.5rem", "radius-hero": "2rem", "radius-pill": "9999px", "motion-fast": "140ms", "motion-normal": "220ms", "motion-reward": "600ms" })) assert.equal(light.get(`--${token}`), value);
 for (const [state, opacity] of [["low", "0.25"], ["developing", "0.5"], ["consolidated", "0.75"], ["mastered", "1"]]) assert.equal(declarations(`.domain-intensity[data-intensity="${state}"]`).get("--mastery-opacity"), opacity);
 assert.equal(declarations(".domain-intensity-mark").get("background"), "var(--domain-color)");
 let reducedMotion = false;
@@ -97,3 +97,6 @@ for (const path of foundationPaths) {
 const preview = read("app/dev/design-system/preview.tsx");
 for (const domain of Object.keys(domains)) assert.ok(preview.includes(`"${domain}"`));
 console.log("PASS isolated preview, seven domains, no UI rename, unsafe HTML or dispersed domain HEX; Foundation surface safety preserved");
+
+for (const name of ["cosmic-background", "deep-surface", "elevated-surface", "glass-surface", "border-glow", "primary-gradient", "glow-blue-violet", "glow-cyan", "reward-gold", "glow-domain"]) assert.ok(light.has(`--${name}`), name);
+assert.ok(contrast(rgb("#FFFFFF"), rgb("#2563EB")) >= 4.5, "CTA blue endpoint AA");

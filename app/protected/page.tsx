@@ -10,15 +10,30 @@ function HomeLoading() {
   return (
     <main className="mx-auto w-full max-w-4xl px-5 py-8" aria-busy="true">
       <p className="text-sm text-muted-foreground" role="status">Chargement de ton profil...</p>
+      <div aria-hidden="true" className="mt-5 space-y-4">
+        <div className="h-9 w-3/4 rounded-control bg-muted" />
+        <div className="grid gap-4 sm:grid-cols-2">
+          <div className="h-40 rounded-card bg-muted" />
+          <div className="h-40 rounded-card bg-muted" />
+        </div>
+        <div className="h-24 rounded-card bg-muted" />
+      </div>
     </main>
   );
 }
 
 async function HomeContent() {
   await requirePlayerEntryV1();
-  const progression = await getPlayerProgressionV1();
-  const knowledge = await getPlayerKnowledgeV1(progression.asOf);
-  return <HomeOverview progression={presentProductKnowledgeCounts(progression, knowledge)} hasActiveSession={await hasActiveExpressSessionV1()} />;
+  // Knowledge must use the progression snapshot's asOf; session state is independent.
+  const [player, hasActiveSession] = await Promise.all([
+    (async () => {
+      const progression = await getPlayerProgressionV1();
+      const knowledge = await getPlayerKnowledgeV1(progression.asOf);
+      return presentProductKnowledgeCounts(progression, knowledge);
+    })(),
+    hasActiveExpressSessionV1(),
+  ]);
+  return <HomeOverview progression={player} hasActiveSession={hasActiveSession} />;
 }
 
 export default function ProtectedPage() {

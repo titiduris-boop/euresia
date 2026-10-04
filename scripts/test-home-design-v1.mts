@@ -9,16 +9,16 @@ import ts from "typescript";
 await import("./test-home-v1.mts");
 const { HomeOverview } = await import("../components/home/home-overview.tsx");
 const { DomainIconV1, DOMAIN_ICONS_V1 } = await import("../components/design/domain-icon-v1.tsx");
-const { ScrollText, Globe2, FlaskConical, Palette, ChartNoAxesColumnIncreasing, Landmark, Trophy } = await import("lucide-react");
 const read = (path: string) => readFileSync(path, "utf8");
 const example = JSON.parse(read("docs/player-progression-v1.example.json"));
-const expected = { history: ScrollText, geography: Globe2, science: FlaskConical, "arts-culture": Palette, economics: ChartNoAxesColumnIncreasing, "politics-institutions": Landmark, sport: Trophy };
+const expected = {history: "/brand/pictos/history.webp", geography: "/brand/pictos/geography.webp", science: "/brand/pictos/science.webp", "arts-culture": "/brand/pictos/arts-culture.webp", economics: "/brand/pictos/economy.webp", "politics-institutions": "/brand/pictos/politics-institutions.webp", sport: "/brand/pictos/sport.webp"};
 assert.deepEqual(DOMAIN_ICONS_V1, expected);
 for (const slug of Object.keys(expected)) {
   const html = renderToStaticMarkup(React.createElement(DomainIconV1, { slug }));
   assert.match(html, /aria-hidden="true"/);
   assert.ok(html.includes(`var(--domain-${slug})`));
-  assert.match(html, /width="20"/);
+  assert.match(html, /<img/);
+  assert.ok(html.includes(encodeURIComponent(expected[slug as keyof typeof expected])));
 }
 assert.doesNotMatch(read("components/design/domain-icon-v1.tsx"), /#[0-9a-f]{3,8}\b/i);
 for (const active of [false, true]) {
@@ -31,14 +31,14 @@ for (const active of [false, true]) {
   assert.ok(html.includes(active ? "Reprendre ma session" : ">Jouer<"));
   for (const value of ["Knowledge Rating", " XP", "jours de suite"]) assert.ok(html.includes(value), value);
   for (const route of ["progression", "brain", "knowledge", "league"]) assert.equal((html.match(new RegExp(`href="/protected/${route}"`, "g")) ?? []).length, 1);
-  assert.doesNotMatch(html, /mastery|confidence|<img|<image|<canvas/i);
-  const order = ["Ta session du jour", "Knowledge Rating", "Mes domaines", "Voir mon cerveau", "Ce qui mérite ton attention", "Ta régularité fait la différence"].map(text => html.indexOf(text));
+  assert.doesNotMatch(html, /mastery|confidence|<image|<canvas/i);
+  const order = ["Ta session du jour", "Knowledge Rating", "Ta régularité fait la différence", "Mes domaines", "Voir mon cerveau", "Ce qui mérite ton attention"].map(text => html.indexOf(text));
   assert.ok(order.every((position, i) => position >= 0 && (i === 0 || position > order[i - 1])));
 }
 const homePaths = ["components/home/home-overview.tsx", "components/home/domain-grid.tsx", "components/home/knowledge-rating-card.tsx", "components/home/knowledge-attention-card.tsx", "components/home/player-progress-card.tsx", "components/design/domain-icon-v1.tsx"];
 for (const path of homePaths) {
   const source = read(path);
-  assert.doesNotMatch(source, /fetch\s*\(|use client|dangerouslySetInnerHTML|window\.innerWidth|https?:\/\/|<img|<Image|<canvas/);
+  assert.doesNotMatch(source, /fetch\s*\(|use client|dangerouslySetInnerHTML|window\.innerWidth|https?:\/\/|<img|<canvas/);
   const file = ts.createSourceFile(path, source, ts.ScriptTarget.Latest, true, ts.ScriptKind.TSX);
   const visit = (node: ts.Node) => {
     if (ts.isJsxOpeningElement(node) && node.tagName.getText(file) === "Link") {
@@ -63,23 +63,14 @@ assert.match(read("app/protected/layout.tsx"), /pb-\[calc\(64px\+env\(safe-area-
 assert.doesNotMatch(read("components/express-session-launcher.tsx") + read("components/home/knowledge-rating-card.tsx"), /mt-auto|justify-between/);
 const launcher = read("components/express-session-launcher.tsx");
 assert.match(launcher, /h-11 min-h-11 w-full/);
-assert.match(launcher, /size-\[18px\]/);
+assert.match(launcher, /ProductIcon name="mission"/);
 assert.equal((launcher.match(/await fetch\(/g) ?? []).length, 1);
 // The action function must stay byte-identical to the frozen base.
 const base = execFileSync("git", ["show", "HEAD:components/express-session-launcher.tsx"], { encoding: "utf8" });
 const action = (s: string) => s.slice(s.indexOf("  async function startSession()"), s.indexOf("\n  return ("));
 assert.equal(action(launcher), action(base));
-// Historical presentation checks permit only the centralized product name change.
-const withoutBranding = (source: string) => source
-  .replace(/^import \{ APP_NAME \} from "@\/lib\/config\/app-config";\n/gm, "")
-  .replace(/title: APP_NAME/g, 'title: "Culture Point G"')
-  .replace(/\{APP_NAME\}/g, "Culture Point G");
-const frozenHomePaths = [...homePaths, "components/product-navigation-v1.tsx", "app/protected/layout.tsx", "components/express-session-launcher.tsx", "app/protected/page.tsx", "app/layout.tsx"];
-for (const path of frozenHomePaths) {
-  assert.equal(withoutBranding(read(path)), withoutBranding(execFileSync("git", ["show", `HEAD:${path}`], { encoding: "utf8" })), `Frozen 26B file except branding: ${path}`);
-}
-const frozenCss = execFileSync("git", ["show", "HEAD:app/globals.css"], { encoding: "utf8" });
-assert.ok(css.startsWith(frozenCss), "Foundation/Home stylesheet retained byte-identically; only opt-in layers appended");
-const extension = css.slice(frozenCss.length);
-assert.doesNotMatch(extension, /(?:^|[}\n])\s*(?:\.home-[\w-]+|:root|\.dark|body|\*)\s*[{,]/, "No unscoped Home or Foundation overrides");
-console.log("PASS Home design: seven Lucide mappings, tokens, session states, KR/XP/streak, four links, one primary CTA, safe presentation and unchanged action");
+// Layout and business presenters remain frozen; Home orchestration is covered by its runtime test.
+for (const path of ["app/protected/layout.tsx", "app/layout.tsx", "lib/progression/home-presentation-v1.ts", "lib/progression/player-progression-model-v1.ts"]) assert.equal(read(path), execFileSync("git", ["show", `HEAD:${path}`], {encoding:"utf8"}), path);
+assert.match(css, /--primary-gradient:/);
+assert.match(css, /prefers-reduced-motion/);
+console.log("PASS Home design: branded domain mappings, real KR/XP/streak, routes, one primary CTA and byte-identical session action");

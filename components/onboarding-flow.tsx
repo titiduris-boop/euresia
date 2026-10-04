@@ -1,6 +1,6 @@
 "use client";
 
-import { APP_NAME } from "@/lib/config/app-config";
+import { EuresiaBrand } from "@/components/brand/euresia-brand";
 
 import { Check } from "lucide-react";
 import { DomainNameIconV1 } from "@/components/design/domain-name-icon-v1";
@@ -216,7 +216,7 @@ export function OnboardingFlow({
 
         <div className="mb-4">
           <div className="flex items-center justify-between text-sm">
-            <h1 className="text-lg font-bold">{APP_NAME}</h1>
+            <h1 className="text-lg font-bold"><EuresiaBrand /></h1>
 
             <p className="text-muted-foreground">
               {step} / 2
