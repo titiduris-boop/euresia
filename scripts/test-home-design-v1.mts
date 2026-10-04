@@ -8,6 +8,7 @@ import ts from "typescript";
 // Reuse the real Home runtime, fixtures and server guards (all transports mocked).
 await import("./test-home-v1.mts");
 const { HomeOverview } = await import("../components/home/home-overview.tsx");
+const { EuresiaBrand } = await import("../components/brand/euresia-brand.tsx");
 const { DomainIconV1, DOMAIN_ICONS_V1 } = await import("../components/design/domain-icon-v1.tsx");
 const read = (path: string) => readFileSync(path, "utf8");
 const example = JSON.parse(read("docs/player-progression-v1.example.json"));
@@ -23,6 +24,7 @@ for (const slug of Object.keys(expected)) {
 assert.doesNotMatch(read("components/design/domain-icon-v1.tsx"), /#[0-9a-f]{3,8}\b/i);
 for (const active of [false, true]) {
   const html = renderToStaticMarkup(React.createElement(HomeOverview, { progression: example, hasActiveSession: active }));
+  assert.match(html, /<img(?=[^>]*class="[^"]*home-brand)(?=[^>]*loading="eager")(?=[^>]*sizes="124px")(?=[^>]*width="800")(?=[^>]*height="910")[^>]*>/);
   assert.equal((html.match(/home-domain-card/g) ?? []).length, 7);
   assert.equal((html.match(/home-domain-icon/g) ?? []).length, 7);
   assert.equal((html.match(/<button/g) ?? []).length, 1);
@@ -32,8 +34,13 @@ for (const active of [false, true]) {
   for (const value of ["Knowledge Rating", " XP", "jours de suite"]) assert.ok(html.includes(value), value);
   for (const route of ["progression", "brain", "knowledge", "league"]) assert.equal((html.match(new RegExp(`href="/protected/${route}"`, "g")) ?? []).length, 1);
   assert.doesNotMatch(html, /mastery|confidence|<image|<canvas/i);
-  const order = ["Ta session du jour", "Knowledge Rating", "Ta régularité fait la différence", "Mes domaines", "Voir mon cerveau", "Ce qui mérite ton attention"].map(text => html.indexOf(text));
+  const order = ["Ta session du jour", "Knowledge Rating", "Niveau ", "Mes domaines", "Voir mon cerveau", "Ce qui mérite ton attention"].map(text => html.indexOf(text));
   assert.ok(order.every((position, i) => position >= 0 && (i === 0 || position > order[i - 1])));
+}
+for (const variant of ["wordmark", "emblem", "compact"] as const) {
+  const html = renderToStaticMarkup(React.createElement(EuresiaBrand, { variant }));
+  assert.match(html, /loading="lazy"/);
+  assert.doesNotMatch(html, /loading="eager"|fetchPriority="high"|rel="preload"/);
 }
 const homePaths = ["components/home/home-overview.tsx", "components/home/domain-grid.tsx", "components/home/knowledge-rating-card.tsx", "components/home/knowledge-attention-card.tsx", "components/home/player-progress-card.tsx", "components/design/domain-icon-v1.tsx"];
 for (const path of homePaths) {
@@ -55,8 +62,8 @@ assert.match(css, /\.progression-link\s*\{[^}]*min-h-11/);
 assert.match(css, /\.home-domain-icon\s*\{[^}]*var\(--domain-color\) 14%/);
 assert.match(read("components/home/domain-grid.tsx"), /grid-cols-2.*lg:grid-cols-4/);
 // Product density remains scoped to Home and the explicitly requested navigation.
-assert.match(read("components/home/home-overview.tsx"), /max-w-\[1240px\].*space-y-5 px-4/);
-assert.match(read("components/home/home-overview.tsx"), /text-\[30px\].*lg:text-\[44px\]/);
+assert.match(read("components/home/home-overview.tsx"), /max-w-\[1240px\].*space-y-4 px-4/);
+assert.match(read("components/home/home-overview.tsx"), /text-\[30px\].*lg:text-\[36px\]/);
 assert.match(css, /min-height: 120px/);
 assert.match(css, /width: 18px/);
 assert.match(read("app/protected/layout.tsx"), /pb-\[calc\(64px\+env\(safe-area-inset-bottom\)\)\]/);
@@ -70,7 +77,11 @@ const base = execFileSync("git", ["show", "HEAD:components/express-session-launc
 const action = (s: string) => s.slice(s.indexOf("  async function startSession()"), s.indexOf("\n  return ("));
 assert.equal(action(launcher), action(base));
 // Layout and business presenters remain frozen; Home orchestration is covered by its runtime test.
-for (const path of ["app/protected/layout.tsx", "app/layout.tsx", "lib/progression/home-presentation-v1.ts", "lib/progression/player-progression-model-v1.ts"]) assert.equal(read(path), execFileSync("git", ["show", `HEAD:${path}`], {encoding:"utf8"}), path);
+for (const path of ["app/layout.tsx", "lib/progression/home-presentation-v1.ts", "lib/progression/player-progression-model-v1.ts"]) assert.equal(read(path), execFileSync("git", ["show", `HEAD:${path}`], {encoding:"utf8"}), path);
 assert.match(css, /--primary-gradient:/);
 assert.match(css, /prefers-reduced-motion/);
+assert.match(read("app/protected/layout.tsx"), /lg:pl-\[232px\]/);
+assert.match(read("components/product-navigation-v1.tsx"), /lg:w-\[232px\].*lg:flex-col/);
+assert.match(read("components/home/home-overview.tsx"), /EuresiaBrand variant="wordmark"/);
+assert.match(read("components/home/home-quick-stats.tsx"), /grid-cols-3/);
 console.log("PASS Home design: branded domain mappings, real KR/XP/streak, routes, one primary CTA and byte-identical session action");

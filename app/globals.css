@@ -462,3 +462,72 @@
 @media (prefers-reduced-motion: reduce) {
   .knowledge-node-card:hover .knowledge-training-link > span[aria-hidden] { transform: none; }
 }
+
+/* Eurésia V3 — persistent app shell and compact player screens. */
+@layer components {
+  .app-shell-v3 main { max-width: 1160px; }
+  .app-shell-v3 .foundation-h1 { display: flex; align-items: center; font-size: 28px; line-height: 1.2; }
+  .app-shell-v3 main > header p { line-height: 1.4; }
+  .app-shell-v3 .progression-link { text-decoration: none; gap: 6px; transition: background var(--motion-fast), transform var(--motion-fast); }
+  .app-shell-v3 .progression-link:hover { background: color-mix(in srgb, var(--brand-primary) 9%, transparent); }
+  .app-shell-v3 .progression-link:active { transform: scale(0.98); }
+  .app-shell-v3 main > header { padding-right: 92px; }
+  .app-shell-v3 .home-overview > header { padding-right: 0; }
+  .home-brand { width: 124px; margin: -10px auto -12px; }
+  .home-quick-stats .quick-stat { display: flex; min-width: 0; flex-direction: column; align-items: flex-start; justify-content: flex-start; gap: 4px; padding: 10px; border: 1px solid var(--foundation-card-border-color); border-radius: var(--radius-card); background: var(--glass-surface); }
+  .home-quick-stats .quick-stat > :first-child { display: flex; align-items: center; min-height: 28px; }
+  .home-quick-stats .euresia-rating-card::after { display: none; }
+  .home-overview .home-session-card { min-height: 0; }
+  .home-overview .euresia-eyebrow { margin-bottom: 3px; }
+  .home-overview .home-domain-card { min-height: 0; padding: 10px; }
+  .home-overview .home-domain-icon { width: 32px; height: 32px; }
+  .home-overview .home-domain-card > p.self-center { font-size: 24px; }
+  .home-overview h2#domains-title { font-size: 18px; margin-bottom: 8px; }
+  .app-shell-v3 .home-brain-teaser { min-height: 88px; }
+  .progression-player-hero .player-level { font-size: 28px; }
+  .progression-player-hero .player-xp-label { font-size: 12px; }
+  .progression-player-hero .home-xp-progress { margin-top: 10px; height: 8px; }
+  .progression-player-hero .player-progress-card > div { padding: 12px 16px; }
+  .progression-player-hero .player-progress-card > div:first-child { padding-bottom: 0; }
+  .progression-player-hero .player-progress-card > div:last-child { padding-top: 4px; padding-bottom: 8px; }
+  .rating-history-panel > div:first-child { padding: 12px 16px 6px; }
+  .rating-history-panel > div:first-child > p { font-size: 12px; }
+  .rating-history-layout { display: block; }
+  .rating-history-score { padding-top: 0; }
+  .rating-history-score .euresia-score { font-size: 36px; }
+  .rating-history-score > p { margin-top: 4px; }
+  .rating-history-plot { padding: 0; margin-top: 4px; border-left: 0; border-top: 1px solid var(--foundation-card-border-color); }
+  .rating-history-chart svg { max-height: 200px; }
+  .app-disclosure summary:focus-visible { outline: 2px solid hsl(var(--ring)); outline-offset: 3px; border-radius: var(--radius-control); }
+  .knowledge-summary-widgets { gap: 8px; }
+  .knowledge-summary-widgets > div { flex-direction: row; align-items: center; justify-content: space-between; gap: 6px; padding: 10px 12px; }
+  .knowledge-summary-widgets dd { font-size: 24px; }
+  .knowledge-summary-widgets dt { font-size: 11px; }
+  .knowledge-filters { position: sticky; top: 0; z-index: 20; margin-inline: -4px; padding: 6px 4px; background: var(--deep-surface); background: color-mix(in srgb, var(--glass-surface) 90%, var(--deep-surface)); border: 1px solid color-mix(in srgb, var(--foundation-card-border-color) 55%, transparent); border-radius: var(--radius-control); backdrop-filter: blur(12px); }
+  .knowledge-node-card .knowledge-training-link { align-self: flex-start; padding: 0 12px; margin-top: 8px; min-height: 44px; border: 1px solid color-mix(in srgb, var(--foundation-card-border-color) 65%, transparent); border-radius: var(--radius-control); background: var(--glass-surface); }
+  .league-hero-content { grid-template-columns: 64px minmax(0, 1fr); gap: 12px; padding: 16px; }
+  .league-trophy { width: 64px; height: 64px; }
+  .league-hero .euresia-eyebrow { font-size: 14px; text-align: left; }
+  .league-hero dt { font-size: 11px; }
+  .league-standings .league-ranking-row { min-height: 48px; padding: 6px 10px; box-shadow: none; }
+  .league-podium > li { min-width: 0; box-shadow: none; }
+  .league-podium > [data-rank="1"] { --medal: var(--reward-gold); }
+  .league-podium > [data-rank="2"] { --medal: #BAC8DD; }
+  .league-podium > [data-rank="3"] { --medal: #D99B78; }
+  .league-podium > li { border-color: color-mix(in srgb, var(--medal) 30%, var(--foundation-card-border-color)); }
+  .product-navigation-v1 > a { transition: background var(--motion-fast), color var(--motion-fast); }
+  .product-navigation-v1 > a:focus-visible { outline-offset: -3px; }
+  @media (min-width: 1024px) {
+    .app-shell-v3 .home-overview > header { padding-right: 92px; }
+    .product-navigation-v1 { border-radius: 0; }
+    .product-navigation-v1 [aria-current="page"] { box-shadow: inset 3px 0 0 var(--brand-link); }
+    .product-navigation-v1 > .navigation-brand { height: auto; min-height: 44px; }
+    .home-quick-stats .quick-stat { flex-direction: row; flex-wrap: wrap; align-items: center; justify-content: space-between; padding: 12px; }
+    .home-primary-grid { gap: 16px; }
+    .app-shell-v3 .league-content { grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); }
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .app-shell-v3 .progression-link, .product-navigation-v1 > a { transition: none; }
+  .app-shell-v3 .progression-link:active { transform: none; }
+}

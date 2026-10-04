@@ -8,12 +8,10 @@ export function KnowledgeAttentionCard({ knowledge }: { knowledge: PlayerProgres
   const stats = [
     { label: "À revoir", count: knowledge.reviewDueCount, description: attention.review },
     { label: "Fragiles", count: knowledge.fragileCount, description: attention.fragile ?? "Aucune connaissance fragile" },
-    { label: "En apprentissage", count: knowledge.learningCount },
-    { label: "Maîtrisées", count: knowledge.masteredCount },
   ];
   return (
     <Card className="shadow-none">
-      <CardHeader className="p-4 pb-0 lg:p-5 lg:pb-2"><h2 className="text-lg leading-6 font-semibold lg:text-xl">Ce qui mérite ton attention</h2></CardHeader>
+      <CardHeader className="p-4 pb-0 lg:p-5 lg:pb-2"><h2 className="text-base leading-6 font-semibold">Ce qui mérite ton attention</h2></CardHeader>
       <CardContent className="p-4 pt-0 lg:p-5 lg:pt-0">
         <dl className="grid grid-cols-2 gap-2">
           {stats.map(({ label, count, description }) => (

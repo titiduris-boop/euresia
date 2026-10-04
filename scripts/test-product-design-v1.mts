@@ -31,7 +31,7 @@ const withoutBranding = (source: string) => source
   .replace(/\{APP_NAME\}/g, "Culture Point G");
 const routes = ["app/missions/[missionId]/page.tsx", "app/protected/brain/page.tsx", "app/protected/brain/[domainSlug]/page.tsx", "app/diagnostic/page.tsx", "app/diagnostic/result/page.tsx", "app/protected/knowledge/page.tsx", "app/protected/progression/page.tsx", "app/protected/league/page.tsx", "app/auth/login/page.tsx", "app/auth/username/page.tsx", "app/onboarding/page.tsx"];
 for (const path of routes) assert.ok(existsSync(path), path);
-for (const path of ["app/layout.tsx", "app/protected/layout.tsx", ...routes.filter(path => !surfaces.includes(path))]) assert.equal(withoutBranding(read(path)), withoutBranding(baseline(path)), `Routes/navigation frozen except branding: ${path}`);
+for (const path of ["app/layout.tsx", ...routes.filter(path => !surfaces.includes(path))]) assert.equal(withoutBranding(read(path)), withoutBranding(baseline(path)), `Routes/navigation frozen except branding: ${path}`);
 assert.match(read("app/globals.css"), /--cosmic-background:/);
 assert.match(read("app/globals.css"), /prefers-reduced-motion/);
 assert.match(read("app/protected/layout.tsx"), /pb-\[calc\(64px\+env\(safe-area-inset-bottom\)\)\]/);
@@ -51,6 +51,7 @@ const resultPath = "app/diagnostic/result/page.tsx";
 const businessResult = (source: string) => source.slice(source.indexOf("  const supabase ="), source.indexOf("  // 5. Render"));
 assert.equal(businessResult(read(resultPath)), businessResult(baseline(resultPath)), "Diagnostic calculations/queries unchanged");
 assert.match(read("components/auth-form-v1.tsx"), /process\.env\.NEXT_PUBLIC_GOOGLE_AUTH_ENABLED === "true"/);
+assert.match(read("app/protected/layout.tsx"), /app-shell-v3.*lg:pl-\[232px\]/);
 console.log("PASS frozen routes/layout and Eurésia CSS, exact actions and Diagnostic calculations; no new dependencies, models or transports");
 
 // Deterministic client presentation states: no effects or network, real JSX and controls.

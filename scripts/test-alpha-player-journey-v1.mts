@@ -144,7 +144,10 @@ assert.match(nav,/<a(?=[^>]*href="\/protected\/brain")(?=[^>]*aria-current="page
 assert.equal((nav.match(/aria-current="page"/g)??[]).length,1);
 assert.match(nav,/font-bold text-brand-link/);
 assert.match(nav,/fixed inset-x-0 bottom-0/);
-assert.match(nav,/lg:static/);
+assert.match(nav,/lg:inset-y-0/);
+assert.match(nav,/lg:w-\[232px\]/);
+assert.match(nav,/lg:flex-col/);
+assert.match(nav,/euresia-logo.webp/);
 assert.equal((nav.match(/<img/g)??[]).length,6);
 for (const asset of ["home", "brain", "explore", "progress", "trophy"]) assert.ok(nav.includes(`${asset}.webp`));
 console.log("PASS real launcher double click, loading/error/retry, read-only ownership and nested active navigation");

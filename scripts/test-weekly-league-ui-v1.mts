@@ -20,7 +20,8 @@ for (const size of [0,1,9,10,20]) {
     assert.equal((html.match(/aria-current="true"/g)??[]).length,1);
     assert.match(html,/Toi/); assert.match(html,/Palier 1/);
     assert.equal((html.match(/league-ranking-row/g)??[]).length,size);
-    assert.doesNotMatch(html,/>Joueur 01</);
+    assert.match(html,/>Joueur 01</);
+    assert.equal((html.match(/Podium de la semaine/g)??[]).length, size >= 3 ? 1 : 0);
     if(size>1) assert.match(html,/>Joueur 02</);
     if(size<10) { assert.match(html,/groupe est trop petit/); assert.doesNotMatch(html,/>Promotion<|>Relégation</); }
     else { assert.match(html,/>Promotion</); assert.match(html,/>Maintien</); assert.match(html,/>Relégation</); }

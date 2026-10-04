@@ -16,8 +16,9 @@ export function GlobalRatingHistory({ rating }: { rating: PlayerProgressionV1["k
       </CardHeader>
       <CardContent className="rating-history-layout px-4 pb-4">
         <div className="rating-history-score">
-        <p className="euresia-score text-5xl font-bold tracking-tight tabular-nums">{current.value}</p>
+        <div className="flex flex-wrap items-center gap-3"><p className="euresia-score text-4xl font-bold tracking-tight tabular-nums">{current.value} <span className="text-sm tracking-normal">KR</span></p><RatingTrend delta={history.delta} /></div>
         <p className="mt-3 text-sm font-medium">{current.status}</p>
+        <details className="app-disclosure"><summary className="min-h-11 cursor-pointer py-3 text-xs text-muted-foreground">Comprendre cette estimation</summary>
         <p className="mt-3 text-sm leading-relaxed text-muted-foreground">Cette estimation se précise au fil de tes sessions. Une baisse peut aussi refléter une meilleure connaissance de ton niveau.</p>
           <dl className="mt-5 grid min-w-0 grid-cols-1 gap-4 whitespace-normal break-words text-sm sm:grid-cols-2">
             <div><dt className="text-muted-foreground">Rating actuel</dt><dd className="mt-1 font-medium tabular-nums">{current.value}{rating.rating !== null && " KR"}</dd></div>
@@ -25,15 +26,16 @@ export function GlobalRatingHistory({ rating }: { rating: PlayerProgressionV1["k
             {history.lastEstimateDate && <div><dt className="text-muted-foreground">Dernière estimation enregistrée</dt><dd className="mt-1"><time dateTime={history.lastEstimateDate}>{formatRatingDate(history.lastEstimateDate)}</time></dd></div>}
             {history.points.length > 0 && <div><dt className="text-muted-foreground">Estimations comparables récentes</dt><dd className="mt-1 tabular-nums">{history.points.length}</dd></div>}
           </dl>
+        </details>
         </div>
-        <section aria-labelledby="recent-rating-title" className="rating-history-plot mt-4 border-t pt-4">
-          <h2 id="recent-rating-title" className="mb-4 text-lg font-semibold">Évolution récente</h2>
+        <details className="rating-history-plot app-disclosure mt-3 border-t">
+          <summary id="recent-rating-title" className="min-h-11 cursor-pointer py-3 font-semibold">Évolution récente</summary>
           {history.emptyMessage && <p className="mb-4 text-sm leading-relaxed text-muted-foreground">{history.emptyMessage}</p>}
           <RatingHistoryChart points={history.points} />
 
           {history.hasModelChange && <p className="mt-5 text-xs leading-relaxed text-muted-foreground">Le mode de calcul de ton rating a évolué. L’évolution affichée compare uniquement les estimations calculées de la même façon.</p>}
           {history.hasMore && <p className="mt-3 text-xs leading-relaxed text-muted-foreground">Cet historique est récent et partiel : seules les 100 dernières estimations enregistrées sont disponibles ici.</p>}
-        </section>
+        </details>
       </CardContent>
     </Card>
   );
