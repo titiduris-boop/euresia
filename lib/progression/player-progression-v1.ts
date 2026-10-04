@@ -1,14 +1,13 @@
 import "server-only";
 
 import { cache } from "react";
-import { createClient } from "@/lib/supabase/server";
+import { getRequestUserV1 } from "@/lib/auth/request-user-v1";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { buildPlayerProgressionV1, type PlayerProgressionFactsV1 } from "./player-progression-model-v1";
 
 /** Request-scoped reuse in server components; no persistent player cache. */
 export const getPlayerProgressionV1 = cache(async () => {
-  const client = await createClient();
-  const { data: { user }, error: authError } = await client.auth.getUser();
+  const { data: { user }, error: authError } = await getRequestUserV1();
   if (authError) throw authError;
   if (!user) throw new Error("Authentication required for player progression");
 

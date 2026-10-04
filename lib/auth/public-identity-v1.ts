@@ -1,4 +1,5 @@
 import "server-only";
+import { getRequestUserV1 } from "@/lib/auth/request-user-v1";
 import { createClient } from "@/lib/supabase/server";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { normalizeUsername, validateUsername } from "./identity-rules-v1";
@@ -6,7 +7,7 @@ import { normalizeUsername, validateUsername } from "./identity-rules-v1";
 /** Email deliberately excluded from the product read model. */
 export async function getCurrentPublicIdentityV1(client?: Awaited<ReturnType<typeof createClient>>) {
   client ??= await createClient();
-  const { data: { user }, error } = await client.auth.getUser();
+  const { data: { user }, error } = await getRequestUserV1();
   if (error || !user) return null;
   const { data: profile, error: profileError } = await client.from("profiles").select("username").eq("id", user.id).maybeSingle();
   if (profileError) throw new Error("Impossible de lire le profil.");

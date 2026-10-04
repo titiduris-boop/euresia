@@ -14,11 +14,13 @@ export function RatingHistoryChart({ points }: { points: readonly RatingHistoryP
     y: 148 - point.rating * 128 / 1000,
   }));
   return (
-    <figure className="min-w-0">
+    <figure className="rating-history-chart min-w-0" data-sparse={points.length < 3}>
       {/* Extra left gutter keeps the four-digit Y label inside the SVG viewport. */}
       <svg viewBox="-16 0 376 172" role="img" aria-labelledby={`${id}-title ${id}-description`} className="mx-auto block w-full max-w-2xl">
         <title id={`${id}-title`}>Évolution récente du Knowledge Rating</title>
         <desc id={`${id}-description`}>{summary} Échelle de 0 à 1 000 KR. Les points sont espacés par ordre d’estimation, pas selon le temps écoulé.</desc>
+        <defs><linearGradient id={`${id}-fill`} x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stopColor="var(--electric-blue)" stopOpacity="0.18" /><stop offset="100%" stopColor="var(--electric-blue)" stopOpacity="0" /></linearGradient></defs>
+        {points.length > 1 && <path d={`M ${coordinates[0].x},148 ${coordinates.map(({ x, y }) => `L ${x},${y}`).join(" ")} L ${coordinates.at(-1)!.x},148 Z`} fill={`url(#${id}-fill)`} aria-hidden="true" />}
         {[0, 500, 1000].map((value) => {
           const y = 148 - value * 128 / 1000;
           return <g key={value} aria-hidden="true">
@@ -32,6 +34,7 @@ export function RatingHistoryChart({ points }: { points: readonly RatingHistoryP
         </circle>)}
       </svg>
       <figcaption className="mt-2 space-y-2 whitespace-normal break-words text-sm leading-relaxed text-muted-foreground">
+        <p className="text-xs"><time dateTime={points[0].date}>{formatRatingDate(points[0].date)}</time>{points.length > 1 && <> — <time dateTime={points.at(-1)!.date}>{formatRatingDate(points.at(-1)!.date)}</time></>}</p>
         <p className="text-xs">Estimations successives · espacement régulier · échelle de 0 à 1 000 KR</p>
         <p>{summary}</p>
       </figcaption>

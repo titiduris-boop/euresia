@@ -1,6 +1,6 @@
 "use client";
 
-import { Zap } from "lucide-react";
+import { ProductIcon } from "@/components/brand/product-icon";
 
 import {
   useState,
@@ -91,12 +91,12 @@ export function ExpressSessionLauncher({ variant = "default", hasActiveSession =
   }
 
   return (
-    <Card className={variant === "home" ? "home-session-card rounded-card bg-elevated shadow-elevated" : undefined}>
-      <CardHeader className={variant === "home" ? "space-y-1 p-4 pb-2 lg:p-5 lg:pb-3" : undefined}>
+    <Card className={variant === "home" ? "home-session-card rounded-card bg-elevated shadow-elevated h-full" : undefined}>
+      <CardHeader className={variant === "home" ? "space-y-1 p-5 pb-3 lg:p-8 lg:pb-4" : undefined}>
         <CardTitle className="text-2xl sm:text-3xl">
-          <h2 className={variant === "home" ? "flex items-center gap-2 text-xl leading-tight" : undefined}>
-            {variant === "home" ? <span className="home-session-icon inline-flex size-8 shrink-0 items-center justify-center rounded-control"><Zap aria-hidden="true" className="size-[18px]" /></span> : "⚡ "}
-            Ta session du jour
+          <h2 className={variant === "home" ? "flex items-center gap-4 text-2xl font-extrabold leading-tight lg:text-[34px]" : undefined}>
+            {variant === "home" ? <span className="home-session-icon inline-flex size-16 shrink-0 items-center justify-center rounded-control"><ProductIcon name="mission" sizes="64px" className="size-16" /></span> : "⚡ "}
+            <span><span className="euresia-eyebrow block text-xs">Mission du jour</span>Ta session du jour</span>
           </h2>
         </CardTitle>
 
@@ -105,8 +105,8 @@ export function ExpressSessionLauncher({ variant = "default", hasActiveSession =
         </CardDescription>
       </CardHeader>
 
-      <CardContent className={variant === "home" ? "flex flex-col gap-2 p-4 pt-0 text-sm leading-[1.45] lg:p-5 lg:pt-0 lg:gap-3" : "space-y-5"}>
-        <p className="text-muted-foreground">
+      <CardContent className={variant === "home" ? "flex flex-col gap-3 p-5 pt-0 text-sm leading-[1.45] lg:p-8 lg:pt-0 lg:gap-4" : "space-y-5"}>
+        <p className={variant === "home" ? "max-w-sm text-muted-foreground lg:text-base" : "text-muted-foreground"}>
           Une session adaptée à ce que
           tu dois consolider, apprendre
           ou découvrir maintenant.
@@ -121,7 +121,7 @@ export function ExpressSessionLauncher({ variant = "default", hasActiveSession =
         )}
 
         <Button
-          className={variant === "home" ? "h-11 min-h-11 w-full py-2 text-sm" : "min-h-12 w-full text-base"}
+          className={variant === "home" ? "h-11 min-h-11 w-full py-2 text-base lg:h-14 lg:mt-2" : "min-h-12 w-full text-base"}
           size={variant === "home" ? "default" : "lg"}
           disabled={isLoading}
           aria-busy={isLoading}

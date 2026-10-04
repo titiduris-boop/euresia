@@ -80,6 +80,7 @@ registerHooks({
     };
     if (specifier === "react" && context.parentURL?.endsWith("express-session-launcher.tsx")) return {url: "data:text/javascript,"+encodeURIComponent("export const useState=globalThis.__journeyHooks.useState;export const useRef=globalThis.__journeyHooks.useRef;"), shortCircuit:true};
     if (mocks[specifier]) return {url: "data:text/javascript,"+encodeURIComponent(mocks[specifier]), shortCircuit:true};
+    if (specifier === "next/image") return { url: "data:text/javascript," + encodeURIComponent(`import mod from ${JSON.stringify(new URL('../node_modules/next/image.js', import.meta.url).href)}; export default mod.default;`), shortCircuit: true };
     if (specifier === "next/link") return next("next/link.js", context);
     const url = specifier.startsWith("@/") ? new URL(specifier.slice(2),root) : specifier.startsWith(".") ? new URL(specifier,context.parentURL) : null;
     if (url && !existsSync(fileURLToPath(url))) for (const ext of [".ts", ".tsx"]) if (existsSync(fileURLToPath(url)+ext)) return {url:pathToFileURL(fileURLToPath(url)+ext).href,shortCircuit:true};
@@ -109,7 +110,7 @@ const launch = () => { cursor=0; return ExpressSessionLauncher({variant:"home",h
 let requests=0; let resolveRequest: (value: Response)=>void = () => {};
 const replacements: string[]=[];
 const oldFetch=globalThis.fetch;
-Object.assign(globalThis,{window:{location:{replace:(url:string)=>replacements.push(url)}}});
+Object.assign(globalThis,{window:{location:{href:"http://localhost:3000/protected",replace:(url:string)=>replacements.push(url)}}});
 globalThis.fetch=async()=>{requests++;return await new Promise<Response>(resolve=>{resolveRequest=resolve;});};
 const action=button(launch())!;
 assert.match(renderToStaticMarkup(launch()), /Reprendre ma session/);
@@ -133,19 +134,19 @@ assert.ok(memory.filters.some(args=>args[0]==="engine_version" && args[1]==="v1"
 memory.user=null;assert.equal(await hasActiveExpressSessionV1(),false);
 const { ProductNavigationV1, PRODUCT_DESTINATIONS_V1, PRODUCT_NAVIGATION_ICONS_V1 } = await import("../components/product-navigation-v1.tsx");
 assert.deepEqual(PRODUCT_DESTINATIONS_V1, [
-  { href: "/protected", label: "Accueil" }, { href: "/protected/brain", label: "Brain" },
-  { href: "/protected/knowledge", label: "Knowledge" }, { href: "/protected/progression", label: "Progression" },
-  { href: "/protected/league", label: "League" },
+  { href: "/protected", label: "Accueil" }, { href: "/protected/brain", label: "Mon cerveau" },
+  { href: "/protected/knowledge", label: "Ma connaissance" }, { href: "/protected/progression", label: "Progression" },
+  { href: "/protected/league", label: "Ligue" },
 ]);
-const { House, Brain, BookOpen, ChartNoAxesColumnIncreasing, Trophy } = await import("lucide-react");
-assert.deepEqual(PRODUCT_NAVIGATION_ICONS_V1, [House, Brain, BookOpen, ChartNoAxesColumnIncreasing, Trophy]);
+assert.deepEqual(PRODUCT_NAVIGATION_ICONS_V1, ["home", "brain", "explore", "progress", "trophy"]);
 const nav=renderToStaticMarkup(React.createElement(ProductNavigationV1));
 assert.match(nav,/<a(?=[^>]*href="\/protected\/brain")(?=[^>]*aria-current="page")[^>]*>/);
 assert.equal((nav.match(/aria-current="page"/g)??[]).length,1);
 assert.match(nav,/font-bold text-brand-link/);
 assert.match(nav,/fixed inset-x-0 bottom-0/);
 assert.match(nav,/lg:static/);
-assert.equal((nav.match(/<svg/g)??[]).length,5);
+assert.equal((nav.match(/<img/g)??[]).length,6);
+for (const asset of ["home", "brain", "explore", "progress", "trophy"]) assert.ok(nav.includes(`${asset}.webp`));
 console.log("PASS real launcher double click, loading/error/retry, read-only ownership and nested active navigation");
 
 // Exercise the real async Mission page, including ownership, slot order and resume snapshot.

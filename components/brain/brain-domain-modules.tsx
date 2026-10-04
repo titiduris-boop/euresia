@@ -4,7 +4,7 @@ import type { CSSProperties } from "react";
 import type { BrainDomainPresentationV1 } from "@/lib/progression/brain-presentation-v1";
 import { KnowledgeSummary } from "@/components/knowledge/knowledge-summary";
 
-/** VISUAL PLACEHOLDER UNTIL FIGMA BRAIN ASSET. Replace only this renderer. */
+/** Accessible domain facts using the shared Eurésia pictograms. */
 export function BrainDomainModules({ domains }: { domains: readonly BrainDomainPresentationV1[] }) {
   return <ul className="grid gap-3 sm:grid-cols-2">
     {domains.map((domain) => <li key={domain.slug} className="home-domain-card min-w-0 rounded-card border p-4" data-strength={domain.intensity}

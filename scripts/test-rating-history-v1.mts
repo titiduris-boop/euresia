@@ -35,6 +35,7 @@ registerHooks({
         }
       });`,
     };
+    if (specifier === "next/image") return { url: "data:text/javascript," + encodeURIComponent(`import mod from ${JSON.stringify(new URL('../node_modules/next/image.js', import.meta.url).href)}; export default mod.default;`), shortCircuit: true };
     if (mocks[specifier]) return { url: `data:text/javascript,${encodeURIComponent(mocks[specifier])}`, shortCircuit: true };
     if (specifier === "server-only") return { url: "data:text/javascript,export {};", shortCircuit: true };
     const url = specifier.startsWith("@/") ? new URL(specifier.slice(2), root)
@@ -177,12 +178,15 @@ assert.match(mixedHtml, /\+20 KR/);
 assert.match(mixedHtml, /-20 KR/);
 assert.match(mixedHtml, /Stable/);
 assert.match(mixedHtml, /Historique récent et partiel/);
-assert.doesNotMatch(mixedHtml, /confidence|mission_run_id|diagnostic_run_id|modelVersion|technical-snapshot|v0\.1|XP|streak/i);
+// Player XP remains in its own hero; the KR panel never mixes the two measures.
+const { GlobalRatingHistory } = await import("../components/progression/global-rating-history.tsx");
+assert.doesNotMatch(renderToStaticMarkup(React.createElement(GlobalRatingHistory, { rating: domainModel.knowledgeRating })), /XP|streak/i);
+assert.doesNotMatch(mixedHtml, /confidence|mission_run_id|diagnostic_run_id|modelVersion|technical-snapshot|v0\.1/i);
 for (const domain of domainModel.domains) assert.ok(!mixedHtml.includes(domain.domainId), "No domain IDs in HTML");
 const exampleHtml = render(example.knowledgeRating);
 for (const snapshot of example.knowledgeRating.history.snapshots) assert.ok(!exampleHtml.includes(snapshot.id), "No snapshot IDs in HTML");
 assert.doesNotMatch(exampleHtml, /[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}/i);
-assert.equal((mixedHtml.match(/href=/g) ?? []).length, 1, "Only Home navigation; domains are not links");
+assert.equal((mixedHtml.match(/href=/g) ?? []).length, 2, "Home and League navigation; domains are not links");
 console.log("✅ Seven domains retain product order, absent/null-current ratings, textual neutral trends and no technical IDs");
 
 const { default: ProgressionPage } = await import("../app/protected/progression/page.tsx");

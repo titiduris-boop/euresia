@@ -52,7 +52,7 @@ for (const [path, html] of Object.entries(pages)) {
 const home = pages["/protected"];
 assert.equal((home.match(/<button/g) ?? []).length, 1);
 assert.equal((home.match(/href=/g) ?? []).length, 4);
-const order = ["Ta session du jour", "Knowledge Rating", "Mes domaines", "Ce qui mérite ton attention", "Ta régularité"];
+const order = ["Ta session du jour", "Knowledge Rating", "Ta régularité", "Mes domaines", "Ce qui mérite ton attention"];
 for (let i = 1; i < order.length; i++) assert.ok(home.indexOf(order[i - 1]) < home.indexOf(order[i]));
 assert.ok(existsSync(new URL("app/protected/knowledge/train/[...nodePath]/page.tsx", root)));
 const css = readFileSync(new URL("app/globals.css", root), "utf8");
