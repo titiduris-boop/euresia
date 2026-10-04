@@ -1,6 +1,6 @@
 # Step 24A — Learning Card V1
 
-Culture Point G n'est pas une application de quiz : « Ce n'est pas un jeu où tu
+Eurésia n'est pas une application de quiz : « Ce n'est pas un jeu où tu
 prouves ce que tu sais. C'est un jeu où tu construis ce que tu sais. » La Knowledge
 Node est l'unité pédagogique ; les questions permettent de comprendre, réactiver
 et mobiliser ce qui vient d'être enseigné.

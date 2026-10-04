@@ -1,3 +1,4 @@
+import { APP_NAME } from "@/lib/config/app-config";
 import Link from "next/link";
 import { Brain, ArrowUpRight } from "lucide-react";
 import { ExpressSessionLauncher } from "@/components/express-session-launcher";
@@ -11,7 +12,7 @@ export function HomeOverview({ progression, hasActiveSession = false }: { progre
   return (
     <main className="mx-auto w-full home-overview max-w-[1240px] space-y-5 px-4 pb-5 pt-5 lg:space-y-6 lg:px-6 lg:pt-6">
       <header>
-        <p className="text-xs font-bold uppercase tracking-[0.1em] text-muted-foreground">Culture Point G</p>
+        <p className="text-xs font-bold uppercase tracking-[0.1em] text-muted-foreground">{APP_NAME}</p>
         <h1 className="mt-2 max-w-xl text-[30px] font-extrabold leading-[1.12] tracking-tight lg:text-[44px]">Fais monter ton niveau.</h1>
         <p className="mt-2 text-sm lg:text-base leading-snug text-muted-foreground">Un peu de curiosité, chaque jour.</p>
       </header>

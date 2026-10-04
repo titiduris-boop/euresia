@@ -1,3 +1,4 @@
+import { APP_NAME } from "@/lib/config/app-config";
 import { TrendingUp, Target } from "lucide-react";
 import type { CSSProperties } from "react";
 import { DomainNameIconV1, domainSlugFromNameV1 } from "@/components/design/domain-name-icon-v1";
@@ -576,7 +577,7 @@ async function DiagnosticResultContent() {
                   </p>
 
                   <p className="mt-2 text-sm text-muted-foreground">
-                    Culture Point G pourra
+                    {APP_NAME} pourra
                     progressivement renforcer
                     ce domaine dans tes
                     futures sessions.
@@ -602,7 +603,7 @@ async function DiagnosticResultContent() {
               évoluera avec les connaissances
               que tu maîtrises, leur
               difficulté et la confiance que
-              Culture Point G possède dans
+              {APP_NAME} possède dans
               cette estimation.
             </p>
           </CardContent>

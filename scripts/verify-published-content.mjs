@@ -3,7 +3,7 @@ import path from "node:path";
 import { createClient } from "@supabase/supabase-js";
 
 // ============================================================
-// Culture Point G — Published Content Verification
+// Eurésia — Published Content Verification
 // ============================================================
 //
 // Usage:
@@ -221,7 +221,7 @@ console.log(
 );
 
 console.log(
-  "🔎 CULTURE POINT G — PUBLISHED CONTENT VERIFICATION",
+  "🔎 EURÉSIA — PUBLISHED CONTENT VERIFICATION",
 );
 
 console.log(

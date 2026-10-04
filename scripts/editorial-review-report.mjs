@@ -2,7 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 // ============================================================
-// Culture Point G — Editorial Review Report
+// Eurésia — Editorial Review Report
 // ============================================================
 //
 // Usage:
@@ -256,7 +256,7 @@ const allByDomain =
 const lines = [];
 
 lines.push(
-  "# Culture Point G — Editorial Review Report",
+  "# Eurésia — Editorial Review Report",
 );
 
 lines.push("");
@@ -738,7 +738,7 @@ console.log(
 );
 
 console.log(
-  "📝 CULTURE POINT G — EDITORIAL REVIEW REPORT",
+  "📝 EURÉSIA — EDITORIAL REVIEW REPORT",
 );
 
 console.log(

@@ -1,10 +1,10 @@
 > Le modèle V2 est documenté dans [CONTENT_MODEL_V2.md](CONTENT_MODEL_V2.md). V1 reste compatible.
 
-# Culture Point G — Content Model V1
+# Eurésia — Content Model V1
 
 ## 1. Principe
 
-Culture Point G n'est pas une banque de quiz.
+Eurésia n'est pas une banque de quiz.
 
 Le produit doit permettre au joueur de :
 
@@ -407,7 +407,7 @@ Une Knowledge Node ne peut être publiée que si :
 
 # 13. Pipeline cible
 
-Le pipeline Culture Point G doit être :
+Le pipeline Eurésia doit être :
 
 Idée de connaissance
 ↓
@@ -457,6 +457,6 @@ Si la réponse est non, le contenu n'est pas suffisant.
 
 # 15. Phrase de référence
 
-> Culture Point G n'est pas un jeu où tu prouves ce que tu sais.
+> Eurésia n'est pas un jeu où tu prouves ce que tu sais.
 >
 > C'est un jeu où tu construis ce que tu sais.

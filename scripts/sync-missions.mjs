@@ -10,7 +10,7 @@ import {
 } from "@supabase/supabase-js";
 
 // ============================================================
-// Culture Point G — Mission Factory V2
+// Eurésia — Mission Factory V2
 // ============================================================
 //
 // Source of truth:
@@ -299,7 +299,7 @@ console.log(
 );
 
 console.log(
-  "🎮 CULTURE POINT G — MISSION FACTORY V2",
+  "🎮 EURÉSIA — MISSION FACTORY V2",
 );
 
 console.log(

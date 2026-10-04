@@ -3,7 +3,7 @@ import path from "node:path";
 import { spawnSync } from "node:child_process";
 
 // ============================================================
-// Culture Point G — Batch Content Importer
+// Eurésia — Batch Content Importer
 // ============================================================
 //
 // Preview everything:
@@ -248,7 +248,7 @@ console.log(
 );
 
 console.log(
-  "📚 CULTURE POINT G — BATCH CONTENT PIPELINE",
+  "📚 EURÉSIA — BATCH CONTENT PIPELINE",
 );
 
 console.log(

@@ -1,5 +1,7 @@
 "use client";
 
+import { APP_NAME } from "@/lib/config/app-config";
+
 import { useEffect, useState, type CSSProperties } from "react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
@@ -38,7 +40,7 @@ export function DesignSystemPreview() {
           <div className="rounded-hero border border-card-border bg-card p-5 shadow-card sm:p-8">
             <div aria-label="Violet de marque" className="mb-6 h-3 w-16 rounded-pill bg-primary" />
             <p className="foundation-small mb-3 text-muted-foreground">PLAYFUL CULTURE · Nom de travail</p>
-            <h1 className="foundation-display break-words">Culture Point G</h1>
+            <h1 className="foundation-display break-words">{APP_NAME}</h1>
             <p className="foundation-body mt-5 max-w-2xl">Ce n&apos;est pas un quiz où tu prouves ce que tu sais.<br />C&apos;est un jeu où tu construis ce que tu sais.</p>
             <p className="foundation-small mt-4 text-muted-foreground">Je visualise → je comprends → je joue → je progresse.</p>
           </div>

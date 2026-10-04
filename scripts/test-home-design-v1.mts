@@ -69,10 +69,14 @@ assert.equal((launcher.match(/await fetch\(/g) ?? []).length, 1);
 const base = execFileSync("git", ["show", "HEAD:components/express-session-launcher.tsx"], { encoding: "utf8" });
 const action = (s: string) => s.slice(s.indexOf("  async function startSession()"), s.indexOf("\n  return ("));
 assert.equal(action(launcher), action(base));
-// Scope of the current batch is owned by test-product-design-v1.
+// Historical presentation checks permit only the centralized product name change.
+const withoutBranding = (source: string) => source
+  .replace(/^import \{ APP_NAME \} from "@\/lib\/config\/app-config";\n/gm, "")
+  .replace(/title: APP_NAME/g, 'title: "Culture Point G"')
+  .replace(/\{APP_NAME\}/g, "Culture Point G");
 const frozenHomePaths = [...homePaths, "components/product-navigation-v1.tsx", "app/protected/layout.tsx", "components/express-session-launcher.tsx", "app/protected/page.tsx", "app/layout.tsx"];
 for (const path of frozenHomePaths) {
-  assert.equal(read(path), execFileSync("git", ["show", `HEAD:${path}`], { encoding: "utf8" }), `Frozen 26B file: ${path}`);
+  assert.equal(withoutBranding(read(path)), withoutBranding(execFileSync("git", ["show", `HEAD:${path}`], { encoding: "utf8" })), `Frozen 26B file except branding: ${path}`);
 }
 const frozenCss = execFileSync("git", ["show", "HEAD:app/globals.css"], { encoding: "utf8" });
 assert.ok(css.startsWith(frozenCss), "Foundation/Home stylesheet retained byte-identically; only opt-in layers appended");
