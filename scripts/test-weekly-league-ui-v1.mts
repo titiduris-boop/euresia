@@ -5,6 +5,8 @@ import { renderToStaticMarkup } from "react-dom/server";
 import "./player-progression-test-runtime.mts";
 import type { WeeklyLeagueV1 } from "../lib/gamification/weekly-league-v1.ts";
 const { WeeklyLeagueOverview } = await import("../components/league/weekly-league-overview.tsx");
+const { formatLeagueRank } = await import("../lib/gamification/league-presentation-v1.ts");
+for (const [rank, label] of [[1, "1er"], [2, "2e"], [3, "3e"], [4, "4e"], [10, "10e"]] as const) assert.equal(formatLeagueRank(rank), label);
 const base: WeeklyLeagueV1 = { startsAt: "2026-09-28T00:00Z", endsAt: "2026-10-05T00:00Z", tierLevel: null, participants: 0, standings: [] };
 const pages: Record<string,string> = {};
 for (const size of [0,1,9,10,20]) {
@@ -13,9 +15,12 @@ for (const size of [0,1,9,10,20]) {
       zone:size<10 ? "maintien" : i<3 ? "promotion" : i>=size-3 ? "relegation" : "maintien"})) };
   const html = renderToStaticMarkup(React.createElement(WeeklyLeagueOverview,{league}));
   pages[`/league-${size}`]=html;
+  assert.doesNotMatch(html, /Knowledge Rating|\bKR\b|League Points|\bLP\b/);
+  assert.doesNotMatch(html.split("</header>")[0], /UTC/);
+  assert.match(html, /réinitialisé à 00:00 UTC/);
   assert.equal((html.match(/<h1\b/g)??[]).length,1);
   assert.doesNotMatch(html,/email|metadata|[0-9a-f]{8}-[0-9a-f]{4}|<table/i);
-  if(size===0) { assert.match(html,/Termine une Session Express/); assert.match(html,/Faire ma session/); }
+  if(size===0) { assert.match(html,/Termine une Session Express/); assert.match(html,/Commencer une mission/); }
   else {
     assert.equal((html.match(/aria-current="true"/g)??[]).length,1);
     assert.match(html,/Toi/); assert.match(html,/Palier 1/);
@@ -23,8 +28,8 @@ for (const size of [0,1,9,10,20]) {
     assert.match(html,/>Joueur 01</);
     assert.equal((html.match(/Podium de la semaine/g)??[]).length, size >= 3 ? 1 : 0);
     if(size>1) assert.match(html,/>Joueur 02</);
-    if(size<10) { assert.match(html,/groupe est trop petit/); assert.doesNotMatch(html,/>Promotion<|>Relégation</); }
-    else { assert.match(html,/>Promotion</); assert.match(html,/>Maintien</); assert.match(html,/>Relégation</); }
+    if(size<10) { assert.match(html,/pas encore assez de joueurs/); assert.doesNotMatch(html,/>Montée<|>Descente</); }
+    else { assert.match(html,/>Montée</); assert.match(html,/>Maintien</); assert.match(html,/>Descente</); }
   }
 }
 const sql = readFileSync("supabase/migrations/20261001150000_weekly_leagues_v1.sql","utf8");

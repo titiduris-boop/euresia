@@ -1,5 +1,7 @@
+import { getRequestUserV1 } from "@/lib/auth/request-user-v1";
 import { requirePlayerEntryV1 } from "@/lib/progression/require-player-entry-v1";
 import Link from "next/link";
+import { ArrowLeft } from "lucide-react";
 import { validMissionJourneyStepsV1 } from "@/lib/learning/mission-journey-v1";
 import { type ExpressMissionContext } from "@/lib/learning/express-session-presentation";
 
@@ -37,7 +39,7 @@ function MissionLoading() {
   return (
     <div className="w-full rounded-xl border p-6">
       <p className="text-sm text-muted-foreground">
-        Préparation de ta mission...
+        Préparation de ta mission…
       </p>
     </div>
   );
@@ -77,9 +79,7 @@ async function MissionContent({
       user,
     },
   } =
-    await supabase
-      .auth
-      .getUser();
+    await getRequestUserV1();
 
   if (!user) {
     redirect(
@@ -128,12 +128,15 @@ async function MissionContent({
   // Mission
   // -------------------------------------------------------
 
-  const {
-    data: mission,
-    error:
-      missionError,
-  } =
-    await supabase
+  let resumeQuery = supabase.from("mission_runs").select("id").eq("user_id", user.id)
+    .eq("mission_id", missionId).eq("status", "in_progress");
+  resumeQuery = sessionId ? resumeQuery.eq("learning_session_id", sessionId) : resumeQuery.is("learning_session_id", null);
+  const [
+    { data: mission, error: missionError },
+    { data: stepRows, error: stepsError },
+    { data: resumeRun, error: resumeError },
+  ] = await Promise.all([
+    supabase
       .from(
         "missions",
       )
@@ -153,25 +156,8 @@ async function MissionContent({
         "validation_status",
         "validated",
       )
-      .single();
-
-  if (
-    missionError ||
-    !mission
-  ) {
-    notFound();
-  }
-
-  // -------------------------------------------------------
-  // Mission steps
-  // -------------------------------------------------------
-
-  const {
-    data: stepRows,
-    error:
-      stepsError,
-  } =
-    await supabase
+      .single(),
+    supabase
       .from(
         "mission_steps",
       )
@@ -186,15 +172,17 @@ async function MissionContent({
       )
       .eq(
         "mission_id",
-        mission.id,
+        missionId,
       )
       .order(
         "position",
         {
           ascending: true,
         },
-      );
-
+      ),
+    resumeQuery.order("started_at", { ascending: false }).limit(1).maybeSingle(),
+  ]);
+  if (missionError || !mission) notFound();
   if (
     stepsError ||
     !stepRows
@@ -222,24 +210,11 @@ async function MissionContent({
           "string",
       );
 
-  let interactionRows: Array<{
-    id: string;
-    interaction_type: string;
-    prompt: string;
-    public_payload: unknown;
-    base_difficulty: number;
-  }> = [];
-
-  if (
-    interactionIds.length >
-    0
-  ) {
-    const {
-      data,
-      error:
-        interactionsError,
-    } =
-      await supabase
+  const [
+    { data: interactionRows, error: interactionsError },
+    { data: answers, error: answersError },
+  ] = await Promise.all([
+    interactionIds.length > 0 ? supabase
         .from(
           "interactions",
         )
@@ -259,20 +234,12 @@ async function MissionContent({
         .eq(
           "validation_status",
           "validated",
-        );
-
-    if (
-      interactionsError ||
-      !data
-    ) {
-      throw new Error(
-        "Unable to load mission interactions",
-      );
-    }
-
-    interactionRows =
-      data;
-  }
+        ) : Promise.resolve({ data: [], error: null }),
+    resumeRun ? supabase.from("attempts").select("mission_step_id")
+      .eq("user_id", user.id).eq("mission_run_id", resumeRun.id)
+      : Promise.resolve({ data: [], error: null }),
+  ]);
+  if (interactionsError || !interactionRows) throw new Error("Unable to load mission interactions");
 
   const interactionMap =
     new Map(
@@ -372,15 +339,9 @@ async function MissionContent({
   }
 
   // Restore position from this player's persisted answers, without replaying scored attempts.
-  let resumeQuery = supabase.from("mission_runs").select("id").eq("user_id", user.id)
-    .eq("mission_id", mission.id).eq("status", "in_progress");
-  resumeQuery = sessionId ? resumeQuery.eq("learning_session_id", sessionId) : resumeQuery.is("learning_session_id", null);
-  const { data: resumeRun, error: resumeError } = await resumeQuery.order("started_at", { ascending: false }).limit(1).maybeSingle();
   if (resumeError) throw new Error("Unable to restore Mission position");
   let resume: { missionRunId: string; answeredStepIds: string[] } | null = null;
   if (resumeRun) {
-    const { data: answers, error: answersError } = await supabase.from("attempts").select("mission_step_id")
-      .eq("user_id", user.id).eq("mission_run_id", resumeRun.id);
     if (answersError) throw new Error("Unable to restore Mission answers");
     resume = { missionRunId: resumeRun.id, answeredStepIds: (answers ?? []).map(answer => answer.mission_step_id).filter((id): id is string => typeof id === "string") };
   }
@@ -413,8 +374,8 @@ export default function MissionPage(
   props: PageProps,
 ) {
   return (
-    <main className="mx-auto min-h-screen max-w-[800px] space-y-4 px-4 py-5 sm:px-6">
-      <Link className="progression-link" href="/protected">Retour à l’accueil</Link>
+    <main className="mx-auto min-h-screen mission-focus max-w-[860px] space-y-4 px-4 py-4 sm:px-6">
+      <Link className="mission-exit progression-link gap-2 rounded-control px-3" href="/protected"><ArrowLeft aria-hidden="true" className="size-4" />Quitter</Link>
       <Suspense
         fallback={
           <MissionLoading />

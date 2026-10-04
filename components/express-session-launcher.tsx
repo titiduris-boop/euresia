@@ -75,12 +75,20 @@ export function ExpressSessionLauncher({ variant = "default", hasActiveSession =
       const session =
         data as ExpressSessionResponse;
 
+      // Resolve the authoritative next slot from the click, before navigating.
+      // No work runs on hover/prefetch; /next keeps ownership, order and idempotence.
+      const nextResponse = await fetch("/api/sessions/express-v1/next", {
+        method: "POST",
+        signal: AbortSignal.timeout(20_000),
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ sessionId: session.sessionId }),
+      });
+      if (!nextResponse.ok) throw new Error("Impossible de préparer la session.");
+      const next = await nextResponse.json() as { completed: boolean; mission?: { id: string } };
       // Replace the launcher so Back cannot restore its loading state from bfcache.
-      window.location.replace(
-        `/express/continue?sessionId=${encodeURIComponent(
-          session.sessionId,
-        )}`,
-      );
+      window.location.replace(next.completed
+        ? `/express/continue?sessionId=${encodeURIComponent(session.sessionId)}`
+        : `/missions/${encodeURIComponent(next.mission!.id)}?sessionId=${encodeURIComponent(session.sessionId)}`);
     } catch (err) {
       console.error("Unable to prepare Express session", err);
       setError("Impossible de préparer la session. Réessaie dans un instant.");
@@ -91,48 +99,51 @@ export function ExpressSessionLauncher({ variant = "default", hasActiveSession =
   }
 
   return (
-    <Card className={variant === "home" ? "home-session-card rounded-card bg-elevated shadow-elevated h-full" : undefined}>
-      <CardHeader className={variant === "home" ? "space-y-1 p-4 pb-2 lg:p-5 lg:pb-3" : undefined}>
+    <Card className={variant === "home" ? "home-session-card rounded-card bg-elevated shadow-elevated h-full lg:grid lg:grid-cols-[minmax(0,1fr)_200px] xl:grid-cols-[minmax(0,1fr)_240px] lg:gap-x-4 lg:gap-y-3 lg:p-5" : undefined}>
+      <CardHeader className={variant === "home" ? "space-y-1 p-4 pb-2 lg:p-0" : undefined}>
         <CardTitle className="text-2xl sm:text-3xl">
           <h2 className={variant === "home" ? "flex items-center gap-3 text-xl font-extrabold leading-tight lg:text-[28px]" : undefined}>
             {variant === "home" ? <span className="home-session-icon inline-flex size-12 shrink-0 items-center justify-center rounded-control"><ProductIcon name="mission" sizes="48px" className="size-12" /></span> : "⚡ "}
-            <span><span className="euresia-eyebrow block text-xs">Mission du jour</span>Ta session du jour</span>
+            <span><span className="euresia-eyebrow block text-xs">MISSION DU JOUR</span>Ta mission du jour</span>
           </h2>
         </CardTitle>
 
         <CardDescription className={variant === "home" ? "sr-only" : undefined}>
-          Une courte session
+          Quelques minutes pour apprendre
         </CardDescription>
       </CardHeader>
 
-      <CardContent className={variant === "home" ? "flex flex-col gap-2 p-4 pt-0 text-sm leading-[1.45] lg:p-5 lg:pt-0 lg:gap-3" : "space-y-5"}>
-        <p className={variant === "home" ? "max-w-sm text-muted-foreground lg:text-base" : "text-muted-foreground"}>
-          Une session adaptée à ce que
-          tu dois consolider, apprendre
-          ou découvrir maintenant.
-        </p>
-
-        <p className={variant === "home" ? "text-xs leading-snug text-muted-foreground" : "text-sm text-muted-foreground"}>{hasActiveSession ? "Ta session en cours t’attend. Tu reprendras la mission à poursuivre." : "Si une session est déjà en cours, elle sera reprise automatiquement."}</p>
-
-        {error && (
-          <p role="alert" className="text-sm font-medium text-foreground">
-            {error}
+      <CardContent className={variant === "home" ? "flex flex-col gap-2 p-4 pt-0 text-sm leading-[1.45] lg:contents" : "space-y-5"}>
+        <div className="space-y-2">
+          <p className={variant === "home" ? "max-w-sm text-muted-foreground lg:text-base" : "text-muted-foreground"}>
+            Quelques minutes pour revoir, consolider ou découvrir ce qui compte aujourd’hui.
           </p>
-        )}
 
-        <Button
-          className={variant === "home" ? "h-11 min-h-11 w-full py-2 text-base lg:h-12 lg:mt-1" : "min-h-12 w-full text-base"}
-          size={variant === "home" ? "default" : "lg"}
-          disabled={isLoading}
-          aria-busy={isLoading}
-          onClick={() => {
-            void startSession();
-          }}
-        >
-          {isLoading
-            ? "Préparation..."
-            : hasActiveSession ? "Reprendre ma session" : "Jouer"}
-        </Button>
+          <p className={variant === "home" ? "text-xs leading-snug text-muted-foreground" : "text-sm text-muted-foreground"}>{hasActiveSession ? "Tu as déjà commencé. Reprends là où tu t’es arrêté." : null}</p>
+        </div>
+
+        <div className={variant === "home" ? "home-session-action flex flex-col gap-2 lg:col-start-2 lg:row-start-1 lg:row-span-2 lg:justify-center" : "space-y-3"}>
+          {variant === "home" && hasActiveSession && <span className="hidden self-center rounded-control border border-card-border bg-card px-3 py-1 text-xs font-semibold lg:inline-flex">En cours</span>}
+          {error && (
+            <p role="alert" className="text-sm font-medium text-foreground">
+              {error}
+            </p>
+          )}
+
+          <Button
+            className={variant === "home" ? "h-11 min-h-11 w-full py-2 text-base lg:h-12" : "min-h-12 w-full text-base"}
+            size={variant === "home" ? "default" : "lg"}
+            disabled={isLoading}
+            aria-busy={isLoading}
+            onClick={() => {
+              void startSession();
+            }}
+          >
+            {isLoading
+              ? "Préparation…"
+              : hasActiveSession ? "Reprendre" : "Commencer"}
+          </Button>
+        </div>
       </CardContent>
     </Card>
   );

@@ -18,7 +18,7 @@ function OnboardingLoading() {
   return (
     <main className="mx-auto flex min-h-screen max-w-2xl items-center px-5 py-10">
       <p className="text-sm text-muted-foreground">
-        Préparation de ton profil...
+        Préparation de ton profil…
       </p>
     </main>
   );

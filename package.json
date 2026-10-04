@@ -29,7 +29,11 @@
     "test:design-foundations-v1": "node scripts/test-design-foundations-v1.mts",
     "test:mission-design-v1": "node scripts/test-mission-design-v1.mts",
     "test:brain-design-v1": "node scripts/test-brain-design-v1.mts",
-    "test:product-design-v1": "node scripts/test-product-design-v1.mts"
+    "test:product-design-v1": "node scripts/test-product-design-v1.mts",
+    "test:weekly-league-ui-v1": "node scripts/test-weekly-league-ui-v1.mts",
+    "test:app-shell-v3": "node scripts/test-app-shell-v3.mts",
+    "test:sidebar-player-cache-v1": "node --conditions=react-server scripts/test-sidebar-player-cache-v1.mts",
+    "test:sidebar-player-stream-v1": "node scripts/test-sidebar-player-stream-v1.mts"
   },
   "dependencies": {
     "@radix-ui/react-dropdown-menu": "^2.1.14",

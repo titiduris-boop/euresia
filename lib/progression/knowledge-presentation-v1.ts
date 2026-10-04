@@ -1,7 +1,7 @@
 import type { PlayerKnowledgeNodeV1 } from "./player-knowledge-model-v1";
 
 export const KNOWLEDGE_FILTERS = [
-  { value: "review", label: "À revoir" }, { value: "fragile", label: "Fragile" },
+  { value: "review", label: "À revoir" }, { value: "fragile", label: "À consolider" },
   { value: "learning", label: "En apprentissage" }, { value: "mastered", label: "Maîtrisé" },
   { value: "all", label: "Tous" },
 ] as const;

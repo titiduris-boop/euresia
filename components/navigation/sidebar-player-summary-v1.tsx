@@ -1,0 +1,28 @@
+import { getCurrentPublicIdentityV1 } from "@/lib/auth/public-identity-v1";
+import { getPlayerProgressionV1 } from "@/lib/progression/player-progression-v1";
+import { getWeeklyLeagueV1 } from "@/lib/gamification/weekly-league-v1";
+import { formatLeagueRank } from "@/lib/gamification/league-presentation-v1";
+
+export function SidebarPlayerSummaryViewV1({ username, level, rank }: {
+  username: string | null; level: number; rank: number | null;
+}) {
+  return <aside aria-label="Ton profil" className="sidebar-player-summary rounded-card border border-card-border bg-card p-3">
+    <p className="break-words text-sm font-semibold leading-snug">{username ?? "Profil"}</p>
+    <p className="mt-1 text-xs leading-relaxed text-muted-foreground">Niveau {level} · {rank === null ? "Non classé" : `${formatLeagueRank(rank)} en ligue`}</p>
+  </aside>;
+}
+
+export function SidebarPlayerSummarySkeletonV1() {
+  return <div aria-label="Chargement du profil" aria-busy="true" className="rounded-card border border-card-border bg-card p-3">
+    <div aria-hidden="true" className="space-y-2"><div className="h-4 w-28 rounded-control bg-muted" /><div className="h-3 w-36 rounded-control bg-muted" /></div>
+  </div>;
+}
+
+export async function SidebarPlayerSummaryV1() {
+  const [identity, progression, league] = await Promise.all([
+    getCurrentPublicIdentityV1(), getPlayerProgressionV1(), getWeeklyLeagueV1(),
+  ]);
+  return <SidebarPlayerSummaryViewV1 username={identity?.username ?? null}
+    level={progression.xp.playerProgress.level}
+    rank={league.standings.find(row => row.isCurrentUser)?.rank ?? null} />;
+}

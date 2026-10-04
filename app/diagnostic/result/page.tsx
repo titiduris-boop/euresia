@@ -31,7 +31,7 @@ function ResultLoading() {
   return (
     <main className="mx-auto flex min-h-screen max-w-3xl items-center px-5 py-10">
       <p role="status" className="text-sm text-muted-foreground">
-        Construction de ton profil...
+        Préparation de ton profil…
       </p>
     </main>
   );
@@ -49,7 +49,7 @@ function getStatusLabel(
     return "Niveau établi";
   }
 
-  return "Estimation initiale";
+  return "Première estimation";
 }
 
 async function DiagnosticResultContent() {
@@ -342,7 +342,7 @@ async function DiagnosticResultContent() {
 
         <div className="text-center">
           <p className="text-sm font-medium text-muted-foreground">
-            TON PROFIL CULTURE G
+            TON PROFIL
           </p>
 
           <h1 className="mt-2 text-[28px] font-bold leading-tight tracking-tight">
@@ -350,10 +350,7 @@ async function DiagnosticResultContent() {
           </h1>
 
           <p className="mx-auto mt-3 max-w-xl text-muted-foreground">
-            Ton diagnostic nous donne une
-            première estimation de ton niveau
-            et des domaines dans lesquels tu
-            peux le plus progresser.
+            Tes réponses nous aident à préparer tes premières missions et à repérer les domaines à explorer.
           </p>
         </div>
 
@@ -362,7 +359,7 @@ async function DiagnosticResultContent() {
         <Card>
           <CardHeader className="p-4 text-center">
             <p className="text-sm text-muted-foreground">
-              Knowledge Rating
+              Score de culture
             </p>
 
             <CardTitle className="text-4xl font-bold tabular-nums">
@@ -415,8 +412,7 @@ async function DiagnosticResultContent() {
             </div>
 
             <p className="mt-4 text-center text-sm text-muted-foreground">
-              Ton rating deviendra plus
-              précis au fil de tes sessions
+              Ton score se précisera au fil de tes sessions
               et des connaissances que tu
               consolideras.
             </p>
@@ -598,13 +594,7 @@ async function DiagnosticResultContent() {
             </p>
 
             <p className="mt-2 text-sm text-muted-foreground">
-              Ton Knowledge Rating n’est pas
-              un simple score de quiz. Il
-              évoluera avec les connaissances
-              que tu maîtrises, leur
-              difficulté et la confiance que
-              {APP_NAME} possède dans
-              cette estimation.
+              Ton score de culture se précisera au fil de tes missions et des notions que tu consolideras.
             </p>
           </CardContent>
         </Card>

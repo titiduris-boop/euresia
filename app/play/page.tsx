@@ -11,7 +11,7 @@ function PlayLoading() {
   return (
     <div className="w-full rounded-xl border p-6">
       <p className="text-sm text-muted-foreground">
-        Chargement de la question...
+        Chargement de la question…
       </p>
     </div>
   );
@@ -44,7 +44,7 @@ async function PlayContent() {
   if (error || !interaction) {
     return (
       <div className="w-full rounded-xl border p-6">
-        <p>Interaction introuvable.</p>
+        <p>Cette question est indisponible.</p>
       </div>
     );
   }

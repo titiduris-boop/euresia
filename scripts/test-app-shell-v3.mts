@@ -29,9 +29,9 @@ for (const size of [1, 2, 3, 10]) for (const playerRank of [1, Math.min(3, size)
   assert.equal((html.match(/>Toi</g) ?? []).length, 1);
   for (const row of standings) {
     assert.equal((html.match(new RegExp(`data-rank="${row.rank}"`, "g")) ?? []).length, 1);
-    assert.ok(html.includes(row.displayName)); assert.ok(html.includes(`${row.leaguePoints} LP`));
+    assert.ok(html.includes(row.displayName)); assert.ok(html.includes(`${row.leaguePoints} pts`));
   }
-  assert.equal(html.includes("Ta position"), size >= 3 && playerRank > 3);
+  assert.equal(html.includes("Tu es"), size >= 3 && playerRank > 3);
   assert.doesNotMatch(html, /<details[^>]*\bopen/);
 }
 for (const path of ["brain/brain-overview", "knowledge/knowledge-overview", "progression/progression-overview", "league/weekly-league-overview"]) assert.doesNotMatch(readFileSync(`components/${path}.tsx`, "utf8"), /Retour à l/);
@@ -40,3 +40,24 @@ assert.match(source, /<details className="rating-history-plot/);
 assert.match(source, /RatingHistoryChart points=\{history.points\}/);
 assert.doesNotMatch(source, /use client|\bopen[= >]/);
 console.log("PASS App Shell V3: five active destinations and nested URLs, podium 1/2/3/10, every participant once, current player in/out of podium, exact data and native disclosures");
+
+const { SidebarPlayerSummaryViewV1 } = await import("../components/navigation/sidebar-player-summary-v1.tsx");
+for (const [rank, label] of [[1, "1er en ligue"], [2, "2e en ligue"], [4, "4e en ligue"], [null, "Non classé"]] as const) {
+  const html = renderToStaticMarkup(React.createElement(SidebarPlayerSummaryViewV1, { username: "TitouanP1313", level: 17, rank }));
+  assert.match(html, /TitouanP1313/); assert.ok(html.includes(`Niveau 17 · ${label}`));
+  assert.doesNotMatch(html, /@|email|userId|#[0-9]|XP|Score de culture/);
+}
+const neutral = renderToStaticMarkup(React.createElement(SidebarPlayerSummaryViewV1, { username: null, level: 1, rank: null }));
+assert.match(neutral, />Profil</); assert.match(neutral, /Non classé/);
+const summary = React.createElement(SidebarPlayerSummaryViewV1, { username: "TitouanP1313", level: 1, rank: 4 });
+const shell = renderToStaticMarkup(React.createElement(ProductNavigationLinksV1, {}, summary));
+assert.equal((shell.match(/href=/g) ?? []).length, 6, "Logo plus the same five destinations");
+assert.match(shell, /sidebar-player-slot hidden lg:mt-auto lg:block/);
+assert.ok(shell.indexOf("sidebar-player-summary") > shell.indexOf('href="/protected/league"'));
+const layout = readFileSync("app/protected/layout.tsx", "utf8");
+assert.match(layout, /<Suspense fallback=\{<SidebarPlayerSummarySkeletonV1 \/>\}><SidebarPlayerSummaryV1 \/><\/Suspense>/);
+const summarySource = readFileSync("components/navigation/sidebar-player-summary-v1.tsx", "utf8");
+assert.doesNotMatch(summarySource, /use client|fetch\(|email|setInterval|useEffect/);
+assert.match(summarySource, /progression\.xp\.playerProgress\.level/);
+assert.match(summarySource, /standings\.find\(row => row\.isCurrentUser\)/);
+console.log("PASS sidebar: public username, canonical level, French rank, unranked/null username, desktop-only bottom slot, five destinations and independent Suspense");

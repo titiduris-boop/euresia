@@ -444,8 +444,6 @@
     .home-brain-teaser > a { grid-column: auto; }
   }
   @media (min-width: 1024px) {
-    .home-overview .home-session-card { display: flex; flex-direction: column; justify-content: center; min-height: 380px; }
-    .home-overview .home-session-card button { max-width: 340px; }
     .progression-player-hero .player-progress-card > div { padding-inline: 28px; }
     .progression-player-hero .player-progress-card > div:last-child { padding-bottom: 24px; }
     .rating-history-layout { display: grid; grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.5fr); gap: 32px; }
@@ -530,4 +528,49 @@
 @media (prefers-reduced-motion: reduce) {
   .app-shell-v3 .progression-link, .product-navigation-v1 > a { transition: none; }
   .app-shell-v3 .progression-link:active { transform: none; }
+}
+
+/* Eurésia league polish: compact hierarchy using the existing reward accent. */
+.league-hero dl { border-top: 1px solid color-mix(in srgb, var(--reward-gold) 25%, transparent); padding-top: 12px; }
+.league-hero #league-tier-title { border-left: 3px solid var(--reward-gold); padding-left: 10px; font-weight: 800; letter-spacing: 0.06em; }
+.league-podium { align-items: start; padding-top: 4px; }
+.league-podium > [data-rank="1"] { transform: translateY(-4px); border-color: color-mix(in srgb, var(--reward-gold) 60%, var(--foundation-card-border-color)); background-image: linear-gradient(180deg, color-mix(in srgb, var(--reward-gold) 9%, transparent), transparent); }
+.league-podium > [data-rank="1"] .league-rank { font-size: 18px; }
+
+/* Mission focus: no product navigation, a comfortable reading width, local motion only. */
+.mission-focus { width: 100%; }
+.mission-exit { color: var(--foundation-text-secondary); background: var(--foundation-surface); }
+.mission-exit:hover { color: var(--foundation-text-primary); background: var(--foundation-surface-elevated); }
+.mission-focus-header { padding: 16px 4px; }
+.mission-stepper { gap: 12px; }
+.mission-stepper li { display: flex; align-items: center; gap: 8px; flex: 1; color: var(--foundation-text-secondary); font-size: 12px; }
+.mission-stepper li:not(:last-child)::after { content: ""; height: 1px; flex: 1; background: var(--foundation-border-color); }
+.mission-step-dot { display: inline-flex; align-items: center; justify-content: center; width: 24px; height: 24px; border-radius: 50%; border: 1px solid var(--foundation-border-color); }
+.mission-stepper [aria-current="step"] { color: var(--foundation-text-primary); font-weight: 700; }
+.mission-stepper [aria-current="step"] .mission-step-dot, .mission-stepper [data-complete="true"] .mission-step-dot { background: var(--primary-gradient); color: var(--foundation-text-primary); border-color: var(--brand-primary); }
+.mission-design-v1 > .learning-v3, .mission-design-v1 > .learning-design-v1, .mission-design-v1 > .rounded-card { border-radius: var(--radius-hero); background: var(--foundation-surface-elevated); box-shadow: var(--shadow-elevated); }
+.mission-design-v1 .learning-v3 > div, .mission-design-v1 .learning-design-v1 > div { padding-inline: 24px; }
+.mission-design-v1 .learning-v3 > div:first-child { padding-top: 24px; }
+.mission-design-v1 .learning-v3 > div:last-child { padding-bottom: 24px; }
+.mission-design-v1 .learning-v3 h2 { letter-spacing: 0.05em; text-transform: uppercase; font-size: 14px; color: var(--foundation-text-secondary); }
+.learning-key-points > div { border: 0; background: transparent; }
+.learning-disclosure { background: color-mix(in srgb, var(--brand-primary) 5%, var(--foundation-surface)); transition: border-color var(--motion-fast), background-color var(--motion-fast); }
+.learning-disclosure:hover, .learning-disclosure[open] { border-color: var(--brand-primary); }
+.learning-disclosure[open] > div { animation: euresia-disclosure var(--motion-normal) var(--ease-standard); }
+@keyframes euresia-disclosure { from { opacity: 0; transform: translateY(-3px); } to { opacity: 1; transform: translateY(0); } }
+.mission-design-v1 .euresia-primary:active { transform: translateY(1px); }
+.mission-design-v1 .euresia-session-completion { background-image: radial-gradient(ellipse at top, color-mix(in srgb, var(--reward-gold) 10%, transparent), transparent 65%); }
+@media (min-width: 768px) {
+  .mission-focus { padding-top: 24px; }
+  .mission-design-v1 .learning-v3 > div:last-child { align-items: flex-end; }
+  .mission-design-v1 .learning-v3 .euresia-primary { width: auto; min-width: 220px; }
+}
+@media (max-width: 639px) {
+  .mission-focus-header { padding: 8px 0; }
+  .mission-session-context { display: none; }
+  .mission-design-v1 .learning-v3 > div, .mission-design-v1 .learning-design-v1 > div { padding-inline: 16px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .learning-disclosure[open] > div { animation: none; }
+  .mission-design-v1 .euresia-primary:active { transform: none; }
 }

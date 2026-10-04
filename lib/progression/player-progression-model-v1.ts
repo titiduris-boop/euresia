@@ -5,13 +5,13 @@ import type { RatingEstimateStatus } from "../learning/knowledge-rating-v0";
 
 export function getRatingProductStatus(status: RatingEstimateStatus | null) {
   if (status === "established") return "Niveau établi";
-  if (status === "initial_estimate") return "Estimation initiale";
+  if (status === "initial_estimate") return "Première estimation";
   return "Pas encore estimé";
 }
 
 export const KNOWLEDGE_STATE_LABELS = {
   learning: "En apprentissage",
-  fragile: "Fragile",
+  fragile: "À consolider",
   mastered: "Maîtrisé",
   reviewDue: "À revoir",
 } as const;

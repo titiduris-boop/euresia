@@ -64,7 +64,7 @@ facts.domain_ratings = [{ domain_id: "domain-0", ...facts.global_rating }];
 facts.histories = [{ scope: "global", domain_id: null, snapshots: [diagnostic], has_more: false, initial_diagnostic: diagnostic },
   { scope: "domain", domain_id: "domain-0", snapshots: [snapshot("d0-diag", 20, 480, "diagnostic")], has_more: false, initial_diagnostic: null }];
 model = buildPlayerProgressionV1("player", facts);
-assert.equal(model.knowledgeRating.productStatus, "Estimation initiale");
+assert.equal(model.knowledgeRating.productStatus, "Première estimation");
 assert.equal(model.knowledgeRating.isEstablished, false);
 assert.equal(model.knowledgeRating.evolution.deltaFromPrevious, null);
 assert.equal(model.knowledgeRating.evolution.deltaFromInitialDiagnostic, null);
@@ -172,4 +172,11 @@ console.log("✅ Read-only SQL contract: actual XP, due date predicate, bounded 
 // Complete synthetic output, reproducible without any production player data.
 const examplePath = new URL("../docs/player-progression-v1.example.json", import.meta.url);
 if (process.argv.includes("--write-example")) writeFileSync(examplePath, JSON.stringify(example, null, 2) + "\n");
-else assert.deepEqual(JSON.parse(readFileSync(examplePath, "utf8")), example);
+else {
+  const historicalExample = JSON.parse(readFileSync(examplePath, "utf8"));
+  // Only the product label changed; every stored fact and numeric result still matches.
+  for (const domain of historicalExample.domains) {
+    if (domain.productStatus === "Estimation initiale") domain.productStatus = "Première estimation";
+  }
+  assert.deepEqual(historicalExample, example);
+}

@@ -61,7 +61,7 @@ registerHooks({
   },
 });
 const { buildPlayerProgressionV1 } = await import("../lib/progression/player-progression-model-v1.ts");
-const { getHomeRatingDeltas, presentHomeRating, getHomeDomainAppearance } = await import("../lib/progression/home-presentation-v1.ts");
+const { formatHomeDelta, getHomeRatingDeltas, presentHomeRating, getHomeDomainAppearance } = await import("../lib/progression/home-presentation-v1.ts");
 const { HomeOverview } = await import("../components/home/home-overview.tsx");
 const example: PlayerProgressionV1 = JSON.parse(readFileSync(new URL("../docs/player-progression-v1.example.json", import.meta.url), "utf8"));
 const emptyFacts: PlayerProgressionFactsV1 = {
@@ -88,26 +88,26 @@ for (const domain of example.domains) {
   lastPosition = position;
   assert.notEqual(getHomeDomainAppearance(domain).token, "--domain-neutral");
 }
-for (const heading of ["Fais monter ton niveau.", "Ta session du jour", "Knowledge Rating", "Mes domaines", "Ce qui mérite ton attention"]) {
+for (const heading of ["Fais monter ton niveau.", "Ta mission du jour", "Score de culture", "Mes domaines", "Ce qui mérite ton attention"]) {
   assert.ok(emptyHtml.includes(heading));
 }
-assert.ok(emptyHtml.indexOf("Ta session du jour") < emptyHtml.indexOf("Knowledge Rating"));
-assert.ok(emptyHtml.indexOf("Knowledge Rating") < emptyHtml.indexOf("Niveau 1"));
+assert.ok(emptyHtml.indexOf("Ta mission du jour") < emptyHtml.indexOf("Score de culture"));
+assert.ok(emptyHtml.indexOf("Score de culture") < emptyHtml.indexOf("Niveau 1"));
 console.log("✅ Home absent rating, zero due, seven ordered unrated domains, one primary action and hierarchy");
 
 const establishedHtml = render(example);
 assert.match(establishedHtml, /Niveau établi/);
 assert.match(establishedHtml, /2 connaissances à revoir/);
-assert.match(establishedHtml, /1 connaissance encore fragile/);
-assert.match(establishedHtml, /Une connaissance maîtrisée peut aussi être à revoir/);
-assert.match(establishedHtml, /\+20 KR depuis la dernière estimation/);
+assert.match(establishedHtml, /1 connaissance à consolider/);
+assert.match(establishedHtml, /Une notion peut être maîtrisée et mériter un rappel/);
+assert.match(establishedHtml, /↑ \+20/);
 assert.doesNotMatch(establishedHtml, /confidence|mastery|depuis le diagnostic/i);
 const initial = structuredClone(example);
 initial.knowledgeRating.estimateStatus = "initial_estimate";
-initial.knowledgeRating.productStatus = "Estimation initiale";
+initial.knowledgeRating.productStatus = "Première estimation";
 initial.knowledge.fragileCount = 0;
 const initialHtml = render(initial);
-assert.match(initialHtml, /Estimation initiale/);
+assert.match(initialHtml, /Première estimation/);
 assert.match(initialHtml, /home-quick-stats/);
 assert.match(initialHtml, /href="\/protected\/progression"/);
 assert.doesNotMatch(initialHtml, /encore fragile/);
@@ -187,3 +187,5 @@ assert.equal(serverState.knowledgeAsOf, example.asOf, "Exact snapshot asOf prese
 serverState.progressionGate = null;
 assert.doesNotMatch(emptyHtml, /Bonjour, place à la curiosité/);
 console.log("✅ Home independent session read overlaps progression; knowledge retains exact asOf");
+
+for (const [delta, label] of [[6.76, "↑ +6,76"], [-4.59, "↓ −4,59"], [0, "→ Stable"]] as const) assert.equal(formatHomeDelta(delta), label);

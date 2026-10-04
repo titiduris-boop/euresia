@@ -339,7 +339,7 @@ export function DiagnosticRunner({
     return (
       <main className="mx-auto flex min-h-screen max-w-[800px] items-center px-4 py-5 text-sm sm:px-6">
         <p role="status" className="text-sm text-muted-foreground">
-          Préparation de ton diagnostic...
+          Préparation de tes questions…
         </p>
       </main>
     );
@@ -650,7 +650,7 @@ const item =
 
         <div>
           <div className="flex items-center justify-between text-sm">
-            <h1 className="text-[28px] font-bold leading-tight">Diagnostic</h1>
+            <h1 className="text-[28px] font-bold leading-tight">Ton point de départ</h1>
 
             <p className="text-muted-foreground">
               {
@@ -672,6 +672,8 @@ const item =
             />
           </div>
         </div>
+
+        <p className="text-sm text-muted-foreground">Quelques questions pour situer ton point de départ.</p>
 
         {/* Question */}
 
@@ -853,7 +855,7 @@ const item =
                     void submitAnswer();
                   }
                 }}
-                placeholder="Ta réponse..."
+                placeholder="Ta réponse…"
                 className="text-[15px]"
               />
             )}
@@ -914,7 +916,7 @@ const item =
                 }
               >
                 {submitting
-                  ? "Validation..."
+                  ? "Validation…"
                   : "Valider"}
               </Button>
             ) : (
@@ -933,7 +935,7 @@ const item =
                   ?.completed
                   ? "Voir mon profil"
                   : loading
-                    ? "Chargement..."
+                    ? "Chargement…"
                     : "Continuer"}
               </Button>
             )}
@@ -942,9 +944,7 @@ const item =
         </Card>
 
         <p className="text-center text-xs text-muted-foreground">
-          Réponds naturellement : le
-          diagnostic adapte progressivement
-          la difficulté à ton niveau.
+          Pas besoin de tout savoir : le but est simplement d’adapter tes premières missions.
         </p>
 
       </div>

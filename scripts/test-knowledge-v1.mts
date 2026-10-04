@@ -47,7 +47,7 @@ const html = render();
 assert.match(html, /Maîtrisé.*À revoir/);
 assert.match(html, /Prochaine révision/);
 assert.match(html, /S’entraîner/);
-assert.doesNotMatch(html, /Entraînement indisponible/);
+assert.doesNotMatch(html, /Cette notion n’est pas encore disponible à l’entraînement/);
 assert.doesNotMatch(html, /technical-|mastery|confidence|[0-9a-f]{8}-[0-9a-f-]{27}/i);
 assert.doesNotMatch(JSON.stringify(model), /"mastery"|"confidence"/);
 assert.throws(() => buildPlayerKnowledgeV1("other", facts), /ownership/);
@@ -113,5 +113,5 @@ for (const broken of [
   {...base, available: false},
 ]) assert.equal(buildPlayerKnowledgeV1("player", {...facts, nodes: [broken]}).nodes.length, 0);
 const runtimeFallback = {...model, nodes: [{...model.nodes[0], missionId: null}]};
-assert.match(renderToStaticMarkup(React.createElement(KnowledgeOverview, {knowledge: runtimeFallback, filter: "all"})), /Entraînement indisponible/);
+assert.match(renderToStaticMarkup(React.createElement(KnowledgeOverview, {knowledge: runtimeFallback, filter: "all"})), /Cette notion n’est pas encore disponible à l’entraînement/);
 console.log("✅ 21D: empty, states, due boundary/future, deterministic filters/taxonomy, safe HTML, unavailable/available Missions, ownership/auth/errors, guarded pages and lifecycle navigation");

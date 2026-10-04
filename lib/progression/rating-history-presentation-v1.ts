@@ -31,9 +31,9 @@ export function presentRatingHistory(rating: Rating) {
     emptyMessage: rating.rating === null
       ? "Tes sessions permettront de construire ton estimation."
       : !latest
-        ? "Ton rating est disponible, mais aucune estimation n’a encore été enregistrée dans l’historique."
+        ? "Ton score de culture est disponible. Son évolution apparaîtra au fil de tes missions."
         : !aligned
-          ? "Ton rating actuel ne correspond pas à la dernière estimation enregistrée. L’évolution comparable n’est pas disponible."
+          ? "L’évolution de ton score n’est pas encore disponible."
           : null,
   };
 }
@@ -41,7 +41,7 @@ export function presentRatingHistory(rating: Rating) {
 export function formatRatingTrend(delta: number | null) {
   if (delta === null) return "Pas assez de recul";
   if (delta === 0) return "Stable";
-  return `${delta > 0 ? "+" : ""}${delta.toLocaleString("fr-FR", { maximumFractionDigits: 2 })} KR`;
+  return `${delta > 0 ? "+" : "−"}${Math.abs(delta).toLocaleString("fr-FR", { maximumFractionDigits: 2 })}`;
 }
 
 export function formatRatingDate(date: string) {
@@ -55,5 +55,5 @@ export function describeRatingHistory(points: readonly RatingHistoryPoint[]) {
   if (points.length === 1) return "Une seule estimation comparable : pas assez de recul pour observer une évolution.";
   const first = points[0];
   const last = points[points.length - 1];
-  return `${points.length} estimations comparables, de ${first.rating.toLocaleString("fr-FR")} KR le ${formatRatingDate(first.date)} à ${last.rating.toLocaleString("fr-FR")} KR le ${formatRatingDate(last.date)}. Une hausse ou une baisse précise l’estimation de ton niveau.`;
+  return `${points.length} estimations comparables, de ${first.rating.toLocaleString("fr-FR")} le ${formatRatingDate(first.date)} à ${last.rating.toLocaleString("fr-FR")} le ${formatRatingDate(last.date)}. Une hausse ou une baisse précise l’estimation de ton niveau.`;
 }

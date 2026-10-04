@@ -27,11 +27,11 @@ export async function submitAuthV1(auth: SupabaseClient["auth"], mode: AuthModeV
     }
     const { error } = await auth.updateUser({ password: input.password });
     return error ? { error: authErrorMessage(error) } : { destination: "/auth/continue" };
-  } catch { return { error: "Connexion au service impossible. Vérifie ta connexion et réessaie." }; }
+  } catch { return { error: "Impossible de te connecter pour le moment. Réessaie dans un instant." }; }
 }
 export async function startGoogleV1(auth: SupabaseClient["auth"], origin: string, next?: string | null) {
   try {
     const { error } = await auth.signInWithOAuth({ provider: "google", options: { redirectTo: authCallbackUrl(origin, next) } });
     return error ? authErrorMessage(error) : null;
-  } catch { return "Connexion au service impossible. Réessaie."; }
+  } catch { return "Impossible de te connecter pour le moment. Réessaie dans un instant."; }
 }

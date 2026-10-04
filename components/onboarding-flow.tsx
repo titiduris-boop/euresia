@@ -199,7 +199,7 @@ export function OnboardingFlow({
       );
 
       setError(
-        "Impossible d'enregistrer ton onboarding. Réessaie.",
+        "Impossible d’enregistrer tes préférences. Réessaie dans un instant.",
       );
     } finally {
       setIsSubmitting(
@@ -252,9 +252,7 @@ export function OnboardingFlow({
               </CardTitle>
 
               <p className="text-muted-foreground">
-                On utilisera cette réponse
-                pour mieux adapter ton
-                expérience.
+                Ces quelques questions nous aident à préparer tes premières missions.
               </p>
             </CardHeader>
 
@@ -482,7 +480,7 @@ export function OnboardingFlow({
                   }
                 >
                   {isSubmitting
-                    ? "Enregistrement..."
+                    ? "Enregistrement…"
                     : "Continuer"}
                 </Button>
               </div>

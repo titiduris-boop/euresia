@@ -97,12 +97,8 @@ export function PlayableQuestion({
       }
 
       setResult(data);
-    } catch (err) {
-      setError(
-        err instanceof Error
-          ? err.message
-          : "Une erreur est survenue",
-      );
+    } catch {
+      setError("Impossible d’enregistrer ta réponse. Réessaie dans un instant.");
     } finally {
       setIsLoading(false);
     }
@@ -159,7 +155,7 @@ export function PlayableQuestion({
             onClick={submitAnswer}
           >
             {isLoading
-              ? "Validation..."
+              ? "Validation…"
               : "Valider"}
           </Button>
         )}
@@ -195,26 +191,12 @@ export function PlayableQuestion({
                       : result.learningState
                             .state ===
                           "fragile"
-                        ? "🟡 Fragile"
+                        ? "🟡 À consolider"
                         : "🟢 Maîtrisé"}
                   </strong>
                 </p>
 
-                <p className="mt-1 text-muted-foreground">
-                  Mastery dev :{" "}
-                  {Math.round(
-                    result.learningState
-                      .mastery * 100,
-                  )}
-                  %
-                  {" · "}
-                  Confidence dev :{" "}
-                  {Math.round(
-                    result.learningState
-                      .confidence * 100,
-                  )}
-                  %
-                </p>
+
               </div>
             )}
           </div>

@@ -108,7 +108,7 @@ function LearningSections({ sections, headingRef }: { sections: LearningSection[
 function ContinueButton({ onContinue }: { onContinue?: () => void }) {
   return (
     <Button type="button" className="h-auto min-h-11 w-full whitespace-normal" onClick={onContinue}>
-      Continuer vers la compréhension
+      Continuer
     </Button>
   );
 }
@@ -134,7 +134,7 @@ export function LearningCardMobilePanel({ payload, panel, onAdvance, onBack, onC
   return (
     <Card className="learning-design-v1 min-w-0 break-words [overflow-wrap:anywhere]">
       <CardHeader className="p-4">
-        <CardDescription>Découverte · {panel} / 3</CardDescription>
+        <CardDescription>Lecture · {panel} sur 3</CardDescription>
         {panel === 1 && <CardTitle>
           <h1 ref={headingRef} tabIndex={-1} className="text-2xl leading-tight focus-visible:outline focus-visible:outline-2 focus-visible:outline-ring">
             {payload.title}
@@ -147,7 +147,7 @@ export function LearningCardMobilePanel({ payload, panel, onAdvance, onBack, onC
       <CardFooter className="flex-col gap-2 px-4 pb-4">
         {panel === 3 ? <ContinueButton onContinue={onContinue} /> : (
           <Button type="button" className="h-auto min-h-11 w-full whitespace-normal" onClick={onAdvance}>
-            {panel === 1 ? "Comprendre" : "Voir le contexte"}
+            {panel === 1 ? "Comprendre" : "Approfondir"}
           </Button>
         )}
         {panel > 1 && <Button type="button" variant="ghost" className="min-h-11" onClick={onBack}>Retour</Button>}
@@ -238,7 +238,7 @@ export function LearningCardV3Panel({ payload, panel, onAdvance, onBack, onConti
 }) {
   return <Card className="learning-v3 min-w-0 break-words [overflow-wrap:anywhere]">
     <CardHeader className="p-4 pb-3">
-      <CardDescription>Découverte · {panel} / 3</CardDescription>
+      <CardDescription>Lecture · {panel} sur 3</CardDescription>
       <CardTitle>{panel === 1
         ? <h1 ref={headingRef} tabIndex={-1} className="text-xl leading-tight focus-visible:outline focus-visible:outline-2 focus-visible:outline-ring">{payload.title}</h1>
         : <h2 ref={headingRef} tabIndex={-1} className="text-xl leading-tight focus-visible:outline focus-visible:outline-2 focus-visible:outline-ring">{panel === 2 ? "Comprendre" : "Retenir"}</h2>}
@@ -252,8 +252,9 @@ export function LearningCardV3Panel({ payload, panel, onAdvance, onBack, onConti
         <KnowledgeDiagramV1 title={payload.title} coreIdea={payload.coreIdea} diagram={payload.diagram} />
       </>}
       {panel === 2 && <>
-        <section aria-label="Points clés" className="grid gap-3 sm:grid-cols-2">
-          {payload.keyPoints.map((point, index) => <div key={index} className="flex items-start gap-3 rounded-control border border-card-border bg-primary/5 p-3">
+        <section aria-label="Points clés" className="learning-key-points space-y-3">
+          <h3 className="text-sm font-semibold">Points clés</h3>
+          {payload.keyPoints.map((point, index) => <div key={index} className="flex items-start gap-3 py-1">
             <span aria-hidden="true" className="flex size-6 shrink-0 items-center justify-center rounded-full bg-primary/10 text-xs font-semibold text-brand-link">{index + 1}</span>
             <p className="whitespace-pre-line text-[15px] leading-6">{point}</p>
           </div>)}
@@ -274,7 +275,7 @@ export function LearningCardV3Panel({ payload, panel, onAdvance, onBack, onConti
           <p className="whitespace-pre-line text-[15px] font-medium leading-6">{payload.memoryHook}</p>
         </section>}
       </>}
-      <details className="rounded-control border border-card-border px-3">
+      <details className="learning-disclosure rounded-control border border-card-border px-3">
         <summary className="min-h-11 cursor-pointer rounded-control py-3 text-sm font-semibold text-brand-link focus-visible:outline focus-visible:outline-2 focus-visible:outline-ring">Approfondir</summary>
         <div className="space-y-4 pb-4 text-[15px] leading-6">
           <section aria-label="Explication complète"><h3 className="mb-2 text-sm font-semibold">Explication</h3><p className="whitespace-pre-line">{payload.explanation}</p></section>
@@ -284,7 +285,7 @@ export function LearningCardV3Panel({ payload, panel, onAdvance, onBack, onConti
     </CardContent>
     <CardFooter className="flex-col gap-2 px-4 pb-4">
       <Button type="button" className="h-auto min-h-11 w-full whitespace-normal" onClick={panel === 3 ? onContinue : onAdvance}>
-        {panel === 1 ? "Comprendre" : panel === 2 ? "Retenir" : "Passer à la compréhension"}<ArrowRight aria-hidden="true" />
+        {panel === 1 ? "Comprendre" : panel === 2 ? "Retenir" : "Continuer"}<ArrowRight aria-hidden="true" />
       </Button>
       {panel > 1 && <Button type="button" variant="ghost" className="min-h-11" onClick={onBack}>Retour</Button>}
     </CardFooter>

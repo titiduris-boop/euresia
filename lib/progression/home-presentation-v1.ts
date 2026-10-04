@@ -28,7 +28,8 @@ export function presentHomeRating(rating: Rating) {
 }
 
 export function formatHomeDelta(delta: number) {
-  return `${delta > 0 ? "+" : ""}${delta.toLocaleString("fr-FR", { maximumFractionDigits: 2 })} KR depuis la dernière estimation`;
+  if (delta === 0) return "→ Stable";
+  return `${delta > 0 ? "↑ +" : "↓ −"}${Math.abs(delta).toLocaleString("fr-FR", { maximumFractionDigits: 2 })}`;
 }
 
 export function presentKnowledgeAttention(knowledge: PlayerProgressionV1["knowledge"]) {
@@ -37,7 +38,7 @@ export function presentKnowledgeAttention(knowledge: PlayerProgressionV1["knowle
     review: knowledge.reviewDueCount > 0
       ? `${knowledge.reviewDueCount} ${plural(knowledge.reviewDueCount)} à revoir` : "Aucune révision en attente",
     fragile: knowledge.fragileCount > 0
-      ? `${knowledge.fragileCount} ${plural(knowledge.fragileCount)} encore ${knowledge.fragileCount === 1 ? "fragile" : "fragiles"}` : null,
+      ? `${knowledge.fragileCount} ${plural(knowledge.fragileCount)} à consolider` : null,
   };
 }
 

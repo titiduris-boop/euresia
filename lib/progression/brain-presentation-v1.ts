@@ -16,7 +16,7 @@ export function presentBrainDomains(progression: PlayerProgressionV1, knowledge:
       rating: presentHomeRating(domain), knowledge: counts,
       colorToken: appearance.token, intensity: appearance.strength,
       intensityLabel: appearance.strength === "unseen" ? "Aucune connaissance vue"
-        : appearance.strength === "consolidated" ? "Connaissances consolidées" : "Connaissances en développement",
+        : appearance.strength === "consolidated" ? "Connaissances consolidées" : "En progression",
     };
   });
 }

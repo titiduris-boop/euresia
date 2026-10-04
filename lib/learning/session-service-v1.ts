@@ -585,11 +585,20 @@ async function loadEditorialMissionCandidates({
       ),
     );
 
-  const {
-    data: chapters,
-    error: chaptersError,
-  } =
-    await admin
+  const editorialNodeIds =
+    editorial.map(
+      ({ node }) =>
+        node.id,
+    );
+
+  const [
+    { data: chapters, error: chaptersError },
+    { data: states, error: statesError },
+    { data: preferences, error: preferencesError },
+    { data: domainRatings, error: domainRatingsError },
+    recentHistory,
+  ] = await Promise.all([
+    admin
       .from(
         "chapters",
       )
@@ -602,7 +611,98 @@ async function loadEditorialMissionCandidates({
       .in(
         "id",
         chapterIds,
-      );
+      ),
+    admin
+      .from(
+        "user_knowledge_states",
+      )
+      .select(
+        `
+          knowledge_node_id,
+          mastery,
+          confidence,
+          current_state,
+          next_review_at,
+          last_seen_at,
+          successful_reviews,
+          failed_reviews
+        `,
+      )
+      .eq(
+        "user_id",
+        userId,
+      )
+      .in(
+        "knowledge_node_id",
+        editorialNodeIds,
+      ),
+    admin
+      .from(
+        "user_domain_preferences",
+      )
+      .select(
+        `
+          domain_id,
+          position
+        `,
+      )
+      .eq(
+        "user_id",
+        userId,
+      ),
+    admin
+      .from(
+        "user_domain_ratings",
+      )
+      .select(
+        `
+          domain_id,
+          rating,
+          confidence,
+          evidence_count,
+          estimate_status
+        `,
+      )
+      .eq(
+        "user_id",
+        userId,
+      ),
+    (async () => {
+      const recentThreshold =
+        isoDaysAgo(
+          now,
+          RECENT_MISSION_DAYS,
+        );
+
+      // Paginate: Supabase's default row limit must not hide repeated runs.
+      const historyByMission = new Map<string, { lastCompletedAt: string; count: number }>();
+      const pageSize = 1000;
+      for (let offset = 0; ; offset += pageSize) {
+        const { data: runs, error } = await admin
+          .from("mission_runs")
+          .select("id, mission_id, completed_at")
+          .eq("user_id", userId)
+          .eq("status", "completed")
+          .gte("completed_at", recentThreshold)
+          .lte("completed_at", now.toISOString())
+          .order("completed_at", { ascending: false })
+          .order("id", { ascending: false })
+          .range(offset, offset + pageSize - 1);
+        if (error) throw error;
+        for (const run of runs ?? []) {
+          if (!run.completed_at) continue;
+          const previous = historyByMission.get(run.mission_id);
+          historyByMission.set(run.mission_id, {
+            lastCompletedAt: previous?.lastCompletedAt ?? run.completed_at,
+            count: Math.min(4, (previous?.count ?? 0) + 1),
+          });
+        }
+        if (!runs || runs.length < pageSize) break;
+      }
+
+      return historyByMission;
+    })(),
+  ]);
 
   if (
     chaptersError ||
@@ -679,41 +779,6 @@ async function loadEditorialMissionCandidates({
   // 7. Player Knowledge States
   // ==========================================================
 
-  const editorialNodeIds =
-    editorial.map(
-      ({ node }) =>
-        node.id,
-    );
-
-  const {
-    data: states,
-    error: statesError,
-  } =
-    await admin
-      .from(
-        "user_knowledge_states",
-      )
-      .select(
-        `
-          knowledge_node_id,
-          mastery,
-          confidence,
-          current_state,
-          next_review_at,
-          last_seen_at,
-          successful_reviews,
-          failed_reviews
-        `,
-      )
-      .eq(
-        "user_id",
-        userId,
-      )
-      .in(
-        "knowledge_node_id",
-        editorialNodeIds,
-      );
-
   if (
     statesError
   ) {
@@ -736,26 +801,6 @@ async function loadEditorialMissionCandidates({
   // ==========================================================
   // 8. Domain preferences
   // ==========================================================
-
-  const {
-    data: preferences,
-    error:
-      preferencesError,
-  } =
-    await admin
-      .from(
-        "user_domain_preferences",
-      )
-      .select(
-        `
-          domain_id,
-          position
-        `,
-      )
-      .eq(
-        "user_id",
-        userId,
-      );
 
   if (
     preferencesError
@@ -780,30 +825,6 @@ async function loadEditorialMissionCandidates({
   // ==========================================================
   // 9. Domain ratings
   // ==========================================================
-
-  const {
-    data: domainRatings,
-    error:
-      domainRatingsError,
-  } =
-    await admin
-      .from(
-        "user_domain_ratings",
-      )
-      .select(
-  `
-    domain_id,
-    rating,
-    confidence,
-    evidence_count,
-    estimate_status
-  `,
-)
-      
-      .eq(
-        "user_id",
-        userId,
-      );
 
   if (
     domainRatingsError
@@ -846,37 +867,7 @@ async function loadEditorialMissionCandidates({
   // 10. Recent Missions
   // ==========================================================
 
-  const recentThreshold =
-    isoDaysAgo(
-      now,
-      RECENT_MISSION_DAYS,
-    );
-
-  // Paginate: Supabase's default row limit must not hide repeated runs.
-  const historyByMission = new Map<string, { lastCompletedAt: string; count: number }>();
-  const pageSize = 1000;
-  for (let offset = 0; ; offset += pageSize) {
-    const { data: runs, error } = await admin
-      .from("mission_runs")
-      .select("id, mission_id, completed_at")
-      .eq("user_id", userId)
-      .eq("status", "completed")
-      .gte("completed_at", recentThreshold)
-      .lte("completed_at", now.toISOString())
-      .order("completed_at", { ascending: false })
-      .order("id", { ascending: false })
-      .range(offset, offset + pageSize - 1);
-    if (error) throw error;
-    for (const run of runs ?? []) {
-      if (!run.completed_at) continue;
-      const previous = historyByMission.get(run.mission_id);
-      historyByMission.set(run.mission_id, {
-        lastCompletedAt: previous?.lastCompletedAt ?? run.completed_at,
-        count: Math.min(4, (previous?.count ?? 0) + 1),
-      });
-    }
-    if (!runs || runs.length < pageSize) break;
-  }
+  const historyByMission = recentHistory;
 
   // Exposure includes completed editorial missions in partial/standalone sessions.
   // Count completions, not merely the number of domains present in a session.
