@@ -12,11 +12,11 @@ C'est un jeu où tu construis ce que tu sais. »
 
 « Je visualise → je comprends → je joue → je progresse. »
 
-Culture Point G reste le nom de travail. Les fondations sont indépendantes du naming.
+Eurésia est le nom du produit. Les fondations sont indépendantes du naming.
 
 - Logo : absent / différé.
-- Naming final : non décidé.
-- Exploria : candidat uniquement.
+- Naming final : Eurésia (identifiants ASCII : Euresia).
+- Exploria : ancien candidat, non retenu.
 - Handwritten font : différée.
 - Interactive Brain asset : différé.
 

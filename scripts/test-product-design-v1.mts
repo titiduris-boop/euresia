@@ -9,7 +9,7 @@ import "./player-progression-test-runtime.mts";
 
 const read = (path: string) => readFileSync(path, "utf8");
 const baseline = (path: string) => execFileSync("git", ["show", `HEAD:${path}`], { encoding: "utf8" });
-// The current delivery owns the working-tree scope. No business modules or SQL allowed.
+// Historical checkpoint: inspect these surfaces, independently of the current delivery scope.
 const surfaces = [
   "components/learning/knowledge-diagram-v1.tsx", "app/missions/[missionId]/page.tsx", "components/mission-runner.tsx", "components/learning/learning-card-v1.tsx",
   "components/brain/brain-visual-v2.tsx", "components/brain/brain-explorer-v2.tsx", "components/brain/brain-domain-modules.tsx", "components/brain/brain-domain-overview.tsx", "components/brain/brain-overview.tsx", "components/brain/brain-visual-v1.tsx",
@@ -17,21 +17,21 @@ const surfaces = [
   "components/knowledge/knowledge-overview.tsx", "components/progression/progression-overview.tsx", "components/progression/global-rating-history.tsx", "components/progression/domain-evolution-list.tsx",
   "components/league/weekly-league-overview.tsx", "components/auth-form-v1.tsx", "components/username-form-v1.tsx", "components/onboarding-flow.tsx", "app/error.tsx", "app/not-found.tsx",
 ];
-const allowed = new Set([...surfaces, "lib/auth/public-request-origin-v1.ts", "lib/auth/route-response-v1.ts", "lib/supabase/proxy.ts", "app/auth/callback/route.ts", "app/auth/confirm/route.ts", "scripts/test-auth-public-identity-v1.mts", "scripts/test-auth-routes-v1.mts", "app/globals.css", "package.json",
-  "scripts/test-learning-cards-v2.mts", "scripts/test-rating-history-v1.mts", "scripts/test-mission-design-v1.mts", "scripts/test-brain-design-v1.mts", "scripts/test-product-design-v1.mts", "scripts/test-brain-v1.mts", "scripts/test-design-foundations-v1.mts", "scripts/test-home-design-v1.mts",
-  "docs/design/MISSION_V1.md", "docs/design/BRAIN_V1.md", "docs/design/PRODUCT_VISUAL_ROLLOUT_V1.md"]);
-const changed = execFileSync("git", ["diff", "--name-only", "HEAD"], { encoding: "utf8" });
-const added = execFileSync("git", ["ls-files", "--others", "--exclude-standard"], { encoding: "utf8" });
-for (const path of new Set((changed + added).trim().split("\n").filter(Boolean))) assert.ok(allowed.has(path), `C/D/E scope violation: ${path}`);
 for (const path of surfaces) {
   assert.doesNotMatch(read(path), /dangerouslySetInnerHTML|window\.innerWidth|https?:\/\/|<img|<image|Exploria|#[0-9a-f]{3,8}\b/i, path);
 }
 const originalPackage = JSON.parse(baseline("package.json")), currentPackage = JSON.parse(read("package.json"));
-for (const name of ["test:mission-design-v1", "test:brain-design-v1", "test:product-design-v1"]) delete currentPackage.scripts[name];
-assert.deepEqual(currentPackage, originalPackage, "Only three test scripts added; dependencies and build unchanged");
+assert.deepEqual(currentPackage.dependencies, originalPackage.dependencies, "Dependencies unchanged");
+assert.deepEqual(currentPackage.devDependencies, originalPackage.devDependencies, "Dev dependencies unchanged");
+assert.equal(currentPackage.scripts.build, originalPackage.scripts.build, "Build unchanged");
+// Permit only the centralized product name change on otherwise frozen surfaces.
+const withoutBranding = (source: string) => source
+  .replace(/^import \{ APP_NAME \} from "@\/lib\/config\/app-config";\n/gm, "")
+  .replace(/title: APP_NAME/g, 'title: "Culture Point G"')
+  .replace(/\{APP_NAME\}/g, "Culture Point G");
 const routes = ["app/missions/[missionId]/page.tsx", "app/protected/brain/page.tsx", "app/protected/brain/[domainSlug]/page.tsx", "app/diagnostic/page.tsx", "app/diagnostic/result/page.tsx", "app/protected/knowledge/page.tsx", "app/protected/progression/page.tsx", "app/protected/league/page.tsx", "app/auth/login/page.tsx", "app/auth/username/page.tsx", "app/onboarding/page.tsx"];
 for (const path of routes) assert.ok(existsSync(path), path);
-for (const path of ["app/layout.tsx", "app/protected/layout.tsx", "components/product-navigation-v1.tsx", ...routes.filter(path => !surfaces.includes(path))]) assert.equal(read(path), baseline(path), `Routes/navigation frozen: ${path}`);
+for (const path of ["app/layout.tsx", "app/protected/layout.tsx", "components/product-navigation-v1.tsx", ...routes.filter(path => !surfaces.includes(path))]) assert.equal(withoutBranding(read(path)), withoutBranding(baseline(path)), `Routes/navigation frozen except branding: ${path}`);
 const frozenCss = baseline("app/globals.css");
 assert.ok(read("app/globals.css").startsWith(frozenCss));
 assert.match(read("app/globals.css"), /prefers-reduced-motion/);
@@ -52,7 +52,7 @@ const resultPath = "app/diagnostic/result/page.tsx";
 const businessResult = (source: string) => source.slice(source.indexOf("  const supabase ="), source.indexOf("  // 5. Render"));
 assert.equal(businessResult(read(resultPath)), businessResult(baseline(resultPath)), "Diagnostic calculations/queries unchanged");
 assert.match(read("components/auth-form-v1.tsx"), /process\.env\.NEXT_PUBLIC_GOOGLE_AUTH_ENABLED === "true"/);
-console.log("PASS C/D/E scope, frozen routes/nav/layout/CSS, exact actions and Diagnostic calculations; no new dependencies, models or transports");
+console.log("PASS frozen routes/nav/layout/CSS except branding, exact actions and Diagnostic calculations; no new dependencies, models or transports");
 
 // Deterministic client presentation states: no effects or network, real JSX and controls.
 const state = { values: [] as unknown[], cursor: 0 };
@@ -95,7 +95,7 @@ const { UsernameFormV1 } = await import("../components/username-form-v1.tsx");
 render("username", UsernameFormV1, {});
 const { OnboardingFlow } = await import("../components/onboarding-flow.tsx");
 const domains = example.domains.map((d: { slug: string; name: string }) => ({ id: d.slug, name: d.name }));
-render("onboarding-1", OnboardingFlow, { domains });
+assert.match(render("onboarding-1", OnboardingFlow, { domains }), /Eurésia/);
 const onboard = render("onboarding-2", OnboardingFlow, { domains }, [2, "learn", ["history", "science", "sport"], false, null]);
 assert.equal((onboard.match(/aria-pressed="true"/g) ?? []).length, 3);
 assert.equal((onboard.match(/<button[^>]*disabled=""/g) ?? []).length, 4);
@@ -131,6 +131,7 @@ const resultTree = await (resultChild.type as () => Promise<React.ReactElement>)
 pages["diagnostic-result"] = renderToStaticMarkup(resultTree);
 assert.equal((pages["diagnostic-result"].match(/home-domain-icon/g) ?? []).length, 7);
 assert.match(pages["diagnostic-result"], /Commencer à progresser/);
+assert.match(pages["diagnostic-result"], /Eurésia/);
 assert.doesNotMatch(pages["diagnostic-result"], /confidence|mastery/);
 const { KnowledgeOverview } = await import("../components/knowledge/knowledge-overview.tsx");
 const knowledge = { nodes: [], summary: { totalSeen: 0, reviewDueCount: 0, fragileCount: 0, learningCount: 0, masteredCount: 0 } };

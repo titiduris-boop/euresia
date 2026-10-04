@@ -1,6 +1,6 @@
-# Culture Point G
+# Eurésia
 
-Culture Point G est une application de culture générale gamifiée construite avec Next.js et Supabase.
+Eurésia est une application de culture générale gamifiée construite avec Next.js et Supabase.
 
 ## Stack
 

@@ -3,7 +3,7 @@ import path from "node:path";
 import { spawnSync } from "node:child_process";
 
 // ============================================================
-// Culture Point G — Editorial Review CLI
+// Eurésia — Editorial Review CLI
 // ============================================================
 //
 // List pending content:
@@ -314,7 +314,7 @@ if (listMode) {
   );
 
   console.log(
-    "📝 CULTURE POINT G — EDITORIAL QUEUE",
+    "📝 EURÉSIA — EDITORIAL QUEUE",
   );
 
   console.log(

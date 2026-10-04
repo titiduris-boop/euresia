@@ -5,7 +5,7 @@ import { spawnSync } from "node:child_process";
 import { createClient } from "@supabase/supabase-js";
 
 // ============================================================
-// Culture Point G — Content Importer V1
+// Eurésia — Content Importer V1
 // ============================================================
 //
 // Dry run:
@@ -1121,7 +1121,7 @@ async function runImport() {
   );
 
   console.log(
-    "📦 CULTURE POINT G — CONTENT IMPORT",
+    "📦 EURÉSIA — CONTENT IMPORT",
   );
 
   console.log(

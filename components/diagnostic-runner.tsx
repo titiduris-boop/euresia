@@ -1,5 +1,7 @@
 "use client";
 
+import { APP_NAME } from "@/lib/config/app-config";
+
 import { Check, X, Circle } from "lucide-react";
 import { Input } from "@/components/ui/input";
 import { DomainNameIconV1 } from "@/components/design/domain-name-icon-v1";
@@ -392,7 +394,7 @@ export function DiagnosticRunner({
 
           <CardContent className="space-y-4 px-4 pb-4">
             <p className="text-muted-foreground">
-              Culture Point G dispose
+              {APP_NAME} dispose
               maintenant de ses premières
               estimations sur ton niveau.
             </p>

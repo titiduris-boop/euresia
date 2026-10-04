@@ -1,3 +1,4 @@
+import { APP_NAME } from "@/lib/config/app-config";
 import type { Metadata } from "next";
 import { Plus_Jakarta_Sans } from "next/font/google";
 import { ThemeProvider } from "next-themes";
@@ -9,7 +10,7 @@ const defaultUrl = process.env.VERCEL_URL
 
 export const metadata: Metadata = {
   metadataBase: new URL(defaultUrl),
-  title: "Culture Point G",
+  title: APP_NAME,
   description: "Fais monter ton niveau de culture générale comme dans un jeu.",
 };
 

@@ -1,5 +1,5 @@
 // ============================================================
-// Culture Point G — Session Planner V1
+// Eurésia — Session Planner V1
 // ============================================================
 //
 // Pure deterministic planning engine.

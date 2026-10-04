@@ -1,5 +1,5 @@
 // =========================================================
-// Culture Point G — Knowledge Rating V0.1
+// Eurésia — Knowledge Rating V0.1
 // =========================================================
 //
 // Knowledge Rating:
