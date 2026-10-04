@@ -1,3 +1,4 @@
+import { getRequestUserV1 } from "@/lib/auth/request-user-v1";
 import { requirePlayerEntryV1 } from "@/lib/progression/require-player-entry-v1";
 import {
   Suspense,
@@ -11,9 +12,6 @@ import {
   ExpressSessionContinue,
 } from "@/components/express-session-continue";
 
-import {
-  createClient,
-} from "@/lib/supabase/server";
 
 type PageProps = {
   searchParams: Promise<{
@@ -27,7 +25,7 @@ function ContinueLoading() {
   return (
     <div className="rounded-xl border p-6">
       <p className="text-sm text-muted-foreground">
-        Préparation de la suite...
+        Préparation de la suite…
       </p>
     </div>
   );
@@ -38,17 +36,12 @@ async function ContinueContent({
 }: PageProps) {
   await requirePlayerEntryV1();
 
-  const supabase =
-    await createClient();
-
   const {
     data: {
       user,
     },
   } =
-    await supabase
-      .auth
-      .getUser();
+    await getRequestUserV1();
 
   if (!user) {
     redirect(

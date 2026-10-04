@@ -36,8 +36,8 @@ export function BrainExplorerViewV2({ domains, selected, preview, onSelect, onPr
     onPointerLeave={event => { if (event.pointerType === "mouse") onPreview(null); }}
     onBlur={event => { if (!event.currentTarget.contains(event.relatedTarget)) onPreview(null); }}>
     <div className="flex flex-wrap items-center justify-between gap-3">
-      <p className="euresia-eyebrow">Global <span aria-hidden="true">/</span> Par domaine</p>
-      <Button variant="outline" aria-pressed={!active} onClick={() => { onPreview(null); onSelect(null); }}>Vue globale</Button>
+      <p className="euresia-eyebrow">Vue d’ensemble</p>
+      <Button variant="outline" aria-pressed={!active} onClick={() => { onPreview(null); onSelect(null); }}>Tout afficher</Button>
     </div>
     <div className="brain-stage-v2">
       <BrainVisualV2 activeSlug={active?.slug ?? null} priority />
@@ -50,7 +50,7 @@ export function BrainExplorerViewV2({ domains, selected, preview, onSelect, onPr
         onPointerLeave={event => { if (event.pointerType === "mouse") onPreview(null); }}
         onFocus={() => onPreview(domain.slug)} onClick={() => onSelect(domain.slug)}>
         <DomainIconV1 slug={domain.slug} /><span className="min-w-0 break-words text-[11px] font-semibold sm:text-sm">{domain.name}</span>
-        <span className="text-sm font-bold tabular-nums sm:text-lg">{domain.rating.value}<span className="ml-1 text-xs font-normal text-muted-foreground">KR</span></span>
+        <span className="text-sm font-bold tabular-nums sm:text-lg">{domain.rating.value}</span>
         <span className="brain-domain-intensity text-xs text-muted-foreground">{domain.intensityLabel}</span>
       </button>)}
     </div>
@@ -58,7 +58,7 @@ export function BrainExplorerViewV2({ domains, selected, preview, onSelect, onPr
         <BrainDomainContextV2 domain={active} onClose={() => { onPreview(null); onSelect(null); }} />
       </div>}
     <p aria-live="polite" className="sr-only">{active ? `Détails ${active.name}` : "Aucun domaine sélectionné"}</p>
-    {!active && <p className="text-center text-xs leading-5 text-muted-foreground">Survole ou touche un domaine pour explorer ton cerveau. Au clavier, sélectionne un domaine.</p>}
+    {!active && <p className="text-center text-xs leading-5 text-muted-foreground">Choisis un domaine pour voir ton profil en détail.</p>}
   </section>;
 }
 
@@ -66,7 +66,7 @@ export function BrainDomainContextV2({ domain, onClose }: { domain: BrainDomainP
   return <section aria-label={`Détails ${domain.name}`} className="euresia-domain-context space-y-3 rounded-card border border-card-border bg-card p-4 shadow-elevated" style={{ "--domain-color": `var(${domain.colorToken})` } as CSSProperties}>
     <div className="flex items-start gap-3"><DomainIconV1 slug={domain.slug} /><div className="min-w-0 flex-1">
       <h2 className="break-words text-lg font-semibold">{domain.name}</h2>
-      <p className="text-lg font-bold tabular-nums">{domain.rating.value} <span className="text-xs font-normal">KR</span></p>
+      <p className="text-lg font-bold tabular-nums">{domain.rating.value}</p>
       <p className="text-xs text-muted-foreground">{domain.rating.status}</p>
     </div><Button type="button" variant="ghost" size="icon" aria-label="Fermer les détails du domaine" onClick={onClose}><X aria-hidden="true" /></Button></div>
     <p className="text-xs text-muted-foreground">{domain.intensityLabel}</p>

@@ -99,7 +99,7 @@ const leagueFacts = { startsAt: "2026-09-28T00:00Z", endsAt: "2026-10-05T00:00Z"
  standings: [{ userId: "12345678-1234-4123-8123-123456789012", rank: 1, leaguePoints: 25, displayName: "CurrentPlayer", isCurrentUser: true, zone: "maintien" as const },
  { userId: "12345678-1234-4123-8123-123456789013", rank: 2, leaguePoints: 10, displayName: "CultureKing", isCurrentUser: false, zone: "maintien" as const }] };
 const leagueHtml = renderToStaticMarkup(React.createElement(WeeklyLeagueOverview, { league: presentWeeklyLeagueV1(leagueFacts) }));
-assert.match(leagueHtml, /CultureKing/); assert.match(leagueHtml, /Toi/); assert.doesNotMatch(leagueHtml, /CurrentPlayer|email|12345678-1234/);
+assert.match(leagueHtml, /CultureKing/); assert.match(leagueHtml, /Toi/); assert.match(leagueHtml, /CurrentPlayer/); assert.doesNotMatch(leagueHtml, /email|12345678-1234/);
 const { AuthFormV1 } = await import("../components/auth-form-v1.tsx");
 // Mock the server action at module resolution for a static, offline username preview.
 const { registerHooks } = await import("node:module");

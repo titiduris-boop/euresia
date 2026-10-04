@@ -40,7 +40,7 @@ for (const {content} of loadApprovedContent()) {
   for (const point of payload.keyPoints) assert.ok(!desktop.replace(/<details[\s\S]*?<\/details>/g, "").includes(escape(point)), "Panel 1 never duplicates complete keyPoints");
   for (const panel of [1,2,3] as const) {
     const rendered = renderToStaticMarkup(React.createElement(LearningCardMobilePanel,{payload,panel}));
-    assert.ok(rendered.includes(`${panel} / 3`));
+    assert.ok(rendered.includes(`${panel} sur 3`));
     const disclosure = rendered.match(/<details[\s\S]*?<\/details>/)![0];
     assert.ok(!disclosure.includes(' open='), 'Long content closed by default');
     assert.ok(disclosure.includes(escape(payload.explanation)));

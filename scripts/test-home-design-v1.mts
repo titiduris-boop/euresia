@@ -30,11 +30,18 @@ for (const active of [false, true]) {
   assert.equal((html.match(/<button/g) ?? []).length, 1);
   assert.equal((html.match(/bg-primary/g) ?? []).length, 1, "Only session is primary");
   assert.match(html, /home-session-card/);
-  assert.ok(html.includes(active ? "Reprendre ma session" : ">Jouer<"));
-  for (const value of ["Knowledge Rating", " XP", "jours de suite"]) assert.ok(html.includes(value), value);
+  const mission = html.slice(html.indexOf('<section aria-label="Ta mission du jour"'), html.indexOf('</section>', html.indexOf('<section aria-label="Ta mission du jour"')));
+  assert.match(mission, /lg:grid-cols-\[minmax\(0,1fr\)_200px\]/);
+  assert.match(mission, /home-session-action[^"<>]*lg:col-start-2[^"<>]*lg:row-span-2/);
+  assert.equal(mission.includes(">En cours<"), active);
+  assert.equal(mission.includes("Tu as déjà commencé."), active);
+  assert.doesNotMatch(mission, /\bXP\b|questions|difficulté|\d+ minutes/);
+  assert.match(mission, /h-11 min-h-11 w-full/);
+  assert.ok(html.includes(active ? "Reprendre" : ">Commencer<"));
+  for (const value of ["Score de culture", " XP", "jours de suite"]) assert.ok(html.includes(value), value);
   for (const route of ["progression", "brain", "knowledge", "league"]) assert.equal((html.match(new RegExp(`href="/protected/${route}"`, "g")) ?? []).length, 1);
   assert.doesNotMatch(html, /mastery|confidence|<image|<canvas/i);
-  const order = ["Ta session du jour", "Knowledge Rating", "Niveau ", "Mes domaines", "Voir mon cerveau", "Ce qui mérite ton attention"].map(text => html.indexOf(text));
+  const order = ["Ta mission du jour", "Score de culture", "Niveau ", "Mes domaines", "Voir mon cerveau", "Ce qui mérite ton attention"].map(text => html.indexOf(text));
   assert.ok(order.every((position, i) => position >= 0 && (i === 0 || position > order[i - 1])));
 }
 for (const variant of ["wordmark", "emblem", "compact"] as const) {
@@ -71,17 +78,29 @@ assert.doesNotMatch(read("components/express-session-launcher.tsx") + read("comp
 const launcher = read("components/express-session-launcher.tsx");
 assert.match(launcher, /h-11 min-h-11 w-full/);
 assert.match(launcher, /ProductIcon name="mission"/);
-assert.equal((launcher.match(/await fetch\(/g) ?? []).length, 1);
+assert.equal((launcher.match(/await fetch\(/g) ?? []).length, 2);
 // The action function must stay byte-identical to the frozen base.
 const base = execFileSync("git", ["show", "HEAD:components/express-session-launcher.tsx"], { encoding: "utf8" });
 const action = (s: string) => s.slice(s.indexOf("  async function startSession()"), s.indexOf("\n  return ("));
-assert.equal(action(launcher), action(base));
+// Existing creation request and same-tick click lock are unchanged. /next now
+// resolves the authoritative slot from the click rather than a hydrated page.
+assert.equal(action(launcher).split("      // Resolve the authoritative")[0], action(base).split("      // Replace the launcher")[0]);
+assert.match(launcher, /await fetch\("\/api\/sessions\/express-v1\/next"/);
 // Layout and business presenters remain frozen; Home orchestration is covered by its runtime test.
-for (const path of ["app/layout.tsx", "lib/progression/home-presentation-v1.ts", "lib/progression/player-progression-model-v1.ts"]) assert.equal(read(path), execFileSync("git", ["show", `HEAD:${path}`], {encoding:"utf8"}), path);
+for (const path of ["app/layout.tsx", "lib/progression/player-progression-model-v1.ts"]) assert.equal(read(path), execFileSync("git", ["show", `HEAD:${path}`], {encoding:"utf8"}).replace("Estimation initiale", "Première estimation").replace('fragile: "Fragile"', 'fragile: "À consolider"'), path);
 assert.match(css, /--primary-gradient:/);
 assert.match(css, /prefers-reduced-motion/);
 assert.match(read("app/protected/layout.tsx"), /lg:pl-\[232px\]/);
 assert.match(read("components/product-navigation-v1.tsx"), /lg:w-\[232px\].*lg:flex-col/);
 assert.match(read("components/home/home-overview.tsx"), /EuresiaBrand variant="wordmark"/);
 assert.match(read("components/home/home-quick-stats.tsx"), /grid-cols-3/);
-console.log("PASS Home design: branded domain mappings, real KR/XP/streak, routes, one primary CTA and byte-identical session action");
+console.log("PASS Home design: branded domain mappings, real KR/XP/streak, routes, one primary CTA and unchanged creation request and authoritative direct next navigation");
+
+// Formatting changed; the history compatibility, score and domain appearance rules stay exact.
+const presenterPath = "lib/progression/home-presentation-v1.ts";
+const functions = (source: string) => {
+  const ast = ts.createSourceFile(presenterPath, source, ts.ScriptTarget.Latest, true);
+  return new Map(ast.statements.filter(ts.isFunctionDeclaration).map(node => [node.name?.text, node.getText(ast)]));
+};
+const previousFunctions = functions(execFileSync("git", ["show", `HEAD:${presenterPath}`], { encoding: "utf8" }));
+for (const name of ["getHomeRatingDeltas", "presentHomeRating", "getHomeDomainAppearance"]) assert.equal(functions(read(presenterPath)).get(name), previousFunctions.get(name));

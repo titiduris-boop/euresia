@@ -21,7 +21,7 @@ function ExpressLoading() {
   return (
     <div className="rounded-xl border p-6">
       <p className="text-sm text-muted-foreground">
-        Chargement...
+        Chargement…
       </p>
     </div>
   );

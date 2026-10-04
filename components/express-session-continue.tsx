@@ -259,16 +259,16 @@ export function ExpressSessionContinue({
             <h2 id="session-xp-title" className="text-sm text-muted-foreground">XP gagnés pendant cette session</h2>
             <p className="mt-1 text-2xl font-semibold">+{completion.xpAwarded} XP</p>
             <p className="mt-2 text-sm text-muted-foreground">
-              Les XP reflètent ton activité. Le Knowledge Rating mesure tes connaissances.
+              Les XP reflètent ton activité. Le score de culture estime tes connaissances.
             </p>
           </section>
 
           <section aria-labelledby="session-league-title" className="rounded-lg border p-4">
-            <h2 id="session-league-title" className="text-sm text-muted-foreground">League Points de cette session</h2>
+            <h2 id="session-league-title" className="text-sm text-muted-foreground">Points de ligue de cette session</h2>
             {completion.leaguePointsAwarded > 0 ? (
-              <p className="mt-1 text-xl font-semibold">+{completion.leaguePointsAwarded} LP</p>
+              <p className="mt-1 text-xl font-semibold">+{completion.leaguePointsAwarded} pts</p>
             ) : (
-              <p className="mt-2 text-sm">Plafond de League Points du jour atteint.</p>
+              <p className="mt-2 text-sm">Tu as gagné tous les points de ligue disponibles aujourd’hui.</p>
             )}
           </section>
 
@@ -282,7 +282,7 @@ export function ExpressSessionContinue({
           <section aria-labelledby="session-level-title" className="space-y-2">
             <h2 id="session-level-title" className="font-medium">Niveau {completion.playerProgress.level}</h2>
             <p className="text-sm text-muted-foreground">
-              {completion.totalXp} XP au total · Encore {completion.playerProgress.xpRemaining} XP avant le prochain niveau
+              {completion.totalXp} XP gagnés · Encore {completion.playerProgress.xpRemaining} XP avant le prochain niveau
             </p>
             <div
               role="progressbar"

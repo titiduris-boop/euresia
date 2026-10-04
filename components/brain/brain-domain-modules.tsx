@@ -11,7 +11,7 @@ export function BrainDomainModules({ domains }: { domains: readonly BrainDomainP
       style={{ "--domain-color": `var(${domain.colorToken})` } as CSSProperties}>
       <div className="flex items-center gap-2"><DomainIconV1 slug={domain.slug} />
       <h2 className="break-words text-base font-semibold"><Link className="progression-link text-base no-underline" href={domain.href}>{domain.name}</Link></h2></div>
-      <p className="mt-1 text-xl font-semibold tabular-nums">{domain.rating.value} <span className="text-sm">KR</span></p>
+      <p className="mt-1 text-xl font-semibold tabular-nums">{domain.rating.value}</p>
       <p className="mt-1 text-sm text-muted-foreground">{domain.rating.status}</p>
       <p className="my-2 text-xs">{domain.intensityLabel}</p>
       <KnowledgeSummary summary={domain.knowledge} showSeen />

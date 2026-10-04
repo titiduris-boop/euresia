@@ -91,28 +91,28 @@ assert.equal(present([330, 310]).delta, -20);
 assert.equal(present([330, 330]).delta, 0);
 assert.equal(present([0, 0]).delta, 0);
 assert.equal(present([330, 330.25]).delta, 0.25);
-for (const [delta, label] of [[20, "+20 KR"], [-20, "-20 KR"], [0, "Stable"], [null, "Pas assez de recul"]] as const) {
+for (const [delta, label] of [[20, "+20"], [-20, "−20"], [6.76, "+6,76"], [-4.59, "−4,59"], [0, "Stable"], [null, "Pas assez de recul"]] as const) {
   assert.equal(formatRatingTrend(delta), label);
 }
 assert.deepEqual(present([]).points, []);
 assert.equal(present([]).delta, null);
 assert.deepEqual(present([], [], 330).points, []);
-assert.match(render(rating([], [], 330)), /330.*rating est disponible/s);
+assert.match(render(rating([], [], 330)), /330.*score de culture est disponible/s);
 assert.match(render(rating([])), /Tes sessions permettront de construire ton estimation/);
 assert.equal(present([330]).points.length, 1);
 assert.equal(present([330]).delta, null);
 assert.match(render(rating([330])), /Une seule estimation comparable/);
 const initialRating = rating([330]);
 initialRating.estimateStatus = "initial_estimate";
-initialRating.productStatus = "Estimation initiale";
-assert.match(render(initialRating), /Estimation initiale/);
+initialRating.productStatus = "Première estimation";
+assert.match(render(initialRating), /Première estimation/);
 assert.match(render(rating([330, 350])), /Niveau établi/);
 assert.equal((renderChart(rating([330])).match(/<circle/g) ?? []).length, 1);
 assert.doesNotMatch(renderChart(rating([330])), /<polyline/);
 assert.deepEqual(present([330, 350], undefined, 330).points, [], "Do not search for an older matching value");
 assert.equal(present([330, 350], undefined, 330).delta, null);
 assert.deepEqual(present([330, 350], undefined, null).points, []);
-assert.match(render(rating([330, 350], undefined, 999)), /ne correspond pas/);
+assert.match(render(rating([330, 350], undefined, 999)), /L’évolution de ton score n’est pas encore disponible/);
 console.log("✅ Final contiguous segment, model boundaries, positive/negative/zero, absent history, single point and unaligned current");
 
 const unordered = rating([330, 350, 340]);
@@ -129,8 +129,9 @@ outOfWindow.history.initialDiagnostic = changed.history.initialDiagnostic;
 outOfWindow.history.hasMore = true;
 assert.equal(presentRatingHistory(outOfWindow).hasModelChange, true, "Diagnostic outside window still detects model change");
 assert.match(render(outOfWindow), /historique est récent et partiel/);
-assert.match(render(changed), /mode de calcul de ton rating a évolué/);
-assert.doesNotMatch(render(rating([330, 350])), /mode de calcul de ton rating a évolué/);
+const { GlobalRatingHistory } = await import("../components/progression/global-rating-history.tsx");
+assert.match(render(changed), /Les évolutions comparent deux estimations calculées selon la même méthode/);
+assert.doesNotMatch(renderToStaticMarkup(React.createElement(GlobalRatingHistory, { rating: rating([330, 350]) })), /Les évolutions comparent deux estimations calculées selon la même méthode/);
 assert.doesNotMatch(render(changed), /458|107 KR|v0|technical-snapshot/);
 
 const chartHtml = renderToStaticMarkup(React.createElement(RatingHistoryChart, { points: presentRatingHistory(changed).points }));
@@ -139,7 +140,7 @@ assert.equal((chartHtml.match(/<polyline/g) ?? []).length, 1);
 assert.match(chartHtml, /role="img".*aria-labelledby=/);
 assert.match(chartHtml, /<title.*Évolution récente/);
 assert.match(chartHtml, /<desc/);
-assert.match(chartHtml, /3 estimations comparables, de 356 KR/);
+assert.match(chartHtml, /3 estimations comparables, de 356/);
 assert.match(chartHtml, /<figcaption/);
 assert.match(chartHtml, /<ol/);
 const longHistory = rating(Array.from({ length: 100 }, (_, index) => 330 + index % 3));
@@ -174,12 +175,12 @@ const mixedHtml = renderToStaticMarkup(React.createElement(ProgressionOverview, 
 assert.equal(presentRatingHistory(domainModel.domains[0]).delta, null, "Historical domain with null current");
 assert.equal(presentRatingHistory(domainModel.domains[1]).delta, null);
 assert.match(mixedHtml, /Mode de calcul mis à jour/);
-assert.match(mixedHtml, /\+20 KR/);
-assert.match(mixedHtml, /-20 KR/);
+assert.match(mixedHtml, /\+20/);
+assert.match(mixedHtml, /−20/);
 assert.match(mixedHtml, /Stable/);
 assert.match(mixedHtml, /Historique récent et partiel/);
 // Player XP remains in its own hero; the KR panel never mixes the two measures.
-const { GlobalRatingHistory } = await import("../components/progression/global-rating-history.tsx");
+
 assert.doesNotMatch(renderToStaticMarkup(React.createElement(GlobalRatingHistory, { rating: domainModel.knowledgeRating })), /XP|streak/i);
 assert.doesNotMatch(mixedHtml, /confidence|mission_run_id|diagnostic_run_id|modelVersion|technical-snapshot|v0\.1/i);
 for (const domain of domainModel.domains) assert.ok(!mixedHtml.includes(domain.domainId), "No domain IDs in HTML");

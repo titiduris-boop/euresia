@@ -113,12 +113,15 @@ const oldFetch=globalThis.fetch;
 Object.assign(globalThis,{window:{location:{href:"http://localhost:3000/protected",replace:(url:string)=>replacements.push(url)}}});
 globalThis.fetch=async()=>{requests++;return await new Promise<Response>(resolve=>{resolveRequest=resolve;});};
 const action=button(launch())!;
-assert.match(renderToStaticMarkup(launch()), /Reprendre ma session/);
+assert.match(renderToStaticMarkup(launch()), /Reprendre/);
 action.props.onClick();action.props.onClick();assert.equal(requests,1);
 assert.equal(button(launch())!.props.disabled,true);
 resolveRequest(Response.json({sessionId:"owned",status:"in_progress",engineVersion:"v1",resumed:true}));
 await new Promise(resolve=>setImmediate(resolve));
-assert.deepEqual(replacements,["/express/continue?sessionId=owned"]);
+assert.equal(requests, 2, "The authoritative next endpoint runs once after the session response");
+resolveRequest(Response.json({completed:false,mission:{id:"selected-mission"}}));
+await new Promise(resolve=>setImmediate(resolve));
+assert.deepEqual(replacements,["/missions/selected-mission?sessionId=owned"]);
 hookState.length=0;requests=0;
 globalThis.fetch=async()=>{requests++;throw new Error("network");};
 const originalError=console.error;console.error=()=>{};
@@ -135,7 +138,7 @@ memory.user=null;assert.equal(await hasActiveExpressSessionV1(),false);
 const { ProductNavigationV1, PRODUCT_DESTINATIONS_V1, PRODUCT_NAVIGATION_ICONS_V1 } = await import("../components/product-navigation-v1.tsx");
 assert.deepEqual(PRODUCT_DESTINATIONS_V1, [
   { href: "/protected", label: "Accueil" }, { href: "/protected/brain", label: "Mon cerveau" },
-  { href: "/protected/knowledge", label: "Ma connaissance" }, { href: "/protected/progression", label: "Progression" },
+  { href: "/protected/knowledge", label: "Mes connaissances" }, { href: "/protected/progression", label: "Progression" },
   { href: "/protected/league", label: "Ligue" },
 ]);
 assert.deepEqual(PRODUCT_NAVIGATION_ICONS_V1, ["home", "brain", "explore", "progress", "trophy"]);

@@ -1,4 +1,5 @@
 import "server-only";
+import { cache } from "react";
 
 import { createAdminClient } from "@/lib/supabase/admin";
 import { getRequestUserV1 } from "@/lib/auth/request-user-v1";
@@ -49,7 +50,8 @@ export async function ensureExpressSessionLeaguePointsV1({ admin, userId, sessio
 }
 
 /** Authenticated identity only: no caller-supplied group or player identifier. */
-export async function getWeeklyLeagueV1(): Promise<WeeklyLeagueV1> {
+// Shared only within the current React server request, including the sidebar.
+export const getWeeklyLeagueV1 = cache(async (): Promise<WeeklyLeagueV1> => {
   const { data: { user }, error: authError } = await getRequestUserV1();
   if (authError) throw authError;
   if (!user) throw new Error("Authentication required for weekly league");
@@ -57,4 +59,4 @@ export async function getWeeklyLeagueV1(): Promise<WeeklyLeagueV1> {
   if (error) throw error;
   if (!data) throw new Error("Unable to load weekly league");
   return presentWeeklyLeagueV1(data as WeeklyLeagueFactsV1);
-}
+});

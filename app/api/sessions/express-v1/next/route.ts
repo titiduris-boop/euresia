@@ -152,11 +152,11 @@ export async function POST(
     // 4. Load ordered slots
     // ======================================================
 
-    const {
-      data: slots,
-      error: slotsError,
-    } =
-      await admin
+    const [
+      { data: slots, error: slotsError },
+      { data: runs, error: runsError },
+    ] = await Promise.all([
+      admin
         .from(
           "session_slots",
         )
@@ -182,8 +182,32 @@ export async function POST(
           {
             ascending: true,
           },
-        );
-
+        ),
+      admin
+        .from(
+          "mission_runs",
+        )
+        .select(
+          `
+            id,
+            mission_id,
+            session_slot_id,
+            status,
+            started_at,
+            completed_at,
+            correct_answers,
+            total_answers
+          `,
+        )
+        .eq(
+          "user_id",
+          user.id,
+        )
+        .eq(
+          "learning_session_id",
+          session.id,
+        ),
+    ]);
     if (
       slotsError ||
       !slots
@@ -210,44 +234,7 @@ export async function POST(
       );
     }
 
-    // ======================================================
-    // 5. Load runs for this Session
-    // ======================================================
-
-    const {
-      data: runs,
-      error: runsError,
-    } =
-      await admin
-        .from(
-          "mission_runs",
-        )
-        .select(
-          `
-            id,
-            mission_id,
-            session_slot_id,
-            status,
-            started_at,
-            completed_at,
-            correct_answers,
-            total_answers
-          `,
-        )
-        .eq(
-          "user_id",
-          user.id,
-        )
-        .eq(
-          "learning_session_id",
-          session.id,
-        );
-
-    if (
-      runsError
-    ) {
-      throw runsError;
-    }
+    if (runsError) throw runsError;
 
     const sessionRuns =
       runs ?? [];

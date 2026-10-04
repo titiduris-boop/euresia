@@ -179,13 +179,13 @@ const ROLE_LABELS: Record<
   string
 > = {
   discovery:
-    "Découverte",
+    "Découvrir",
 
   comprehension:
-    "Compréhension",
+    "Comprendre",
 
   reactivation:
-    "Réactivation",
+    "Réactiver",
 
   challenge:
     "Challenge",
@@ -200,7 +200,7 @@ function getStateLabel(
       return "Maîtrisé";
 
     case "fragile":
-      return "Fragile";
+      return "À consolider";
 
     default:
       return "En apprentissage";
@@ -473,14 +473,13 @@ export function MissionRunner({
 
           <CardTitle>
             Préparation de ta
-            mission...
+            mission…
           </CardTitle>
         </CardHeader>
 
         <CardContent>
           <p className="text-sm text-muted-foreground">
-            Initialisation de ta
-            progression.
+            On prépare la suite.
           </p>
         </CardContent>
       </Card>
@@ -620,9 +619,9 @@ export function MissionRunner({
   }
 
   if (!currentStep && !isFinished) {
-    return <Card><CardHeader className="p-4"><CardTitle>Tes réponses sont enregistrées</CardTitle></CardHeader>
+    return <Card><CardHeader className="p-4"><CardTitle>Tout est enregistré.</CardTitle></CardHeader>
       <CardContent className="space-y-4">
-        <p>Termine la mission pour poursuivre ton parcours.</p>
+        <p>Termine la mission pour valider ta progression.</p>
         {error && <p role="alert">{error}</p>}
         <Button className="min-h-11 w-full whitespace-normal h-auto" disabled={isCompleting} onClick={() => { void completeMission(); }}>
           {isCompleting ? "Finalisation…" : "Terminer la mission"}
@@ -778,7 +777,7 @@ export function MissionRunner({
                     missionCompletion
                       .totalXp
                   }
-                  {" XP au total"}
+                  {" XP gagnés"}
                 </p>
               </div>
             </div>
@@ -1092,41 +1091,26 @@ export function MissionRunner({
 
   return (
     <div className="mission-design-v1 min-w-0 space-y-4 text-sm">
-      {sessionContext && <ExpressMissionContext context={sessionContext} />}
 
       {/* Header */}
 
-      <div className="space-y-3">
-        <div className="flex items-center justify-between gap-4">
-          <div>
-            <p className="break-words text-[28px] font-bold leading-tight">
-              {mission.title}
-            </p>
-
-            <p className="text-xs text-muted-foreground">
-              Étape{" "}
-              {currentIndex + 1} /{" "}
-              {steps.length}
-              {" · "}
-              {
-                ROLE_LABELS[
-                  currentStep.role
-                ]
-              }
-            </p>
-          </div>
+      <header className="mission-focus-header space-y-3">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <p className="euresia-eyebrow">{sessionContext ? "Mission du jour" : "Entraînement"}</p>
+          <p className="text-xs text-muted-foreground">Étape {currentIndex + 1} sur {steps.length} · {ROLE_LABELS[currentStep.role]}</p>
         </div>
-
-        <div className="euresia-session-progress h-2 overflow-hidden rounded-full bg-muted" role="progressbar" aria-label="Étapes de la mission" aria-valuenow={currentIndex + 1} aria-valuemin={0} aria-valuemax={steps.length}>
-          <div
-            className="h-full bg-primary transition-[width] [transition-duration:var(--motion-normal)] motion-reduce:transition-none"
-            style={{
-              width:
-                `${progress}%`,
-            }}
-          />
+        {currentStep.role !== "discovery" && <h1 className="break-words text-xl font-bold leading-tight sm:text-2xl">{mission.title}</h1>}
+        <ol aria-label="Parcours de la mission" className="mission-stepper hidden sm:flex">
+          {steps.map((step, index) => <li key={step.id} aria-current={index === currentIndex ? "step" : undefined} data-complete={index < currentIndex}>
+            <span aria-hidden="true" className="mission-step-dot">{index < currentIndex ? <Check className="size-3" /> : index + 1}</span>
+            <span>{ROLE_LABELS[step.role]}</span>
+          </li>)}
+        </ol>
+        <div className="euresia-session-progress h-1.5 overflow-hidden rounded-full bg-muted sm:hidden" role="progressbar" aria-label="Étapes de la mission" aria-valuenow={currentIndex + 1} aria-valuemin={0} aria-valuemax={steps.length}>
+          <div className="h-full bg-primary transition-[width] [transition-duration:var(--motion-normal)] motion-reduce:transition-none" style={{ width: `${progress}%` }} />
         </div>
-      </div>
+        {sessionContext && <ExpressMissionContext context={sessionContext} />}
+      </header>
 
       {/* Discovery */}
 
@@ -1292,7 +1276,7 @@ export function MissionRunner({
                     interaction
                       .publicPayload
                       .placeholder ??
-                    "Ta réponse..."
+                    "Ta réponse…"
                   }
                   onChange={(
                     event,
@@ -1334,7 +1318,7 @@ export function MissionRunner({
                     }}
                   >
                     {isLoading
-                      ? "Validation..."
+                      ? "Validation…"
                       : "Valider"}
                   </Button>
                 )}
@@ -1353,8 +1337,8 @@ export function MissionRunner({
                   <p className="flex items-center gap-2 text-lg font-semibold">
                     {result.isCorrect ? <Check aria-hidden="true" className="size-5" /> : <X aria-hidden="true" className="size-5" />}
                     {result.isCorrect
-                      ? "Bonne réponse"
-                      : "Pas tout à fait"}
+                      ? "Bien joué."
+                      : "Pas tout à fait."}
                   </p>
 
                   {result
@@ -1382,14 +1366,14 @@ export function MissionRunner({
 
                   {result.isCorrect && (
                     <p className="text-xs text-muted-foreground">
-                      Suite...
+                      Suite…
                     </p>
                   )}
 
                   {result.isCorrect && error && (
                     <Button className="min-h-11 h-auto w-full whitespace-normal" disabled={isCompleting}
                       onClick={() => { void completeMission(); }}>
-                      {isCompleting ? "Finalisation..." : "Réessayer de terminer la mission"}
+                      {isCompleting ? "Finalisation…" : "Réessayer de terminer la mission"}
                     </Button>
                   )}
 
@@ -1414,7 +1398,7 @@ export function MissionRunner({
                       {currentIndex ===
                       steps.length - 1
                         ? isCompleting
-                          ? "Finalisation..."
+                          ? "Finalisation…"
                           : sessionId
                             ? "Continuer la session"
                             : "Voir mes résultats"

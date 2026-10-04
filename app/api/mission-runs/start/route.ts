@@ -160,10 +160,11 @@ export async function POST(
     // 4. Validate Mission
     // ------------------------------------------------------
 
-    const {
-      data: mission,
-      error: missionError,
-    } = await admin
+    const [
+      { data: mission, error: missionError },
+      { data: activeSession, error: activeSessionError },
+    ] = await Promise.all([
+      admin
       .from("missions")
       .select("id")
       .eq(
@@ -174,31 +175,8 @@ export async function POST(
         "validation_status",
         "validated",
       )
-      .single();
-
-    if (
-      missionError ||
-      !mission
-    ) {
-      return NextResponse.json(
-        {
-          error:
-            "Mission not found",
-        },
-        {
-          status: 404,
-        },
-      );
-    }
-
-    // ======================================================
-    // 5. Detect active Express Session
-    // ======================================================
-
-    const {
-      data: activeSession,
-      error: activeSessionError,
-    } = await admin
+      .single(),
+      admin
       .from("learning_sessions")
       .select(`
         id,
@@ -226,7 +204,11 @@ export async function POST(
         },
       )
       .limit(1)
-      .maybeSingle();
+      .maybeSingle(),
+    ]);
+    if (missionError || !mission) {
+      return NextResponse.json({ error: "Mission not found" }, { status: 404 });
+    }
 
     if (activeSessionError) {
       console.error(

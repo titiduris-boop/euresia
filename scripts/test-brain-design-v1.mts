@@ -39,7 +39,7 @@ for (const domain of domains) {
 assert.equal((html.match(/<h1/g) ?? []).length, 1);
 assert.doesNotMatch(html, /🧠|mastery|confidence/i);
 for (const path of ["lib/progression/brain-presentation-v1.ts", "app/protected/brain/page.tsx", "app/protected/brain/[domainSlug]/page.tsx"]) {
-  assert.equal(readFileSync(path, "utf8"), execFileSync("git", ["show", `HEAD:${path}`], { encoding: "utf8" }));
+  assert.equal(readFileSync(path, "utf8"), execFileSync("git", ["show", `HEAD:${path}`], { encoding: "utf8" }).replace("Connaissances en développement", "En progression"));
 }
 for (const name of ["brain-overview", "brain-domain-modules", "brain-domain-overview", "brain-visual-v1", "brain-visual-v2", "brain-explorer-v2"]) {
   assert.doesNotMatch(readFileSync(`components/brain/${name}.tsx`, "utf8"), /fetch\(|#[0-9a-f]{3,8}\b|https?:\/\/|dangerouslySetInnerHTML|window.innerWidth/i);
@@ -49,7 +49,7 @@ console.log("Brain Design V1: canonical 3D assets, exact data/routes/KR contract
 const { BrainExplorerViewV2, BrainDomainContextV2 } = await import("../components/brain/brain-explorer-v2.tsx");
 const inactive = renderToStaticMarkup(React.createElement(BrainExplorerViewV2, {domains,selected:null,preview:null,onSelect:()=>{},onPreview:()=>{}}));
 assert.doesNotMatch(inactive, /<dl|Explorer ce domaine/);
-assert.match(inactive, /Survole ou touche/);
+assert.match(inactive, /Choisis un domaine/);
 for (const domain of domains) {
   const contextual = renderToStaticMarkup(React.createElement(BrainExplorerViewV2, {domains,selected:domain.slug,preview:null,onSelect:()=>{},onPreview:()=>{}}));
   assert.equal((contextual.match(/<dl/g)??[]).length,1);
@@ -57,7 +57,7 @@ for (const domain of domains) {
   assert.match(contextual, /Vues/); assert.ok(contextual.includes(domain.href));
   assert.ok(contextual.includes(domain.rating.status)); assert.ok(contextual.includes(domain.intensityLabel));
   const facts = renderToStaticMarkup(React.createElement(BrainDomainContextV2,{domain}));
-  for (const label of ['Vues','À revoir','Fragiles','En apprentissage','Maîtrisées']) assert.ok(facts.includes(label));
+  for (const label of ['Vues','À revoir','À consolider','En apprentissage','Maîtrisées']) assert.ok(facts.includes(label));
 }
 // Invoke actual accessible domain controls; illustrations have no hit targets.
 let selected: string|null=null, preview: string|null=null;

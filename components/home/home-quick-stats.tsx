@@ -9,12 +9,12 @@ export function HomeQuickStats({ progression }: { progression: PlayerProgression
   const streak = progression.streak.currentStreak;
   return <section aria-label="Progression rapide" className="home-quick-stats grid grid-cols-3 gap-2 lg:grid-cols-1">
     <Link href="/protected/progression" className="progression-link quick-stat euresia-rating-card">
-      <span className="text-xs text-muted-foreground">Knowledge Rating</span>
-      <strong className="euresia-score text-2xl tabular-nums">{rating.value} <span className="text-xs">KR</span></strong>
+      <span className="text-xs text-muted-foreground">Score de culture</span>
+      <strong className="euresia-score text-2xl tabular-nums">{rating.value}</strong>
       <span className="text-[11px] leading-4 text-muted-foreground">{rating.status}</span>
-      {rating.delta !== null && <span className="text-[11px] leading-4 text-muted-foreground" title={formatHomeDelta(rating.delta)}>{formatHomeDelta(rating.delta).split(" depuis")[0]}</span>}
+      {rating.delta !== null && <span className="text-[11px] leading-4 text-muted-foreground" title={formatHomeDelta(rating.delta)}>{formatHomeDelta(rating.delta)}</span>}
     </Link>
-    <div className="quick-stat euresia-reward-card" aria-label={`${progression.xp.totalXp.toLocaleString("fr-FR")} XP au total`}>
+    <div className="quick-stat euresia-reward-card" aria-label={`${progression.xp.totalXp.toLocaleString("fr-FR")} XP gagnés`}>
       <strong className="text-sm">Niveau {level.level}</strong>
       <span className="text-xs tabular-nums">{level.xpIntoLevel} / {level.xpNeededForLevel} XP</span>
       <progress className="home-xp-progress block h-1.5 w-full" value={level.xpIntoLevel} max={level.xpNeededForLevel} aria-label={`Progression vers le niveau ${level.level + 1}`} />

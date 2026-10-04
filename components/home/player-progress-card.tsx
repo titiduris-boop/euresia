@@ -12,7 +12,7 @@ export function PlayerProgressCard({ xp, streak }: Pick<PlayerProgressionV1, "xp
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div>
             <p className="player-level text-2xl font-extrabold">Niveau {progress.level}</p>
-            <p className="mt-1 text-[13px] text-muted-foreground">{xp.totalXp.toLocaleString("fr-FR")} XP au total</p>
+            <p className="mt-1 text-[13px] text-muted-foreground">{xp.totalXp.toLocaleString("fr-FR")} XP gagnés</p>
           </div>
           <div>
             <p className="text-[15px] font-semibold"><ProductIcon name="streak" className="mr-1 size-8" />{streak.currentStreak} {streak.currentStreak === 1 ? "jour" : "jours"} de suite</p>
@@ -26,6 +26,7 @@ export function PlayerProgressCard({ xp, streak }: Pick<PlayerProgressionV1, "xp
         <p className="player-xp-label mt-1 lg:mt-2 text-xs text-muted-foreground">
           {progress.xpIntoLevel} / {progress.xpNeededForLevel} XP vers le niveau {progress.level + 1}
         </p>
+        <details className="app-disclosure"><summary className="min-h-11 cursor-pointer py-3 text-xs text-muted-foreground">À propos des XP</summary><p className="pb-3 text-xs leading-5 text-muted-foreground">Une même mission rapporte des XP si au moins 24 h se sont écoulées depuis sa dernière fin. Tu peux la rejouer pour consolider tes connaissances.</p></details>
         <Link href="/protected/league" className="progression-link lg:mt-1">Voir ma ligue</Link>
       </CardContent>
     </Card>

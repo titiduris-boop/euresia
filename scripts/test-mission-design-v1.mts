@@ -28,7 +28,7 @@ for (const type of ["qcm", "true_false", "short_answer"]) assert.ok(source.inclu
 for (const role of ["discovery", "comprehension", "reactivation", "challenge"]) assert.ok(source.includes(`"${role}"`));
 assert.match(source, /<DiscoveryCard\s+payload=\{currentStep.publicPayload\}\s+onContinue=\{goNext\}/);
 assert.match(source, /role="status" aria-live="polite"/);
-assert.match(source, /Bonne réponse/); assert.match(source, /Pas tout à fait/);
+assert.match(source, /Bien joué\./); assert.match(source, /Pas tout à fait/);
 assert.match(source, /result\s*\.explanation/);
 assert.match(source, /aria-pressed=\{selectedOption === option.id\}/);
 assert.match(source, /aria-pressed=\{booleanAnswer === true\}/);
@@ -51,6 +51,11 @@ for (const target of [path, "components/learning/learning-card-v1.tsx", "app/mis
   assert.doesNotMatch(read(target), /dangerouslySetInnerHTML|window.innerWidth|https?:\/\/|<img|<image/);
 }
 assert.match(read("components/learning/learning-card-v1.tsx"), /md:hidden/);
-assert.match(read("app/missions/[missionId]/page.tsx"), /max-w-\[800px\]/);
+assert.match(read("app/missions/[missionId]/page.tsx"), /max-w-\[860px\]/);
 assert.match(read("app/globals.css"), /min-height: 44px/);
 console.log("Mission Design V1: exact actions, endpoints, four roles, complete V1/V2 learning, accessible answers and feedback, one primary panel action, responsive local surfaces PASS");
+
+assert.match(source, /mission-focus-header/);
+assert.match(source, /mission-stepper/);
+assert.match(source, /Étape \{currentIndex \+ 1\} sur \{steps.length\}/);
+assert.doesNotMatch(read("app/missions/layout.tsx"), /ProductNavigation|app-shell-v3/);

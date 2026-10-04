@@ -1,3 +1,4 @@
+import { KnowledgeTrainingLink } from "./knowledge-training-link";
 import type { CSSProperties } from "react";
 import { ProductIcon } from "@/components/brand/product-icon";
 import { DomainIconV1, DOMAIN_ICONS_V1 } from "@/components/design/domain-icon-v1";
@@ -10,9 +11,9 @@ import { KnowledgeSummary } from "./knowledge-summary";
 export function KnowledgeOverview({ knowledge, filter }: { knowledge: PlayerKnowledgeV1; filter: KnowledgeFilter }) {
   const nodes = filterKnowledge(knowledge.nodes, filter);
   return <main className="knowledge-design mx-auto w-full max-w-[1200px] space-y-4 px-4 py-5 text-sm sm:px-6">
-    <header><h1 className="foundation-h1"><ProductIcon name="explore" className="mr-2" />Ma connaissance</h1><p className="mt-2 text-muted-foreground">Ce que tu as rencontré, ce qui se consolide et ce qui mérite une révision.</p></header>
+    <header><h1 className="foundation-h1"><ProductIcon name="explore" className="mr-2" />Mes connaissances</h1><p className="mt-2 text-muted-foreground">Retrouve les notions que tu as découvertes et vois où tu en es.</p></header>
     <KnowledgeSummary summary={knowledge.summary} widgets />
-    <p className="text-sm text-muted-foreground">À revoir est un rappel : une connaissance maîtrisée peut aussi être à revoir.</p>
+    <p className="text-sm text-muted-foreground">À revoir signale une notion qu’il est utile de rafraîchir, quel que soit son niveau de maîtrise.</p>
     <nav aria-label="Filtrer les connaissances" className="knowledge-filters flex gap-2 overflow-x-auto pb-2">
       {KNOWLEDGE_FILTERS.map((f) => <Link key={f.value} href={`/protected/knowledge?filter=${f.value}`} aria-current={f.value === filter ? "page" : undefined}
         className={`progression-link shrink-0 whitespace-nowrap rounded-full border px-4 no-underline ${f.value === filter ? "border-primary bg-primary/5 font-semibold" : "text-muted-foreground"}`}>{f.label}</Link>)}
@@ -24,10 +25,10 @@ export function KnowledgeOverview({ knowledge, filter }: { knowledge: PlayerKnow
         <div className="my-2 flex flex-wrap gap-2"><span className="euresia-status-pill knowledge-state text-xs font-medium" data-state={node.currentState}>{node.stateLabel}</span>{node.reviewDue && <span className="euresia-status-pill knowledge-state text-xs font-medium" data-state="review">À revoir</span>}</div>
         {node.lastSeenAt && <p className="text-xs leading-5 text-muted-foreground">Dernière activité : {formatRatingDate(node.lastSeenAt)}</p>}
         {!node.reviewDue && node.nextReviewAt && <p className="text-xs leading-5 text-muted-foreground">Prochaine révision : {formatRatingDate(node.nextReviewAt)}</p>}
-        {node.missionId ? <Link className="progression-link knowledge-training-link mt-2 gap-2 text-brand-link" href={knowledgeTrainingPath(node)} prefetch={false}>S’entraîner <span aria-hidden="true">→</span><span className="sr-only"> : {node.title}</span></Link>
-          : <p className="text-xs leading-5 text-muted-foreground">Entraînement indisponible pour le moment.</p>}
-        {node.activeSessionId && <p className="text-xs leading-5 text-muted-foreground">Cette connaissance est dans ta session en cours : l’entraînement reprendra cette session dans son ordre.</p>}
+        {node.missionId ? <KnowledgeTrainingLink href={knowledgeTrainingPath(node)} title={node.title} />
+          : <p className="text-xs leading-5 text-muted-foreground">Cette notion n’est pas encore disponible à l’entraînement.</p>}
+        {node.activeSessionId && <p className="text-xs leading-5 text-muted-foreground">Cette notion fait déjà partie de ta mission en cours.</p>}
       </li>)}</ul>}
-    <p className="text-xs leading-5 text-muted-foreground">L’entraînement nourrit ton apprentissage. Les XP d’une même Mission restent soumis au délai de 24 h.</p>
+    <p className="text-xs leading-5 text-muted-foreground">Reviens régulièrement : la répétition aide à ancrer durablement une notion.</p>
   </main>;
 }

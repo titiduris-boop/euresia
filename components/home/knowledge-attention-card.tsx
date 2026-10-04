@@ -7,7 +7,7 @@ export function KnowledgeAttentionCard({ knowledge }: { knowledge: PlayerProgres
   const attention = presentKnowledgeAttention(knowledge);
   const stats = [
     { label: "À revoir", count: knowledge.reviewDueCount, description: attention.review },
-    { label: "Fragiles", count: knowledge.fragileCount, description: attention.fragile ?? "Aucune connaissance fragile" },
+    { label: "À consolider", count: knowledge.fragileCount, description: attention.fragile ?? "Aucune notion à consolider" },
   ];
   return (
     <Card className="shadow-none">
@@ -24,7 +24,7 @@ export function KnowledgeAttentionCard({ knowledge }: { knowledge: PlayerProgres
         <div className="mt-1 flex items-center gap-3">
           {knowledge.reviewDueCount === 0 && <p className="min-w-0 flex-1 text-xs leading-[15px] text-muted-foreground">{attention.review}</p>}
           {knowledge.reviewDueCount > 0 && (
-            <p className="min-w-0 flex-1 break-words text-xs leading-[15px] text-muted-foreground">Une connaissance maîtrisée peut aussi être à revoir.</p>
+            <p className="min-w-0 flex-1 break-words text-xs leading-[15px] text-muted-foreground">Une notion peut être maîtrisée et mériter un rappel.</p>
           )}
           <Link href="/protected/knowledge" className="progression-link shrink-0">Voir mes connaissances</Link>
         </div>

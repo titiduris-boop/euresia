@@ -141,7 +141,7 @@ const runner = readFileSync(new URL("../components/mission-runner.tsx", import.m
 assert.match(runner, /<DiscoveryCard\s+payload=\{currentStep.publicPayload\}/);
 assert.match(runner, /onContinue=\{goNext\}/);
 const uiSource = readFileSync(new URL("../components/learning/learning-card-v1.tsx", import.meta.url), "utf8");
-assert.match(uiSource, /Continuer vers la compréhension/);
+assert.match(uiSource, /Continuer/);
 assert.match(uiSource, /headingRef.current\?\.focus\(\)/);
 assert.doesNotMatch(uiSource, /window.innerWidth|dangerouslySetInnerHTML/);
 const payload = buildLearningCardPayloadV1(content);
@@ -155,7 +155,7 @@ assert.ok(!desktopHtml.includes('tabindex="-1"'), "Desktop headings remain uncha
 for (const panel of [1, 2, 3] as const) {
   const headingRef = React.createRef<HTMLHeadingElement>();
   const html = renderToStaticMarkup(React.createElement(LearningCardMobilePanel, { payload, panel, headingRef }));
-  assert.ok(html.includes(`${panel} / 3`));
+  assert.ok(html.includes(`${panel} sur 3`));
   const escaped = (text: string) => renderToStaticMarkup(React.createElement("p", null, text)).slice(3, -4);
   assert.equal(html.includes(escaped(payload.title)), panel === 1, `Panel ${panel}: full title only on first panel`);
   const focusHeading = panel === 1 ? payload.title : panel === 2 ? "Comprendre" : "Contexte";
@@ -168,9 +168,9 @@ for (const panel of [1, 2, 3] as const) {
   for (const field of ["coreIdea", "explanation", "context", "whyItMatters", "memoryHook"]) {
     assert.equal(html.includes(escaped(payload[field])), visible.includes(field), `Panel ${panel}: ${field} visibility`);
   }
-  assert.ok(html.includes(panel === 1 ? "Comprendre" : panel === 2 ? "Voir le contexte" : "Continuer vers la compréhension"));
+  assert.ok(html.includes(panel === 1 ? "Comprendre" : panel === 2 ? "Approfondir" : "Continuer"));
   assert.equal(html.includes("Retour"), panel > 1);
-  assert.equal(html.includes("Continuer vers la compréhension"), panel === 3);
+  assert.equal(html.includes("Continuer"), panel === 3);
   assert.equal(html.includes("tabindex=\"-1\""), true);
 }
 const noMemoPanel = renderToStaticMarkup(React.createElement(LearningCardMobilePanel, {
