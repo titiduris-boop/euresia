@@ -3,8 +3,9 @@
 import { createClient } from "@/lib/supabase/client";
 import { Button, type ButtonProps } from "@/components/ui/button";
 import { useRouter } from "next/navigation";
+import { DropdownMenuItem } from "@/components/ui/dropdown-menu";
 
-export function LogoutButton({ variant = "default" }: Pick<ButtonProps, "variant">) {
+export function LogoutButton({ variant = "default", menuItem = false }: Pick<ButtonProps, "variant"> & { menuItem?: boolean }) {
   const router = useRouter();
 
   const logout = async () => {
@@ -16,5 +17,6 @@ export function LogoutButton({ variant = "default" }: Pick<ButtonProps, "variant
     router.refresh();
   };
 
+  if (menuItem) return <DropdownMenuItem className="min-h-11 cursor-pointer" onSelect={logout}>Se déconnecter</DropdownMenuItem>;
   return <Button variant={variant} className="min-h-11" onClick={logout}>Se déconnecter</Button>;
 }

@@ -62,7 +62,8 @@ assert.deepEqual(themes[1].knowledge, {totalSeen: 2, masteredCount: 1, fragileCo
 assert.equal(themes.reduce((n, t) => n + t.knowledge.totalSeen, 0), 3);
 const detailHtml = renderToStaticMarkup(React.createElement(BrainDomainOverview, {domain: domains[0], themes}));
 assert.match(detailHtml, /href="\/protected\/brain"/);
-assert.match(detailHtml, /href="\/protected"/);
+assert.doesNotMatch(detailHtml, /href="\/protected"/);
+assert.match(detailHtml, /lucide-arrow-left/);
 assert.match(detailHtml, /Histoire de France/);
 assert.doesNotMatch(detailHtml, /technical-|mastery|confidence/i);
 assert.doesNotMatch(detailHtml.replace(/<[^>]*>/g, ""), /%/);

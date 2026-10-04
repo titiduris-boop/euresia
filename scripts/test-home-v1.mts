@@ -78,7 +78,8 @@ assert.equal((emptyHtml.match(/home-domain-card/g) ?? []).length, 7);
 assert.match(emptyHtml, /Aucune révision en attente/);
 assert.doesNotMatch(emptyHtml, /connaissances à revoir|depuis la dernière estimation/);
 assert.equal((emptyHtml.match(/<button/g) ?? []).length, 1, "Only the session action in Home content");
-assert.match(emptyHtml, /href="\/protected\/progression"[^>]*>Voir ma progression/);
+assert.match(emptyHtml, /href="\/protected\/progression"/);
+assert.match(emptyHtml, /home-quick-stats/);
 assert.equal((emptyHtml.match(/href=/g) ?? []).length, 4, "Secondary progression, knowledge, brain and league links");
 let lastPosition = -1;
 for (const domain of example.domains) {
@@ -87,7 +88,7 @@ for (const domain of example.domains) {
   lastPosition = position;
   assert.notEqual(getHomeDomainAppearance(domain).token, "--domain-neutral");
 }
-for (const heading of ["Fais monter ton niveau.", "Ta session du jour", "Knowledge Rating", "Mes domaines", "Ce qui mérite ton attention", "Ta régularité fait la différence"]) {
+for (const heading of ["Fais monter ton niveau.", "Ta session du jour", "Knowledge Rating", "Mes domaines", "Ce qui mérite ton attention"]) {
   assert.ok(emptyHtml.includes(heading));
 }
 assert.ok(emptyHtml.indexOf("Ta session du jour") < emptyHtml.indexOf("Knowledge Rating"));
@@ -107,7 +108,8 @@ initial.knowledgeRating.productStatus = "Estimation initiale";
 initial.knowledge.fragileCount = 0;
 const initialHtml = render(initial);
 assert.match(initialHtml, /Estimation initiale/);
-assert.match(initialHtml, /Cette estimation se précise/);
+assert.match(initialHtml, /home-quick-stats/);
+assert.match(initialHtml, /href="\/protected\/progression"/);
 assert.doesNotMatch(initialHtml, /encore fragile/);
 console.log("✅ Established and initial estimate, due/fragile attention and transversal review explanation");
 

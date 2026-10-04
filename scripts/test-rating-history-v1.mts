@@ -186,7 +186,7 @@ for (const domain of domainModel.domains) assert.ok(!mixedHtml.includes(domain.d
 const exampleHtml = render(example.knowledgeRating);
 for (const snapshot of example.knowledgeRating.history.snapshots) assert.ok(!exampleHtml.includes(snapshot.id), "No snapshot IDs in HTML");
 assert.doesNotMatch(exampleHtml, /[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}/i);
-assert.equal((mixedHtml.match(/href=/g) ?? []).length, 2, "Home and League navigation; domains are not links");
+assert.equal((mixedHtml.match(/href=/g) ?? []).length, 1, "League action; persistent navigation supplies Home and domains are not links");
 console.log("✅ Seven domains retain product order, absent/null-current ratings, textual neutral trends and no technical IDs");
 
 const { default: ProgressionPage } = await import("../app/protected/progression/page.tsx");

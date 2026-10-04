@@ -2,6 +2,7 @@ import type { CSSProperties } from "react";
 import { BrainVisualV2 } from "./brain-visual-v2";
 import { DomainIconV1 } from "@/components/design/domain-icon-v1";
 import Link from "next/link";
+import { ArrowLeft } from "lucide-react";
 import type { BrainDomainPresentationV1, presentBrainThemes } from "@/lib/progression/brain-presentation-v1";
 import { KnowledgeSummary } from "@/components/knowledge/knowledge-summary";
 
@@ -10,8 +11,7 @@ export function BrainDomainOverview({ domain, themes }: {
 }) {
   return <main style={{ "--domain-color": `var(${domain.colorToken})` } as CSSProperties} className="brain-domain-page mx-auto w-full max-w-4xl space-y-5 px-4 py-5 text-sm sm:px-6">
     <nav aria-label="Retour" className="flex flex-wrap gap-x-6 gap-y-2">
-      <Link href="/protected/brain" className="progression-link">← Mon cerveau</Link>
-      <Link href="/protected" className="progression-link">Accueil</Link>
+      <Link href="/protected/brain" className="progression-link"><ArrowLeft aria-hidden="true" className="mr-2 size-4" />Mon cerveau</Link>
     </nav>
     <header className="euresia-domain-header"><p className="euresia-eyebrow mb-3">Par domaine</p><DomainIconV1 slug={domain.slug} /><h1 className="break-words text-[28px] font-bold">{domain.name}</h1>
       <p className="mt-2 text-2xl font-semibold">{domain.rating.value} KR</p>
