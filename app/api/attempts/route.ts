@@ -9,6 +9,8 @@ import {
   type LearningAttemptV0,
 } from "@/lib/learning/mastery-v0";
 
+import { mutationIdV1 } from "@/lib/learning/mutation-id-v1";
+
 import { createAdminClient } from "@/lib/supabase/admin";
 import { createClient } from "@/lib/supabase/server";
 
@@ -433,7 +435,7 @@ export async function POST(
       } | null =
       null;
 
-    let existingDiagnosticAttempt:
+    let existingContextAttempt:
       {
         id: string;
         is_correct: boolean;
@@ -582,62 +584,21 @@ export async function POST(
       }
 
       // ----------------------------------------------------
-      // Attempt number derived from DB
-      // ----------------------------------------------------
-
-      const {
-        count:
-          previousAttemptCount,
-        error:
-          previousAttemptsError,
-      } = await admin
+      // A scored step is canonical across tabs/retries, like a Diagnostic item.
+      // Preserve legacy rows; new writes share one primary key per run/step.
+      const { data: previousAttempt, error: previousAttemptsError } = await admin
         .from("attempts")
-        .select(
-          "id",
-          {
-            count:
-              "exact",
-            head:
-              true,
-          },
-        )
-        .eq(
-          "mission_run_id",
-          missionRun.id,
-        )
-        .eq(
-          "mission_step_id",
-          missionStep.id,
-        )
-        .eq(
-          "user_id",
-          user.id,
-        );
-
-      if (
-        previousAttemptsError
-      ) {
-        console.error(
-          "Unable to count previous attempts",
-          previousAttemptsError,
-        );
-
-        return NextResponse.json(
-          {
-            error:
-              "Unable to validate mission attempt",
-          },
-          {
-            status: 500,
-          },
-        );
-      }
-
-      resolvedAttemptNumber =
-        (
-          previousAttemptCount ??
-          0
-        ) + 1;
+        .select("id, is_correct, attempt_number")
+        .eq("mission_run_id", missionRun.id)
+        .eq("mission_step_id", missionStep.id)
+        .eq("user_id", user.id)
+        .order("created_at", { ascending: false })
+        .order("id", { ascending: false })
+        .limit(1)
+        .maybeSingle();
+      if (previousAttemptsError) throw previousAttemptsError;
+      existingContextAttempt = previousAttempt;
+      resolvedAttemptNumber = previousAttempt?.attempt_number ?? 1;
 
       resolvedMissionRunId =
         missionRun.id;
@@ -815,13 +776,13 @@ export async function POST(
         throw previousAttemptError;
       }
 
-      existingDiagnosticAttempt =
+      existingContextAttempt =
         previousAttempt;
 
       if (
         diagnosticItem.status ===
           "answered" &&
-        !existingDiagnosticAttempt
+        !existingContextAttempt
       ) {
         return NextResponse.json(
           {
@@ -911,17 +872,17 @@ export async function POST(
     let isCorrect =
       submittedIsCorrect;
 
-    // In an idempotent Diagnostic retry,
+    // In an idempotent Mission or Diagnostic retry,
     // the first authoritative answer wins.
 
     if (
-      existingDiagnosticAttempt
+      existingContextAttempt
     ) {
       isCorrect =
-        existingDiagnosticAttempt.is_correct;
+        existingContextAttempt.is_correct;
 
       resolvedAttemptNumber =
-        existingDiagnosticAttempt.attempt_number;
+        existingContextAttempt.attempt_number;
     }
 
     // =====================================================
@@ -937,11 +898,11 @@ export async function POST(
       true;
 
     if (
-      existingDiagnosticAttempt
+      existingContextAttempt
     ) {
       attempt = {
         id:
-          existingDiagnosticAttempt.id,
+          existingContextAttempt.id,
       };
 
       attemptCreated =
@@ -955,6 +916,9 @@ export async function POST(
       } = await admin
         .from("attempts")
         .insert({
+          ...(resolvedMissionRunId && resolvedMissionStepId ? {
+            id: mutationIdV1("mission-answer", user.id, resolvedMissionRunId, resolvedMissionStepId),
+          } : {}),
           user_id:
             user.id,
 
@@ -1006,38 +970,27 @@ export async function POST(
         attemptError ||
         !createdAttempt
       ) {
-        // Diagnostic race:
-        // unique diagnostic_item_id may have won
-        // in another concurrent request.
+        // The Diagnostic item constraint or Mission attempt primary key
+        // may have won in another concurrent request. The first answer wins.
 
         if (
           attemptError?.code ===
             "23505" &&
-          resolvedDiagnosticItemId
+          (resolvedDiagnosticItemId || (resolvedMissionRunId && resolvedMissionStepId))
         ) {
+          let racedAttemptQuery = admin.from("attempts")
+            .select("id, is_correct, attempt_number")
+            .eq("user_id", user.id);
+          racedAttemptQuery = resolvedDiagnosticItemId
+            ? racedAttemptQuery.eq("diagnostic_item_id", resolvedDiagnosticItemId)
+            : racedAttemptQuery.eq("mission_run_id", resolvedMissionRunId!)
+              .eq("mission_step_id", resolvedMissionStepId!);
           const {
             data:
               racedAttempt,
             error:
               racedAttemptError,
-          } = await admin
-            .from(
-              "attempts",
-            )
-            .select(`
-              id,
-              is_correct,
-              attempt_number
-            `)
-            .eq(
-              "user_id",
-              user.id,
-            )
-            .eq(
-              "diagnostic_item_id",
-              resolvedDiagnosticItemId,
-            )
-            .single();
+          } = await racedAttemptQuery.single();
 
           if (
             racedAttemptError ||

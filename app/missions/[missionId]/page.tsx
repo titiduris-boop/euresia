@@ -1,3 +1,4 @@
+import { canonicalMissionRunV1, missionResumeCandidatesV1, missionResumeAnswersV1 } from "@/lib/learning/mission-run-resume-v1";
 import { getRequestUserV1 } from "@/lib/auth/request-user-v1";
 import { requirePlayerEntryV1 } from "@/lib/progression/require-player-entry-v1";
 import Link from "next/link";
@@ -89,6 +90,7 @@ async function MissionContent({
 
   // Read the persisted intention for this user's V1 session.
   let sessionContext: ExpressMissionContext | null = null;
+  let resumeSlotId: string | null = null;
 
   if (sessionId) {
     const { data: session, error: sessionError } = await supabase
@@ -107,7 +109,7 @@ async function MissionContent({
 
     const { data: slots, error: slotsError } = await supabase
       .from("session_slots")
-      .select("mission_id, position, intention, status")
+      .select("id, mission_id, position, intention, status")
       .eq("learning_session_id", session.id)
       .order("position", { ascending: true });
 
@@ -117,6 +119,7 @@ async function MissionContent({
       redirect(`/express/continue?sessionId=${encodeURIComponent(sessionId)}`);
     }
 
+    resumeSlotId = currentSlot.id;
     sessionContext = {
       position: currentSlot.position,
       totalSlots: slots.length,
@@ -128,13 +131,10 @@ async function MissionContent({
   // Mission
   // -------------------------------------------------------
 
-  let resumeQuery = supabase.from("mission_runs").select("id").eq("user_id", user.id)
-    .eq("mission_id", missionId).eq("status", "in_progress");
-  resumeQuery = sessionId ? resumeQuery.eq("learning_session_id", sessionId) : resumeQuery.is("learning_session_id", null);
   const [
     { data: mission, error: missionError },
     { data: stepRows, error: stepsError },
-    { data: resumeRun, error: resumeError },
+    resumeRuns,
   ] = await Promise.all([
     supabase
       .from(
@@ -180,7 +180,7 @@ async function MissionContent({
           ascending: true,
         },
       ),
-    resumeQuery.order("started_at", { ascending: false }).limit(1).maybeSingle(),
+    missionResumeCandidatesV1(supabase, user.id, missionId, { sessionId, slotId: resumeSlotId }),
   ]);
   if (missionError || !mission) notFound();
   if (
@@ -212,7 +212,7 @@ async function MissionContent({
 
   const [
     { data: interactionRows, error: interactionsError },
-    { data: answers, error: answersError },
+    answers,
   ] = await Promise.all([
     interactionIds.length > 0 ? supabase
         .from(
@@ -235,9 +235,7 @@ async function MissionContent({
           "validation_status",
           "validated",
         ) : Promise.resolve({ data: [], error: null }),
-    resumeRun ? supabase.from("attempts").select("mission_step_id")
-      .eq("user_id", user.id).eq("mission_run_id", resumeRun.id)
-      : Promise.resolve({ data: [], error: null }),
+    missionResumeAnswersV1(supabase, resumeRuns, user.id),
   ]);
   if (interactionsError || !interactionRows) throw new Error("Unable to load mission interactions");
 
@@ -339,12 +337,8 @@ async function MissionContent({
   }
 
   // Restore position from this player's persisted answers, without replaying scored attempts.
-  if (resumeError) throw new Error("Unable to restore Mission position");
-  let resume: { missionRunId: string; answeredStepIds: string[] } | null = null;
-  if (resumeRun) {
-    if (answersError) throw new Error("Unable to restore Mission answers");
-    resume = { missionRunId: resumeRun.id, answeredStepIds: (answers ?? []).map(answer => answer.mission_step_id).filter((id): id is string => typeof id === "string") };
-  }
+  const selected = canonicalMissionRunV1(resumeRuns, stepRows, answers, user.id, missionId).selected;
+  const resume = selected ? { missionRunId: selected.run.id, answeredStepIds: selected.answeredStepIds } : null;
 
   return (
     <MissionRunner

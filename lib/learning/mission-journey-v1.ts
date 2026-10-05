@@ -1,12 +1,17 @@
+/** Canonical four-step order shared by presentation and historical resume. */
+export function validMissionStepOrderV1(steps: readonly { position: number; role: string }[]): boolean {
+  const roles = ["discovery", "comprehension", "reactivation", "challenge"];
+  return steps.length === roles.length && steps.every((step, index) =>
+    step.position === index + 1 && step.role === roles[index]);
+}
+
 /** Presentation guard only; scoring and content contracts remain unchanged. */
 export function validMissionJourneyStepsV1(steps: readonly {
   position: number;
   role: string;
   interaction: { interactionType: string; publicPayload: { options?: readonly { id: string; label: string }[] } } | null;
 }[]): boolean {
-  const roles = ["discovery", "comprehension", "reactivation", "challenge"];
-  return steps.length === roles.length && steps.every((step, index) => {
-    if (step.position !== index + 1 || step.role !== roles[index]) return false;
+  return validMissionStepOrderV1(steps) && steps.every((step) => {
     if (step.role === "discovery") return true;
     const interaction = step.interaction;
     if (!interaction || !["qcm", "true_false", "short_answer"].includes(interaction.interactionType)) return false;

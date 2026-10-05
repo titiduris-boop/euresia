@@ -2,6 +2,8 @@ import { NextResponse } from "next/server";
 
 import { createAdminClient } from "@/lib/supabase/admin";
 import { createClient } from "@/lib/supabase/server";
+import { canonicalMissionRunV1, missionResumeCandidatesV1, missionResumeAnswersV1 } from "@/lib/learning/mission-run-resume-v1";
+import { mutationIdV1 } from "@/lib/learning/mutation-id-v1";
 
 function isValidTimezone(
   timezone: string,
@@ -339,72 +341,20 @@ export async function POST(
     // 7. Look for existing Mission run
     // ======================================================
 
-    let existingRunQuery =
-      admin
-        .from("mission_runs")
-        .select(`
-          id,
-          status,
-          started_at,
-          learning_session_id,
-          session_slot_id
-        `)
-        .eq(
-          "user_id",
-          user.id,
-        )
-        .eq(
-          "mission_id",
-          mission.id,
-        )
-        .eq(
-          "status",
-          "in_progress",
-        );
-
-    if (sessionSlotId) {
-      existingRunQuery =
-        existingRunQuery.eq(
-          "session_slot_id",
-          sessionSlotId,
-        );
-    } else {
-      existingRunQuery =
-        existingRunQuery.is(
-          "learning_session_id",
-          null,
-        );
-    }
-
-    const {
-      data: existingRun,
-      error: existingRunError,
-    } =
-      await existingRunQuery
-        .order(
-          "started_at",
-          {
-            ascending: false,
-          },
-        )
-        .limit(1)
-        .maybeSingle();
-
-    if (existingRunError) {
-      console.error(
-        "Unable to find existing Mission run",
-        existingRunError,
-      );
-
-      return NextResponse.json(
-        {
-          error:
-            "Unable to start mission",
-        },
-        {
-          status: 500,
-        },
-      );
+    const candidates = await missionResumeCandidatesV1(admin, user.id, mission.id, {
+      sessionId: learningSessionId, slotId: sessionSlotId,
+    });
+    let existingRun = candidates[0] ?? null;
+    // The usual single-run path needs no additional read. Only historical
+    // duplicates require progress evidence; never mutate or combine their answers.
+    if (candidates.length > 1) {
+      const [{ data: steps, error: stepsError }, attempts] = await Promise.all([
+        admin.from("mission_steps").select("id,position,role,interaction_id")
+          .eq("mission_id", mission.id).order("position"),
+        missionResumeAnswersV1(admin, candidates, user.id),
+      ]);
+      if (stepsError || !steps) throw stepsError ?? new Error("Unable to load Mission steps");
+      existingRun = canonicalMissionRunV1(candidates, steps, attempts, user.id, mission.id).selected?.run ?? null;
     }
 
     if (existingRun) {
@@ -433,12 +383,33 @@ export async function POST(
     // 8. Try to create Mission run
     // ======================================================
 
+    // Express already has a unique slot. Standalone starts share a primary
+    // key derived from their predecessor, so concurrent tabs cannot fork a run.
+    // A finished/abandoned run creates a new scope for the next normal replay.
+    let standaloneRunId: string | undefined;
+    if (!sessionSlotId) {
+      const { data: previousRun, error: previousRunError } = await admin
+        .from("mission_runs")
+        .select("id, status")
+        .eq("user_id", user.id)
+        .eq("mission_id", mission.id)
+        .is("learning_session_id", null)
+        .order("started_at", { ascending: false })
+        .order("id", { ascending: false })
+        .limit(1)
+        .maybeSingle();
+      if (previousRunError) throw previousRunError;
+      standaloneRunId = previousRun?.status === "in_progress" ? previousRun.id
+        : mutationIdV1("standalone-mission", user.id, mission.id, previousRun?.id ?? "initial");
+    }
+
     const {
       data: missionRun,
       error: missionRunError,
     } = await admin
       .from("mission_runs")
       .insert({
+        ...(standaloneRunId ? { id: standaloneRunId } : {}),
         user_id:
           user.id,
 
@@ -479,38 +450,18 @@ export async function POST(
 
     if (
       missionRunError?.code ===
-        "23505" &&
-      sessionSlotId
+        "23505"
     ) {
+      let racedRunQuery = admin.from("mission_runs")
+        .select("id, status, started_at, learning_session_id, session_slot_id")
+        .eq("user_id", user.id).eq("mission_id", mission.id)
+        .eq("status", "in_progress");
+      racedRunQuery = sessionSlotId ? racedRunQuery.eq("session_slot_id", sessionSlotId)
+        : racedRunQuery.eq("id", standaloneRunId!).is("learning_session_id", null);
       const {
         data: racedRun,
         error: racedRunError,
-      } = await admin
-        .from("mission_runs")
-        .select(`
-          id,
-          status,
-          started_at,
-          learning_session_id,
-          session_slot_id
-        `)
-        .eq(
-          "user_id",
-          user.id,
-        )
-        .eq(
-          "mission_id",
-          mission.id,
-        )
-        .eq(
-          "session_slot_id",
-          sessionSlotId,
-        )
-        .eq(
-          "status",
-          "in_progress",
-        )
-        .maybeSingle();
+      } = await racedRunQuery.maybeSingle();
 
       if (
         racedRunError ||

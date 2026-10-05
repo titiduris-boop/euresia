@@ -69,12 +69,12 @@ registerHooks({
       "next/navigation": "export const usePathname=()=>globalThis.__journeyMemory.pathname;export const redirect=path=>{throw new Error('redirect:'+path)};export const notFound=()=>{throw new Error('notFound')};",
       "@/lib/progression/require-player-entry-v1": "export async function requirePlayerEntryV1(){return;}",
       "@/lib/supabase/server": `export const createClient=async()=>({auth:{getUser:async()=>({data:{user:globalThis.__journeyMemory.user}})},from:table=>{
-        const s=globalThis.__journeyMemory;const filters=[];let single=false;const q={
+        const s=globalThis.__journeyMemory;const filters=[];let single=false;let from=0,to=Infinity;const q={
           select:()=>q,eq:(...args)=>{s.filters.push(args);filters.push(row=>row[args[0]]===args[1]);return q;},
           is:(key,value)=>{filters.push(row=>(row[key]??null)===value);return q;},
           in:(...args)=>{s.filters.push(args);filters.push(row=>args[1].includes(row[args[0]]));return q;},
-          order:()=>q,limit:()=>q,single:()=>{single=true;return q;},maybeSingle:()=>{single=true;return q;},
-          then:resolve=>{const rows=s.rows?(s.rows[table]??[]).filter(row=>filters.every(f=>f(row))):s.active?[{id:'active'}]:[];
+          order:()=>q,limit:()=>q,range:(a,b)=>{from=a;to=b+1;return q;},single:()=>{single=true;return q;},maybeSingle:()=>{single=true;return q;},
+          then:resolve=>{const rows=s.rows?(s.rows[table]??[]).filter(row=>filters.every(f=>f(row))).slice(from,to):s.active?[{id:'active'}]:[];
             return Promise.resolve({data:single?rows[0]??null:rows,error:s.fail?new Error('offline'):null}).then(resolve);}
         };return q; }});`,
     };
@@ -160,12 +160,12 @@ const { default: MissionPage } = await import("../app/missions/[missionId]/page.
 memory.user = { id: "player" };
 memory.rows = {
   learning_sessions: [{id:"session-a",user_id:"player",session_type:"express",engine_version:"v1",status:"in_progress"}],
-  session_slots: [{mission_id:"done",position:1,intention:"review",status:"completed",learning_session_id:"session-a"}, {mission_id:"mission-a",position:2,intention:"discovery",status:"in_progress",learning_session_id:"session-a"}],
+  session_slots: [{mission_id:"done",position:1,intention:"review",status:"completed",learning_session_id:"session-a"}, {id:"slot-a",mission_id:"mission-a",position:2,intention:"discovery",status:"in_progress",learning_session_id:"session-a"}],
   missions: [{id:"mission-a",title:"Mission",description:null,estimated_duration_seconds:60,validation_status:"validated"}],
   mission_steps: steps.map(step=>({id:step.id,mission_id:"mission-a",position:step.position,role:step.role,interaction_id:step.interaction?`interaction-${step.position}`:null,public_payload:{body:"Discovery"}})),
   interactions: steps.filter(step=>step.interaction).map(step=>({id:`interaction-${step.position}`,interaction_type:step.interaction!.interactionType,prompt:"Question",public_payload:step.interaction!.publicPayload,base_difficulty:1,validation_status:"validated"})),
-  mission_runs: [{id:"run-a",user_id:"player",mission_id:"mission-a",status:"in_progress",learning_session_id:"session-a"}],
-  attempts: [{user_id:"player",mission_run_id:"run-a",mission_step_id:"step-1"}, {user_id:"other",mission_run_id:"run-a",mission_step_id:"step-2"}],
+  mission_runs: [{id:"run-a",user_id:"player",mission_id:"mission-a",status:"in_progress",learning_session_id:"session-a",session_slot_id:"slot-a",started_at:"2026-10-01T00:00:00Z"}],
+  attempts: [{id:"answer-a",user_id:"player",mission_run_id:"run-a",mission_step_id:"step-1",interaction_id:"interaction-2",is_correct:true,created_at:"2026-10-01T00:00:00Z"}, {user_id:"other",mission_run_id:"run-a",mission_step_id:"step-2"}],
 };
 async function loadMission(missionId="mission-a",sessionId="session-a") {
   const props={params:Promise.resolve({missionId}),searchParams:Promise.resolve({sessionId})};
@@ -175,6 +175,16 @@ async function loadMission(missionId="mission-a",sessionId="session-a") {
   return await (child.type as (props: unknown)=>Promise<React.ReactElement<{resume:{missionRunId:string;answeredStepIds:string[]}}>>)(child.props);
 }
 assert.deepEqual((await loadMission()).props.resume,{missionRunId:"run-a",answeredStepIds:["step-1"]});
+// Historical duplicate compatibility exercises the actual SSR page, not only the ranker.
+const savedRuns=structuredClone(memory.rows.mission_runs), savedAnswers=structuredClone(memory.rows.attempts);
+memory.rows.mission_runs.push({...memory.rows.mission_runs[0],id:"recent-empty",started_at:"2026-10-02T00:00:00Z"});
+memory.rows.attempts=steps.slice(1).map(step=>({id:`answer-${step.id}`,user_id:"player",mission_run_id:"run-a",mission_step_id:step.id,interaction_id:`interaction-${step.position}`,is_correct:false,created_at:"2026-10-01T00:00:00Z"}));
+assert.deepEqual((await loadMission()).props.resume,{missionRunId:"run-a",answeredStepIds:["step-1","step-2","step-3"]});
+memory.rows.attempts=memory.rows.attempts.slice(1);
+assert.deepEqual((await loadMission()).props.resume,{missionRunId:"recent-empty",answeredStepIds:[]},"Responses after a gap cannot advance SSR position");
+memory.rows.mission_runs.push({...savedRuns[0],id:"different-slot",session_slot_id:"other-slot",started_at:"2026-10-03T00:00:00Z"});
+assert.equal((await loadMission()).props.resume.missionRunId,"recent-empty","SSR isolates the current Express slot even within the same session/Mission");
+memory.rows.mission_runs=savedRuns;memory.rows.attempts=savedAnswers;
 await assert.rejects(loadMission("done"),/redirect:\/express\/continue/);
 await assert.rejects(loadMission("mission-a","foreign"),/redirect:\/express$/);
 memory.rows.learning_sessions[0].status="completed";
@@ -193,7 +203,7 @@ assert.match(read("app/express/continue/page.tsx"),/if \(!sessionId\)/);
 assert.match(read("components/express-session-continue.tsx"),/router\.replace/);
 assert.match(read("components/express-session-continue.tsx"),/Retour à l&apos;accueil/);
 const mission=read("app/missions/[missionId]/page.tsx");
-for (const guard of ['.eq("user_id", user.id)', '.eq("engine_version", "v1")', 'currentSlot.mission_id !== missionId', 'validMissionJourneyStepsV1(steps)', '.eq("mission_run_id", resumeRun.id)']) assert.ok(mission.includes(guard),guard);
+for (const guard of ['.eq("user_id", user.id)', '.eq("engine_version", "v1")', 'currentSlot.mission_id !== missionId', 'validMissionJourneyStepsV1(steps)', 'canonicalMissionRunV1(resumeRuns, stepRows, answers, user.id, missionId)']) assert.ok(mission.includes(guard),guard);
 const runner=read("components/mission-runner.tsx");
 assert.match(runner,/window\.location\.replace[^;]+;\s*return;/);
 for (const type of ['"qcm"','"true_false"','"short_answer"']) assert.ok(runner.includes(type));

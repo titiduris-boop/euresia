@@ -823,6 +823,8 @@ const item =
               <Input
                 aria-label={interaction.prompt}
                 type="text"
+                autoComplete="off"
+                name="quiz-answer"
                 value={
                   shortAnswer
                 }

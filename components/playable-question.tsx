@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useRef, useState } from "react";
 
 import { Button } from "@/components/ui/button";
 import {
@@ -54,12 +54,14 @@ export function PlayableQuestion({
     useState<string | null>(null);
 
   const [startedAt] = useState(() => Date.now());
+  const answerPending = useRef(false);
 
   async function submitAnswer() {
-    if (!selectedOption || isLoading || result) {
+    if (!selectedOption || answerPending.current || result) {
       return;
     }
 
+    answerPending.current = true;
     setIsLoading(true);
     setError(null);
 
@@ -100,6 +102,7 @@ export function PlayableQuestion({
     } catch {
       setError("Impossible d’enregistrer ta réponse. Réessaie dans un instant.");
     } finally {
+      answerPending.current = false;
       setIsLoading(false);
     }
   }
@@ -161,7 +164,7 @@ export function PlayableQuestion({
         )}
 
         {error && (
-          <p className="text-sm text-red-500">
+          <p role="alert" className="text-sm text-red-500">
             {error}
           </p>
         )}

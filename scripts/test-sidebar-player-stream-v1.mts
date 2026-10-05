@@ -9,6 +9,7 @@ const state = { gate: Promise.resolve(), failure: "", unranked: false };
 Object.assign(globalThis, { __sidebarStreamState: state });
 registerHooks({ resolve(specifier, context, next) {
   const mocks: Record<string, string> = {
+    "@/lib/auth/player-entry-v1": "export const requireEntryStageV1=async()=>{};",
     "next/navigation": "export const usePathname=()=>'/protected';export const useRouter=()=>({replace(){},refresh(){}});",
     "@/lib/auth/public-identity-v1": "export const getCurrentPublicIdentityV1=async()=>{if(globalThis.__sidebarStreamState.failure==='identity')throw new Error('private@example.invalid');return {username:'PublicPlayer',email:'private@example.invalid'}};",
     "@/lib/progression/player-progression-v1": "export const getPlayerProgressionV1=async()=>{if(globalThis.__sidebarStreamState.failure==='progression')throw new Error('private@example.invalid');return {xp:{playerProgress:{level:23}}}};",
@@ -18,6 +19,8 @@ registerHooks({ resolve(specifier, context, next) {
   return next(specifier, context);
 } });
 const { default: ProtectedLayout } = await import("../app/protected/layout.tsx");
+const { default: MissionLayout } = await import("../app/missions/layout.tsx");
+for (const [name, Layout] of [["protected", ProtectedLayout], ["mission", MissionLayout]] as const)
 for (const scenario of ["ranked", "unranked", "league", "progression", "identity"]) {
   let release!: () => void;
   state.gate = new Promise<void>(resolve => { release = resolve; });
@@ -30,12 +33,19 @@ for (const scenario of ["ranked", "unranked", "league", "progression", "identity
   let shellReady!: () => void;
   const ready = new Promise<void>(resolve => { shellReady = resolve; });
   const errors: unknown[] = [];
-  const stream = renderToPipeableStream(React.createElement(ProtectedLayout, {}, React.createElement("main", {}, "Page immédiatement visible")), {
+  const stream = renderToPipeableStream(React.createElement(Layout, {}, React.createElement("main", {}, "Page immédiatement visible")), {
     onShellReady() { stream.pipe(output); shellReady(); },
     onError(error) { errors.push(error); },
   });
   try {
     await ready;
+    // Mission's async entry guard may stream its fallback before the content.
+    if (!html.includes("Page immédiatement visible")) await new Promise<void>((resolve, reject) => {
+      const timer = setTimeout(() => reject(new Error("Main content blocked by sidebar")), 1000);
+      function available() { if (html.includes("Page immédiatement visible")) { clearTimeout(timer); output.off("data", available); resolve(); } }
+      output.on("data", available);
+      available();
+    });
     assert.match(html, /Page immédiatement visible/);
     assert.match(html, /Chargement du profil/);
     assert.doesNotMatch(html, /PublicPlayer|private@example/);
@@ -55,5 +65,5 @@ for (const scenario of ["ranked", "unranked", "league", "progression", "identity
       if (scenario === "league") assert.doesNotMatch(html, /Non classé|en ligue| · /);
     }
   } finally { release(); stream.abort(); }
-  console.log(`PASS protected layout streaming: ${scenario}, main/navigation usable, no rendering errors or private data`);
+  console.log(`PASS ${name} layout streaming: ${scenario}, main/navigation usable, no rendering errors or private data`);
 }

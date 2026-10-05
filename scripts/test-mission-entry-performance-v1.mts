@@ -11,13 +11,21 @@ for (const baseline of [true, false]) {
     env: { ...process.env, MISSION_MEASURE_DB_MS: "0", MISSION_MEASURE_AUTH_MS: "0" }, stdio: "pipe",
   });
 }
-type Report = { report: { path: string; auth: number; db: number; observed: unknown }[] };
+type Observed = { runs: { id: string; user_id: string; mission_id: string; session_slot_id?: string | null }[] };
+type Report = { report: { path: string; auth: number; db: number; observed: Observed }[] };
 const before = JSON.parse(readFileSync(join(directory, "before.json"), "utf8")) as Report;
 const after = JSON.parse(readFileSync(join(directory, "after.json"), "utf8")) as Report;
 assert.deepEqual(after.report.map(row => row.path), before.report.map(row => row.path));
-for (const [index, row] of after.report.entries()) {
-  assert.deepEqual(row.observed, before.report[index].observed, `${row.path}: identical selected Mission, validated/ordered client Steps, restored position, run ownership, persisted Session and slots`);
-  assert.ok(row.auth < before.report[index].auth, `${row.path}: fewer repeated auth validations`);
-  assert.ok(row.db < before.report[index].db, `${row.path}: fewer duplicate player reads`);
+// RC1 changes opaque standalone run IDs to arbitrate concurrent starts via PK.
+// Compare every business fact and all references under a bijective run-ID map.
+function canonicalRunIds(observed: Observed) {
+  const ids = new Map(observed.runs.map((run, index) => [run.id, `run:${index}:${run.user_id}:${run.mission_id}:${run.session_slot_id ?? "standalone"}`]));
+  return JSON.parse(JSON.stringify(observed, (_key, value) => typeof value === "string" ? ids.get(value) ?? value : value));
 }
-console.log("PASS Mission performance regression: five new/resume paths preserve exact payloads, selected Missions and persisted run/session facts against HEAD; fewer auth/DB reads");
+for (const [index, row] of after.report.entries()) {
+  assert.deepEqual(canonicalRunIds(row.observed), canonicalRunIds(before.report[index].observed), `${row.path}: identical selected Mission, validated/ordered client Steps, restored position, run ownership, persisted Session and slots`);
+  assert.ok(row.auth <= before.report[index].auth, `${row.path}: no additional auth validations against HEAD`);
+  const ownershipRead = row.path === "knowledge-new" ? 1 : 0;
+  assert.ok(row.db <= before.report[index].db + ownershipRead, `${row.path}: only one standalone predecessor read allowed for RC1 idempotence`);
+}
+console.log("PASS Mission performance regression: five new/resume paths preserve business payloads and references; no additional auth, one predecessor read only for new standalone run idempotence");
