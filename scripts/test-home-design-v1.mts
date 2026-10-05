@@ -24,7 +24,7 @@ for (const slug of Object.keys(expected)) {
 assert.doesNotMatch(read("components/design/domain-icon-v1.tsx"), /#[0-9a-f]{3,8}\b/i);
 for (const active of [false, true]) {
   const html = renderToStaticMarkup(React.createElement(HomeOverview, { progression: example, hasActiveSession: active }));
-  assert.match(html, /<img(?=[^>]*class="[^"]*home-brand)(?=[^>]*loading="eager")(?=[^>]*sizes="124px")(?=[^>]*width="800")(?=[^>]*height="910")[^>]*>/);
+  assert.match(html, /<img(?=[^>]*class="[^"]*home-brand)(?=[^>]*loading="eager")(?=[^>]*sizes="\(min-width: 1024px\) 1px, 124px")(?=[^>]*width="800")(?=[^>]*height="910")[^>]*>/);
   assert.equal((html.match(/home-domain-card/g) ?? []).length, 7);
   assert.equal((html.match(/home-domain-icon/g) ?? []).length, 7);
   assert.equal((html.match(/<button/g) ?? []).length, 1);
@@ -57,7 +57,7 @@ for (const path of homePaths) {
   const visit = (node: ts.Node) => {
     if (ts.isJsxOpeningElement(node) && node.tagName.getText(file) === "Link") {
       const classes = node.attributes.properties.find(p => ts.isJsxAttribute(p) && p.name.getText(file) === "className");
-      assert.ok(classes?.getText(file).includes("progression-link"), `44px links: ${path}`);
+      assert.ok(classes?.getText(file).includes("progression-link") || classes?.getText(file).includes("min-h-11"), `44px links: ${path}`);
     }
     ts.forEachChild(node, visit);
   };
@@ -84,7 +84,7 @@ const base = execFileSync("git", ["show", "HEAD:components/express-session-launc
 const action = (s: string) => s.slice(s.indexOf("  async function startSession()"), s.indexOf("\n  return ("));
 // Existing creation request and same-tick click lock are unchanged. /next now
 // resolves the authoritative slot from the click rather than a hydrated page.
-assert.equal(action(launcher).split("      // Resolve the authoritative")[0], action(base).split("      // Replace the launcher")[0]);
+assert.equal(action(launcher), action(base), "RC1 retains the shipped direct launcher action");
 assert.match(launcher, /await fetch\("\/api\/sessions\/express-v1\/next"/);
 // Layout and business presenters remain frozen; Home orchestration is covered by its runtime test.
 for (const path of ["app/layout.tsx", "lib/progression/player-progression-model-v1.ts"]) assert.equal(read(path), execFileSync("git", ["show", `HEAD:${path}`], {encoding:"utf8"}).replace("Estimation initiale", "Première estimation").replace('fragile: "Fragile"', 'fragile: "À consolider"'), path);
@@ -104,3 +104,11 @@ const functions = (source: string) => {
 };
 const previousFunctions = functions(execFileSync("git", ["show", `HEAD:${presenterPath}`], { encoding: "utf8" }));
 for (const name of ["getHomeRatingDeltas", "presentHomeRating", "getHomeDomainAppearance"]) assert.equal(functions(read(presenterPath)).get(name), previousFunctions.get(name));
+
+const { DomainGrid } = await import("../components/home/domain-grid.tsx");
+const domainExample = JSON.parse(read("docs/player-progression-v1.example.json"));
+const domainLinks = renderToStaticMarkup(React.createElement(DomainGrid, {domains:domainExample.domains}));
+assert.equal((domainLinks.match(/<a /g) ?? []).length, 7);
+for (const domain of domainExample.domains) assert.ok(domainLinks.includes(`href="/protected/brain/${domain.slug}"`));
+assert.match(domainLinks, /focus-visible:outline/);
+assert.doesNotMatch(domainLinks, /<button/);

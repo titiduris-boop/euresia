@@ -350,7 +350,7 @@
   .brain-control-v2[data-active="true"] { border-color: var(--domain-color); background: color-mix(in srgb, var(--domain-color) 10%, var(--deep-surface)); box-shadow: var(--shadow-card), var(--glow-domain); }
   .brain-domain-intensity { grid-column: 2; font-size: 10px; }
   .brain-control-v2[data-placement="bottom"] { grid-column: 1 / -1; }
-  .brain-popover-v2 { position: relative; width: 100%; max-width: 640px; margin-inline: auto; }
+
   .euresia-domain-context { border-color: color-mix(in srgb, var(--domain-color) 40%, var(--foundation-border-color)); }
   .euresia-domain-header .home-domain-icon { width: 64px; height: 64px; background: transparent; }
   .euresia-brain-detail { box-shadow: var(--shadow-elevated), var(--glow-domain); }
@@ -429,7 +429,7 @@
   .league-trophy { justify-self: center; filter: drop-shadow(0 8px 24px color-mix(in srgb, var(--reward-gold) 14%, transparent)); }
   .league-hero .euresia-eyebrow { color: var(--foundation-text-primary); font-size: 18px; }
   .league-standings .league-ranking-row { min-height: 64px; }
-  .league-standings .league-rank { color: var(--foundation-text-secondary); background: var(--foundation-surface-elevated); }
+  .league-standings .league-rank { color: var(--foundation-text-primary); background: var(--foundation-surface-elevated); }
   .league-top-three [data-rank="1"] .league-rank { --medal: var(--reward-gold); }
   .league-top-three [data-rank="2"] .league-rank { --medal: #BAC8DD; }
   .league-top-three [data-rank="3"] .league-rank { --medal: #D99B78; }
@@ -573,4 +573,34 @@
 @media (prefers-reduced-motion: reduce) {
   .learning-disclosure[open] > div { animation: none; }
   .mission-design-v1 .euresia-primary:active { transform: none; }
+}
+
+/* RC1: readable labels on tinted cards in both supported themes. */
+.progression-design .home-domain-card,
+.mission-design-v1 .euresia-session-completion {
+  --muted-foreground: var(--foreground);
+}
+
+/* RC1 final UX: shared navigation feedback and native domain dialog. */
+@layer components {
+  .product-navigation-item:active { transform: scale(0.985); }
+  .product-navigation-item img { transition: transform 180ms ease; }
+  .home-domain-card { transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease; }
+  .brain-domain-dialog-v2 { width: min(480px, calc(100% - 24px)); max-height: calc(85dvh - 80px - env(safe-area-inset-bottom)); margin: auto auto calc(80px + env(safe-area-inset-bottom)); padding: 12px; overflow-y: auto; border: 1px solid var(--border-glow); border-radius: var(--radius-card); color: hsl(var(--foreground)); background: var(--deep-surface); box-shadow: var(--shadow-elevated); }
+  .brain-domain-dialog-v2::backdrop { background: rgb(5 4 18 / 0.55); }
+  @media (min-width: 1024px) {
+    .brain-domain-dialog-v2 { margin: auto; max-height: 85dvh; }
+  }
+  @media (min-width: 1024px) and (hover: hover) {
+    .product-navigation-item:hover { background: color-mix(in srgb, var(--brand-primary) 8%, transparent); color: var(--brand-link); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--brand-primary) 12%, transparent); }
+    .product-navigation-item[aria-current="page"]:hover { background: color-mix(in srgb, var(--brand-primary) 20%, transparent); box-shadow: inset 3px 0 0 var(--brand-link); }
+    .product-navigation-item:hover img { transform: scale(1.04); }
+  }
+  @media (hover: hover) {
+    .home-domain-card:hover { border-color: color-mix(in srgb, var(--domain-color) 55%, var(--foundation-border-color)); box-shadow: var(--shadow-card), 0 4px 16px color-mix(in srgb, var(--domain-color) 12%, transparent); }
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .product-navigation-item:active, .product-navigation-item:hover img { transform: none; }
+  .product-navigation-item img, .home-domain-card { transition: none; }
 }

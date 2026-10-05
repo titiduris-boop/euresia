@@ -517,7 +517,7 @@ export function MissionRunner({
     ) {
       setCurrentIndex(
         (index) =>
-          index + 1,
+          index === currentIndex ? index + 1 : index,
       );
     }
   }
@@ -1263,6 +1263,9 @@ export function MissionRunner({
                 "short_answer" && (
                 <Input
                   aria-label={interaction.prompt}
+                  type="text"
+                  autoComplete="off"
+                  name="quiz-answer"
                   value={
                     shortAnswer
                   }

@@ -58,6 +58,9 @@ registerHooks({resolve(specifier,context,next){
     "@/lib/supabase/server":"export const createClient=async()=>({from:globalThis.__missionMeasure.admin.from,auth:{getUser:globalThis.__missionMeasure.auth}});",
     "next/headers":"export const cookies=async()=>({get:()=>undefined});",
     "next/navigation":"export const redirect=p=>{throw new Error('redirect:'+p)};export const notFound=()=>{throw new Error('notFound')};",
+    // Secondary sidebar has its own streaming/failure tests; measure Mission critical content only.
+    "@/components/product-navigation-v1": "export const ProductNavigationV1=()=>null;export const ProductNavigationLinksV1=()=>null;",
+    "@/components/navigation/sidebar-player-summary-v1": "export const SidebarPlayerSummaryV1=()=>null;export const SidebarPlayerSummarySkeletonV1=()=>null;",
     "@/components/mission-runner":"export const MissionRunner=props=>{globalThis.__missionMeasure.renderedMission=props;return null;};",
     "@/components/express-session-continue":"export const ExpressSessionContinue=()=>null;",
     "next/link":"export default function Link(){return null;}",
@@ -84,7 +87,7 @@ async function measured(name:string,fn:()=>Promise<unknown>){const offset=events
 const moduleLoadMs = Math.round(performance.now() - importStart);
 const directLaunch = source(new URL("../components/express-session-launcher.tsx", import.meta.url).href).includes("const nextResponse");
 const report=[];
-for(const path of ['home-new','home-session-resume','home-run-resume','knowledge-new','knowledge-resume']){
+for(const path of ['home-new','home-session-resume','home-run-resume','knowledge-new','knowledge-resume',...(process.argv.includes('--historical')?['knowledge-historical-resume']:[])]){
  fixture();tables.profiles[0].username='MeasurePlayer';tables.user_onboarding_profiles=[{user_id:'player',completed_at:'2026-10-01'}];tables.diagnostic_runs=[{user_id:'player',id:'diagnostic',status:'completed'}];
  for(const row of tables.interactions)Object.assign(row,{interaction_type:'qcm',prompt:'Fixture',public_payload:{options:[{id:'a',label:'A'},{id:'b',label:'B'}]},base_difficulty:1});
  for(const row of tables.mission_steps)row.public_payload={};
@@ -96,6 +99,11 @@ for(const path of ['home-new','home-session-resume','home-run-resume','knowledge
   const next=await measured('express next: resolve + create/resume run',async()=>{const response=await advance(request({sessionId}));if(!response.ok)throw new Error(await response.text());return response.json();});stages.push(next.timing);missionId=next.result.mission.id;
  }else {
   if(path.endsWith('resume'))await start(request({missionId,timezone:'UTC'}));
+  if(path==='knowledge-historical-resume') {
+    const progressed=tables.mission_runs[0];progressed.started_at='2026-10-04T21:39:27.330928Z';
+    tables.mission_runs.push({...progressed,id:'historical-empty',started_at:'2026-10-04T21:39:27.350714Z'});
+    tables.attempts=tables.mission_steps.filter(s=>s.mission_id===missionId&&s.role!=='discovery').map((s,i)=>({id:`historical-answer-${i}`,user_id:'player',mission_run_id:progressed.id,mission_step_id:s.id,interaction_id:s.interaction_id,is_correct:true,created_at:progressed.started_at}));
+  }
   const training=await measured('training: prerequisites + knowledge RPC + redirect',()=>scopes.run(new Map(),async()=>{
     try{await renderServer(TrainingPage({params:Promise.resolve({nodePath:['history','theme','chapter','node-1']})}));}catch(error){if(!(error instanceof Error)||error.message!=='redirect:/missions/mission-1')throw error;}
   })); stages.push(training.timing);

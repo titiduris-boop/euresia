@@ -23,6 +23,8 @@ registerHooks({
       });`,
       "@/lib/supabase/admin": `export const createAdminClient = () => ({rpc:async(name,args)=>{
         const s=globalThis.__sidebarScopes.getStore();s.calls.push(name);
+        if(args.p_user_id!==s.user)throw new Error('RPC ownership mismatch');
+        if(name==='get_player_knowledge_facts_v1')return {data:{user_id:s.user,as_of:'2026-10-01T12:00:00Z',nodes:[]},error:null};
         if(name==='get_weekly_league_v1') {if(s.leagueGate)await s.leagueGate;return {data:{startsAt:'2026-09-28',endsAt:'2026-10-05',tierLevel:1,participants:1,standings:[{userId:s.user,rank:4,displayName:s.user,isCurrentUser:true,leaguePoints:0,zone:'maintien'}]},error:null}}
         return {data:{user_id:s.user,as_of:'2026-10-01T12:00:00Z',global_rating:null,domains:[],domain_ratings:[],histories:[],total_xp:0,streak:null,knowledge_summaries:[]},error:null};
       }});`,
@@ -43,6 +45,7 @@ const previous=internals.A;
 internals.A={getOwner:()=>null,getCacheForType(factory){const s=scopes.getStore()!;if(!s.cache.has(factory))s.cache.set(factory,factory());return s.cache.get(factory)}};
 const {requirePlayerEntryV1}=await import('../lib/progression/require-player-entry-v1.ts');
 const {getPlayerProgressionV1}=await import('../lib/progression/player-progression-v1.ts');
+const {getPlayerKnowledgeV1}=await import('../lib/progression/player-knowledge-v1.ts');
 const {getWeeklyLeagueV1}=await import('../lib/gamification/weekly-league-v1.ts');
 const {getCurrentPublicIdentityV1}=await import('../lib/auth/public-identity-v1.ts');
 const {hasActiveExpressSessionV1}=await import('../lib/learning/express-entry-v1.ts');
@@ -54,8 +57,9 @@ async function request(route:'home'|'league',withSidebar:boolean,user='PlayerA')
     await requirePlayerEntryV1();
     if(route==='home') {
       await Promise.all([getPlayerProgressionV1(),hasActiveExpressSessionV1()]);
-      // The real Home's dependent knowledge RPC is unchanged by this addendum.
-      s.calls.push('get_player_knowledge_facts_v1');
+      const knowledge=getPlayerKnowledgeV1('2026-10-01T12:00:00Z');
+      assert.equal(knowledge,getPlayerKnowledgeV1('2026-10-01T12:00:00Z'),'Knowledge shares only the same request/asOf promise');
+      await knowledge;
     } else await getWeeklyLeagueV1();
     const summary=await sidebar;
     assert.equal(s.calls.filter(c=>c==='auth').length,1);

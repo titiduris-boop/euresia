@@ -6,6 +6,7 @@ import { Check } from "lucide-react";
 import { DomainNameIconV1 } from "@/components/design/domain-name-icon-v1";
 
 import {
+  useRef,
   useState,
 } from "react";
 
@@ -50,6 +51,7 @@ export function OnboardingFlow({
 }: Props) {
   const router =
     useRouter();
+  const submitPending = useRef(false);
 
   const validInitialMotivation =
     ONBOARDING_MOTIVATIONS.some(
@@ -138,7 +140,7 @@ export function OnboardingFlow({
   }
 
   async function completeOnboarding() {
-    if (isSubmitting) return;
+    if (submitPending.current) return;
     if (!motivation) {
       setStep(1);
 
@@ -149,6 +151,7 @@ export function OnboardingFlow({
       return;
     }
 
+    submitPending.current = true;
     setIsSubmitting(true);
     setError(null);
 
@@ -202,6 +205,7 @@ export function OnboardingFlow({
         "Impossible d’enregistrer tes préférences. Réessaie dans un instant.",
       );
     } finally {
+      submitPending.current = false;
       setIsSubmitting(
         false,
       );

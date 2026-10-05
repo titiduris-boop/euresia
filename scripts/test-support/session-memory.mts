@@ -51,7 +51,8 @@ export const admin = {
           rows = [];
           for (const value of values) {
             const existing = action === "upsert" ? tables[table].find(row => conflict.every(key => row[key] === value[key])) : null;
-            const duplicate = table === "mission_runs" && value.session_slot_id && tables[table].some(row => row.session_slot_id === value.session_slot_id)
+            const duplicate = value.id && tables[table].some(row => row.id === value.id)
+              || table === "mission_runs" && value.session_slot_id && tables[table].some(row => row.session_slot_id === value.session_slot_id)
               || table === "streak_events" && tables[table].some(row => row.user_id === value.user_id && (row.activity_date === value.activity_date || row.source_mission_run_id === value.source_mission_run_id));
             if (duplicate) return Promise.resolve({ data: null, error: { code: "23505" } }).then(resolve);
             const row = existing ? Object.assign(existing, value) : { id: `generated-${++sequence}`, created_at: now, started_at: now, ...value };

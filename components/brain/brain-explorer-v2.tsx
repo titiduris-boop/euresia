@@ -15,23 +15,16 @@ const ORDER = ["history", "geography", "economics", "science", "arts-culture", "
 export function BrainExplorerV2({ domains }: { domains: readonly BrainDomainPresentationV1[] }) {
   const [selected, setSelected] = useState<string | null>(null);
   const [preview, setPreview] = useState<string | null>(null);
-  const rootRef = useRef<HTMLElement>(null);
-  useEffect(() => {
-    function dismissOutside(event: PointerEvent) {
-      if (event.target instanceof Node && !rootRef.current?.contains(event.target)) { setPreview(null); setSelected(null); }
-    }
-    document.addEventListener("pointerdown", dismissOutside);
-    return () => document.removeEventListener("pointerdown", dismissOutside);
-  }, []);
-  return <BrainExplorerViewV2 rootRef={rootRef} domains={domains} selected={selected} preview={preview} onSelect={setSelected} onPreview={setPreview} />;
+  return <BrainExplorerViewV2 domains={domains} selected={selected} preview={preview} onSelect={setSelected} onPreview={setPreview} />;
 }
 
 export function BrainExplorerViewV2({ domains, selected, preview, onSelect, onPreview, rootRef }: {
   rootRef?: React.Ref<HTMLElement>; domains: readonly BrainDomainPresentationV1[]; selected: string | null; preview: string | null;
   onSelect: (slug: string | null) => void; onPreview: (slug: string | null) => void;
 }) {
+  const selectedDomain = domains.find(domain => domain.slug === selected) ?? null;
   const active = domains.find(domain => domain.slug === (preview ?? selected)) ?? null;
-  return <section ref={rootRef} aria-label="Explorer les domaines" className="brain-explorer-v2 space-y-4"
+  return <section ref={rootRef} aria-label="Explorer les domaines" className="brain-explorer-v2 flex flex-col gap-4"
     onKeyDown={event => { if (event.key === "Escape") { onPreview(null); onSelect(null); event.stopPropagation(); } }}
     onPointerLeave={event => { if (event.pointerType === "mouse") onPreview(null); }}
     onBlur={event => { if (!event.currentTarget.contains(event.relatedTarget)) onPreview(null); }}>
@@ -45,27 +38,25 @@ export function BrainExplorerViewV2({ domains, selected, preview, onSelect, onPr
         key={domain.slug} type="button" data-domain={domain.slug} data-placement={PLACEMENTS[domain.slug as keyof typeof PLACEMENTS]} data-active={active?.slug === domain.slug}
         className="brain-control-v2 min-h-11 min-w-0 rounded-card border border-card-border bg-card p-2 text-left focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring sm:p-3"
         style={{ "--domain-color": `var(${domain.colorToken})` } as CSSProperties}
-        aria-pressed={selected === domain.slug} aria-expanded={active?.slug === domain.slug} aria-controls="brain-context-v2"
+        aria-pressed={selected === domain.slug} aria-haspopup="dialog" aria-expanded={selected === domain.slug} aria-controls={selected === domain.slug ? "brain-context-v2" : undefined}
         onPointerEnter={event => { if (event.pointerType === "mouse") onPreview(domain.slug); }}
         onPointerLeave={event => { if (event.pointerType === "mouse") onPreview(null); }}
-        onFocus={() => onPreview(domain.slug)} onClick={() => onSelect(domain.slug)}>
+        onFocus={() => onPreview(domain.slug)} onClick={event => { event.currentTarget.focus({ preventScroll: true }); onPreview(null); onSelect(domain.slug); }}>
         <DomainIconV1 slug={domain.slug} /><span className="min-w-0 break-words text-[11px] font-semibold sm:text-sm">{domain.name}</span>
         <span className="text-sm font-bold tabular-nums sm:text-lg">{domain.rating.value}</span>
         <span className="brain-domain-intensity text-xs text-muted-foreground">{domain.intensityLabel}</span>
       </button>)}
     </div>
-      {active && <div id="brain-context-v2" className="brain-popover-v2" data-placement={PLACEMENTS[active.slug as keyof typeof PLACEMENTS]}>
-        <BrainDomainContextV2 domain={active} onClose={() => { onPreview(null); onSelect(null); }} />
-      </div>}
-    <p aria-live="polite" className="sr-only">{active ? `Détails ${active.name}` : "Aucun domaine sélectionné"}</p>
+    {selectedDomain && <BrainDomainDialogV2 domain={selectedDomain} onClose={() => { onPreview(null); onSelect(null); }} />}
+    <p aria-live="polite" className="sr-only">{active ? `Aperçu ${active.name}` : "Aucun domaine sélectionné"}</p>
     {!active && <p className="text-center text-xs leading-5 text-muted-foreground">Choisis un domaine pour voir ton profil en détail.</p>}
   </section>;
 }
 
-export function BrainDomainContextV2({ domain, onClose }: { domain: BrainDomainPresentationV1; onClose?: () => void }) {
+export function BrainDomainContextV2({ domain, onClose, titleId }: { domain: BrainDomainPresentationV1; onClose?: () => void; titleId?: string }) {
   return <section aria-label={`Détails ${domain.name}`} className="euresia-domain-context space-y-3 rounded-card border border-card-border bg-card p-4 shadow-elevated" style={{ "--domain-color": `var(${domain.colorToken})` } as CSSProperties}>
     <div className="flex items-start gap-3"><DomainIconV1 slug={domain.slug} /><div className="min-w-0 flex-1">
-      <h2 className="break-words text-lg font-semibold">{domain.name}</h2>
+      <h2 id={titleId} className="break-words text-lg font-semibold">{domain.name}</h2>
       <p className="text-lg font-bold tabular-nums">{domain.rating.value}</p>
       <p className="text-xs text-muted-foreground">{domain.rating.status}</p>
     </div><Button type="button" variant="ghost" size="icon" aria-label="Fermer les détails du domaine" onClick={onClose}><X aria-hidden="true" /></Button></div>
@@ -73,4 +64,42 @@ export function BrainDomainContextV2({ domain, onClose }: { domain: BrainDomainP
     <KnowledgeSummary summary={domain.knowledge} showSeen />
     <Link className="progression-link gap-2 text-brand-link" href={domain.href}>Explorer ce domaine <ArrowRight aria-hidden="true" className="size-4" /></Link>
   </section>;
+}
+
+function BrainDomainDialogV2({ domain, onClose }: { domain: BrainDomainPresentationV1; onClose: () => void }) {
+  const dialogRef = useRef<HTMLDialogElement>(null);
+  const closeRef = useRef(onClose);
+  closeRef.current = onClose;
+  useEffect(() => {
+    const dialog = dialogRef.current;
+    const opener = document.activeElement instanceof HTMLElement ? document.activeElement : null;
+    dialog?.showModal();
+    return () => {
+      dialog?.close();
+      // Native dialog restores focus; explicitly cover browsers that do not.
+      if (opener && document.activeElement !== opener) opener.focus({ preventScroll: true });
+    };
+  }, []);
+  function dismiss() {
+    dialogRef.current?.close();
+    closeRef.current();
+  }
+  return <dialog ref={dialogRef} id="brain-context-v2" aria-modal="true" aria-labelledby="brain-domain-dialog-title"
+    className="brain-domain-dialog-v2"
+    onKeyDown={event => {
+      if (event.key === "Escape") { event.preventDefault(); event.stopPropagation(); dismiss(); }
+      if (event.key === "Tab") {
+        const controls = event.currentTarget.querySelectorAll<HTMLElement>('button:not(:disabled), a[href]');
+        const first = controls[0], last = controls[controls.length - 1];
+        if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last?.focus(); }
+        else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first?.focus(); }
+      }
+    }} onCancel={event => { event.preventDefault(); dismiss(); }}
+    onClick={event => { if (event.target === event.currentTarget) {
+      const bounds = event.currentTarget.getBoundingClientRect();
+      if (event.clientX < bounds.left || event.clientX > bounds.right || event.clientY < bounds.top || event.clientY > bounds.bottom) dismiss();
+    } }}>
+    <BrainDomainContextV2 domain={domain} titleId="brain-domain-dialog-title" onClose={dismiss} />
+    <Button variant="outline" className="mt-3 w-full" onClick={dismiss}>Tout afficher</Button>
+  </dialog>;
 }

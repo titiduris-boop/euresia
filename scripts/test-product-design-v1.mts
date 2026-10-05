@@ -43,12 +43,21 @@ function namedFunctions(path: string, source: string) {
   function visit(node: ts.Node) { if (ts.isFunctionDeclaration(node) && node.name) found.set(node.name.text, node.getText(ast)); ts.forEachChild(node, visit); }
   visit(ast); return found;
 }
+// RC1 permits only the two reviewed submit guards; scoring/navigation stay frozen.
+// Their same-tick behavior is exercised by test-rc1-submit-guards-v1.mts.
+function rc1ExpectedAction(source: string) {
+  return source
+    .replace("(index) =>\n          index + 1,", "(index) =>\n          index === currentIndex ? index + 1 : index,")
+    .replace("if (isSubmitting) return;", "if (submitPending.current) return;")
+    .replace("    setIsSubmitting(true);", "    submitPending.current = true;\n    setIsSubmitting(true);")
+    .replace("    } finally {\n      setIsSubmitting(", "    } finally {\n      submitPending.current = false;\n      setIsSubmitting(");
+}
 for (const [path, names] of [
   ["components/diagnostic-runner.tsx", ["loadQuestion", "submitAnswer", "continueDiagnostic", "getInteractionType", "getPublicPayload", "getDomainId"]],
   ["components/onboarding-flow.tsx", ["toggleDomain", "completeOnboarding"]],
   ["components/auth-form-v1.tsx", ["submit", "googleLogin"]],
   ["components/mission-runner.tsx", ["startMission", "submitAnswer", "completeMission", "goNext"]],
-] as const) for (const name of names) assert.equal(namedFunctions(path, read(path)).get(name), namedFunctions(path, baseline(path).replace("Impossible d'enregistrer ton onboarding. Réessaie.", "Impossible d’enregistrer tes préférences. Réessaie dans un instant.")).get(name), `${path} ${name} byte-identical`);
+] as const) for (const name of names) assert.equal(namedFunctions(path, read(path)).get(name), namedFunctions(path, rc1ExpectedAction(baseline(path).replace("Impossible d'enregistrer ton onboarding. Réessaie.", "Impossible d’enregistrer tes préférences. Réessaie dans un instant."))).get(name), `${path} ${name} frozen except RC1 guards`);
 const resultPath = "app/diagnostic/result/page.tsx";
 const businessResult = (source: string) => source.slice(source.indexOf("  const supabase ="), source.indexOf("  // 5. Render"));
 assert.equal(businessResult(read(resultPath)), businessResult(baseline(resultPath)), "Diagnostic calculations/queries unchanged");
@@ -104,11 +113,58 @@ assert.equal((onboard.match(/<button[^>]*disabled=""/g) ?? []).length, 4);
 const { DiagnosticRunner } = await import("../components/diagnostic-runner.tsx");
 const question = (type: string) => ({ diagnosticRunId: "run", targetQuestionCount: 21, answeredCount: 4, resumed: false,
   item: { id: "item", position: 5, domainId: "history", interaction: { id: "interaction", interactionType: type, prompt: "Pourquoi cette connaissance est-elle utile ?", publicPayload: { options: [{ id: "a", label: "Une réponse complète, longue et lisible à 320 px" }, { id: "b", label: "Autre réponse" }] } } } });
+function assertQuizAnswer(html: string, path: string) {
+  const inputs = html.match(/<input\b[^>]*>/g) ?? [];
+  assert.equal(inputs.length, 1, `${path}: one answer field`);
+  const input = inputs[0];
+  assert.match(input, /type="text"/);
+  assert.match(input, /autocomplete="off"/i);
+  assert.match(input, /name="quiz-answer"/);
+  assert.match(input, /aria-label="[^"]+"/);
+  assert.doesNotMatch(input, /(?:autocomplete|name|id)="[^"]*(?:cc-|card|credit|number|address|email|password|one-time-code|given-name|family-name)[^"]*"/i);
+  assert.doesNotMatch(input, /disabled=""|inputmode=|autocorrect="off"|autocapitalize="none"|spellcheck="false"/i);
+  assert.match(html, /<button(?![^>]*disabled="")[^>]*>Valider<\/button>/);
+
+  // Exercise the production input handlers: ordinary text remains intact and Enter submits.
+  const ast = ts.createSourceFile(path, read(path), ts.ScriptTarget.Latest, true, ts.ScriptKind.TSX);
+  const handlers = new Map<string, string>();
+  function visit(node: ts.Node) {
+    if (ts.isJsxSelfClosingElement(node) && node.tagName.getText(ast) === "Input") {
+      for (const attr of node.attributes.properties) {
+        if (ts.isJsxAttribute(attr) && attr.initializer && ts.isJsxExpression(attr.initializer) && attr.initializer.expression) {
+          handlers.set(attr.name.getText(ast), attr.initializer.expression.getText(ast));
+        }
+      }
+    }
+    ts.forEachChild(node, visit);
+  }
+  visit(ast);
+  let answer = "", submits = 0;
+  const scope = { setShortAnswer: (value: string) => { answer = value; }, setError() {},
+    submitAnswer: () => { submits++; }, canSubmit: true, hasAnswer: true, result: null, feedback: null, isLoading: false };
+  function handler(name: string, overrides: Record<string, unknown> = {}) {
+    assert.ok(handlers.has(name), `${path}: ${name} retained`);
+    const values = { ...scope, ...overrides };
+    const js = ts.transpileModule(`const handler = ${handlers.get(name)};`, { compilerOptions: { target: ts.ScriptTarget.ESNext } }).outputText;
+    return new Function(...Object.keys(values), `${js}\nreturn handler;`)(...Object.values(values));
+  }
+  const text = "L'été d’Élise en 1789";
+  handler("onChange")({ target: { value: text } });
+  assert.equal(answer, text, `${path}: accents, apostrophes and numbers preserved`);
+  handler("onKeyDown")({ key: "a" });
+  assert.equal(submits, 0);
+  handler("onKeyDown")({ key: "Enter" });
+  assert.equal(submits, 1, `${path}: Enter still validates`);
+  handler("onKeyDown", { result: {}, feedback: {} })({ key: "Enter" });
+  handler("onKeyDown", { canSubmit: false, hasAnswer: false })({ key: "Enter" });
+  if (path.includes("mission-runner")) handler("onKeyDown", { isLoading: true })({ key: "Enter" });
+  assert.equal(submits, 1, `${path}: existing submission guards retained`);
+}
 for (const type of ["qcm", "true_false", "short_answer"]) {
   const html = render(`diagnostic-${type}`, DiagnosticRunner, { domains }, [question(type), "a", true, "Réponse", null, false, false, null, false]);
   assert.match(html, /role="progressbar"/);
   assert.equal((html.match(/bg-primary text-primary-foreground/g) ?? []).length, 1);
-  if (type === "short_answer") assert.match(html, /aria-label=/); else assert.match(html, /aria-pressed="true"/);
+  if (type === "short_answer") assertQuizAnswer(html, "components/diagnostic-runner.tsx"); else assert.match(html, /aria-pressed="true"/);
 }
 for (const correct of [true, false]) {
   const html = render(`diagnostic-feedback-${correct}`, DiagnosticRunner, { domains }, [question("qcm"), "a", null, "", { isCorrect: correct, explanation: "Explication serveur complète qui reste visible pour apprendre.", diagnosticProgress: { answeredCount: 5 } }, false, false, null, false]);
@@ -117,7 +173,11 @@ for (const correct of [true, false]) {
 const { MissionRunner } = await import("../components/mission-runner.tsx");
 const missionProps = { mission: { id: "fixture", title: "Une connaissance à construire", description: null, estimatedDurationSeconds: 60 },
   steps: ["discovery", "comprehension", "reactivation", "challenge"].map((role, i) => ({ id: `step-${i}`, position: i + 1, role, publicPayload: {}, interaction: i ? { id: `interaction-${i}`, interactionType: ["qcm", "true_false", "short_answer"][i - 1], prompt: "Pourquoi cette connaissance est-elle utile ?", publicPayload: { options: [{ id: "a", label: "Une réponse longue, complète et lisible même à 320 px" }, { id: "b", label: "Autre réponse" }] }, baseDifficulty: 1 } : null })) };
-for (const index of [1, 2, 3]) render(`mission-${index}`, MissionRunner, missionProps, ["run", false, null, index, false, null, "a", true, "Réponse", null, [], false, false, null, 0]);
+for (const index of [1, 2, 3]) {
+  const html = render(`mission-${index}`, MissionRunner, missionProps, ["run", false, null, index, false, null, "a", true, "Réponse", null, [], false, false, null, 0]);
+  if (index === 3) assertQuizAnswer(html, "components/mission-runner.tsx");
+}
+console.log("PASS quiz answer presentation: text, autocomplete off, neutral name, accessible input, ordinary keyboard text and Enter submission guards");
 for (const correct of [true, false]) render(`mission-feedback-${correct}`, MissionRunner, missionProps, ["run", false, null, 1, false, null, "a", null, "", { isCorrect: correct, explanation: "Explication serveur intégralement lisible.", learningState: { state: "learning" } }, [], false, false, null, 0]);
 render("mission-completion", MissionRunner, missionProps, ["run", false, null, 3, true, { correctAnswers: 2, totalAnswers: 3, xpAwarded: 15, totalXp: 150, playerProgress: { level: 2, xpIntoLevel: 50, xpNeededForLevel: 200, xpRemaining: 150, progress: 0.25 }, streak: { currentStreak: 3, longestStreak: 4, streakEventCreated: true } }, null, null, "", null, [{ learningState: { state: "learning" } }], false, false, null, 0]);
 Object.assign(globalThis, { __productResultRows: {

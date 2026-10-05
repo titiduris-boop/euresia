@@ -19,7 +19,9 @@ function functions(text: string) {
   visit(file); return found;
 }
 for (const name of ["startMission", "goNext", "completeMission", "submitAnswer"]) {
-  assert.equal(functions(source).get(name), functions(original(path)).get(name), `${name}: byte-identical business action`);
+  // Reviewed RC1 guard: a repeated event cannot skip the next step.
+  const expected = original(path).replace("(index) =>\n          index + 1,", "(index) =>\n          index === currentIndex ? index + 1 : index,");
+  assert.equal(functions(source).get(name), functions(expected).get(name), `${name}: frozen except RC1 advance guard`);
 }
 const endpoints = (text: string) => [...text.matchAll(/"(\/api\/[^"\s]+)"/g)].map(match => match[1]);
 assert.deepEqual(endpoints(source), endpoints(original(path)));
@@ -58,4 +60,7 @@ console.log("Mission Design V1: exact actions, endpoints, four roles, complete V
 assert.match(source, /mission-focus-header/);
 assert.match(source, /mission-stepper/);
 assert.match(source, /Étape \{currentIndex \+ 1\} sur \{steps.length\}/);
-assert.doesNotMatch(read("app/missions/layout.tsx"), /ProductNavigation|app-shell-v3/);
+assert.match(read("app/missions/layout.tsx"), /ProductNavigationV1 mode="desktop-only"/);
+assert.match(read("app/missions/layout.tsx"), /lg:pl-\[232px\]/);
+assert.match(read("app/missions/layout.tsx"), /Suspense fallback=\{<SidebarPlayerSummarySkeletonV1/);
+assert.doesNotMatch(read("app/missions/layout.tsx"), /PRODUCT_DESTINATIONS|useEffect|innerWidth/);

@@ -61,3 +61,14 @@ assert.doesNotMatch(summarySource, /use client|fetch\(|email|setInterval|useEffe
 assert.match(summarySource, /progression\.value\.xp\.playerProgress\.level/);
 assert.match(summarySource, /standings\.find\(row => row\.isCurrentUser\)/);
 console.log("PASS sidebar: public username, canonical level, French rank, unranked/null username, desktop-only bottom slot, five destinations and independent Suspense");
+
+const missionNav = renderToStaticMarkup(React.createElement(ProductNavigationLinksV1, {pathname:"/missions/example",mode:"desktop-only"}, summary));
+assert.match(missionNav, /data-mode="desktop-only"/);
+assert.match(missionNav, /product-navigation-v1 hidden/);
+assert.match(missionNav, /lg:flex/);
+assert.doesNotMatch(missionNav, /aria-current/);
+assert.equal((missionNav.match(/href=/g) ?? []).length, 6);
+const navCss = readFileSync("app/globals.css", "utf8");
+assert.match(navCss, /product-navigation-item:hover/);
+assert.match(navCss, /product-navigation-item\[aria-current="page"\]:hover/);
+assert.match(missionNav, /focus-visible:outline/);

@@ -80,7 +80,7 @@ assert.doesNotMatch(emptyHtml, /connaissances à revoir|depuis la dernière esti
 assert.equal((emptyHtml.match(/<button/g) ?? []).length, 1, "Only the session action in Home content");
 assert.match(emptyHtml, /href="\/protected\/progression"/);
 assert.match(emptyHtml, /home-quick-stats/);
-assert.equal((emptyHtml.match(/href=/g) ?? []).length, 4, "Secondary progression, knowledge, brain and league links");
+assert.equal((emptyHtml.match(/href=/g) ?? []).length, 11, "Four secondary links plus seven direct domain links");
 let lastPosition = -1;
 for (const domain of example.domains) {
   const position = emptyHtml.indexOf(domain.name.replaceAll("&", "&amp;"));
