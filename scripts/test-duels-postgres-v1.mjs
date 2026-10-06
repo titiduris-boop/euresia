@@ -141,6 +141,53 @@ try {
  assert.equal(await sql(`select count(*) from test_completion_events where duel_id='${third}'`),'1');
  assert.equal((await result(1,third)).winner,'draw');assert.equal((await result(1,third)).challengerScore,7);
  assert.equal(await sql(`select count(*) from duel_answers where duel_id='${third}'`),'20');
+ // Explicit 20th-answer matrix. Only selected Q10 presentations are test-expired;
+ // no wall-clock sleeps or production timer changes are involved.
+ await sql(`create table test_expire_final(duel_id uuid,user_id uuid,primary key(duel_id,user_id));
+ create function test_expire_final_presentation() returns trigger language plpgsql security definer set search_path='' as $$ begin
+ if exists(select 1 from public.test_expire_final where duel_id=new.duel_id and user_id=new.user_id) then
+ new.presented_at:=clock_timestamp()-interval '1 day';
+ else new.presented_at:=clock_timestamp()+interval '1 hour';end if;
+ new.expires_at:=new.presented_at+interval '10 seconds';
+ return new;end $$;
+ create trigger zz_test_expire_final before insert on duel_question_presentations for each row execute function test_expire_final_presentation();`);
+ const finalCases=[
+  ['answer/answer',[],false],['timeout/answer',[1],false],
+  ['answer/timeout',[2],false],['timeout/timeout',[1,2],false],
+  ['8+8 final retries',[],true],['final/old retry/timeout',[2],false],
+  ['final/read race',[],false],
+ ];
+ for(const [label,expired,many] of finalCases){
+  const duel=await create();await respond('accept',duel);
+  for(let n=0;n<9;n++){await answerNext(1,duel);await answerNext(2,duel);}
+  assert.equal(await sql(`select count(*) from duel_answers where duel_id='${duel}'`),'18');
+  for(const actor of expired)await sql(`insert into test_expire_final values('${duel}',${u(actor)})`);
+  const lastA=(await play(1,duel)).question.questionId;
+  const lastB=(await play(2,duel)).question.questionId;
+  const previousB=await sql(`select id from duel_questions where duel_id='${duel}' and position=9`);
+  const finish=actor=>expired.includes(actor)?play(actor,duel):submit(actor,duel,actor===1?lastA:lastB,{selected_option:'a'});
+  const calls=many?[...Array.from({length:8},()=>finish(1)),...Array.from({length:8},()=>finish(2))]:[finish(1),finish(2)];
+  if(label==='final/old retry/timeout')calls.push(submit(2,duel,previousB,{selected_option:'b'}));
+  if(label==='final/read race')calls.push(play(1,duel),result(1,duel).catch(error=>{assert.match(error.stderr,/not completed/);return null;}));
+  await Promise.all(calls);
+  const final=await result(1,duel);
+  const expectedA=expired.includes(1)?9:10,expectedB=expired.includes(2)?9:10;
+  assert.equal(final.challengerScore,expectedA,label);assert.equal(final.opponentScore,expectedB,label);
+  assert.equal(final.winner,expectedA>expectedB?'challenger':expectedB>expectedA?'opponent':'draw',label);
+  assert.equal(await sql(`select count(*) from duel_answers where duel_id='${duel}'`),'20',label);
+  for(const actor of [1,2])assert.equal(await sql(`select count(*) from duel_answers where duel_id='${duel}' and user_id=${u(actor)}`),'10',label);
+  assert.equal(await sql(`select count(*) from test_completion_events where duel_id='${duel}'`),'1',label);
+  const stamp=await sql(`select completed_at from duels where id='${duel}'`);
+  const facts=await sql(`select coalesce(jsonb_agg(to_jsonb(a) order by a.user_id,a.duel_question_id),'[]') from duel_answers a where duel_id='${duel}'`);
+  await Promise.all([1,2].flatMap(actor=>Array.from({length:8},()=>submit(actor,duel,actor===1?lastA:lastB,{selected_option:'b'}))));
+  assert.equal(await sql(`select completed_at from duels where id='${duel}'`),stamp,label);
+  assert.equal(await sql(`select count(*) from test_completion_events where duel_id='${duel}'`),'1',label);
+  assert.equal(await sql(`select coalesce(jsonb_agg(to_jsonb(a) order by a.user_id,a.duel_question_id),'[]') from duel_answers a where duel_id='${duel}'`),facts,label);
+  assert.deepEqual(await result(1,duel),final,label);
+  assert.deepEqual(await learningSnapshot(),before,label);
+  console.log(`Final-answer matrix ${label}: 10+10, score ${expectedA}-${expectedB}, ${final.winner}, one completion and stable retries`);
+ }
+ await sql('drop trigger zz_test_expire_final on duel_question_presentations;drop function test_expire_final_presentation();drop table test_expire_final;');
  // Decline/cancel retries and strict terminal states, unlimited history.
  for(const action of ['decline','cancel']){const d=await create();assert.equal(await respond(action,d),action==='decline'?'declined':'cancelled');await respond(action,d);await assert.rejects(respond('accept',d),/not pending/);}
  // Many opposing create connections: exactly one wins.

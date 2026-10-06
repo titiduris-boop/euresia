@@ -34,7 +34,7 @@ try {
  write('lib/auth/request-user-v1.ts',`import {cookies} from 'next/headers';export async function getRequestUserV1(){const actor=(await cookies()).get('fixture-actor')?.value;return {data:{user:actor?{id:'00000000-0000-0000-0000-'+actor.padStart(12,'0')}:null},error:null}}`);
  write('components/navigation/sidebar-player-summary-v1.tsx','export function SidebarPlayerSummaryV1(){return <p>Profil</p>}export function SidebarPlayerSummarySkeletonV1(){return <p>Chargement…</p>}');
  write('components/app-user-menu.tsx','export function AppUserMenu(){return null}');write('components/theme-switcher.tsx','export function ThemeSwitcher(){return null}');
- write('lib/supabase/admin.ts',`import 'server-only';import {execFile} from 'node:child_process';import {promisify} from 'node:util';const exec=promisify(execFile);const lit=(s:string)=>"convert_from(decode('"+Buffer.from(s).toString('hex')+"','hex'),'UTF8')";export function createAdminClient(){return {rpc:async(name:string,args:Record<string,unknown>)=>{try{if(!/^[a-z_]+_v1$/.test(name))throw Error();const params=Object.entries(args).map(([k,v])=>{if(!/^p_[a-z_]+$/.test(k))throw Error();return k+'=>'+(v===null?'null':typeof v==='object'?lit(JSON.stringify(v))+'::jsonb':typeof v==='string'?lit(v)+(k.endsWith('_id')?'::uuid':''):String(v))}).join(',');const {stdout}=await exec('docker',['exec','${name}','psql','-U','postgres','-v','ON_ERROR_STOP=1','-Atq','-c','set role service_role;select public.'+name+'('+params+')'],{maxBuffer:8*1024*1024});const text=stdout.trim();let data;try{data=JSON.parse(text)}catch{data=text}return {data,error:null}}catch{return {data:null,error:{message:'Fixture unavailable'}}}}}}`);
+ write('lib/supabase/admin.ts',`import 'server-only';import {execFile} from 'node:child_process';import {promisify} from 'node:util';const exec=promisify(execFile);const lit=(s:string)=>"convert_from(decode('"+Buffer.from(s).toString('hex')+"','hex'),'UTF8')";export function createAdminClient(){return {rpc:async(name:string,args:Record<string,unknown>)=>{try{if(!/^[a-z_]+_v1$/.test(name))throw Error();const params=Object.entries(args).map(([k,v])=>{if(!/^p_[a-z_]+$/.test(k))throw Error();return k+'=>'+(v===null?'null':typeof v==='object'?lit(JSON.stringify(v))+'::jsonb':typeof v==='string'?lit(v)+(k.endsWith('_id')?'::uuid':''):String(v))}).join(',');const call='public.'+name+'('+params+')';const statement=name==='search_friend_candidates_v1'?"select coalesce(jsonb_agg(to_jsonb(t)), '[]'::jsonb) from "+call+' t':'select '+call;const {stdout}=await exec('docker',['exec','${name}','psql','-U','postgres','-v','ON_ERROR_STOP=1','-Atq','-c','set role service_role;'+statement],{maxBuffer:8*1024*1024});const text=stdout.trim();let data;try{data=JSON.parse(text)}catch{data=text}return {data,error:null}}catch{return {data:null,error:{message:'Fixture unavailable'}}}}}}`);
  const log=join(dir,'server.log'),{openSync}=await import('node:fs');
  server=spawn(process.execPath,[join(root,'node_modules/next/dist/bin/next'),'dev','--webpack','-p',String(port)],{cwd:dir,stdio:['ignore',openSync(log,'a'),openSync(log,'a')],env:{...process.env,NEXT_TELEMETRY_DISABLED:'1'}});
  for(let n=0;n<180;n++){try{const r=await fetch(`http://127.0.0.1:${port}/protected/duels`);if(r.ok)break;}catch{}if(n===179)throw Error(readFileSync(log,'utf8'));await new Promise(r=>setTimeout(r,500));}
@@ -45,6 +45,16 @@ try {
  const context=async(actor,width)=>{const c=await browser.newContext({viewport:{width,height:900},reducedMotion:'reduce'});await c.addCookies([{name:'fixture-actor',value:String(actor),url:`http://127.0.0.1:${port}`}]);return c;};
  const aCtx=await context(1,390),bCtx=await context(2,390),a=await aCtx.newPage(),b=await bCtx.newPage();
  const base=`http://127.0.0.1:${port}`;
+ // Playwright fetches the real Server Action to completion, then aborts delivery.
+ // The assertion after each loss checks the persisted database fact before retry.
+ async function loseNextAction(page,path){let committed=false;
+  await page.route(url=>url.pathname===path,async route=>{
+   assert.equal(route.request().method(),'POST');
+   const response=await route.fetch();assert.equal(response.status(),200);
+   committed=true;await route.abort('failed');
+  },{times:1});
+  return ()=>assert.equal(committed,true,`Server Action was not intercepted: ${path}`);
+ }
  const browserErrors=[];for(const p of [a,b]) { p.on('pageerror',error=>{browserErrors.push(error.message);console.error('Browser error:',error.message)}); p.on('requestfailed',request=>console.error('Request failed:',request.url(),request.failure()?.errorText)); }
  const leakage=[],privacyChecks=[];for(const p of [a,b])p.on('response',response=>{if(response.url().includes('/protected/')&&['text/html','text/x-component'].some(type=>response.headers()['content-type']?.includes(type))){privacyChecks.push((async()=>{try{const text=await response.text();if(/PRIVATE_SOLUTION|PRIVATE_EXPLANATION|PRIVATE_OPTION|PRIVATE_PUBLIC/.test(text)){
    // A Flight patch of the completed correction can omit an already cached result heading.
@@ -53,10 +63,63 @@ try {
    const completed=/^[0-9a-f-]{36}$/.test(responseDuel)&&await sql(`select status from duels where id='${responseDuel}'`)==='completed';
    if(!completed)leakage.push(response.url());
  }}catch{}})());}});
- await a.goto(base+'/protected/friends');await a.getByRole('button',{name:'Défier LongUsername12345678',exact:true}).dblclick();try{await a.waitForURL('**/protected/duels?created=1')}catch(error){console.error(await a.locator('main').innerText());await a.screenshot({path:join(dir,'failure.png'),fullPage:true});throw error;}
+ await a.goto(base+'/protected/friends');
+ await a.getByRole('button',{name:'Retirer : LongUsername12345678',exact:true}).click();
+ await a.getByRole('button',{name:'Retirer : LongUsername12345678',exact:true}).waitFor({state:'detached'});
+ assert.equal(await sql('select count(*) from friendships where user_a_id=test_uuid(1) and user_b_id=test_uuid(2)'),'0');
+ await a.locator('#friend-username').fill('longusername12345678');
+ await a.getByRole('button',{name:'Rechercher',exact:true}).click();
+ if(process.env.SOCIAL_NETWORK_ONLY){
+ const friendLoss=await loseNextAction(a,'/protected/friends');
+ try { await a.getByRole('button',{name:'Ajouter : LongUsername12345678',exact:true}).click({timeout:10000}); }
+ catch(error){console.error('Friends search state:',await a.locator('main').innerText());throw error;}
+ await a.getByText('Impossible pour le moment. Réessaie dans un instant.',{exact:true}).waitFor();friendLoss();
+ assert.equal(await sql("select count(*) from friend_requests where status='pending'"),'1');
+ await a.getByRole('button',{name:'Ajouter : LongUsername12345678',exact:true}).click();
+ await a.getByRole('button',{name:'Ajouter : LongUsername12345678',exact:true}).waitFor({state:'detached'});
+ assert.equal(await sql("select count(*) from friend_requests where status='pending'"),'1');
+ }else{
+  await a.getByRole('button',{name:'Ajouter : LongUsername12345678',exact:true}).dblclick();
+  await a.getByRole('button',{name:'Ajouter : LongUsername12345678',exact:true}).waitFor({state:'detached'});
+ }
+ await b.goto(base+'/protected/friends');
+ await b.getByRole('button',{name:'Accepter : Player_1',exact:true}).dblclick();
+ await b.getByRole('button',{name:'Accepter : Player_1',exact:true}).waitFor({state:'detached'});
+ assert.equal(await sql('select count(*) from friendships where user_a_id=test_uuid(1) and user_b_id=test_uuid(2)'),'1');
+ await a.reload();
+ if(process.env.SOCIAL_NETWORK_ONLY){
+ const createLoss=await loseNextAction(a,'/protected/friends');
+ await a.getByRole('button',{name:'Défier LongUsername12345678',exact:true}).click();
+ await a.getByText('Impossible pour le moment. Réessaie.',{exact:true}).waitFor();createLoss();
+ assert.equal(await sql('select count(*) from duels'),'1');
+ await a.getByRole('button',{name:'Défier LongUsername12345678',exact:true}).click();
+ await a.getByText('Ce défi n’est plus disponible ou un duel est déjà en cours. Actualise tes duels.',{exact:true}).waitFor();
+ await a.goto(base+'/protected/duels');await a.getByRole('button',{name:'En attente',exact:true}).click();await a.getByText('Invitation envoyée',{exact:true}).waitFor();
+ }else{
+  await a.getByRole('button',{name:'Défier LongUsername12345678',exact:true}).dblclick();
+  await a.waitForURL('**/protected/duels?created=1');
+ }
  assert.equal(await sql("select count(*) from duels"),'1');assert.equal(await sql('select count(*) from duel_question_presentations'),'0');
- await b.goto(base+'/protected/duels');await b.getByRole('button',{name:'Accepter',exact:true}).click();await b.waitForURL('**/protected/duels/*');
+ await b.goto(base+'/protected/duels');
+ if(process.env.SOCIAL_NETWORK_ONLY){
+ const acceptLoss=await loseNextAction(b,'/protected/duels');
+ await b.getByRole('button',{name:'Accepter',exact:true}).click();
+ await b.getByText('Impossible pour le moment. Réessaie.',{exact:true}).waitFor();acceptLoss();
+ assert.equal(await sql("select count(*) from duels where status='active'"),'1');
+ const acceptedAt=await sql('select started_at from duels');
+ await b.getByRole('button',{name:'Accepter',exact:true}).click();await b.waitForURL('**/protected/duels/*');
+ assert.equal(await sql('select started_at from duels'),acceptedAt);
+ }else{
+  await b.getByRole('button',{name:'Accepter',exact:true}).click();await b.waitForURL('**/protected/duels/*');
+ }
  const id=await sql('select id from duels');
+ // Q1 gets a future fixture deadline so compilation and refresh cannot consume it.
+ // Q2 retains the real ten-second server deadline tested below.
+ if(process.env.SOCIAL_NETWORK_ONLY)await sql(`create function test_extend_first_presentation() returns trigger language plpgsql security definer set search_path='' as $$ begin
+  if new.duel_id='${id}' and new.user_id=public.test_uuid(1) and exists(select 1 from public.duel_questions where id=new.duel_question_id and position=1) then
+   new.presented_at:=clock_timestamp()+interval '1 hour';new.expires_at:=new.presented_at+interval '10 seconds';end if;
+  return new;end $$;
+  create trigger zz_test_extend_first before insert on duel_question_presentations for each row execute function test_extend_first_presentation();`);
  // B can leave with a timer running; A has an independent deadline.
  await b.goto(base+'/protected/duels');
  await a.bringToFront();await a.goto(base+`/protected/duels/${id}`);await a.getByText('Question 1 / 10').waitFor();
@@ -66,10 +129,33 @@ try {
  const secondTab=await aCtx.newPage();await secondTab.goto(base+`/protected/duels/${id}`);assert.equal(await sql(`select expires_at from duel_question_presentations where duel_question_id='${q1}' and user_id=test_uuid(1)`),expiry);await secondTab.close();
  async function respond(page,keyboard=false){if(await page.locator('#duel-answer').count())await page.locator('#duel-answer').fill('Paris');else if(await page.getByLabel('Vrai',{exact:true}).count())await page.getByLabel('Vrai',{exact:true}).check();else await page.getByRole('radio').first().check();if(keyboard){if(await page.getByRole('radio').count()){const radio=page.getByRole('radio').first();await radio.focus();await radio.press('ArrowRight');await page.getByRole('radio').last().press('ArrowLeft');assert.equal(await radio.isChecked(),true);}await page.getByRole('button',{name:'Valider',exact:true}).focus();await page.keyboard.press('Enter');}else await page.getByRole('button',{name:'Valider',exact:true}).click();}
  const formats=new Set();const captureFormat=async page=>formats.add(await page.locator('#duel-answer').count()?'short_answer':await page.getByLabel('Vrai',{exact:true}).count()?'true_false':'qcm');await captureFormat(a);
- await respond(a,true);await a.getByText('Question 2 / 10').waitFor();await captureFormat(a);
+ if(process.env.SOCIAL_NETWORK_ONLY){
+ const answerLoss=await loseNextAction(a,`/protected/duels/${id}`);
+ await respond(a,true);await a.getByText('Ta réponse n’a pas pu être confirmée. Reprends le duel pour vérifier ta progression.',{exact:true}).waitFor();answerLoss();
+ assert.equal(await sql(`select count(*) from duel_answers where duel_id='${id}' and user_id=test_uuid(1)`),'1');
+ const firstAnswer=await sql(`select to_jsonb(a) from duel_answers a where duel_id='${id}' and user_id=test_uuid(1)`);
+ await a.getByRole('button',{name:'Valider',exact:true}).click();await a.getByText('Question 2 / 10').waitFor();await captureFormat(a);
+ assert.equal(await sql(`select to_jsonb(a) from duel_answers a where duel_id='${id}' and user_id=test_uuid(1)`),firstAnswer);
+ await sql('drop trigger zz_test_extend_first on duel_question_presentations;drop function test_extend_first_presentation();');
  // Deadline, actual UI timeout, next question, no browser correction.
- await a.getByText('Temps écoulé',{exact:true}).waitFor({timeout:15000});await a.getByText('Question 3 / 10').waitFor();
+ const timeoutLoss=await loseNextAction(a,`/protected/duels/${id}`);
+ await a.getByText('Temps écoulé',{exact:true}).waitFor({timeout:15000});
+ await a.getByText('Connexion interrompue. Reprends ton duel pour synchroniser le chrono.',{exact:true}).waitFor();timeoutLoss();
+ assert.equal(await sql(`select count(*) from duel_answers where duel_id='${id}' and user_id=test_uuid(1) and answer_payload='{"timeout":true}'::jsonb`),'1');
+ await a.getByRole('button',{name:'Reprendre le duel',exact:true}).click();await a.getByText('Question 3 / 10').waitFor();
+ assert.equal(await sql(`select count(*) from duel_answers where duel_id='${id}' and user_id=test_uuid(1)`),'2');
+ }else{
+  await respond(a,true);await a.getByText('Question 2 / 10').waitFor();await captureFormat(a);
+  await a.getByText('Temps écoulé',{exact:true}).waitFor({timeout:15000});await a.getByText('Question 3 / 10').waitFor();
+ }
  assert.doesNotMatch(await a.content(),/PRIVATE_SOLUTION|PRIVATE_EXPLANATION|solution_payload_snapshot|is_correct|accepted_answers|correct_option_id/);
+ if(process.env.SOCIAL_NETWORK_ONLY){
+  assert.equal(await sql(`select count(*) from friend_requests where requester_id=test_uuid(1) and addressee_id=test_uuid(2) and status='accepted'`),'1');
+  assert.equal(await sql(`select count(*) from duels where id='${id}' and status='active'`),'1');
+  assert.deepEqual(await snapshot(),before);
+  assert.deepEqual(browserErrors,[]);
+  console.log('PASS Chromium post-write loss: friend send, duel create, duel accept, answer and timeout; retries preserve one request, one duel and one answer per question; Q3 canonical, no solution leak, zero learning mutation.');
+ }else{
  // Real responsive pages + Plus and all gameplay formats, same canonical deadline.
  for(const width of [390,768,1280]){
   await a.setViewportSize({width,height:900});await a.waitForTimeout(100);await a.getByRole('button',{name:'Valider',exact:true}).scrollIntoViewIfNeeded();
@@ -118,5 +204,6 @@ try {
  await live.evaluate(()=>{Object.defineProperty(document,'visibilityState',{configurable:true,get:()=> 'visible'});document.dispatchEvent(new Event('visibilitychange'));});await live.getByText('Question 3 / 10').waitFor();
  assert.equal(await sql(`select count(*) from duel_answers where duel_id='${pausedId}' and user_id=test_uuid(4)`),'2');
  await Promise.all(privacyChecks);assert.deepEqual(await snapshot(),before);assert.deepEqual(leakage,[]);assert.deepEqual(browserErrors,[]);assert.deepEqual([...formats].sort(),['qcm','short_answer','true_false']);
- console.log(`PASS Chromium A/B Friends→challenge→accept→normal answer→refresh/second tab→actual timeout→10 answers→waiting→${scores[0]}–${scores[1]} ${outcome}→own correction→history; 390/768/1280 no overflow, mobile focus hides nav, desktop sidebar, Plus, all formats, actual HTML/action privacy, authenticated non-participant, JavaScript disabled expiry/reload and cached Back/Forward expiry, hidden tab resumes without unseen questions, native keyboard answer, zero learning mutations. Artifacts: ${dir}`);
+ console.log(`PASS Chromium A/B Friends remove→case-insensitive search→double-click request→double-click accept→challenge→accept→normal answer→refresh/second tab→actual timeout→10 answers→waiting→${scores[0]}–${scores[1]} ${outcome}→own correction→history; 390/768/1280 no overflow, mobile focus hides nav, desktop sidebar, Plus, all formats, actual HTML/action privacy, authenticated non-participant, JavaScript disabled expiry/reload and cached Back/Forward expiry, hidden tab resumes without unseen questions, native keyboard answer, zero learning mutations. Artifacts: ${dir}`);
+ }
 }finally{await browser?.close();server?.kill('SIGTERM');await exec('docker',['stop',name]).catch(()=>{});}
