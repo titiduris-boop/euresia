@@ -39,7 +39,7 @@ const source = readFileSync("components/progression/global-rating-history.tsx", 
 assert.match(source, /<details className="rating-history-plot/);
 assert.match(source, /RatingHistoryChart points=\{history.points\}/);
 assert.doesNotMatch(source, /use client|\bopen[= >]/);
-console.log("PASS App Shell V3: five active destinations and nested URLs, podium 1/2/3/10, every participant once, current player in/out of podium, exact data and native disclosures");
+console.log("PASS App Shell V3: seven active desktop destinations, five mobile items and nested URLs, podium 1/2/3/10, every participant once, current player in/out of podium, exact data and native disclosures");
 
 const { SidebarPlayerSummaryViewV1 } = await import("../components/navigation/sidebar-player-summary-v1.tsx");
 for (const [rank, label] of [[1, "1er en ligue"], [2, "2e en ligue"], [4, "4e en ligue"], [null, "Non classé"]] as const) {
@@ -51,7 +51,7 @@ const neutral = renderToStaticMarkup(React.createElement(SidebarPlayerSummaryVie
 assert.match(neutral, />Profil</); assert.match(neutral, /Non classé/);
 const summary = React.createElement(SidebarPlayerSummaryViewV1, { username: "TitouanP1313", level: 1, rank: 4 });
 const shell = renderToStaticMarkup(React.createElement(ProductNavigationLinksV1, {}, summary));
-assert.equal((shell.match(/href=/g) ?? []).length, 6, "Logo plus the same five destinations");
+assert.equal((shell.match(/href=/g) ?? []).length, 8, "Logo plus seven desktop destinations");
 assert.match(shell, /sidebar-player-slot hidden lg:mt-auto lg:block/);
 assert.ok(shell.indexOf("sidebar-player-summary") > shell.indexOf('href="/protected/league"'));
 const layout = readFileSync("app/protected/layout.tsx", "utf8");
@@ -60,14 +60,14 @@ const summarySource = readFileSync("components/navigation/sidebar-player-summary
 assert.doesNotMatch(summarySource, /use client|fetch\(|email|setInterval|useEffect/);
 assert.match(summarySource, /progression\.value\.xp\.playerProgress\.level/);
 assert.match(summarySource, /standings\.find\(row => row\.isCurrentUser\)/);
-console.log("PASS sidebar: public username, canonical level, French rank, unranked/null username, desktop-only bottom slot, five destinations and independent Suspense");
+console.log("PASS sidebar: public username, canonical level, French rank, unranked/null username, desktop-only bottom slot, seven desktop destinations and independent Suspense");
 
 const missionNav = renderToStaticMarkup(React.createElement(ProductNavigationLinksV1, {pathname:"/missions/example",mode:"desktop-only"}, summary));
 assert.match(missionNav, /data-mode="desktop-only"/);
 assert.match(missionNav, /product-navigation-v1 hidden/);
 assert.match(missionNav, /lg:flex/);
 assert.doesNotMatch(missionNav, /aria-current/);
-assert.equal((missionNav.match(/href=/g) ?? []).length, 6);
+assert.equal((missionNav.match(/href=/g) ?? []).length, 8);
 const navCss = readFileSync("app/globals.css", "utf8");
 assert.match(navCss, /product-navigation-item:hover/);
 assert.match(navCss, /product-navigation-item\[aria-current="page"\]:hover/);

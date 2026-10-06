@@ -139,9 +139,9 @@ const { ProductNavigationV1, PRODUCT_DESTINATIONS_V1, PRODUCT_NAVIGATION_ICONS_V
 assert.deepEqual(PRODUCT_DESTINATIONS_V1, [
   { href: "/protected", label: "Accueil" }, { href: "/protected/brain", label: "Mon cerveau" },
   { href: "/protected/knowledge", label: "Mes connaissances" }, { href: "/protected/progression", label: "Progression" },
-  { href: "/protected/league", label: "Ligue" },
+  { href: "/protected/league", label: "Ligue" }, { href: "/protected/friends", label: "Amis" }, { href: "/protected/duels", label: "Duels" },
 ]);
-assert.deepEqual(PRODUCT_NAVIGATION_ICONS_V1, ["home", "brain", "explore", "progress", "trophy"]);
+assert.deepEqual(PRODUCT_NAVIGATION_ICONS_V1, ["home", "brain", "explore", "progress", "trophy", "friends", "duels"]);
 const nav=renderToStaticMarkup(React.createElement(ProductNavigationV1));
 assert.match(nav,/<a(?=[^>]*href="\/protected\/brain")(?=[^>]*aria-current="page")[^>]*>/);
 assert.equal((nav.match(/aria-current="page"/g)??[]).length,1);
@@ -151,8 +151,8 @@ assert.match(nav,/lg:inset-y-0/);
 assert.match(nav,/lg:w-\[232px\]/);
 assert.match(nav,/lg:flex-col/);
 assert.match(nav,/euresia-logo.webp/);
-assert.equal((nav.match(/<img/g)??[]).length,6);
-for (const asset of ["home", "brain", "explore", "progress", "trophy"]) assert.ok(nav.includes(`${asset}.webp`));
+assert.equal((nav.match(/<img/g)??[]).length,8);
+for (const asset of ["home", "brain", "explore", "progress", "trophy", "friends", "duels"]) assert.ok(nav.includes(`${asset}.webp`));
 console.log("PASS real launcher double click, loading/error/retry, read-only ownership and nested active navigation");
 
 // Exercise the real async Mission page, including ownership, slot order and resume snapshot.
