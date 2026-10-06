@@ -5,7 +5,11 @@ import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { ProductIcon } from "@/components/brand/product-icon";
 import type { getDuelResultV1 } from "@/lib/social/duels-v1";
+import { validateAnswer } from "@/lib/learning/answer-validation-v1";
 type Result = Awaited<ReturnType<typeof getDuelResultV1>>;
+function isQuestionCorrect(question: Result["questions"][number]) {
+  return question.ownAnswer.timeout !== true && validateAnswer(question.interactionType, question.ownAnswer, question.correctAnswer);
+}
 function valueText(value: unknown) { return value === true ? "Vrai" : value === false ? "Faux" : typeof value === "string" ? value : ""; }
 function AnswerChoice({ label, own, correct, timeout }: { label: string; own: boolean; correct: boolean; timeout: boolean }) {
   const state = correct ? "correct" : own ? "incorrect" : "neutral";
@@ -14,7 +18,7 @@ function AnswerChoice({ label, own, correct, timeout }: { label: string; own: bo
 export function DuelResult({ result, outcome }: { result: Result; outcome: string }) {
   const [open, setOpen] = useState(false); const corrections = useRef<HTMLElement>(null);
   function reveal() { setOpen(value => !value); if (!open) requestAnimationFrame(() => corrections.current?.scrollIntoView({ behavior: "smooth", block: "start" })); }
-  const correctCount = result.questions.filter(q => q.interactionType === "qcm" ? q.ownAnswer.selected_option === q.correctAnswer.correct_option_id : q.interactionType === "true_false" ? q.ownAnswer.value === q.correctAnswer.value : !q.ownAnswer.timeout && (q.correctAnswer.accepted_answers as string[]).some(answer => answer.toLowerCase().trim() === String(q.ownAnswer.value ?? "").toLowerCase().trim())).length;
+  const correctCount = result.questions.filter(isQuestionCorrect).length;
   const timeoutCount = result.questions.filter(q => q.ownAnswer.timeout === true).length;
   return <main className="mx-auto max-w-3xl space-y-5 px-4 pb-8 pt-16 sm:px-6">
     <Card className="space-y-5 p-5 text-center shadow-elevated sm:p-8"><ProductIcon name="duels" className="mx-auto size-16" /><p className="text-xs font-bold uppercase tracking-[.22em] text-brand-link">Duel terminé</p><h1 className="text-2xl font-bold">Résultat</h1>
@@ -25,7 +29,7 @@ export function DuelResult({ result, outcome }: { result: Result; outcome: strin
     </Card>
     {open && <section id="duel-corrections" ref={corrections} className="scroll-mt-5 space-y-4" aria-label="Correction complète"><h2 className="foundation-h2">Correction des 10 questions</h2><ol className="space-y-4">{result.questions.map(question => {
       const { interactionType, ownAnswer, correctAnswer } = question;
-      const correct = interactionType === "qcm" ? ownAnswer.selected_option === correctAnswer.correct_option_id : interactionType === "true_false" ? ownAnswer.value === correctAnswer.value : !ownAnswer.timeout && (correctAnswer.accepted_answers as string[]).some(answer => answer.toLowerCase().trim() === String(ownAnswer.value ?? "").toLowerCase().trim());
+      const correct = isQuestionCorrect(question);
       const acceptedAnswers = interactionType === "short_answer" ? correctAnswer.accepted_answers as string[] : [];
       const options = question.publicPayload.options ?? [];
       return <li key={question.position}><Card className="space-y-4 p-4 sm:p-5"><header className="flex flex-wrap items-center justify-between gap-2"><h3 className="font-bold">Question {question.position}</h3><span className={`rounded-full px-3 py-1 text-xs font-bold ${ownAnswer.timeout ? "bg-amber-500/10 text-amber-600" : correct ? "bg-emerald-500/10 text-emerald-600" : "bg-rose-500/10 text-rose-600"}`}>{ownAnswer.timeout ? "⏱ TEMPS ÉCOULÉ" : correct ? "✓ CORRECT" : "✕ INCORRECT"}</span></header><p className="break-words text-base font-medium leading-relaxed">{question.prompt}</p>
