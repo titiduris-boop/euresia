@@ -11,11 +11,10 @@ export const PRODUCT_DESTINATIONS_V1 = [
   { href: "/protected/knowledge", label: "Mes connaissances" },
   { href: "/protected/progression", label: "Progression" },
   { href: "/protected/league", label: "Ligue" },
-  { href: "/protected/friends", label: "Amis" },
-  { href: "/protected/duels", label: "Duels" },
+  { href: "/protected/social", label: "Social" },
 ] as const;
 
-export const PRODUCT_NAVIGATION_ICONS_V1 = ["home", "brain", "explore", "progress", "trophy", "friends", "duels"] as const;
+export const PRODUCT_NAVIGATION_ICONS_V1 = ["home", "brain", "explore", "progress", "trophy", "friends"] as const;
 
 type NavigationMode = "full" | "desktop-only";
 
@@ -29,12 +28,12 @@ export function ProductNavigationLinksV1({ pathname = "", children, mode = "full
     <Link href="/protected" aria-label="Eurésia — Accueil" className="navigation-brand hidden lg:mb-4 lg:flex lg:justify-center"><EuresiaBrand variant="wordmark" eager sizes="(min-width: 1024px) 180px, 1px" className="w-[180px]" /></Link>
     {PRODUCT_DESTINATIONS_V1.map(({ href, label }, index) => {
       const Icon = PRODUCT_NAVIGATION_ICONS_V1[index];
-      const active = href === "/protected" ? pathname === href : pathname === href || pathname.startsWith(`${href}/`);
+      const active = href === "/protected" ? pathname === href : href === "/protected/social" ? pathname === href || pathname.startsWith("/protected/duels/") : pathname === href || pathname.startsWith(`${href}/`);
       return <Link key={href} href={href} aria-current={active ? "page" : undefined}
         className={`product-navigation-item ${index >= 4 ? "hidden lg:flex" : "flex"} h-16 min-h-11 min-w-0 flex-col items-center justify-center gap-1 rounded-control text-[10px] focus-visible:outline focus-visible:outline-2 focus-visible:outline-ring lg:h-11 lg:flex-row lg:gap-3 lg:justify-start lg:px-3 lg:text-sm ${active ? "font-bold text-brand-link" : "text-muted-foreground"}`}><ProductIcon name={Icon} className="size-8 lg:size-9" /><span>{label}</span></Link>;
     })}
     <DropdownMenu>
-      <DropdownMenuTrigger asChild><button type="button" aria-label="Plus de destinations" className={`product-navigation-item flex min-h-11 min-w-0 flex-col items-center justify-center gap-1 rounded-control text-[10px] focus-visible:outline focus-visible:outline-2 focus-visible:outline-ring lg:hidden ${pathname.startsWith("/protected/league") || pathname.startsWith("/protected/friends") || pathname.startsWith("/protected/duels") ? "font-bold text-brand-link" : "text-muted-foreground"}`}><span aria-hidden="true" className="flex size-8 items-center justify-center text-2xl">···</span><span>Plus</span></button></DropdownMenuTrigger>
+      <DropdownMenuTrigger asChild><button type="button" aria-label="Plus de destinations" className={`product-navigation-item flex min-h-11 min-w-0 flex-col items-center justify-center gap-1 rounded-control text-[10px] focus-visible:outline focus-visible:outline-2 focus-visible:outline-ring lg:hidden ${pathname.startsWith("/protected/league") || pathname.startsWith("/protected/social") || pathname.startsWith("/protected/duels") ? "font-bold text-brand-link" : "text-muted-foreground"}`}><span aria-hidden="true" className="flex size-8 items-center justify-center text-2xl">···</span><span>Plus</span></button></DropdownMenuTrigger>
       <DropdownMenuContent side="top" align="end" sideOffset={12} aria-label="Plus de destinations" className="w-64 max-w-[calc(100vw-24px)] rounded-card border-card-border bg-card p-2 shadow-card motion-reduce:animate-none">
         <DropdownMenuLabel>Plus</DropdownMenuLabel>
         {PRODUCT_DESTINATIONS_V1.slice(4).map(({ href, label }, index) => <DropdownMenuItem key={href} asChild className="min-h-11 rounded-control"><Link href={href}><ProductIcon name={PRODUCT_NAVIGATION_ICONS_V1[index + 4]} className="size-9" />{label}</Link></DropdownMenuItem>)}

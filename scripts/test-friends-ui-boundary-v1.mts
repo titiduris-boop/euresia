@@ -23,6 +23,7 @@ registerHooks({ resolve(specifier, context, next) {
     "@/lib/supabase/admin": `export function createAdminClient(){return {rpc:async(name,args)=>{const s=globalThis.friendsBoundary;s.calls.push({name,args});return {data:name==='get_friends_overview_v1'?globalThis.friendsBoundaryRaw:name==='search_friend_candidates_v1'?[{username:'Candidate',relation_state:'none',...globalThis.friendsBoundaryRaw}]:s.outcome,error:s.error?{message:'duplicate key private SQL'}:null}}}}`,
     "@/lib/progression/require-player-entry-v1": `export async function requirePlayerEntryV1(path){globalThis.friendsBoundary.entry.push(path)}`,
     "@/components/friends/friends-overview": `export const FriendsOverview=globalThis.friendsBoundaryClient;`,
+    "@/lib/social/duels-v1": `export async function getDuelsOverviewV1(){return {received:[],toPlay:[],waiting:[],completed:[]}}`,
     "next/cache": `export const revalidatePath=path=>globalThis.friendsBoundary.revalidated.push(path);`,
   };
   return mocks[specifier] ? { url: "data:text/javascript," + encodeURIComponent(mocks[specifier]), shortCircuit: true } : next(specifier, context);
@@ -30,7 +31,7 @@ registerHooks({ resolve(specifier, context, next) {
 function assertPrivateAbsent(value: string) {
   assert.doesNotMatch(value, /12345678-1234|private@example|private-phone|Private-name|private-metadata|private-service|duplicate key|user_metadata|service_role|display_name/);
 }
-const { default: FriendsPage } = await import("../app/protected/friends/page.tsx");
+const { default: FriendsPage } = await import("../app/protected/social/page.tsx");
 const stream = await renderToReadableStream(React.createElement(FriendsPage), {
   "friends-ui": { id: "friends-ui", chunks: [], name: "FriendsOverview" },
 });
@@ -39,7 +40,7 @@ assertPrivateAbsent(payload);
 const boundaryLine = payload.split('\n').find(line => line.includes('"initialOverview"'));
 assert.ok(boundaryLine);
 assert.deepEqual(JSON.parse(boundaryLine.slice(boundaryLine.indexOf(':') + 1))[3].initialOverview, publicOverview, "Real RSC client props use only the public Phase 1 projection");
-assert.deepEqual(state.entry, ["/protected/friends"]);
+assert.deepEqual(state.entry, ["/protected/social"]);
 const actions = await import("../app/protected/friends/actions.ts");
 assert.deepEqual(await actions.refreshFriendsV1(), publicOverview);
 assert.deepEqual(await actions.searchFriendsV1("Can"), { candidates: [{ username: "Candidate", relationState: "none" }], overview: publicOverview, error: null });
@@ -55,7 +56,7 @@ for (const [fn, value, rpc, outcome] of [
   const response = await fn(value); assertPrivateAbsent(JSON.stringify(response));
   assert.deepEqual(response.overview, publicOverview);
   assert.equal(state.calls[before].name, rpc); assert.equal(state.calls[before].args.p_actor_id, actorId);
-  assert.equal(state.revalidated.at(-1), "/protected/friends");
+  assert.ok(state.revalidated.includes("/protected/social"));
   state.error = true; assertPrivateAbsent(JSON.stringify(await fn(value))); state.error = false;
   state.user = null;
   const anonymous = await fn(value); assert.equal(anonymous.message, "Reconnecte-toi pour retrouver tes amis."); assert.equal(anonymous.overview, null);

@@ -17,6 +17,7 @@ registerHooks({resolve(specifier,context,next){
   '@/lib/supabase/admin':`export function createAdminClient(){return {rpc:async(name,args)=>{const s=globalThis.duelsBoundary;s.calls.push({name,args});return {error:s.error?{message:'SQL duplicate key PRIVATE_SERVICE'}:null,data:name==='get_duel_play_state_v1'?s.play:name==='get_duels_overview_v1'?globalThis.duelsRawOverview:name==='get_duel_answer_context_v1'?{interactionType:'qcm',solution:{correct_option_id:'a'}}:name==='create_duel_v1'?{duelId:'${duelId}',status:'pending'}:name==='submit_duel_answer_v1'?{recorded:true}:name==='accept_duel_v1'?'active':name==='decline_duel_v1'?'declined':'cancelled'}}}}`,
   '@/lib/progression/require-player-entry-v1':'export async function requirePlayerEntryV1(){}',
   '@/components/duels/duel-player':'export const DuelPlayer=globalThis.duelClient;',
+  '@/components/duels/duel-result':'export const DuelResult=globalThis.overviewClient;',
   '@/components/duels/duels-overview':'export const DuelsOverview=globalThis.overviewClient;export const DuelInvitationControls=globalThis.overviewClient;',
   'next/cache':'export const revalidatePath=p=>globalThis.duelsBoundary.revalidated.push(p);',
  };
@@ -26,9 +27,8 @@ const noSecrets=(s:string)=>assert.doesNotMatch(s,/12345678-1234|private@example
 const {default:Detail}=await import('../app/protected/duels/[duelId]/page.tsx');
 const {default:List}=await import('../app/protected/duels/page.tsx');
 const manifest={'duel-player':{id:'duel-player',chunks:[],name:'DuelPlayer'},'duels-overview':{id:'duels-overview',chunks:[],name:'DuelsOverview'}};
-for(const element of [React.createElement(Detail,{params:Promise.resolve({duelId})}),React.createElement(List,{searchParams:Promise.resolve({})})]){
- const stream=await renderToReadableStream(element,manifest);const payload=await new Response(stream).text();noSecrets(payload);assert.match(payload,/Player_2/);
-}
+const detailStream=await renderToReadableStream(React.createElement(Detail,{params:Promise.resolve({duelId})}),manifest);const detailPayload=await new Response(detailStream).text();noSecrets(detailPayload);assert.match(detailPayload,/Player_2/);
+const listStream=await renderToReadableStream(React.createElement(List,{searchParams:Promise.resolve({})}),manifest);const listPayload=await new Response(listStream).text();assert.match(listPayload,/redirect:\/protected\/social/);
 const actions=await import('../app/protected/duels/actions.ts');
 noSecrets(JSON.stringify(await actions.syncDuelActionV1(duelId)));
 const submitted=await actions.submitDuelActionV1(duelId,questionId,{selected_option:'a',actorId:'FORGED',isCorrect:false,expiresAt:'2100-01-01'});
