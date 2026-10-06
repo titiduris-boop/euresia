@@ -1,6 +1,8 @@
 "use client";
 
 import { useRef, useState } from "react";
+import { createDuelActionV1 } from "@/app/protected/duels/actions";
+import { useRouter } from "next/navigation";
 import { ProductIcon } from "@/components/brand/product-icon";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
@@ -9,8 +11,16 @@ import type { FriendCandidateV1, FriendsOverviewV1 } from "@/lib/social/friends-
 import { FRIEND_RELATION_LABELS_V1, type FriendsFeedbackV1 } from "@/lib/social/friends-ui-v1";
 import { searchFriendsV1, refreshFriendsV1, sendFriendV1, acceptFriendV1, declineFriendV1, cancelFriendV1, removeFriendUiV1 } from "@/app/protected/friends/actions";
 
-export function ChallengeSoonV1({ username }: { username: string }) {
-  return <div className="flex flex-col items-center gap-1"><Button disabled size="sm" aria-label={`Défier ${username} — bientôt disponible`}><ProductIcon name="duels" className="size-6" />Défier</Button><span className="text-xs text-muted-foreground">Bientôt disponible</span></div>;
+export function ChallengeDuelV1({ username }: { username: string }) {
+  const router = useRouter(); const lock = useRef(false);
+  const [busy, setBusy] = useState(false); const [message, setMessage] = useState("");
+  async function challenge() {
+    if (lock.current) return; lock.current = true; setBusy(true);
+    try { const result = await createDuelActionV1(username); setMessage(result.message); if (result.ok) router.push("/protected/duels?created=1"); }
+    catch { setMessage("Impossible pour le moment. Réessaie."); }
+    finally { lock.current = false; setBusy(false); }
+  }
+  return <div className="space-y-1"><Button disabled={busy} size="sm" aria-label={`Défier ${username}`} onClick={() => void challenge()}><ProductIcon name="duels" className="size-6" />{busy ? "Un instant…" : "Défier"}</Button><p role="status" className="max-w-64 text-xs text-brand-link">{message}</p></div>;
 }
 export function FriendRowV1({ username, children }: { username: string; children: React.ReactNode }) {
   return <li className="min-w-0 rounded-control border border-card-border bg-card p-3"><div className="flex flex-wrap items-center justify-between gap-3"><span className="min-w-0 break-all font-semibold text-brand-link">{username}</span><div className="flex flex-wrap items-center gap-2">{children}</div></div></li>;
@@ -94,7 +104,7 @@ export function FriendsOverview({ initialOverview }: { initialOverview: FriendsO
             {candidate.relationState === "outgoing_pending" && <Button disabled size="sm" variant="secondary">Demande envoyée</Button>}
             {candidate.relationState === "incoming_pending" && incoming && <>{action("Accepter", candidate.username, acceptFriendV1, incoming.requestId)}{action("Refuser", candidate.username, declineFriendV1, incoming.requestId, true)}</>}
             {candidate.relationState === "incoming_pending" && !incoming && <span className="text-xs">Retrouve cette demande ci-dessous ou relance la recherche.</span>}
-            {candidate.relationState === "friend" && <ChallengeSoonV1 username={candidate.username} />}
+            {candidate.relationState === "friend" && <ChallengeDuelV1 username={candidate.username} />}
           </FriendRowV1>;
         })}</ul>
       </div>
@@ -109,7 +119,7 @@ export function FriendsOverview({ initialOverview }: { initialOverview: FriendsO
         </Card>
       </div>
       <Card className="space-y-3 p-4 sm:p-5"><h2 className="text-lg font-semibold">Mes amis <span className="text-brand-link">{overview.friends.length}</span></h2>
-        {overview.friends.length === 0 ? <p className="text-muted-foreground">Ton cercle commence ici. Trouve ton premier ami !</p> : <ul className="grid gap-3 sm:grid-cols-2">{overview.friends.map(friend => <FriendRowV1 key={friend.username} username={friend.username}><span className="text-xs text-muted-foreground">Ami</span><ChallengeSoonV1 username={friend.username} />{action("Retirer", friend.username, removeFriendUiV1, friend.username, true)}</FriendRowV1>)}</ul>}
+        {overview.friends.length === 0 ? <p className="text-muted-foreground">Ton cercle commence ici. Trouve ton premier ami !</p> : <ul className="grid gap-3 sm:grid-cols-2">{overview.friends.map(friend => <FriendRowV1 key={friend.username} username={friend.username}><span className="text-xs text-muted-foreground">Ami</span><ChallengeDuelV1 username={friend.username} />{action("Retirer", friend.username, removeFriendUiV1, friend.username, true)}</FriendRowV1>)}</ul>}
       </Card>
     </>}
   </main>;

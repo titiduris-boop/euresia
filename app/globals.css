@@ -604,3 +604,18 @@
   .product-navigation-item:active, .product-navigation-item:hover img { transform: none; }
   .product-navigation-item img, .home-domain-card { transition: none; }
 }
+
+/* Duel focus keeps the desktop sidebar and frees mobile safe-area space. */
+@media (max-width: 1023px) {
+  html[data-duel-focus="true"] .product-navigation-v1 { display: none; }
+  .app-shell-v3:has(.duel-focus) .product-navigation-v1 { display: none; }
+  html[data-duel-focus="true"] .app-shell-v3 { padding-bottom: 0; }
+  .app-shell-v3:has(.duel-focus) { padding-bottom: 0; }
+}
+
+.app-shell-v3 main.duel-focus { max-width: 860px; }
+.app-shell-v3 main.duel-focus > header { padding-right: 0; }
+.duel-progress { appearance: none; border: 0; border-radius: 9999px; overflow: hidden; background: hsl(var(--muted)); color: var(--brand-primary); }
+.duel-progress::-webkit-progress-bar { background: hsl(var(--muted)); }
+.duel-progress::-webkit-progress-value { background: var(--primary-gradient); border-radius: 9999px; }
+.duel-progress::-moz-progress-bar { background: var(--primary-gradient); border-radius: 9999px; }

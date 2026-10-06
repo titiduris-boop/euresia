@@ -12,9 +12,10 @@ export const PRODUCT_DESTINATIONS_V1 = [
   { href: "/protected/progression", label: "Progression" },
   { href: "/protected/league", label: "Ligue" },
   { href: "/protected/friends", label: "Amis" },
+  { href: "/protected/duels", label: "Duels" },
 ] as const;
 
-export const PRODUCT_NAVIGATION_ICONS_V1 = ["home", "brain", "explore", "progress", "trophy", "friends"] as const;
+export const PRODUCT_NAVIGATION_ICONS_V1 = ["home", "brain", "explore", "progress", "trophy", "friends", "duels"] as const;
 
 type NavigationMode = "full" | "desktop-only";
 
@@ -33,11 +34,10 @@ export function ProductNavigationLinksV1({ pathname = "", children, mode = "full
         className={`product-navigation-item ${index >= 4 ? "hidden lg:flex" : "flex"} h-16 min-h-11 min-w-0 flex-col items-center justify-center gap-1 rounded-control text-[10px] focus-visible:outline focus-visible:outline-2 focus-visible:outline-ring lg:h-11 lg:flex-row lg:gap-3 lg:justify-start lg:px-3 lg:text-sm ${active ? "font-bold text-brand-link" : "text-muted-foreground"}`}><ProductIcon name={Icon} className="size-8 lg:size-9" /><span>{label}</span></Link>;
     })}
     <DropdownMenu>
-      <DropdownMenuTrigger asChild><button type="button" aria-label="Plus de destinations" className={`product-navigation-item flex min-h-11 min-w-0 flex-col items-center justify-center gap-1 rounded-control text-[10px] focus-visible:outline focus-visible:outline-2 focus-visible:outline-ring lg:hidden ${pathname.startsWith("/protected/league") || pathname.startsWith("/protected/friends") ? "font-bold text-brand-link" : "text-muted-foreground"}`}><span aria-hidden="true" className="flex size-8 items-center justify-center text-2xl">···</span><span>Plus</span></button></DropdownMenuTrigger>
+      <DropdownMenuTrigger asChild><button type="button" aria-label="Plus de destinations" className={`product-navigation-item flex min-h-11 min-w-0 flex-col items-center justify-center gap-1 rounded-control text-[10px] focus-visible:outline focus-visible:outline-2 focus-visible:outline-ring lg:hidden ${pathname.startsWith("/protected/league") || pathname.startsWith("/protected/friends") || pathname.startsWith("/protected/duels") ? "font-bold text-brand-link" : "text-muted-foreground"}`}><span aria-hidden="true" className="flex size-8 items-center justify-center text-2xl">···</span><span>Plus</span></button></DropdownMenuTrigger>
       <DropdownMenuContent side="top" align="end" sideOffset={12} aria-label="Plus de destinations" className="w-64 max-w-[calc(100vw-24px)] rounded-card border-card-border bg-card p-2 shadow-card motion-reduce:animate-none">
         <DropdownMenuLabel>Plus</DropdownMenuLabel>
         {PRODUCT_DESTINATIONS_V1.slice(4).map(({ href, label }, index) => <DropdownMenuItem key={href} asChild className="min-h-11 rounded-control"><Link href={href}><ProductIcon name={PRODUCT_NAVIGATION_ICONS_V1[index + 4]} className="size-9" />{label}</Link></DropdownMenuItem>)}
-        <DropdownMenuItem disabled className="min-h-11 rounded-control"><ProductIcon name="duels" className="size-9" /><span>Duels</span><span className="ml-auto text-xs">Bientôt</span></DropdownMenuItem>
       </DropdownMenuContent>
     </DropdownMenu>
     <div className="sidebar-player-slot hidden lg:mt-auto lg:block lg:pt-4 lg:pb-[env(safe-area-inset-bottom)]">{children}</div>

@@ -43,6 +43,7 @@ try {
  await sql('drop role anon; drop role authenticated; drop role service_role;');
  console.log('Empty PostgreSQL database: necessary sorted migration chain replayed before any fixture (editorial Bastille dedup excluded)');
  try{await exec('docker',['exec',name,'psql','-U','postgres','-v','ON_ERROR_STOP=1','-f','/workspace/scripts/test-duels-v1.sql'],{maxBuffer:8*1024*1024});}catch(e){console.error(e.stdout,e.stderr);throw e;}
+ await exec('docker',['exec',name,'psql','-U','postgres','-v','ON_ERROR_STOP=1','-f','/workspace/supabase/migrations/20261005190000_duel_question_timer_v1.sql']);
  const before=await learningSnapshot();
  await sql(`create table public.test_race_gate(label text primary key,released boolean not null default false);
  create function public.test_wait_gate(p_label text) returns void language plpgsql security definer set search_path='' as $$
@@ -84,19 +85,21 @@ try {
  const accepted=await Promise.all(Array.from({length:8},()=>respond('accept',id)));assert.ok(accepted.every(v=>v==='active'));
  const started=await sql(`select started_at from duels where id='${id}'`);await respond('accept',id);assert.equal(await sql(`select started_at from duels where id='${id}'`),started);
  await rpc('remove_friend',`${u(2)},'Player_1'`);assert.equal((await play(1,id)).status,'active');
- assert.deepEqual((await play(1,id)).question,(await play(2,id)).question);
+ const aq=(await play(1,id)).question;const bq=JSON.parse(await sql(`select jsonb_build_object('questionId',id,'position',position,'interactionType',interaction_type,'prompt',prompt_snapshot,'publicPayload',public_payload_snapshot) from duel_questions where duel_id='${id}' and position=1`));assert.deepEqual({...aq,expiresAt:null},{...bq,expiresAt:null});
  const qs=JSON.parse(await sql(`select jsonb_agg(jsonb_build_object('id',id,'position',position) order by position) from duel_questions where duel_id='${id}'`));
- for(const actor of [1,2])await assert.rejects(submit(actor,id,qs[1].id,{selected_option:'a'}),/Expected next question/);
+ for(const actor of [1,2])await assert.rejects(submit(actor,id,qs[1].id,{selected_option:'a'}),/Expected (presented )?next question/);
  await assert.rejects(submitRaw(3,id,qs[0].id,{},true),/Forbidden/);
- await assert.rejects(submitRaw(1,id,qs[0].id,{},true,-1),/check constraint/);
+
  const other=await create(4,5);await respond('accept',other,5);const otherQ=(await play(4,other)).question.questionId;
- await assert.rejects(submitRaw(1,id,otherQ,{},true),/Expected next question/);
+ await assert.rejects(submitRaw(1,id,otherQ,{},true),/Expected (presented )?next question/);
  // First answer wins including retries with changed answer, time and verdict.
  await submit(1,id,qs[0].id,{selected_option:'b'},0);await submit(1,id,qs[0].id,{selected_option:'a'},9999);
- assert.equal(await sql(`select count(*)=1 and bool_and(not is_correct and response_time_ms=0 and answer_payload='{"selected_option":"b"}'::jsonb) from duel_answers where duel_question_id='${qs[0].id}' and user_id=${u(1)}`),'t');
+ assert.equal(await sql(`select count(*)=1 and bool_and(not is_correct and response_time_ms between 0 and 10000 and answer_payload='{"selected_option":"b"}'::jsonb) from duel_answers where duel_question_id='${qs[0].id}' and user_id=${u(1)}`),'t');
+ await play(1,id);
  await Promise.all(Array.from({length:8},()=>submit(1,id,qs[1].id,{selected_option:'a'})));
  assert.equal(await sql(`select count(*) from duel_answers where duel_question_id='${qs[1].id}' and user_id=${u(1)}`),'1');
  // Hold an uncommitted authoritative answer; prove a second tab blocks on a real DB lock.
+ await play(1,id);
  const hold=sql(`begin;set local application_name='duels-answer-holder';set role service_role;select submit_duel_answer_v1(${u(1)},'${id}','${qs[2].id}','{"selected_option":"a"}',10,true);select pg_sleep(1.5);commit;`);
  await observe("select count(*) from pg_stat_activity where application_name='duels-answer-holder' and wait_event='PgSleep'",'answer holder');
  const waiting=sql(`set application_name='duels-answer-waiter';set role service_role;select submit_duel_answer_v1(${u(1)},'${id}','${qs[2].id}','{"selected_option":"b"}',0,false)`);
@@ -109,7 +112,7 @@ try {
  await assert.rejects(sql(`update duels set status='completed',completed_at=now() where id='${id}'`),/Completion requires/);
  for(let n=4;n<10;n++)await answerNext(1,id,n<9);assert.equal((await play(1,id)).nextPosition,null);assert.equal((await play(1,id)).status,'active');
  await assert.rejects(result(1,id),/not completed/);
- await assert.rejects(submitRaw(1,id,otherQ,{},true),/Expected next question/);
+ await assert.rejects(submitRaw(1,id,otherQ,{},true),/Expected (presented )?next question/);
  for(let n=1;n<10;n++)await answerNext(2,id,n<6);
  assert.equal((await play(1,id)).status,'completed');const r=await result(1,id);assert.equal(r.challengerScore,8);assert.equal(r.opponentScore,6);assert.equal(r.winner,'challenger');assert.equal(r.questions.length,10);assert.ok(r.questions.every(q=>q.correctAnswer.correct_option_id==='a' && q.explanation));
  assert.doesNotMatch(JSON.stringify(r),/00000000|email/);await assert.rejects(result(3,id),/Forbidden/);
@@ -126,7 +129,7 @@ try {
  // Simultaneous last answers: lock holder and waiter both observed, then one completion.
  const third=await create();await respond('accept',third);
  for(let n=0;n<9;n++){await answerNext(1,third,n<7);await answerNext(2,third,n<7);}
- const last=(await play(1,third)).question.questionId;
+ const last=(await play(1,third)).question.questionId;await play(2,third);
  const finalHold=sql(`begin;set local application_name='duels-final-holder';set role service_role;select submit_duel_answer_v1(${u(1)},'${third}','${last}','{"selected_option":"b"}',10,false);select pg_sleep(1.5);commit;`);
  await observe("select count(*) from pg_stat_activity where application_name='duels-final-holder' and wait_event='PgSleep'",'final holder');
  const finalWait=sql(`set application_name='duels-final-waiter';set role service_role;select submit_duel_answer_v1(${u(2)},'${third}','${last}','{"selected_option":"b"}',0,false)`);
@@ -150,6 +153,66 @@ try {
  const createWait=sql(`set application_name='duels-create-waiter';set role service_role;select create_duel_v1(${u(2)},'Player_1')`);const rejected=assert.rejects(createWait,/Open duel exists/);
  await observe("select count(*) from pg_locks l join pg_stat_activity a on a.pid=l.pid where a.application_name='duels-create-waiter' and l.locktype='advisory' and not l.granted",'opposite create');await createHold;await rejected;
  const pending=await sql(`select id from duels where status='pending'`);await respond('cancel',pending);
+ // Timer: real wall-clock expiry, independent clocks, immutable refresh, and distinct connections.
+ const timed=await create();await respond('accept',timed);
+ assert.equal(await sql(`select count(*) from duel_question_presentations where duel_id='${timed}'`),'0');
+ const first=await play(1,timed),expiry=first.question.expiresAt;
+ assert.ok(Date.parse(expiry)-Date.parse(first.serverNow)>9000);
+ const timerStart=await sql(`select presented_at from duel_question_presentations where duel_id='${timed}'`);
+ await sql('select pg_sleep(4)');
+ assert.equal((await play(1,timed)).question.expiresAt,expiry);
+ assert.equal(await sql(`select presented_at from duel_question_presentations where duel_id='${timed}' and user_id=${u(1)}`),timerStart);
+ const tabs=await Promise.all(Array.from({length:8},()=>play(1,timed)));assert.ok(tabs.every(s=>s.question.expiresAt===expiry));
+ const independent=await play(2,timed);assert.ok(Date.parse(independent.question.expiresAt)>Date.parse(expiry)+3000);
+ assert.equal(await sql(`select count(*) from duel_question_presentations where duel_id='${timed}' and user_id=${u(1)}`),'1');
+ await assert.rejects(sql(`set role service_role;update duel_question_presentations set expires_at=now()+interval '1 hour'`),/permission denied/);
+ await assert.rejects(sql(`update duel_question_presentations set presented_at=now()`),/Immutable duel fact/);
+ await sql('select pg_sleep(6.1)');
+ // No browser callback ran. Late answer and lazy read race for exactly one timeout.
+ const timeoutRace=await Promise.all([submit(1,timed,first.question.questionId,{selected_option:'a'},0),...Array.from({length:8},()=>play(1,timed))]);
+ assert.equal(await sql(`select count(*)=1 and bool_and(not is_correct and answer_payload='{"timeout":true}'::jsonb and response_time_ms=10000) from duel_answers where duel_question_id='${first.question.questionId}' and user_id=${u(1)}`),'t');
+ const next=await play(1,timed);assert.equal(next.answeredCount,1);assert.equal(next.nextPosition,2);assert.notEqual(next.question.questionId,first.question.questionId);
+ assert.doesNotMatch(JSON.stringify(timeoutRace),/solution|explanation|is_correct|Score/);
+ // Hold duel lock past expiry: queued submits must use clock_timestamp AFTER lock.
+ const edge=await play(2,timed);const edgeQ=edge.question.questionId;
+ const delay=Math.max(0,(Date.parse(edge.question.expiresAt)-Date.now())/1000)+0.2;
+ const timerHold=sql(`begin;set local application_name='timer-holder';select id from duels where id='${timed}' for update;select pg_sleep(${delay});commit;`);
+ await observe("select count(*) from pg_stat_activity where application_name='timer-holder' and wait_event='PgSleep'",'timer holder');
+ const late=Promise.all(Array.from({length:8},()=>submit(2,timed,edgeQ,{selected_option:'a'},1)));
+ await timerHold;await late;
+ assert.equal(await sql(`select count(*)=1 and bool_and(not is_correct and answer_payload='{"timeout":true}'::jsonb) from duel_answers where duel_question_id='${edgeQ}' and user_id=${u(2)}`),'t');
+ // 8 lazy timeout readers; then consume questions 2..10 without client timers.
+ await sql('select pg_sleep(10.1)');
+ await Promise.all(Array.from({length:8},()=>play(1,timed)));
+ assert.equal((await play(1,timed)).answeredCount,2);
+ // Test-only trigger sets newly presented deadlines into the past, preserving the exact 10s interval.
+ await sql(`create function test_expired_presentation() returns trigger language plpgsql as $$ begin new.presented_at:=clock_timestamp()-interval '20 years';new.expires_at:=new.presented_at+interval '10 seconds';return new;end $$;
+ create trigger zz_test_expired before insert on duel_question_presentations for each row execute function test_expired_presentation();`);
+ // Existing Q3 was already served: wait for its original authoritative deadline.
+ await sql('select pg_sleep(10.1)');
+ for(let n=0;n<9;n++)await play(1,timed);
+ assert.equal((await play(1,timed)).answeredCount,10);assert.equal((await play(1,timed)).question,null);
+ // B's current question had no callback; resume resolves it as well.
+ const longAbsent=await play(2,timed);
+ await submit(2,timed,longAbsent.question.questionId,{selected_option:'a'},2147483647);
+ for(let n=0;n<11;n++)await play(2,timed);
+ await sql('drop trigger zz_test_expired on duel_question_presentations;drop function test_expired_presentation();');
+ const timedResult=await result(1,timed);assert.equal(timedResult.challengerScore,0);assert.equal(timedResult.opponentScore,0);assert.equal(timedResult.winner,'draw');
+ assert.ok(timedResult.questions.every(q=>q.ownAnswer.timeout));
+ assert.deepEqual(await learningSnapshot(),before);
+ // Other authoritative order: an answer commits after expiry but was decided before it.
+ const early=await create();await respond('accept',early);
+ const earlyQ=(await play(1,early)).question.questionId;
+ const earlyHolder=sql(`begin;set local application_name='timer-answer-first';set role service_role;select submit_duel_answer_v1(${u(1)},'${early}','${earlyQ}','{"selected_option":"a"}',2147483647,true);select pg_sleep(10.1);commit;`);
+ await observe("select count(*) from pg_stat_activity where application_name='timer-answer-first' and wait_event='PgSleep'",'early answer holder');
+ const lazyWaiter=sql(`set application_name='timer-timeout-waiter';set role service_role;select get_duel_play_state_v1(${u(1)},'${early}')`);
+ await observe("select count(*) from pg_stat_activity where application_name='timer-timeout-waiter' and wait_event_type='Lock'",'timeout reader behind answer');
+ await earlyHolder;const resumed=JSON.parse(await lazyWaiter);assert.equal(resumed.nextPosition,2);
+ assert.equal(await sql(`select count(*)=1 and bool_and(is_correct and not (answer_payload ? 'timeout') and response_time_ms between 0 and 10000) from duel_answers where duel_question_id='${earlyQ}' and user_id=${u(1)}`),'t');
+ for(let n=1;n<10;n++)await answerNext(1,early);await fill(2,early,10);
+ assert.equal((await result(1,early)).winner,'draw');
+ assert.deepEqual(await learningSnapshot(),before);
+ console.log('Timer PASS: actual 4s refresh/second tab, individual 10s clocks, late answer vs 8 timeout reads, 8 blocked boundary submits, 8 lazy reads, Q10 completion, forged time ignored, no callback, immutable presentation, 0 learning changes');
  // Rollback if catalog cannot supply all 7 domains; no partial duel or solutions.
  const counts=await sql('select (select count(*) from duels)||\',\'||(select count(*) from duel_questions)||\',\'||(select count(*) from duel_question_solutions)');
  await sql(`update interactions set validation_status='draft' where knowledge_node_id in(select n.id from knowledge_nodes n join chapters c on c.id=n.chapter_id join themes t on t.id=c.theme_id join domains d on d.id=t.domain_id where d.sort_order=7)`);
@@ -242,14 +305,14 @@ try {
  // Historic snapshots survive source edits; correction of earlier QCMs stays unchanged.
  assert.deepEqual(await result(1,id),r);
  // Browser permissions on populated tables and every trusted RPC.
- for(const role of ['anon','authenticated','service_role'])for(const table of ['duels','duel_questions','duel_question_solutions','duel_answers'])await assert.rejects(sql(`set role ${role}; select * from ${table}`),/permission denied/);
- assert.equal(await sql(`select bool_and(relrowsecurity) from pg_class where relname in ('duels','duel_questions','duel_question_solutions','duel_answers')`),'t');
- assert.equal(await sql(`select count(*) from pg_policies where tablename in ('duels','duel_questions','duel_question_solutions','duel_answers')`),'0');
+ for(const role of ['anon','authenticated','service_role'])for(const table of ['duels','duel_questions','duel_question_solutions','duel_answers','duel_question_presentations'])await assert.rejects(sql(`set role ${role}; select * from ${table}`),/permission denied/);
+ assert.equal(await sql(`select bool_and(relrowsecurity) from pg_class where relname in ('duels','duel_questions','duel_question_solutions','duel_answers','duel_question_presentations')`),'t');
+ assert.equal(await sql(`select count(*) from pg_policies where tablename in ('duels','duel_questions','duel_question_solutions','duel_answers','duel_question_presentations')`),'0');
  assert.equal(await sql(`select count(*) from pg_proc p cross join lateral aclexplode(p.proacl) a where p.pronamespace='public'::regnamespace and p.proname like '%duel%v1' and a.privilege_type='EXECUTE' and a.grantee not in(p.proowner,'service_role'::regrole::oid)`),'0');
  for(const role of ['anon','authenticated'])await assert.rejects(sql(`set role ${role}; select get_duel_answer_context_v1(${u(1)},'${id}','${qs[0].id}')`),/permission denied/);
  // Catalog-driven overload audit: nine entrypoints, six helpers, exactly one signature each.
  const functions=JSON.parse(await sql(`select jsonb_agg(jsonb_build_object('name',p.proname,'signature',p.oid::regprocedure::text,'owner',pg_get_userbyid(p.proowner),'definer',p.prosecdef,'path',p.proconfig) order by p.proname) from pg_proc p where p.pronamespace='public'::regnamespace and p.proname like '%duel%v1'`));
- assert.equal(functions.length,15);assert.equal(new Set(functions.map(f=>f.name)).size,15);
+ assert.equal(functions.length,17);assert.equal(new Set(functions.map(f=>f.name)).size,17);
  assert.ok(functions.every(f=>f.definer&&f.owner==='postgres'));
  const entrypoints=['create_duel','accept_duel','decline_duel','cancel_duel','submit_duel_answer','get_duels_overview','get_duel_play_state','get_duel_result','get_duel_answer_context'];
  for(const f of functions)for(const role of ['anon','authenticated','service_role']) {

@@ -26,7 +26,8 @@ registerHooks({ resolve(specifier, context, next) {
     import * as actions from ${JSON.stringify(new URL("../app/protected/friends/actions.ts", import.meta.url).href)};
     export const {refreshFriendsV1,sendFriendV1,acceptFriendV1,declineFriendV1,cancelFriendV1,removeFriendUiV1}=actions;
     export async function searchFriendsV1(query){if(globalThis.friendsUiTest.searchTransportError)throw Error('Transport interrupted');return actions.searchFriendsV1(query);}`;
-  if (specifier === "next/navigation") source = "export const usePathname=()=>'/protected/friends';";
+  if (specifier === "next/navigation") source = "export const usePathname=()=>'/protected/friends'; export const useRouter=()=>({push(){},refresh(){}});";
+  if (specifier === "@/app/protected/duels/actions") source = "export async function createDuelActionV1(){return {ok:true,message:\"Invitation envoyée !\"}}";
   if (specifier === "next/cache") source = "export const revalidatePath=p=>globalThis.friendsUiTest.revalidated.push(p);";
   if (specifier === "@/lib/social/friends-v1") source = `
     const s=globalThis.friendsUiTest;
@@ -62,8 +63,8 @@ function render(values: unknown[] = [], initialOverview: unknown = overview) {
   return renderToStaticMarkup(React.createElement(FriendsOverview, { initialOverview } as never));
 }
 const html = render([overview, "Pla", candidates, true, null, "", false]);
-for (const text of ["Trouver un ami", "Ajouter", "Demande envoyée", "Demande reçue", "Accepter", "Refuser", "Annuler", "Retirer", "Défier", "Bientôt disponible", "Mes amis", "En attente"]) assert.ok(html.includes(text), text);
-assert.match(html, /friends.webp/); assert.match(html, /<button[^>]*disabled=""[^>]*aria-label="Défier/);
+for (const text of ["Trouver un ami", "Ajouter", "Demande envoyée", "Demande reçue", "Accepter", "Refuser", "Annuler", "Retirer", "Défier", "Mes amis", "En attente"]) assert.ok(html.includes(text), text);
+assert.match(html, /friends.webp/); assert.match(html, /<button[^>]*aria-label="Défier/); assert.doesNotMatch(html, /<button[^>]*disabled=""[^>]*aria-label="Défier/);
 assert.doesNotMatch(html, />none<|outgoing_pending|incoming_pending|email|phone|display_name|user_metadata|service_role|actorId|auth UUID|solution|secret|87654321-4321/);
 assert.match(html, /for="friend-username"/); assert.match(html, /autocomplete="off"/i); assert.match(html, /aria-live="polite"/); assert.match(html, /focus-visible:ring/);
 for (const query of ["", "a", "ab"]) assert.match(render([overview, query]), /<button[^>]*type="submit"[^>]*disabled=""/);
@@ -72,21 +73,21 @@ assert.match(render([overview, "Pla", [], false, "La recherche est indisponible.
 assert.match(render([overview, "Pla", candidates, true, null, "", true]), /Un instant/);
 assert.match(render([], {received: [], sent: [], friends: []}), /Aucune demande pour le moment/);
 assert.match(render([], null), /Réessayer/);
-console.log("PASS rendered states: relations and all controls, loading/empty/error, disabled challenge, public HTML, labels/live/focus/touch");
+console.log("PASS rendered states: relations and all controls, loading/empty/error, active challenge, public HTML, labels/live/focus/touch");
 const navSource = read("components/product-navigation-v1.tsx");
 const { ProductNavigationLinksV1, PRODUCT_DESTINATIONS_V1 } = await import("../components/product-navigation-v1.tsx");
 const nav = renderToStaticMarkup(React.createElement(ProductNavigationLinksV1, {pathname: "/protected/friends"}));
-assert.equal(PRODUCT_DESTINATIONS_V1.length, 6); assert.match(nav, /friends.webp/); assert.match(nav, /<a(?=[^>]*href="\/protected\/friends")(?=[^>]*aria-current="page")[^>]*>/);
-assert.match(nav, /grid-cols-5/); assert.doesNotMatch(nav, /grid-cols-7|href="\/protected\/duels"/);
+assert.equal(PRODUCT_DESTINATIONS_V1.length, 7); assert.match(nav, /friends.webp/); assert.match(nav, /<a(?=[^>]*href="\/protected\/friends")(?=[^>]*aria-current="page")[^>]*>/);
+assert.match(nav, /grid-cols-5/); assert.doesNotMatch(nav, /grid-cols-7/);
 assert.equal((nav.match(/class="product-navigation-item flex /g) ?? []).length, 5);
-assert.equal((nav.match(/class="product-navigation-item hidden lg:flex/g) ?? []).length, 2);
-for (const contract of [/DropdownMenuTrigger asChild/, /DropdownMenuContent side="top"/, /DropdownMenuItem disabled/, /Duels/, /Bientôt/, /slice\(4\)/, /min-h-11/, /safe-area-inset-bottom/, /lg:w-\[232px\]/]) assert.match(navSource, contract);
+assert.equal((nav.match(/class="product-navigation-item hidden lg:flex/g) ?? []).length, 3);
+for (const contract of [/DropdownMenuTrigger asChild/, /DropdownMenuContent side="top"/, /Duels/, /slice\(4\)/, /min-h-11/, /safe-area-inset-bottom/, /lg:w-\[232px\]/]) assert.match(navSource, contract);
 assert.ok(existsSync("app/protected/friends/page.tsx"));
 const ui = read("components/friends/friends-overview.tsx"), server = read("app/protected/friends/actions.ts");
 assert.match(ui, /locked.current = true/); assert.match(ui, /version !== generation.current/);
-assert.doesNotMatch(ui + server, /lucide|createDuel|actorId|\.rpc\(|supabase|service_role|email|user_metadata/);
+assert.doesNotMatch(ui + server, /lucide|actorId|\.rpc\(|supabase|service_role|email|user_metadata/);
 assert.match(read("app/protected/friends/page.tsx"), /requirePlayerEntryV1\("\/protected\/friends"\)/);
-console.log("PASS shell: six desktop links, five visible mobile items, Plus Radix menu (focus/Escape/outside dismissal), disabled Duels, safe area and no duel engine");
+console.log("PASS shell: seven desktop links, five visible mobile items, Plus Radix menu (focus/Escape/outside dismissal), active Duels, safe area and server action boundary");
 
 
 // Execute the real client handlers with persistent state/refs and delayed server replies.

@@ -32,16 +32,16 @@ registerHooks({resolve(specifier,context,next) {
 }});
 const d=await import('../lib/social/duels-v1.ts');
 const secret = {auth_uuid:actorId,email:'PRIVATE',solution_payload_snapshot:{secret:'PRIVATE'},explanation:'PRIVATE',opponentAnswer:'PRIVATE',is_correct:true};
-state.data={duelId,opponentUsername:'Player_2',status:'active',answeredCount:4,nextPosition:5,...secret,question:{questionId,position:5,interactionType:'qcm',prompt:'Question',...secret,publicPayload:{...secret,options:[{id:'a',label:'Alpha',...secret}]}}};
+state.data={duelId,opponentUsername:'Player_2',serverNow:new Date().toISOString(),status:'active',answeredCount:4,nextPosition:5,...secret,question:{questionId,expiresAt:new Date(Date.now()+10000).toISOString(),position:5,interactionType:'qcm',prompt:'Question',...secret,publicPayload:{...secret,options:[{id:'a',label:'Alpha',...secret}]}}};
 const play=await d.getDuelPlayStateV1(duelId);
 assert.equal(play.nextPosition,5); assert.doesNotMatch(JSON.stringify(play),/PRIVATE|00000000-0000-0000-0000-000000000001|solution|explanation|is_correct|opponentAnswer/);
 state.data={recorded:true,...secret};
 assert.deepEqual(await d.submitDuelAnswerV1(duelId,questionId,{selected_option:'a',p_actor_id:'forged',isCorrect:false}),{recorded:true});
 assert.equal(state.calls.at(-1)?.args.p_is_correct,true); assert.equal(state.calls.at(-1)?.args.p_actor_id,actorId);
 assert.deepEqual(await d.submitDuelAnswerV1(duelId,questionId,{selected_option:'b'}),{recorded:true}); assert.equal(state.calls.at(-1)?.args.p_is_correct,false);
-state.data={received:[{duelId,opponentUsername:'Player_2',status:'pending',...secret}],toPlay:[],waiting:[],completed:[],...secret};
+state.data={received:[{duelId,opponentUsername:'Player_2',status:'pending',answeredCount:0,...secret}],toPlay:[],waiting:[],completed:[],...secret};
 assert.doesNotMatch(JSON.stringify(await d.getDuelsOverviewV1()),/PRIVATE|00000000-0000-0000-0000-000000000001/);
-state.data={duelId,challengerUsername:'Player_1',opponentUsername:'Player_2',challengerScore:7,opponentScore:7,...secret,questions:Array.from({length:10},(_,i)=>({position:i+1,interactionType:'qcm',prompt:'Question',publicPayload:{options:[{id:'a',label:'Alpha'}]},correctAnswer:{correct_option_id:'a',auth_uuid:actorId},explanation:'Correction',auth_uuid:actorId}))};
+state.data={duelId,challengerUsername:'Player_1',opponentUsername:'Player_2',myRole:'challenger',challengerScore:7,opponentScore:7,...secret,questions:Array.from({length:10},(_,i)=>({position:i+1,interactionType:'qcm',prompt:'Question',publicPayload:{options:[{id:'a',label:'Alpha'}]},ownAnswer:{selected_option:'a'},correctAnswer:{correct_option_id:'a',auth_uuid:actorId},explanation:'Correction',auth_uuid:actorId}))};
 assert.equal((await d.getDuelResultV1(duelId)).winner,'draw'); assert.doesNotMatch(JSON.stringify(await d.getDuelResultV1(duelId)),/00000000-0000-0000-0000-000000000001|PRIVATE/);
 for(const [fn,expected] of [[d.acceptDuelV1,'active'],[d.declineDuelV1,'declined'],[d.cancelDuelV1,'cancelled']] as const){state.data=expected;assert.equal(await fn(duelId),expected);}
 state.data={duelId,status:'pending',...secret};assert.deepEqual(await d.createDuelV1('Player_2'),{duelId,status:'pending'});
@@ -73,8 +73,8 @@ await assert.rejects(()=>d.submitDuelAnswerV1(duelId,questionId,{selected_option
 const duelSource=readFileSync('lib/social/duels-v1.ts','utf8');
 assert.match(duelSource,/import "server-only"/);assert.doesNotMatch(duelSource,/export.*get_duel_answer_context/);
 const consumers=execFileSync('rg',['-l','duels-v1|get_duel_answer_context_v1|submit_duel_answer_v1','app','components','lib'],{encoding:'utf8'}).trim().split('\n');
-assert.deepEqual(consumers,['lib/social/duels-v1.ts']);
-console.log('Controlled malformed UUIDs/time/payload/formats, SQL error redaction, server-only boundary passed (no browser endpoint exists yet)');
+for(const file of consumers){const source=readFileSync(file,'utf8');if(source.includes('\"use client\"'))assert.match(source,/import type .*duels-v1/);}
+console.log('Controlled malformed UUIDs/time/payload/formats, SQL error redaction, server-only boundary passed (UI imports types only)');
 state.user=null;
 for(const fn of [()=>d.createDuelV1('Player_2'),()=>d.acceptDuelV1(duelId),()=>d.declineDuelV1(duelId),()=>d.cancelDuelV1(duelId),()=>d.getDuelsOverviewV1(),()=>d.getDuelPlayStateV1(duelId),()=>d.getDuelResultV1(duelId),()=>d.submitDuelAnswerV1(duelId,questionId,{})]){const n=state.calls.length;await assert.rejects(fn());assert.equal(state.calls.length,n);}
 for(const file of ['lib/social/duels-v1.ts','supabase/migrations/20261005170000_duels_v1.sql']) {

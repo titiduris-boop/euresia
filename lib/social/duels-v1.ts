@@ -4,6 +4,8 @@ import { createAdminClient } from "@/lib/supabase/admin";
 import { validateAnswer } from "@/lib/learning/answer-validation-v1";
 
 export const QUESTION_COUNT = 10;
+export const QUESTION_TIME_LIMIT_SECONDS = 10;
+function timestamp(value: unknown): string { const text = string(value); if (!Number.isFinite(Date.parse(text))) throw failure(); return text; }
 export type DuelStatusV1 = "pending" | "active" | "completed" | "declined" | "cancelled";
 type JsonObject = Record<string, unknown>;
 const uuid = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
@@ -71,7 +73,7 @@ export async function getDuelsOverviewV1() {
     if (!Array.isArray(value)) throw failure();
     return value.map(item => {
       const row = object(item);
-      return { duelId: id(row.duelId), opponentUsername: name(row.opponentUsername), status: status(row.status) };
+      return { duelId: id(row.duelId), opponentUsername: name(row.opponentUsername), status: status(row.status), answeredCount: integer(row.answeredCount, 0, 10), myScore: row.status !== "completed" || row.myScore == null ? null : integer(row.myScore, 0, 10), theirScore: row.status !== "completed" || row.theirScore == null ? null : integer(row.theirScore, 0, 10) };
     });
   }
   return { received: items(data.received), toPlay: items(data.toPlay), waiting: items(data.waiting), completed: items(data.completed) };
@@ -87,9 +89,9 @@ export async function getDuelPlayStateV1(duelId: string) {
     const q = object(row.question);
     const type = interactionType(q.interactionType);
     if (integer(q.position, 1, QUESTION_COUNT) !== nextPosition || row.nextPosition !== nextPosition) throw failure();
-    question = { questionId: id(q.questionId), position: nextPosition, interactionType: type, prompt: string(q.prompt), publicPayload: publicPayload(q.publicPayload, type) };
+    question = { questionId: id(q.questionId), position: nextPosition, interactionType: type, prompt: string(q.prompt), publicPayload: publicPayload(q.publicPayload, type), expiresAt: timestamp(q.expiresAt) };
   }
-  return { duelId: id(row.duelId), opponentUsername: name(row.opponentUsername), status: duelStatus, answeredCount, nextPosition, question };
+  return { duelId: id(row.duelId), opponentUsername: name(row.opponentUsername), status: duelStatus, answeredCount, nextPosition, question, serverNow: timestamp(row.serverNow) };
 }
 /** No actor, verdict or solution is accepted from the caller. A retry returns only acknowledgement. */
 export async function submitDuelAnswerV1(duelId: string, questionId: string, answerPayload: JsonObject, responseTimeMs: number | null = null) {
@@ -105,6 +107,7 @@ export async function submitDuelAnswerV1(duelId: string, questionId: string, ans
   if ((type === "qcm" && (typeof answer.selected_option !== "string" || !answer.selected_option.trim())) ||
       (type === "true_false" && typeof answer.value !== "boolean") ||
       (type === "short_answer" && typeof answer.value !== "string")) throw failure();
+  answer = type === "qcm" ? { selected_option: answer.selected_option } : { value: answer.value };
   const isCorrect = validateAnswer(type, answer, object(context.solution));
   const row = object(await rpc(actorId, "submit_duel_answer_v1", { p_duel_id: duelId, p_duel_question_id: questionId, p_answer_payload: answer, p_response_time_ms: responseTimeMs, p_is_correct: isCorrect }));
   if (row.recorded !== true) throw failure();
@@ -115,7 +118,7 @@ export async function getDuelResultV1(duelId: string) {
   const row = object(await rpc(await actor(), "get_duel_result_v1", { p_duel_id: duelId }));
   const a = integer(row.challengerScore, 0, QUESTION_COUNT), b = integer(row.opponentScore, 0, QUESTION_COUNT);
   if (!Array.isArray(row.questions) || row.questions.length !== QUESTION_COUNT) throw failure();
-  return { duelId: id(row.duelId), challengerUsername: name(row.challengerUsername), opponentUsername: name(row.opponentUsername), challengerScore: a, opponentScore: b,
+  return { duelId: id(row.duelId), challengerUsername: name(row.challengerUsername), opponentUsername: name(row.opponentUsername), challengerScore: a, opponentScore: b, myRole: row.myRole === "challenger" ? "challenger" as const : row.myRole === "opponent" ? "opponent" as const : (() => { throw failure(); })(),
     winner: a > b ? "challenger" as const : b > a ? "opponent" as const : "draw" as const,
     questions: row.questions.map((item, index) => {
       const q = object(item), type = interactionType(q.interactionType), solution = object(q.correctAnswer);
@@ -129,6 +132,11 @@ export async function getDuelResultV1(duelId: string) {
         if (!Array.isArray(solution.accepted_answers)) throw failure();
         correctAnswer = { accepted_answers: solution.accepted_answers.map(string) };
       }
-      return { position: index + 1, prompt: string(q.prompt), interactionType: type, publicPayload: publicPayload(q.publicPayload, type), correctAnswer, explanation: q.explanation === null ? null : string(q.explanation) };
+      const own = object(q.ownAnswer);
+      const ownAnswer = own.timeout === true ? { timeout: true } : type === "qcm" ? { selected_option: string(own.selected_option) } : type === "true_false" ? { value: own.value === true } : { value: string(own.value) };
+      return { ownAnswer, position: index + 1, prompt: string(q.prompt), interactionType: type, publicPayload: publicPayload(q.publicPayload, type), correctAnswer, explanation: q.explanation === null ? null : string(q.explanation) };
     }) };
 }
+
+export type DuelPlayStateV1 = Awaited<ReturnType<typeof getDuelPlayStateV1>>;
+export type DuelsOverviewV1 = Awaited<ReturnType<typeof getDuelsOverviewV1>>;
