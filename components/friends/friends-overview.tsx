@@ -111,7 +111,7 @@ export function FriendsOverview({ initialOverview, duelsOverview = null }: { ini
         })}</ul>
       </div>
     </Card>
-    {!overview ? <Card className="space-y-3 p-4"><p role="alert">Tes amis sont indisponibles pour le moment.</p><Button disabled={busy} onClick={() => void retry()}>Réessayer</Button></Card> : <>
+    {!overview ? <><Card className="space-y-3 p-4"><p role="alert">Tes amis sont indisponibles pour le moment.</p><Button disabled={busy} onClick={() => void retry()}>Réessayer</Button></Card><ReceivedDuelsSection overview={duelsOverview} /></> : <>
       <div className="grid gap-4 md:grid-cols-2">
         <Card className="space-y-3 p-4"><h2 className="text-lg font-semibold">Demandes d’amis <span className="text-brand-link">{overview.received.length}</span></h2>
           {overview.received.length === 0 ? <p className="text-muted-foreground">Aucune demande pour le moment.</p> : <ul className="space-y-2">{overview.received.map(request => <FriendRowV1 key={request.requestId} username={request.username}>{action("Accepter", request.username, acceptFriendV1, request.requestId)}{action("Refuser", request.username, declineFriendV1, request.requestId, true)}</FriendRowV1>)}</ul>}
