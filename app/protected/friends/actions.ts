@@ -22,7 +22,7 @@ export async function searchFriendsV1(query: string): Promise<FriendsSearchV1> {
 }
 async function feedback(operation: Promise<FriendMutationResultV1>): Promise<FriendsFeedbackV1> {
   const result = await operation;
-  revalidatePath("/protected/friends");
+  revalidatePath("/protected/social"); revalidatePath("/protected/friends"); revalidatePath("/protected/duels");
   return { message: FRIEND_MESSAGES_V1[result], overview: await refreshFriendsV1() };
 }
 export async function sendFriendV1(username: string) { return feedback(sendFriendRequestV1(username)); }

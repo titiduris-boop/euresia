@@ -10,7 +10,7 @@ registerHooks({ resolve(specifier, context, next) {
 } });
 const { ProductNavigationLinksV1, PRODUCT_DESTINATIONS_V1 } = await import("../components/product-navigation-v1.tsx");
 for (const { href } of PRODUCT_DESTINATIONS_V1) {
-  for (const pathname of [href, ...(href === "/protected" ? [] : [`${href}/detail`])]) {
+  for (const pathname of [href, ...(href === "/protected" ? [] : [href === "/protected/social" ? "/protected/duels/detail" : `${href}/detail`])]) {
     const html = renderToStaticMarkup(React.createElement(ProductNavigationLinksV1, { pathname }));
     assert.equal((html.match(/aria-current="page"/g) ?? []).length, 1);
     assert.match(html, new RegExp(`<a(?=[^>]*href="${href}")(?=[^>]*aria-current="page")[^>]*>`));
@@ -51,7 +51,7 @@ const neutral = renderToStaticMarkup(React.createElement(SidebarPlayerSummaryVie
 assert.match(neutral, />Profil</); assert.match(neutral, /Non classé/);
 const summary = React.createElement(SidebarPlayerSummaryViewV1, { username: "TitouanP1313", level: 1, rank: 4 });
 const shell = renderToStaticMarkup(React.createElement(ProductNavigationLinksV1, {}, summary));
-assert.equal((shell.match(/href=/g) ?? []).length, 8, "Logo plus seven desktop destinations");
+assert.equal((shell.match(/href=/g) ?? []).length, 7, "Logo plus six desktop destinations");
 assert.match(shell, /sidebar-player-slot hidden lg:mt-auto lg:block/);
 assert.ok(shell.indexOf("sidebar-player-summary") > shell.indexOf('href="/protected/league"'));
 const layout = readFileSync("app/protected/layout.tsx", "utf8");
@@ -67,7 +67,7 @@ assert.match(missionNav, /data-mode="desktop-only"/);
 assert.match(missionNav, /product-navigation-v1 hidden/);
 assert.match(missionNav, /lg:flex/);
 assert.doesNotMatch(missionNav, /aria-current/);
-assert.equal((missionNav.match(/href=/g) ?? []).length, 8);
+assert.equal((missionNav.match(/href=/g) ?? []).length, 7);
 const navCss = readFileSync("app/globals.css", "utf8");
 assert.match(navCss, /product-navigation-item:hover/);
 assert.match(navCss, /product-navigation-item\[aria-current="page"\]:hover/);
