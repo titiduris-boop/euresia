@@ -172,16 +172,23 @@ async function loadMission(missionId="mission-a",sessionId="session-a") {
   const page=MissionPage(props) as React.ReactElement<{children:React.ReactNode}>;
   const boundary=React.Children.toArray(page.props.children)[1] as React.ReactElement<{children:React.ReactElement}>;
   const child=boundary.props.children;
-  return await (child.type as (props: unknown)=>Promise<React.ReactElement<{resume:{missionRunId:string;answeredStepIds:string[]}}>>)(child.props);
+  return await (child.type as (props: unknown)=>Promise<React.ReactElement<{resume:{missionRunId:string;answeredStepIds:string[];answers:Array<{missionStepId:string;isCorrect:boolean}>}}>>)(child.props);
 }
-assert.deepEqual((await loadMission()).props.resume,{missionRunId:"run-a",answeredStepIds:["step-1"]});
+assert.deepEqual((await loadMission()).props.resume,{missionRunId:"run-a",answeredStepIds:["step-1"],answers:[{missionStepId:"step-1",isCorrect:true}]});
+memory.rows.attempts = [1, 2].map((n) => ({ id:`resume-${n}`,user_id:"player",mission_run_id:"run-a",mission_step_id:`step-${n}`,interaction_id:`interaction-${n+1}`,is_correct:true,created_at:`2026-10-01T00:00:0${n}Z` }));
+const { calculateMissionGameplayV2 } = await import("../lib/gamification/mission-gameplay-v2.ts");
+const restored = (await loadMission()).props.resume;
+assert.deepEqual(restored.answers.map(answer=>answer.isCorrect),[true,true]);
+assert.equal(calculateMissionGameplayV2(restored.answers.map(answer=>answer.isCorrect)).score,225);
+assert.equal(calculateMissionGameplayV2([...restored.answers.map(answer=>answer.isCorrect),false]).finalCombo,0);
+assert.equal(calculateMissionGameplayV2([...restored.answers.map(answer=>answer.isCorrect),false]).score,225);
 // Historical duplicate compatibility exercises the actual SSR page, not only the ranker.
 const savedRuns=structuredClone(memory.rows.mission_runs), savedAnswers=structuredClone(memory.rows.attempts);
 memory.rows.mission_runs.push({...memory.rows.mission_runs[0],id:"recent-empty",started_at:"2026-10-02T00:00:00Z"});
 memory.rows.attempts=steps.slice(1).map(step=>({id:`answer-${step.id}`,user_id:"player",mission_run_id:"run-a",mission_step_id:step.id,interaction_id:`interaction-${step.position}`,is_correct:false,created_at:"2026-10-01T00:00:00Z"}));
-assert.deepEqual((await loadMission()).props.resume,{missionRunId:"run-a",answeredStepIds:["step-1","step-2","step-3"]});
+assert.deepEqual((await loadMission()).props.resume,{missionRunId:"run-a",answeredStepIds:["step-1","step-2","step-3"],answers:[{missionStepId:"step-1",isCorrect:false},{missionStepId:"step-2",isCorrect:false},{missionStepId:"step-3",isCorrect:false}]});
 memory.rows.attempts=memory.rows.attempts.slice(1);
-assert.deepEqual((await loadMission()).props.resume,{missionRunId:"recent-empty",answeredStepIds:[]},"Responses after a gap cannot advance SSR position");
+assert.deepEqual((await loadMission()).props.resume,{missionRunId:"recent-empty",answeredStepIds:[],answers:[]},"Responses after a gap cannot advance SSR position");
 memory.rows.mission_runs.push({...savedRuns[0],id:"different-slot",session_slot_id:"other-slot",started_at:"2026-10-03T00:00:00Z"});
 assert.equal((await loadMission()).props.resume.missionRunId,"recent-empty","SSR isolates the current Express slot even within the same session/Mission");
 memory.rows.mission_runs=savedRuns;memory.rows.attempts=savedAnswers;
@@ -205,7 +212,8 @@ assert.match(read("components/express-session-continue.tsx"),/Retour à l&apos;a
 const mission=read("app/missions/[missionId]/page.tsx");
 for (const guard of ['.eq("user_id", user.id)', '.eq("engine_version", "v1")', 'currentSlot.mission_id !== missionId', 'validMissionJourneyStepsV1(steps)', 'canonicalMissionRunV1(resumeRuns, stepRows, answers, user.id, missionId)']) assert.ok(mission.includes(guard),guard);
 const runner=read("components/mission-runner.tsx");
-assert.match(runner,/window\.location\.replace[^;]+;\s*return;/);
+assert.match(runner,/window\.location\.replace\(`\/express\/continue\?sessionId=/);
+assert.match(runner,/session-mission-transition/);assert.match(runner,/window\.location\.replace\(`\/express\/continue\?sessionId=/);
 for (const type of ['"qcm"','"true_false"','"short_answer"']) assert.ok(runner.includes(type));
 assert.match(runner,/answerPending\.current/);assert.match(runner,/completionPending\.current/);assert.match(runner,/setStartRetry/);
 assert.match(read("components/learning/learning-card-v1.tsx"),/panel === 3 \? <ContinueButton/);

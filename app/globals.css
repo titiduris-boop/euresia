@@ -563,6 +563,9 @@
 @keyframes euresia-disclosure { from { opacity: 0; transform: translateY(-3px); } to { opacity: 1; transform: translateY(0); } }
 .mission-design-v1 .euresia-primary:active { transform: translateY(1px); }
 .mission-design-v1 .euresia-session-completion { background-image: radial-gradient(ellipse at top, color-mix(in srgb, var(--reward-gold) 10%, transparent), transparent 65%); }
+.gameplay-medal-gold { border-color: color-mix(in srgb, #d6a32a 55%, var(--foundation-border-color)); background-image: radial-gradient(ellipse at top, rgb(214 163 42 / 14%), transparent 66%); }
+.gameplay-medal-silver { border-color: color-mix(in srgb, #9aa5b1 60%, var(--foundation-border-color)); background-image: radial-gradient(ellipse at top, rgb(154 165 177 / 16%), transparent 66%); }
+.gameplay-medal-bronze { border-color: color-mix(in srgb, #a66a3f 55%, var(--foundation-border-color)); background-image: radial-gradient(ellipse at top, rgb(166 106 63 / 15%), transparent 66%); }
 @media (min-width: 768px) {
   .mission-focus { padding-top: 24px; }
   .mission-design-v1 .learning-v3 > div:last-child { align-items: flex-end; }

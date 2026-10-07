@@ -10,12 +10,12 @@ export function ExpressSessionSummary({ missions }: { missions: ExpressMissionSu
       <h2 id="session-summary-title" className="text-lg font-semibold">Ce que tu as travaillé</h2>
       <ol className="space-y-3">
         {missions.map((mission) => (
-          <li key={mission.position} className="space-y-2 rounded-lg border p-4">
+          <li key={mission.position} className="space-y-2 rounded-lg border p-3">
             <div className="flex flex-wrap items-center gap-2">
               <span className="text-xs text-muted-foreground">Mission {mission.position}</span>
               <Badge variant="outline">{getExpressIntention(mission.intention).label}</Badge>
             </div>
-            <p className="break-words font-medium">{mission.title}</p>
+            <div className="flex flex-wrap items-center justify-between gap-2"><p className="break-words font-medium">{mission.title}</p><span className="font-semibold">{mission.correctAnswers} / {mission.totalAnswers}</span></div>
           </li>
         ))}
       </ol>

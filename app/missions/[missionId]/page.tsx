@@ -338,7 +338,7 @@ async function MissionContent({
 
   // Restore position from this player's persisted answers, without replaying scored attempts.
   const selected = canonicalMissionRunV1(resumeRuns, stepRows, answers, user.id, missionId).selected;
-  const resume = selected ? { missionRunId: selected.run.id, answeredStepIds: selected.answeredStepIds } : null;
+  const resume = selected ? { missionRunId: selected.run.id, answeredStepIds: selected.answeredStepIds, answers: selected.answers } : null;
 
   return (
     <MissionRunner

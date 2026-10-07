@@ -50,6 +50,7 @@ const admin = {
       select() { return query; },
       eq(key: string, value: unknown) { rows = rows.filter((row) => row[key] === value); return query; },
       in(key: string, values: unknown[]) { rows = rows.filter((row) => values.includes(row[key])); return query; },
+      not(key: string, operator: string, value: unknown) { if (operator === "is" && value === null) rows = rows.filter((row) => row[key] !== null && row[key] !== undefined); return query; },
       order(key: string) { rows.sort((a, b) => String(a[key]).localeCompare(String(b[key]))); return query; },
       range(start: number, end: number) { rows = rows.slice(start, Math.min(end + 1, start + pageLimit)); return query; },
       single() { single = true; return query; },
@@ -81,6 +82,8 @@ function fixture(amounts = [15, 15, 15]) {
   tables.session_slots = [1, 2, 3].map((n) => ({ id: `slot-${n}`, learning_session_id: "session", position: n, intention: "discovery", mission_id: `mission-${n}`, status: "completed" }));
   tables.mission_runs = [1, 2, 3].map((n) => ({ id: `run-${n}`, user_id: "player", learning_session_id: "session", session_slot_id: `slot-${n}`, mission_id: `mission-${n}`, status: "completed", completed_at: "2026-09-30T12:00:00Z", correct_answers: n - 1, total_answers: 3 }));
   tables.missions = [1, 2, 3].map((n) => ({ id: `mission-${n}`, title: `Connaissance ${n}` }));
+  tables.mission_steps = [];
+  tables.attempts = [];
   tables.xp_events = amounts.flatMap((amount, i) => amount ? [{ id: `event-${i}`, user_id: "player", mission_run_id: `run-${i + 1}`, amount }] : []);
   tables.xp_events.push({ id: "historical", user_id: "player", mission_run_id: "old-run", amount: 50 });
   tables.xp_events.push({ id: "foreign", user_id: "other-player", mission_run_id: "run-1", amount: 500 });
@@ -99,6 +102,7 @@ assert.equal(result.totalXp, 95);
 assert.equal(result.playerProgress.level, 1);
 assert.equal(result.playerProgress.xpRemaining, 5);
 assert.equal(result.missions.length, 3);
+assert.deepEqual(result.gameplay, { score: 0, accuracy: 0, bestCombo: 0, medal: null, perfect: false });
 assert.deepEqual(result.streak, { currentStreak: 3, longestStreak: 8, lastActiveDate: "2026-09-30" });
 assert.deepEqual(await (await next(request({ sessionId: "session" }))).json(), result);
 assert.equal(writes, 0, "Bilan retries must not write rewards or session state");
@@ -119,6 +123,19 @@ assert.equal(historical.playerProgress.level, 2);
 assert.equal(historical.playerProgress.xpIntoLevel, 30);
 assert.equal(tables.xp_events[0].amount, 50);
 console.log("✅ Historical rewards included unchanged, level derives from actual total");
+
+fixture();
+tables.mission_steps = [1, 2, 3].flatMap(mission => [2, 3, 4].map(position => ({ id: `step-${mission}-${position}`, mission_id: `mission-${mission}`, position, role: position === 4 ? "challenge" : "comprehension" })));
+const orderedAnswers = [[true, true, false], [true, true, true], [false, true, true]].flat();
+tables.attempts = orderedAnswers.map((is_correct, index) => {
+  const slot = Math.floor(index / 3) + 1;
+  const step = index % 3 + 2;
+  return { id: `attempt-${index}`, user_id: "player", mission_run_id: `run-${slot}`, mission_step_id: `step-${slot}-${step}`, is_correct, created_at: `2026-10-${String(9 - index).padStart(2, "0")}` };
+});
+const gameplayResult = await (await next(request({ sessionId: "session" }))).json();
+assert.deepEqual(gameplayResult.gameplay, { score: 825, accuracy: 78, bestCombo: 3, medal: "silver", perfect: false });
+assert.deepEqual((await (await next(request({ sessionId: "session" }))).json()).gameplay, gameplayResult.gameplay);
+console.log("✅ Gameplay reconstruction follows slot/step positions across retries and Mission boundaries");
 
 // A custom PostgREST cap below the requested page size must not truncate XP.
 fixture();
