@@ -1,9 +1,75 @@
 import Link from "next/link";
+import { ArrowRight, Check, Medal } from "lucide-react";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
+
+type DailyChallengeStatus = "available" | "active" | "completed" | "unavailable";
+
 export function DailyChallengeCardV1({ status = "available", score, medal }: { status?: string; score?: number; medal?: string | null }) {
- const label = status === "unavailable" ? "Indisponible" : status === "completed" ? "Terminé" : status === "active" ? "En cours" : "Disponible";
- const cta = status === "unavailable" ? "Réessayer" : status === "completed" ? "Voir le résultat" : status === "active" ? "Reprendre" : "Jouer";
- const summary = status === "unavailable" ? "Le défi ne peut pas être chargé pour le moment." : status === "completed" ? `Score : ${score ?? "—"}${medal ? ` · ${medal}` : ""}` : "Une seule tentative, à ton rythme.";
- return <Card className="flex flex-col items-stretch justify-between gap-2 p-3 sm:flex-row sm:items-center sm:gap-3 sm:p-4" aria-label="Défi du jour"><div className="min-w-0"><p className="euresia-eyebrow text-xs">DÉFI DU JOUR</p><h2 className="mt-1 text-base font-bold sm:text-lg">7 questions, 7 domaines</h2><p className={`${status === "completed" ? "" : "hidden lg:block"} text-sm text-muted-foreground`}>{summary}</p></div><div className="flex shrink-0 items-center justify-between gap-2 sm:gap-3"><span className="text-sm font-semibold">{label}</span><Button asChild variant="secondary" className="min-h-11 px-4"><Link href="/protected/daily-challenge">{cta}</Link></Button></div></Card>;
+  const normalizedStatus: DailyChallengeStatus = ["available", "active", "completed", "unavailable"].includes(status)
+    ? status as DailyChallengeStatus
+    : "available";
+  const label = {
+    available: "Disponible",
+    active: "En cours",
+    completed: "Terminé",
+    unavailable: "Indisponible",
+  }[normalizedStatus];
+  const cta = normalizedStatus === "unavailable" ? "Réessayer" : normalizedStatus === "completed" ? "Voir le résultat" : normalizedStatus === "active" ? "Reprendre" : "Jouer";
+  const rewardMedal = normalizedStatus === "completed" && ["Or", "Argent", "Bronze"].includes(medal ?? "") ? medal : null;
+  const medalTone = rewardMedal === "Or" ? "gold" : rewardMedal === "Argent" ? "silver" : rewardMedal === "Bronze" ? "bronze" : null;
+  const isUnavailable = normalizedStatus === "unavailable";
+
+  return (
+    <Card
+      className={`daily-challenge-card-v2 flex flex-col gap-3 p-3 sm:grid sm:grid-cols-[minmax(0,1fr)_auto] sm:items-center sm:gap-x-5 sm:gap-y-2 sm:p-4 ${isUnavailable ? "daily-challenge-card-unavailable" : ""} ${normalizedStatus === "completed" ? "daily-challenge-card-completed" : normalizedStatus === "active" ? "daily-challenge-card-active" : normalizedStatus === "available" ? "daily-challenge-card-available" : ""}`}
+      aria-label="Défi du jour"
+    >
+      <div className="flex min-w-0 flex-col gap-2 sm:col-start-1 sm:row-span-2">
+        <div className="flex items-start justify-between gap-2">
+          <div className="min-w-0">
+            <p className="euresia-eyebrow text-xs">DÉFI DU JOUR</p>
+            <p className="mt-1 text-base font-bold sm:text-lg">7 questions, 7 domaines</p>
+          </div>
+          {normalizedStatus !== "completed" && (
+            <span className="daily-challenge-status-pill">{label}</span>
+          )}
+        </div>
+
+        {isUnavailable ? (
+          <p className="text-sm text-muted-foreground">Le défi ne peut pas être chargé pour le moment.</p>
+        ) : normalizedStatus !== "completed" ? (
+          <p className="hidden text-sm text-muted-foreground lg:block">Une seule tentative, à ton rythme.</p>
+        ) : null}
+      </div>
+
+      {normalizedStatus === "completed" && (
+        <div className="daily-challenge-reward flex min-h-14 items-center gap-3 sm:col-start-1 sm:row-start-3" aria-label="Résultat du défi">
+          {rewardMedal && medalTone && (
+            <span className={`daily-challenge-medallion daily-challenge-medallion-${medalTone}`} aria-label={`Médaille ${rewardMedal}`}>
+              <span className="daily-challenge-medallion-face"><Medal className="size-5" strokeWidth={2.25} aria-hidden="true" /></span>
+              <span className="daily-challenge-medallion-label">{rewardMedal}</span>
+            </span>
+          )}
+          <span className="daily-challenge-score">{score ?? "—"}<span>pts</span></span>
+        </div>
+      )}
+
+      <div className="daily-challenge-actions sm:col-start-2 sm:row-span-3 sm:row-start-1">
+        {normalizedStatus === "completed" && (
+          <span className="daily-challenge-status-completed">
+            <Check className="size-4" aria-hidden="true" />
+            <span>{label}</span>
+          </span>
+        )}
+        <Button
+          asChild
+          variant="secondary"
+          className={`daily-challenge-cta min-h-11 w-full shrink-0 px-4 sm:w-auto ${normalizedStatus === "available" || normalizedStatus === "active" ? "daily-challenge-cta-accent" : ""}`}
+        >
+          <Link href="/protected/daily-challenge">{cta}<ArrowRight className="ml-1 size-4" aria-hidden="true" /></Link>
+        </Button>
+      </div>
+    </Card>
+  );
 }

@@ -625,3 +625,44 @@
 .duel-progress::-webkit-progress-bar { background: hsl(var(--muted)); }
 .duel-progress::-webkit-progress-value { background: var(--primary-gradient); border-radius: 9999px; }
 .duel-progress::-moz-progress-bar { background: var(--primary-gradient); border-radius: 9999px; }
+
+.daily-challenge-card-v2 {
+  border-color: var(--border-glow);
+  background-color: var(--glass-surface);
+  background-image: radial-gradient(ellipse at 100% 0%, color-mix(in srgb, var(--cosmic-violet) 16%, transparent), transparent 62%), radial-gradient(ellipse at 0% 100%, color-mix(in srgb, var(--electric-blue) 9%, transparent), transparent 58%), linear-gradient(140deg, var(--glass-surface), var(--deep-surface));
+  box-shadow: var(--shadow-card), 0 0 22px color-mix(in srgb, var(--cosmic-violet) 10%, transparent);
+}
+.daily-challenge-card-completed { border-color: color-mix(in srgb, var(--reward-gold) 34%, var(--border-glow)); background-image: radial-gradient(ellipse at 4% 100%, color-mix(in srgb, var(--reward-gold) 10%, transparent), transparent 45%), radial-gradient(ellipse at 100% 0%, color-mix(in srgb, var(--cosmic-violet) 15%, transparent), transparent 62%), linear-gradient(140deg, var(--glass-surface), var(--deep-surface)); box-shadow: var(--shadow-elevated), 0 0 24px color-mix(in srgb, var(--reward-gold) 8%, transparent); }
+.daily-challenge-card-active { border-color: color-mix(in srgb, var(--electric-blue) 38%, var(--border-glow)); }
+.daily-challenge-card-unavailable { background-image: linear-gradient(140deg, var(--glass-surface), var(--deep-surface)); box-shadow: var(--shadow-card); }
+.daily-challenge-status-pill {
+  display: inline-flex;
+  min-height: 26px;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 4px;
+  border: 1px solid var(--card-border);
+  border-radius: 9999px;
+  background: color-mix(in srgb, var(--card) 82%, transparent);
+  padding: 3px 9px;
+  color: var(--muted-foreground);
+  font-size: 0.75rem;
+  font-weight: 650;
+  line-height: 1rem;
+}
+.daily-challenge-status-completed { display: inline-flex; min-height: 44px; flex: 0 0 auto; align-items: center; justify-content: center; gap: 7px; border: 1px solid color-mix(in srgb, var(--cosmic-violet) 38%, var(--card-border)); border-radius: var(--radius-control); background: color-mix(in srgb, var(--cosmic-violet) 13%, var(--foundation-surface-elevated)); padding: 0 14px; color: color-mix(in srgb, var(--cosmic-violet) 72%, var(--foreground)); font-size: 0.875rem; font-weight: 700; line-height: 1; }
+.daily-challenge-actions { display: flex; width: 100%; flex-direction: column; gap: 8px; }
+@media (min-width: 640px) { .daily-challenge-actions { width: auto; flex-direction: row; align-items: center; justify-content: flex-end; gap: 10px; } }
+.daily-challenge-reward { width: fit-content; min-width: min(100%, 210px); border: 1px solid color-mix(in srgb, var(--reward-gold) 24%, var(--foundation-card-border-color)); border-radius: var(--radius-control); background: linear-gradient(110deg, color-mix(in srgb, var(--reward-gold) 8%, var(--deep-surface)), color-mix(in srgb, var(--cosmic-violet) 7%, var(--deep-surface))); padding: 7px 12px; }
+.daily-challenge-medallion { display: inline-flex; flex: 0 0 auto; flex-direction: column; align-items: center; gap: 1px; }
+.daily-challenge-medallion-face { display: grid; width: 36px; height: 36px; place-items: center; border: 2px solid currentColor; border-radius: 50%; background: radial-gradient(circle at 35% 28%, color-mix(in srgb, currentColor 32%, transparent), color-mix(in srgb, currentColor 12%, var(--deep-surface)) 72%); box-shadow: 0 0 12px color-mix(in srgb, currentColor 26%, transparent), inset 0 0 0 2px color-mix(in srgb, currentColor 18%, transparent); }
+.daily-challenge-medallion-gold { color: var(--reward-gold); }
+.daily-challenge-medallion-silver { color: #BAC8DD; }
+.daily-challenge-medallion-bronze { color: #D99B78; }
+.daily-challenge-medallion-label { color: currentColor; font-size: 0.625rem; font-weight: 850; letter-spacing: 0.08em; text-transform: uppercase; }
+.daily-challenge-score { color: var(--foreground); font-size: 1.55rem; font-weight: 800; letter-spacing: -0.04em; line-height: 1; }
+.daily-challenge-score span { margin-left: 5px; color: var(--reward-gold); font-size: 0.8rem; font-weight: 800; letter-spacing: 0.02em; }
+.daily-challenge-cta { border-color: color-mix(in srgb, var(--electric-blue) 28%, var(--foundation-card-border-color)); background: color-mix(in srgb, var(--foundation-surface-elevated) 82%, var(--deep-surface)); color: var(--foreground); transition: border-color var(--motion-fast), background-color var(--motion-fast), box-shadow var(--motion-fast), color var(--motion-fast); }
+.daily-challenge-cta-accent { border-color: color-mix(in srgb, var(--cosmic-violet) 42%, var(--electric-blue)); }
+@media (hover: hover) { .daily-challenge-cta:hover { border-color: color-mix(in srgb, var(--cosmic-violet) 55%, var(--electric-blue)); background: color-mix(in srgb, var(--cosmic-violet) 12%, var(--foundation-surface-elevated)); box-shadow: var(--glow-blue-violet); color: var(--foreground); } }
+@media (min-width: 640px) { .daily-challenge-card-v2:not(.daily-challenge-card-completed) { grid-template-rows: auto; } }
