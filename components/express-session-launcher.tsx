@@ -115,11 +115,11 @@ export function ExpressSessionLauncher({ variant = "default", hasActiveSession =
 
       <CardContent className={variant === "home" ? "flex flex-col gap-2 p-4 pt-0 text-sm leading-[1.45] lg:contents" : "space-y-5"}>
         <div className="space-y-2">
-          <p className={variant === "home" ? "max-w-sm text-muted-foreground lg:text-base" : "text-muted-foreground"}>
+          <p className={variant === "home" ? "hidden max-w-sm text-muted-foreground lg:block lg:text-base" : "text-muted-foreground"}>
             Quelques minutes pour revoir, consolider ou découvrir ce qui compte aujourd’hui.
           </p>
 
-          <p className={variant === "home" ? "text-xs leading-snug text-muted-foreground" : "text-sm text-muted-foreground"}>{hasActiveSession ? "Tu as déjà commencé. Reprends là où tu t’es arrêté." : null}</p>
+          <p className={variant === "home" ? "hidden text-xs leading-snug text-muted-foreground lg:block" : "text-sm text-muted-foreground"}>{hasActiveSession ? "Tu as déjà commencé. Reprends là où tu t’es arrêté." : null}</p>
         </div>
 
         <div className={variant === "home" ? "home-session-action flex flex-col gap-2 lg:col-start-2 lg:row-start-1 lg:row-span-2 lg:justify-center" : "space-y-3"}>
