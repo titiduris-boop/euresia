@@ -91,23 +91,25 @@ async function MissionContent({
 
   // Read the persisted intention for this user's V1 session.
   let sessionContext: ExpressMissionContext | null = null;
+  let sessionType: "express" | "review" = "express";
   let resumeSlotId: string | null = null;
   let sessionGameplayPrefixAnswers: boolean[] = [];
 
   if (sessionId) {
     const { data: session, error: sessionError } = await supabase
       .from("learning_sessions")
-      .select("id, status")
+      .select("id, status, session_type")
       .eq("id", sessionId)
       .eq("user_id", user.id)
-      .eq("session_type", "express")
+      .in("session_type", ["express", "review"])
       .eq("engine_version", "v1")
       .in("status", ["planned", "in_progress", "completed"])
       .maybeSingle();
 
     if (sessionError) throw new Error("Unable to load Express session");
     if (!session) redirect("/express");
-    if (session.status === "completed") redirect(`/express/continue?sessionId=${encodeURIComponent(sessionId)}`);
+    sessionType = session.session_type === "review" ? "review" : "express";
+    if (session.status === "completed") redirect(session.session_type === "review" ? `/review/continue?sessionId=${encodeURIComponent(sessionId)}` : `/express/continue?sessionId=${encodeURIComponent(sessionId)}`);
 
     const { data: slots, error: slotsError } = await supabase
       .from("session_slots")
@@ -118,7 +120,7 @@ async function MissionContent({
     if (slotsError || !slots) throw new Error("Unable to load Express context");
     const currentSlot = slots.find((slot) => slot.status !== "completed");
     if (!currentSlot || currentSlot.mission_id !== missionId) {
-      redirect(`/express/continue?sessionId=${encodeURIComponent(sessionId)}`);
+      redirect(session.session_type === "review" ? `/review/continue?sessionId=${encodeURIComponent(sessionId)}` : `/express/continue?sessionId=${encodeURIComponent(sessionId)}`);
     }
 
     resumeSlotId = currentSlot.id;
@@ -390,6 +392,7 @@ async function MissionContent({
       sessionId={sessionId}
       sessionContext={sessionContext}
       sessionGameplayPrefixAnswers={sessionGameplayPrefixAnswers}
+      sessionType={sessionType}
     />
   );
 }

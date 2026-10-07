@@ -28,7 +28,8 @@ for (const active of [false, true]) {
   assert.equal((html.match(/home-domain-card/g) ?? []).length, 7);
   assert.equal((html.match(/home-domain-icon/g) ?? []).length, 7);
   assert.equal((html.match(/<button/g) ?? []).length, 1);
-  assert.equal((html.match(/bg-primary/g) ?? []).length, 1, "Only session is primary");
+  assert.equal((html.match(/bg-primary/g) ?? []).length, 2, "Express and targeted review are the two primary actions");
+  assert.match(html, /href="\/protected\/review"[^>]*>Réviser maintenant/);
   assert.match(html, /home-session-card/);
   const mission = html.slice(html.indexOf('<section aria-label="Ta session Express"'), html.indexOf('</section>', html.indexOf('<section aria-label="Ta session Express"')));
   assert.match(mission, /lg:grid-cols-\[minmax\(0,1fr\)_200px\]/);

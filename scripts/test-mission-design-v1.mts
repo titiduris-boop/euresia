@@ -23,6 +23,7 @@ for (const name of ["startMission", "goNext", "completeMission", "submitAnswer"]
   const expected = original(path)
     .replace("(index) =>\n          index + 1,", "(index) =>\n          index === currentIndex ? index + 1 : index,")
     .replace("if (resume && resume.missionRunId !== startData.missionRunId) setCurrentIndex(0);", "if (resume && resume.missionRunId !== startData.missionRunId) { setCurrentIndex(0); setGameplayAnswers([]); }")
+    .replace("missionId:\n                    mission.id,\n\n                  timezone:", "missionId:\n                    mission.id,\n\n                  sessionId,\n\n                  timezone:")
     .replace("navigating = true;\n        window.location.replace(`/express/continue?sessionId=${encodeURIComponent(sessionId)}`);", "setMissionCompletion(completion);\n        setIsFinished(true);")
     .replace("    let navigating = false;\n", "")
     .replace("if (!navigating) {\n        completionPending.current = false;\n        setIsCompleting(false);\n      }", "completionPending.current = false;\n      setIsCompleting(false);")

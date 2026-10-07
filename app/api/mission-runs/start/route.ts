@@ -63,6 +63,7 @@ export async function POST(
 
     const {
       missionId,
+      sessionId = null,
       timezone = null,
     } = body;
 
@@ -79,6 +80,10 @@ export async function POST(
           status: 400,
         },
       );
+    }
+
+    if (sessionId !== null && typeof sessionId !== "string") {
+      return NextResponse.json({ error: "Invalid session id" }, { status: 400 });
     }
 
     if (
@@ -162,10 +167,7 @@ export async function POST(
     // 4. Validate Mission
     // ------------------------------------------------------
 
-    const [
-      { data: mission, error: missionError },
-      { data: activeSession, error: activeSessionError },
-    ] = await Promise.all([
+    const [{ data: mission, error: missionError }, activeSessionResult] = await Promise.all([
       admin
       .from("missions")
       .select("id")
@@ -178,36 +180,15 @@ export async function POST(
         "validated",
       )
       .single(),
-      admin
-      .from("learning_sessions")
-      .select(`
-        id,
-        status
-      `)
-      .eq(
-        "user_id",
-        user.id,
-      )
-      .eq(
-        "session_type",
-        "express",
-      )
-      .in(
-        "status",
-        [
-          "planned",
-          "in_progress",
-        ],
-      )
-      .order(
-        "created_at",
-        {
-          ascending: false,
-        },
-      )
-      .limit(1)
-      .maybeSingle(),
+      (async () => {
+        let query = admin.from("learning_sessions").select("id,status,session_type")
+          .eq("user_id", user.id).in("status", ["planned", "in_progress"]);
+        if (typeof sessionId === "string") query = query.eq("id", sessionId);
+        else query = query.eq("session_type", "express").order("created_at", { ascending: false }).limit(1);
+        return query.maybeSingle();
+      })(),
     ]);
+    const { data: activeSession, error: activeSessionError } = activeSessionResult;
     if (missionError || !mission) {
       return NextResponse.json({ error: "Mission not found" }, { status: 404 });
     }
@@ -229,6 +210,10 @@ export async function POST(
       );
     }
 
+    if (typeof sessionId === "string" && !activeSession) {
+      return NextResponse.json({ error: "Learning session not found" }, { status: 404 });
+    }
+
     let learningSessionId:
       string | null = null;
 
@@ -240,6 +225,9 @@ export async function POST(
     // ------------------------------------------------------
 
     if (activeSession) {
+      if (activeSession.session_type !== "express" && activeSession.session_type !== "review") {
+        return NextResponse.json({ error: "Unsupported session type" }, { status: 409 });
+      }
       const {
         data: activeSlot,
         error: slotError,
@@ -334,6 +322,9 @@ export async function POST(
 
         sessionSlotId =
           activeSlot.id;
+      }
+      if (typeof sessionId === "string" && !activeSlot) {
+        return NextResponse.json({ error: "Mission is not the next authorized session slot" }, { status: 409 });
       }
     }
 

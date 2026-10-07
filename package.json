@@ -7,6 +7,7 @@
     "lint": "eslint .",
     "test:learning-cards-v1": "node scripts/test-learning-cards-v1.mts",
     "test:session-engine": "node scripts/test-session-engine-v1.mjs",
+    "test:review-session-v1": "node scripts/test-review-session-v1.mts",
     "test:player-progression": "node scripts/test-player-progression-v1.mts",
     "test:home-design-v1": "node scripts/test-home-design-v1.mts",
     "test:home": "node scripts/test-home-v1.mts",
