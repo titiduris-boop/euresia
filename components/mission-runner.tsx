@@ -1112,12 +1112,10 @@ export function MissionRunner({
       const attempt =
         data as AttemptResponse;
 
+      setResult(attempt);
+
       const interactiveIndex = steps.slice(0, currentIndex + 1).filter(step => step.role !== "discovery").length - 1;
       setGameplayAnswers(previous => { const next = [...previous]; next[interactiveIndex] = attempt.isCorrect; return next; });
-
-      setResult(
-        attempt,
-      );
 
       setAttemptResults(
         (previous) => [
@@ -1136,7 +1134,7 @@ export function MissionRunner({
           (resolve) => {
             window.setTimeout(
               resolve,
-              900,
+              475,
             );
           },
         );

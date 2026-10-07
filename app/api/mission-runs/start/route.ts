@@ -22,9 +22,16 @@ function isValidTimezone(
   }
 }
 
+
+function withServerTiming(response: NextResponse, startedAt: number) {
+  response.headers.set("Server-Timing", `total;dur=${(performance.now() - startedAt).toFixed(1)}`);
+  return response;
+}
+
 export async function POST(
   request: Request,
 ) {
+  const startedAt = performance.now();
   try {
     // ------------------------------------------------------
     // 1. Authentication
@@ -43,7 +50,7 @@ export async function POST(
       userError ||
       !user
     ) {
-      return NextResponse.json(
+      return withServerTiming(NextResponse.json(
         {
           error:
             "Unauthorized",
@@ -51,7 +58,7 @@ export async function POST(
         {
           status: 401,
         },
-      );
+      ), startedAt);
     }
 
     // ------------------------------------------------------
@@ -71,7 +78,7 @@ export async function POST(
       typeof missionId !==
       "string"
     ) {
-      return NextResponse.json(
+      return withServerTiming(NextResponse.json(
         {
           error:
             "Invalid mission id",
@@ -79,11 +86,11 @@ export async function POST(
         {
           status: 400,
         },
-      );
+      ), startedAt);
     }
 
     if (sessionId !== null && typeof sessionId !== "string") {
-      return NextResponse.json({ error: "Invalid session id" }, { status: 400 });
+      return withServerTiming(NextResponse.json({ error: "Invalid session id" }, { status: 400 }), startedAt);
     }
 
     if (
@@ -91,7 +98,7 @@ export async function POST(
       typeof timezone !==
         "string"
     ) {
-      return NextResponse.json(
+      return withServerTiming(NextResponse.json(
         {
           error:
             "Invalid timezone",
@@ -99,11 +106,12 @@ export async function POST(
         {
           status: 400,
         },
-      );
+      ), startedAt);
     }
 
     const admin =
       createAdminClient();
+    let timezoneUpdate: Promise<{ error: { message: string } | null }> = Promise.resolve({ error: null });
 
     // ------------------------------------------------------
     // 3. Sync timezone
@@ -121,7 +129,7 @@ export async function POST(
           cleanTimezone,
         )
       ) {
-        return NextResponse.json(
+        return withServerTiming(NextResponse.json(
           {
             error:
               "Invalid timezone",
@@ -129,45 +137,20 @@ export async function POST(
           {
             status: 400,
           },
-        );
+        ), startedAt);
       }
 
-      const {
-        error: timezoneError,
-      } = await admin
+      timezoneUpdate = (async () => await admin
         .from("profiles")
-        .update({
-          timezone:
-            cleanTimezone,
-        })
-        .eq(
-          "id",
-          user.id,
-        );
-
-      if (timezoneError) {
-        console.error(
-          "Unable to update timezone",
-          timezoneError,
-        );
-
-        return NextResponse.json(
-          {
-            error:
-              "Unable to update timezone",
-          },
-          {
-            status: 500,
-          },
-        );
-      }
+        .update({ timezone: cleanTimezone })
+        .eq("id", user.id))();
     }
 
     // ------------------------------------------------------
     // 4. Validate Mission
     // ------------------------------------------------------
 
-    const [{ data: mission, error: missionError }, activeSessionResult] = await Promise.all([
+    const [{ data: mission, error: missionError }, activeSessionResult, timezoneResult] = await Promise.all([
       admin
       .from("missions")
       .select("id")
@@ -187,10 +170,15 @@ export async function POST(
         else query = query.eq("session_type", "express").order("created_at", { ascending: false }).limit(1);
         return query.maybeSingle();
       })(),
+      timezoneUpdate,
     ]);
     const { data: activeSession, error: activeSessionError } = activeSessionResult;
+    if (timezoneResult.error) {
+      console.error("Unable to update timezone", timezoneResult.error);
+      return withServerTiming(NextResponse.json({ error: "Unable to update timezone" }, { status: 500 }), startedAt);
+    }
     if (missionError || !mission) {
-      return NextResponse.json({ error: "Mission not found" }, { status: 404 });
+      return withServerTiming(NextResponse.json({ error: "Mission not found" }, { status: 404 }), startedAt);
     }
 
     if (activeSessionError) {
@@ -199,7 +187,7 @@ export async function POST(
         activeSessionError,
       );
 
-      return NextResponse.json(
+      return withServerTiming(NextResponse.json(
         {
           error:
             "Unable to start mission",
@@ -207,11 +195,11 @@ export async function POST(
         {
           status: 500,
         },
-      );
+      ), startedAt);
     }
 
     if (typeof sessionId === "string" && !activeSession) {
-      return NextResponse.json({ error: "Learning session not found" }, { status: 404 });
+      return withServerTiming(NextResponse.json({ error: "Learning session not found" }, { status: 404 }), startedAt);
     }
 
     let learningSessionId:
@@ -226,7 +214,7 @@ export async function POST(
 
     if (activeSession) {
       if (activeSession.session_type !== "express" && activeSession.session_type !== "review") {
-        return NextResponse.json({ error: "Unsupported session type" }, { status: 409 });
+        return withServerTiming(NextResponse.json({ error: "Unsupported session type" }, { status: 409 }), startedAt);
       }
       const {
         data: activeSlot,
@@ -269,7 +257,7 @@ export async function POST(
           slotError,
         );
 
-        return NextResponse.json(
+        return withServerTiming(NextResponse.json(
           {
             error:
               "Unable to start mission",
@@ -277,7 +265,7 @@ export async function POST(
           {
             status: 500,
           },
-        );
+        ), startedAt);
       }
 
       if (activeSlot) {
@@ -310,10 +298,10 @@ export async function POST(
           if (earlierSlots.some((slot) => !completedRuns.some((run) =>
             run.session_slot_id === slot.id && run.mission_id === slot.mission_id
           ))) {
-            return NextResponse.json(
+            return withServerTiming(NextResponse.json(
               { error: "Earlier Express missions must be completed first" },
               { status: 409 },
-            );
+            ), startedAt);
           }
         }
 
@@ -324,7 +312,7 @@ export async function POST(
           activeSlot.id;
       }
       if (typeof sessionId === "string" && !activeSlot) {
-        return NextResponse.json({ error: "Mission is not the next authorized session slot" }, { status: 409 });
+        return withServerTiming(NextResponse.json({ error: "Mission is not the next authorized session slot" }, { status: 409 }), startedAt);
       }
     }
 
@@ -349,7 +337,7 @@ export async function POST(
     }
 
     if (existingRun) {
-      return NextResponse.json({
+      return withServerTiming(NextResponse.json({
         missionRunId:
           existingRun.id,
 
@@ -367,7 +355,7 @@ export async function POST(
 
         resumed:
           true,
-      });
+      }), startedAt);
     }
 
     // ======================================================
@@ -463,7 +451,7 @@ export async function POST(
           racedRunError,
         );
 
-        return NextResponse.json(
+        return withServerTiming(NextResponse.json(
           {
             error:
               "Unable to start mission",
@@ -471,10 +459,10 @@ export async function POST(
           {
             status: 500,
           },
-        );
+        ), startedAt);
       }
 
-      return NextResponse.json({
+      return withServerTiming(NextResponse.json({
         missionRunId:
           racedRun.id,
 
@@ -492,7 +480,7 @@ export async function POST(
 
         resumed:
           true,
-      });
+      }), startedAt);
     }
 
     if (
@@ -504,7 +492,7 @@ export async function POST(
         missionRunError,
       );
 
-      return NextResponse.json(
+      return withServerTiming(NextResponse.json(
         {
           error:
             "Unable to start mission",
@@ -512,14 +500,14 @@ export async function POST(
         {
           status: 500,
         },
-      );
+      ), startedAt);
     }
 
     // ======================================================
     // 10. Response
     // ======================================================
 
-    return NextResponse.json({
+    return withServerTiming(NextResponse.json({
       missionRunId:
         missionRun.id,
 
@@ -537,14 +525,14 @@ export async function POST(
 
       resumed:
         false,
-    });
+    }), startedAt);
   } catch (error) {
     console.error(
       "Mission start API error",
       error,
     );
 
-    return NextResponse.json(
+    return withServerTiming(NextResponse.json(
       {
         error:
           "Internal server error",
@@ -552,6 +540,6 @@ export async function POST(
       {
         status: 500,
       },
-    );
+    ), startedAt);
   }
 }
