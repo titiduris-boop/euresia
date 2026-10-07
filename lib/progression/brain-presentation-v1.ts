@@ -13,7 +13,7 @@ export function presentBrainDomains(progression: PlayerProgressionV1, knowledge:
     return {
       slug: domain.slug, name: domain.name,
       href: `/protected/brain/${encodeURIComponent(domain.slug)}`,
-      rating: presentHomeRating(domain), knowledge: counts,
+      rating: presentHomeRating(domain), ratingValue: domain.rating, knowledge: counts,
       colorToken: appearance.token, intensity: appearance.strength,
       intensityLabel: appearance.strength === "unseen" ? "Aucune connaissance vue"
         : appearance.strength === "consolidated" ? "Connaissances consolidées" : "En progression",

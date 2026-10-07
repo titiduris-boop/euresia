@@ -345,6 +345,9 @@
   .brain-visual-v2 { position: relative; aspect-ratio: 1; isolation: isolate; width: 100%; }
   .brain-visual-v2::before { content: ""; position: absolute; z-index: -1; inset: 22%; border-radius: 50%; background: radial-gradient(circle, color-mix(in srgb, var(--cosmic-violet) 18%, transparent), transparent 70%); }
   .brain-image-v2 { display: block; width: 100%; height: auto; object-fit: contain; animation: euresia-brain-in var(--motion-normal) var(--ease-standard); }
+  .brain-visual-v3 .brain-layer-v3 { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; transition: opacity 200ms var(--ease-standard), filter 200ms var(--ease-standard); }
+  .brain-visual-v3 .brain-base-v3 { z-index: 0; opacity: 0.18; animation: none; }
+  .brain-visual-v3 .brain-layer-v3:not(.brain-base-v3) { z-index: 1; opacity: var(--brain-opacity); filter: saturate(var(--brain-saturation)) brightness(var(--brain-brightness)) drop-shadow(0 0 var(--brain-glow-blur) rgb(89 182 255 / var(--brain-glow-alpha))); animation: none; }
   .brain-control-v2 { display: grid; grid-template-columns: 40px minmax(0, 1fr); gap: 4px 8px; align-items: center; background: var(--deep-surface); border-color: color-mix(in srgb, var(--domain-color) 22%, var(--foundation-border-color)); box-shadow: var(--shadow-card); transition: transform var(--motion-fast), box-shadow var(--motion-fast), border-color var(--motion-fast); }
   .brain-control-v2 .home-domain-icon { grid-row: span 3; width: 40px; height: 40px; background: transparent; }
   .brain-control-v2[data-active="true"] { border-color: var(--domain-color); background: color-mix(in srgb, var(--domain-color) 10%, var(--deep-surface)); box-shadow: var(--shadow-card), var(--glow-domain); }
@@ -378,7 +381,7 @@
 @keyframes euresia-reward { 50% { box-shadow: var(--shadow-elevated), var(--glow-brand); } }
 @media (prefers-reduced-motion: reduce) {
   .euresia-primary:active:not(:disabled), .home-domain-card:hover, .knowledge-design li:hover, .brain-control-v2:hover { transform: none; }
-  .brain-image-v2, .euresia-session-completion { animation: none; }
+  .brain-image-v2, .brain-visual-v3 .brain-layer-v3, .euresia-session-completion { animation: none; transition: none; }
 }
 
 /* Eurésia V2 — composition and hierarchy on the four player surfaces. */

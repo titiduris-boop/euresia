@@ -34,7 +34,7 @@ for (const domain of domains) {
   assert.equal(domain.intensityLabel, "Aucune connaissance vue");
 }
 const html = renderToStaticMarkup(React.createElement(BrainOverview, {domains}));
-assert.equal((html.match(/data-domain=/g) ?? []).length, 7);
+assert.equal((html.match(/class="brain-control-v2/g) ?? []).length, 7);
 assert.doesNotMatch(html, /<dl|Vues|À revoir<|Maîtrisées/);
 for (const domain of domains) assert.ok(renderToStaticMarkup(React.createElement(BrainDomainContextV2, {domain})).includes(`href="${domain.href}"`));
 assert.match(html, /Politique &amp; Institutions/);
@@ -71,7 +71,7 @@ assert.match(renderToStaticMarkup(React.createElement(BrainDomainOverview, {doma
 const renderer = readFileSync(new URL("../components/brain/brain-domain-modules.tsx", import.meta.url), "utf8");
 assert.match(renderer, /DomainIconV1/);
 assert.doesNotMatch(renderer, /<img|<image|\.png|clipPath/i);
-assert.match(html, /brain-global.webp/);
+assert.match(html, /brain-base.webp/);
 assert.equal((html.match(/data-zone=/g) ?? []).length, 0);
 assert.doesNotMatch(html.replace(/<[^>]*>/g, ""), /%/);
 
