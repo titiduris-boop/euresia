@@ -13,7 +13,7 @@ const state = { values: [] as unknown[], cursor: 0, calls: [] as unknown[], outc
   searchGate: null as Promise<void> | null, mutationGate: null as Promise<void> | null, searchThrow: false, searchTransportError: false };
 Object.assign(globalThis, { friendsUiTest: state, friendsUiOverview: overview, friendsUiHooks: {
   useState(initial: unknown) { const i = state.cursor++; if (!(i in state.values) && state.runtime) state.values[i] = initial;
-    return [i in state.values ? state.values[i] : initial, (value: unknown) => { if (state.runtime) state.values[i] = value; }]; },
+    return [i in state.values ? state.values[i] : initial, (value: unknown) => { if (state.runtime) state.values[i] = typeof value === "function" ? (value as (previous: unknown) => unknown)(state.values[i]) : value; }]; },
   useRef(initial: unknown) {
     if (!state.runtime) return {current: initial};
     const i = state.refCursor++; return state.refs[i] ??= {current: initial};
@@ -139,11 +139,11 @@ for (const [label, delegate, outcome] of [
 }
 for (const nextQuery of ["", "a", "ab", "Second"]) {
   resetController(); change("First"); const gate = deferred(); state.searchGate = gate.promise;
-  submit(); change(nextQuery); submit();
-  assert.equal(state.calls.filter(call => (call as string[])[0] === "search").length, 1, "A serializes requests while busy; B cannot accidentally submit");
+  submit(); change(nextQuery);
+  assert.equal(state.calls.filter(call => (call as string[])[0] === "search").length, 1, "Typing schedules a later debounced request");
   gate.resolve(); await flush(); await flush();
   assert.deepEqual(state.values[2], [], "Stale A result never reappears after editing or clearing");
-  assert.equal(state.values[3], false); assert.equal(state.values[6], false);
+  assert.equal(state.values[3], false); assert.equal(state.values[6], nextQuery === "Second");
   if (nextQuery === "Second") { state.searchGate = null; submit(); await flush(); assert.equal(state.values[3], true); }
 }
 resetController([overview, "Pla", candidates, true, null, "", false]);
@@ -161,8 +161,22 @@ assert.equal(state.values[5], FRIEND_MESSAGES_V1.sent, "Successful mutation keep
 assert.deepEqual(state.values[2], [], "Failed follow-up search clears obsolete relation buttons");
 assert.equal(typeof state.values[4], "string");
 assert.deepEqual(state.values[0], overview, "Successful mutation retains the authoritative overview");
+resetController([overview, "Pla", candidates, true, null, "", false, -1]);
+const inputKey = control(props => props.id === "friend-username").onKeyDown as (event: unknown) => void;
+inputKey({ key: "ArrowDown", preventDefault() {} }); assert.equal(state.values[7], 0, "ArrowDown moves the active result");
+inputKey({ key: "ArrowDown", preventDefault() {} }); assert.equal(state.values[7], 1, "ArrowDown advances through results");
+inputKey({ key: "ArrowUp", preventDefault() {} }); assert.equal(state.values[7], 0, "ArrowUp returns to the previous result");
+const inputEnter = control(props => props.id === "friend-username").onKeyDown as (event: unknown) => void;
+inputEnter({ key: "Enter", preventDefault() {} }); await flush();
+assert.ok(state.calls.some(call => (call as string[])[0] === "sendFriendRequestV1" && (call as string[])[1] === "Player_0"), "Enter triggers the selected add action");
+resetController([overview, "Pla", candidates, true, null, "", false, -1]);
+const inputEscape = control(props => props.id === "friend-username").onKeyDown as (event: unknown) => void;
+inputEscape({ key: "Escape", preventDefault() {} }); assert.deepEqual(state.values[2], [], "Escape closes and clears the suggestions");
+resetController([overview, "Pla", candidates, true, null, "", false, -1]);
+const option = control(props => props.role === "option" && props.id === "friend-candidate-1");
+(option.onMouseEnter as () => void)(); assert.equal(state.values[7], 1, "Hover visibly activates a result");
 state.runtime = false;
-console.log("PASS production client handlers: five same-tick guards, A/B and clearing races, no optimistic state, successful mutation with failed search refresh");
+console.log("PASS production client handlers: five same-tick guards, A/B and clearing races, keyboard and hover selection, no optimistic state, successful mutation with failed search refresh");
 const boundary = spawnSync(process.execPath, ["--conditions=react-server", "scripts/test-friends-ui-boundary-v1.mts"], { stdio: "inherit" });
 if (boundary.error) throw boundary.error;
 assert.equal(boundary.status, 0, "Real RSC privacy and real Foundation action boundary must pass");

@@ -36,21 +36,30 @@ export function FriendsOverview({ initialOverview, duelsOverview = null }: { ini
   const [searchError, setSearchError] = useState<string | null>(null);
   const [message, setMessage] = useState("");
   const [busy, setBusy] = useState(false);
+  const [activeIndex, setActiveIndex] = useState(-1);
   const locked = useRef(false);
   const generation = useRef(0);
+  const debounceTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const validQuery = query.trim().length >= 3;
 
-  async function search() {
-    if (!validQuery || locked.current) return;
-    locked.current = true; setBusy(true); setSearchError(null);
+  async function search(value = query) {
+    const normalized = value.trim();
+    if (normalized.length < 3 || normalized.length > 20) return;
     const version = ++generation.current;
+    setSearchError(null); setSearched(false); setActiveIndex(-1);
+    setBusy(true);
     try {
-      const result = await searchFriendsV1(query);
+      const result = await searchFriendsV1(normalized);
       if (version !== generation.current) return;
-      setCandidates(result.candidates); setSearchError(result.error); setSearched(true);
+      const ranked = [...result.candidates].sort((a, b) => {
+        const ap = a.username.toLocaleLowerCase().startsWith(normalized.toLocaleLowerCase()) ? 0 : 1;
+        const bp = b.username.toLocaleLowerCase().startsWith(normalized.toLocaleLowerCase()) ? 0 : 1;
+        return ap - bp;
+      });
+      setCandidates(ranked); setSearchError(result.error); setSearched(true);
       if (result.overview) setOverview(result.overview);
     } catch { if (version === generation.current) setSearchError("La recherche est indisponible. Réessaie dans un instant."); }
-    finally { locked.current = false; setBusy(false); }
+    finally { if (version === generation.current) setBusy(false); }
   }
   async function mutate(action: (value: string) => Promise<FriendsFeedbackV1>, value: string) {
     if (locked.current) return;
@@ -90,24 +99,30 @@ export function FriendsOverview({ initialOverview, duelsOverview = null }: { ini
     <header className="flex items-center gap-3"><ProductIcon name="friends" className="size-12" sizes="48px" /><div><h1 className="foundation-h1">Social</h1><p className="mt-1 text-muted-foreground">Retrouve tes amis, lance des défis et suis tes duels.</p></div></header>
     <p role="status" aria-live="polite" aria-atomic="true" className="text-brand-link">{busy ? "Un instant…" : message}</p>
     <Card className="space-y-3 p-4 sm:p-5"><h2 className="text-lg font-semibold">Trouver un joueur</h2>
-      <form className="flex flex-wrap items-end gap-2" onSubmit={event => { event.preventDefault(); void search(); }}>
+      <form className="flex flex-wrap items-end gap-2" onSubmit={event => { event.preventDefault(); if (debounceTimer.current) clearTimeout(debounceTimer.current); void search(); }}>
         <div className="min-w-0 flex-1 basis-48"><label htmlFor="friend-username" className="mb-2 block font-medium">Username public</label>
-          <Input id="friend-username" name="friend-search" type="search" autoComplete="off" autoCapitalize="none" spellCheck={false} maxLength={20} aria-describedby="friend-search-help" value={query} onChange={event => { generation.current++; setQuery(event.target.value); setCandidates([]); setSearched(false); setSearchError(null); }} /></div>
+          <Input id="friend-username" name="friend-search" type="search" autoComplete="off" autoCapitalize="none" spellCheck={false} maxLength={20} role="combobox" aria-autocomplete="list" aria-expanded={validQuery && (busy || searched || !!searchError)} aria-controls="friend-search-results" aria-activedescendant={activeIndex >= 0 ? `friend-candidate-${activeIndex}` : undefined} aria-describedby="friend-search-help" onKeyDown={event => {
+            if (event.key === "Escape") { generation.current++; if (debounceTimer.current) clearTimeout(debounceTimer.current); setSearched(false); setSearchError(null); setCandidates([]); setBusy(false); setActiveIndex(-1); return; }
+            if (event.key === "ArrowDown" && candidates.length) { event.preventDefault(); setActiveIndex(index => Math.min(index + 1, candidates.length - 1)); }
+            if (event.key === "ArrowUp" && candidates.length) { event.preventDefault(); setActiveIndex(index => Math.max(index - 1, 0)); }
+            if (event.key === "Enter" && activeIndex >= 0 && candidates[activeIndex]) { event.preventDefault(); const selected = candidates[activeIndex]; if (selected.relationState === "none") void mutate(sendFriendV1, selected.username); else setActiveIndex(-1); }
+          }} value={query} onChange={event => { const value = event.target.value; generation.current++; setQuery(value); setActiveIndex(-1); setSearchError(null); setSearched(false); if (debounceTimer.current) clearTimeout(debounceTimer.current); if (value.trim().length < 3 || value.trim().length > 20) { setCandidates([]); setBusy(false); return; } debounceTimer.current = setTimeout(() => void search(value), 250); }} /></div>
         <Button type="submit" disabled={!validQuery || busy}>Rechercher</Button>
       </form>
-      <p id="friend-search-help" className="text-xs text-muted-foreground">{!query.trim() ? "Retrouve un joueur grâce à son username public." : !validQuery ? "Encore quelques lettres : 3 caractères minimum." : "Jusqu’à 10 joueurs par recherche."}</p>
+      <p id="friend-search-help" className="text-xs text-muted-foreground">{!query.trim() ? "Retrouve un joueur grâce à son username public." : !validQuery ? "Saisis au moins 3 caractères." : "Jusqu’à 10 joueurs par recherche."}</p>
       <div aria-live="polite" aria-busy={busy}>
-        {searchError ? <p role="alert">{searchError}</p> : searched && candidates.length === 0 ? <p className="text-muted-foreground">Aucun joueur trouvé. Essaie un autre username.</p> : null}
-        <ul className="space-y-2">{candidates.map(candidate => {
+        {busy && <p className="py-2 text-xs text-muted-foreground" role="status">Recherche…</p>}
+        {searchError ? <p role="alert">Recherche indisponible pour le moment.</p> : searched && candidates.length === 0 ? <p className="text-muted-foreground">Aucun joueur trouvé</p> : null}
+        <ul id="friend-search-results" role="listbox" className="space-y-2">{candidates.map((candidate, index) => {
           const incoming = overview?.received.find(request => request.username === candidate.username);
-          return <FriendRowV1 key={candidate.username} username={candidate.username}>
+          return <div id={`friend-candidate-${index}`} role="option" aria-selected={activeIndex === index} key={candidate.username} onMouseEnter={() => setActiveIndex(index)} className={`min-w-0 cursor-pointer rounded-control ${activeIndex === index ? "ring-2 ring-brand-link" : ""}`}><FriendRowV1 username={candidate.username}>
             <span className="text-xs text-muted-foreground">{FRIEND_RELATION_LABELS_V1[candidate.relationState]}</span>
             {candidate.relationState === "none" && action("Ajouter", candidate.username, sendFriendV1)}
             {candidate.relationState === "outgoing_pending" && <Button disabled size="sm" variant="secondary">Demande envoyée</Button>}
             {candidate.relationState === "incoming_pending" && incoming && <>{action("Accepter", candidate.username, acceptFriendV1, incoming.requestId)}{action("Refuser", candidate.username, declineFriendV1, incoming.requestId, true)}</>}
             {candidate.relationState === "incoming_pending" && !incoming && <span className="text-xs">Retrouve cette demande ci-dessous ou relance la recherche.</span>}
             {candidate.relationState === "friend" && <ChallengeDuelV1 username={candidate.username} />}
-          </FriendRowV1>;
+          </FriendRowV1></div>;
         })}</ul>
       </div>
     </Card>
