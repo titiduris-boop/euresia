@@ -1,0 +1,93 @@
+{
+  "schema_version": "2.0",
+  "slug": "grande-mosquee-djenne-architecture-terre",
+  "title": "La Grande Mosquée de Djenné illustre l’architecture de terre",
+  "domain": "Arts & Culture",
+  "theme": "Architecture",
+  "chapter": "Construire en terre au Mali",
+  "difficulty": 3,
+  "importance": 4,
+  "explanation": "Dans la vieille ville de Djenné, presque tous les bâtiments, y compris la Grande Mosquée, sont construits avec des briques de terre séchées au soleil, recouvertes d’un enduit de terre provenant de la rivière. Cette architecture dépend d’un savoir-faire local et d’un entretien régulier. Le replâtrage annuel de la mosquée est aussi un événement collectif important de la ville.",
+  "context": "L’UNESCO décrit Djenné comme un ensemble urbain remarquable pour son architecture de terre dans le delta intérieur du Niger. La Grande Mosquée actuelle a été construite au début du XXe siècle sur un site religieux plus ancien.",
+  "memory": "À Djenné, la terre devient matériau monumental.",
+  "key_points": [
+    "Les murs sont construits en briques de terre séchées au soleil.",
+    "Les façades sont recouvertes d’un enduit de terre provenant de la rivière.",
+    "Le replâtrage annuel participe à l’entretien et à la vie collective de Djenné."
+  ],
+  "common_misconception": {
+    "claim": "La Grande Mosquée de Djenné est principalement construite en pierre taillée.",
+    "correction": "Elle est un exemple d’architecture de terre, réalisée en briques séchées au soleil et enduite de boue."
+  },
+  "connections": [],
+  "sources": [
+    {
+      "title": "Old Towns of Djenné (Mali)",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/urban-heritage-atlas/djenne/",
+      "accessed_at": "2026-10-07"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "grande-mosquee-djenne-architecture-terre-qcm",
+      "type": "QCM",
+      "difficulty": 3,
+      "prompt": "Quel matériau caractérise les bâtiments traditionnels de Djenné, dont la Grande Mosquée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Des briques de terre séchées au soleil recouvertes d’enduit"
+        },
+        {
+          "id": "b",
+          "text": "Des blocs de marbre importés"
+        },
+        {
+          "id": "c",
+          "text": "Du béton armé et du verre"
+        },
+        {
+          "id": "d",
+          "text": "Des briques de céramique émaillée"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "L’UNESCO décrit des briques de terre séchées au soleil, recouvertes d’un enduit de terre."
+    },
+    {
+      "slug": "grande-mosquee-djenne-architecture-terre-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 3,
+      "prompt": "Le replâtrage annuel de la Grande Mosquée de Djenné est lié à l’entretien de son architecture de terre.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. L’entretien régulier protège les surfaces de terre du bâtiment."
+    },
+    {
+      "slug": "grande-mosquee-djenne-architecture-terre-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel matériau de construction donne son nom à l’architecture de la Grande Mosquée de Djenné ?",
+      "solution": {
+        "accepted_answers": [
+          "terre",
+          "architecture de terre",
+          "briques de terre"
+        ]
+      },
+      "correction": "La Grande Mosquée est un exemple majeur d’architecture de terre."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-10-07"
+  },
+  "core_idea": "La Grande Mosquée de Djenné, au Mali, est un exemple majeur d’architecture de terre : ses murs sont faits de briques de terre séchées au soleil et enduits de boue.",
+  "why_it_matters": "La mosquée montre que l’architecture utilise les matériaux disponibles et les pratiques d’entretien comme éléments centraux de sa forme culturelle.",
+  "knowledge_type": "ENTITY"
+}

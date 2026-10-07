@@ -1,0 +1,88 @@
+{
+  "schema_version": "2.0",
+  "slug": "theorie-cellulaire-unite-vie",
+  "title": "La théorie cellulaire fait de la cellule l’unité du vivant",
+  "domain": "Sciences",
+  "theme": "Biologie cellulaire",
+  "chapter": "Organisation du vivant",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 5,
+  "core_idea": "La théorie cellulaire affirme que les êtres vivants sont constitués d’une ou plusieurs cellules, unités fondamentales du vivant, et que les cellules proviennent de cellules préexistantes.",
+  "explanation": "Les progrès de la microscopie ont permis d’observer des structures cellulaires et d’élaborer une théorie commune à la botanique et à la zoologie au XIXe siècle. Sa formulation moderne rassemble plusieurs principes: les organismes comportent des cellules, la cellule est une unité fondamentale de structure et de fonction, et les nouvelles cellules proviennent de cellules déjà existantes.",
+  "context": "OpenStax retrace les contributions d’observateurs et de biologistes, dont Hooke, Schleiden et Schwann, à la construction progressive de cette théorie.",
+  "why_it_matters": "La théorie cellulaire fournit un cadre commun pour comprendre les organismes, des êtres unicellulaires aux tissus des organismes complexes.",
+  "key_points": [
+    "Les êtres vivants sont formés d’une ou plusieurs cellules.",
+    "La cellule constitue une unité fondamentale du vivant.",
+    "Les nouvelles cellules dérivent de cellules préexistantes.",
+    "Cette théorie s’est construite progressivement grâce à la microscopie et à plusieurs chercheurs."
+  ],
+  "sources": [
+    {
+      "title": "4.1 Studying Cells",
+      "publisher": "OpenStax, Biology 2e",
+      "url": "https://openstax.org/books/biology-2e/pages/4-1-studying-cells",
+      "accessed_at": "2026-10-07"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "theorie-cellulaire-unite-vie-qcm",
+      "type": "QCM",
+      "difficulty": 3,
+      "prompt": "Quel principe appartient à la théorie cellulaire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les nouvelles cellules proviennent de cellules préexistantes"
+        },
+        {
+          "id": "b",
+          "text": "Toutes les cellules possèdent un noyau"
+        },
+        {
+          "id": "c",
+          "text": "Les organismes vivent sans matière cellulaire"
+        },
+        {
+          "id": "d",
+          "text": "Seuls les animaux sont faits de cellules"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "La théorie cellulaire moderne affirme que les cellules proviennent d’autres cellules."
+    },
+    {
+      "slug": "theorie-cellulaire-unite-vie-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 3,
+      "prompt": "Un organisme unicellulaire est lui aussi constitué d’une cellule, selon la théorie cellulaire.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Un organisme peut être constitué d’une seule cellule ou de plusieurs."
+    },
+    {
+      "slug": "theorie-cellulaire-unite-vie-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quelle structure est considérée comme l’unité fondamentale du vivant ?",
+      "solution": {
+        "accepted_answers": [
+          "la cellule",
+          "cellule"
+        ]
+      },
+      "correction": "La cellule est l’unité fondamentale de structure et de fonction du vivant."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-10-07"
+  },
+  "connections": []
+}

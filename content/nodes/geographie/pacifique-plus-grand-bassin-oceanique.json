@@ -1,0 +1,93 @@
+{
+  "schema_version": "2.0",
+  "slug": "pacifique-plus-grand-bassin-oceanique",
+  "title": "Le Pacifique est le plus vaste bassin océanique",
+  "domain": "Géographie",
+  "theme": "Océans",
+  "chapter": "Les grands bassins océaniques",
+  "difficulty": 2,
+  "importance": 4,
+  "explanation": "Le Pacifique couvre plus de 30 % de la surface terrestre et son bassin est plus vaste que l’ensemble des terres émergées des continents. Il est aussi le bassin océanique le plus profond, avec une profondeur moyenne d’environ 4 000 mètres. Ces dimensions donnent une mesure concrète de l’échelle des océans.",
+  "context": "La NOAA estime la superficie du Pacifique à plus de 155 millions de kilomètres carrés. Les limites exactes de certains bassins peuvent dépendre de la convention de délimitation, mais le Pacifique reste le plus vaste.",
+  "memory": "Le Pacifique dépasse 30 % de la surface de la Terre.",
+  "key_points": [
+    "Le Pacifique est le plus vaste bassin océanique.",
+    "Il couvre plus de 155 millions de kilomètres carrés.",
+    "Sa superficie dépasse celle de toutes les terres émergées réunies."
+  ],
+  "common_misconception": {
+    "claim": "Le Pacifique est plus petit que l’ensemble des continents émergés.",
+    "correction": "Son bassin couvre une superficie supérieure à l’ensemble des terres émergées des continents."
+  },
+  "connections": [],
+  "sources": [
+    {
+      "title": "How big is the Pacific Ocean?",
+      "publisher": "NOAA Ocean Exploration",
+      "url": "https://oceanexplorer.noaa.gov/ocean-fact/pacific-size/",
+      "accessed_at": "2026-10-07"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "pacifique-plus-grand-bassin-oceanique-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Quelle affirmation décrit correctement la superficie du Pacifique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Son bassin est plus vaste que les terres émergées de tous les continents réunis"
+        },
+        {
+          "id": "b",
+          "text": "Il couvre moins de 10 % de la surface terrestre"
+        },
+        {
+          "id": "c",
+          "text": "Il est le plus petit des bassins océaniques"
+        },
+        {
+          "id": "d",
+          "text": "Il est limité à l’hémisphère Sud"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "La NOAA indique que le bassin pacifique dépasse en superficie l’ensemble des terres émergées des continents."
+    },
+    {
+      "slug": "pacifique-plus-grand-bassin-oceanique-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Le Pacifique couvre plus de 30 % de la surface de la Terre.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. La NOAA estime sa couverture à plus de 30 % de la surface terrestre."
+    },
+    {
+      "slug": "pacifique-plus-grand-bassin-oceanique-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": "Quel est le plus vaste bassin océanique de la Terre ?",
+      "solution": {
+        "accepted_answers": [
+          "océan Pacifique",
+          "le Pacifique",
+          "Pacifique"
+        ]
+      },
+      "correction": "Le Pacifique est le plus vaste bassin océanique."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-10-07"
+  },
+  "core_idea": "L’océan Pacifique est le plus vaste bassin océanique de la Terre : il couvre plus de 155 millions de kilomètres carrés.",
+  "why_it_matters": "Cette échelle aide à représenter l’organisation de la surface terrestre et la place des océans dans la géographie mondiale.",
+  "knowledge_type": "FACT"
+}

@@ -1,0 +1,98 @@
+{
+  "slug": "participation-femmes-jeux-olympiques-paris-1900",
+  "title": "Les femmes font leur première apparition olympique à Paris en 1900",
+  "domain": "Sport",
+  "theme": "Sport féminin",
+  "chapter": "La participation des femmes aux Jeux olympiques",
+  "knowledge_type": "FACT",
+  "difficulty": 2,
+  "importance": 5,
+  "core_idea": "Les femmes participent pour la première fois aux épreuves olympiques modernes lors des Jeux de Paris en 1900, quatre ans après les premiers Jeux modernes d’Athènes.",
+  "explanation": "Les premiers Jeux olympiques modernes d’Athènes, en 1896, ne comptaient pas de participantes. À Paris en 1900, 22 femmes prennent part aux épreuves olympiques. Cette première participation ouvre une histoire d’inclusion progressive, longtemps limitée par le nombre de sports et d’épreuves accessibles aux femmes.",
+  "context": "Le Comité olympique australien relève que Paris 1900 marque la première participation des femmes aux épreuves olympiques et mentionne 22 participantes. Le Comité olympique canadien confirme que les femmes font alors leur première apparition aux Jeux modernes.",
+  "why_it_matters": "Ce repère situe historiquement l’accès des femmes au plus grand événement sportif international et montre que la représentation actuelle est le résultat d’une évolution longue.",
+  "memory_hook": "Athènes 1896 sans femmes ; Paris 1900 avec les premières participantes.",
+  "key_points": [
+    "Aucune femme ne participe aux premiers Jeux modernes d’Athènes en 1896.",
+    "Les femmes prennent part aux épreuves olympiques pour la première fois à Paris en 1900.",
+    "Cette première participation ne concerne alors qu’un nombre très limité de femmes."
+  ],
+  "common_misconception": {
+    "claim": "Des femmes participaient déjà aux premiers Jeux olympiques modernes d’Athènes en 1896.",
+    "correction": "Les premières participantes aux épreuves olympiques modernes apparaissent à Paris en 1900."
+  },
+  "sources": [
+    {
+      "title": "Paris 1900",
+      "publisher": "Australian Olympic Committee",
+      "url": "https://www.olympics.com.au/games/paris-1900/",
+      "accessed_at": "2026-10-07"
+    },
+    {
+      "title": "Paris 1900 — Games Summary",
+      "publisher": "Canadian Olympic Committee",
+      "url": "https://olympic.ca/games/1900-paris/",
+      "accessed_at": "2026-10-07"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "participation-femmes-jeux-olympiques-paris-1900-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Lors de quelle édition les femmes prennent-elles pour la première fois part aux épreuves des Jeux olympiques modernes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Athènes 1896"
+        },
+        {
+          "id": "b",
+          "text": "Paris 1900"
+        },
+        {
+          "id": "c",
+          "text": "Londres 1908"
+        },
+        {
+          "id": "d",
+          "text": "Anvers 1920"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "b"
+      },
+      "correction": "Les femmes apparaissent pour la première fois aux épreuves olympiques modernes à Paris en 1900."
+    },
+    {
+      "slug": "participation-femmes-jeux-olympiques-paris-1900-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Les premiers Jeux modernes d’Athènes, en 1896, comptaient des participantes. ",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. Les femmes participent aux épreuves olympiques modernes à partir des Jeux de Paris en 1900."
+    },
+    {
+      "slug": "participation-femmes-jeux-olympiques-paris-1900-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": "En quelle année les femmes participent-elles pour la première fois aux épreuves des Jeux olympiques modernes ?",
+      "solution": {
+        "accepted_answers": [
+          "1900",
+          "mille neuf cents"
+        ]
+      },
+      "correction": "Les femmes font leur première apparition olympique moderne à Paris en 1900."
+    }
+  ],
+  "schema_version": "2.0",
+  "connections": [],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-10-07"
+  }
+}

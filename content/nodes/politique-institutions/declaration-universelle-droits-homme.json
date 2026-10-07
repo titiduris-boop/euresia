@@ -1,0 +1,99 @@
+{
+  "schema_version": "2.0",
+  "slug": "declaration-universelle-droits-homme",
+  "title": "La Déclaration universelle des droits de l’homme établit un cadre commun",
+  "domain": "Politique & Institutions",
+  "theme": "Droits fondamentaux",
+  "chapter": "Normes internationales des droits humains",
+  "knowledge_type": "ENTITY",
+  "difficulty": 3,
+  "importance": 5,
+  "core_idea": "Adoptée par l’Assemblée générale des Nations unies en 1948, la Déclaration universelle des droits de l’homme énonce un cadre commun de droits et libertés inhérents à toutes les personnes.",
+  "explanation": "La Déclaration affirme que les droits et libertés fondamentales s’appliquent à chacun sans distinction. Elle a inspiré de nombreux traités internationaux ultérieurs qui, eux, sont juridiquement contraignants pour leurs États parties. Il est donc utile de distinguer la portée fondatrice et normative de la Déclaration du statut juridique propre à ces traités.",
+  "context": "L’ONU présente la Déclaration comme le fondement du droit international des droits humains et rappelle qu’elle a inspiré un ensemble de traités contraignants.",
+  "why_it_matters": "Elle fournit un repère commun pour comprendre l’évolution des normes internationales relatives à la dignité, aux droits et aux libertés.",
+  "common_misconception": {
+    "claim": "La Déclaration universelle et chaque traité international ultérieur ont exactement le même statut juridique.",
+    "correction": "La Déclaration est un cadre fondateur; les traités ultérieurs sont des instruments distincts et juridiquement contraignants pour les États parties."
+  },
+  "key_points": [
+    "L’Assemblée générale de l’ONU adopta la Déclaration en 1948.",
+    "Elle énonce des droits et libertés destinés à toutes les personnes.",
+    "Elle proclame un principe d’égalité en dignité et en droits.",
+    "Elle a inspiré des traités internationaux juridiquement contraignants."
+  ],
+  "sources": [
+    {
+      "title": "The Foundation of International Human Rights Law",
+      "publisher": "Organisation des Nations unies",
+      "url": "https://www.un.org/en/about-us/udhr/foundation-of-international-human-rights-law",
+      "accessed_at": "2026-10-07"
+    },
+    {
+      "title": "Universal Declaration of Human Rights",
+      "publisher": "Bibliothèque numérique des Nations unies",
+      "url": "https://digitallibrary.un.org/record/247990/files/A%28092%29_IN4-EN.pdf",
+      "accessed_at": "2026-10-07"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "declaration-universelle-droits-homme-qcm",
+      "type": "QCM",
+      "difficulty": 3,
+      "prompt": "En quelle année l’Assemblée générale des Nations unies a-t-elle adopté la Déclaration universelle des droits de l’homme ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1948"
+        },
+        {
+          "id": "b",
+          "text": "1919"
+        },
+        {
+          "id": "c",
+          "text": "1966"
+        },
+        {
+          "id": "d",
+          "text": "2001"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "La Déclaration universelle a été adoptée en 1948."
+    },
+    {
+      "slug": "declaration-universelle-droits-homme-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 3,
+      "prompt": "La Déclaration universelle des droits de l’homme a inspiré des traités internationaux contraignants adoptés ultérieurement.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. L’ONU indique qu’elle a inspiré un ensemble de traités juridiquement contraignants."
+    },
+    {
+      "slug": "declaration-universelle-droits-homme-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quelle organisation a adopté la Déclaration universelle des droits de l’homme ?",
+      "solution": {
+        "accepted_answers": [
+          "l’Assemblée générale des Nations unies",
+          "Assemblée générale de l’ONU",
+          "les Nations unies"
+        ]
+      },
+      "correction": "Elle a été adoptée par l’Assemblée générale des Nations unies."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-10-07"
+  },
+  "connections": []
+}

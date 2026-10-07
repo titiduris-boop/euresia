@@ -1,0 +1,90 @@
+{
+  "schema_version": "2.0",
+  "slug": "impot-progressif-taux-moyen-revenu",
+  "title": "Un impôt est progressif si le taux moyen augmente avec le revenu",
+  "domain": "Économie",
+  "theme": "Fiscalité",
+  "chapter": "Les principes de l’imposition",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Un impôt sur le revenu est progressif lorsque le taux moyen d’imposition augmente avec le revenu.",
+  "explanation": "Le taux moyen rapporte le montant total de l’impôt au revenu concerné. Dans un système progressif, cette part augmente à mesure que le revenu augmente. Cette définition porte sur le taux moyen effectivement payé, et non simplement sur le fait qu’un barème comporte plusieurs tranches.",
+  "context": "Les pays combinent différemment taux, abattements, crédits d’impôt et transferts. Le caractère progressif d’un système complet dépend donc de l’ensemble de ses règles et prestations.",
+  "why_it_matters": "Cette notion aide à comprendre comment les choix fiscaux répartissent la charge de l’impôt entre des revenus différents.",
+  "key_points": [
+    "Le taux moyen est l’impôt total divisé par le revenu considéré.",
+    "La progressivité signifie que ce taux moyen croît avec le revenu.",
+    "Un taux marginal décrit l’imposition d’une unité supplémentaire de revenu."
+  ],
+  "common_misconception": {
+    "claim": "Dans un barème progressif, dès qu’un revenu atteint une tranche supérieure, tout ce revenu est taxé au taux de cette tranche.",
+    "correction": "Dans un barème par tranches, le taux supérieur s’applique à la part située dans cette tranche ; le taux moyen porte sur l’ensemble de l’impôt et du revenu."
+  },
+  "sources": [
+    {
+      "title": "Progressivity of labour taxation in OECD countries — Taxing Wages 2026",
+      "publisher": "OCDE",
+      "url": "https://www.oecd.org/en/publications/taxing-wages-2026_3a5169ef-en/full-report/progressivity-of-labour-taxation-in-oecd-countries_80dc82f1.html",
+      "accessed_at": "2026-10-07"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "impot-progressif-taux-moyen-revenu-qcm",
+      "type": "QCM",
+      "difficulty": 3,
+      "prompt": "Quel indicateur définit la progressivité d’un impôt dans la définition retenue par l’OCDE ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le taux moyen augmente avec le revenu"
+        },
+        {
+          "id": "b",
+          "text": "Le montant payé reste identique pour tous"
+        },
+        {
+          "id": "c",
+          "text": "Le taux marginal est toujours nul"
+        },
+        {
+          "id": "d",
+          "text": "Les recettes publiques diminuent chaque année"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "La définition porte sur la hausse du taux moyen d’imposition lorsque le revenu augmente."
+    },
+    {
+      "slug": "impot-progressif-taux-moyen-revenu-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 3,
+      "prompt": "Le taux moyen d’imposition correspond au montant total de l’impôt rapporté au revenu.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. C’est la part du revenu représentée par l’impôt total."
+    },
+    {
+      "slug": "impot-progressif-taux-moyen-revenu-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Dans un système d’imposition progressif, qu’est-ce qui augmente avec le revenu : le taux marginal ou le taux moyen ?",
+      "solution": {
+        "accepted_answers": [
+          "le taux moyen",
+          "taux moyen"
+        ]
+      },
+      "correction": "La définition générale de la progressivité repose sur un taux moyen qui augmente avec le revenu."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-10-07"
+  }
+}

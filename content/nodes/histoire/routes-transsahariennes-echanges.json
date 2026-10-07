@@ -1,0 +1,92 @@
+{
+  "schema_version": "2.0",
+  "slug": "routes-transsahariennes-echanges",
+  "title": "Les routes transsahariennes reliaient l’Afrique de l’Ouest au Maghreb",
+  "domain": "Histoire",
+  "theme": "Commerce et échanges africains",
+  "chapter": "Les réseaux transsahariens",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 4,
+  "importance": 4,
+  "core_idea": "Les routes transsahariennes formaient des réseaux d’échanges qui reliaient les sociétés d’Afrique de l’Ouest au Maghreb et au monde méditerranéen.",
+  "explanation": "Des itinéraires traversant le Sahara reliaient les zones de production et les villes du Sahel à l’Afrique du Nord. Le commerce de l’or et du sel fut particulièrement important, mais ces routes transportaient aussi d’autres marchandises, des personnes et des idées. Leur fonctionnement dépendait de connaissances des itinéraires, d’oasis, de relais et des moyens de traverser le désert.",
+  "context": "Ces réseaux se sont transformés au fil des siècles et ne constituaient pas une route unique. Des États et des villes d’Afrique de l’Ouest, dont les empires du Ghana, du Mali et du Songhaï, ont pris part à ces échanges à différentes périodes.",
+  "why_it_matters": "Ils rappellent que l’histoire africaine s’est construite par des échanges à longue distance et par des liens durables avec l’Afrique du Nord et la Méditerranée.",
+  "key_points": [
+    "Les itinéraires transsahariens formaient un réseau plutôt qu’une route unique.",
+    "L’or et le sel comptaient parmi les marchandises échangées.",
+    "Ces échanges reliaient des sociétés d’Afrique de l’Ouest, du Maghreb et de la Méditerranée."
+  ],
+  "sources": [
+    {
+      "title": "Tomb of Askia — World Heritage List",
+      "publisher": "UNESCO, Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/en/list/1139/",
+      "accessed_at": "2026-10-07"
+    },
+    {
+      "title": "General History of Africa, Volume IV: Africa from the Twelfth to the Sixteenth Century",
+      "publisher": "UNESCO",
+      "url": "https://unesdoc.unesco.org/in/rest/annotationSVC/DownloadWatermarkedAttachment/attach_import_393a67e4-60c1-4324-9a70-b2682fe54680?_=184287engo.pdf",
+      "accessed_at": "2026-10-07"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "routes-transsahariennes-echanges-qcm",
+      "type": "QCM",
+      "difficulty": 4,
+      "prompt": "Quel rôle historique ces réseaux de routes jouaient-ils ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Relier les sociétés d’Afrique de l’Ouest aux régions du nord du Sahara"
+        },
+        {
+          "id": "b",
+          "text": "Isoler les villes sahéliennes des échanges régionaux"
+        },
+        {
+          "id": "c",
+          "text": "Relier uniquement les ports de l’océan Indien"
+        },
+        {
+          "id": "d",
+          "text": "Servir exclusivement à déplacer des armées romaines"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Ces itinéraires mettaient en relation l’Afrique de l’Ouest, le Maghreb et le monde méditerranéen."
+    },
+    {
+      "slug": "routes-transsahariennes-echanges-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 3,
+      "prompt": "Les routes transsahariennes formaient un réseau d’itinéraires plutôt qu’une seule route immuable.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Les itinéraires variaient selon les lieux, les périodes et les échanges."
+    },
+    {
+      "slug": "routes-transsahariennes-echanges-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 4,
+      "prompt": "Citez une marchandise majeure échangée sur les routes transsahariennes.",
+      "solution": {
+        "accepted_answers": [
+          "or",
+          "sel"
+        ]
+      },
+      "correction": "L’or et le sel sont deux marchandises emblématiques de ces échanges."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-10-07"
+  }
+}

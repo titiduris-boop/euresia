@@ -1,0 +1,101 @@
+{
+  "schema_version": "2.0",
+  "slug": "convention-europeenne-droits-homme",
+  "title": "La Convention européenne des droits de l’homme lie ses États parties",
+  "domain": "Politique & Institutions",
+  "theme": "Droits fondamentaux",
+  "chapter": "Le système européen des droits humains",
+  "difficulty": 3,
+  "importance": 5,
+  "explanation": "Ouverte à la signature en 1950 et entrée en vigueur en 1953, la Convention protège des droits fondamentaux comme le droit à la vie, la liberté et la sûreté, et le procès équitable. Les États parties s’engagent à respecter ces droits. La Cour européenne des droits de l’homme contrôle le respect de la Convention ; elle appartient au Conseil de l’Europe, organisation distincte de l’Union européenne.",
+  "context": "La Convention a donné un cadre juridique contraignant à certains droits proclamés dans la Déclaration universelle des droits de l’homme. Elle a été complétée par des protocoles.",
+  "memory": "Conseil de l’Europe et Convention : droits protégés par traité.",
+  "key_points": [
+    "La Convention est un traité du Conseil de l’Europe, et non de l’Union européenne.",
+    "Elle engage les États parties à respecter les droits qu’elle garantit.",
+    "La Cour européenne des droits de l’homme contrôle son application."
+  ],
+  "common_misconception": {
+    "claim": "La Convention européenne des droits de l’homme est un texte de l’Union européenne.",
+    "correction": "C’est un traité du Conseil de l’Europe, organisation distincte de l’Union européenne."
+  },
+  "connections": [],
+  "sources": [
+    {
+      "title": "European Convention on Human Rights",
+      "publisher": "European Court of Human Rights / Council of Europe",
+      "url": "https://www.echr.coe.int/en/web/echr/european-convention-on-human-rights",
+      "accessed_at": "2026-10-07"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "convention-europeenne-droits-homme-qcm",
+      "type": "QCM",
+      "difficulty": 3,
+      "prompt": "À quelle organisation appartient le système de la Convention européenne des droits de l’homme ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Au Conseil de l’Europe"
+        },
+        {
+          "id": "b",
+          "text": "À l’Union européenne"
+        },
+        {
+          "id": "c",
+          "text": "À l’Organisation mondiale du commerce"
+        },
+        {
+          "id": "d",
+          "text": "À l’Organisation des Nations unies"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "La Convention relève du Conseil de l’Europe, qui est distinct de l’Union européenne."
+    },
+    {
+      "slug": "convention-europeenne-droits-homme-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 3,
+      "prompt": "La Convention européenne des droits de l’homme est un traité qui engage les États parties.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Les États qui y sont parties se sont engagés à respecter les droits garantis."
+    },
+    {
+      "slug": "convention-europeenne-droits-homme-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel tribunal contrôle le respect de la Convention européenne des droits de l’homme ?",
+      "solution": {
+        "accepted_answers": [
+          "Cour européenne des droits de l’homme",
+          "la Cour européenne des droits de l’homme",
+          "CEDH"
+        ]
+      },
+      "correction": "La Cour européenne des droits de l’homme contrôle l’application de la Convention."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-10-07"
+  },
+  "diagram": {
+    "type": "concept_map",
+    "nodes": [
+      "Traité du Conseil de l’Europe",
+      "Droits garantis",
+      "Cour européenne des droits de l’homme"
+    ]
+  },
+  "core_idea": "La Convention européenne des droits de l’homme est un traité du Conseil de l’Europe qui rend obligatoires pour ses États parties les droits qu’elle garantit.",
+  "why_it_matters": "Elle permet de distinguer une déclaration de principes d’un traité international qui engage les États l’ayant accepté.",
+  "knowledge_type": "CONCEPT"
+}

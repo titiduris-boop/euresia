@@ -1,0 +1,93 @@
+{
+  "schema_version": "2.0",
+  "slug": "conseil-securite-onu-droit-veto",
+  "title": "Au Conseil de sécurité, un vote négatif permanent peut bloquer une résolution",
+  "domain": "Politique & Institutions",
+  "theme": "Institutions internationales",
+  "chapter": "Les décisions du Conseil de sécurité",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 4,
+  "importance": 5,
+  "core_idea": "Pour les décisions non procédurales du Conseil de sécurité de l’ONU, le vote négatif d’un membre permanent empêche l’adoption d’une résolution, même si les autres membres votent pour.",
+  "explanation": "Le Conseil de sécurité compte cinq membres permanents et dix membres élus. Pour les décisions de fond, la Charte exige neuf voix favorables, incluant l’accord des membres permanents. Un vote négatif d’un membre permanent est couramment appelé veto. L’abstention d’un membre permanent ne vaut pas veto et peut permettre l’adoption si le seuil de voix est atteint.",
+  "context": "La règle du veto concerne les décisions non procédurales. Les décisions de procédure suivent une règle de vote différente et ne sont pas soumises au veto d’un membre permanent.",
+  "why_it_matters": "Cette règle est centrale pour comprendre à la fois le pouvoir des grandes puissances et les limites de l’action collective de l’ONU en matière de paix et de sécurité.",
+  "key_points": [
+    "Le Conseil de sécurité compte cinq membres permanents et dix membres élus.",
+    "Les décisions non procédurales exigent au moins neuf voix favorables et l’absence de vote négatif d’un permanent.",
+    "L’abstention d’un membre permanent n’équivaut pas à un veto."
+  ],
+  "sources": [
+    {
+      "title": "Voting System",
+      "publisher": "Conseil de sécurité des Nations unies",
+      "url": "https://main.un.org/securitycouncil/en/content/voting-system",
+      "accessed_at": "2026-10-07"
+    },
+    {
+      "title": "Provisional Rules of Procedure — voting",
+      "publisher": "Conseil de sécurité des Nations unies",
+      "url": "https://main.un.org/securitycouncil/en/content/repertoire/provisional-rules-procedure",
+      "accessed_at": "2026-10-07"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "conseil-securite-onu-droit-veto-qcm",
+      "type": "QCM",
+      "difficulty": 4,
+      "prompt": "Que peut provoquer le vote négatif d’un membre permanent sur une résolution de fond ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il peut empêcher l’adoption de la résolution"
+        },
+        {
+          "id": "b",
+          "text": "Il transforme automatiquement la résolution en recommandation"
+        },
+        {
+          "id": "c",
+          "text": "Il retire son siège au membre permanent"
+        },
+        {
+          "id": "d",
+          "text": "Il annule les votes de tous les autres organes de l’ONU"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Le vote négatif d’un permanent bloque une décision non procédurale du Conseil de sécurité."
+    },
+    {
+      "slug": "conseil-securite-onu-droit-veto-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 4,
+      "prompt": "L’abstention d’un membre permanent bloque à elle seule une résolution non procédurale.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. L’abstention n’est pas un veto ; l’adoption reste possible si les voix favorables requises sont réunies."
+    },
+    {
+      "slug": "conseil-securite-onu-droit-veto-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Combien de membres permanents siègent au Conseil de sécurité de l’ONU ?",
+      "solution": {
+        "accepted_answers": [
+          "cinq",
+          "5",
+          "cinq membres"
+        ]
+      },
+      "correction": "Le Conseil de sécurité comprend cinq membres permanents et dix membres élus."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-10-07"
+  }
+}

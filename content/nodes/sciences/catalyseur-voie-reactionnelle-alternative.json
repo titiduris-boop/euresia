@@ -1,0 +1,101 @@
+{
+  "schema_version": "2.0",
+  "slug": "catalyseur-voie-reactionnelle-alternative",
+  "title": "Un catalyseur accélère une réaction sans être consommé",
+  "domain": "Sciences",
+  "theme": "Chimie",
+  "chapter": "Cinétique et catalyse",
+  "difficulty": 3,
+  "importance": 5,
+  "explanation": "Un catalyseur participe à des étapes du mécanisme qui permettent à la réaction d’avancer plus rapidement, puis il est régénéré. La voie réactionnelle catalysée possède une barrière d’activation plus basse dans les exemples usuels. Un catalyseur change la vitesse à laquelle l’équilibre est atteint, mais ne modifie pas la différence d’énergie libre entre réactifs et produits ni la position de l’équilibre.",
+  "context": "La littérature de l’American Chemical Society souligne que la catalyse ne se réduit pas à une formule simpliste : le catalyseur ouvre une voie réactionnelle différente. Il ne rend pas, à lui seul, une transformation thermodynamiquement plus favorable.",
+  "memory": "Le catalyseur change le chemin et la vitesse, pas le bilan d’équilibre.",
+  "key_points": [
+    "Le catalyseur accélère la réaction en intervenant dans un mécanisme alternatif.",
+    "Il est régénéré et n’est pas consommé globalement.",
+    "Il modifie la vitesse, pas la position de l’équilibre chimique."
+  ],
+  "common_misconception": {
+    "claim": "Un catalyseur augmente la quantité finale de produits à l’équilibre.",
+    "correction": "Il accélère l’atteinte de l’équilibre sans en déplacer la position."
+  },
+  "connections": [],
+  "sources": [
+    {
+      "title": "17.7 Catalysis — Chemistry: Atoms First 2e",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/chemistry-atoms-first-2e/pages/17-7-catalysis",
+      "accessed_at": "2026-10-07"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "catalyseur-voie-reactionnelle-alternative-qcm",
+      "type": "QCM",
+      "difficulty": 3,
+      "prompt": "Quel effet général un catalyseur a-t-il sur une réaction chimique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il accélère la réaction sans être consommé globalement"
+        },
+        {
+          "id": "b",
+          "text": "Il déplace toujours l’équilibre vers les produits"
+        },
+        {
+          "id": "c",
+          "text": "Il augmente l’énergie des produits"
+        },
+        {
+          "id": "d",
+          "text": "Il transforme nécessairement les réactifs en autres réactifs"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Un catalyseur intervient dans une voie réactionnelle et est régénéré ; il accélère la réaction sans déplacer l’équilibre."
+    },
+    {
+      "slug": "catalyseur-voie-reactionnelle-alternative-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 3,
+      "prompt": "Un catalyseur accélère l’atteinte de l’équilibre, mais n’en change pas la position.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Il agit sur la cinétique, tandis que la position de l’équilibre reste la même."
+    },
+    {
+      "slug": "catalyseur-voie-reactionnelle-alternative-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Comment appelle-t-on la voie alternative qu’un catalyseur permet à une réaction d’emprunter ?",
+      "solution": {
+        "accepted_answers": [
+          "un mécanisme réactionnel",
+          "mécanisme réactionnel alternatif",
+          "une voie réactionnelle alternative"
+        ]
+      },
+      "correction": "Le catalyseur accélère la réaction en proposant un mécanisme réactionnel alternatif."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-10-07"
+  },
+  "diagram": {
+    "type": "concept_map",
+    "nodes": [
+      "Réactifs",
+      "Voie catalysée",
+      "Produits"
+    ]
+  },
+  "core_idea": "Un catalyseur accélère une réaction en proposant un mécanisme réactionnel alternatif et n’est pas consommé au cours de la réaction.",
+  "why_it_matters": "Cette distinction sépare la cinétique, qui concerne la vitesse, de la thermodynamique, qui concerne l’équilibre et la faisabilité énergétique.",
+  "knowledge_type": "CONCEPT"
+}

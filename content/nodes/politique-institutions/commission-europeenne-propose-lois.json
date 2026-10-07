@@ -1,0 +1,93 @@
+{
+  "schema_version": "2.0",
+  "slug": "commission-europeenne-propose-lois",
+  "title": "La Commission européenne propose la plupart des lois de l’Union",
+  "domain": "Politique & Institutions",
+  "theme": "Institutions de l’Union européenne",
+  "chapter": "La fabrication des lois européennes",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 2,
+  "importance": 4,
+  "core_idea": "La Commission européenne prépare et propose la plupart des nouvelles lois de l’Union ; le Parlement européen et le Conseil de l’Union européenne les adoptent généralement ensemble.",
+  "explanation": "La Commission exerce le droit d’initiative législative dans la plupart des domaines de l’Union. Elle soumet une proposition au Parlement européen et au Conseil de l’Union européenne. Dans la procédure législative ordinaire, ces deux institutions examinent et modifient le texte, puis doivent s’accorder pour qu’il devienne une loi de l’UE.",
+  "context": "Les traités prévoient aussi des procédures particulières et des exceptions. Le Conseil européen, composé des chefs d’État ou de gouvernement, fixe les grandes orientations politiques mais n’adopte généralement pas les lois de l’Union.",
+  "why_it_matters": "Connaître cette répartition des rôles aide à comprendre comment l’UE combine une proposition à l’échelle européenne avec la représentation des citoyens et des gouvernements nationaux.",
+  "key_points": [
+    "La Commission prépare et propose la plupart des textes législatifs européens.",
+    "Le Parlement européen représente directement les citoyens de l’Union.",
+    "Le Parlement et le Conseil de l’Union adoptent généralement les textes ensemble."
+  ],
+  "sources": [
+    {
+      "title": "Adopting EU law",
+      "publisher": "Commission européenne",
+      "url": "https://commission.europa.eu/law/law-making-process/adopting-eu-law_en",
+      "accessed_at": "2026-10-07"
+    },
+    {
+      "title": "Planning and proposing law",
+      "publisher": "Commission européenne",
+      "url": "https://commission.europa.eu/law/law-making-process/planning-and-proposing-law_en",
+      "accessed_at": "2026-10-07"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "commission-europeenne-propose-lois-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Quelle institution de l’UE prépare et propose généralement un nouveau texte législatif ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La Commission européenne"
+        },
+        {
+          "id": "b",
+          "text": "La Cour européenne des droits de l’homme"
+        },
+        {
+          "id": "c",
+          "text": "La Banque centrale européenne pour toutes les politiques"
+        },
+        {
+          "id": "d",
+          "text": "Le Comité international olympique"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "La Commission a généralement le droit d’initiative : elle prépare et présente les propositions de loi."
+    },
+    {
+      "slug": "commission-europeenne-propose-lois-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Dans la procédure législative ordinaire, la Commission adopte seule sa proposition comme loi de l’UE.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. Le Parlement européen et le Conseil de l’Union européenne examinent la proposition et doivent généralement convenir du texte."
+    },
+    {
+      "slug": "commission-europeenne-propose-lois-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": "Quelles deux institutions adoptent généralement ensemble les lois proposées par la Commission ?",
+      "solution": {
+        "accepted_answers": [
+          "le Parlement européen et le Conseil de l’Union européenne",
+          "Parlement européen et Conseil de l’Union européenne",
+          "le Parlement et le Conseil de l’Union européenne"
+        ]
+      },
+      "correction": "Dans la procédure ordinaire, le Parlement européen et le Conseil de l’Union européenne adoptent ensemble le texte."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-10-07"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "schema_version": "2.0",
+  "slug": "urbanisation-geographie-humaine",
+  "title": "L’urbanisation transforme la répartition de la population",
+  "domain": "Géographie",
+  "theme": "Villes et urbanisation",
+  "chapter": "Dynamiques de population",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "L’urbanisation désigne l’augmentation de la part de la population qui vit dans des villes et des localités urbaines.",
+  "explanation": "L’urbanisation est une transformation démographique et territoriale. Elle peut s’accompagner de migrations depuis les campagnes, de la croissance naturelle des villes et de changements dans la façon dont un pays définit ses espaces urbains. Les définitions de ville varient selon les pays; pour comparer les territoires, des méthodes harmonisées classent les espaces selon leur degré d’urbanisation.",
+  "context": "UN-Habitat définit l’urbanisation comme la croissance de la proportion de personnes vivant dans les villes et localités urbaines. Les organismes internationaux signalent que les critères de délimitation des espaces urbains ne sont pas identiques partout.",
+  "why_it_matters": "Ce concept permet de lire les transformations des modes de vie, des besoins en logements et services, et des liens entre territoires ruraux et urbains.",
+  "key_points": [
+    "L’urbanisation concerne la part de population vivant en espace urbain.",
+    "Elle peut résulter de migrations et de la croissance des populations urbaines.",
+    "Les limites et critères d’une ville diffèrent entre pays.",
+    "Les comparaisons internationales utilisent des méthodes harmonisées."
+  ],
+  "sources": [
+    {
+      "title": "Urban Lingo: A UN-Habitat dictionary",
+      "publisher": "UN-Habitat",
+      "url": "https://unhabitat.org/urban-lingo-a-un-habitat-dictionary",
+      "accessed_at": "2026-10-07"
+    },
+    {
+      "title": "Applying the Degree of Urbanisation",
+      "publisher": "UN-Habitat, Commission européenne, FAO, OIT, OCDE et Banque mondiale",
+      "url": "https://unhabitat.org/applying-the-degree-of-urbanisation-a-methodological-manual-to-define-cities-towns-and-rural-areas",
+      "accessed_at": "2026-10-07"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "urbanisation-geographie-humaine-qcm",
+      "type": "QCM",
+      "difficulty": 3,
+      "prompt": "Que mesure principalement l’urbanisation ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La part de la population vivant dans des villes et localités urbaines"
+        },
+        {
+          "id": "b",
+          "text": "La superficie totale des forêts d’un pays"
+        },
+        {
+          "id": "c",
+          "text": "Le nombre de frontières internationales"
+        },
+        {
+          "id": "d",
+          "text": "La part des terres cultivées en montagne"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "L’urbanisation désigne l’augmentation de la proportion de population qui vit dans des espaces urbains."
+    },
+    {
+      "slug": "urbanisation-geographie-humaine-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 3,
+      "prompt": "Les pays utilisent tous exactement les mêmes critères administratifs pour définir une ville.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. Les critères nationaux varient; des méthodes harmonisées servent à comparer les degrés d’urbanisation."
+    },
+    {
+      "slug": "urbanisation-geographie-humaine-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel processus désigne la hausse de la proportion de la population vivant en ville ?",
+      "solution": {
+        "accepted_answers": [
+          "urbanisation"
+        ]
+      },
+      "correction": "Ce processus est l’urbanisation, une transformation démographique et territoriale."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-10-07"
+  },
+  "connections": []
+}

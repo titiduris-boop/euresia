@@ -1,0 +1,92 @@
+{
+  "schema_version": "2.0",
+  "slug": "theatre-nogaku-noh-kyogen",
+  "title": "Le nôgaku associe le théâtre Nô et le Kyôgen",
+  "domain": "Arts & Culture",
+  "theme": "Théâtre japonais",
+  "chapter": "Arts de la scène d’Asie",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Le nôgaku est une forme majeure du théâtre japonais qui réunit le Nô, stylisé et souvent masqué, et le Kyôgen, comique et dialogué.",
+  "explanation": "Le Nôgaku s’est développé à partir de traditions de spectacle venues notamment de Chine et adaptées au Japon. Le Nô associe danse, musique, chant et gestes codifiés; ses masques et costumes permettent d’incarner des figures telles que des esprits ou des femmes. Le Kyôgen, joué dans le même espace scénique, repose davantage sur le dialogue comique.",
+  "context": "L’UNESCO situe l’apogée du nôgaku aux XIVe et XVe siècles et indique que cette tradition a influencé d’autres formes théâtrales japonaises, dont le Kabuki.",
+  "why_it_matters": "Le nôgaku montre comment une tradition de scène peut combiner musique, mouvement, masque et comédie, tout en transmettant des formes artistiques sur plusieurs siècles.",
+  "memory_hook": "Nô : gestes stylisés et masques; Kyôgen : comédie parlée.",
+  "common_misconception": {
+    "claim": "Le Nô et le Kyôgen sont deux noms pour le même type de pièce.",
+    "correction": "Ils appartiennent tous deux au nôgaku, mais le Nô privilégie une expression stylisée et le Kyôgen une forme comique plus dialoguée."
+  },
+  "key_points": [
+    "Le nôgaku comprend les formes Nô et Kyôgen.",
+    "Le Nô combine danse, musique et gestes codifiés; les masques sont associés à certains rôles.",
+    "Le Kyôgen apporte une dimension comique et dialoguée.",
+    "Le nôgaku a contribué à influencer le théâtre japonais ultérieur."
+  ],
+  "sources": [
+    {
+      "title": "Nôgaku theatre",
+      "publisher": "UNESCO, Patrimoine culturel immatériel",
+      "url": "https://ich.unesco.org/en/RL/nogaku-00012",
+      "accessed_at": "2026-10-07"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "theatre-nogaku-noh-kyogen-qcm",
+      "type": "QCM",
+      "difficulty": 3,
+      "prompt": "Quelles formes théâtrales composent le nôgaku ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le Nô et le Kyôgen"
+        },
+        {
+          "id": "b",
+          "text": "Le Kabuki et l’opéra de Pékin"
+        },
+        {
+          "id": "c",
+          "text": "Le Bunraku et le vaudeville"
+        },
+        {
+          "id": "d",
+          "text": "Le théâtre d’ombres et le ballet"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "L’UNESCO décrit le nôgaku comme comprenant le Nô et le Kyôgen."
+    },
+    {
+      "slug": "theatre-nogaku-noh-kyogen-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 3,
+      "prompt": "Le Kyôgen est généralement plus comique et dialogué que le Nô.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Le Kyôgen se distingue par le dialogue comique, tandis que le Nô est plus stylisé et dansé."
+    },
+    {
+      "slug": "theatre-nogaku-noh-kyogen-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel nom désigne la forme comique et dialoguée associée au Nô dans le nôgaku ?",
+      "solution": {
+        "accepted_answers": [
+          "Kyôgen"
+        ]
+      },
+      "correction": "Le Kyôgen est la forme comique et dialoguée du nôgaku."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-10-07"
+  },
+  "connections": []
+}

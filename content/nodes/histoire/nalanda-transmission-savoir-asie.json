@@ -1,0 +1,93 @@
+{
+  "schema_version": "2.0",
+  "slug": "nalanda-transmission-savoir-asie",
+  "title": "Nalanda a transmis des savoirs pendant environ huit siècles",
+  "domain": "Histoire",
+  "theme": "Histoire des sciences",
+  "chapter": "Nalanda, centre monastique et savant",
+  "difficulty": 3,
+  "importance": 4,
+  "explanation": "Le site archéologique de Nalanda comprend des vestiges d’un établissement monastique et scholastique datés du IIIe siècle avant notre ère au XIIIe siècle de notre ère. L’institution a joué un rôle majeur dans le développement des traditions monastiques et éducatives bouddhiques. Son organisation et ses formes d’enseignement ont inspiré d’autres établissements en Asie.",
+  "context": "L’UNESCO décrit Nalanda comme l’un des plus anciens centres d’enseignement supérieur du sous-continent indien et souligne la continuité de la transmission organisée du savoir sur quelque huit siècles. Le terme « université » est ici une comparaison historique, pas l’affirmation qu’il s’agissait d’une université au sens administratif moderne.",
+  "memory": "Nalanda : huit siècles de savoirs organisés en Inde.",
+  "key_points": [
+    "Nalanda se trouve dans l’État du Bihar, au nord-est de l’Inde.",
+    "Le site associe des fonctions monastiques et éducatives.",
+    "La transmission organisée du savoir y a duré environ 800 ans, selon l’UNESCO."
+  ],
+  "common_misconception": {
+    "claim": "Les institutions d’enseignement supérieur sont apparues au Moyen Âge en Europe.",
+    "correction": "Nalanda, en Inde, témoigne d’une institution monastique et savante de longue durée bien antérieure."
+  },
+  "connections": [],
+  "sources": [
+    {
+      "title": "Archaeological Site of Nalanda Mahavihara at Nalanda, Bihar",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1502",
+      "accessed_at": "2026-10-07"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "nalanda-transmission-savoir-asie-qcm",
+      "type": "QCM",
+      "difficulty": 3,
+      "prompt": "Dans quel pays se trouve le site historique de Nalanda Mahavihara ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "En Inde"
+        },
+        {
+          "id": "b",
+          "text": "Au Népal"
+        },
+        {
+          "id": "c",
+          "text": "En Chine"
+        },
+        {
+          "id": "d",
+          "text": "Au Sri Lanka"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Nalanda se trouve dans l’État indien du Bihar."
+    },
+    {
+      "slug": "nalanda-transmission-savoir-asie-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 3,
+      "prompt": "Nalanda fut uniquement un ensemble religieux sans fonction d’enseignement.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. Le site comprend des espaces monastiques et éducatifs et est décrit comme un établissement scholastique."
+    },
+    {
+      "slug": "nalanda-transmission-savoir-asie-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Pendant environ combien de temps Nalanda a-t-elle assuré une transmission organisée du savoir ?",
+      "solution": {
+        "accepted_answers": [
+          "800 ans",
+          "huit siècles",
+          "environ 800 ans"
+        ]
+      },
+      "correction": "L’UNESCO situe cette transmission sur environ huit siècles."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-10-07"
+  },
+  "core_idea": "Dans le nord-est de l’Inde, Nalanda fut un établissement monastique et d’enseignement où la transmission organisée des savoirs s’est poursuivie pendant environ 800 ans.",
+  "why_it_matters": "Nalanda rappelle que l’histoire longue des institutions savantes ne se limite pas à l’Europe médiévale.",
+  "knowledge_type": "FACT"
+}

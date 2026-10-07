@@ -1,0 +1,92 @@
+{
+  "schema_version": "2.0",
+  "slug": "routes-soie-echanges-eurasiens",
+  "title": "Les routes de la soie formaient un réseau d’échanges eurasiens",
+  "domain": "Histoire",
+  "theme": "Commerce et échanges",
+  "chapter": "Réseaux de circulation en Eurasie",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 5,
+  "core_idea": "Les routes de la soie étaient un réseau évolutif de voies terrestres et maritimes qui reliait des sociétés d’Eurasie par le commerce et les échanges culturels.",
+  "explanation": "Le nom désigne une pluralité de routes empruntées à différentes périodes, plutôt qu’un itinéraire unique. Les marchands y transportaient de nombreux produits, tandis que voyageurs, artisans et religieux contribuaient à faire circuler des techniques, des idées, des langues et des croyances. Les villes et les relais de route facilitaient ces contacts.",
+  "context": "L’UNESCO souligne que l’expression « route de la soie » est récente et que les itinéraires anciens n’avaient généralement pas de nom commun. Les réseaux se sont transformés avec les contextes politiques et les échanges entre régions.",
+  "why_it_matters": "Cette histoire aide à comprendre les sociétés comme connectées par des réseaux de circulation, et non comme des civilisations isolées.",
+  "common_misconception": {
+    "claim": "La route de la soie était une seule route utilisée uniquement pour transporter la soie de Chine vers l’Europe.",
+    "correction": "Il s’agissait de multiples itinéraires terrestres et maritimes où circulaient des marchandises variées, des personnes et des savoirs."
+  },
+  "key_points": [
+    "Les routes de la soie formaient un réseau terrestre et maritime, pas un trajet unique.",
+    "Les échanges concernaient bien d’autres biens que la soie.",
+    "Les voyageurs et marchands contribuaient à la circulation d’idées et de techniques.",
+    "Les villes et les étapes servaient de lieux de contact et d’apprentissage."
+  ],
+  "sources": [
+    {
+      "title": "About the Silk Roads",
+      "publisher": "UNESCO Silk Roads Programme",
+      "url": "https://www.unesco.org/en/silk-roads/about-silk-roads",
+      "accessed_at": "2026-10-07"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "routes-soie-echanges-eurasiens-qcm",
+      "type": "QCM",
+      "difficulty": 3,
+      "prompt": "Quelle description correspond le mieux aux routes de la soie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un réseau changeant de voies terrestres et maritimes"
+        },
+        {
+          "id": "b",
+          "text": "Une route unique réservée aux armées romaines"
+        },
+        {
+          "id": "c",
+          "text": "Un canal construit entre la Chine et la Méditerranée"
+        },
+        {
+          "id": "d",
+          "text": "Une ligne de chemin de fer du XIXe siècle"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "L’UNESCO décrit des réseaux de voies terrestres et maritimes connectés et transformés dans le temps."
+    },
+    {
+      "slug": "routes-soie-echanges-eurasiens-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 3,
+      "prompt": "Les routes de la soie ont aussi favorisé la circulation de savoirs, de croyances et de techniques.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. La transmission culturelle et intellectuelle accompagnait les échanges de marchandises."
+    },
+    {
+      "slug": "routes-soie-echanges-eurasiens-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Pourquoi le pluriel « routes de la soie » est-il plus juste que l’idée d’une route unique ?",
+      "solution": {
+        "accepted_answers": [
+          "car il s’agissait d’un réseau de routes",
+          "parce qu’il s’agissait d’un réseau de routes"
+        ]
+      },
+      "correction": "Les itinéraires formaient un réseau terrestre et maritime, utilisé de façons diverses selon les périodes."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-10-07"
+  },
+  "connections": []
+}

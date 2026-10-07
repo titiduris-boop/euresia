@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.0",
+  "slug": "judo-kano-education-sport-moderne",
+  "title": "Jigoro Kano conçoit le judo comme une méthode d’éducation",
+  "domain": "Sport",
+  "theme": "Histoire du sport et arts martiaux",
+  "chapter": "La naissance du judo moderne",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "En fondant le judo au Japon en 1882, Jigoro Kano transforme des techniques de jujutsu en une pratique organisée autour de l’éducation physique, mentale et morale.",
+  "explanation": "Kano a sélectionné et adapté des techniques de jujutsu, en écartant des pratiques dangereuses et en améliorant l’apprentissage des chutes. Il a créé le Kodokan pour enseigner le judo comme discipline de formation, où l’entraînement et le partenariat entre pratiquants participent au développement de la personne.",
+  "context": "Le judo devient ensuite un sport international et entre au programme olympique lors des Jeux de Tokyo en 1964. Ses principes historiques dépassent l’apprentissage de gestes de combat et soulignent l’usage efficace de l’énergie et l’entraide.",
+  "why_it_matters": "L’histoire du judo illustre la transformation d’une tradition martiale en sport moderne et en pratique éducative diffusée à l’échelle internationale.",
+  "key_points": [
+    "Jigoro Kano fonde le judo et le Kodokan en 1882.",
+    "Il adapte des pratiques de jujutsu en privilégiant l’apprentissage et la sécurité.",
+    "Le judo est pensé comme une discipline physique et éducative."
+  ],
+  "sources": [
+    {
+      "title": "History and Culture — International Judo Federation",
+      "publisher": "Fédération internationale de judo (IJF)",
+      "url": "https://www.ijf.org/history",
+      "accessed_at": "2026-10-07"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "judo-kano-education-sport-moderne-qcm",
+      "type": "QCM",
+      "difficulty": 3,
+      "prompt": "Quelle ambition Jigoro Kano associe-t-il à la création du judo ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une méthode d’éducation physique, mentale et morale"
+        },
+        {
+          "id": "b",
+          "text": "Un spectacle réservé aux cérémonies royales"
+        },
+        {
+          "id": "c",
+          "text": "Un système de classement des armées"
+        },
+        {
+          "id": "d",
+          "text": "Une règle destinée uniquement à arbitrer le sumo"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Kano conçut le judo comme une méthode de formation qui dépasse l’autodéfense et la compétition."
+    },
+    {
+      "slug": "judo-kano-education-sport-moderne-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Le judo a été conçu par Jigoro Kano comme une simple collection de techniques de combat sans objectif éducatif.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. Kano a explicitement associé le judo à l’éducation et au développement du corps et du caractère."
+    },
+    {
+      "slug": "judo-kano-education-sport-moderne-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel éducateur japonais est à l’origine du judo moderne ?",
+      "solution": {
+        "accepted_answers": [
+          "Jigoro Kano",
+          "Kano Jigoro"
+        ]
+      },
+      "correction": "Jigoro Kano a fondé le Kodokan et formulé la pratique du judo en 1882."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-10-07"
+  }
+}

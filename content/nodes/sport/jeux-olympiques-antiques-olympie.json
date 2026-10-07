@@ -1,0 +1,87 @@
+{
+  "schema_version": "2.0",
+  "slug": "jeux-olympiques-antiques-olympie",
+  "title": "Les Jeux olympiques antiques se tenaient à Olympie",
+  "domain": "Sport",
+  "theme": "Histoire de l’Olympisme",
+  "chapter": "Les compétitions de la Grèce antique",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 1,
+  "importance": 4,
+  "core_idea": "Les Jeux olympiques antiques se déroulaient à Olympie, en Grèce, en l’honneur de Zeus et selon un cycle de quatre ans.",
+  "explanation": "Les compétitions avaient lieu dans le sanctuaire d’Olympie, dans le Péloponnèse, et étaient associées au culte de Zeus. Elles réunissaient des épreuves sportives dans un cadre religieux et civique propre au monde grec antique. L’intervalle de quatre ans entre les Jeux est à l’origine du terme « olympiade ».",
+  "context": "Les Jeux antiques et les Jeux olympiques modernes sont des institutions distinctes. Les Jeux modernes, lancés à la fin du XIXe siècle, se sont inspirés du prestige antique tout en créant une compétition internationale d’un autre type.",
+  "why_it_matters": "Ce repère montre que le sport antique était lié aux pratiques religieuses et à la vie collective, et explique l’origine historique du cycle olympique.",
+  "key_points": [
+    "Les Jeux antiques avaient lieu à Olympie, dans le Péloponnèse.",
+    "Ils étaient associés à Zeus.",
+    "Ils suivaient un cycle de quatre ans appelé olympiade."
+  ],
+  "sources": [
+    {
+      "title": "The Ancient Olympic Games — Olympic Knowledge",
+      "publisher": "Comité international olympique, bibliothèque olympique",
+      "url": "https://library.olympics.com/digitalCollection/DigitalCollectionAttachmentDownloadHandler.ashx?documentId=3156119&parentDocumentId=3156116&skipCopyright=true&skipWatermark=true",
+      "accessed_at": "2026-10-07"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "jeux-olympiques-antiques-olympie-qcm",
+      "type": "QCM",
+      "difficulty": 1,
+      "prompt": "Dans quel lieu se déroulaient les Jeux olympiques antiques ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "À Olympie"
+        },
+        {
+          "id": "b",
+          "text": "À Rome"
+        },
+        {
+          "id": "c",
+          "text": "À Alexandrie"
+        },
+        {
+          "id": "d",
+          "text": "À Carthage"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Les Jeux antiques se tenaient dans le sanctuaire d’Olympie, dans le Péloponnèse."
+    },
+    {
+      "slug": "jeux-olympiques-antiques-olympie-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 1,
+      "prompt": "Les Jeux olympiques antiques étaient associés au culte de Zeus.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Les compétitions se tenaient dans un sanctuaire dédié notamment à Zeus."
+    },
+    {
+      "slug": "jeux-olympiques-antiques-olympie-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 1,
+      "prompt": "Tous les combien d’années se tenait le cycle des Jeux olympiques antiques ?",
+      "solution": {
+        "accepted_answers": [
+          "quatre ans",
+          "4 ans",
+          "tous les quatre ans"
+        ]
+      },
+      "correction": "Les Jeux se tenaient selon un cycle de quatre ans, appelé une olympiade."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-10-07"
+  }
+}

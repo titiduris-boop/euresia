@@ -1,0 +1,93 @@
+{
+  "schema_version": "2.0",
+  "slug": "conseil-municipal-affaires-commune",
+  "title": "Le conseil municipal règle les affaires de la commune",
+  "domain": "Politique & Institutions",
+  "theme": "Institutions locales",
+  "chapter": "Le conseil municipal",
+  "difficulty": 2,
+  "importance": 5,
+  "explanation": "Le conseil municipal représente les habitants et règle les affaires de la commune par ses délibérations, dans le cadre des compétences que la loi lui attribue. Il vote le budget, décide des travaux et peut créer ou supprimer des services publics municipaux. Le maire et ses adjoints sont élus par le conseil municipal en son sein ; le maire exerce aussi des fonctions exécutives distinctes.",
+  "context": "Le portail officiel des collectivités locales présente la répartition des rôles entre l’assemblée délibérante municipale et le maire. Le conseil se réunit au moins une fois par trimestre.",
+  "memory": "Le conseil délibère ; le maire exécute et administre.",
+  "key_points": [
+    "Le conseil municipal représente les habitants et délibère sur les affaires communales.",
+    "Il vote le budget et décide notamment des travaux et services municipaux.",
+    "Le maire et les adjoints sont élus par le conseil municipal en son sein."
+  ],
+  "common_misconception": {
+    "claim": "Le maire est élu directement par les habitants lors d’un scrutin distinct du conseil municipal.",
+    "correction": "Les habitants élisent le conseil municipal, qui élit ensuite le maire en son sein."
+  },
+  "connections": [],
+  "sources": [
+    {
+      "title": "Le conseil municipal",
+      "publisher": "Direction générale des collectivités locales, ministère de l’Intérieur",
+      "url": "https://www.collectivites-locales.gouv.fr/connaitre-les-acteurs-et-les-institutions/structures-territoriales/les-communes/le-conseil-municipal",
+      "accessed_at": "2026-10-07"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "conseil-municipal-affaires-commune-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Qui élit le maire en France après le renouvellement municipal ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le conseil municipal parmi ses membres"
+        },
+        {
+          "id": "b",
+          "text": "Le préfet du département"
+        },
+        {
+          "id": "c",
+          "text": "Le conseil départemental"
+        },
+        {
+          "id": "d",
+          "text": "Les électeurs lors d’un scrutin national"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Le maire est élu par le conseil municipal en son sein."
+    },
+    {
+      "slug": "conseil-municipal-affaires-commune-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Le conseil municipal peut voter le budget de la commune.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Le vote du budget fait partie des attributions présentées pour le conseil municipal."
+    },
+    {
+      "slug": "conseil-municipal-affaires-commune-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": "Comment le conseil municipal prend-il ses décisions sur les affaires communales ?",
+      "solution": {
+        "accepted_answers": [
+          "par des délibérations",
+          "par délibération",
+          "par ses délibérations"
+        ]
+      },
+      "correction": "Le conseil municipal règle les affaires de la commune par ses délibérations."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-10-07"
+  },
+  "core_idea": "En France, le conseil municipal délibère sur les affaires de la commune et prend notamment des décisions sur le budget et les services municipaux.",
+  "why_it_matters": "Ce repère permet de comprendre à quel niveau se prennent des décisions locales concrètes et de distinguer le conseil municipal du maire.",
+  "knowledge_type": "CONCEPT"
+}

@@ -1,0 +1,88 @@
+{
+  "schema_version": "2.0",
+  "slug": "cycle-carbone-reservoirs-terre",
+  "title": "Le cycle du carbone relie l’atmosphère, les océans, les roches et le vivant",
+  "domain": "Sciences",
+  "theme": "Cycles naturels",
+  "chapter": "Échanges de matière sur Terre",
+  "knowledge_type": "RELATION",
+  "difficulty": 4,
+  "importance": 5,
+  "core_idea": "Le cycle du carbone décrit les transferts de carbone entre l’atmosphère, les océans, les êtres vivants, les sols et les roches, à des rythmes différents.",
+  "explanation": "Dans le cycle rapide, les plantes et le phytoplancton captent du dioxyde de carbone par photosynthèse, et la respiration et la décomposition en rendent une partie à l’atmosphère. Les océans échangent également du carbone avec l’air. Dans le cycle lent, l’altération des roches, la sédimentation et l’activité tectonique déplacent le carbone sur de très longues durées. La combustion des combustibles fossiles transfère rapidement vers l’atmosphère du carbone stocké dans les roches.",
+  "context": "La NASA distingue des composantes rapides et lentes du cycle et décrit les réservoirs de carbone ainsi que les échanges entre eux.",
+  "why_it_matters": "Comprendre les réservoirs et les flux permet de relier les processus biologiques, géologiques et climatiques sans confondre leurs échelles de temps.",
+  "memory_hook": "Le carbone circule entre air, eau, vie, sols et roches.",
+  "key_points": [
+    "Le carbone circule entre l’atmosphère, les océans, les êtres vivants, les sols et les roches.",
+    "La photosynthèse fait entrer du carbone atmosphérique dans la matière vivante.",
+    "Les cycles rapide et lent opèrent sur des échelles de temps différentes.",
+    "La combustion transfère vers l’atmosphère du carbone ancien stocké dans les combustibles fossiles."
+  ],
+  "sources": [
+    {
+      "title": "The Carbon Cycle",
+      "publisher": "NASA Earth Observatory",
+      "url": "https://science.nasa.gov/earth/earth-observatory/the-carbon-cycle/",
+      "accessed_at": "2026-10-07"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "cycle-carbone-reservoirs-terre-qcm",
+      "type": "QCM",
+      "difficulty": 4,
+      "prompt": "Quel processus fait entrer du carbone atmosphérique dans la matière des plantes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La photosynthèse"
+        },
+        {
+          "id": "b",
+          "text": "La sédimentation seule"
+        },
+        {
+          "id": "c",
+          "text": "La marée"
+        },
+        {
+          "id": "d",
+          "text": "La cristallisation du sel"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Les plantes captent du dioxyde de carbone au cours de la photosynthèse."
+    },
+    {
+      "slug": "cycle-carbone-reservoirs-terre-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 4,
+      "prompt": "Les processus du cycle du carbone rapide et du cycle lent ont des échelles de temps différentes.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Les transferts biologiques rapides diffèrent des processus géologiques très lents."
+    },
+    {
+      "slug": "cycle-carbone-reservoirs-terre-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 4,
+      "prompt": "Comment appelle-t-on l’ensemble des transferts de carbone entre les réservoirs terrestres ?",
+      "solution": {
+        "accepted_answers": [
+          "cycle du carbone"
+        ]
+      },
+      "correction": "On appelle cela le cycle du carbone, qui relie plusieurs réservoirs terrestres."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-10-07"
+  },
+  "connections": []
+}
