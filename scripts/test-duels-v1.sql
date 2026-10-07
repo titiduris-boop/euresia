@@ -47,6 +47,13 @@ insert into attempts(user_id,knowledge_node_id,interaction_id,interaction_type,i
 
 insert into user_global_ratings(user_id,rating,confidence,evidence_count) values(test_uuid(1),432,0.6,7);
 insert into user_domain_ratings(user_id,domain_id,rating,confidence,evidence_count) select test_uuid(1),id,321,0.5,3 from domains;
+insert into learning_sessions(user_id,session_type,status,started_at,completed_at) values
+ (test_uuid(1),'express','completed',now()-interval '1 hour',now()-interval '30 minutes'),
+ (test_uuid(1),'express','in_progress',now(),null);
+insert into user_rating_history(user_id,rating_scope,rating,confidence,evidence_count,estimate_status,created_at) values
+ (test_uuid(1),'global',512,0.8,10,'established',now()-interval '1 day'),
+ (test_uuid(2),'global',800,0.9,20,'established',now()-interval '1 day');
+\ir ../supabase/migrations/20261007100000_profile_achievement_facts_v1.sql
 -- A row-level tripwire rejects even transient writes to learning/economy tables.
 create function public.test_reject_learning_write() returns trigger language plpgsql as $$ begin raise exception 'Duel touched learning table %',TG_TABLE_NAME; end $$;
 do $$ declare t text; begin

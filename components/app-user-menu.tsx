@@ -1,8 +1,9 @@
 "use client";
 
-import { UserRound } from "lucide-react";
+import { UserRound, User } from "lucide-react";
+import Link from "next/link";
 import { Button } from "@/components/ui/button";
-import { DropdownMenu, DropdownMenuContent, DropdownMenuTrigger } from "@/components/ui/dropdown-menu";
+import { DropdownMenu, DropdownMenuContent, DropdownMenuTrigger, DropdownMenuItem } from "@/components/ui/dropdown-menu";
 import { LogoutButton } from "@/components/logout-button";
 
 export function AppUserMenu() {
@@ -13,6 +14,7 @@ export function AppUserMenu() {
       </Button>
     </DropdownMenuTrigger>
     <DropdownMenuContent align="end" sideOffset={4}>
+      <DropdownMenuItem asChild><Link href="/protected/profile"><User aria-hidden="true" />Mon profil</Link></DropdownMenuItem>
       <LogoutButton menuItem />
     </DropdownMenuContent>
   </DropdownMenu>;

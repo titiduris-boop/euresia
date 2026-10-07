@@ -116,6 +116,13 @@ try {
  for(let n=1;n<10;n++)await answerNext(2,id,n<6);
  assert.equal((await play(1,id)).status,'completed');const r=await result(1,id);assert.equal(r.challengerScore,8);assert.equal(r.opponentScore,6);assert.equal(r.winner,'challenger');assert.equal(r.questions.length,10);assert.ok(r.questions.every(q=>q.correctAnswer.correct_option_id==='a' && q.explanation));
  assert.doesNotMatch(JSON.stringify(r),/00000000|email/);await assert.rejects(result(3,id),/Forbidden/);
+ const profileFactsA=JSON.parse(await sql(`set role service_role; select public.get_profile_achievement_facts_v1(${u(1)})`));
+ const profileFactsB=JSON.parse(await sql(`set role service_role; select public.get_profile_achievement_facts_v1(${u(2)})`));
+ assert.deepEqual(profileFactsA,{completed_express_sessions:1,best_global_rating:512,completed_duels:1,won_duels:1});
+ assert.deepEqual(profileFactsB,{completed_express_sessions:0,best_global_rating:800,completed_duels:1,won_duels:0});
+ await assert.rejects(sql(`set role authenticated; select public.get_profile_achievement_facts_v1(${u(2)})`),/permission denied/);
+ await assert.rejects(sql(`set role anon; select public.get_profile_achievement_facts_v1(${u(2)})`),/permission denied/);
+ console.log('Profile achievement RPC: per-player aggregate scoping, completed Express only, historical max rating, strict completed Duel win and service_role ACL passed');
  const completedAt=await sql(`select completed_at from duels where id='${id}'`);await submit(1,id,qs[9].id,{selected_option:'a'});assert.equal(await sql(`select completed_at from duels where id='${id}'`),completedAt);
  const stableResult=await result(1,id);
  await Promise.all([1,2].flatMap(actor=>Array.from({length:8},()=>submit(actor,id,qs[9].id,{selected_option:'b'}))));
