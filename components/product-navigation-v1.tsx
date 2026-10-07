@@ -8,7 +8,7 @@ import { usePathname } from "next/navigation";
 export const PRODUCT_DESTINATIONS_V1 = [
   { href: "/protected", label: "Accueil", mobileLabel: "Accueil" },
   { href: "/protected/brain", label: "Mon cerveau", mobileLabel: "Cerveau" },
-  { href: "/protected/knowledge", label: "Mes connaissances", mobileLabel: "Savoirs" },
+  { href: "/protected/knowledge", label: "Savoirs", mobileLabel: "Savoirs" },
   { href: "/protected/progression", label: "Progression", mobileLabel: "Progression" },
   { href: "/protected/league", label: "Ligue" },
   { href: "/protected/social", label: "Social" },
