@@ -20,6 +20,7 @@
     "test:friends-v1": "node scripts/test-friends-all-v1.mjs",
     "test:auth-public-identity-v1": "node scripts/test-auth-public-identity-all-v1.mjs",
     "test:content-model-v2": "node scripts/test-content-model-v2.mts",
+    "test:diagnostic-seven-v1": "node scripts/test-diagnostic-seven-v1.mts",
     "test:learning-cards-v2": "node scripts/test-learning-cards-v2.mts",
     "test:content-quality-v2": "node scripts/test-content-quality-v2.mts",
     "audit:content-quality-v2": "node scripts/audit-content-quality-v2.mjs --check",

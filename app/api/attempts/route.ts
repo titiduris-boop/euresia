@@ -1230,7 +1230,7 @@ export async function POST(
         null;
 
       // ----------------------------------------------------
-      // 18 / 18 -> complete Diagnostic
+      // Reaching the run's target count completes the Diagnostic.
       // ----------------------------------------------------
 
       if (completed) {
