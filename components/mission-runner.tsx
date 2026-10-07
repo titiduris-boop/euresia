@@ -173,6 +173,7 @@ type Props = {
     string | null;
 
   sessionContext?: SessionContext | null;
+  sessionGameplayPrefixAnswers?: boolean[];
 };
 
 const ROLE_LABELS: Record<
@@ -248,6 +249,7 @@ export function MissionRunner({
   steps,
   sessionId = null,
   sessionContext = null,
+  sessionGameplayPrefixAnswers = [],
   resume = null,
 }: Props) {
   const [
@@ -918,7 +920,8 @@ export function MissionRunner({
     ((currentIndex + 1) /
       steps.length) *
     100;
-  const currentGameplay = calculateMissionGameplayV2(gameplayAnswers);
+  const sessionGameplayAnswers = sessionId ? [...sessionGameplayPrefixAnswers, ...gameplayAnswers] : gameplayAnswers;
+  const currentGameplay = calculateMissionGameplayV2(sessionGameplayAnswers);
 
   const canSubmit =
     interaction?.interactionType ===
@@ -1401,7 +1404,7 @@ export function MissionRunner({
                       : "Pas tout à fait."}
                     {result.isCorrect && <span className="ml-auto text-sm">{currentGameplay.finalCombo >= 2 ? `Combo x${currentGameplay.finalCombo} · ` : ""}+{100 + 25 * Math.min(currentGameplay.finalCombo - 1, 4)} pts</span>}
                   </p>
-                  {!result.isCorrect && calculateMissionGameplayV2(gameplayAnswers.slice(0, -1)).finalCombo >= 2 && <p className="text-sm text-muted-foreground">Combo interrompu</p>}
+                  {!result.isCorrect && calculateMissionGameplayV2(sessionId ? [...sessionGameplayPrefixAnswers, ...gameplayAnswers.slice(0, -1)] : gameplayAnswers.slice(0, -1)).finalCombo >= 2 && <p className="text-sm text-muted-foreground">Combo interrompu</p>}
 
                   {result
                     .explanation && (

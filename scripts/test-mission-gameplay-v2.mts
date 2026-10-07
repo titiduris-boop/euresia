@@ -56,6 +56,15 @@ const ordered = orderedExpressGameplayAnswersV2({ userId: "u", sessionId: "s", s
   { id: "a1", user_id: "u", mission_run_id: "other", mission_step_id: "m1a", created_at: "1", is_correct: false },
 ], });
 assert.deepEqual(ordered, [true, true, false]);
+const inheritedCorrect = calculateMissionGameplayV2([...Array(3).fill(true), true]);
+assert.equal(inheritedCorrect.finalCombo, 4);
+assert.equal(inheritedCorrect.score - calculateMissionGameplayV2(Array(3).fill(true)).score, 175);
+const inheritedReset = calculateMissionGameplayV2([...Array(3).fill(true), false]);
+assert.equal(inheritedReset.finalCombo, 0);
+assert.equal(inheritedReset.score - calculateMissionGameplayV2(Array(3).fill(true)).score, 0);
+const correctAfterReset = calculateMissionGameplayV2([...Array(3).fill(true), false, true]);
+assert.equal(correctAfterReset.finalCombo, 1);
+assert.equal(correctAfterReset.score - inheritedReset.score, 100);
 const runner = readFileSync("components/mission-runner.tsx", "utf8");
 const finalScreen = readFileSync("components/express-session-continue.tsx", "utf8");
 assert.match(runner, /Score mission/); assert.match(runner, /Combo x/);
