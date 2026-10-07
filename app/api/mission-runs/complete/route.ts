@@ -19,6 +19,7 @@ import {
 
 import { createAdminClient } from "@/lib/supabase/admin";
 import { createClient } from "@/lib/supabase/server";
+import { latestAuthoritativeAttemptByStepV1 } from "@/lib/gamification/mission-gameplay-v2";
 
 type AdminClient = ReturnType<
   typeof createAdminClient
@@ -495,45 +496,7 @@ export async function POST(
         ),
       );
 
-    const latestAttemptByStep =
-      new Map<
-        string,
-        {
-          id: string;
-          is_correct: boolean;
-          created_at: string;
-        }
-      >();
-
-    for (
-      const attempt of attempts
-    ) {
-      const missionStepId =
-        attempt.mission_step_id;
-
-      if (
-        !missionStepId ||
-        !expectedStepIds.has(
-          missionStepId,
-        )
-      ) {
-        continue;
-      }
-
-      latestAttemptByStep.set(
-        missionStepId,
-        {
-          id:
-            attempt.id,
-
-          is_correct:
-            attempt.is_correct,
-
-          created_at:
-            attempt.created_at,
-        },
-      );
-    }
+    const latestAttemptByStep = latestAuthoritativeAttemptByStepV1(attempts, expectedStepIds);
 
     // ======================================================
     // 8. Verify Mission is actually complete

@@ -6,6 +6,7 @@ import { DiscoveryCard, type DiscoveryPayload } from "@/components/learning/lear
 
 import { ExpressMissionContext } from "@/components/express-mission-context";
 import { type ExpressMissionContext as SessionContext } from "@/lib/learning/express-session-presentation";
+import { calculateMissionGameplayV2 } from "@/lib/gamification/mission-gameplay-v2";
 
 import {
   useEffect,
@@ -162,7 +163,7 @@ type MissionCompletionResponse = {
 };
 
 type Props = {
-  resume?: { missionRunId: string; answeredStepIds: string[] } | null;
+  resume?: { missionRunId: string; answeredStepIds: string[]; answers?: Array<{ missionStepId: string; isCorrect: boolean }> } | null;
   mission: Mission;
 
   steps:
@@ -172,6 +173,7 @@ type Props = {
     string | null;
 
   sessionContext?: SessionContext | null;
+  sessionGameplayPrefixAnswers?: boolean[];
 };
 
 const ROLE_LABELS: Record<
@@ -207,11 +209,47 @@ function getStateLabel(
   }
 }
 
+function SessionMissionTransition({
+  sessionId, position, totalSlots, completedSession, correctAnswers, totalAnswers,
+}: {
+  sessionId: string; position: number; totalSlots: number; completedSession: boolean;
+  correctAnswers: number; totalAnswers: number;
+}) {
+  useEffect(() => {
+    const timeout = window.setTimeout(() => {
+      window.location.replace(`/express/continue?sessionId=${encodeURIComponent(sessionId)}`);
+    }, 1000);
+    return () => window.clearTimeout(timeout);
+  }, [sessionId]);
+
+  return (
+    <div className="mission-design-v1 mx-auto max-w-xl space-y-5 px-2 py-8 text-center motion-safe:animate-in motion-safe:fade-in motion-safe:slide-in-from-bottom-2" data-testid="session-mission-transition" aria-live="polite">
+      <div className="space-y-2">
+        <p className="euresia-eyebrow">{completedSession ? "Session terminée" : `Mission ${position} / ${totalSlots} terminée`}</p>
+        <p className="text-lg font-semibold">{correctAnswers} / {totalAnswers} bonnes réponses</p>
+      </div>
+      <div className="flex items-center justify-center gap-2" role="img" aria-label={`${position} missions terminées sur ${totalSlots}`}>
+        {Array.from({ length: totalSlots }, (_, index) => {
+          const complete = index < position;
+          return <span key={index} aria-hidden="true" className="flex items-center gap-2">
+            {index > 0 && <span className={`h-px w-8 ${complete ? "bg-foreground" : "bg-border"}`} />}
+            <span className={`flex size-4 items-center justify-center rounded-full border ${complete ? "border-foreground bg-foreground" : "border-muted-foreground bg-background"}`}>
+              {complete && <Check className="size-3 text-background" />}
+            </span>
+          </span>;
+        })}
+      </div>
+      <p className="text-sm text-muted-foreground" role="status">{completedSession ? "Ouverture de tes résultats…" : "Mission suivante…"}</p>
+    </div>
+  );
+}
+
 export function MissionRunner({
   mission,
   steps,
   sessionId = null,
   sessionContext = null,
+  sessionGameplayPrefixAnswers = [],
   resume = null,
 }: Props) {
   const [
@@ -315,6 +353,7 @@ export function MissionRunner({
     >(null);
 
   const [startRetry, setStartRetry] = useState(0);
+  const [gameplayAnswers, setGameplayAnswers] = useState<boolean[]>(() => (resume?.answers ?? []).map(answer => answer.isCorrect));
   const answerPending = useRef(false);
   const completionPending = useRef(false);
 
@@ -390,7 +429,7 @@ export function MissionRunner({
           const startData =
             data as MissionStartResponse;
 
-          if (resume && resume.missionRunId !== startData.missionRunId) setCurrentIndex(0);
+          if (resume && resume.missionRunId !== startData.missionRunId) { setCurrentIndex(0); setGameplayAnswers([]); }
           setMissionRunId(
             startData
               .missionRunId,
@@ -534,7 +573,6 @@ export function MissionRunner({
       return;
     }
 
-    let navigating = false;
     completionPending.current = true;
     setIsCompleting(
       true,
@@ -595,8 +633,8 @@ export function MissionRunner({
         data as MissionCompletionResponse;
 
       if (sessionId) {
-        navigating = true;
-        window.location.replace(`/express/continue?sessionId=${encodeURIComponent(sessionId)}`);
+        setMissionCompletion(completion);
+        setIsFinished(true);
         return;
       }
 
@@ -611,10 +649,8 @@ export function MissionRunner({
       console.error("Mission request failed", err);
       setError("Impossible de terminer la mission. Réessaie dans un instant.");
     } finally {
-      if (!navigating) {
-        completionPending.current = false;
-        setIsCompleting(false);
-      }
+      completionPending.current = false;
+      setIsCompleting(false);
     }
   }
 
@@ -633,6 +669,25 @@ export function MissionRunner({
   // Mission completed
   // -------------------------------------------------------
 
+  if (
+    isFinished &&
+    missionCompletion
+  ) {
+    const gameplay = calculateMissionGameplayV2(gameplayAnswers);
+    if (sessionId) {
+      const position = sessionContext?.position ?? 1;
+      const totalSlots = sessionContext?.totalSlots ?? position;
+      const completedSession = position >= totalSlots;
+      return <SessionMissionTransition
+        sessionId={sessionId}
+        position={position}
+        totalSlots={totalSlots}
+        completedSession={completedSession}
+        correctAnswers={gameplay.correctAnswers}
+        totalAnswers={gameplay.totalAnswers}
+      />;
+    }
+  }
   if (
     isFinished &&
     missionCompletion
@@ -865,6 +920,9 @@ export function MissionRunner({
     ((currentIndex + 1) /
       steps.length) *
     100;
+  const sessionGameplayAnswers = sessionId ? [...sessionGameplayPrefixAnswers, ...gameplayAnswers] : gameplayAnswers;
+  const missionGameplay = calculateMissionGameplayV2(gameplayAnswers);
+  const sessionGameplay = calculateMissionGameplayV2(sessionGameplayAnswers);
 
   const canSubmit =
     interaction?.interactionType ===
@@ -1043,6 +1101,9 @@ export function MissionRunner({
       const attempt =
         data as AttemptResponse;
 
+      const interactiveIndex = steps.slice(0, currentIndex + 1).filter(step => step.role !== "discovery").length - 1;
+      setGameplayAnswers(previous => { const next = [...previous]; next[interactiveIndex] = attempt.isCorrect; return next; });
+
       setResult(
         attempt,
       );
@@ -1097,7 +1158,7 @@ export function MissionRunner({
       <header className="mission-focus-header space-y-3">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <p className="euresia-eyebrow">{sessionContext ? "Mission du jour" : "Entraînement"}</p>
-          <p className="text-xs text-muted-foreground">Étape {currentIndex + 1} sur {steps.length} · {ROLE_LABELS[currentStep.role]}</p>
+          <div className="flex flex-wrap items-center justify-end gap-x-3 gap-y-1 text-xs text-muted-foreground"><span>Étape {currentIndex + 1} sur {steps.length} · {currentStep.role === "challenge" ? "Question finale" : ROLE_LABELS[currentStep.role]}</span><span>Score mission {missionGameplay.score} pts</span>{sessionGameplay.finalCombo >= 2 && <span className="font-semibold text-foreground" aria-live="polite">Combo x{sessionGameplay.finalCombo}{sessionGameplay.finalCombo >= 3 ? " · En feu" : ""}</span>}</div>
         </div>
         {currentStep.role !== "discovery" && <h1 className="break-words text-xl font-bold leading-tight sm:text-2xl">{mission.title}</h1>}
         <ol aria-label="Parcours de la mission" className="mission-stepper hidden sm:flex">
@@ -1339,10 +1400,12 @@ export function MissionRunner({
                 <div role="status" aria-live="polite" className="product-feedback-v1 space-y-3 rounded-control border p-4" data-correct={result.isCorrect}>
                   <p className="flex items-center gap-2 text-lg font-semibold">
                     {result.isCorrect ? <Check aria-hidden="true" className="size-5" /> : <X aria-hidden="true" className="size-5" />}
-                    {result.isCorrect
+                  {result.isCorrect
                       ? "Bien joué."
                       : "Pas tout à fait."}
+                    {result.isCorrect && <span className="ml-auto text-sm">{sessionGameplay.finalCombo >= 2 ? `Combo x${sessionGameplay.finalCombo} · ` : ""}+{100 + 25 * Math.min(sessionGameplay.finalCombo - 1, 4)} pts</span>}
                   </p>
+                  {!result.isCorrect && calculateMissionGameplayV2(sessionId ? [...sessionGameplayPrefixAnswers, ...gameplayAnswers.slice(0, -1)] : gameplayAnswers.slice(0, -1)).finalCombo >= 2 && <p className="text-sm text-muted-foreground">Combo interrompu</p>}
 
                   {result
                     .explanation && (

@@ -29,14 +29,15 @@ export function canonicalMissionRunV1(runs: readonly ResumeRunV1[], steps: reado
       if (!previous || attempt.created_at > previous.created_at || attempt.created_at === previous.created_at && attempt.id > previous.id) latest.set(attempt.mission_step_id, attempt);
     }
     const answeredStepIds: string[] = [];
+    const answers: Array<{ missionStepId: string; isCorrect: boolean }> = [];
     if (validOrder) for (const step of interactive) {
       const answer = latest.get(step.id);
       if (!step.interaction_id || !answer || typeof answer.is_correct !== "boolean" || answer.interaction_id !== step.interaction_id) break;
-      answeredStepIds.push(step.id);
+      { answeredStepIds.push(step.id); answers.push({ missionStepId: step.id, isCorrect: answer.is_correct }); }
     }
     const validCompleted = run.status === "completed" && Boolean(run.completed_at)
       && interactive.length > 0 && answeredStepIds.length === interactive.length;
-    return { run, answeredStepIds, progress: answeredStepIds.length, validCompleted };
+    return { run, answeredStepIds, answers, progress: answeredStepIds.length, validCompleted };
   }).filter(result => result.run.status !== "completed" || result.validCompleted);
   ranked.sort((a, b) => Number(b.validCompleted) - Number(a.validCompleted) || b.progress - a.progress
     || b.run.started_at.localeCompare(a.run.started_at) || b.run.id.localeCompare(a.run.id));

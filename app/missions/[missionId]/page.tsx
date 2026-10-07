@@ -5,6 +5,7 @@ import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
 import { validMissionJourneyStepsV1 } from "@/lib/learning/mission-journey-v1";
 import { type ExpressMissionContext } from "@/lib/learning/express-session-presentation";
+import { orderedExpressGameplayAnswersV2 } from "@/lib/gamification/mission-gameplay-v2";
 
 import {
   Suspense,
@@ -91,6 +92,7 @@ async function MissionContent({
   // Read the persisted intention for this user's V1 session.
   let sessionContext: ExpressMissionContext | null = null;
   let resumeSlotId: string | null = null;
+  let sessionGameplayPrefixAnswers: boolean[] = [];
 
   if (sessionId) {
     const { data: session, error: sessionError } = await supabase
@@ -120,6 +122,33 @@ async function MissionContent({
     }
 
     resumeSlotId = currentSlot.id;
+    const previousSlots = slots.filter(slot => slot.position < currentSlot.position && slot.status === "completed");
+    if (previousSlots.length) {
+      const previousSlotIds = previousSlots.map(slot => slot.id);
+      const { data: runs, error: runsError } = await supabase
+        .from("mission_runs")
+        .select("id, user_id, learning_session_id, session_slot_id, mission_id, status")
+        .eq("user_id", user.id)
+        .eq("learning_session_id", session.id)
+        .eq("status", "completed")
+        .in("session_slot_id", previousSlotIds);
+      if (runsError || !runs) throw new Error("Unable to load completed Express missions");
+      const runIds = runs.map(run => run.id);
+      const previousMissionIds = [...new Set(previousSlots.map(slot => slot.mission_id))];
+      const [{ data: previousSteps, error: previousStepsError }, { data: previousAttempts, error: previousAttemptsError }] = await Promise.all([
+        supabase.from("mission_steps").select("id, mission_id, position, role").in("mission_id", previousMissionIds).order("position", { ascending: true }),
+        runIds.length ? supabase.from("attempts").select("id, user_id, mission_run_id, mission_step_id, created_at, is_correct").in("mission_run_id", runIds) : Promise.resolve({ data: [], error: null }),
+      ]);
+      if (previousStepsError || !previousSteps || previousAttemptsError || !previousAttempts) throw new Error("Unable to load completed Express gameplay");
+      sessionGameplayPrefixAnswers = orderedExpressGameplayAnswersV2({
+        userId: user.id,
+        sessionId: session.id,
+        slots: previousSlots,
+        runs,
+        steps: previousSteps,
+        attempts: previousAttempts,
+      });
+    }
     sessionContext = {
       position: currentSlot.position,
       totalSlots: slots.length,
@@ -338,7 +367,7 @@ async function MissionContent({
 
   // Restore position from this player's persisted answers, without replaying scored attempts.
   const selected = canonicalMissionRunV1(resumeRuns, stepRows, answers, user.id, missionId).selected;
-  const resume = selected ? { missionRunId: selected.run.id, answeredStepIds: selected.answeredStepIds } : null;
+  const resume = selected ? { missionRunId: selected.run.id, answeredStepIds: selected.answeredStepIds, answers: selected.answers } : null;
 
   return (
     <MissionRunner
@@ -360,6 +389,7 @@ async function MissionContent({
       resume={resume}
       sessionId={sessionId}
       sessionContext={sessionContext}
+      sessionGameplayPrefixAnswers={sessionGameplayPrefixAnswers}
     />
   );
 }

@@ -20,7 +20,13 @@ function functions(text: string) {
 }
 for (const name of ["startMission", "goNext", "completeMission", "submitAnswer"]) {
   // Reviewed RC1 guard: a repeated event cannot skip the next step.
-  const expected = original(path).replace("(index) =>\n          index + 1,", "(index) =>\n          index === currentIndex ? index + 1 : index,");
+  const expected = original(path)
+    .replace("(index) =>\n          index + 1,", "(index) =>\n          index === currentIndex ? index + 1 : index,")
+    .replace("if (resume && resume.missionRunId !== startData.missionRunId) setCurrentIndex(0);", "if (resume && resume.missionRunId !== startData.missionRunId) { setCurrentIndex(0); setGameplayAnswers([]); }")
+    .replace("navigating = true;\n        window.location.replace(`/express/continue?sessionId=${encodeURIComponent(sessionId)}`);", "setMissionCompletion(completion);\n        setIsFinished(true);")
+    .replace("    let navigating = false;\n", "")
+    .replace("if (!navigating) {\n        completionPending.current = false;\n        setIsCompleting(false);\n      }", "completionPending.current = false;\n      setIsCompleting(false);")
+    .replace("const attempt =\n        data as AttemptResponse;\n\n      setResult(", "const attempt =\n        data as AttemptResponse;\n\n      const interactiveIndex = steps.slice(0, currentIndex + 1).filter(step => step.role !== \"discovery\").length - 1;\n      setGameplayAnswers(previous => { const next = [...previous]; next[interactiveIndex] = attempt.isCorrect; return next; });\n\n      setResult(");
   assert.equal(functions(source).get(name), functions(expected).get(name), `${name}: frozen except RC1 advance guard`);
 }
 const endpoints = (text: string) => [...text.matchAll(/"(\/api\/[^"\s]+)"/g)].map(match => match[1]);

@@ -1,6 +1,7 @@
 import { ensureExpressSessionLeaguePointsV1 } from "@/lib/gamification/weekly-league-v1";
 import { buildExpressMissionSummaries } from "@/lib/learning/express-session-presentation";
 import { getExpressSessionRewards } from "@/lib/gamification/express-session-rewards-v1";
+import { orderedExpressGameplayAnswersV2, summarizeExpressGameplayV2 } from "@/lib/gamification/mission-gameplay-v2";
 
 import {
   NextResponse,
@@ -449,6 +450,22 @@ export async function POST(
           0,
         );
 
+      // Reconstruct gameplay only from this authenticated user's runs in this session.
+      // Slot and step positions define the sequence; attempt timestamps only resolve legacy duplicates per step.
+      const sessionRunIds = sessionRuns.map(run => run.id);
+      const missionIds = [...new Set(slots.map(slot => slot.mission_id))];
+      const [{ data: gameplaySteps, error: gameplayStepsError }, { data: gameplayAttempts, error: gameplayAttemptsError }] = await Promise.all([
+        admin.from("mission_steps").select("id, mission_id, position, role").in("mission_id", missionIds).order("position", { ascending: true }),
+        admin.from("attempts").select("id, user_id, mission_run_id, mission_step_id, is_correct, created_at")
+          .eq("user_id", user.id).in("mission_run_id", sessionRunIds)
+          .not("mission_step_id", "is", null).order("created_at", { ascending: true }).order("id", { ascending: true }),
+      ]);
+      if (gameplayStepsError) throw gameplayStepsError;
+      if (gameplayAttemptsError) throw gameplayAttemptsError;
+      const gameplayAnswers = orderedExpressGameplayAnswersV2({ userId: user.id, sessionId: session.id, slots,
+        runs: sessionRuns.map(run => ({ ...run, user_id: user.id, learning_session_id: session.id })), steps: gameplaySteps ?? [], attempts: gameplayAttempts ?? [] });
+      const gameplay = summarizeExpressGameplayV2(gameplayAnswers);
+
       const { data: workedMissions, error: workedMissionsError } = await admin
         .from("missions")
         .select("id, title")
@@ -497,6 +514,8 @@ export async function POST(
           totalCorrect,
 
         totalAnswers,
+
+        gameplay,
 
         currentSlot:
           null,
