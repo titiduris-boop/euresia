@@ -1,0 +1,91 @@
+{
+  "schema_version": "2.0",
+  "slug": "wayang-theatre-ombres-indonesie",
+  "title": "Le wayang indonésien mêle marionnettes, récit et gamelan",
+  "domain": "Arts & Culture",
+  "theme": "Arts de la scène d’Indonésie",
+  "chapter": "Théâtre de marionnettes",
+  "knowledge_type": "ENTITY",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Le wayang est une tradition indonésienne de théâtre de marionnettes où récit, manipulation des figures et musique de gamelan forment une performance intégrée.",
+  "explanation": "Les formes de wayang comprennent notamment des marionnettes plates en cuir projetées en ombres et des marionnettes de bois en volume. Le dalang, maître marionnettiste et conteur, anime les figures; chanteurs et musiciens accompagnent la représentation. Les récits puisent à plusieurs traditions, dont des mythes locaux et des épopées indiennes.",
+  "context": "L’UNESCO décrit le wayang comme une tradition ancienne née à Java et diffusée dans plusieurs îles indonésiennes, où se sont développés des styles locaux.",
+  "why_it_matters": "Le wayang illustre une forme d’art scénique où artisanat, littérature orale, musique et commentaire social peuvent se transmettre ensemble.",
+  "common_misconception": {
+    "claim": "Le wayang désigne uniquement des silhouettes d’ombres projetées sur un écran.",
+    "correction": "Le wayang comprend plusieurs formes, dont des marionnettes d’ombres en cuir et des marionnettes de bois en volume."
+  },
+  "key_points": [
+    "Le wayang est une tradition de théâtre de marionnettes indonésienne.",
+    "Le dalang manipule les figures et porte le récit.",
+    "Le gamelan et les chanteurs accompagnent les représentations.",
+    "Les formes incluent les silhouettes de cuir et les marionnettes de bois."
+  ],
+  "sources": [
+    {
+      "title": "Wayang puppet theatre",
+      "publisher": "UNESCO, Patrimoine culturel immatériel",
+      "url": "https://ich.unesco.org/en/RL/wayang-puppet-theatre-00063",
+      "accessed_at": "2026-10-07"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "wayang-theatre-ombres-indonesie-qcm",
+      "type": "QCM",
+      "difficulty": 3,
+      "prompt": "Quel rôle joue le dalang dans une représentation de wayang ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il manipule les marionnettes et conduit le récit"
+        },
+        {
+          "id": "b",
+          "text": "Il construit les temples de la scène"
+        },
+        {
+          "id": "c",
+          "text": "Il dirige uniquement un orchestre occidental"
+        },
+        {
+          "id": "d",
+          "text": "Il traduit les pièces en silence"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Le dalang anime les marionnettes et récite les récits de la représentation."
+    },
+    {
+      "slug": "wayang-theatre-ombres-indonesie-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 3,
+      "prompt": "Toutes les marionnettes de wayang sont des silhouettes plates en cuir.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. Le wayang comprend aussi des marionnettes de bois en volume."
+    },
+    {
+      "slug": "wayang-theatre-ombres-indonesie-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel ensemble musical accompagne traditionnellement le théâtre wayang ?",
+      "solution": {
+        "accepted_answers": [
+          "gamelan"
+        ]
+      },
+      "correction": "Les musiciens jouent notamment du gamelan pendant la représentation."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-10-07"
+  },
+  "connections": []
+}

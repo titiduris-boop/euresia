@@ -1,0 +1,92 @@
+{
+  "schema_version": "2.0",
+  "slug": "circulation-thermohaline-oceanique",
+  "title": "La circulation océanique profonde dépend de la température et de la salinité",
+  "domain": "Géographie",
+  "theme": "Océans",
+  "chapter": "Circulations océaniques",
+  "knowledge_type": "RELATION",
+  "difficulty": 4,
+  "importance": 4,
+  "core_idea": "Les différences de température et de salinité modifient la densité de l’eau et contribuent à une circulation océanique profonde qui relie les bassins du globe.",
+  "explanation": "L’eau froide et salée est plus dense et tend à plonger, tandis que des eaux de surface plus chaudes circulent et remplacent l’eau qui s’enfonce. Cette circulation thermohaline s’inscrit dans un système mondial qui échange aussi avec les courants de surface entraînés par les vents. Elle transporte chaleur, nutriments et carbone; ce n’est pas un tapis roulant uniforme ni un courant rapide unique.",
+  "context": "La NOAA décrit la circulation profonde comme une partie d’un ensemble de courants océaniques à l’échelle globale. Les courants de surface et les circulations profondes répondent à des mécanismes différents mais interagissent.",
+  "why_it_matters": "Relier température, salinité et densité aide à comprendre les échanges entre océans, climat et cycles biogéochimiques.",
+  "memory_hook": "Eau froide et salée : plus dense, elle tend à plonger.",
+  "common_misconception": {
+    "claim": "La circulation mondiale des océans est un tapis roulant régulier mû uniquement par la température.",
+    "correction": "La circulation est un système complexe combinant gradients de densité, vents et mélange; température et salinité contribuent à la densité."
+  },
+  "key_points": [
+    "La température et la salinité influencent la densité de l’eau.",
+    "L’eau froide et salée peut s’enfoncer et alimenter des courants profonds.",
+    "Les courants de surface sont notamment entraînés par les vents.",
+    "La circulation contribue aux échanges de chaleur, de nutriments et de carbone."
+  ],
+  "sources": [
+    {
+      "title": "What is the global ocean conveyor belt?",
+      "publisher": "NOAA National Ocean Service",
+      "url": "https://oceanservice.noaa.gov/facts/conveyor.html",
+      "accessed_at": "2026-10-07"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "circulation-thermohaline-oceanique-qcm",
+      "type": "QCM",
+      "difficulty": 4,
+      "prompt": "Quel facteur aide l’eau froide et salée à s’enfoncer dans l’océan ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sa densité plus élevée"
+        },
+        {
+          "id": "b",
+          "text": "Sa transparence"
+        },
+        {
+          "id": "c",
+          "text": "Sa faible pression atmosphérique"
+        },
+        {
+          "id": "d",
+          "text": "La présence de marées uniquement"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Le refroidissement et la salinité accrue rendent l’eau plus dense, ce qui favorise son enfoncement."
+    },
+    {
+      "slug": "circulation-thermohaline-oceanique-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 4,
+      "prompt": "Les vents contribuent surtout à entraîner des courants de surface, tandis que des différences de densité participent aux courants profonds.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. NOAA distingue les courants de surface influencés par le vent et la circulation profonde associée aux différences de température et de salinité."
+    },
+    {
+      "slug": "circulation-thermohaline-oceanique-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 4,
+      "prompt": "Quel nom donne-t-on à la circulation profonde liée aux différences de température et de salinité ?",
+      "solution": {
+        "accepted_answers": [
+          "circulation thermohaline"
+        ]
+      },
+      "correction": "On parle de circulation thermohaline, d’après les termes relatifs à la température et à la salinité."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-10-07"
+  },
+  "connections": []
+}

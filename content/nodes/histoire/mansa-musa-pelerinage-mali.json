@@ -1,0 +1,92 @@
+{
+  "schema_version": "2.0",
+  "slug": "mansa-musa-pelerinage-mali",
+  "title": "Le pèlerinage de Mansa Musa a rendu le Mali médiéval célèbre au loin",
+  "domain": "Histoire",
+  "theme": "Afrique médiévale",
+  "chapter": "L’empire du Mali et ses échanges",
+  "knowledge_type": "ENTITY",
+  "difficulty": 4,
+  "importance": 4,
+  "core_idea": "Le pèlerinage à La Mecque de Mansa Musa, souverain du Mali au XIVe siècle, a contribué à faire connaître au-delà du Sahel la puissance et les liens culturels du royaume.",
+  "explanation": "Mansa Musa effectua le hajj en 1324–1325. Les récits et représentations ultérieurs ont fait de lui une figure célèbre, souvent associée à la richesse en or du Mali. Les sources visuelles européennes qui le représentent doivent toutefois être lues comme des témoignages de regards extérieurs, et non comme des images directes de la conception politique sahélienne.",
+  "context": "Le Metropolitan Museum of Art rappelle la place de Mansa Musa dans l’imaginaire cartographique européen après son pèlerinage, tout en mettant en garde contre les projections visuelles européennes sur les traditions politiques du Sahel.",
+  "why_it_matters": "Le sujet ouvre une fenêtre sur les sociétés et les échanges de l’Afrique de l’Ouest médiévale, tout en apprenant à distinguer un événement historique de ses représentations postérieures.",
+  "common_misconception": {
+    "claim": "Les cartes européennes anciennes donnent une représentation neutre et fidèle de la manière dont les sociétés du Sahel concevaient leur souverain.",
+    "correction": "Elles témoignent aussi des conventions et de l’imaginaire des cartographes européens; elles ne restituent pas directement les conceptions politiques sahéliennes."
+  },
+  "key_points": [
+    "Mansa Musa régna sur le Mali au XIVe siècle.",
+    "Son pèlerinage à La Mecque eut lieu en 1324–1325.",
+    "Des cartes européennes le représentèrent peu après son voyage.",
+    "Ces images reflètent aussi le point de vue et les conventions de leurs auteurs."
+  ],
+  "sources": [
+    {
+      "title": "Visualizing a Sahelian Past",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/perspectives/visualizing-a-sahelian-past",
+      "accessed_at": "2026-10-07"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "mansa-musa-pelerinage-mali-qcm",
+      "type": "QCM",
+      "difficulty": 4,
+      "prompt": "Quel voyage de Mansa Musa a contribué à sa renommée lointaine ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Son pèlerinage à La Mecque"
+        },
+        {
+          "id": "b",
+          "text": "Une expédition en Amérique"
+        },
+        {
+          "id": "c",
+          "text": "Une ambassade à Rome antique"
+        },
+        {
+          "id": "d",
+          "text": "Une circumnavigation maritime"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Mansa Musa effectua le pèlerinage à La Mecque en 1324–1325."
+    },
+    {
+      "slug": "mansa-musa-pelerinage-mali-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 4,
+      "prompt": "Les représentations européennes de Mansa Musa sont des sources qui doivent être interprétées selon le point de vue de leurs auteurs.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Le Met souligne que ces images traduisent aussi des conventions et projections européennes."
+    },
+    {
+      "slug": "mansa-musa-pelerinage-mali-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 4,
+      "prompt": "Dans quelle ville sainte Mansa Musa accomplit-il son pèlerinage ?",
+      "solution": {
+        "accepted_answers": [
+          "La Mecque",
+          "Mecque"
+        ]
+      },
+      "correction": "Son pèlerinage, ou hajj, le conduisit à La Mecque."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-10-07"
+  },
+  "connections": []
+}

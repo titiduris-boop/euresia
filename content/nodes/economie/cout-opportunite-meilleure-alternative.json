@@ -1,0 +1,89 @@
+{
+  "schema_version": "2.0",
+  "slug": "cout-opportunite-meilleure-alternative",
+  "title": "Le coût d’opportunité est la valeur de la meilleure option abandonnée",
+  "domain": "Économie",
+  "theme": "Choix et rareté",
+  "chapter": "Arbitrages économiques",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 2,
+  "importance": 5,
+  "core_idea": "Le coût d’opportunité d’un choix est la valeur de la meilleure alternative à laquelle on renonce en faisant ce choix.",
+  "explanation": "Les ressources et le temps étant limités, choisir une option signifie renoncer à d’autres possibilités. Le coût d’opportunité désigne la valeur de la meilleure option abandonnée, qu’elle implique une dépense monétaire ou non. Il ne correspond pas à la somme de toutes les options écartées.",
+  "context": "OpenStax présente le coût d’opportunité comme un principe fondamental de l’analyse économique des choix et des arbitrages.",
+  "why_it_matters": "Ce concept aide à comparer des décisions en tenant compte de ce que l’on sacrifie, y compris quand aucun paiement direct n’est effectué.",
+  "memory_hook": "Choisir une option, c’est renoncer à la meilleure autre option.",
+  "key_points": [
+    "Les choix impliquent des renoncements lorsque les ressources sont limitées.",
+    "Le coût d’opportunité porte sur la meilleure alternative abandonnée.",
+    "Cette valeur peut être non monétaire, comme du temps ou une activité.",
+    "Il ne faut pas additionner toutes les options qui n’ont pas été choisies."
+  ],
+  "sources": [
+    {
+      "title": "2.1 How Individuals Make Choices Based on Their Budget Constraint",
+      "publisher": "OpenStax, Principles of Microeconomics 2e",
+      "url": "https://openstax.org/books/principles-microeconomics-2e/pages/2-1-how-individuals-make-choices-based-on-their-budget-constraint",
+      "accessed_at": "2026-10-07"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "cout-opportunite-meilleure-alternative-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Le coût d’opportunité correspond à…",
+      "options": [
+        {
+          "id": "a",
+          "text": "La valeur de la meilleure option abandonnée"
+        },
+        {
+          "id": "b",
+          "text": "La somme de toutes les options possibles"
+        },
+        {
+          "id": "c",
+          "text": "Le prix affiché uniquement"
+        },
+        {
+          "id": "d",
+          "text": "Une dépense déjà effectuée"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Il s’agit de la valeur de la meilleure alternative à laquelle on renonce."
+    },
+    {
+      "slug": "cout-opportunite-meilleure-alternative-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Un choix peut avoir un coût d’opportunité même s’il ne demande aucun paiement direct.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Le temps ou une activité à laquelle on renonce peuvent représenter une alternative abandonnée."
+    },
+    {
+      "slug": "cout-opportunite-meilleure-alternative-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": "Dans le calcul du coût d’opportunité, quelle alternative faut-il considérer ?",
+      "solution": {
+        "accepted_answers": [
+          "la meilleure alternative abandonnée",
+          "la meilleure option abandonnée"
+        ]
+      },
+      "correction": "On considère la meilleure alternative abandonnée, et non toutes les possibilités écartées."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-10-07"
+  },
+  "connections": []
+}
