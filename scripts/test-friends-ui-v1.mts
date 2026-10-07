@@ -63,6 +63,12 @@ function render(values: unknown[] = [], initialOverview: unknown = overview) {
   return renderToStaticMarkup(React.createElement(FriendsOverview, { initialOverview } as never));
 }
 const html = render([overview, "Pla", candidates, true, null, "", false]);
+const suggestionList = html.match(/<ul id="friend-search-results" role="listbox"[^>]*>(.*?)<\/ul>/)?.[1];
+assert.ok(suggestionList, "Suggestion list renders as a listbox");
+assert.match(suggestionList, /^<li id="friend-candidate-0" role="option" aria-selected="false"/);
+assert.match(suggestionList, /<li id="friend-candidate-1" role="option" aria-selected="false"/);
+assert.doesNotMatch(suggestionList, /<div[^>]*role="option"|<div[^>]*id="friend-candidate-/,
+  "Listbox options must be direct li children, never div wrappers");
 for (const text of ["Trouver un joueur", "Ajouter", "Demande envoyée", "Demande reçue", "Accepter", "Refuser", "Annuler", "Retirer", "Défier", "Mes amis", "En attente"]) assert.ok(html.includes(text), text);
 assert.match(html, /friends.webp/); assert.match(html, /<button[^>]*aria-label="Défier/); assert.doesNotMatch(html, /<button[^>]*disabled=""[^>]*aria-label="Défier/);
 assert.doesNotMatch(html, />none<|outgoing_pending|incoming_pending|email|phone|display_name|user_metadata|service_role|actorId|auth UUID|solution|secret|87654321-4321/);

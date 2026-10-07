@@ -24,8 +24,17 @@ export function ChallengeDuelV1({ username }: { username: string }) {
   }
   return <div className="space-y-1"><Button disabled={busy} size="sm" aria-label={`Défier ${username}`} onClick={() => void challenge()}><ProductIcon name="duels" className="size-6" />{busy ? "Un instant…" : "Défier"}</Button><p role="status" className="max-w-64 text-xs text-brand-link">{message}</p></div>;
 }
-export function FriendRowV1({ username, children }: { username: string; children: React.ReactNode }) {
-  return <li className="min-w-0 rounded-control border border-card-border bg-card p-3"><div className="flex flex-wrap items-center justify-between gap-3"><span className="min-w-0 break-all font-semibold text-brand-link">{username}</span><div className="flex flex-wrap items-center gap-2">{children}</div></div></li>;
+type FriendRowV1Props = {
+  username: string;
+  children: React.ReactNode;
+  id?: string;
+  role?: React.AriaRole;
+  "aria-selected"?: boolean;
+  className?: string;
+  onMouseEnter?: React.MouseEventHandler<HTMLLIElement>;
+};
+export function FriendRowV1({ username, children, id, role, "aria-selected": ariaSelected, className, onMouseEnter }: FriendRowV1Props) {
+  return <li id={id} role={role} aria-selected={ariaSelected} onMouseEnter={onMouseEnter} className={`min-w-0 rounded-control border border-card-border bg-card p-3 ${className ?? ""}`}><div className="flex flex-wrap items-center justify-between gap-3"><span className="min-w-0 break-all font-semibold text-brand-link">{username}</span><div className="flex flex-wrap items-center gap-2">{children}</div></div></li>;
 }
 
 export function FriendsOverview({ initialOverview, duelsOverview = null }: { initialOverview: FriendsOverviewV1 | null; duelsOverview?: DuelsOverviewV1 | null }) {
@@ -115,14 +124,14 @@ export function FriendsOverview({ initialOverview, duelsOverview = null }: { ini
         {searchError ? <p role="alert">Recherche indisponible pour le moment.</p> : searched && candidates.length === 0 ? <p className="text-muted-foreground">Aucun joueur trouvé</p> : null}
         <ul id="friend-search-results" role="listbox" className="space-y-2">{candidates.map((candidate, index) => {
           const incoming = overview?.received.find(request => request.username === candidate.username);
-          return <div id={`friend-candidate-${index}`} role="option" aria-selected={activeIndex === index} key={candidate.username} onMouseEnter={() => setActiveIndex(index)} className={`min-w-0 cursor-pointer rounded-control ${activeIndex === index ? "ring-2 ring-brand-link" : ""}`}><FriendRowV1 username={candidate.username}>
+          return <FriendRowV1 id={`friend-candidate-${index}`} role="option" aria-selected={activeIndex === index} key={candidate.username} onMouseEnter={() => setActiveIndex(index)} className={`cursor-pointer ${activeIndex === index ? "ring-2 ring-brand-link" : ""}`} username={candidate.username}>
             <span className="text-xs text-muted-foreground">{FRIEND_RELATION_LABELS_V1[candidate.relationState]}</span>
             {candidate.relationState === "none" && action("Ajouter", candidate.username, sendFriendV1)}
             {candidate.relationState === "outgoing_pending" && <Button disabled size="sm" variant="secondary">Demande envoyée</Button>}
             {candidate.relationState === "incoming_pending" && incoming && <>{action("Accepter", candidate.username, acceptFriendV1, incoming.requestId)}{action("Refuser", candidate.username, declineFriendV1, incoming.requestId, true)}</>}
             {candidate.relationState === "incoming_pending" && !incoming && <span className="text-xs">Retrouve cette demande ci-dessous ou relance la recherche.</span>}
             {candidate.relationState === "friend" && <ChallengeDuelV1 username={candidate.username} />}
-          </FriendRowV1></div>;
+          </FriendRowV1>;
         })}</ul>
       </div>
     </Card>
