@@ -2,14 +2,15 @@ import { getCurrentPublicIdentityV1 } from "@/lib/auth/public-identity-v1";
 import { getPlayerProgressionV1 } from "@/lib/progression/player-progression-v1";
 import { getWeeklyLeagueV1 } from "@/lib/gamification/weekly-league-v1";
 import { formatLeagueRank } from "@/lib/gamification/league-presentation-v1";
+import Link from "next/link";
 
 export function SidebarPlayerSummaryViewV1({ username, level, rank }: {
   username: string | null; level: number; rank: number | null | undefined;
 }) {
-  return <aside aria-label="Ton profil" className="sidebar-player-summary rounded-card border border-card-border bg-card p-3">
+  return <Link href="/protected/profile" aria-label={`Mon profil : ${username ?? "Profil"}, niveau ${level}`} className="sidebar-player-summary block rounded-card border border-card-border bg-card p-3 focus-visible:outline focus-visible:outline-2 focus-visible:outline-ring">
     <p className="break-words text-sm font-semibold leading-snug">{username ?? "Profil"}</p>
     <p className="mt-1 text-xs leading-relaxed text-muted-foreground">Niveau {level}{rank !== undefined && <> · {rank === null ? "Non classé" : `${formatLeagueRank(rank)} en ligue`}</>}</p>
-  </aside>;
+  </Link>;
 }
 
 export function SidebarPlayerSummarySkeletonV1() {
