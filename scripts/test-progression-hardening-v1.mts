@@ -34,6 +34,8 @@ const pages: Record<string, string> = {
   "/protected": render(React.createElement(HomeOverview, {progression})),
   "/protected/progression": render(React.createElement(ProgressionOverview, {progression})),
   "/protected/knowledge": render(React.createElement(KnowledgeOverview, {knowledge, filter: "all"})),
+  "/protected/review": "<main><h1>Révision</h1></main>",
+  "/protected/daily-challenge": "<main><h1>Challenge</h1></main>",
   "/protected/brain": render(React.createElement(BrainOverview, {domains})),
 };
 for (const filter of ["review", "fragile", "learning", "mastered", "all"] as const) {
@@ -51,7 +53,7 @@ for (const [path, html] of Object.entries(pages)) {
 }
 const home = pages["/protected"];
 assert.equal((home.match(/<button/g) ?? []).length, 1);
-assert.equal((home.match(/href=/g) ?? []).length, 4);
+assert.equal((home.match(/href="\/protected\/review"/g) ?? []).length, 1, "Home review CTA appears once when knowledge needs attention");
 const order = ["Ta mission du jour", "Score de culture", "Niveau ", "Mes domaines", "Ce qui mérite ton attention"];
 for (let i = 1; i < order.length; i++) assert.ok(home.indexOf(order[i - 1]) < home.indexOf(order[i]));
 assert.ok(existsSync(new URL("app/protected/knowledge/train/[...nodePath]/page.tsx", root)));

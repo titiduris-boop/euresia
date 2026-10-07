@@ -671,7 +671,7 @@ function deterministicTieBreaker(
 // Eligibility
 // ============================================================
 
-function isEligibleForConsolidation(
+export function isEligibleForConsolidationV1(
   candidate:
     MissionCandidateV1,
   now: string,
@@ -748,7 +748,7 @@ function isEligibleForSurprise(
 // Scores
 // ============================================================
 
-function scoreConsolidation({
+export function scoreConsolidationV1({
   candidate,
   now,
   globalRating,
@@ -1039,7 +1039,7 @@ function rankCandidates({
           intention
         ) {
           case "consolidation":
-            return isEligibleForConsolidation(
+            return isEligibleForConsolidationV1(
               candidate,
               context.now,
             );
@@ -1078,7 +1078,7 @@ function rankCandidates({
           ) {
             case "consolidation": {
               score =
-                scoreConsolidation({
+                scoreConsolidationV1({
                   candidate,
 
                   now:

@@ -173,6 +173,7 @@ type Props = {
     string | null;
 
   sessionContext?: SessionContext | null;
+  sessionType?: "express" | "review";
   sessionGameplayPrefixAnswers?: boolean[];
 };
 
@@ -210,25 +211,30 @@ function getStateLabel(
 }
 
 function SessionMissionTransition({
-  sessionId, position, totalSlots, completedSession, correctAnswers, totalAnswers,
+  sessionId, position, totalSlots, completedSession, correctAnswers, totalAnswers, sessionType,
 }: {
   sessionId: string; position: number; totalSlots: number; completedSession: boolean;
   correctAnswers: number; totalAnswers: number;
+  sessionType: "express" | "review";
 }) {
   useEffect(() => {
     const timeout = window.setTimeout(() => {
-      window.location.replace(`/express/continue?sessionId=${encodeURIComponent(sessionId)}`);
+      if (sessionType === "review") {
+        window.location.replace(`/review/continue?sessionId=${encodeURIComponent(sessionId)}`);
+      } else {
+        window.location.replace(`/express/continue?sessionId=${encodeURIComponent(sessionId)}`);
+      }
     }, 1000);
     return () => window.clearTimeout(timeout);
-  }, [sessionId]);
+  }, [sessionId, sessionType]);
 
   return (
     <div className="mission-design-v1 mx-auto max-w-xl space-y-5 px-2 py-8 text-center motion-safe:animate-in motion-safe:fade-in motion-safe:slide-in-from-bottom-2" data-testid="session-mission-transition" aria-live="polite">
       <div className="space-y-2">
-        <p className="euresia-eyebrow">{completedSession ? "Session terminée" : `Mission ${position} / ${totalSlots} terminée`}</p>
+        <p className="euresia-eyebrow">{sessionType === "review" ? (completedSession ? "Révision terminée" : `NOTION ${position} / ${totalSlots} RÉVISÉE`) : completedSession ? "Session terminée" : `Mission ${position} / ${totalSlots} terminée`}</p>
         <p className="text-lg font-semibold">{correctAnswers} / {totalAnswers} bonnes réponses</p>
       </div>
-      <div className="flex items-center justify-center gap-2" role="img" aria-label={`${position} missions terminées sur ${totalSlots}`}>
+      <div className="flex items-center justify-center gap-2" role="img" aria-label={`${position} ${sessionType === "review" ? "notions révisées" : "missions terminées"} sur ${totalSlots}`}>
         {Array.from({ length: totalSlots }, (_, index) => {
           const complete = index < position;
           return <span key={index} aria-hidden="true" className="flex items-center gap-2">
@@ -249,6 +255,7 @@ export function MissionRunner({
   steps,
   sessionId = null,
   sessionContext = null,
+  sessionType = "express",
   sessionGameplayPrefixAnswers = [],
   resume = null,
 }: Props) {
@@ -401,6 +408,8 @@ export function MissionRunner({
                   missionId:
                     mission.id,
 
+                  sessionId,
+
                   timezone:
                     Intl
                       .DateTimeFormat()
@@ -461,6 +470,7 @@ export function MissionRunner({
     };
   }, [
     mission.id,
+    sessionId,
     startRetry,
     resume,
   ]);
@@ -685,6 +695,7 @@ export function MissionRunner({
         completedSession={completedSession}
         correctAnswers={gameplay.correctAnswers}
         totalAnswers={gameplay.totalAnswers}
+        sessionType={sessionType}
       />;
     }
   }
@@ -1157,20 +1168,20 @@ export function MissionRunner({
 
       <header className="mission-focus-header space-y-3">
         <div className="flex flex-wrap items-center justify-between gap-2">
-          <p className="euresia-eyebrow">{sessionContext ? "Mission du jour" : "Entraînement"}</p>
-          <div className="flex flex-wrap items-center justify-end gap-x-3 gap-y-1 text-xs text-muted-foreground"><span>Étape {currentIndex + 1} sur {steps.length} · {currentStep.role === "challenge" ? "Question finale" : ROLE_LABELS[currentStep.role]}</span><span>Score mission {missionGameplay.score} pts</span>{sessionGameplay.finalCombo >= 2 && <span className="font-semibold text-foreground" aria-live="polite">Combo x{sessionGameplay.finalCombo}{sessionGameplay.finalCombo >= 3 ? " · En feu" : ""}</span>}</div>
+          <p className="euresia-eyebrow">{sessionContext ? sessionType === "review" ? "Révision" : "Mission du jour" : "Entraînement"}</p>
+          <div className="flex flex-wrap items-center justify-end gap-x-3 gap-y-1 text-xs text-muted-foreground"><span>Étape {currentIndex + 1} sur {steps.length} · {currentStep.role === "challenge" ? "Question finale" : sessionType === "review" && currentStep.role === "discovery" ? "Renforcer" : ROLE_LABELS[currentStep.role]}</span><span>Score mission {missionGameplay.score} pts</span>{sessionGameplay.finalCombo >= 2 && <span className="font-semibold text-foreground" aria-live="polite">Combo x{sessionGameplay.finalCombo}{sessionGameplay.finalCombo >= 3 ? " · En feu" : ""}</span>}</div>
         </div>
         {currentStep.role !== "discovery" && <h1 className="break-words text-xl font-bold leading-tight sm:text-2xl">{mission.title}</h1>}
         <ol aria-label="Parcours de la mission" className="mission-stepper hidden sm:flex">
           {steps.map((step, index) => <li key={step.id} aria-current={index === currentIndex ? "step" : undefined} data-complete={index < currentIndex}>
             <span aria-hidden="true" className="mission-step-dot">{index < currentIndex ? <Check className="size-3" /> : index + 1}</span>
-            <span>{ROLE_LABELS[step.role]}</span>
+            <span>{sessionType === "review" && step.role === "discovery" ? "Renforcer" : ROLE_LABELS[step.role]}</span>
           </li>)}
         </ol>
         <div className="euresia-session-progress h-1.5 overflow-hidden rounded-full bg-muted sm:hidden" role="progressbar" aria-label="Étapes de la mission" aria-valuenow={currentIndex + 1} aria-valuemin={0} aria-valuemax={steps.length}>
           <div className="h-full bg-primary transition-[width] [transition-duration:var(--motion-normal)] motion-reduce:transition-none" style={{ width: `${progress}%` }} />
         </div>
-        {sessionContext && <ExpressMissionContext context={sessionContext} />}
+        {sessionContext && <ExpressMissionContext context={sessionContext} review={sessionType === "review"} />}
       </header>
 
       {/* Discovery */}

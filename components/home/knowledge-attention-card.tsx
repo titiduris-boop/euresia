@@ -28,6 +28,7 @@ export function KnowledgeAttentionCard({ knowledge }: { knowledge: PlayerProgres
           )}
           <Link href="/protected/knowledge" className="progression-link shrink-0">Voir mes connaissances</Link>
         </div>
+        {(knowledge.reviewDueCount > 0 || knowledge.fragileCount > 0 || knowledge.learningCount > 0) && <Link href="/protected/review" className="mt-3 inline-flex min-h-11 items-center rounded-control bg-primary px-4 font-semibold text-primary-foreground focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2">Réviser maintenant</Link>}
       </CardContent>
     </Card>
   );

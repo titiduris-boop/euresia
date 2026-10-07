@@ -32,7 +32,7 @@ registerHooks({
             ? (globalThis.__step21.onboarding ? {completed_at: '2026-10-01'} : null)
             : (globalThis.__step21.diagnostic ? {id: 'diagnostic'} : null)})}; return chain; }
       });`,
-      "@/lib/supabase/admin": `export const createAdminClient = () => ({rpc: async (name, args) => {
+      "@/lib/supabase/admin": `export const createAdminClient = () => ({from: () => { const chain = {select: () => chain, eq: () => chain, in: () => chain, order: () => chain, limit: () => chain, maybeSingle: async () => ({data: null, error: null}), then: (resolve, reject) => Promise.resolve({data: [], error: null}).then(resolve, reject)}; return chain; }, rpc: async (name, args) => {
         const s = globalThis.__step21; s.calls.push({name, ...args});
         return {data: name === 'claim_username_v1' ? s.claimResult : name === 'get_player_progression_facts_v1' ? s.progressionFacts : s.facts, error: s.rpcError};
       }});`,
