@@ -10,12 +10,12 @@ registerHooks({ resolve(specifier, context, next) {
 } });
 const { ProductNavigationLinksV1, PRODUCT_DESTINATIONS_V1 } = await import("../components/product-navigation-v1.tsx");
 assert.deepEqual(PRODUCT_DESTINATIONS_V1.map(({ href, label }) => [href, label]), [
-  ["/protected", "Accueil"], ["/protected/brain", "Mon cerveau"], ["/protected/knowledge", "Mes connaissances"],
+  ["/protected", "Accueil"], ["/protected/brain", "Mon cerveau"], ["/protected/knowledge", "Savoirs"],
   ["/protected/progression", "Progression"], ["/protected/league", "Ligue"], ["/protected/social", "Social"],
 ]);
 const mobileNavigation = renderToStaticMarkup(React.createElement(ProductNavigationLinksV1, { pathname: "/protected" }));
 assert.match(mobileNavigation, /grid-cols-5/);
-for (const label of ["Accueil", "Cerveau", "Savoirs", "Progression", "Plus", "Mon cerveau", "Mes connaissances", "Ligue", "Social"]) assert.ok(mobileNavigation.includes(label), `Navigation label present: ${label}`);
+for (const label of ["Accueil", "Cerveau", "Savoirs", "Progression", "Plus", "Mon cerveau", "Ligue", "Social"]) assert.ok(mobileNavigation.includes(label), `Navigation label present: ${label}`);
 assert.match(mobileNavigation, /text-center[^\"]*whitespace-nowrap/);
 assert.match(mobileNavigation, /h-full[^\"]*w-full/);
 assert.equal((mobileNavigation.match(/aria-current="page"/g) ?? []).length, 1);
