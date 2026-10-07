@@ -1,0 +1,33 @@
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import { registerHooks } from "node:module";
+import { pathToFileURL } from "node:url";
+import "./player-progression-test-runtime.mts";
+registerHooks({ resolve(specifier, context, next) { if (specifier === "next/image") return { url: pathToFileURL(`${process.cwd()}/scripts/test-image-component-v1.mts`).href, shortCircuit: true }; return next(specifier, context); } });
+const presentation = await import("../lib/profile/profile-presentation-v1.ts");
+const source = readFileSync("components/rewards/reward-celebration-host-v1.tsx", "utf8");
+assert.equal(presentation.PROFILE_BADGE_DEFINITIONS_V1.length, 10);
+for (const badge of presentation.PROFILE_BADGE_DEFINITIONS_V1) {
+  assert.ok(badge.asset.startsWith("/brand/badges/profile-v1/"));
+}
+assert.match(source, /PROFILE_BADGE_DEFINITIONS_V1\.find/);
+assert.match(source, /reward-level-up\.png/);
+assert.match(source, /reward-streak-record\.png/);
+assert.match(source, /reward-badge-unlocked\.png/);
+assert.match(source, /badge\?\.asset \?\? rewardImage/);
+assert.match(source, /alt=\{imageAlt\} width=\{224\} height=\{224\}/);
+assert.match(source, /Icône de niveau supérieur/);
+assert.match(source, /Icône de record de série/);
+assert.match(source, /Icône de badge débloqué/);
+assert.match(source, /onError=\{\(\) => imageFailed \? setImageUnavailable\(true\) : setImageFailed\(true\)\}/);
+assert.match(source, /<dialog[\s\S]*aria-labelledby="reward-title"[\s\S]*aria-describedby="reward-description"/);
+assert.match(source, /showModal\(\)/); assert.match(source, /onCancel=\{onCancel\}/); assert.match(source, /continueButton\.current\?\.focus/);
+assert.match(source, /Continuer/); assert.match(source, /index \+ 1 < events\.length/); assert.match(source, /setEvents\(\[\]\)/);
+assert.match(source, /motion-reduce:animate-none/); assert.match(source, /streak_record/);
+assert.match(readFileSync("components/express-session-continue.tsx", "utf8"), /RewardCelebrationHostV1/);
+assert.match(readFileSync("components/duels/duel-result.tsx", "utf8"), /RewardCelebrationHostV1/);
+assert.match(readFileSync("app/review/result/page.tsx", "utf8"), /RewardCelebrationHostV1/);
+const ack = readFileSync("app/api/rewards/acknowledge/route.ts", "utf8");
+assert.match(ack, /\.eq\("id", eventId\)\.eq\("user_id", user\.id\)\.is\("seen_at", null\)/);
+assert.match(ack, /return new NextResponse\(null, \{ status: 204 \}\)/);
+console.log("PASS reward UI contract: ten canonical assets, native accessible dialog, one-at-a-time queue, Continue acknowledgement and safe result surfaces");

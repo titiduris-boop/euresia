@@ -43,6 +43,9 @@
     "test:duels-ui-v1": "node scripts/test-duels-ui-v1.mts",
     "test:social-ui-v2": "node scripts/test-social-ui-v2.mts",
     "test:profile-badges-v1": "node scripts/test-profile-badges-v1.mts",
+    "test:reward-events-v1": "node scripts/test-reward-events-v1.mts",
+    "test:reward-ui-v1": "node scripts/test-reward-ui-v1.mts",
+    "test:reward-events-postgres-v1": "node scripts/test-reward-events-postgres-v1.mjs",
     "test:daily-challenge-v1": "node scripts/test-daily-challenge-v1.mts",
     "test:daily-challenge-result-model-v1": "node scripts/test-daily-challenge-result-model-v1.mts",
     "test:daily-challenge-postgres-v1": "node scripts/test-daily-challenge-postgres-v1.mjs"

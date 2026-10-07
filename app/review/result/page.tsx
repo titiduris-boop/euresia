@@ -9,6 +9,7 @@ import { Suspense } from "react";
 import type { CSSProperties } from "react";
 import { DomainIconV1, DOMAIN_ICONS_V1 } from "@/components/design/domain-icon-v1";
 import { formatRatingDate } from "@/lib/progression/rating-history-presentation-v1";
+import { RewardCelebrationHostV1 } from "@/components/rewards/reward-celebration-host-v1";
 async function ReviewResultContent({ searchParams }: { searchParams: Promise<{ sessionId?: string }> }) {
   await requirePlayerEntryV1();
   const { sessionId } = await searchParams;
@@ -45,7 +46,7 @@ async function ReviewResultContent({ searchParams }: { searchParams: Promise<{ s
     { value: `${gameplay.score.toLocaleString("fr-FR")} pts`, label: "Score" },
     { value: `Combo x${gameplay.bestCombo}`, label: "Meilleur combo" },
   ];
-  return <main className="mx-auto w-full max-w-5xl space-y-8 px-4 py-8 sm:px-6 lg:py-12">
+  return <><RewardCelebrationHostV1 /><main className="mx-auto w-full max-w-5xl space-y-8 px-4 py-8 sm:px-6 lg:py-12">
     <section aria-labelledby="review-result-title" className="space-y-5 rounded-2xl border border-card-border bg-card p-5 shadow-card sm:p-8">
       <header className="space-y-2"><p className="euresia-eyebrow">RÉVISION TERMINÉE</p><h1 id="review-result-title" className="foundation-h1">Révision terminée</h1></header>
       <dl aria-label="Résultat de la révision" className="grid grid-cols-2 gap-3 sm:grid-cols-4">
@@ -67,7 +68,7 @@ async function ReviewResultContent({ searchParams }: { searchParams: Promise<{ s
       <Link href="/protected" className="inline-flex min-h-12 items-center justify-center rounded-control bg-primary px-5 py-3 text-center font-semibold text-primary-foreground no-underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring">Retour à l&apos;accueil</Link>
       <Link href="/protected/knowledge" className="inline-flex min-h-12 items-center justify-center rounded-control border border-card-border bg-card px-5 py-3 text-center font-semibold no-underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring">Voir mes connaissances</Link>
     </nav>
-  </main>;
+  </main></>;
 }
 export default function ReviewResultPage(props: { searchParams: Promise<{ sessionId?: string }> }) {
   return <Suspense fallback={<main className="mx-auto max-w-2xl px-4 py-8" role="status">Chargement du résultat…</main>}><ReviewResultContent {...props} /></Suspense>;

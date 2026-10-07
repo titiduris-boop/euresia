@@ -6,6 +6,7 @@ import { getPlayerKnowledgeV1 } from "@/lib/progression/player-knowledge-v1";
 import { presentProductKnowledgeCounts } from "@/lib/progression/product-knowledge-presentation-v1";
 import { requirePlayerEntryV1 } from "@/lib/progression/require-player-entry-v1";
 import { getDailyChallengeResultV1, getDailyChallengeStateV1, calculateDailyChallengeV1 } from "@/lib/daily-challenge/daily-challenge-v1";
+import { RewardCelebrationHostV1 } from "@/components/rewards/reward-celebration-host-v1";
 
 function HomeLoading() {
   return (
@@ -44,7 +45,7 @@ async function HomeContent() {
       dailyChallenge = { status: "completed", score: summary.score, medal: summary.medal === "gold" ? "Or" : summary.medal === "silver" ? "Argent" : summary.medal === "bronze" ? "Bronze" : null };
     } catch { dailyChallenge = { status: "unavailable" }; }
   }
-  return <HomeOverview progression={player} hasActiveSession={hasActiveSession} dailyChallenge={dailyChallenge} />;
+  return <><RewardCelebrationHostV1 /><HomeOverview progression={player} hasActiveSession={hasActiveSession} dailyChallenge={dailyChallenge} /></>;
 }
 
 export default function ProtectedPage() {
