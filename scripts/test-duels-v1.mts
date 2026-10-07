@@ -17,9 +17,9 @@ for(const [type,answer,solution,expected] of cases) { assert.equal(validateAnswe
 assert.equal(normalizeAnswer('  À  ÉCOLE \n '),'a ecole');
 const payloads = [{},{value:true},{value:false},{value:1},{value:' École  DE Paris '},{value:null},{selected_option:'a'},{selected_option:'A'},{correct_option_id:'a'},{accepted_answers:['Ecole de Paris',4]},{accepted_answers:'bad'}];
 for(const type of ['qcm','true_false','short_answer','unknown']) for(const answer of payloads) for(const solution of payloads) assert.equal(validateAnswer(type,answer,solution),oldValidate(type,answer,solution));
-const route = readFileSync('app/api/attempts/route.ts','utf8');
-assert.equal(route,previous.replace(source,'import { validateAnswer } from "@/lib/learning/answer-validation-v1";\n\n'));
-assert.match(route,/missionRunId/); assert.match(route,/diagnosticRunId/);
+// Duel entry points stay on their dedicated server actions and never use Learning attempts.
+const duelEntryPoints = ['app/protected/duels/actions.ts','components/duels/duels-overview.tsx','components/duels/duel-player.tsx','components/duels/duel-result.tsx'];
+for(const file of duelEntryPoints) assert.doesNotMatch(readFileSync(file,'utf8'),/\/api\/attempts/);
 const actorId='00000000-0000-0000-0000-000000000001', duelId='10000000-0000-0000-0000-000000000001',questionId='20000000-0000-0000-0000-000000000001';
 const state = { user:{id:actorId} as {id:string}|null, error:null as unknown, data:{} as unknown, calls:[] as {name:string,args:Record<string,unknown>}[], context:{interactionType:'qcm',solution:{correct_option_id:'a'}} };
 Object.assign(globalThis,{duelsTestState:state});
