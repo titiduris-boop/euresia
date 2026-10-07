@@ -45,6 +45,24 @@
     ]
   },
   {
+    "slug": "bien-public-non-rival-non-excluable",
+    "core_idea": "En économie, un bien public pur est à la fois non rival dans sa consommation et non excluable.",
+    "interaction_slugs": [
+      "bien-public-non-rival-non-excluable-qcm",
+      "bien-public-non-rival-non-excluable-vf",
+      "bien-public-non-rival-non-excluable-short"
+    ]
+  },
+  {
+    "slug": "catalyseur-voie-reactionnelle-alternative",
+    "core_idea": "Un catalyseur accélère une réaction en proposant un mécanisme réactionnel alternatif et n’est pas consommé au cours de la réaction.",
+    "interaction_slugs": [
+      "catalyseur-voie-reactionnelle-alternative-qcm",
+      "catalyseur-voie-reactionnelle-alternative-vf",
+      "catalyseur-voie-reactionnelle-alternative-short"
+    ]
+  },
+  {
     "slug": "ceinture-feu-pacifique",
     "core_idea": "La ceinture de feu du Pacifique est une vaste zone autour du bassin pacifique où se concentrent de nombreux séismes et volcans en raison de l'activité des limites de plaques tectoniques.",
     "interaction_slugs": [
@@ -90,12 +108,30 @@
     ]
   },
   {
+    "slug": "conseil-municipal-affaires-commune",
+    "core_idea": "En France, le conseil municipal délibère sur les affaires de la commune et prend notamment des décisions sur le budget et les services municipaux.",
+    "interaction_slugs": [
+      "conseil-municipal-affaires-commune-qcm",
+      "conseil-municipal-affaires-commune-vf",
+      "conseil-municipal-affaires-commune-short"
+    ]
+  },
+  {
     "slug": "controle-constitutionnalite-article-61",
     "core_idea": "L'article 61 de la Constitution permet au Conseil constitutionnel de contrôler la conformité de certaines lois à la Constitution avant leur promulgation ; pour certaines catégories de textes ce contrôle est obligatoire, pour d'autres il dépend d'une saisine.",
     "interaction_slugs": [
       "article61-moment-qcm",
       "article61-60-deputes-vf",
       "article61-institution-short"
+    ]
+  },
+  {
+    "slug": "convention-europeenne-droits-homme",
+    "core_idea": "La Convention européenne des droits de l’homme est un traité du Conseil de l’Europe qui rend obligatoires pour ses États parties les droits qu’elle garantit.",
+    "interaction_slugs": [
+      "convention-europeenne-droits-homme-qcm",
+      "convention-europeenne-droits-homme-vf",
+      "convention-europeenne-droits-homme-short"
     ]
   },
   {
@@ -171,6 +207,15 @@
     ]
   },
   {
+    "slug": "externalite-effet-hors-marche",
+    "core_idea": "Une externalité survient lorsqu’une activité économique impose à des tiers un coût ou un bénéfice qui n’est pas reflété dans le prix du marché.",
+    "interaction_slugs": [
+      "externalite-effet-hors-marche-qcm",
+      "externalite-effet-hors-marche-vf",
+      "externalite-effet-hors-marche-short"
+    ]
+  },
+  {
     "slug": "formation-himalaya-collision-plaques",
     "core_idea": "L'Himalaya s'est formé par la collision de la plaque indienne avec la plaque eurasienne, un processus tectonique engagé il y a environ 40 à 50 millions d'années.",
     "interaction_slugs": [
@@ -204,6 +249,15 @@
       "article20-gouvernement-qcm",
       "article20-responsable-parlement-vf",
       "article20-numero-short"
+    ]
+  },
+  {
+    "slug": "grande-mosquee-djenne-architecture-terre",
+    "core_idea": "La Grande Mosquée de Djenné, au Mali, est un exemple majeur d’architecture de terre : ses murs sont faits de briques de terre séchées au soleil et enduits de boue.",
+    "interaction_slugs": [
+      "grande-mosquee-djenne-architecture-terre-qcm",
+      "grande-mosquee-djenne-architecture-terre-vf",
+      "grande-mosquee-djenne-architecture-terre-short"
     ]
   },
   {
@@ -333,6 +387,15 @@
     ]
   },
   {
+    "slug": "nalanda-transmission-savoir-asie",
+    "core_idea": "Dans le nord-est de l’Inde, Nalanda fut un établissement monastique et d’enseignement où la transmission organisée des savoirs s’est poursuivie pendant environ 800 ans.",
+    "interaction_slugs": [
+      "nalanda-transmission-savoir-asie-qcm",
+      "nalanda-transmission-savoir-asie-vf",
+      "nalanda-transmission-savoir-asie-short"
+    ]
+  },
+  {
     "slug": "navette-parlementaire",
     "core_idea": "Dans la procédure législative française, la navette est le va-et-vient d'un projet ou d'une proposition de loi entre l'Assemblée nationale et le Sénat jusqu'à l'adoption d'un texte identique ou l'utilisation d'une procédure permettant de dépasser le désaccord.",
     "interaction_slugs": [
@@ -387,6 +450,24 @@
     ]
   },
   {
+    "slug": "origines-jeux-paralympiques-stoke-mandeville-rome",
+    "core_idea": "Le mouvement paralympique s’enracine dans les compétitions de Stoke Mandeville de 1948 ; les premiers Jeux paralympiques se tiennent à Rome en 1960.",
+    "interaction_slugs": [
+      "origines-jeux-paralympiques-stoke-mandeville-rome-qcm",
+      "origines-jeux-paralympiques-stoke-mandeville-rome-vf",
+      "origines-jeux-paralympiques-stoke-mandeville-rome-short"
+    ]
+  },
+  {
+    "slug": "pacifique-plus-grand-bassin-oceanique",
+    "core_idea": "L’océan Pacifique est le plus vaste bassin océanique de la Terre : il couvre plus de 155 millions de kilomètres carrés.",
+    "interaction_slugs": [
+      "pacifique-plus-grand-bassin-oceanique-qcm",
+      "pacifique-plus-grand-bassin-oceanique-vf",
+      "pacifique-plus-grand-bassin-oceanique-short"
+    ]
+  },
+  {
     "slug": "parlement-europeen-election-directe",
     "core_idea": "Les électeurs de l’Union européenne élisent directement le Parlement européen tous les cinq ans.",
     "interaction_slugs": [
@@ -402,6 +483,15 @@
       "parlement-francais-deux-chambres-qcm",
       "parlement-francais-deux-chambres-vf",
       "parlement-francais-deux-chambres-short"
+    ]
+  },
+  {
+    "slug": "participation-femmes-jeux-olympiques-paris-1900",
+    "core_idea": "Les femmes participent pour la première fois aux épreuves olympiques modernes lors des Jeux de Paris en 1900, quatre ans après les premiers Jeux modernes d’Athènes.",
+    "interaction_slugs": [
+      "participation-femmes-jeux-olympiques-paris-1900-qcm",
+      "participation-femmes-jeux-olympiques-paris-1900-vf",
+      "participation-femmes-jeux-olympiques-paris-1900-short"
     ]
   },
   {

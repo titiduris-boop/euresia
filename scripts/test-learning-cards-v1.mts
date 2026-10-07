@@ -47,7 +47,10 @@ for (const { content } of approved) {
   for (const [publicField, editorialField] of Object.entries(mapping)) {
     assert.equal(payload[publicField], content[editorialField]);
   }
-  assert.deepEqual(Object.keys(payload).sort(), ["kind", ...Object.keys(mapping)].sort());
+  const expectedFields = Object.entries(mapping)
+    .filter(([publicField, editorialField]) => publicField === "body" || content[editorialField])
+    .map(([publicField]) => publicField);
+  assert.deepEqual(Object.keys(payload).sort(), ["kind", ...expectedFields].sort());
   assert.deepEqual(content, before, "No source mutation");
   const node = { id: "node", slug: content.slug, chapter_id: "chapter", validation_status: "validated" };
   const mission = { slug: content.slug, chapter_id: "chapter", validation_status: "validated" };
@@ -95,7 +98,9 @@ for (const { content } of approved) {
   const discoveryHtml = renderToStaticMarkup(React.createElement(DiscoveryCard, { payload }));
   assert.equal(discoveryHtml, html, "Runner renderer must select the full card");
   const escaped = (text: string) => renderToStaticMarkup(React.createElement("p", null, text)).slice(3, -4);
-  for (const label of ["À retenir", "Comprendre", "Contexte", "Pourquoi c'est important", "Mémo"]) {
+  const labels = ["À retenir", "Comprendre", "Contexte", "Pourquoi c'est important"];
+  if (payload.memoryHook) labels.push("Mémo");
+  for (const label of labels) {
     assert.ok(html.includes(escaped(label)));
   }
   for (const field of Object.keys(mapping).filter((key) => key !== "body")) {

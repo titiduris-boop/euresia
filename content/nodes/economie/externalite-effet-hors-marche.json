@@ -1,0 +1,92 @@
+{
+  "schema_version": "2.0",
+  "slug": "externalite-effet-hors-marche",
+  "title": "Une externalité affecte des tiers hors du prix",
+  "domain": "Économie",
+  "theme": "Biens publics et externalités",
+  "chapter": "Les effets externes",
+  "difficulty": 3,
+  "importance": 5,
+  "explanation": "Produire ou consommer un bien peut avoir des effets sur des personnes qui ne participent pas directement à l’échange. Si ces effets ne sont pas intégrés au prix payé ou reçu, ils constituent une externalité. La pollution peut créer un coût externe ; une activité peut aussi procurer un bénéfice à des tiers sans rémunération correspondante.",
+  "context": "L’OCDE décrit les externalités comme des effets externes non échangés sur les marchés. Leur présence crée un écart entre les coûts ou bénéfices privés et ceux supportés par la société.",
+  "memory": "Externalité : effet sur autrui absent du prix.",
+  "key_points": [
+    "Une externalité touche des personnes qui ne participent pas directement à l’échange.",
+    "Elle peut être un coût ou un bénéfice pour ces tiers.",
+    "L’effet externe n’est pas reflété dans le prix du marché."
+  ],
+  "common_misconception": {
+    "claim": "Une externalité est forcément un dommage causé par une entreprise.",
+    "correction": "Elle peut être négative ou positive, et provenir de la production comme de la consommation."
+  },
+  "connections": [],
+  "sources": [
+    {
+      "title": "Externalities: OECD Handbook on Measuring the Space Economy, 2nd Edition",
+      "publisher": "OCDE",
+      "url": "https://www.oecd.org/en/publications/oecd-handbook-on-measuring-the-space-economy-2nd-edition_8bfef437-en/full-report/component-10.html",
+      "accessed_at": "2026-10-07"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "externalite-effet-hors-marche-qcm",
+      "type": "QCM",
+      "difficulty": 3,
+      "prompt": "Quand parle-t-on d’externalité ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Lorsqu’un effet sur des tiers n’est pas reflété dans le prix"
+        },
+        {
+          "id": "b",
+          "text": "Lorsqu’un prix augmente après une vente"
+        },
+        {
+          "id": "c",
+          "text": "Lorsqu’une entreprise exporte un produit"
+        },
+        {
+          "id": "d",
+          "text": "Lorsqu’un acheteur change de fournisseur"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Une externalité est un effet externe sur des tiers qui n’est pas intégré au prix de marché."
+    },
+    {
+      "slug": "externalite-effet-hors-marche-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 3,
+      "prompt": "Une externalité peut procurer un bénéfice à des tiers, et pas seulement leur imposer un coût.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Il existe des externalités positives comme négatives."
+    },
+    {
+      "slug": "externalite-effet-hors-marche-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Dans le prix de marché, quel type d’effet sur les tiers n’est pas pris en compte dans une externalité ?",
+      "solution": {
+        "accepted_answers": [
+          "effet externe",
+          "les effets externes"
+        ]
+      },
+      "correction": "L’externalité correspond à un effet externe non reflété dans le prix."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-10-07"
+  },
+  "core_idea": "Une externalité survient lorsqu’une activité économique impose à des tiers un coût ou un bénéfice qui n’est pas reflété dans le prix du marché.",
+  "why_it_matters": "Le concept aide à comprendre pourquoi un prix de marché ne résume pas toujours l’ensemble des conséquences d’une activité.",
+  "knowledge_type": "CONCEPT"
+}

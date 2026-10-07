@@ -1,0 +1,92 @@
+{
+  "slug": "origines-jeux-paralympiques-stoke-mandeville-rome",
+  "title": "Les Jeux de Stoke Mandeville précèdent les premiers Jeux paralympiques",
+  "domain": "Sport",
+  "theme": "Paralympisme",
+  "chapter": "Des origines du mouvement aux Jeux de Rome",
+  "knowledge_type": "SEQUENCE",
+  "difficulty": 3,
+  "importance": 5,
+  "core_idea": "Le mouvement paralympique s’enracine dans les compétitions de Stoke Mandeville de 1948 ; les premiers Jeux paralympiques se tiennent à Rome en 1960.",
+  "explanation": "En 1944, Ludwig Guttmann ouvre au Royaume-Uni un centre spécialisé dans les lésions de la moelle épinière où le sport fait partie de la réadaptation. Le 29 juillet 1948, il organise les premiers Jeux de Stoke Mandeville pour des athlètes en fauteuil roulant. Cette compétition est considérée comme un jalon fondateur du mouvement ; les premiers Jeux paralympiques ont ensuite lieu à Rome en 1960.",
+  "context": "Le Comité international paralympique distingue les Jeux de Stoke Mandeville, précurseurs du mouvement, des premiers Jeux paralympiques de Rome. Le terme « paralympique » a été adopté plus tard, mais Rome 1960 est reconnue comme la première édition des Jeux.",
+  "why_it_matters": "Cette histoire montre comment une pratique de réadaptation est devenue une compétition internationale et un mouvement sportif majeur.",
+  "memory_hook": "Stoke Mandeville 1948 ouvre la voie ; Rome 1960 inaugure les Jeux.",
+  "key_points": [
+    "Le sport est développé au centre de Stoke Mandeville dans le cadre de la réadaptation après la Seconde Guerre mondiale.",
+    "Les premiers Jeux de Stoke Mandeville ont lieu en 1948 pour des athlètes en fauteuil roulant.",
+    "Les premiers Jeux paralympiques se déroulent à Rome en 1960."
+  ],
+  "common_misconception": {
+    "claim": "Les Jeux de Stoke Mandeville de 1948 sont déjà les premiers Jeux paralympiques.",
+    "correction": "Ils sont un événement fondateur du mouvement ; les premiers Jeux paralympiques ont lieu à Rome en 1960."
+  },
+  "sources": [
+    {
+      "title": "Paralympics History — Evolution of the Paralympic Movement",
+      "publisher": "International Paralympic Committee",
+      "url": "https://www.paralympic.org/ipc/history",
+      "accessed_at": "2026-10-07"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "origines-jeux-paralympiques-stoke-mandeville-rome-qcm",
+      "type": "QCM",
+      "difficulty": 3,
+      "prompt": "Quelle compétition est reconnue comme la première édition des Jeux paralympiques ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Stoke Mandeville 1948"
+        },
+        {
+          "id": "b",
+          "text": "Rome 1960"
+        },
+        {
+          "id": "c",
+          "text": "Tokyo 1964"
+        },
+        {
+          "id": "d",
+          "text": "Toronto 1976"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "b"
+      },
+      "correction": "Le Comité international paralympique situe les premiers Jeux paralympiques à Rome en 1960."
+    },
+    {
+      "slug": "origines-jeux-paralympiques-stoke-mandeville-rome-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 3,
+      "prompt": "Les Jeux de Stoke Mandeville de 1948 sont un événement fondateur qui précède les premiers Jeux paralympiques de Rome en 1960.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Stoke Mandeville est considéré comme une étape fondatrice ; les premiers Jeux paralympiques se tiennent à Rome douze ans plus tard."
+    },
+    {
+      "slug": "origines-jeux-paralympiques-stoke-mandeville-rome-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Dans quelle ville ont lieu les premiers Jeux paralympiques en 1960 ?",
+      "solution": {
+        "accepted_answers": [
+          "Rome",
+          "à Rome"
+        ]
+      },
+      "correction": "Les premiers Jeux paralympiques se déroulent à Rome en 1960."
+    }
+  ],
+  "schema_version": "2.0",
+  "connections": [],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-10-07"
+  }
+}

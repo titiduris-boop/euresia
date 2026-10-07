@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { auditQuality, renderQualityReport, classifyAcceptedAnswers, normalizeRuntimeAnswer } from './content/quality-gates-v2.mjs';
 import { loadContentCatalog } from './content/catalog-v2.mjs';
+import { normalizeAnswer } from '../lib/learning/answer-validation-v1.ts';
 const nodes = loadContentCatalog().map(entry => entry.content);
 const before = structuredClone(nodes);
 const report = auditQuality(nodes);
@@ -43,12 +44,8 @@ assert.ok(auditQuality([verbose]).issues.some(i => i.severity === 'WARNING' && i
 console.log('Quality Gates V2 PASS: approved zero errors, invalid fixtures, probable duplicates, deterministic report, optional fields and immutability');
 
 // Quality normalization must follow the actual correction engine, not editorial punctuation stripping.
-const { readFileSync } = await import('node:fs');
-const route = readFileSync(new URL('../app/api/attempts/route.ts', import.meta.url), 'utf8');
-const functionSource = route.split('function normalizeAnswer(')[1].split('function validateAnswer(')[0];
-const runtimeNormalize = new Function('value', functionSource.slice(functionSource.indexOf('{') + 1, functionSource.lastIndexOf('}')));
 for (const answer of [" ÉQUATEUR ", "l'équateur", 'l equateur', '42,195', '42.195', 'vingt-neuf', 'vingt neuf', 'a  b', "Conseil d’État", "Conseil d'Etat"]) {
-  assert.equal(normalizeRuntimeAnswer(answer), runtimeNormalize(answer));
+  assert.equal(normalizeRuntimeAnswer(answer), normalizeAnswer(answer));
 }
 assert.deepEqual(classifyAcceptedAnswers(['Équateur', 'equateur', 'EQUATEUR']).technicalDuplicates,
   [{retained:'Équateur', redundant:'equateur'}, {retained:'Équateur', redundant:'EQUATEUR'}]);

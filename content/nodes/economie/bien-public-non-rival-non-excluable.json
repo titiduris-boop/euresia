@@ -1,0 +1,101 @@
+{
+  "schema_version": "2.0",
+  "slug": "bien-public-non-rival-non-excluable",
+  "title": "Un bien public pur est non rival et non excluable",
+  "domain": "Économie",
+  "theme": "Biens publics et externalités",
+  "chapter": "Les critères des biens",
+  "difficulty": 3,
+  "importance": 5,
+  "explanation": "Un bien est non rival lorsque la consommation par une personne ne réduit pas la quantité disponible pour les autres. Il est non excluable lorsqu’il est impossible ou très difficile d’empêcher quelqu’un d’en bénéficier. La réunion de ces deux propriétés définit un bien public pur. Les biens réels peuvent n’en présenter qu’une partie.",
+  "context": "L’OCDE distingue ces critères de ceux des biens privés, qui sont rivaux et excluables, et des biens communs, qui sont non excluables mais rivaux. Une connaissance ou un phare sont des exemples illustratifs de bien public dans la classification citée.",
+  "memory": "Public pur : personne exclu, consommation non diminuée.",
+  "key_points": [
+    "La non-rivalité signifie que l’usage par une personne ne réduit pas celui des autres.",
+    "La non-exclusion signifie qu’il est difficile ou impossible d’empêcher l’accès.",
+    "Un bien public pur réunit les deux propriétés."
+  ],
+  "common_misconception": {
+    "claim": "Un bien public est simplement un service fourni ou financé par l’État.",
+    "correction": "En économie, la définition repose sur la non-rivalité et la non-exclusion, quel que soit le fournisseur."
+  },
+  "connections": [],
+  "sources": [
+    {
+      "title": "What are global public goods?",
+      "publisher": "Organisation de coopération et de développement économiques (OCDE)",
+      "url": "https://www.oecd.org/en/publications/ready-for-the-next-crisis-investing-in-health-system-resilience_1e53cf80-en/full-report/component-17.html",
+      "accessed_at": "2026-10-07"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "bien-public-non-rival-non-excluable-qcm",
+      "type": "QCM",
+      "difficulty": 3,
+      "prompt": "Quelles deux propriétés définissent un bien public pur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il est non rival et non excluable"
+        },
+        {
+          "id": "b",
+          "text": "Il est rare et vendu à prix fixe"
+        },
+        {
+          "id": "c",
+          "text": "Il est rival et réservé aux entreprises"
+        },
+        {
+          "id": "d",
+          "text": "Il est gratuit et produit par l’État"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Un bien public pur combine la non-rivalité et la non-exclusion ; son financement public n’est pas le critère de définition."
+    },
+    {
+      "slug": "bien-public-non-rival-non-excluable-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 3,
+      "prompt": "Si une personne consomme un bien sans réduire la possibilité pour les autres d’en profiter, le bien est non rival.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. La non-rivalité décrit précisément l’absence de diminution de la consommation possible pour autrui."
+    },
+    {
+      "slug": "bien-public-non-rival-non-excluable-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel critère signifie qu’une personne ne peut pas être empêchée de bénéficier du bien ?",
+      "solution": {
+        "accepted_answers": [
+          "non-exclusion",
+          "non excluabilité",
+          "non-excluabilité"
+        ]
+      },
+      "correction": "La non-exclusion décrit la difficulté ou l’impossibilité d’écarter des bénéficiaires."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-10-07"
+  },
+  "diagram": {
+    "type": "concept_map",
+    "nodes": [
+      "Non-rivalité",
+      "Non-exclusion",
+      "Bien public pur"
+    ]
+  },
+  "core_idea": "En économie, un bien public pur est à la fois non rival dans sa consommation et non excluable.",
+  "why_it_matters": "Cette distinction explique pourquoi le marché peut ne pas inciter suffisamment à produire certains biens accessibles à tous.",
+  "knowledge_type": "CONCEPT"
+}
