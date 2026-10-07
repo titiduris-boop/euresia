@@ -17,7 +17,14 @@ import {
   createClient,
 } from "@/lib/supabase/server";
 
+
+function withServerTiming(response: NextResponse, startedAt: number) {
+  response.headers.set("Server-Timing", `total;dur=${(performance.now() - startedAt).toFixed(1)}`);
+  return response;
+}
+
 export async function POST() {
+  const startedAt = performance.now();
   try {
     // =====================================================
     // 1. Authenticate
@@ -36,7 +43,7 @@ export async function POST() {
       userError ||
       !user
     ) {
-      return NextResponse.json(
+      return withServerTiming(NextResponse.json(
         {
           error:
             "Unauthorized",
@@ -44,7 +51,7 @@ export async function POST() {
         {
           status: 401,
         },
-      );
+      ), startedAt);
     }
 
     const admin =
@@ -115,20 +122,22 @@ export async function POST() {
         `)
         .single();
 
-      if (
-        createRunError ||
-        !createdRun
-      ) {
-        throw (
-          createRunError ??
-          new Error(
-            "Unable to create Diagnostic",
-          )
-        );
+      if (createRunError?.code === "23505") {
+        // Another request created the user's unique active run first.
+        const { data: racedRun, error: racedRunError } = await admin
+          .from("diagnostic_runs")
+          .select("id, status, target_question_count, engine_version, started_at")
+          .eq("user_id", user.id)
+          .eq("status", "in_progress")
+          .single();
+        if (racedRunError || !racedRun) throw racedRunError ?? createRunError;
+        diagnosticRun = racedRun;
+      } else {
+        if (createRunError || !createdRun) {
+          throw createRunError ?? new Error("Unable to create Diagnostic");
+        }
+        diagnosticRun = createdRun;
       }
-
-      diagnosticRun =
-        createdRun;
     }
 
     // =====================================================
@@ -178,14 +187,9 @@ export async function POST() {
     // simply return it.
     // -----------------------------------------------------
 
-    const pendingItem =
-      existingItems.find(
-        (item) =>
-          item.status ===
-          "pending",
-      );
-
-    if (pendingItem) {
+    const responseForPendingItem = async (items: typeof existingItems) => {
+      const pendingItem = items.find((item) => item.status === "pending");
+      if (!pendingItem) return null;
       const {
         data: interaction,
         error: interactionError,
@@ -220,15 +224,15 @@ export async function POST() {
         );
       }
 
-      return NextResponse.json({
+      return withServerTiming(NextResponse.json({
         diagnosticRunId:
           diagnosticRun.id,
 
         targetQuestionCount:
           diagnosticRun.target_question_count,
 
-        answeredCount:
-          existingItems.filter(
+          answeredCount:
+            items.filter(
             (item) =>
               item.status ===
               "answered",
@@ -255,82 +259,24 @@ export async function POST() {
 
           interaction,
         },
-      });
-    }
+      }), startedAt);
+    };
+    const pendingResponse = await responseForPendingItem(existingItems);
+    if (pendingResponse) return pendingResponse;
 
-    // =====================================================
-    // 5. Diagnostic answers already recorded
-    // =====================================================
-
-    const {
-      data: diagnosticAttempts,
-      error: diagnosticAttemptsError,
-    } = await admin
-      .from("attempts")
-      .select(`
-        interaction_id,
-        knowledge_node_id,
-        interaction_difficulty,
-        is_correct
-      `)
-      .eq(
-        "user_id",
-        user.id,
-      )
-      .eq(
-        "diagnostic_run_id",
-        diagnosticRun.id,
-      )
-      .order(
-        "created_at",
-        {
-          ascending: true,
-        },
-      );
-
-    if (
-      diagnosticAttemptsError ||
-      !diagnosticAttempts
-    ) {
-      throw (
-        diagnosticAttemptsError ??
-        new Error(
-          "Unable to load Diagnostic attempts",
-        )
-      );
-    }
-
-    // =====================================================
-    // 6. Load Domain preferences
-    // =====================================================
-
-    const {
-      data: preferences,
-      error: preferencesError,
-    } = await admin
-      .from(
-        "user_domain_preferences",
-      )
-      .select(`
-        domain_id,
-        position
-      `)
-      .eq(
-        "user_id",
-        user.id,
-      );
-
-    if (
-      preferencesError ||
-      !preferences
-    ) {
-      throw (
-        preferencesError ??
-        new Error(
-          "Unable to load Domain preferences",
-        )
-      );
-    }
+    // These catalog reads are independent; only the hierarchy lookups below
+    // need the IDs returned by interactions.
+    const [preferencesResult, domainsResult, interactionsResult] = await Promise.all([
+      admin.from("user_domain_preferences").select("domain_id, position").eq("user_id", user.id),
+      admin.from("domains").select("id, sort_order").eq("is_active", true),
+      admin.from("interactions").select("id, knowledge_node_id, interaction_type, prompt, public_payload, base_difficulty").eq("validation_status", "validated"),
+    ]);
+    const { data: preferences, error: preferencesError } = preferencesResult;
+    const { data: domains, error: domainsError } = domainsResult;
+    const { data: interactions, error: interactionsError } = interactionsResult;
+    if (preferencesError || !preferences) throw preferencesError ?? new Error("Unable to load Domain preferences");
+    if (domainsError || !domains) throw domainsError ?? new Error("Unable to load Domains");
+    if (interactionsError || !interactions) throw interactionsError ?? new Error("Unable to load Diagnostic interactions");
 
     const preferenceMap =
       new Map(
@@ -342,36 +288,6 @@ export async function POST() {
         ),
       );
 
-    // =====================================================
-    // 7. Load Domains
-    // =====================================================
-
-    const {
-      data: domains,
-      error: domainsError,
-    } = await admin
-      .from("domains")
-      .select(`
-        id,
-        sort_order
-      `)
-      .eq(
-        "is_active",
-        true,
-      );
-
-    if (
-      domainsError ||
-      !domains
-    ) {
-      throw (
-        domainsError ??
-        new Error(
-          "Unable to load Domains",
-        )
-      );
-    }
-
     const domainSortMap =
       new Map(
         domains.map(
@@ -381,40 +297,6 @@ export async function POST() {
           ],
         ),
       );
-
-    // =====================================================
-    // 8. Load validated Interactions
-    // =====================================================
-
-    const {
-      data: interactions,
-      error: interactionsError,
-    } = await admin
-      .from("interactions")
-      .select(`
-        id,
-        knowledge_node_id,
-        interaction_type,
-        prompt,
-        public_payload,
-        base_difficulty
-      `)
-      .eq(
-        "validation_status",
-        "validated",
-      );
-
-    if (
-      interactionsError ||
-      !interactions
-    ) {
-      throw (
-        interactionsError ??
-        new Error(
-          "Unable to load Diagnostic interactions",
-        )
-      );
-    }
 
     // =====================================================
     // 9. Knowledge Node -> Chapter
@@ -640,73 +522,45 @@ export async function POST() {
     }
 
     // =====================================================
-    // 13. Build answer evidence
-    // =====================================================
-
-    const interactionDomainMap =
-      new Map(
-        candidates.map(
-          (candidate) => [
-            candidate.interactionId,
-            candidate.domainId,
-          ],
-        ),
-      );
-
-    const answerEvidence =
-      diagnosticAttempts
-        .map(
-          (attempt) => {
-            const domainId =
-              interactionDomainMap.get(
-                attempt.interaction_id,
-              );
-
-            if (!domainId) {
-              return null;
-            }
-
-            return {
-              interactionId:
-                attempt.interaction_id,
-
-              knowledgeNodeId:
-                attempt.knowledge_node_id,
-
-              domainId,
-
-              interactionDifficulty:
-                Number(
-                  attempt.interaction_difficulty,
-                ),
-
-              isCorrect:
-                attempt.is_correct,
-            };
-          },
-        )
-        .filter(
-          (
-            item,
-          ): item is NonNullable<
-            typeof item
-          > =>
-            item !== null,
-        );
-
-    // =====================================================
     // 14. Select next adaptive question
     // =====================================================
 
-    const selection =
-      selectNextDiagnosticInteractionV0({
-        candidates,
-        answers:
-          answerEvidence,
+    const usedDomains = new Set(existingItems.map((item) => item.domain_id));
+    const usedInteractions = new Set(existingItems.map((item) => item.interaction_id));
+    const domainsByPriority = [...new Map(candidates.map((candidate) => [candidate.domainId, candidate])).values()]
+      .filter((candidate) => !usedDomains.has(candidate.domainId))
+      .sort((a, b) => {
+        const aPreference = a.preferencePosition === null ? 0 : Math.max(0, 4 - a.preferencePosition);
+        const bPreference = b.preferencePosition === null ? 0 : Math.max(0, 4 - b.preferencePosition);
+        return bPreference - aPreference || a.domainSortOrder - b.domainSortOrder;
       });
+    const planned: Array<{ row: Record<string, unknown>; interaction: typeof interactions[number] }> = [];
+    for (const domain of domainsByPriority) {
+      if (planned.length + existingItems.length >= DEFAULT_DIAGNOSTIC_QUESTION_COUNT) break;
+      const selection = selectNextDiagnosticInteractionV0({
+        candidates: candidates.filter((candidate) => candidate.domainId === domain.domainId && !usedInteractions.has(candidate.interactionId)),
+        answers: [],
+      });
+      if (!selection) continue;
+      const selectedInteraction = interactions.find((interaction) => interaction.id === selection.interactionId);
+      if (!selectedInteraction) continue;
+      planned.push({
+        row: {
+          diagnostic_run_id: diagnosticRun.id,
+          position: existingItems.length + planned.length + 1,
+          interaction_id: selection.interactionId,
+          domain_id: selection.domainId,
+          target_difficulty: 3,
+          selection_reason: selection.selectionReason,
+          status: "pending",
+        },
+        interaction: selectedInteraction,
+      });
+      usedInteractions.add(selection.interactionId);
+    }
 
-    if (!selection) {
-      return NextResponse.json(
+    if (!planned.length) {
+      return withServerTiming(NextResponse.json(
         {
           error:
             "No Diagnostic candidate available",
@@ -714,70 +568,35 @@ export async function POST() {
         {
           status: 409,
         },
-      );
+      ), startedAt);
     }
 
-    const selectedInteraction =
-      interactions.find(
-        (interaction) =>
-          interaction.id ===
-          selection.interactionId,
-      );
-
-    if (!selectedInteraction) {
-      throw new Error(
-        "Selected interaction not found",
-      );
-    }
-
-    // =====================================================
-    // 15. Persist selected item
-    // =====================================================
-
-    const nextPosition =
-      existingItems.length +
-      1;
-
-    const {
-      data: diagnosticItem,
-      error: diagnosticItemError,
-    } = await admin
+    // Persist the whole plan once; subsequent requests return its pending item.
+    const { data: insertedItems, error: diagnosticItemError } = await admin
       .from("diagnostic_items")
-      .insert({
-        diagnostic_run_id:
-          diagnosticRun.id,
-
-        position:
-          nextPosition,
-
-        interaction_id:
-          selection.interactionId,
-
-        domain_id:
-          selection.domainId,
-
-        target_difficulty:
-          selection.targetDifficulty,
-
-        selection_reason:
-          selection.selectionReason,
-
-        status:
-          "pending",
-      })
+      .insert(planned.map(({ row }) => row))
       .select(`
         id,
         position,
         domain_id,
         target_difficulty,
         selection_reason
-      `)
-      .single();
+      `);
 
-    if (
-      diagnosticItemError ||
-      !diagnosticItem
-    ) {
+    if (diagnosticItemError?.code === "23505") {
+      // A concurrent request won the run-position/interaction unique keys;
+      // its atomic batch is now the canonical plan to resume.
+      const { data: racedItems, error: racedItemsError } = await admin
+        .from("diagnostic_items")
+        .select("id, position, interaction_id, domain_id, target_difficulty, selection_reason, status, answered_at")
+        .eq("diagnostic_run_id", diagnosticRun.id)
+        .order("position", { ascending: true });
+      if (racedItemsError || !racedItems) throw racedItemsError ?? diagnosticItemError;
+      const racedPendingResponse = await responseForPendingItem(racedItems);
+      if (racedPendingResponse) return racedPendingResponse;
+    }
+
+    if (diagnosticItemError || !insertedItems || !insertedItems.length) {
       throw (
         diagnosticItemError ??
         new Error(
@@ -790,7 +609,9 @@ export async function POST() {
     // 16. Response
     // =====================================================
 
-    return NextResponse.json({
+    const diagnosticItem = insertedItems[0];
+    const selectedInteraction = planned[0].interaction;
+    return withServerTiming(NextResponse.json({
       diagnosticRunId:
         diagnosticRun.id,
 
@@ -842,14 +663,14 @@ export async function POST() {
             selectedInteraction.base_difficulty,
         },
       },
-    });
+    }), startedAt);
   } catch (error) {
     console.error(
       "Diagnostic start API error",
       error,
     );
 
-    return NextResponse.json(
+    return withServerTiming(NextResponse.json(
       {
         error:
           "Unable to start Diagnostic",
@@ -857,6 +678,6 @@ export async function POST() {
       {
         status: 500,
       },
-    );
+    ), startedAt);
   }
 }

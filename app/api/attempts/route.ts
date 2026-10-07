@@ -24,9 +24,16 @@ import { validateAnswer } from "@/lib/learning/answer-validation-v1";
 // POST /api/attempts
 // =========================================================
 
+
+function withServerTiming(response: NextResponse, startedAt: number) {
+  response.headers.set("Server-Timing", `total;dur=${(performance.now() - startedAt).toFixed(1)}`);
+  return response;
+}
+
 export async function POST(
   request: Request,
 ) {
+  const startedAt = performance.now();
   try {
     // ------------------------------------------------------
     // 1. Authenticate user
@@ -45,7 +52,7 @@ export async function POST(
       userError ||
       !user
     ) {
-      return NextResponse.json(
+      return withServerTiming(NextResponse.json(
         {
           error:
             "Unauthorized",
@@ -53,7 +60,7 @@ export async function POST(
         {
           status: 401,
         },
-      );
+      ), startedAt);
     }
 
     // ------------------------------------------------------
@@ -91,7 +98,7 @@ export async function POST(
         answerPayload,
       )
     ) {
-      return NextResponse.json(
+      return withServerTiming(NextResponse.json(
         {
           error:
             "Invalid request",
@@ -99,7 +106,7 @@ export async function POST(
         {
           status: 400,
         },
-      );
+      ), startedAt);
     }
 
     if (
@@ -113,7 +120,7 @@ export async function POST(
           0
       )
     ) {
-      return NextResponse.json(
+      return withServerTiming(NextResponse.json(
         {
           error:
             "Invalid response time",
@@ -121,14 +128,14 @@ export async function POST(
         {
           status: 400,
         },
-      );
+      ), startedAt);
     }
 
     if (
       typeof hintUsed !==
       "boolean"
     ) {
-      return NextResponse.json(
+      return withServerTiming(NextResponse.json(
         {
           error:
             "Invalid hint value",
@@ -136,7 +143,7 @@ export async function POST(
         {
           status: 400,
         },
-      );
+      ), startedAt);
     }
 
     if (
@@ -145,7 +152,7 @@ export async function POST(
       ) ||
       attemptNumber < 1
     ) {
-      return NextResponse.json(
+      return withServerTiming(NextResponse.json(
         {
           error:
             "Invalid attempt number",
@@ -153,7 +160,7 @@ export async function POST(
         {
           status: 400,
         },
-      );
+      ), startedAt);
     }
 
     // =====================================================
@@ -178,7 +185,7 @@ export async function POST(
       hasMissionRun !==
       hasMissionStep
     ) {
-      return NextResponse.json(
+      return withServerTiming(NextResponse.json(
         {
           error:
             "Mission run and mission step must be provided together",
@@ -186,7 +193,7 @@ export async function POST(
         {
           status: 400,
         },
-      );
+      ), startedAt);
     }
 
     // Diagnostic pair must be complete.
@@ -195,7 +202,7 @@ export async function POST(
       hasDiagnosticRun !==
       hasDiagnosticItem
     ) {
-      return NextResponse.json(
+      return withServerTiming(NextResponse.json(
         {
           error:
             "Diagnostic run and item must be provided together",
@@ -203,7 +210,7 @@ export async function POST(
         {
           status: 400,
         },
-      );
+      ), startedAt);
     }
 
     // One gameplay context only.
@@ -212,7 +219,7 @@ export async function POST(
       hasMissionRun &&
       hasDiagnosticRun
     ) {
-      return NextResponse.json(
+      return withServerTiming(NextResponse.json(
         {
           error:
             "Mission and Diagnostic contexts cannot be combined",
@@ -220,7 +227,7 @@ export async function POST(
         {
           status: 400,
         },
-      );
+      ), startedAt);
     }
 
     if (
@@ -232,7 +239,7 @@ export async function POST(
           "string"
       )
     ) {
-      return NextResponse.json(
+      return withServerTiming(NextResponse.json(
         {
           error:
             "Invalid mission context",
@@ -240,7 +247,7 @@ export async function POST(
         {
           status: 400,
         },
-      );
+      ), startedAt);
     }
 
     if (
@@ -252,7 +259,7 @@ export async function POST(
           "string"
       )
     ) {
-      return NextResponse.json(
+      return withServerTiming(NextResponse.json(
         {
           error:
             "Invalid Diagnostic context",
@@ -260,7 +267,7 @@ export async function POST(
         {
           status: 400,
         },
-      );
+      ), startedAt);
     }
 
     // Diagnostic currently has no hints.
@@ -269,7 +276,7 @@ export async function POST(
       hasDiagnosticRun &&
       hintUsed
     ) {
-      return NextResponse.json(
+      return withServerTiming(NextResponse.json(
         {
           error:
             "Hints are not available during Diagnostic",
@@ -277,7 +284,7 @@ export async function POST(
         {
           status: 400,
         },
-      );
+      ), startedAt);
     }
 
     const admin =
@@ -287,10 +294,10 @@ export async function POST(
     // 3. Retrieve Interaction
     // ------------------------------------------------------
 
-    const {
-      data: interaction,
-      error: interactionError,
-    } = await admin
+    // These reads depend only on submitted IDs, so keep their latency off the
+    // critical path of one another while preserving server-side validation.
+    const [{ data: interaction, error: interactionError }, { data: solution, error: solutionError }] = await Promise.all([
+      admin
       .from("interactions")
       .select(`
         id,
@@ -303,7 +310,9 @@ export async function POST(
         "id",
         interactionId,
       )
-      .single();
+      .single(),
+      admin.from("interaction_solutions").select("solution_payload, explanation").eq("interaction_id", interactionId).single(),
+    ]);
 
     if (
       interactionError ||
@@ -311,7 +320,7 @@ export async function POST(
       interaction.validation_status !==
         "validated"
     ) {
-      return NextResponse.json(
+      return withServerTiming(NextResponse.json(
         {
           error:
             "Interaction not found",
@@ -319,7 +328,7 @@ export async function POST(
         {
           status: 404,
         },
-      );
+      ), startedAt);
     }
 
     // =====================================================
@@ -375,11 +384,8 @@ export async function POST(
       // Run belongs to user
       // ----------------------------------------------------
 
-      const {
-        data: missionRun,
-        error:
-          missionRunError,
-      } = await admin
+      const [{ data: missionRun, error: missionRunError }, { data: missionStep, error: missionStepError }] = await Promise.all([
+        admin
         .from(
           "mission_runs",
         )
@@ -396,13 +402,15 @@ export async function POST(
           "user_id",
           user.id,
         )
-        .single();
+        .single(),
+        admin.from("mission_steps").select("id, mission_id, role, interaction_id").eq("id", missionStepId).single(),
+      ]);
 
       if (
         missionRunError ||
         !missionRun
       ) {
-        return NextResponse.json(
+        return withServerTiming(NextResponse.json(
           {
             error:
               "Mission run not found",
@@ -410,14 +418,14 @@ export async function POST(
           {
             status: 404,
           },
-        );
+        ), startedAt);
       }
 
       if (
         missionRun.status !==
         "in_progress"
       ) {
-        return NextResponse.json(
+        return withServerTiming(NextResponse.json(
           {
             error:
               "Mission run is not in progress",
@@ -425,42 +433,18 @@ export async function POST(
           {
             status: 409,
           },
-        );
+        ), startedAt);
       }
 
       // ----------------------------------------------------
       // Step belongs to Mission
       // ----------------------------------------------------
 
-      const {
-        data: missionStep,
-        error:
-          missionStepError,
-      } = await admin
-        .from(
-          "mission_steps",
-        )
-        .select(`
-          id,
-          mission_id,
-          role,
-          interaction_id
-        `)
-        .eq(
-          "id",
-          missionStepId,
-        )
-        .eq(
-          "mission_id",
-          missionRun.mission_id,
-        )
-        .single();
-
       if (
         missionStepError ||
-        !missionStep
+        !missionStep || missionStep.mission_id !== missionRun.mission_id
       ) {
-        return NextResponse.json(
+        return withServerTiming(NextResponse.json(
           {
             error:
               "Mission step not found",
@@ -468,14 +452,14 @@ export async function POST(
           {
             status: 404,
           },
-        );
+        ), startedAt);
       }
 
       if (
         missionStep.role ===
         "discovery"
       ) {
-        return NextResponse.json(
+        return withServerTiming(NextResponse.json(
           {
             error:
               "Discovery step cannot receive an answer",
@@ -483,14 +467,14 @@ export async function POST(
           {
             status: 409,
           },
-        );
+        ), startedAt);
       }
 
       if (
         missionStep.interaction_id !==
         interaction.id
       ) {
-        return NextResponse.json(
+        return withServerTiming(NextResponse.json(
           {
             error:
               "Interaction does not belong to this mission step",
@@ -498,7 +482,7 @@ export async function POST(
           {
             status: 409,
           },
-        );
+        ), startedAt);
       }
 
       // ----------------------------------------------------
@@ -535,10 +519,8 @@ export async function POST(
       typeof diagnosticItemId ===
         "string"
     ) {
-      const {
-        data: run,
-        error: runError,
-      } = await admin
+      const [{ data: run, error: runError }, { data: diagnosticItem, error: diagnosticItemError }] = await Promise.all([
+        admin
         .from(
           "diagnostic_runs",
         )
@@ -555,13 +537,15 @@ export async function POST(
           "user_id",
           user.id,
         )
-        .single();
+        .single(),
+        admin.from("diagnostic_items").select("id, diagnostic_run_id, interaction_id, position, status").eq("id", diagnosticItemId).eq("diagnostic_run_id", diagnosticRunId).single(),
+      ]);
 
       if (
         runError ||
         !run
       ) {
-        return NextResponse.json(
+        return withServerTiming(NextResponse.json(
           {
             error:
               "Diagnostic run not found",
@@ -569,14 +553,14 @@ export async function POST(
           {
             status: 404,
           },
-        );
+        ), startedAt);
       }
 
       if (
         run.status !==
         "in_progress"
       ) {
-        return NextResponse.json(
+        return withServerTiming(NextResponse.json(
           {
             error:
               "Diagnostic is not in progress",
@@ -584,40 +568,14 @@ export async function POST(
           {
             status: 409,
           },
-        );
+        ), startedAt);
       }
-
-      const {
-        data:
-          diagnosticItem,
-        error:
-          diagnosticItemError,
-      } = await admin
-        .from(
-          "diagnostic_items",
-        )
-        .select(`
-          id,
-          diagnostic_run_id,
-          interaction_id,
-          position,
-          status
-        `)
-        .eq(
-          "id",
-          diagnosticItemId,
-        )
-        .eq(
-          "diagnostic_run_id",
-          run.id,
-        )
-        .single();
 
       if (
         diagnosticItemError ||
         !diagnosticItem
       ) {
-        return NextResponse.json(
+        return withServerTiming(NextResponse.json(
           {
             error:
               "Diagnostic item not found",
@@ -625,14 +583,14 @@ export async function POST(
           {
             status: 404,
           },
-        );
+        ), startedAt);
       }
 
       if (
         diagnosticItem.interaction_id !==
         interaction.id
       ) {
-        return NextResponse.json(
+        return withServerTiming(NextResponse.json(
           {
             error:
               "Interaction does not belong to this Diagnostic item",
@@ -640,14 +598,14 @@ export async function POST(
           {
             status: 409,
           },
-        );
+        ), startedAt);
       }
 
       if (
         diagnosticItem.status ===
         "skipped"
       ) {
-        return NextResponse.json(
+        return withServerTiming(NextResponse.json(
           {
             error:
               "Diagnostic item was skipped",
@@ -655,7 +613,7 @@ export async function POST(
           {
             status: 409,
           },
-        );
+        ), startedAt);
       }
 
       // ----------------------------------------------------
@@ -702,7 +660,7 @@ export async function POST(
           "answered" &&
         !existingContextAttempt
       ) {
-        return NextResponse.json(
+        return withServerTiming(NextResponse.json(
           {
             error:
               "Diagnostic item is already marked answered",
@@ -710,7 +668,7 @@ export async function POST(
           {
             status: 409,
           },
-        );
+        ), startedAt);
       }
 
       diagnosticRun = {
@@ -736,23 +694,6 @@ export async function POST(
     // 5. Retrieve PRIVATE solution
     // ------------------------------------------------------
 
-    const {
-      data: solution,
-      error: solutionError,
-    } = await admin
-      .from(
-        "interaction_solutions",
-      )
-      .select(`
-        solution_payload,
-        explanation
-      `)
-      .eq(
-        "interaction_id",
-        interaction.id,
-      )
-      .single();
-
     if (
       solutionError ||
       !solution
@@ -762,7 +703,7 @@ export async function POST(
         solutionError,
       );
 
-      return NextResponse.json(
+      return withServerTiming(NextResponse.json(
         {
           error:
             "Unable to validate answer",
@@ -770,7 +711,7 @@ export async function POST(
         {
           status: 500,
         },
-      );
+      ), startedAt);
     }
 
     // ------------------------------------------------------
@@ -939,7 +880,7 @@ export async function POST(
             attemptError,
           );
 
-          return NextResponse.json(
+          return withServerTiming(NextResponse.json(
             {
               error:
                 "Unable to save attempt",
@@ -947,7 +888,7 @@ export async function POST(
             {
               status: 500,
             },
-          );
+          ), startedAt);
         }
       } else {
         attempt =
@@ -1004,6 +945,10 @@ export async function POST(
         "Unable to rebuild learning state",
         historyError,
       );
+      return withServerTiming(NextResponse.json(
+        { error: "Attempt saved but Learning State could not be rebuilt" },
+        { status: 500 },
+      ), startedAt);
     } else {
       const history:
         LearningAttemptV0[] =
@@ -1044,7 +989,14 @@ export async function POST(
           history,
         );
 
-      if (rebuiltState) {
+      if (!rebuiltState) {
+        return withServerTiming(NextResponse.json(
+          { error: "Attempt saved but Learning State could not be rebuilt" },
+          { status: 500 },
+        ), startedAt);
+      }
+
+      {
         const {
           error:
             stateError,
@@ -1103,6 +1055,10 @@ export async function POST(
             "Unable to save learning state",
             stateError,
           );
+          return withServerTiming(NextResponse.json(
+            { error: "Attempt saved but Learning State could not be saved" },
+            { status: 500 },
+          ), startedAt);
         } else {
           learningState =
             rebuiltState;
@@ -1167,7 +1123,7 @@ export async function POST(
           itemUpdateError,
         );
 
-        return NextResponse.json(
+        return withServerTiming(NextResponse.json(
           {
             error:
               "Diagnostic answer saved but progress could not be updated",
@@ -1175,7 +1131,7 @@ export async function POST(
           {
             status: 500,
           },
-        );
+        ), startedAt);
       }
 
       // ----------------------------------------------------
@@ -1259,7 +1215,7 @@ export async function POST(
       ratingError,
     );
 
-    return NextResponse.json(
+    return withServerTiming(NextResponse.json(
       {
         error:
           "Diagnostic answers saved but Knowledge Rating could not be updated",
@@ -1267,7 +1223,7 @@ export async function POST(
       {
         status: 500,
       },
-    );
+    ), startedAt);
   }
 
   completedAt =
@@ -1326,7 +1282,7 @@ export async function POST(
     // 10. Response
     // ------------------------------------------------------
 
-    return NextResponse.json({
+    return withServerTiming(NextResponse.json({
       attemptId:
         attempt.id,
 
@@ -1374,14 +1330,14 @@ export async function POST(
                 learningState.nextReviewAt,
             }
           : null,
-    });
+    }), startedAt);
   } catch (error) {
     console.error(
       "Attempt API error",
       error,
     );
 
-    return NextResponse.json(
+    return withServerTiming(NextResponse.json(
       {
         error:
           "Internal server error",
@@ -1389,6 +1345,6 @@ export async function POST(
       {
         status: 500,
       },
-    );
+    ), startedAt);
   }
 }
