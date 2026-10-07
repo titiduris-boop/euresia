@@ -11,7 +11,7 @@ export function HomeQuickStats({ progression }: { progression: PlayerProgression
     <Link href="/protected/progression" className="progression-link quick-stat euresia-rating-card">
       <span className="text-xs text-muted-foreground">Score de culture</span>
       <strong className="euresia-score text-2xl tabular-nums">{rating.value}</strong>
-      <span className="text-[11px] leading-4 text-muted-foreground">{rating.status}</span>
+      <span className="hidden text-[11px] leading-4 text-muted-foreground lg:inline">{rating.status}</span>
       {rating.delta !== null && <span className="text-[11px] leading-4 text-muted-foreground" title={formatHomeDelta(rating.delta)}>{formatHomeDelta(rating.delta)}</span>}
     </Link>
     <div className="quick-stat euresia-reward-card" aria-label={`${progression.xp.totalXp.toLocaleString("fr-FR")} XP gagnés`}>
@@ -21,8 +21,8 @@ export function HomeQuickStats({ progression }: { progression: PlayerProgression
     </div>
     <Link href="/protected/league" className="progression-link quick-stat" aria-label={`${streak} ${streak === 1 ? "jour" : "jours"} de suite · Voir ma ligue`}>
       <span className="flex items-center gap-1"><ProductIcon name="streak" className="size-7" /><strong className="text-sm">{streak} {streak === 1 ? "jour" : "jours"}</strong></span>
-      <span className="text-[11px] text-muted-foreground">de suite</span>
-      <span className="text-xs text-brand-link">Voir ma ligue →</span>
+      <span className="hidden text-[11px] text-muted-foreground lg:inline">de suite</span>
+      <span className="hidden text-xs text-brand-link lg:inline">Voir ma ligue →</span>
     </Link>
   </section>;
 }

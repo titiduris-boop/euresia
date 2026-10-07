@@ -9,6 +9,16 @@ registerHooks({ resolve(specifier, context, next) {
   return next(specifier, context);
 } });
 const { ProductNavigationLinksV1, PRODUCT_DESTINATIONS_V1 } = await import("../components/product-navigation-v1.tsx");
+assert.deepEqual(PRODUCT_DESTINATIONS_V1.map(({ href, label }) => [href, label]), [
+  ["/protected", "Accueil"], ["/protected/brain", "Mon cerveau"], ["/protected/knowledge", "Mes connaissances"],
+  ["/protected/progression", "Progression"], ["/protected/league", "Ligue"], ["/protected/social", "Social"],
+]);
+const mobileNavigation = renderToStaticMarkup(React.createElement(ProductNavigationLinksV1, { pathname: "/protected" }));
+assert.match(mobileNavigation, /grid-cols-5/);
+for (const label of ["Accueil", "Cerveau", "Savoirs", "Progression", "Plus", "Mon cerveau", "Mes connaissances", "Ligue", "Social"]) assert.ok(mobileNavigation.includes(label), `Navigation label present: ${label}`);
+assert.match(mobileNavigation, /text-center[^\"]*whitespace-nowrap/);
+assert.match(mobileNavigation, /h-full[^\"]*w-full/);
+assert.equal((mobileNavigation.match(/aria-current="page"/g) ?? []).length, 1);
 for (const { href } of PRODUCT_DESTINATIONS_V1) {
   for (const pathname of [href, ...(href === "/protected" ? [] : [href === "/protected/social" ? "/protected/duels/detail" : `${href}/detail`])]) {
     const html = renderToStaticMarkup(React.createElement(ProductNavigationLinksV1, { pathname }));
@@ -40,6 +50,14 @@ assert.match(source, /<details className="rating-history-plot/);
 assert.match(source, /RatingHistoryChart points=\{history.points\}/);
 assert.doesNotMatch(source, /use client|\bopen[= >]/);
 console.log("PASS App Shell V3: seven active desktop destinations, five mobile items and nested URLs, podium 1/2/3/10, every participant once, current player in/out of podium, exact data and native disclosures");
+
+const homeSources = [
+  "components/home/home-overview.tsx", "components/express-session-launcher.tsx", "components/home/home-quick-stats.tsx",
+  "components/daily-challenge/daily-challenge-card-v1.tsx", "components/home/domain-grid.tsx", "components/home/knowledge-attention-card.tsx",
+].map(path => readFileSync(path, "utf8")).join("\n");
+assert.match(homeSources, /hidden[^\"]*lg:block|hidden[^\"]*lg:inline/);
+assert.match(homeSources, /lg:hidden/);
+console.log("PASS mobile home: responsive classes preserve secondary copy for desktop and compact mobile summaries");
 
 const { SidebarPlayerSummaryViewV1 } = await import("../components/navigation/sidebar-player-summary-v1.tsx");
 for (const [rank, label] of [[1, "1er en ligue"], [2, "2e en ligue"], [4, "4e en ligue"], [null, "Non classé"]] as const) {
