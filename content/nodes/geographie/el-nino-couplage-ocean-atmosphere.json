@@ -1,0 +1,96 @@
+{
+  "schema_version": "2.0",
+  "slug": "el-nino-couplage-ocean-atmosphere",
+  "title": "El Niño résulte d’interactions entre l’océan et l’atmosphère",
+  "domain": "Géographie",
+  "theme": "Climat du Pacifique",
+  "chapter": "Les interactions océan-atmosphère",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "El Niño est la phase chaude d’un cycle naturel d’interactions entre l’océan et l’atmosphère dans le Pacifique équatorial, qui modifie des régimes de pluie et de circulation à grande échelle.",
+  "explanation": "Pendant El Niño, les eaux de surface du Pacifique équatorial central et oriental sont plus chaudes que la normale et les alizés s’affaiblissent. Les changements de température de la mer et de circulation atmosphérique se renforcent mutuellement. Ils déplacent les zones de convection et de précipitations, avec des effets climatiques qui peuvent se faire sentir loin du Pacifique.",
+  "context": "El Niño et La Niña sont les phases chaudes et froides du phénomène ENSO, l’oscillation australe El Niño. Chaque épisode a une configuration propre et ses effets varient selon les régions et les saisons.",
+  "why_it_matters": "ENSO relie l’océan, l’atmosphère et les sociétés : ses variations influencent les précipitations, les écosystèmes et certaines activités humaines dans plusieurs régions du monde.",
+  "key_points": [
+    "El Niño correspond à la phase chaude d’ENSO dans le Pacifique équatorial.",
+    "L’océan et l’atmosphère interagissent, notamment par les vents et la température de surface.",
+    "Les effets sur les pluies et le temps diffèrent d’une région à l’autre."
+  ],
+  "diagram": {
+    "type": "concept_map",
+    "nodes": [
+      "Eaux équatoriales plus chaudes",
+      "Alizés affaiblis",
+      "Circulation atmosphérique modifiée",
+      "Précipitations régionales modifiées"
+    ]
+  },
+  "sources": [
+    {
+      "title": "El Niño and La Niña",
+      "publisher": "National Oceanic and Atmospheric Administration (NOAA)",
+      "url": "https://www.noaa.gov/education/resource-collections/weather-atmosphere/el-nino",
+      "accessed_at": "2026-10-07"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "el-nino-couplage-ocean-atmosphere-qcm",
+      "type": "QCM",
+      "difficulty": 3,
+      "prompt": "Quel phénomène se trouve au cœur d’El Niño ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une interaction entre températures océaniques et circulation atmosphérique"
+        },
+        {
+          "id": "b",
+          "text": "Une éruption volcanique sous-marine annuelle"
+        },
+        {
+          "id": "c",
+          "text": "Un déplacement permanent de l’équateur"
+        },
+        {
+          "id": "d",
+          "text": "Une variation de l’orbite terrestre chaque saison"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "El Niño fait partie d’un phénomène couplé où l’océan et l’atmosphère du Pacifique se modifient mutuellement."
+    },
+    {
+      "slug": "el-nino-couplage-ocean-atmosphere-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 3,
+      "prompt": "Les effets d’El Niño sur les précipitations sont identiques dans toutes les régions du globe.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. Les effets varient selon les régions et les saisons, même si les téléconnexions peuvent être lointaines."
+    },
+    {
+      "slug": "el-nino-couplage-ocean-atmosphere-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Dans quel océan se déroule le phénomène El Niño ?",
+      "solution": {
+        "accepted_answers": [
+          "le Pacifique",
+          "Pacifique",
+          "océan Pacifique"
+        ]
+      },
+      "correction": "El Niño est lié aux variations de l’océan Pacifique équatorial."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-10-07"
+  }
+}

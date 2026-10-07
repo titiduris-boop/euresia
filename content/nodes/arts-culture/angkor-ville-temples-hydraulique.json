@@ -1,0 +1,88 @@
+{
+  "schema_version": "2.0",
+  "slug": "angkor-ville-temples-hydraulique",
+  "title": "Angkor associe temples, villes et gestion de l’eau",
+  "domain": "Arts & Culture",
+  "theme": "Patrimoine d’Asie du Sud-Est",
+  "chapter": "L’empire khmer et son patrimoine",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 5,
+  "core_idea": "Angkor, centre de l’Empire khmer pendant plusieurs siècles, associe temples, anciens plans urbains et vastes ouvrages hydrauliques.",
+  "explanation": "Le site d’Angkor, au Cambodge, ne se réduit pas au temple d’Angkor Vat. Il comprend les vestiges de plusieurs capitales khmères, de nombreux temples, des réservoirs, des digues et des canaux. Cet ensemble témoigne de l’organisation urbaine, des pratiques religieuses et de l’ingénierie de la civilisation khmère.",
+  "context": "Les monuments d’Angkor ont été construits et transformés entre le IXe et le XVe siècle. Leur architecture et leur implantation associent les traditions locales à des échanges culturels plus larges en Asie du Sud-Est.",
+  "why_it_matters": "Angkor montre comment un grand patrimoine architectural peut aussi documenter l’organisation d’une société, son rapport à l’eau et ses échanges culturels.",
+  "key_points": [
+    "Angkor fut le centre de l’Empire khmer durant plusieurs siècles.",
+    "Le site rassemble temples, capitales anciennes et ouvrages hydrauliques.",
+    "Angkor Vat est un monument d’un ensemble patrimonial beaucoup plus vaste."
+  ],
+  "sources": [
+    {
+      "title": "Angkor — World Heritage List",
+      "publisher": "UNESCO, Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/en/list/668",
+      "accessed_at": "2026-10-07"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "angkor-ville-temples-hydraulique-qcm",
+      "type": "QCM",
+      "difficulty": 3,
+      "prompt": "Quel aspect distingue le site d’Angkor d’un simple ensemble de temples ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il comprend aussi des plans urbains et de grands ouvrages hydrauliques"
+        },
+        {
+          "id": "b",
+          "text": "Il est constitué uniquement de palais royaux"
+        },
+        {
+          "id": "c",
+          "text": "Il s’agit d’une ville portuaire construite sur la côte"
+        },
+        {
+          "id": "d",
+          "text": "Il ne contient que des monuments de l’époque coloniale"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "L’UNESCO décrit un ensemble de temples, d’anciennes capitales et de structures hydrauliques comme les bassins, digues et canaux."
+    },
+    {
+      "slug": "angkor-ville-temples-hydraulique-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Angkor Vat représente à lui seul toute l’étendue du site patrimonial d’Angkor.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. Angkor Vat est l’un des monuments d’un vaste ensemble comprenant plusieurs capitales, temples et infrastructures."
+    },
+    {
+      "slug": "angkor-ville-temples-hydraulique-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel grand type d’infrastructure, avec les temples et les villes anciennes, fait partie intégrante du site d’Angkor ?",
+      "solution": {
+        "accepted_answers": [
+          "les ouvrages hydrauliques",
+          "ouvrages hydrauliques",
+          "les infrastructures hydrauliques",
+          "infrastructures hydrauliques"
+        ]
+      },
+      "correction": "Les bassins, digues et canaux forment un vaste système hydraulique intégré au paysage d’Angkor."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-10-07"
+  }
+}

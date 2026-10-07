@@ -1,0 +1,92 @@
+{
+  "schema_version": "2.0",
+  "slug": "theorie-microbienne-maladies-infectieuses",
+  "title": "La théorie microbienne relie certains microbes à des maladies",
+  "domain": "Sciences",
+  "theme": "Microbiologie et santé",
+  "chapter": "Les causes des maladies infectieuses",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 4,
+  "importance": 5,
+  "core_idea": "La théorie microbienne explique qu’un microorganisme peut causer une maladie infectieuse, parfois de façon spécifique, mais que tous les microbes ne sont pas pathogènes.",
+  "explanation": "Au XIXe siècle, les travaux expérimentaux de Louis Pasteur, Robert Koch et d’autres chercheurs ont établi le rôle de microorganismes dans la fermentation et dans certaines maladies. Cette approche a permis d’étudier les agents infectieux et leurs modes de transmission. La compréhension moderne tient également compte de l’hôte et de l’environnement : rencontrer un microbe ne signifie pas toujours développer une maladie.",
+  "context": "La théorie microbienne a transformé la médecine et la santé publique en rendant possibles des enquêtes sur les agents infectieux, l’hygiène et les voies de transmission. Elle s’est construite par des observations et des expériences, plutôt que par une découverte isolée.",
+  "why_it_matters": "Ce cadre a profondément changé la compréhension des maladies transmissibles et a contribué au développement de la microbiologie et de la prévention sanitaire.",
+  "key_points": [
+    "Des microorganismes peuvent être à l’origine de maladies infectieuses.",
+    "Les expériences ont contribué à établir des liens entre agents spécifiques et maladies.",
+    "Tous les microorganismes ne causent pas des maladies et l’hôte compte aussi."
+  ],
+  "common_misconception": {
+    "claim": "Tous les microorganismes sont dangereux pour l’être humain.",
+    "correction": "Seuls certains microorganismes sont pathogènes ; beaucoup sont inoffensifs ou jouent des rôles utiles, et l’effet dépend aussi de l’hôte et du contexte."
+  },
+  "sources": [
+    {
+      "title": "A Theory of Germs — Science, Medicine, and Animals",
+      "publisher": "National Research Council, National Academies Press; hébergé par la National Library of Medicine (NCBI Bookshelf)",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK24649/",
+      "accessed_at": "2026-10-07"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "theorie-microbienne-maladies-infectieuses-qcm",
+      "type": "QCM",
+      "difficulty": 4,
+      "prompt": "Quelle idée centrale la théorie microbienne apporte-t-elle à l’étude des maladies infectieuses ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Des microorganismes peuvent causer des maladies"
+        },
+        {
+          "id": "b",
+          "text": "Toutes les maladies sont causées par le froid"
+        },
+        {
+          "id": "c",
+          "text": "Les microbes n’existent que dans les hôpitaux"
+        },
+        {
+          "id": "d",
+          "text": "Les maladies apparaissent sans cause ni mécanisme"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "La théorie relie certains microorganismes à des maladies et rend ces relations accessibles à l’étude expérimentale."
+    },
+    {
+      "slug": "theorie-microbienne-maladies-infectieuses-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 3,
+      "prompt": "Tous les microorganismes présents dans l’environnement sont pathogènes pour l’être humain.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. Seule une partie des microorganismes provoque des maladies ; beaucoup sont sans danger ou bénéfiques."
+    },
+    {
+      "slug": "theorie-microbienne-maladies-infectieuses-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 4,
+      "prompt": "Quel type d’organismes la théorie microbienne identifie-t-elle comme cause possible de maladies infectieuses ?",
+      "solution": {
+        "accepted_answers": [
+          "les microorganismes",
+          "microorganismes",
+          "les microbes",
+          "microbes"
+        ]
+      },
+      "correction": "La théorie porte sur des microorganismes, dont certains peuvent être des agents infectieux."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-10-07"
+  }
+}

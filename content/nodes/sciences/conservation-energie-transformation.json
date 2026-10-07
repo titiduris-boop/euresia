@@ -1,0 +1,87 @@
+{
+  "schema_version": "2.0",
+  "slug": "conservation-energie-transformation",
+  "title": "L’énergie se transforme et se transfère, elle ne disparaît pas",
+  "domain": "Sciences",
+  "theme": "Énergie et thermodynamique",
+  "chapter": "La conservation de l’énergie",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 2,
+  "importance": 5,
+  "core_idea": "Dans un système isolé, l’énergie totale se conserve : elle se transfère ou change de forme, mais ne se crée ni ne se détruit.",
+  "explanation": "L’énergie peut prendre différentes formes, comme l’énergie cinétique, potentielle, thermique ou chimique. Lors d’un processus, elle peut passer d’un objet ou d’un système à un autre et se convertir d’une forme à une autre. La quantité totale d’énergie d’un système isolé reste constante, même si une partie devient moins facilement utilisable, par exemple sous forme de chaleur dispersée.",
+  "context": "La conservation de l’énergie est exprimée par le premier principe de la thermodynamique. Pour décrire correctement un système réel, il faut tenir compte des échanges d’énergie avec son environnement.",
+  "why_it_matters": "Ce principe permet d’analyser les machines, les mouvements, les transformations chimiques et les échanges thermiques avec un même cadre général.",
+  "key_points": [
+    "L’énergie peut être transférée entre systèmes.",
+    "L’énergie peut changer de forme, par exemple de potentielle en cinétique.",
+    "La conservation s’applique au total d’un système isolé."
+  ],
+  "sources": [
+    {
+      "title": "DOE Fundamentals Handbook: Law of Conservation of Energy",
+      "publisher": "U.S. Department of Energy",
+      "url": "https://www.energy.gov/documents/doe-hdbk-1010-92",
+      "accessed_at": "2026-10-07"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "conservation-energie-transformation-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Quand une balle tombe et accélère, que devient principalement son énergie potentielle gravitationnelle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle se transforme en énergie cinétique"
+        },
+        {
+          "id": "b",
+          "text": "Elle est détruite sans laisser de trace"
+        },
+        {
+          "id": "c",
+          "text": "Elle devient de la matière"
+        },
+        {
+          "id": "d",
+          "text": "Elle cesse d’exister au début de la chute"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Pendant la chute, une partie de l’énergie potentielle se convertit en énergie cinétique."
+    },
+    {
+      "slug": "conservation-energie-transformation-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "L’énergie totale d’un système isolé peut disparaître au cours d’une transformation.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. Dans un système isolé, l’énergie totale se conserve, même si elle change de forme."
+    },
+    {
+      "slug": "conservation-energie-transformation-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": "Quel principe affirme que l’énergie totale d’un système isolé reste constante ?",
+      "solution": {
+        "accepted_answers": [
+          "la conservation de l’énergie",
+          "conservation de l’énergie",
+          "le principe de conservation de l’énergie"
+        ]
+      },
+      "correction": "C’est le principe de conservation de l’énergie, associé au premier principe de la thermodynamique."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-10-07"
+  }
+}

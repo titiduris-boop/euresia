@@ -32,7 +32,9 @@ for (const file of initialFiles) {
   assert.deepEqual(validateContent(old), [], 'V1 legacy remains valid');
 }
 assert.deepEqual(catalogErrors(catalogue.map(entry => entry.content)), []);
-const node = catalogue[0].content;
+const node = catalogue.find(({content}) => content.slug === 'regle-hors-jeu-football')?.content;
+assert.ok(node, 'Deterministic approved Node fixture retained for V2 field validation');
+assert.equal(node.editorial_review?.status, 'approved');
 for (const key_points of [undefined, [], ['a','b'], ['a','b','c','d','e'], ['a','A!','c'], ['a',' ','c'], [node.core_idea,'b','c']]) {
   assert.ok(validateV2Fields({...node, key_points}).length);
 }
