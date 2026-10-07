@@ -7,7 +7,11 @@ const LAYER_FILES: Record<(typeof DOMAIN_SLUGS)[number], string> = {
   history: "history", geography: "geography", economics: "economics", science: "science",
   "arts-culture": "arts-culture", "politics-institutions": "politics-institutions", sport: "sport",
 };
-const DIM_FACTOR = 0.11;
+const DIM_FACTOR = 0.72;
+const ACTIVE_DIM_FACTOR = 0.08;
+const ACTIVE_BOOST = 1.35;
+const BASE_OPACITY = 0.85;
+const ACTIVE_BASE_OPACITY = 0.58;
 
 /** Brain layers visualize public domain ratings; text scores remain the accessible source of truth. */
 export function BrainVisualV2({ activeSlug, ratings, priority = false, sizes = "(min-width: 768px) 480px, (min-width: 488px) 440px, calc(100vw - 32px)" }: {
@@ -20,16 +24,25 @@ export function BrainVisualV2({ activeSlug, ratings, priority = false, sizes = "
   const ratingsBySlug = new Map(ratings.map(({ slug, rating }) => [slug, rating]));
   return <div className="brain-visual-v2 brain-visual-v3" aria-hidden="true">
     <Image src="/brand/brain/layers/brain-base.webp" alt="" width={1254} height={1254} sizes={sizes}
-      priority={priority && activeSlug === null} className="brain-image-v2 brain-layer-v3 brain-base-v3" />
+      priority={priority && activeSlug === null} className="brain-image-v2 brain-layer-v3 brain-base-v3"
+      loading={priority ? "eager" : "lazy"}
+      style={{ opacity: activeSlug === null ? BASE_OPACITY : ACTIVE_BASE_OPACITY }} />
     {DOMAIN_SLUGS.map(slug => {
       const value = ratingsBySlug.get(slug) ?? null;
       const intensity = brainRatingIntensity(value);
-      const opacity = activeSlug && activeSlug !== slug ? intensity * DIM_FACTOR : intensity;
+      const isActive = activeSlug === slug;
+      const isFocused = activeSlug !== null;
+      const opacity = isFocused
+        ? intensity * (isActive ? ACTIVE_BOOST : ACTIVE_DIM_FACTOR)
+        : intensity;
       return <Image key={slug} src={`/brand/brain/layers/brain-layer-${LAYER_FILES[slug]}.webp`} alt="" width={1254} height={1254} sizes={sizes}
-        className="brain-image-v2 brain-layer-v3" data-domain={slug}
-        style={{ "--brain-intensity": intensity, "--brain-opacity": opacity, "--brain-dim-factor": DIM_FACTOR,
-          "--brain-saturation": 0.55 + intensity * 0.65, "--brain-brightness": 0.75 + intensity * 0.3,
-          "--brain-glow-blur": `${intensity * 10}px`, "--brain-glow-alpha": intensity * 0.24 } as React.CSSProperties} />;
+        loading={priority ? "eager" : "lazy"} className="brain-image-v2 brain-layer-v3" data-domain={slug}
+        style={{ "--brain-intensity": intensity, "--brain-opacity": opacity,
+          "--brain-dim-factor": isFocused && !isActive ? ACTIVE_DIM_FACTOR : DIM_FACTOR,
+          "--brain-saturation": 1 + intensity * (isActive ? 0.65 : 0.45),
+          "--brain-brightness": 1 + intensity * (isActive ? 0.4 : 0.25),
+          "--brain-glow-blur": `${intensity * (isActive ? 14 : 10)}px`,
+          "--brain-glow-alpha": intensity * (isActive ? 0.28 : 0.18) } as React.CSSProperties} />;
     })}
   </div>;
 }
