@@ -104,7 +104,7 @@ export function ExpressSessionLauncher({ variant = "default", hasActiveSession =
         <CardTitle className="text-2xl sm:text-3xl">
           <h2 className={variant === "home" ? "flex items-center gap-3 text-xl font-extrabold leading-tight lg:text-[28px]" : undefined}>
             {variant === "home" ? <span className="home-session-icon inline-flex size-12 shrink-0 items-center justify-center rounded-control"><ProductIcon name="mission" sizes="48px" className="size-12" /></span> : "⚡ "}
-            <span><span className="euresia-eyebrow block text-xs">MISSION DU JOUR</span>Ta mission du jour</span>
+            <span><span className="euresia-eyebrow block text-xs">SESSION EXPRESS</span>Ta session Express</span>
           </h2>
         </CardTitle>
 

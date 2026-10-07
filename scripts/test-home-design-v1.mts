@@ -30,7 +30,7 @@ for (const active of [false, true]) {
   assert.equal((html.match(/<button/g) ?? []).length, 1);
   assert.equal((html.match(/bg-primary/g) ?? []).length, 1, "Only session is primary");
   assert.match(html, /home-session-card/);
-  const mission = html.slice(html.indexOf('<section aria-label="Ta mission du jour"'), html.indexOf('</section>', html.indexOf('<section aria-label="Ta mission du jour"')));
+  const mission = html.slice(html.indexOf('<section aria-label="Ta session Express"'), html.indexOf('</section>', html.indexOf('<section aria-label="Ta session Express"')));
   assert.match(mission, /lg:grid-cols-\[minmax\(0,1fr\)_200px\]/);
   assert.match(mission, /home-session-action[^"<>]*lg:col-start-2[^"<>]*lg:row-span-2/);
   assert.equal(mission.includes(">En cours<"), active);
@@ -41,7 +41,7 @@ for (const active of [false, true]) {
   for (const value of ["Score de culture", " XP", "jours de suite"]) assert.ok(html.includes(value), value);
   for (const route of ["progression", "brain", "knowledge", "league"]) assert.equal((html.match(new RegExp(`href="/protected/${route}"`, "g")) ?? []).length, 1);
   assert.doesNotMatch(html, /mastery|confidence|<image|<canvas/i);
-  const order = ["Ta mission du jour", "Score de culture", "Niveau ", "Mes domaines", "Voir mon cerveau", "Ce qui mérite ton attention"].map(text => html.indexOf(text));
+  const order = ["Ta session Express", "Score de culture", "Niveau ", "Mes domaines", "Voir mon cerveau", "Ce qui mérite ton attention"].map(text => html.indexOf(text));
   assert.ok(order.every((position, i) => position >= 0 && (i === 0 || position > order[i - 1])));
 }
 for (const variant of ["wordmark", "emblem", "compact"] as const) {

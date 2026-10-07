@@ -5,6 +5,7 @@ import { getPlayerProgressionV1 } from "@/lib/progression/player-progression-v1"
 import { getPlayerKnowledgeV1 } from "@/lib/progression/player-knowledge-v1";
 import { presentProductKnowledgeCounts } from "@/lib/progression/product-knowledge-presentation-v1";
 import { requirePlayerEntryV1 } from "@/lib/progression/require-player-entry-v1";
+import { getDailyChallengeResultV1, getDailyChallengeStateV1, calculateDailyChallengeV1 } from "@/lib/daily-challenge/daily-challenge-v1";
 
 function HomeLoading() {
   return (
@@ -25,15 +26,25 @@ function HomeLoading() {
 async function HomeContent() {
   await requirePlayerEntryV1();
   // Knowledge must use the progression snapshot's asOf; session state is independent.
-  const [player, hasActiveSession] = await Promise.all([
+  const [player, hasActiveSession, challengeState] = await Promise.all([
     (async () => {
       const progression = await getPlayerProgressionV1();
       const knowledge = await getPlayerKnowledgeV1(progression.asOf);
       return presentProductKnowledgeCounts(progression, knowledge);
     })(),
     hasActiveExpressSessionV1(),
+    getDailyChallengeStateV1().catch((): Record<string, unknown> => ({ status: "unavailable" })),
   ]);
-  return <HomeOverview progression={player} hasActiveSession={hasActiveSession} />;
+  let dailyChallenge: { status?: string; score?: number; medal?: string | null } = { status: String(challengeState.status ?? "available") };
+  if (challengeState.status === "completed" && typeof challengeState.runId === "string") {
+    try {
+      const result = await getDailyChallengeResultV1(challengeState.runId);
+      const questions = Array.isArray(result.questions) ? result.questions as { isCorrect?: boolean }[] : [];
+      const summary = calculateDailyChallengeV1(questions.map(question => question.isCorrect === true));
+      dailyChallenge = { status: "completed", score: summary.score, medal: summary.medal === "gold" ? "Or" : summary.medal === "silver" ? "Argent" : summary.medal === "bronze" ? "Bronze" : null };
+    } catch { dailyChallenge = { status: "unavailable" }; }
+  }
+  return <HomeOverview progression={player} hasActiveSession={hasActiveSession} dailyChallenge={dailyChallenge} />;
 }
 
 export default function ProtectedPage() {
