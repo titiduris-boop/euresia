@@ -921,7 +921,8 @@ export function MissionRunner({
       steps.length) *
     100;
   const sessionGameplayAnswers = sessionId ? [...sessionGameplayPrefixAnswers, ...gameplayAnswers] : gameplayAnswers;
-  const currentGameplay = calculateMissionGameplayV2(sessionGameplayAnswers);
+  const missionGameplay = calculateMissionGameplayV2(gameplayAnswers);
+  const sessionGameplay = calculateMissionGameplayV2(sessionGameplayAnswers);
 
   const canSubmit =
     interaction?.interactionType ===
@@ -1157,7 +1158,7 @@ export function MissionRunner({
       <header className="mission-focus-header space-y-3">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <p className="euresia-eyebrow">{sessionContext ? "Mission du jour" : "Entraînement"}</p>
-          <div className="flex flex-wrap items-center justify-end gap-x-3 gap-y-1 text-xs text-muted-foreground"><span>Étape {currentIndex + 1} sur {steps.length} · {currentStep.role === "challenge" ? "Question finale" : ROLE_LABELS[currentStep.role]}</span><span>Score mission {currentGameplay.score} pts</span>{currentGameplay.finalCombo >= 2 && <span className="font-semibold text-foreground" aria-live="polite">Combo x{currentGameplay.finalCombo}{currentGameplay.finalCombo >= 3 ? " · En feu" : ""}</span>}</div>
+          <div className="flex flex-wrap items-center justify-end gap-x-3 gap-y-1 text-xs text-muted-foreground"><span>Étape {currentIndex + 1} sur {steps.length} · {currentStep.role === "challenge" ? "Question finale" : ROLE_LABELS[currentStep.role]}</span><span>Score mission {missionGameplay.score} pts</span>{sessionGameplay.finalCombo >= 2 && <span className="font-semibold text-foreground" aria-live="polite">Combo x{sessionGameplay.finalCombo}{sessionGameplay.finalCombo >= 3 ? " · En feu" : ""}</span>}</div>
         </div>
         {currentStep.role !== "discovery" && <h1 className="break-words text-xl font-bold leading-tight sm:text-2xl">{mission.title}</h1>}
         <ol aria-label="Parcours de la mission" className="mission-stepper hidden sm:flex">
@@ -1402,7 +1403,7 @@ export function MissionRunner({
                   {result.isCorrect
                       ? "Bien joué."
                       : "Pas tout à fait."}
-                    {result.isCorrect && <span className="ml-auto text-sm">{currentGameplay.finalCombo >= 2 ? `Combo x${currentGameplay.finalCombo} · ` : ""}+{100 + 25 * Math.min(currentGameplay.finalCombo - 1, 4)} pts</span>}
+                    {result.isCorrect && <span className="ml-auto text-sm">{sessionGameplay.finalCombo >= 2 ? `Combo x${sessionGameplay.finalCombo} · ` : ""}+{100 + 25 * Math.min(sessionGameplay.finalCombo - 1, 4)} pts</span>}
                   </p>
                   {!result.isCorrect && calculateMissionGameplayV2(sessionId ? [...sessionGameplayPrefixAnswers, ...gameplayAnswers.slice(0, -1)] : gameplayAnswers.slice(0, -1)).finalCombo >= 2 && <p className="text-sm text-muted-foreground">Combo interrompu</p>}
 
