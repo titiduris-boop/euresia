@@ -33,7 +33,7 @@ export function BrainExplorerViewV2({ domains, selected, preview, onSelect, onPr
       <Button variant="outline" aria-pressed={!active} onClick={() => { onPreview(null); onSelect(null); }}>Tout afficher</Button>
     </div>
     <div className="brain-stage-v2">
-      <BrainVisualV2 activeSlug={active?.slug ?? null} priority />
+      <BrainVisualV2 activeSlug={active?.slug ?? null} ratings={domains.map(domain => ({ slug: domain.slug, rating: domain.ratingValue }))} priority />
       {ORDER.map(slug => domains.find(domain => domain.slug === slug)).filter((domain): domain is BrainDomainPresentationV1 => Boolean(domain)).map(domain => <button
         key={domain.slug} type="button" data-domain={domain.slug} data-placement={PLACEMENTS[domain.slug as keyof typeof PLACEMENTS]} data-active={active?.slug === domain.slug}
         className="brain-control-v2 min-h-11 min-w-0 rounded-card border border-card-border bg-card p-2 text-left focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring sm:p-3"
