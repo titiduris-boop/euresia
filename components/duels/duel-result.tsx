@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { useRef, useState } from "react";
 import { Button } from "@/components/ui/button";
+import { RewardCelebrationHostV1 } from "@/components/rewards/reward-celebration-host-v1";
 import { Card } from "@/components/ui/card";
 import { ProductIcon } from "@/components/brand/product-icon";
 import type { getDuelResultV1 } from "@/lib/social/duels-v1";
@@ -20,7 +21,7 @@ export function DuelResult({ result, outcome }: { result: Result; outcome: strin
   function reveal() { setOpen(value => !value); if (!open) requestAnimationFrame(() => corrections.current?.scrollIntoView({ behavior: "smooth", block: "start" })); }
   const correctCount = result.questions.filter(isQuestionCorrect).length;
   const timeoutCount = result.questions.filter(q => q.ownAnswer.timeout === true).length;
-  return <main className="mx-auto max-w-3xl space-y-5 px-4 pb-8 pt-16 sm:px-6">
+  return <><RewardCelebrationHostV1 /><main className="mx-auto max-w-3xl space-y-5 px-4 pb-8 pt-16 sm:px-6">
     <Card className="space-y-5 p-5 text-center shadow-elevated sm:p-8"><ProductIcon name="duels" className="mx-auto size-16" /><p className="text-xs font-bold uppercase tracking-[.22em] text-brand-link">Duel terminé</p><h1 className="text-2xl font-bold">Résultat</h1>
       <div className="grid grid-cols-2 gap-3"><p className="min-w-0 break-words">{result.challengerUsername}<strong className="block text-3xl tabular-nums">{result.challengerScore}</strong></p><p className="min-w-0 break-words">{result.opponentUsername}<strong className="block text-3xl tabular-nums">{result.opponentScore}</strong></p></div>
       <div className="space-y-1"><p className="text-2xl font-extrabold text-brand-link">{outcome}</p><p>{correctCount} / 10 bonnes réponses</p></div>
@@ -39,5 +40,5 @@ export function DuelResult({ result, outcome }: { result: Result; outcome: strin
         {question.explanation && <aside className="rounded-control border border-card-border bg-accent/40 p-4"><h4 className="mb-1 font-semibold">💡 Pourquoi ?</h4><p className="break-words leading-relaxed">{question.explanation}</p></aside>}
       </Card></li>;
     })}</ol></section>}
-  </main>;
+  </main></>;
 }

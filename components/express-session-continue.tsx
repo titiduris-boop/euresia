@@ -6,6 +6,7 @@ import { type ExpressMissionSummary } from "@/lib/learning/express-session-prese
 import type { ExpressSessionRewards } from "@/lib/gamification/express-session-rewards-v1";
 import type { ExpressGameplaySummaryV2 } from "@/lib/gamification/mission-gameplay-v2";
 import { Award, Flame, Sparkles } from "lucide-react";
+import { RewardCelebrationHostV1 } from "@/components/rewards/reward-celebration-host-v1";
 
 import {
   useEffect,
@@ -228,6 +229,8 @@ export function ExpressSessionContinue({
     const medalLabel = completion.gameplay.medal === "gold" ? "Or" : completion.gameplay.medal === "silver" ? "Argent" : completion.gameplay.medal === "bronze" ? "Bronze" : "Mission accomplie";
 
     return (
+      <>
+      <RewardCelebrationHostV1 />
       <Card className={`w-full ${completion.gameplay.medal ? `gameplay-medal-${completion.gameplay.medal}` : ""}`}>
         <CardHeader>
           <CardDescription>
@@ -262,6 +265,7 @@ export function ExpressSessionContinue({
           <div className="grid gap-3 sm:grid-cols-2"><Button className="min-h-11" size="lg" onClick={() => router.push("/express")}>Nouvelle session</Button><Button className="min-h-11" variant="outline" size="lg" onClick={() => router.push("/protected")}>Retour à l&apos;accueil</Button></div>
         </CardContent>
       </Card>
+      </>
     );
   }
 
