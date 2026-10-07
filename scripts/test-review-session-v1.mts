@@ -30,7 +30,7 @@ assert.equal(varied.slots[1].domainId, "other-domain", "domain variety breaks co
 assert.deepEqual(plan([due, c("fragile", { currentState: "fragile" })]), plan([c("fragile", { currentState: "fragile" }), due]), "deterministic across input order");
 assert.equal(plan([]).eligibleCount, 0);
 assert.equal(plan([]).slots.length, 0);
-const migration = readFileSync(resolve("supabase/migrations/20261007120000_review_session_type_v1.sql"), "utf8");
+const migration = readFileSync(resolve("supabase/migrations/20261007130000_review_session_type_v1.sql"), "utf8");
 const foundation = readFileSync(resolve("supabase/migrations/20260928181731_session_engine_foundation.sql"), "utf8");
 assert.match(migration, /drop constraint learning_sessions_session_type_check/i);
 assert.match(migration, /check \(session_type in \('express', 'review'\)\)/i);
