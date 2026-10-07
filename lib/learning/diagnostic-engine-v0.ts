@@ -4,9 +4,7 @@
 //
 // Goals:
 //
-// - 15–20 questions
-// - default target: 18
-// - cover all 7 Domains
+// - V1 provides a first estimate with 7 questions, one per active Domain
 // - start around medium difficulty
 // - adapt difficulty gradually
 // - never repeat the same Interaction
@@ -20,7 +18,7 @@ export const DIAGNOSTIC_ENGINE_VERSION =
   "v0";
 
 export const DEFAULT_DIAGNOSTIC_QUESTION_COUNT =
-  18;
+  7;
 
 export type DiagnosticCandidate = {
   interactionId: string;
