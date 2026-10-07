@@ -1134,7 +1134,7 @@ export function MissionRunner({
           (resolve) => {
             window.setTimeout(
               resolve,
-              475,
+              3000,
             );
           },
         );
