@@ -1,0 +1,106 @@
+{
+  "schema_version": "2.0",
+  "slug": "sxsw-festival",
+  "title": "SXSW : un festival né de la musique",
+  "domain": "Arts & Culture",
+  "theme": "Culture contemporaine",
+  "chapter": "Festivals",
+  "knowledge_type": "ENTITY",
+  "difficulty": 2,
+  "importance": 3,
+  "core_idea": "SXSW a débuté à Austin en 1987 comme festival et conférence consacrés à la musique avant d'ajouter le cinéma et Interactive en 1994.",
+  "explanation": "SXSW a débuté à Austin en 1987 comme festival et conférence consacrés à la musique, afin de donner davantage de visibilité à la scène musicale locale. Les volets Film et Interactive ont été ajoutés en 1994. Aujourd'hui, SXSW réunit musique, cinéma, technologie, éducation et culture, mais son origine est musicale.",
+  "context": "SXSW s'est développé à partir de la scène musicale d'Austin avant d'élargir progressivement ses activités au cinéma, au numérique et à d'autres domaines culturels.",
+  "why_it_matters": "SXSW illustre comment un événement culturel peut évoluer d'un domaine spécialisé vers un rendez-vous réunissant plusieurs formes de création et d'innovation.",
+  "key_points": [
+    "SXSW a débuté à Austin en 1987.",
+    "Le festival était à l'origine consacré à la musique.",
+    "Les volets Film et Interactive ont été ajoutés en 1994.",
+    "SXSW réunit aujourd'hui musique, cinéma, technologie, éducation et culture."
+  ],
+  "common_misconception": {
+    "claim": "SXSW était à l'origine une conférence technologique.",
+    "correction": "Non. SXSW a commencé en 1987 comme festival et conférence consacrés à la musique."
+  },
+  "sources": [
+    {
+      "title": "SXSW — History of SXSW",
+      "publisher": "SXSW",
+      "url": "https://sxsw.com/about/history/",
+      "accessed_at": "2026-08-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "sxsw-origine",
+      "type": "QCM",
+      "difficulty": 1,
+      "prompt": "Quel festival a débuté à Austin en 1987 autour de la musique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "SXSW"
+        },
+        {
+          "id": "b",
+          "text": "Coachella"
+        },
+        {
+          "id": "c",
+          "text": "Tomorrowland"
+        },
+        {
+          "id": "d",
+          "text": "Ultra Music Festival"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "SXSW a débuté à Austin en 1987 comme festival et conférence consacrés à la musique."
+    },
+    {
+      "slug": "sxsw-ajout-film-interactive",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "En quelle année SXSW a-t-il ajouté les volets Film et Interactive ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1987"
+        },
+        {
+          "id": "b",
+          "text": "1990"
+        },
+        {
+          "id": "c",
+          "text": "1994"
+        },
+        {
+          "id": "d",
+          "text": "2001"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "c"
+      },
+      "correction": "Les volets Film et Interactive ont été ajoutés à SXSW en 1994."
+    },
+    {
+      "slug": "sxsw-origine-musique",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "SXSW a été créé à l'origine comme une conférence technologique.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. SXSW a commencé comme festival et conférence consacrés à la musique."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-10-08"
+  }
+}

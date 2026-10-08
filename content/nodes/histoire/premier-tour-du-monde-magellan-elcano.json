@@ -1,0 +1,103 @@
+{
+  "schema_version": "2.0",
+  "slug": "premier-tour-du-monde-magellan-elcano",
+  "title": "Le premier tour du monde : Magellan et Elcano",
+  "domain": "Histoire",
+  "theme": "Explorations",
+  "chapter": "Grandes explorations",
+  "knowledge_type": "SEQUENCE",
+  "difficulty": 2,
+  "importance": 4,
+  "core_idea": "L'expédition partie d'Espagne en 1519 sous le commandement de Ferdinand Magellan fut achevée par les survivants commandés par Juan Sebastián Elcano en 1522.",
+  "explanation": "L'expédition quitta Sanlúcar de Barrameda le 20 septembre 1519 sous le commandement de Ferdinand Magellan, avec pour objectif d'atteindre les îles aux épices par l'ouest. Elle découvrit le détroit de Tous-les-Saints, aujourd'hui appelé détroit de Magellan, puis traversa le Pacifique. Magellan mourut à Mactán, dans les Philippines, le 27 avril 1521. Elcano prit ensuite le commandement de la Victoria, qui arriva à Sanlúcar de Barrameda le 6 septembre 1522, achevant la première circumnavigation.",
+  "context": "Cette expédition s'inscrit dans la période des grandes explorations européennes et de la recherche de nouvelles routes commerciales.",
+  "why_it_matters": "Elle constitue la première circumnavigation accomplie et illustre le rôle de plusieurs commandants au cours d'une même expédition.",
+  "key_points": [
+    "L'expédition est partie d'Espagne en 1519.",
+    "Ferdinand Magellan en était le commandant initial.",
+    "Magellan est mort à Mactán, aux Philippines, le 27 avril 1521.",
+    "La Victoria commandée par Elcano est arrivée à Sanlúcar le 6 septembre 1522."
+  ],
+  "common_misconception": {
+    "claim": "Ferdinand Magellan a lui-même achevé le premier tour du monde.",
+    "correction": "Non. Magellan est mort à Mactán le 27 avril 1521. Elcano a ensuite commandé la Victoria, arrivée à Sanlúcar le 6 septembre 1522."
+  },
+  "sources": [
+    {
+      "title": "UNESCO — First voyage of circumnavigation",
+      "publisher": "UNESCO",
+      "url": "https://www.unesco.org/en/memory-world/first-voyage-circumnavigation-fernao-de-magalhaes-and-juan-sebastian-elcano-1519-1522",
+      "accessed_at": "2026-08-09"
+    },
+    {
+      "title": "V Centenario de la primera vuelta al mundo, emprendida por Magallanes y terminada por Elcano",
+      "publisher": "Museo del Ejército, Ministerio de Defensa de España",
+      "url": "https://ejercito.defensa.gob.es/museo/HECHOS_HISTORICOS/HECHOS_HISTORICOS/09.06_sept_SE_COMPLETO_LA_PRIMERA_VUELTA_AL_MUNDO_POR_ELCANO.html?__locale=es",
+      "accessed_at": "2026-10-08"
+    },
+    {
+      "title": "Ferdinand Magellan's Death",
+      "publisher": "National Historical Commission of the Philippines",
+      "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/ferdinand-magellans-death/",
+      "accessed_at": "2026-10-08"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "premier-tour-monde-magellan",
+      "type": "QCM",
+      "difficulty": 1,
+      "prompt": "Quel explorateur commandait l'expédition partie d'Espagne en 1519 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Christophe Colomb"
+        },
+        {
+          "id": "b",
+          "text": "Ferdinand Magellan"
+        },
+        {
+          "id": "c",
+          "text": "Vasco de Gama"
+        },
+        {
+          "id": "d",
+          "text": "Marco Polo"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "b"
+      },
+      "correction": "L'expédition partie d'Espagne en 1519 était organisée sous le commandement de Ferdinand Magellan."
+    },
+    {
+      "slug": "premier-tour-monde-elcano",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": "Quel explorateur a achevé l'expédition après la mort de Magellan ?",
+      "solution": {
+        "accepted_answers": [
+          "Juan Sebastián Elcano",
+          "Elcano"
+        ]
+      },
+      "correction": "Juan Sebastián Elcano a commandé la Victoria jusqu'à son arrivée à Sanlúcar de Barrameda le 6 septembre 1522."
+    },
+    {
+      "slug": "premier-tour-monde-magellan-mort",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Ferdinand Magellan était encore à la tête de l'expédition lorsqu'elle est arrivée en Espagne en 1522.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. Magellan est mort à Mactán le 27 avril 1521. Elcano a commandé la Victoria lors du retour à Sanlúcar en septembre 1522."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-10-08"
+  }
+}
