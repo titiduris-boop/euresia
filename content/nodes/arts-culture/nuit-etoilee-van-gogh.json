@@ -1,0 +1,90 @@
+{
+  "schema_version": "2.0",
+  "slug": "nuit-etoilee-van-gogh",
+  "title": "La Nuit étoilée de Van Gogh",
+  "domain": "Arts & Culture",
+  "theme": "Peinture",
+  "chapter": "Art moderne",
+  "knowledge_type": "ENTITY",
+  "difficulty": 1,
+  "importance": 4,
+  "core_idea": "La Nuit étoilée est une peinture de Vincent van Gogh réalisée en juin 1889 alors qu'il séjournait à Saint-Rémy-de-Provence.",
+  "explanation": "Vincent van Gogh peignit La Nuit étoilée en juin 1889 alors qu'il séjournait à l'asile de Saint-Paul-de-Mausole, à Saint-Rémy-de-Provence. Le paysage s'appuie en partie sur la vue orientée vers l'est depuis sa chambre, mais Van Gogh transforma fortement la scène : le village reprend des éléments d'autres vues et le clocher évoque ceux de son pays natal. Le ciel tourbillonnant organise la composition.",
+  "context": "Bien que le tableau représente une scène nocturne, Van Gogh le réalisa en plusieurs séances de jour pendant son séjour à Saint-Rémy-de-Provence.",
+  "why_it_matters": "La Nuit étoilée est devenue l'une des œuvres les plus célèbres de Vincent van Gogh.",
+  "key_points": [
+    "La Nuit étoilée a été peinte par Vincent van Gogh.",
+    "Elle a été réalisée en juin 1889.",
+    "Van Gogh séjournait alors à Saint-Rémy-de-Provence.",
+    "La toile est aujourd'hui conservée au Museum of Modern Art de New York."
+  ],
+  "common_misconception": {
+    "claim": "Van Gogh a peint La Nuit étoilée directement pendant la nuit.",
+    "correction": "Non. Bien que le tableau représente une scène nocturne, Van Gogh le réalisa en plusieurs séances de jour pendant son séjour à Saint-Rémy-de-Provence."
+  },
+  "sources": [
+    {
+      "title": "MoMA — The Starry Night",
+      "publisher": "Museum of Modern Art",
+      "url": "https://www.moma.org/collection/works/79802",
+      "accessed_at": "2026-08-22"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "nuit-etoilee-artiste",
+      "type": "QCM",
+      "difficulty": 1,
+      "prompt": "Qui a peint La Nuit étoilée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vincent van Gogh"
+        },
+        {
+          "id": "b",
+          "text": "Claude Monet"
+        },
+        {
+          "id": "c",
+          "text": "Pablo Picasso"
+        },
+        {
+          "id": "d",
+          "text": "Edgar Degas"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "La Nuit étoilée a été peinte par Vincent van Gogh."
+    },
+    {
+      "slug": "nuit-etoilee-1889",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": "En quelle année Van Gogh a-t-il peint La Nuit étoilée ?",
+      "solution": {
+        "accepted_answers": [
+          "1889"
+        ]
+      },
+      "correction": "Van Gogh a peint La Nuit étoilée en juin 1889."
+    },
+    {
+      "slug": "nuit-etoilee-saint-remy",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Van Gogh a peint La Nuit étoilée pendant son séjour à Saint-Rémy-de-Provence.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Il a réalisé la toile en juin 1889 alors qu'il séjournait à Saint-Rémy-de-Provence."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-10-08"
+  }
+}

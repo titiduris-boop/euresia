@@ -1,0 +1,93 @@
+{
+  "schema_version": "2.0",
+  "slug": "toy-story-animation-ordinateur",
+  "title": "Toy Story et l'animation par ordinateur",
+  "domain": "Arts & Culture",
+  "theme": "Cinéma",
+  "chapter": "Animation",
+  "knowledge_type": "ENTITY",
+  "difficulty": 1,
+  "importance": 4,
+  "core_idea": "Sorti en 1995, Toy Story est le premier long métrage entièrement réalisé en animation par ordinateur.",
+  "explanation": "Sorti en 1995, Toy Story est le premier long métrage entièrement réalisé en animation par ordinateur. Produit par Pixar et distribué par Disney, le film suit les jouets Woody et Buzz l'Éclair et combine innovation technique, comédie et récit d'amitié.",
+  "context": "La réalisation du film a nécessité de nouveaux outils de modélisation, d'éclairage et de rendu adaptés à la production d'un long métrage complet.",
+  "why_it_matters": "Toy Story constitue une étape majeure dans l'histoire de l'animation par ordinateur et du cinéma d'animation.",
+  "key_points": [
+    "Toy Story est sorti en 1995.",
+    "Le film a été produit par Pixar.",
+    "Il a été distribué par Disney.",
+    "Il est le premier long métrage entièrement réalisé en animation par ordinateur."
+  ],
+  "common_misconception": {
+    "claim": "Toy Story est le premier film à avoir utilisé des images de synthèse.",
+    "correction": "Non. Des œuvres antérieures comme Tron ou Jurassic Park avaient déjà utilisé des images de synthèse. Toy Story est le premier long métrage entièrement réalisé en animation par ordinateur."
+  },
+  "sources": [
+    {
+      "title": "Pixar — Our story",
+      "publisher": "Pixar",
+      "url": "https://www.pixar.com/our-story",
+      "accessed_at": "2026-08-22"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "toy-story-1995",
+      "type": "QCM",
+      "difficulty": 1,
+      "prompt": "Quel film de 1995 est le premier long métrage entièrement réalisé en animation par ordinateur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Toy Story"
+        },
+        {
+          "id": "b",
+          "text": "Shrek"
+        },
+        {
+          "id": "c",
+          "text": "Le Roi Lion"
+        },
+        {
+          "id": "d",
+          "text": "Monstres & Cie"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Toy Story, sorti en 1995, est le premier long métrage entièrement réalisé en animation par ordinateur."
+    },
+    {
+      "slug": "toy-story-pixar",
+      "type": "TRUE_FALSE",
+      "difficulty": 1,
+      "prompt": "Toy Story a été produit par Pixar.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Toy Story a été produit par Pixar et distribué par Disney."
+    },
+    {
+      "slug": "toy-story-animation-ordinateur",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": "Quel type d'animation a été utilisé pour réaliser entièrement Toy Story ?",
+      "solution": {
+        "accepted_answers": [
+          "animation par ordinateur",
+          "animation informatique",
+          "animation 3D",
+          "animation par ordinateur 3D"
+        ]
+      },
+      "correction": "Toy Story est entièrement réalisé en animation par ordinateur."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-10-08"
+  }
+}

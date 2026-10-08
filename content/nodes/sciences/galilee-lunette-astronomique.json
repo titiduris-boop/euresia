@@ -1,0 +1,106 @@
+{
+  "schema_version": "2.0",
+  "slug": "galilee-lunette-astronomique",
+  "title": "Galilée et la lunette astronomique",
+  "domain": "Sciences",
+  "theme": "Astronomie",
+  "chapter": "Histoire des sciences",
+  "knowledge_type": "RELATION",
+  "difficulty": 2,
+  "importance": 4,
+  "core_idea": "En perfectionnant la lunette à partir de 1609, Galilée l'a transformée en un important instrument d'observation astronomique.",
+  "explanation": "Les premières lunettes d'approche connues apparurent aux Pays-Bas en 1608. Ayant appris leur existence, Galilée construisit en 1609 ses propres modèles et améliora rapidement leur grossissement. Il les dirigea vers le ciel et observa notamment le relief de la Lune, les satellites de Jupiter, les phases de Vénus et de nombreuses étoiles invisibles à l'œil nu.",
+  "context": "Les observations réalisées avec ces instruments contribuèrent à transformer l'astronomie et à remettre en cause le modèle géocentrique.",
+  "why_it_matters": "L'amélioration de la lunette par Galilée montre comment un instrument peut transformer les possibilités d'observation et faire évoluer les connaissances scientifiques.",
+  "key_points": [
+    "Les premières lunettes connues apparurent aux Pays-Bas en 1608.",
+    "Galilée construisit ses propres modèles en 1609.",
+    "Il améliora rapidement leur grossissement.",
+    "Ses observations contribuèrent à transformer l'astronomie."
+  ],
+  "common_misconception": {
+    "claim": "Galilée a inventé la lunette astronomique.",
+    "correction": "Non. Les premières lunettes connues étaient apparues aux Pays-Bas en 1608. Galilée les perfectionna et les utilisa pour observer le ciel."
+  },
+  "sources": [
+    {
+      "title": "Galileo and the telescope",
+      "publisher": "Library of Congress",
+      "url": "https://www.loc.gov/collections/finding-our-place-in-the-cosmos-with-carl-sagan/articles-and-essays/modeling-the-cosmos/galileo-and-the-telescope/",
+      "accessed_at": "2026-08-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "galilee-lunette-1609",
+      "type": "QCM",
+      "difficulty": 1,
+      "prompt": "Quel savant a perfectionné la lunette et l'a utilisée pour observer le ciel dès 1609 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Galilée"
+        },
+        {
+          "id": "b",
+          "text": "Newton"
+        },
+        {
+          "id": "c",
+          "text": "Copernic"
+        },
+        {
+          "id": "d",
+          "text": "Kepler"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Galilée construisit ses propres modèles de lunette en 1609 et les utilisa pour observer le ciel."
+    },
+    {
+      "slug": "galilee-observations",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Lequel de ces phénomènes Galilée a-t-il observé grâce à sa lunette ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les satellites de Jupiter"
+        },
+        {
+          "id": "b",
+          "text": "Les anneaux de Neptune"
+        },
+        {
+          "id": "c",
+          "text": "La surface de Mars en détail"
+        },
+        {
+          "id": "d",
+          "text": "Les galaxies lointaines"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Galilée observa notamment les satellites de Jupiter grâce à sa lunette."
+    },
+    {
+      "slug": "galilee-invention-lunette",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Galilée a inventé la première lunette.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. Les premières lunettes connues apparurent aux Pays-Bas en 1608. Galilée les perfectionna ensuite."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "TitouanP",
+    "reviewed_at": "2026-10-08"
+  }
+}
