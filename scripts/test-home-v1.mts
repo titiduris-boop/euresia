@@ -82,6 +82,15 @@ assert.match(emptyHtml, /href="\/protected\/progression"/);
 assert.match(emptyHtml, /home-quick-stats/);
 assert.equal((emptyHtml.match(/href=/g) ?? []).length, 12, "Daily Challenge, four secondary links plus seven direct domain links");
 assert.match(emptyHtml, /href="\/protected\/daily-challenge"/);
+const combinedHtml = renderToStaticMarkup(React.createElement(HomeOverview, {
+ progression: emptyModel, dailyChallenge: { status: "completed", score: 850, medal: "Or" },
+ yesterdayPodium: React.createElement("section", { "aria-label": "Podium d’hier" }, "PODIUM_FIXTURE"),
+}));
+assert.equal((combinedHtml.match(/home-daily-challenge-premium/g) ?? []).length, 1, "one shared daily ritual card");
+assert.match(combinedHtml, /home-daily-challenge-premium.*home-daily-challenge-header.*home-yesterday-podium.*PODIUM_FIXTURE/s);
+assert.doesNotMatch(combinedHtml, /daily-challenge-card-v2/);
+for (const text of ["7 questions, 7 domaines", "Terminé", "Voir le résultat", "850", "Médaille Or"]) assert.ok(combinedHtml.includes(text));
+assert.match(readFileSync(new URL("../app/protected/page.tsx", import.meta.url), "utf8"), /YesterdayLeaderboardV13 compact embedded/);
 let lastPosition = -1;
 for (const domain of example.domains) {
   const position = emptyHtml.indexOf(domain.name.replaceAll("&", "&amp;"));
