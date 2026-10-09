@@ -52,6 +52,7 @@ export const admin = {
           for (const value of values) {
             const existing = action === "upsert" ? tables[table].find(row => conflict.every(key => row[key] === value[key])) : null;
             const duplicate = value.id && tables[table].some(row => row.id === value.id)
+              || table === "attempts" && value.diagnostic_item_id && tables[table].some(row => row.user_id === value.user_id && row.diagnostic_item_id === value.diagnostic_item_id)
               || table === "mission_runs" && value.session_slot_id && tables[table].some(row => row.session_slot_id === value.session_slot_id)
               || table === "streak_events" && tables[table].some(row => row.user_id === value.user_id && (row.activity_date === value.activity_date || row.source_mission_run_id === value.source_mission_run_id));
             if (duplicate) return Promise.resolve({ data: null, error: { code: "23505" } }).then(resolve);
@@ -111,7 +112,7 @@ const mocks: Record<string, string> = {
   "server-only": "export {};",
   "next/server": "export const NextResponse = { json: (body, init) => Response.json(body, init) };",
   "@/lib/supabase/admin": "export const createAdminClient = () => globalThis.__sessionMemory.admin;",
-  "@/lib/supabase/server": "export const createClient = async () => ({ auth: { getUser: async () => ({ data: { user: globalThis.__sessionMemory.state.user }, error: null }) } });",
+  "@/lib/supabase/server": "export const createClient = async () => ({ from: table => globalThis.__sessionMemory.admin.from(table), auth: { getUser: async () => ({ data: { user: globalThis.__sessionMemory.state.user }, error: null }) } });",
 };
 registerHooks({ resolve(specifier, context, nextResolve) {
   if (mocks[specifier]) return { url: `data:text/javascript,${encodeURIComponent(mocks[specifier])}`, shortCircuit: true };

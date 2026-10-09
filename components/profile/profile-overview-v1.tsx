@@ -1,4 +1,5 @@
 import Image from "next/image";
+import type { ReactNode } from 'react';
 import type { ProfileOverviewV1 } from "@/lib/profile/profile-presentation-v1";
 
 function Metric({ label, value, detail }: { label: string; value: string; detail?: string }) {
@@ -27,7 +28,7 @@ function BadgeCard({ badge }: { badge: ProfileOverviewV1["badges"][number] }) {
   </article>;
 }
 
-export function ProfileOverviewV1({ profile }: { profile: ProfileOverviewV1 }) {
+export function ProfileOverviewV1({ profile, analysis }: { profile: ProfileOverviewV1; analysis?: ReactNode }) {
   const { primaryStats, xpProgress, secondaryStats } = profile;
   const cultureScore = primaryStats.cultureScore === null ? "—" : new Intl.NumberFormat("fr-FR", { maximumFractionDigits: 1 }).format(primaryStats.cultureScore);
   const xp = new Intl.NumberFormat("fr-FR");
@@ -49,6 +50,7 @@ export function ProfileOverviewV1({ profile }: { profile: ProfileOverviewV1 }) {
         </div>
       </div>
     </section>
+    {analysis}
     <section aria-labelledby="profile-stats-title" className="mt-7">
       <h2 id="profile-stats-title" className="mb-3 text-lg font-semibold">Statistiques</h2>
       <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-5">

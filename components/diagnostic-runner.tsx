@@ -4,10 +4,12 @@ import { APP_NAME } from "@/lib/config/app-config";
 
 import { Check, X, Circle } from "lucide-react";
 import { Input } from "@/components/ui/input";
+import Link from 'next/link';
 import { DomainNameIconV1 } from "@/components/design/domain-name-icon-v1";
 
 import {
   useEffect,
+  useCallback,
   useRef,
   useState,
 } from "react";
@@ -143,6 +145,7 @@ type AttemptResponse = {
 };
 
 type Props = {
+  kind?: 'initial' | 'deep';
   domains:
     Domain[];
 };
@@ -182,12 +185,14 @@ function getDomainId(
 
 export function DiagnosticRunner({
   domains,
+  kind = 'initial',
 }: Props) {
   const router =
     useRouter();
 
   const startRequested =
     useRef(false);
+  const submitPending = useRef(false);
 
   const questionStartedAt =
     useRef(
@@ -258,7 +263,7 @@ export function DiagnosticRunner({
   ] =
     useState(false);
 
-  async function loadQuestion() {
+  const loadQuestion = useCallback(async () => {
     setLoading(true);
     setError(null);
     setFeedback(null);
@@ -282,6 +287,8 @@ export function DiagnosticRunner({
           {
             method:
               "POST",
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ kind }),
             signal: AbortSignal.timeout(20_000),
           },
         );
@@ -298,6 +305,7 @@ export function DiagnosticRunner({
         );
       }
 
+      if (result.completed) { router.replace(kind === 'deep' ? '/protected/profile/analysis/result' : '/diagnostic/result'); return; }
       setDiagnostic(
         result,
       );
@@ -310,14 +318,14 @@ export function DiagnosticRunner({
       );
 
       setError(
-        "Impossible de charger le diagnostic.",
+        "Analyse temporairement indisponible. Ta progression reste enregistrée.",
       );
     } finally {
       setLoading(
         false,
       );
     }
-  }
+  }, [kind, router]);
 
   useEffect(() => {
     if (
@@ -330,7 +338,7 @@ export function DiagnosticRunner({
       true;
 
     void loadQuestion();
-  }, []);
+  }, [loadQuestion]);
 
   if (
     loading &&
@@ -354,7 +362,7 @@ export function DiagnosticRunner({
         <Card className="w-full">
           <CardHeader className="p-4">
             <CardTitle>
-              Diagnostic indisponible
+              Analyse indisponible
             </CardTitle>
           </CardHeader>
 
@@ -384,7 +392,7 @@ export function DiagnosticRunner({
         <Card className="w-full">
           <CardHeader className="p-4">
             <p className="text-sm text-muted-foreground">
-              Diagnostic terminé
+              Analyse terminée
             </p>
 
             <CardTitle className="text-3xl">
@@ -404,12 +412,12 @@ export function DiagnosticRunner({
               size="lg"
               onClick={() => {
                 router.push(
-                  "/diagnostic/result",
+                  kind === 'deep' ? '/protected/profile/analysis/result' : '/diagnostic/result',
                 );
                 router.refresh();
               }}
             >
-              Voir mon profil
+              Voir les résultats
             </Button>
 
 
@@ -491,7 +499,7 @@ const item =
 
   async function submitAnswer() {
     if (
-      submitting ||
+      submitting || submitPending.current ||
       feedback ||
       !hasAnswer
     ) {
@@ -536,6 +544,7 @@ const item =
       return;
     }
 
+    submitPending.current = true;
     setSubmitting(
       true,
     );
@@ -620,6 +629,7 @@ const item =
         "Impossible d'enregistrer ta réponse. Réessaie.",
       );
     } finally {
+      submitPending.current = false;
       setSubmitting(
         false,
       );
@@ -649,11 +659,11 @@ const item =
         {/* Header */}
 
         <div>
-          <div className="flex items-center justify-between text-sm">
-            <h1 className="text-[28px] font-bold leading-tight">Ton point de départ</h1>
+          <div className="flex flex-wrap items-center justify-between gap-3 text-sm">
+            <h1 className="text-[28px] font-bold leading-tight">{kind === 'deep' ? 'Analyse approfondie' : 'Analyse succincte'} — {diagnostic.targetQuestionCount} questions</h1>
 
             <p className="text-muted-foreground">
-              {
+              Question {
                 item.position
               }
               {" / "}
@@ -673,7 +683,8 @@ const item =
           </div>
         </div>
 
-        <p className="text-sm text-muted-foreground">Quelques questions pour situer ton point de départ.</p>
+        <p className="text-sm text-muted-foreground">{kind === 'deep' ? '30 nouvelles questions pour affiner ton estimation, en complément de ton analyse initiale.' : 'Une première estimation dans les sept domaines, pas une mesure exhaustive de tes connaissances.'}</p>
+        <Button asChild variant="ghost" className="min-h-11"><Link href={kind === 'deep' ? '/protected/profile' : '/diagnostic/pause'}>Reprendre plus tard</Link></Button>
 
         {/* Question */}
 
@@ -821,6 +832,7 @@ const item =
             {interactionType ===
               "short_answer" && (
               <Input
+                id="diagnostic-short-answer"
                 aria-label={interaction.prompt}
                 type="text"
                 autoComplete="off"

@@ -23,7 +23,7 @@ export function HomeOverview({ progression, hasActiveSession = false, dailyChall
         <section aria-label="Ta session Express" className="min-w-0"><ExpressSessionLauncher variant="home" hasActiveSession={hasActiveSession} /></section>
         <HomeQuickStats progression={progression} />
       </div>
-      <Card className="home-daily-challenge-premium min-w-0 overflow-hidden" role="region" aria-label="Défi du jour et podium d’hier">
+      <Card className="home-daily-challenge-premium min-w-0 overflow-hidden" role="region" aria-label="Défi du jour et podium de la veille">
         <DailyChallengeCardV1 {...dailyChallenge} embedded />
         {yesterdayPodium ? <div className="home-yesterday-podium min-w-0 border-t border-card-border p-4 sm:p-5">{yesterdayPodium}</div> : null}
       </Card>

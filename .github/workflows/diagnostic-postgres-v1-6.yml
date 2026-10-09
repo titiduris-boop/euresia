@@ -1,0 +1,37 @@
+name: Diagnostic V1.6 PostgreSQL
+on:
+  pull_request:
+    paths:
+      - 'supabase/migrations/*diagnostic*.sql'
+      - 'lib/learning/**'
+      - 'app/api/diagnostic/**'
+      - 'app/api/attempts/**'
+      - 'app/diagnostic/**'
+      - 'app/protected/profile/**'
+      - 'components/diagnostic*'
+      - 'components/profile/**'
+      - 'package.json'
+      - 'scripts/test-diagnostic-*'
+      - 'scripts/test-short-answer-*'
+      - 'scripts/test-support/**'
+      - '.github/workflows/diagnostic-postgres-v1-6.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci
+      - run: |
+          npm run test:short-answer-grading-v1-6
+          npm run test:diagnostic-equivalence-v1-6
+          npm run test:diagnostic-two-stage-v1-6
+          npm run test:diagnostic-profile-v1-6
+          npm run test:diagnostic-seven-v1
+      - run: npm run test:diagnostic-postgres-v1-6

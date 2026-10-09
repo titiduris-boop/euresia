@@ -335,6 +335,10 @@ export async function POST(
     // 4. Resolve server-side context
     // =====================================================
 
+    if (interaction.interaction_type === 'short_answer' && (typeof answerPayload.value !== 'string' || !answerPayload.value.trim())) {
+      return NextResponse.json({ error: 'Saisis une réponse avant de valider.' }, { status: 400 });
+    }
+
     let resolvedMissionRunId:
       string | null =
       null;
@@ -359,6 +363,7 @@ export async function POST(
         id: string;
         target_question_count:
           number;
+        analysis_kind?: string;
       } | null =
       null;
 
@@ -528,6 +533,7 @@ export async function POST(
           id,
           status,
           target_question_count
+        , analysis_kind
         `)
         .eq(
           "id",
@@ -556,10 +562,7 @@ export async function POST(
         ), startedAt);
       }
 
-      if (
-        run.status !==
-        "in_progress"
-      ) {
+      if (run.status !== "in_progress" && run.status !== "completed") {
         return withServerTiming(NextResponse.json(
           {
             error:
@@ -614,6 +617,15 @@ export async function POST(
             status: 409,
           },
         ), startedAt);
+      }
+
+      if (run.status === 'completed') {
+        const { data: saved, error } = await admin.from('attempts').select('id,is_correct')
+          .eq('user_id', user.id).eq('diagnostic_item_id', diagnosticItemId).eq('diagnostic_run_id', diagnosticRunId).maybeSingle();
+        if (error || !saved) return NextResponse.json({ error: 'Analyse terminée.' }, { status: 409 });
+        return NextResponse.json({ attemptId: saved.id, attemptCreated: false, isCorrect: saved.is_correct,
+          explanation: solution?.explanation ?? null, diagnosticRunId, diagnosticItemId,
+          diagnosticProgress: { answeredCount: run.target_question_count, targetQuestionCount: run.target_question_count, completed: true, completedAt: null } });
       }
 
       // ----------------------------------------------------
@@ -677,6 +689,7 @@ export async function POST(
 
         target_question_count:
           run.target_question_count,
+        analysis_kind: run.analysis_kind,
       };
 
       resolvedDiagnosticRunId =
@@ -1232,7 +1245,9 @@ export async function POST(
   const {
     error:
       runCompleteError,
-  } = await admin
+  } = diagnosticRun.analysis_kind === 'initial' || diagnosticRun.analysis_kind === 'deep'
+    ? await admin.rpc('complete_diagnostic_run_v1_6', { p_actor_id: user.id, p_run_id: resolvedDiagnosticRunId })
+    : await admin
     .from(
       "diagnostic_runs",
     )

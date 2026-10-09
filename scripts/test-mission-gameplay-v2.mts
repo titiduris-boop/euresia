@@ -81,7 +81,7 @@ assert.equal(missionTwoSessionAfterFalse.finalCombo, 0);
 assert.equal(missionTwoScoreAfterRecovery.score, 100);
 assert.equal(missionTwoSessionAfterRecovery.finalCombo, 1);
 assert.equal(100 + 25 * Math.min(missionTwoSessionAfterRecovery.finalCombo - 1, 4), 100);
-const runner = readFileSync("components/mission-runner.tsx", "utf8");
+const runner = readFileSync("components/mission-runner.tsx", "utf8").replace(/\r\n/g, "\n");
 const finalScreen = readFileSync("components/express-session-continue.tsx", "utf8");
 assert.match(runner, /const missionGameplay = calculateMissionGameplayV2\(gameplayAnswers\)/);
 assert.match(runner, /const sessionGameplay = calculateMissionGameplayV2\(sessionGameplayAnswers\)/);

@@ -1,5 +1,6 @@
 import { validateContent } from '../validate-content.mjs';
 import { catalogErrors, countBy, normalizeText } from './catalog-v2.mjs';
+import { normalizeAnswer } from '../../lib/learning/answer-validation-v1.ts';
 
 const compare = (a, b) => a < b ? -1 : a > b ? 1 : 0;
 const placeholder = /\b(?:todo|tbd|lorem ipsum|placeholder|a completer|source a verifier)\b/i;
@@ -11,8 +12,8 @@ function similarity(a, b) {
   return union.size ? [...left].filter(word => right.has(word)).length / union.size : 0;
 }
 
-// Mirror app/api/attempts/route.ts without changing the frozen runtime.
-export const normalizeRuntimeAnswer = value => value.trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/\s+/g, ' ');
+// Share runtime normalization instead of maintaining a second correction policy.
+export const normalizeRuntimeAnswer = normalizeAnswer;
 
 export function classifyAcceptedAnswers(answers) {
   const seen = new Map();

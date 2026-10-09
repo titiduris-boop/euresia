@@ -1,11 +1,13 @@
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
 import { loadContentCatalog, validateV2Fields, catalogErrors, normalizeText } from './content/catalog-v2.mjs';
-import { normalizeRuntimeAnswer } from './content/quality-gates-v2.mjs';
 import { validateContent } from './validate-content.mjs';
 import { isKnowledgeDiagramV1 } from '../lib/learning/knowledge-diagram-contract-v1.ts';
 import { buildLearningCardPayload } from './content/mission-factory-v1.mjs';
 const baseline = '8f5f5517a2a5cf9824e76284fcd8abfa9f62525f';
+// Historical preservation uses the normalization frozen at the 24F cleanup,
+// not today's grader. Broadening correction must never authorize content edits.
+const normalizeHistoricalAnswer = (value: string) => value.trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/\s+/g, ' ');
 const initialFiles = execFileSync('git', ['ls-tree', '-r', '--name-only', baseline, 'content/nodes'], {encoding:'utf8'}).trim().split('\n');
 assert.equal(initialFiles.length, 50);
 const catalogue = loadContentCatalog();
@@ -21,7 +23,7 @@ for (const file of initialFiles) {
     if (!interaction.solution.accepted_answers) continue;
     const seen = new Set();
     interaction.solution.accepted_answers = interaction.solution.accepted_answers.filter((answer: string) => {
-      const key = normalizeRuntimeAnswer(answer);
+      const key = normalizeHistoricalAnswer(answer);
       if (seen.has(key)) return false;
       seen.add(key); return true;
     });

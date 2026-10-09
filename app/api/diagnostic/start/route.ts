@@ -16,6 +16,10 @@ import {
 import {
   createClient,
 } from "@/lib/supabase/server";
+import { excludeDiagnosticKnowledgeV1_6, type DiagnosticKnowledgeReferenceV1_6 } from "@/lib/learning/diagnostic-exclusions-v1-6";
+import { loadUserDiagnosticReservationsV1_6 } from "@/lib/learning/diagnostic-history-exclusions-v1-6";
+import { KNOWLEDGE_EQUIVALENCE_VERSION } from "@/lib/learning/knowledge-equivalence-registry-v1-6";
+import { prepareAnalysisV1_6, DiagnosticUnavailableV1_6, repairDiagnosticCompletionV1_6 } from "@/lib/learning/diagnostic-two-stage-v1-6";
 
 
 function withServerTiming(response: NextResponse, startedAt: number) {
@@ -23,7 +27,7 @@ function withServerTiming(response: NextResponse, startedAt: number) {
   return response;
 }
 
-export async function POST() {
+async function legacyPOST() {
   const startedAt = performance.now();
   try {
     // =====================================================
@@ -261,6 +265,10 @@ export async function POST() {
         },
       }), startedAt);
     };
+    if (existingItems.filter(item => item.status === 'answered').length === diagnosticRun.target_question_count) {
+      await repairDiagnosticCompletionV1_6(admin, user.id, diagnosticRun.id);
+      return NextResponse.json({ completed: true });
+    }
     const pendingResponse = await responseForPendingItem(existingItems);
     if (pendingResponse) return pendingResponse;
 
@@ -319,6 +327,7 @@ export async function POST() {
       .from("knowledge_nodes")
       .select(`
         id,
+        slug,
         chapter_id
       `)
       .in(
@@ -457,7 +466,7 @@ export async function POST() {
     // =====================================================
 
     const candidates:
-      DiagnosticCandidate[] =
+      (DiagnosticCandidate & DiagnosticKnowledgeReferenceV1_6)[] =
       [];
 
     for (
@@ -499,6 +508,7 @@ export async function POST() {
 
         knowledgeNodeId:
           interaction.knowledge_node_id,
+        knowledgeNodeSlug: knowledgeNode.slug,
 
         domainId,
 
@@ -527,6 +537,9 @@ export async function POST() {
 
     const usedDomains = new Set(existingItems.map((item) => item.domain_id));
     const usedInteractions = new Set(existingItems.map((item) => item.interaction_id));
+    // Own persisted history is authoritative; never accept exclusions from the browser.
+    // This also protects initial legacy QCM nodes before a future SHORT_ANSWER stage.
+    const reservedKnowledge = await loadUserDiagnosticReservationsV1_6(admin, user.id);
     const domainsByPriority = [...new Map(candidates.map((candidate) => [candidate.domainId, candidate])).values()]
       .filter((candidate) => !usedDomains.has(candidate.domainId))
       .sort((a, b) => {
@@ -538,7 +551,7 @@ export async function POST() {
     for (const domain of domainsByPriority) {
       if (planned.length + existingItems.length >= DEFAULT_DIAGNOSTIC_QUESTION_COUNT) break;
       const selection = selectNextDiagnosticInteractionV0({
-        candidates: candidates.filter((candidate) => candidate.domainId === domain.domainId && !usedInteractions.has(candidate.interactionId)),
+        candidates: excludeDiagnosticKnowledgeV1_6(candidates.filter((candidate) => candidate.domainId === domain.domainId && !usedInteractions.has(candidate.interactionId)), reservedKnowledge),
         answers: [],
       });
       if (!selection) continue;
@@ -551,19 +564,22 @@ export async function POST() {
           interaction_id: selection.interactionId,
           domain_id: selection.domainId,
           target_difficulty: 3,
-          selection_reason: selection.selectionReason,
+          selection_reason: `${selection.selectionReason}|${KNOWLEDGE_EQUIVALENCE_VERSION}`,
           status: "pending",
         },
         interaction: selectedInteraction,
       });
       usedInteractions.add(selection.interactionId);
+      const selectedCandidate = candidates.find(candidate => candidate.interactionId === selection.interactionId)!;
+      reservedKnowledge.push(selectedCandidate);
     }
 
-    if (!planned.length) {
+    if (!planned.length || planned.length + existingItems.length < DEFAULT_DIAGNOSTIC_QUESTION_COUNT) {
       return withServerTiming(NextResponse.json(
         {
           error:
-            "No Diagnostic candidate available",
+            "Diagnostic content insufficient without repeating knowledge",
+          code: "DIAGNOSTIC_CONTENT_INSUFFICIENT",
         },
         {
           status: 409,
@@ -679,5 +695,28 @@ export async function POST() {
         status: 500,
       },
     ), startedAt);
+  }
+}
+
+export async function POST(request?: Request) {
+  try {
+    const body = request ? await request.json().catch(() => ({})) : {};
+    const kind = body.kind ?? 'initial';
+    if (!['initial', 'deep'].includes(kind)) return NextResponse.json({ error: 'Analyse invalide.' }, { status: 400 });
+    const client = await createClient();
+    const { data: { user }, error: authError } = await client.auth.getUser();
+    if (authError || !user) return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
+    const admin = createAdminClient();
+    const { data: active, error: activeError } = await admin.from('diagnostic_runs').select('id,analysis_kind')
+      .eq('user_id', user.id).eq('status', 'in_progress').maybeSingle();
+    if (activeError) throw new DiagnosticUnavailableV1_6('Migration nécessaire');
+    if (kind === 'initial' && active && (!active.analysis_kind || active.analysis_kind === 'legacy_initial')) return legacyPOST();
+    const { data: run, error } = await admin.rpc('ensure_diagnostic_run_v1_6', { p_actor_id: user.id, p_kind: kind });
+    if (error || !run) throw new DiagnosticUnavailableV1_6('Analyse indisponible');
+    if (run.status === 'completed') return NextResponse.json({ completed: true, resultPath: kind === 'deep' ? '/protected/profile/analysis/result' : '/diagnostic/result' });
+    if (run.status !== 'in_progress') throw new DiagnosticUnavailableV1_6('Analyse indisponible');
+    return NextResponse.json(await prepareAnalysisV1_6(admin, user.id, run));
+  } catch {
+    return NextResponse.json({ error: 'Analyse temporairement indisponible. Ta progression reste enregistrée.', code: 'DIAGNOSTIC_CONTENT_INSUFFICIENT' }, { status: 503 });
   }
 }

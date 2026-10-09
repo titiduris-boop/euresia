@@ -34,11 +34,11 @@ function FullLeaderboardLink() {
 export function YesterdayLeaderboardViewV13({ board, compact = false, embedded = false }: { board: YesterdayLeaderboardV13; compact?: boolean; embedded?: boolean }) {
   const rows = board.top;
   const Container = compact && embedded ? "section" : Card;
-  return <Container className={compact && embedded ? "home-podium-content min-w-0 space-y-5" : "daily-leaderboard-card min-w-0 space-y-5 p-4 sm:p-5"} aria-label={compact ? "Podium d’hier" : "Classement d’hier"}>
+  return <Container className={compact && embedded ? "home-podium-content min-w-0 space-y-5" : "daily-leaderboard-card min-w-0 space-y-5 p-4 sm:p-5"} aria-label={compact ? "Podium de la veille" : "Classement d’hier"}>
     <header className="flex flex-wrap items-start justify-between gap-3">
       <div className="flex min-w-0 items-center gap-3">
         <span className="daily-leaderboard-emblem flex h-11 w-11 shrink-0 items-center justify-center rounded-control"><Trophy aria-hidden="true" className="h-6 w-6" /></span>
-        <div><h2 className="text-lg font-bold sm:text-xl">Podium d’hier</h2><p className="text-sm text-muted-foreground">{formatLeaderboardDateV13(board.challengeDate)}</p></div>
+        <div><h2 className="text-lg font-bold sm:text-xl">Podium de la veille</h2><p className="text-sm text-muted-foreground">{formatLeaderboardDateV13(board.challengeDate)}</p></div>
       </div>
       <p className="rounded-full bg-elevated px-3 py-1 text-sm">{board.participants} participant{board.participants > 1 ? "s" : ""} classé{board.participants > 1 ? "s" : ""}</p>
     </header>
@@ -67,6 +67,6 @@ export async function YesterdayLeaderboardV13({ compact = false, embedded = fals
   try { return <YesterdayLeaderboardViewV13 board={await getYesterdayLeaderboardV13()} compact={compact} embedded={embedded} />; }
   catch {
     const Container = compact && embedded ? "section" : Card;
-    return <Container className={compact && embedded ? "home-podium-content space-y-3" : "daily-leaderboard-card space-y-3 p-4"} aria-label={compact ? "Podium d’hier" : "Classement d’hier"}><h2 className="font-bold">{compact ? "Podium d’hier" : "Classement d’hier"}</h2><p className="text-sm text-muted-foreground">Le classement est momentanément indisponible.</p>{compact ? <FullLeaderboardLink /> : null}</Container>;
+    return <Container className={compact && embedded ? "home-podium-content space-y-3" : "daily-leaderboard-card space-y-3 p-4"} aria-label={compact ? "Podium de la veille" : "Classement d’hier"}><h2 className="font-bold">{compact ? "Podium de la veille" : "Classement d’hier"}</h2><p className="text-sm text-muted-foreground">Le classement est momentanément indisponible.</p>{compact ? <FullLeaderboardLink /> : null}</Container>;
   }
 }
