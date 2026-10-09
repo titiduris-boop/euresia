@@ -1,0 +1,107 @@
+{
+  "schema_version": "2.0",
+  "slug": "arcs-voutes-architecture-romaine",
+  "title": "Le rôle des arcs et des voûtes dans l’architecture romaine",
+  "domain": "Arts & Culture",
+  "theme": "Architecture",
+  "chapter": "Architecture romaine",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 2,
+  "importance": 4,
+  "core_idea": "Les arcs, les voûtes et le béton ont permis aux architectes romains de couvrir de grands espaces et de construire des édifices et infrastructures complexes.",
+  "explanation": "Un arc répartit les charges vers ses appuis ; une voûte prolonge le principe de l’arc pour couvrir un espace. Les bâtisseurs romains ont combiné ces formes avec le béton romain et des techniques de maçonnerie pour édifier des ponts, des aqueducs, des théâtres, des amphithéâtres et de vastes bâtiments. Le Panthéon illustre la capacité du béton et de la géométrie à produire un grand espace intérieur couvert par une coupole. Il serait toutefois inexact d’attribuer toutes les innovations à Rome : les arcs et diverses formes de voûtes existaient avant les Romains, qui les ont développés et largement employés.",
+  "context": "L’architecture romaine se caractérise par l’association de l’ingénierie, de la monumentalité et d’usages pratiques ou politiques, par exemple la circulation du public dans les amphithéâtres.",
+  "why_it_matters": "Comprendre ces techniques aide à expliquer la durabilité de nombreux monuments romains et l’influence de leur ingénierie sur les constructions ultérieures.",
+  "memory_hook": "Arc = franchir une ouverture ; voûte = couvrir un espace ; béton romain = multiplier les possibilités constructives.",
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  },
+  "sources": [
+    {
+      "title": "The Pantheon, Rome",
+      "publisher": "Smarthistory",
+      "url": "https://smarthistory.org/the-pantheon/",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Italo-Roman building techniques",
+      "publisher": "Smarthistory",
+      "url": "https://smarthistory.org/italo-roman-building-techniques/",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Roman Art: Daily Life in Ancient Rome",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/zh/-/media/files/learn/for-educators/publications-for-educators/roman.pdf",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "arcs-voutes-architecture-romaine-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Quel ensemble de techniques a particulièrement contribué aux grands espaces de l’architecture romaine ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Arcs, voûtes et béton"
+        },
+        {
+          "id": "b",
+          "text": "Bois léger uniquement"
+        },
+        {
+          "id": "c",
+          "text": "Murs de verre sans support"
+        },
+        {
+          "id": "d",
+          "text": "Piliers en acier industriel"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Les bâtisseurs romains ont largement combiné arcs, voûtes et béton pour réaliser des édifices de grande ampleur."
+    },
+    {
+      "slug": "arcs-voutes-architecture-romaine-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Les Romains ont été les premiers peuples à utiliser des arcs.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. L’arc était connu avant Rome ; les Romains en ont développé l’emploi à grande échelle."
+    },
+    {
+      "slug": "arcs-voutes-architecture-romaine-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": "Citez une grande construction romaine qui illustre l’usage du béton et d’une couverture monumentale.",
+      "solution": {
+        "accepted_answers": [
+          "le panthéon",
+          "panthéon",
+          "le colisée",
+          "colisée"
+        ]
+      },
+      "correction": "Le Panthéon illustre l’usage du béton dans une coupole monumentale ; le Colisée montre aussi l’emploi d’arcs, de voûtes et de béton."
+    }
+  ],
+  "key_points": [
+    "L’arc transmet les charges vers ses appuis et permet de franchir une ouverture.",
+    "Une voûte couvre un espace en prolongeant un principe de courbure.",
+    "Les Romains ont largement combiné arcs, voûtes et béton dans leurs bâtiments et infrastructures.",
+    "Les Romains n’ont pas inventé seuls toutes ces techniques : ils les ont perfectionnées et diffusées à grande échelle."
+  ],
+  "connections": [],
+  "common_misconception": {
+    "claim": "Les Romains ont inventé l’arc.",
+    "correction": "Des arcs existaient avant Rome ; les Romains ont surtout systématisé et développé leur usage dans une architecture monumentale et utilitaire."
+  }
+}
