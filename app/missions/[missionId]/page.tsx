@@ -1,8 +1,6 @@
 import { canonicalMissionRunV1, missionResumeCandidatesV1, missionResumeAnswersV1 } from "@/lib/learning/mission-run-resume-v1";
 import { getRequestUserV1 } from "@/lib/auth/request-user-v1";
 import { requirePlayerEntryV1 } from "@/lib/progression/require-player-entry-v1";
-import Link from "next/link";
-import { ArrowLeft } from "lucide-react";
 import { validMissionJourneyStepsV1 } from "@/lib/learning/mission-journey-v1";
 import { type ExpressMissionContext } from "@/lib/learning/express-session-presentation";
 import { orderedExpressGameplayAnswersV2 } from "@/lib/gamification/mission-gameplay-v2";
@@ -402,7 +400,6 @@ export default function MissionPage(
 ) {
   return (
     <main className="mx-auto min-h-screen mission-focus max-w-[860px] space-y-4 px-4 py-4 sm:px-6">
-      <Link className="mission-exit progression-link gap-2 rounded-control px-3" href="/protected"><ArrowLeft aria-hidden="true" className="size-4" />Quitter</Link>
       <Suspense
         fallback={
           <MissionLoading />

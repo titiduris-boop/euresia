@@ -360,6 +360,20 @@ function validateShortAnswer(
   prefix,
   errors,
 ) {
+  const solution = interaction.solution;
+  const kinds = ['term', 'name', 'acronym', 'identifier', 'formula', 'unit', 'number', 'date'];
+  if (solution?.answer_kind !== undefined && !kinds.includes(solution.answer_kind)) {
+    errors.push(`${prefix}.solution.answer_kind is invalid`);
+  }
+  if (solution?.typo_tolerant_answers !== undefined) {
+    const eligible = solution.typo_tolerant_answers;
+    if (!Array.isArray(eligible) || new Set(eligible).size !== eligible.length
+      || eligible.some(answer => !isNonEmptyString(answer)
+        || !Array.isArray(solution.accepted_answers) || !solution.accepted_answers.includes(answer))
+      || (solution.answer_kind !== undefined && solution.answer_kind !== 'term')) {
+      errors.push(`${prefix}.solution.typo_tolerant_answers must contain unique approved common-term answers only`);
+    }
+  }
   const answers =
     interaction.solution
       ?.accepted_answers;

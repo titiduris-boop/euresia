@@ -49,7 +49,7 @@ for (const answer of [" ÉQUATEUR ", "l'équateur", 'l equateur', '42,195', '42.
 }
 assert.deepEqual(classifyAcceptedAnswers(['Équateur', 'equateur', 'EQUATEUR']).technicalDuplicates,
   [{retained:'Équateur', redundant:'equateur'}, {retained:'Équateur', redundant:'EQUATEUR'}]);
-assert.deepEqual(classifyAcceptedAnswers(["l'équateur", 'l equateur']).linguisticVariants, [["l'équateur", 'l equateur']]);
+assert.deepEqual(classifyAcceptedAnswers(["l'équateur", 'l equateur']).technicalDuplicates, [{retained:"l'équateur", redundant:'l equateur'}]);
 assert.equal(classifyAcceptedAnswers(['42,195', '42.195']).technicalDuplicates.length, 0);
 assert.equal(classifyAcceptedAnswers(['offre', "l'offre"]).technicalDuplicates.length, 0);
 const answersFixture = structuredClone(node);
@@ -57,6 +57,6 @@ const short = answersFixture.interactions.find((i: {type: string}) => i.type ===
 short.solution.accepted_answers = ['Équateur', 'equateur'];
 assert.ok(auditQuality([answersFixture]).issues.some(i => i.code === 'REDUNDANT_ANSWERS' && i.severity === 'WARNING'));
 short.solution.accepted_answers = ["l'équateur", 'l equateur'];
-assert.ok(!auditQuality([answersFixture]).issues.some(i => i.code === 'REDUNDANT_ANSWERS'));
-assert.ok(auditQuality([answersFixture]).issues.some(i => i.code === 'ACCEPTED_LINGUISTIC_VARIANTS' && i.severity === 'INFO'));
+assert.ok(auditQuality([answersFixture]).issues.some(i => i.code === 'REDUNDANT_ANSWERS' && i.severity === 'WARNING'));
+assert.ok(!auditQuality([answersFixture]).issues.some(i => i.code === 'ACCEPTED_LINGUISTIC_VARIANTS'));
 console.log('Runtime normalization parity and technical/linguistic distinction PASS');

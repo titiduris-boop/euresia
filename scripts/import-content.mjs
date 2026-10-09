@@ -354,6 +354,10 @@ function buildSolutionPayload(
         accepted_answers:
           interaction.solution
             .accepted_answers,
+        ...(interaction.solution.answer_kind !== undefined
+          ? { answer_kind: interaction.solution.answer_kind } : {}),
+        ...(interaction.solution.typo_tolerant_answers !== undefined
+          ? { typo_tolerant_answers: interaction.solution.typo_tolerant_answers } : {}),
       };
 
     default:

@@ -65,7 +65,7 @@ assert.deepEqual(profile.badges.filter(b => !b.unlocked).map(b => [b.key, b.prog
 
 const navSource = readFileSync("components/product-navigation-v1.tsx", "utf8");
 assert.match(navSource, /PRODUCT_DESTINATIONS_V1 = \[/);
-assert.deepEqual([...navSource.matchAll(/label: "([^"]+)"/g)].map(match => match[1]).slice(0, 6), ["Accueil", "Mon cerveau", "Mes connaissances", "Progression", "Ligue", "Social"]);
+assert.deepEqual([...navSource.matchAll(/label: "([^"]+)"/g)].map(match => match[1]).slice(0, 6), ["Accueil", "Mon cerveau", "Savoirs", "Progression", "Ligue", "Social"]);
 assert.doesNotMatch(navSource, /href: "\/protected\/profile"/);
 assert.match(readFileSync("components/app-user-menu.tsx", "utf8"), /href="\/protected\/profile"[^>]*><User[^>]*\/>Mon profil/);
 assert.match(readFileSync("components/navigation/sidebar-player-summary-v1.tsx", "utf8"), /href="\/protected\/profile"/);

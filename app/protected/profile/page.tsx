@@ -3,11 +3,13 @@ import { ProfileOverviewV1 } from "@/components/profile/profile-overview-v1";
 import { getProfileV1 } from "@/lib/profile/profile-v1";
 import { requirePlayerEntryV1 } from "@/lib/progression/require-player-entry-v1";
 import { RewardCelebrationHostV1 } from "@/components/rewards/reward-celebration-host-v1";
+import { getDeepAnalysisStateV1_6 } from '@/lib/learning/diagnostic-two-stage-v1-6';
+import { DeepAnalysisCardV1_6 } from '@/components/profile/deep-analysis-card-v1-6';
 
 async function ProfileContent() {
   await requirePlayerEntryV1("/protected/profile");
-  const profile = await getProfileV1();
-  return <><RewardCelebrationHostV1 /><ProfileOverviewV1 profile={profile} /></>;
+  const [profile, analysis] = await Promise.all([getProfileV1(), getDeepAnalysisStateV1_6()]);
+  return <><RewardCelebrationHostV1 /><ProfileOverviewV1 profile={profile} analysis={<DeepAnalysisCardV1_6 status={analysis.status} />} /></>;
 }
 
 export default function ProfilePage() {

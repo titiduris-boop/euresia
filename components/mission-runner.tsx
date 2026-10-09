@@ -1,6 +1,7 @@
 "use client";
 
-import { Check, X, Circle, Flame, Sparkles } from "lucide-react";
+import { Check, X, Circle, Flame, Sparkles, ArrowLeft } from "lucide-react";
+import Link from 'next/link';
 import { missionResumeIndexV1 } from "@/lib/learning/mission-journey-v1";
 import { DiscoveryCard, type DiscoveryPayload } from "@/components/learning/learning-card-v1";
 
@@ -1161,6 +1162,7 @@ export function MissionRunner({
 
   return (
     <div className="mission-design-v1 min-w-0 space-y-4 text-sm">
+      <Link href="/protected" className="mission-exit progression-link gap-2 rounded-control px-3"><ArrowLeft aria-hidden="true" className="size-4" />{missionRunId ? 'Reprendre plus tard' : 'Retour à l’accueil'}</Link>
 
       {/* Header */}
 

@@ -84,7 +84,7 @@ assert.equal((emptyHtml.match(/href=/g) ?? []).length, 12, "Daily Challenge, fou
 assert.match(emptyHtml, /href="\/protected\/daily-challenge"/);
 const combinedHtml = renderToStaticMarkup(React.createElement(HomeOverview, {
  progression: emptyModel, dailyChallenge: { status: "completed", score: 850, medal: "Or" },
- yesterdayPodium: React.createElement("section", { "aria-label": "Podium d’hier" }, "PODIUM_FIXTURE"),
+ yesterdayPodium: React.createElement("section", { "aria-label": "Podium de la veille" }, "PODIUM_FIXTURE"),
 }));
 assert.equal((combinedHtml.match(/home-daily-challenge-premium/g) ?? []).length, 1, "one shared daily ritual card");
 assert.match(combinedHtml, /home-daily-challenge-premium.*home-daily-challenge-header.*home-yesterday-podium.*PODIUM_FIXTURE/s);
