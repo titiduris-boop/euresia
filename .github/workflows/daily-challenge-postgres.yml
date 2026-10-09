@@ -4,6 +4,9 @@ on:
   pull_request:
     paths:
       - 'supabase/migrations/*daily_challenge*.sql'
+      - 'lib/daily-challenge/**'
+      - 'components/daily-challenge/**'
+      - 'app/protected/daily-challenge/**'
       - 'scripts/test-daily-challenge-*.mjs'
       - 'scripts/test-daily-challenge-*.mts'
       - 'scripts/test-daily-challenge-*.sql'
@@ -12,6 +15,9 @@ on:
     branches: [main]
     paths:
       - 'supabase/migrations/*daily_challenge*.sql'
+      - 'lib/daily-challenge/**'
+      - 'components/daily-challenge/**'
+      - 'app/protected/daily-challenge/**'
       - 'scripts/test-daily-challenge-*.mjs'
       - 'scripts/test-daily-challenge-*.mts'
       - 'scripts/test-daily-challenge-*.sql'
@@ -33,5 +39,12 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: '24'
+      - name: Install dependencies for local regression tests
+        run: npm ci
+      - name: Run Daily Challenge selection, result and leaderboard tests
+        run: |
+          npm run test:daily-challenge-v1
+          npm run test:daily-challenge-result-model-v1
+          npm run test:daily-challenge-leaderboard-v1-3
       - name: Run isolated PostgreSQL 17 integration tests
         run: node scripts/test-daily-challenge-postgres-v1.mjs

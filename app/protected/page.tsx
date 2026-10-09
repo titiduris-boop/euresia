@@ -7,6 +7,7 @@ import { presentProductKnowledgeCounts } from "@/lib/progression/product-knowled
 import { requirePlayerEntryV1 } from "@/lib/progression/require-player-entry-v1";
 import { getDailyChallengeResultV1, getDailyChallengeStateV1, calculateDailyChallengeV1 } from "@/lib/daily-challenge/daily-challenge-v1";
 import { RewardCelebrationHostV1 } from "@/components/rewards/reward-celebration-host-v1";
+import { YesterdayLeaderboardV13 } from "@/components/daily-challenge/daily-challenge-leaderboard-v1-3";
 
 function HomeLoading() {
   return (
@@ -45,7 +46,7 @@ async function HomeContent() {
       dailyChallenge = { status: "completed", score: summary.score, medal: summary.medal === "gold" ? "Or" : summary.medal === "silver" ? "Argent" : summary.medal === "bronze" ? "Bronze" : null };
     } catch { dailyChallenge = { status: "unavailable" }; }
   }
-  return <><RewardCelebrationHostV1 /><HomeOverview progression={player} hasActiveSession={hasActiveSession} dailyChallenge={dailyChallenge} /></>;
+  return <><RewardCelebrationHostV1 /><HomeOverview progression={player} hasActiveSession={hasActiveSession} dailyChallenge={dailyChallenge} yesterdayPodium={<Suspense fallback={<p role="status" className="text-sm text-muted-foreground">Chargement du podium…</p>}><YesterdayLeaderboardV13 compact /></Suspense>} /></>;
 }
 
 export default function ProtectedPage() {

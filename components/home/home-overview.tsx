@@ -8,8 +8,9 @@ import { DomainGrid } from "./domain-grid";
 import { KnowledgeAttentionCard } from "./knowledge-attention-card";
 import { HomeQuickStats } from "./home-quick-stats";
 import { DailyChallengeCardV1 } from "@/components/daily-challenge/daily-challenge-card-v1";
+import type { ReactNode } from "react";
 
-export function HomeOverview({ progression, hasActiveSession = false, dailyChallenge = { status: "available" } }: { progression: PlayerProgressionV1; hasActiveSession?: boolean; dailyChallenge?: { status?: string; score?: number; medal?: string | null } }) {
+export function HomeOverview({ progression, hasActiveSession = false, dailyChallenge = { status: "available" }, yesterdayPodium }: { progression: PlayerProgressionV1; hasActiveSession?: boolean; dailyChallenge?: { status?: string; score?: number; medal?: string | null }; yesterdayPodium?: ReactNode }) {
   return (
     <main className="mx-auto w-full home-overview max-w-[1240px] space-y-3 px-4 pb-5 pt-3 sm:space-y-4 lg:space-y-6 lg:px-6 lg:pt-6">
       <header>
@@ -22,6 +23,7 @@ export function HomeOverview({ progression, hasActiveSession = false, dailyChall
         <HomeQuickStats progression={progression} />
       </div>
       <DailyChallengeCardV1 {...dailyChallenge} />
+      {yesterdayPodium}
       <DomainGrid domains={progression.domains} />
       <div className="grid gap-2.5 sm:gap-3 xl:grid-cols-2">
       <aside className="home-brain-teaser grid items-center gap-2 rounded-card border border-card-border px-4 py-2 lg:gap-3" aria-label="Ton cerveau">

@@ -17,6 +17,7 @@ create function auth.uid() returns uuid language sql as $$ select null::uuid $$;
 \i /workspace/supabase/migrations/20260928182349_session_lifecycle.sql
 \i /workspace/supabase/migrations/20260928213841_knowledge_rating_foundation.sql
 \i /workspace/supabase/migrations/20261001150000_weekly_leagues_v1.sql
+\i /workspace/supabase/migrations/20261001160000_auth_public_identity_v1.sql
 \i /workspace/supabase/migrations/20261007120000_daily_challenge_v1.sql
 insert into auth.users(id) values('70000000-0000-0000-0000-000000000001');
 do $$
