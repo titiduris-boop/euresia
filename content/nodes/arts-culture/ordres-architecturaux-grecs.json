@@ -1,0 +1,106 @@
+{
+  "schema_version": "2.0",
+  "slug": "ordres-architecturaux-grecs",
+  "title": "Les ordres architecturaux grecs",
+  "domain": "Arts & Culture",
+  "theme": "Architecture",
+  "chapter": "Architecture antique",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 2,
+  "importance": 4,
+  "core_idea": "Les ordres dorique, ionique et corinthien sont trois systèmes architecturaux de la Grèce antique reconnaissables notamment à leurs proportions et à la forme de leurs chapiteaux.",
+  "explanation": "Un ordre architectural organise les proportions et les éléments décoratifs d’un édifice, en particulier la colonne et l’entablement. Le dorique est généralement le plus sobre, avec un chapiteau simple et, dans sa forme grecque classique, une colonne sans base. L’ionique se reconnaît notamment à ses volutes et à sa base. Le corinthien est plus orné, avec un chapiteau décoré de feuilles d’acanthe. Les Romains ont repris et adapté ces modèles.",
+  "context": "Ces ordres sont particulièrement visibles dans les temples antiques et ont été réinterprétés pendant de nombreux siècles dans l’architecture européenne et au-delà.",
+  "why_it_matters": "Reconnaître les ordres aide à lire les façades, à situer des références antiques et à comprendre comment les styles architecturaux ont été transmis et transformés.",
+  "memory_hook": "Dorique : sobre ; ionique : volutes ; corinthien : feuilles d’acanthe.",
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  },
+  "sources": [
+    {
+      "title": "Greek architectural orders",
+      "publisher": "Smarthistory",
+      "url": "https://smarthistory.org/greek-architectural-orders/",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Greek Orders of Architecture",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://resources.metmuseum.org/resources/metpublications/pdf/Greek_Art_From_Prehistoric_to_Classical.pdf",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Greek Revival architecture: simplicity and splendour",
+      "publisher": "The British Museum",
+      "url": "https://www.britishmuseum.org/visit/object-trails/greek-revival-architecture-simplicity-and-splendour",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "ordres-architecturaux-grecs-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Quel ordre est notamment reconnaissable à un chapiteau décoré de feuilles d’acanthe ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dorique"
+        },
+        {
+          "id": "b",
+          "text": "Ionique"
+        },
+        {
+          "id": "c",
+          "text": "Corinthien"
+        },
+        {
+          "id": "d",
+          "text": "Toscan uniquement"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "c"
+      },
+      "correction": "Le chapiteau corinthien est caractérisé par son décor de feuilles d’acanthe."
+    },
+    {
+      "slug": "ordres-architecturaux-grecs-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "L’ordre ionique est notamment reconnaissable à ses volutes.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Les volutes, ornements en forme de spirales, sont un trait caractéristique du chapiteau ionique."
+    },
+    {
+      "slug": "ordres-architecturaux-grecs-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": "Citez les trois ordres architecturaux grecs les plus connus.",
+      "solution": {
+        "accepted_answers": [
+          "dorique, ionique et corinthien",
+          "dorique ionique corinthien",
+          "le dorique, l’ionique et le corinthien"
+        ]
+      },
+      "correction": "Les trois ordres les plus connus sont le dorique, l’ionique et le corinthien."
+    }
+  ],
+  "key_points": [
+    "Les trois ordres grecs les plus connus sont le dorique, l’ionique et le corinthien.",
+    "Les différences se lisent notamment dans le chapiteau, la base et les proportions.",
+    "Les Romains ont repris ces modèles et les ont adaptés.",
+    "Les ordres classiques ont continué d’influencer l’architecture bien après l’Antiquité."
+  ],
+  "connections": [],
+  "common_misconception": {
+    "claim": "Les trois ordres ne diffèrent que par leur décoration.",
+    "correction": "Ils se distinguent aussi par des proportions et par l’organisation de plusieurs éléments de la colonne et de l’entablement."
+  }
+}
