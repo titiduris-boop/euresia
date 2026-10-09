@@ -1,0 +1,37 @@
+name: Daily Challenge PostgreSQL
+
+on:
+  pull_request:
+    paths:
+      - 'supabase/migrations/*daily_challenge*.sql'
+      - 'scripts/test-daily-challenge-*.mjs'
+      - 'scripts/test-daily-challenge-*.mts'
+      - 'scripts/test-daily-challenge-*.sql'
+      - '.github/workflows/daily-challenge-postgres.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'supabase/migrations/*daily_challenge*.sql'
+      - 'scripts/test-daily-challenge-*.mjs'
+      - 'scripts/test-daily-challenge-*.mts'
+      - 'scripts/test-daily-challenge-*.sql'
+      - '.github/workflows/daily-challenge-postgres.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  postgres-regression:
+    name: PostgreSQL migration regression
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Run isolated PostgreSQL 17 integration tests
+        run: node scripts/test-daily-challenge-postgres-v1.mjs
