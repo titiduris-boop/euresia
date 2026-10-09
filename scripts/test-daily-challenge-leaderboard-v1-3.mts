@@ -41,7 +41,7 @@ for (const cutoff of ["2026-03-29T22:00:00Z", "2026-10-25T23:00:00Z"]) {
   assert.equal(cases.filter(run => run.completed && run.completedAt < end).length, 1);
 }
 
-const state = { user: { id: "private-authenticated-actor" } as { id: string } | null, fail: false, visible: false,
+const state = { user: { id: "private-authenticated-actor" } as { id: string } | null, fail: false,
   board: poisoned as unknown, calls: [] as { name: string; args: Record<string, unknown> }[] };
 (globalThis as Record<string, unknown>).__leaderboardTest = state;
 (globalThis as Record<string, unknown>).__leaderboardReact = React;
@@ -57,8 +57,6 @@ registerHooks({
       "@/lib/supabase/admin": `export const createAdminClient=()=>({rpc:async(name,args)=>{
         const s=globalThis.__leaderboardTest;s.calls.push({name,args});
         if(s.fail)return {data:null,error:{message:'private database error'}};
-        if(name==='set_daily_challenge_visibility_v1_3'){s.visible=args.p_show_username;return {data:s.visible,error:null}};
-        if(name==='get_daily_challenge_visibility_v1_3')return {data:s.visible,error:null};
         return {data:s.board,error:null};
       }});`,
     };
@@ -78,25 +76,17 @@ registerHooks({
 });
 const server = await import("../lib/daily-challenge/daily-challenge-leaderboard-v1-3.ts");
 const { YesterdayLeaderboardViewV13, YesterdayLeaderboardV13 } = await import("../components/daily-challenge/daily-challenge-leaderboard-v1-3.tsx");
-const { DailyChallengeVisibilityV13 } = await import("../components/daily-challenge/daily-challenge-visibility-v1-3.tsx");
-const { dailyChallengeVisibilityActionV13 } = await import("../app/protected/daily-challenge/actions.ts");
 assert.deepEqual(await server.getYesterdayLeaderboardV13(), publicBoard);
 assert.deepEqual(state.calls[0].args, { p_actor_id: state.user!.id });
-assert.equal(await server.getDailyChallengeVisibilityV13(), false);
-assert.equal((await dailyChallengeVisibilityActionV13(true)).visible, true);
-assert.equal(state.calls.at(-1)?.args.p_actor_id, state.user!.id);
-assert.equal((await dailyChallengeVisibilityActionV13(false)).visible, false);
-const invalidBefore = state.calls.length;
-assert.ok((await dailyChallengeVisibilityActionV13({ p_actor_id: "forged-other-user" } as unknown as boolean)).error);
-assert.equal(state.calls.length, invalidBefore, "forged actor payload cannot reach a preference RPC");
+assert.deepEqual(Object.keys(server), ["getYesterdayLeaderboardV13"], "visibility helpers are removed");
 state.user = null;
 const before = state.calls.length;
-assert.ok((await dailyChallengeVisibilityActionV13(true)).error);
 await assert.rejects(server.getYesterdayLeaderboardV13());
 assert.equal(state.calls.length, before, "unauthenticated requests never reach admin RPCs");
 state.user = { id: "another-private-actor" };
-await server.setDailyChallengeVisibilityV13(true);
+await server.getYesterdayLeaderboardV13();
 assert.equal(state.calls.at(-1)?.args.p_actor_id, "another-private-actor", "actor is always resolved on the server");
+assert.ok(state.calls.every(call => call.name === "get_daily_challenge_yesterday_leaderboard_v1_3"), "only read RPC is used");
 state.fail = true;
 const unavailable = renderToStaticMarkup(await YesterdayLeaderboardV13({ compact: true }));
 assert.match(unavailable, /momentanément indisponible/);
@@ -104,14 +94,50 @@ assert.doesNotMatch(unavailable, /private database error/);
 state.fail = false;
 const html = renderToStaticMarkup(React.createElement(YesterdayLeaderboardViewV13, { board: publicBoard }));
 assert.match(html, /15 participants/);assert.match(html, /Ta position : 15/);assert.match(html, /6\/7/);assert.match(html, /ex æquo/);
-const masked = projectYesterdayLeaderboardV13({ ...payload, top: [{ ...rows[0], username: null }] }, date);
-assert.match(renderToStaticMarkup(React.createElement(YesterdayLeaderboardViewV13, { board: masked, compact: true })), /Joueur masqué/);
+assert.equal((html.match(/scope="row"/g) ?? []).length, 10, "dedicated view preserves detailed Top 10");
+assert.equal((html.match(/daily-leaderboard-finalist/g) ?? []).length, 3, "dedicated view includes podium");
+assert.doesNotMatch(html, /masqu|checkbox|PRIVATE_|private-authenticated-actor/);
+const legacy = projectYesterdayLeaderboardV13({ ...payload, top: [{ ...rows[0], username: null }] }, date);
+assert.match(renderToStaticMarkup(React.createElement(YesterdayLeaderboardViewV13, { board: legacy, compact: true })), /Joueur sans pseudonyme/);
 const compact = renderToStaticMarkup(React.createElement(YesterdayLeaderboardViewV13, { board: publicBoard, compact: true }));
-assert.equal((compact.match(/scope="row"/g) ?? []).length, 3);
-assert.match(compact, /Voir le classement/);
-const notice = renderToStaticMarkup(React.createElement(DailyChallengeVisibilityV13, { initialVisible: false }));
-assert.match(notice, /masqué par défaut/);assert.match(notice, /type="checkbox"/);assert.match(notice, /minuit/);
-assert.doesNotMatch(notice, /PRIVATE_|private-authenticated-actor|another-private-actor/);
+assert.equal((compact.match(/daily-leaderboard-finalist/g) ?? []).length, 3);
+assert.doesNotMatch(compact, /<table/);
+assert.match(compact, /Voir le classement complet/);
+assert.match(compact, /href="\/protected\/daily-challenge\/leaderboard"/);
+assert.match(compact, /Player0/);assert.match(compact, /Player1/);assert.match(compact, /Player2/);
+assert.match(compact, /Ex æquo/);
+for (const [scores, expectedRanks] of [
+ [[], []], [[7], [1]], [[7, 6], [1, 2]], [[7, 7, 6], [1, 1, 3]], [[7, 6, 6], [1, 2, 2]],
+] as [number[], number[]][]) {
+ const players = scores.map((correctAnswers, i) => ({ rank: expectedRanks[i], username: `LongPublicPlayer000${i}`, correctAnswers, isSelf: i === 0 }));
+ const board = projectYesterdayLeaderboardV13({ challengeDate: date, participants: players.length, top: players,
+  personal: players.length ? { ...players[0], inTopTen: true } : null }, date);
+ assert.deepEqual(board.top.map(player => player.rank), expectedRanks);
+ for (const compact of [true, false]) {
+  const rendered = renderToStaticMarkup(React.createElement(YesterdayLeaderboardViewV13, { board, compact }));
+  assert.equal((rendered.match(/daily-leaderboard-finalist/g) ?? []).length, players.length);
+  assert.match(rendered, new RegExp(`${players.length} participant`));
+  assert.doesNotMatch(rendered, /PRIVATE_|email|[a-f0-9]{8}-[a-f0-9]{4}-|masqu|checkbox/);
+  if (!players.length) {
+   assert.match(rendered, /Le podium attend ses premiers joueurs/);
+   assert.doesNotMatch(rendered, /daily-leaderboard-podium|<table/);
+  } else {
+   assert.match(rendered, new RegExp(`data-count="${players.length}"`));
+   for (const [i, player] of players.entries()) {
+    const tie = players.filter(other => other.rank === player.rank).length > 1;
+    assert.ok(rendered.includes(`aria-label="Rang ${player.rank}${tie ? ", ex æquo" : ""}"`));
+    assert.match(rendered, new RegExp(`data-rank="${player.rank}" data-seat="${i + 1}"`));
+    assert.ok(rendered.includes(player.username));
+   }
+  }
+ }
+}
+// A tie across the tenth seat retains ten rows and the outsider's shared rank.
+const eleven = Array.from({ length: 11 }, (_, i) => ({ rank: 1, username: `Player${i}`, correctAnswers: 7, isSelf: i === 10 }));
+const boundary = projectYesterdayLeaderboardV13({ challengeDate: date, participants: 11, top: eleven.slice(0, 10), personal: { ...eleven[10], inTopTen: false } }, date);
+const boundaryHtml = renderToStaticMarkup(React.createElement(YesterdayLeaderboardViewV13, { board: boundary }));
+assert.equal((boundaryHtml.match(/scope="row"/g) ?? []).length, 10);
+assert.match(boundaryHtml, /Ta position : 1/);assert.match(boundaryHtml, /Player10/);assert.match(boundaryHtml, /ex æquo/);
 const empty = renderToStaticMarkup(React.createElement(YesterdayLeaderboardViewV13, { board: { challengeDate: date, participants: 0, top: [], personal: null } }));
 assert.match(empty, /Personne n’a terminé/);
 
@@ -124,6 +150,25 @@ assert.doesNotMatch(sql, /create or replace function|solution_snapshot|user_answ
 const home = readFileSync("components/home/home-overview.tsx", "utf8");
 assert.ok(home.indexOf("{yesterdayPodium}") > home.indexOf("<DailyChallengeCardV1"));
 const page = readFileSync("app/protected/daily-challenge/page.tsx", "utf8");
-assert.match(page, /daily-challenge\/leaderboard/);assert.match(page, /DailyChallengeVisibilitySettingsV13/);
+assert.match(page, /daily-challenge\/leaderboard/);assert.doesNotMatch(page, /Visibility|masqu|checkbox/);assert.match(page, /pseudonyme public Eurésia/);
 assert.match(readFileSync("scripts/test-daily-challenge-postgres-v1.mjs", "utf8"), /test-daily-challenge-leaderboard-v1-3.sql/);
-console.log("Daily Challenge V1.3 PASS: ties, Top 10, personal rank, masking, Paris/DST boundaries, safe public projection, authenticated server actions, isolated RPC errors, rendered UI and SQL contracts.");
+const publicSql = readFileSync("supabase/migrations/20261009150000_daily_challenge_public_leaderboard_v1_4.sql", "utf8");
+assert.match(publicSql, /create or replace function public.get_daily_challenge_yesterday_leaderboard_v1_3/);
+assert.match(publicSql, /p.username,/);
+assert.match(publicSql, /row_number\(\) over\(order by correct_answers desc,id\) seat/);
+assert.doesNotMatch(publicSql, /over\(order by[^)]*username/);
+assert.doesNotMatch(publicSql, /pref\.|show_username|daily_challenge_leaderboard_preferences|display_name|solution|user_answer|\b(update|delete|insert|alter table)\b/i);
+for (const contract of [/rank\(\) over\(order by correct_answers desc\)/, /current_timestamp at time zone 'Europe\/Paris'/, /completed_at<\(\(v_date\+1\)::timestamp at time zone 'Europe\/Paris'\)/, /having count\(\*\)=7/, /security definer set search_path=''/, /from public,anon,authenticated,service_role/, /to service_role/]) assert.match(publicSql, contract);
+assert.doesNotMatch(readFileSync("app/protected/daily-challenge/actions.ts", "utf8"), /Visibility|visibility/);
+assert.doesNotMatch(readFileSync("app/protected/daily-challenge/leaderboard/page.tsx", "utf8"), /Visibility|préférence|masqu/);
+assert.equal(existsSync("components/daily-challenge/daily-challenge-visibility-v1-3.tsx"), false);
+assert.equal(existsSync("components/daily-challenge/daily-challenge-visibility-settings-v1-3.tsx"), false);
+const css = readFileSync("app/globals.css", "utf8");
+assert.match(css, /\.daily-leaderboard-podium\[data-count="1"\].*max-width: 240px; grid-template-columns: minmax\(0, 1fr\)/);
+assert.match(css, /\.daily-leaderboard-podium\[data-count="2"\].*repeat\(2, minmax\(0, 1fr\)\)/);
+for (const [seat, column] of [[1, 2], [2, 1], [3, 3]]) {
+ assert.match(css, new RegExp(`data-count="3"\\] > \\[data-seat="${seat}"\\] \\{ grid-column: ${column}; grid-row: 1;`));
+}
+const harness = readFileSync("scripts/test-daily-challenge-postgres-v1.mjs", "utf8");
+assert.ok(harness.indexOf("20261009150000_daily_challenge_public_leaderboard_v1_4.sql") < harness.indexOf("test-daily-challenge-leaderboard-v1-4.sql"));
+console.log("Daily Challenge V1.3/V1.4 PASS: public pseudonyms, premium podium, Top 10/personal, ties, Paris/DST, safe projection, authenticated read, error isolation, removed preferences and incremental SQL contract.");
