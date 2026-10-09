@@ -15,14 +15,3 @@ export async function getYesterdayLeaderboardV13() {
   const expectedDate = previousChallengeDateV13(getEuresiaChallengeDateV1());
   return projectYesterdayLeaderboardV13(await invoke("get_daily_challenge_yesterday_leaderboard_v1_3"), expectedDate);
 }
-export async function getDailyChallengeVisibilityV13() {
-  const value = await invoke("get_daily_challenge_visibility_v1_3");
-  if (typeof value !== "boolean") throw new Error("Préférence indisponible.");
-  return value;
-}
-export async function setDailyChallengeVisibilityV13(showUsername: boolean) {
-  if (typeof showUsername !== "boolean") throw new Error("Préférence invalide.");
-  const result = await invoke("set_daily_challenge_visibility_v1_3", { p_show_username: showUsername });
-  if (result !== showUsername) throw new Error("Préférence non enregistrée.");
-  return showUsername;
-}
