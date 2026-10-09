@@ -17,22 +17,68 @@ let containerStarted=false;
 try{
  await docker(['run','--detach','--rm','--name',name,'--network','none','-e','POSTGRES_HOST_AUTH_METHOD=trust','-v',`${root}:/workspace:ro`,'postgres:17']);containerStarted=true;
  await waitPostgres();await docker(['exec',name,'psql','-U','postgres','-d','postgres','-v','ON_ERROR_STOP=1','-f','/workspace/scripts/test-daily-challenge-postgres-v1.sql']);
+ // Generate legacy active and completed runs before applying the incremental migration.
+ const legacyDate='2026-10-06',legacyChallenge=await ensure(legacyDate),legacyRun=JSON.parse(await start(legacyDate)).runId;
+ const legacyQuestions=await getQuestions(legacyChallenge);
+ assert.deepEqual(legacyQuestions.reduce((a,q)=>(a[q.type]++,a),{qcm:0,true_false:0,short_answer:0}),{qcm:3,true_false:2,short_answer:2});
+ await answer(legacyRun,legacyQuestions[0].id,{value:true});
+ const oldCompletedDate='2026-10-05',oldCompletedChallenge=await ensure(oldCompletedDate),oldCompletedRun=JSON.parse(await start(oldCompletedDate)).runId;
+ for(const q of await getQuestions(oldCompletedChallenge))await answer(oldCompletedRun,q.id,{value:true});
+ const historicalSnapshot=()=>sql(`select jsonb_build_object('challenges',(select jsonb_agg(c order by id) from daily_challenges_v1 c),'questions',(select jsonb_agg(q order by id) from daily_challenge_questions_v1 q),'solutions',(select jsonb_agg(s order by question_id) from daily_challenge_question_solutions_v1 s),'runs',(select jsonb_agg(r order by id) from daily_challenge_runs_v1 r),'answers',(select jsonb_agg(a order by id) from daily_challenge_answers_v1 a))`);
+ const securitySnapshot=()=>sql(`select jsonb_build_object('functions',(select jsonb_agg(jsonb_build_object('oid',oid,'owner',proowner,'acl',proacl,'definer',prosecdef,'config',proconfig) order by oid) from pg_proc where pronamespace='public'::regnamespace and proname like '%daily_challenge%v1'),'tables',(select jsonb_agg(jsonb_build_object('oid',oid,'acl',relacl,'rls',relrowsecurity) order by oid) from pg_class where relnamespace='public'::regnamespace and relname like 'daily_challenge%v1'))`);
+ const historicalBefore=await historicalSnapshot(),securityBefore=await securitySnapshot(),legacyState=await state(legacyDate),oldResult=await result(oldCompletedRun);
+ await docker(['exec',name,'psql','-U','postgres','-d','postgres','-v','ON_ERROR_STOP=1','-f','/workspace/supabase/migrations/20261009120000_daily_challenge_difficulty_v1_1.sql']);
+ assert.equal(await historicalSnapshot(),historicalBefore,'migration preserves every legacy snapshot, run, answer and result');
+ assert.equal(await securitySnapshot(),securityBefore,'V1 ownership, ACL, SECURITY DEFINER, search_path and RLS are unchanged');
+ assert.equal(await ensure(legacyDate),legacyChallenge);
+ assert.deepEqual(await getQuestions(legacyChallenge),legacyQuestions);
+ assert.deepEqual(await state(legacyDate),legacyState);
+ assert.deepEqual(await result(oldCompletedRun),oldResult);
+ assert.equal(await historicalSnapshot(),historicalBefore,'ensure never regenerates a legacy challenge');
+ // SQL-level selection determinism, accessibility before freshness, and all caps.
+ const resolve=date=>sql(`select public.resolve_daily_challenge_selection_v1('${date}',(select array_agg(id order by md5('${date}'||id::text),id) from domains where is_active),1,0,0,0,array[]::uuid[],array[]::uuid[],'[]'::jsonb)`);
+ assert.equal(await resolve('2040-04-01'),await resolve('2040-04-01'));
+ const difficulties=challenge=>sql(`select jsonb_agg(i.base_difficulty order by q.position) from daily_challenge_questions_v1 q join interactions i on i.id=q.interaction_id where q.challenge_id='${challenge}'`).then(JSON.parse);
+ const easyChallenge=await ensure('2040-04-01');
+ assert.ok((await difficulties(easyChallenge)).every(d=>d===1));
+ // The hardest fresh nodes must not displace repeated difficulty-1 questions.
+ assert.ok((await difficulties(await ensure('2040-04-02'))).every(d=>d===1));
+ // At equal difficulty, unused nodes beat nodes from the preceding seven days.
+ await sql(`update interactions set base_difficulty=1`);
+ const freshChallenge=await ensure('2040-04-03'),previousNodes=new Set((await getQuestions(easyChallenge)).map(q=>q.node));
+ assert.ok((await getQuestions(freshChallenge)).every(q=>!previousNodes.has(q.node)));
+ for(const level of [2,3,4,5]){
+  await sql(`update interactions i set base_difficulty=case when d.sort_order=1 then ${level} else 1 end from knowledge_nodes n join chapters c on c.id=n.chapter_id join themes t on t.id=c.theme_id join domains d on d.id=t.domain_id where i.knowledge_node_id=n.id`);
+  const challenge=await ensure(`2040-04-${10+level}`),values=await difficulties(challenge);
+  assert.equal(Math.max(...values),level);assert.equal(values.filter(d=>d===level).length,1);
+ }
+ // Every domain has easy candidates, but only a difficulty-3 short answer can complete 4/2/1.
+ await sql(`update interactions set base_difficulty=case when interaction_type='short_answer' then 3 else 1 end`);
+ assert.equal((await difficulties(await ensure('2040-04-20'))).filter(d=>d===3).length,1);
+ await sql(`update interactions i set base_difficulty=n.base_difficulty from knowledge_nodes n where n.id=i.knowledge_node_id`);
  const learningBefore=await sql(`select jsonb_build_object('attempts',(select count(*) from attempts),'xp',(select count(*) from xp_events),'streak',(select count(*) from user_streaks),'leaguePoints',(select count(*) from league_point_events),'globalRatings',(select count(*) from user_global_ratings),'domainRatings',(select count(*) from user_domain_ratings),'ratingHistory',(select count(*) from user_rating_history),'sessions',(select count(*) from learning_sessions),'runs',(select count(*) from mission_runs),'knowledge',(select count(*) from user_knowledge_states))`);
  const catalogDates=['2026-10-07','2026-10-08','2026-10-09','2026-11-01','2027-01-01'];
- for(const date of catalogDates){const id=await ensure(date);assert.equal(await ensure(date),id);const selected=await getQuestions(id);assert.equal(selected.length,7);assert.equal(new Set(selected.map(q=>q.domain)).size,7);assert.equal(new Set(selected.map(q=>q.node)).size,7);assert.deepEqual(selected.reduce((a,q)=>(a[q.type]++,a),{qcm:0,true_false:0,short_answer:0}),{qcm:3,true_false:2,short_answer:2});if(date===catalogDates[0]){const interaction=selected[0].interaction;await sql(`update interactions set prompt='Catalog changed later' where id='${interaction}'`);assert.deepEqual(await getQuestions(id),selected)}}
+ for(const date of catalogDates){const id=await ensure(date);assert.equal(await ensure(date),id);const selected=await getQuestions(id);assert.equal(selected.length,7);assert.equal(new Set(selected.map(q=>q.domain)).size,7);assert.equal(new Set(selected.map(q=>q.node)).size,7);assert.deepEqual(selected.reduce((a,q)=>(a[q.type]++,a),{qcm:0,true_false:0,short_answer:0}),{qcm:4,true_false:2,short_answer:1});if(date===catalogDates[0]){const interaction=selected[0].interaction;await sql(`update interactions set prompt='Catalog changed later' where id='${interaction}'`);assert.deepEqual(await getQuestions(id),selected)}}
  // Force three domains to require three different types. The solver must find the viable permutation.
  await sql(`update interactions i set validation_status=case when (select d.sort_order from knowledge_nodes n join chapters c on c.id=n.chapter_id join themes t on t.id=c.theme_id join domains d on d.id=t.domain_id where n.id=i.knowledge_node_id)=1 and i.interaction_type<>'qcm' then 'draft' when (select d.sort_order from knowledge_nodes n join chapters c on c.id=n.chapter_id join themes t on t.id=c.theme_id join domains d on d.id=t.domain_id where n.id=i.knowledge_node_id)=2 and i.interaction_type<>'true_false' then 'draft' when (select d.sort_order from knowledge_nodes n join chapters c on c.id=n.chapter_id join themes t on t.id=c.theme_id join domains d on d.id=t.domain_id where n.id=i.knowledge_node_id)=3 and i.interaction_type<>'short_answer' then 'draft' else i.validation_status end`);
- const reassigned=await ensure('2040-05-31');const reQuestions=await getQuestions(reassigned);assert.equal(reQuestions.length,7);assert.deepEqual(reQuestions.reduce((a,q)=>(a[q.type]++,a),{qcm:0,true_false:0,short_answer:0}),{qcm:3,true_false:2,short_answer:2});
- // One eligible domain cannot supply two short-answer nodes, so failure is explicit and atomic.
+ const reassigned=await ensure('2040-05-31');const reQuestions=await getQuestions(reassigned);assert.equal(reQuestions.length,7);assert.deepEqual(reQuestions.reduce((a,q)=>(a[q.type]++,a),{qcm:0,true_false:0,short_answer:0}),{qcm:4,true_false:2,short_answer:1});
+ // The forced short-answer domain loses its candidates, so failure is explicit and atomic.
  await sql(`update interactions i set validation_status='draft' from knowledge_nodes n join chapters c on c.id=n.chapter_id join themes t on t.id=c.theme_id join domains d on d.id=t.domain_id where i.knowledge_node_id=n.id and i.interaction_type='short_answer' and d.sort_order<>4`);
- await assert.rejects(ensure('2040-05-30'),/No valid 7-domain interaction assignment with 3 QCM, 2 TRUE_FALSE and 2 SHORT_ANSWER/);
+ await assert.rejects(ensure('2040-05-30'),/No valid 7-domain interaction assignment with 4 QCM, 2 TRUE_FALSE and 1 SHORT_ANSWER/);
+ assert.equal(Number(await sql(`select count(*) from daily_challenges_v1 where challenge_date='2040-05-30'`)),0,'failed generation is atomic');
  // Restore the fixture for the independent concurrency cases.
  await sql(`update interactions set validation_status='validated' where interaction_type in ('qcm','true_false','short_answer')`);
  const concurrentDate='2040-06-01';const ids=await Promise.all(Array.from({length:16},()=>ensure(concurrentDate)));assert.equal(new Set(ids).size,1,'same-date ensure converges to one challenge id');
- const ch=ids[0],qs=await getQuestions(ch);assert.equal(qs.length,7);assert.deepEqual(qs.map(q=>q.position),[1,2,3,4,5,6,7]);assert.equal(new Set(qs.map(q=>q.domain)).size,7);assert.equal(new Set(qs.map(q=>q.node)).size,7);assert.equal(new Set(qs.map(q=>q.interaction)).size,7);assert.deepEqual(qs.reduce((a,q)=>(a[q.type]++,a),{qcm:0,true_false:0,short_answer:0}),{qcm:3,true_false:2,short_answer:2});
+ const ch=ids[0],qs=await getQuestions(ch);assert.equal(qs.length,7);assert.deepEqual(qs.map(q=>q.position),[1,2,3,4,5,6,7]);assert.equal(new Set(qs.map(q=>q.domain)).size,7);assert.equal(new Set(qs.map(q=>q.node)).size,7);assert.equal(new Set(qs.map(q=>q.interaction)).size,7);assert.deepEqual(qs.reduce((a,q)=>(a[q.type]++,a),{qcm:0,true_false:0,short_answer:0}),{qcm:4,true_false:2,short_answer:1});
  const counts=JSON.parse(await sql(`select jsonb_build_object('challenges',(select count(*) from daily_challenges_v1 where challenge_date='${concurrentDate}'),'questions',(select count(*) from daily_challenge_questions_v1 where challenge_id='${ch}'),'solutions',(select count(*) from daily_challenge_question_solutions_v1 s join daily_challenge_questions_v1 q on q.id=s.question_id where q.challenge_id='${ch}'))`));assert.deepEqual(counts,{challenges:1,questions:7,solutions:7});
  const otherIds=await Promise.all([ensure('2040-06-02'),ensure('2040-06-03')]);assert.equal(new Set(otherIds).size,2);
  const runRows=await Promise.all(Array.from({length:16},()=>start(concurrentDate).then(JSON.parse)));assert.equal(new Set(runRows.map(x=>x.runId)).size,1,'concurrent starts converge');const run=runRows[0].runId;assert.ok(runRows.every(x=>x.status==='active'));
+ const secondActor='70000000-0000-0000-0000-000000000002';
+ await sql(`insert into auth.users(id) values('${secondActor}')`);
+ const secondRun=JSON.parse(await sql(roleCall(`select public.start_daily_challenge_v1('${secondActor}','${concurrentDate}')`))).runId;
+ assert.notEqual(secondRun,run);
+ assert.equal(await sql(`select challenge_id from daily_challenge_runs_v1 where id='${secondRun}'`),ch,'all players share one daily challenge');
+ assert.deepEqual(await getQuestions(ch),qs);
  const active=await state(concurrentDate);const privateNames=/solution|correct_answer|correctAnswer|is_correct|isCorrect|explanation|accepted_answers|expected_answer/i;assert.equal(privateNames.test(JSON.stringify(active)),false,'active state contains no solution fields');await assert.rejects(result(run),/Not completed/);
  // First-writer-wins under simultaneous distinct Q1 submissions. The request that lost delivery is retried.
  const q1=qs[0].id;const race=await Promise.allSettled(Array.from({length:12},(_,i)=>answer(run,q1,{selected_option:i%2?'a':'b'},i%2===0)));assert.ok(race.some(r=>r.status==='fulfilled'));assert.equal(Number(await sql(`select count(*) from daily_challenge_answers_v1 where run_id='${run}' and question_id='${q1}'`)),1);const first=JSON.parse(await sql(`select user_answer from daily_challenge_answers_v1 where run_id='${run}' and question_id='${q1}'`));await answer(run,q1,first,true);assert.equal(Number(await sql(`select count(*) from daily_challenge_answers_v1 where run_id='${run}' and question_id='${q1}'`)),1);
@@ -53,6 +99,13 @@ try{
  const history=JSON.parse(await sql(roleCall(`select public.get_daily_challenge_history_v1('${actor}','2051-01-02')`)));assert.equal(history.length,7);assert.ok(history.every((row,index)=>!index||history[index-1].challengeDate>=row.challengeDate));assert.deepEqual(Object.keys(history[0]).sort(),['answers','challengeDate']);
  // Check RPC ACL/security metadata and that no Learning/economy rows were written.
  const sec=await sql(`select jsonb_build_object('definer',p.prosecdef,'searchPath',p.proconfig,'serviceExecute',has_function_privilege('service_role',p.oid,'execute'),'anonExecute',has_function_privilege('anon',p.oid,'execute'),'authExecute',has_function_privilege('authenticated',p.oid,'execute')) from pg_proc p where p.oid='public.ensure_daily_challenge_v1(date)'::regprocedure`);const secObj=JSON.parse(sec);assert.equal(secObj.definer,true);assert.deepEqual(secObj.searchPath,['search_path=""']);assert.equal(secObj.serviceExecute,true);assert.equal(secObj.anonExecute,false);assert.equal(secObj.authExecute,false);
+ const helperSecurity=JSON.parse(await sql(`select jsonb_build_object('definer',p.prosecdef,'config',p.proconfig,'anon',has_function_privilege('anon',p.oid,'execute'),'auth',has_function_privilege('authenticated',p.oid,'execute'),'service',has_function_privilege('service_role',p.oid,'execute')) from pg_proc p where p.oid='public.resolve_daily_challenge_selection_difficulty_v1_1(date,uuid[],integer,integer,integer,integer,uuid[],uuid[],jsonb,integer)'::regprocedure`));
+ assert.deepEqual(helperSecurity,{definer:true,config:['search_path=""'],anon:false,auth:false,service:false});
+ for(const role of ['anon','authenticated'])await assert.rejects(sql(`set role ${role}; select public.ensure_daily_challenge_v1('2040-07-01')`),/permission denied/);
+ assert.equal(await ensure(legacyDate),legacyChallenge);
+ assert.deepEqual(await getQuestions(legacyChallenge),legacyQuestions,'legacy snapshots survive later catalogue and selection changes');
+ assert.deepEqual(await state(legacyDate),legacyState);
+ assert.deepEqual(await result(oldCompletedRun),oldResult);
  const learning=await sql(`select jsonb_build_object('attempts',(select count(*) from attempts),'xp',(select count(*) from xp_events),'streak',(select count(*) from user_streaks),'leaguePoints',(select count(*) from league_point_events),'globalRatings',(select count(*) from user_global_ratings),'domainRatings',(select count(*) from user_domain_ratings),'ratingHistory',(select count(*) from user_rating_history),'sessions',(select count(*) from learning_sessions),'runs',(select count(*) from mission_runs),'knowledge',(select count(*) from user_knowledge_states))`);assert.equal(learning,learningBefore,'all existing Learning/economy table snapshots remain identical');
- console.log('Daily Challenge PostgreSQL: migration replay, exact 3/2/2 snapshots, 16-way ensure/start/answer/final races, ordering, retries, result privacy, SECURITY DEFINER ACL and Learning neutrality passed.');
+ console.log('Daily Challenge PostgreSQL: migration replay, historical 3/2/2 preservation, exact 4/2/1 snapshots, easy priority and progressive fallback, 16-way ensure/start/answer/final races, ordering, retries, result privacy, SECURITY DEFINER ACL and Learning neutrality passed.');
 }finally{if(containerStarted){try{await docker(['stop',name])}catch{}}}
