@@ -46,7 +46,7 @@ async function HomeContent() {
       dailyChallenge = { status: "completed", score: summary.score, medal: summary.medal === "gold" ? "Or" : summary.medal === "silver" ? "Argent" : summary.medal === "bronze" ? "Bronze" : null };
     } catch { dailyChallenge = { status: "unavailable" }; }
   }
-  return <><RewardCelebrationHostV1 /><HomeOverview progression={player} hasActiveSession={hasActiveSession} dailyChallenge={dailyChallenge} yesterdayPodium={<Suspense fallback={<p role="status" className="text-sm text-muted-foreground">Chargement du podium…</p>}><YesterdayLeaderboardV13 compact /></Suspense>} /></>;
+  return <><RewardCelebrationHostV1 /><HomeOverview progression={player} hasActiveSession={hasActiveSession} dailyChallenge={dailyChallenge} yesterdayPodium={<Suspense fallback={<p role="status" className="text-sm text-muted-foreground">Chargement du podium…</p>}><YesterdayLeaderboardV13 compact embedded /></Suspense>} /></>;
 }
 
 export default function ProtectedPage() {

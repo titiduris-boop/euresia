@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/button";
 
 type DailyChallengeStatus = "available" | "active" | "completed" | "unavailable";
 
-export function DailyChallengeCardV1({ status = "available", score, medal }: { status?: string; score?: number; medal?: string | null }) {
+export function DailyChallengeCardV1({ status = "available", score, medal, embedded = false }: { status?: string; score?: number; medal?: string | null; embedded?: boolean }) {
   const normalizedStatus: DailyChallengeStatus = ["available", "active", "completed", "unavailable"].includes(status)
     ? status as DailyChallengeStatus
     : "available";
@@ -19,10 +19,11 @@ export function DailyChallengeCardV1({ status = "available", score, medal }: { s
   const rewardMedal = normalizedStatus === "completed" && ["Or", "Argent", "Bronze"].includes(medal ?? "") ? medal : null;
   const medalTone = rewardMedal === "Or" ? "gold" : rewardMedal === "Argent" ? "silver" : rewardMedal === "Bronze" ? "bronze" : null;
   const isUnavailable = normalizedStatus === "unavailable";
+  const Container = embedded ? "section" : Card;
 
   return (
-    <Card
-      className={`daily-challenge-card-v2 flex flex-col gap-3 p-3 sm:grid sm:grid-cols-[minmax(0,1fr)_auto] sm:items-center sm:gap-x-5 sm:gap-y-2 sm:p-4 ${isUnavailable ? "daily-challenge-card-unavailable" : ""} ${normalizedStatus === "completed" ? "daily-challenge-card-completed" : normalizedStatus === "active" ? "daily-challenge-card-active" : normalizedStatus === "available" ? "daily-challenge-card-available" : ""}`}
+    <Container
+      className={`${embedded ? "home-daily-challenge-header p-4 sm:p-5" : "daily-challenge-card-v2 p-3 sm:p-4"} flex flex-col gap-3 sm:grid sm:grid-cols-[minmax(0,1fr)_auto] sm:items-center sm:gap-x-5 sm:gap-y-2 ${!embedded && isUnavailable ? "daily-challenge-card-unavailable" : ""} ${embedded ? "" : normalizedStatus === "completed" ? "daily-challenge-card-completed" : normalizedStatus === "active" ? "daily-challenge-card-active" : normalizedStatus === "available" ? "daily-challenge-card-available" : ""}`}
       aria-label="Défi du jour"
     >
       <div className="flex min-w-0 flex-col gap-2 sm:col-start-1 sm:row-span-2">
@@ -70,6 +71,6 @@ export function DailyChallengeCardV1({ status = "available", score, medal }: { s
           <Link href="/protected/daily-challenge">{cta}<ArrowRight className="ml-1 size-4" aria-hidden="true" /></Link>
         </Button>
       </div>
-    </Card>
+    </Container>
   );
 }

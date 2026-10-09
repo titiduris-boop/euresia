@@ -98,7 +98,9 @@ assert.equal((html.match(/scope="row"/g) ?? []).length, 10, "dedicated view pres
 assert.equal((html.match(/daily-leaderboard-finalist/g) ?? []).length, 3, "dedicated view includes podium");
 assert.doesNotMatch(html, /masqu|checkbox|PRIVATE_|private-authenticated-actor/);
 const legacy = projectYesterdayLeaderboardV13({ ...payload, top: [{ ...rows[0], username: null }] }, date);
-assert.match(renderToStaticMarkup(React.createElement(YesterdayLeaderboardViewV13, { board: legacy, compact: true })), /Joueur sans pseudonyme/);
+const legacyHome = renderToStaticMarkup(React.createElement(YesterdayLeaderboardViewV13, { board: legacy, compact: true, embedded: true }));
+assert.match(legacyHome, /Explorateur/);assert.doesNotMatch(legacyHome, /Joueur sans pseudonyme|daily-leaderboard-card|PRIVATE_|email|[a-f0-9]{8}-[a-f0-9]{4}-/);
+assert.match(renderToStaticMarkup(React.createElement(YesterdayLeaderboardViewV13, { board: legacy })), /Joueur sans pseudonyme/);
 const compact = renderToStaticMarkup(React.createElement(YesterdayLeaderboardViewV13, { board: publicBoard, compact: true }));
 assert.equal((compact.match(/daily-leaderboard-finalist/g) ?? []).length, 3);
 assert.doesNotMatch(compact, /<table/);
@@ -106,6 +108,19 @@ assert.match(compact, /Voir le classement complet/);
 assert.match(compact, /href="\/protected\/daily-challenge\/leaderboard"/);
 assert.match(compact, /Player0/);assert.match(compact, /Player1/);assert.match(compact, /Player2/);
 assert.match(compact, /Ex æquo/);
+const { DailyChallengeCardV1 } = await import("../components/daily-challenge/daily-challenge-card-v1.tsx");
+const challengeHtml = renderToStaticMarkup(React.createElement(DailyChallengeCardV1, { status: "completed", score: 850, medal: "Or", embedded: true }));
+assert.match(challengeHtml, /<section/);assert.doesNotMatch(challengeHtml, /euresia-card/);
+for (const text of ["DÉFI DU JOUR", "7 questions, 7 domaines", "Terminé", "Voir le résultat", "850", "Médaille Or"]) assert.ok(challengeHtml.includes(text));
+for (const [status, cta] of [["available", "Jouer"], ["active", "Reprendre"], ["unavailable", "Réessayer"]]) {
+ const rendered = renderToStaticMarkup(React.createElement(DailyChallengeCardV1, { status, embedded: true }));
+ assert.ok(rendered.includes(cta));assert.match(rendered, /href="\/protected\/daily-challenge"/);
+}
+state.fail = true;
+const embeddedError = renderToStaticMarkup(await YesterdayLeaderboardV13({ compact: true, embedded: true }));
+assert.match(embeddedError, /momentanément indisponible/);assert.match(embeddedError, /Voir le classement complet/);
+assert.doesNotMatch(embeddedError, /daily-leaderboard-card|private database error/);
+state.fail = false;
 for (const [scores, expectedRanks] of [
  [[], []], [[7], [1]], [[7, 6], [1, 2]], [[7, 7, 6], [1, 1, 3]], [[7, 6, 6], [1, 2, 2]],
 ] as [number[], number[]][]) {
@@ -114,7 +129,7 @@ for (const [scores, expectedRanks] of [
   personal: players.length ? { ...players[0], inTopTen: true } : null }, date);
  assert.deepEqual(board.top.map(player => player.rank), expectedRanks);
  for (const compact of [true, false]) {
-  const rendered = renderToStaticMarkup(React.createElement(YesterdayLeaderboardViewV13, { board, compact }));
+  const rendered = renderToStaticMarkup(React.createElement(YesterdayLeaderboardViewV13, { board, compact, embedded: compact }));
   assert.equal((rendered.match(/daily-leaderboard-finalist/g) ?? []).length, players.length);
   assert.match(rendered, new RegExp(`${players.length} participant`));
   assert.doesNotMatch(rendered, /PRIVATE_|email|[a-f0-9]{8}-[a-f0-9]{4}-|masqu|checkbox/);
@@ -123,6 +138,8 @@ for (const [scores, expectedRanks] of [
    assert.doesNotMatch(rendered, /daily-leaderboard-podium|<table/);
   } else {
    assert.match(rendered, new RegExp(`data-count="${players.length}"`));
+   if (compact) assert.match(rendered, /data-premium="true"/);
+   else assert.doesNotMatch(rendered, /data-premium="true"|home-podium-decoration/);
    for (const [i, player] of players.entries()) {
     const tie = players.filter(other => other.rank === player.rank).length > 1;
     assert.ok(rendered.includes(`aria-label="Rang ${player.rank}${tie ? ", ex æquo" : ""}"`));
