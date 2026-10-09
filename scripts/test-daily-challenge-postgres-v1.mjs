@@ -144,6 +144,8 @@ try{
  assert.deepEqual(await getQuestions(legacyChallenge),legacyQuestions,'legacy snapshots survive later catalogue and selection changes');
  assert.deepEqual(await state(legacyDate),legacyState);
  assert.deepEqual(await result(oldCompletedRun),oldResult);
+ await docker(['exec',name,'psql','-U','postgres','-d','postgres','-v','ON_ERROR_STOP=1','-f','/workspace/supabase/migrations/20261009140000_daily_challenge_yesterday_leaderboard_v1_3.sql']);
+ await docker(['exec',name,'psql','-U','postgres','-d','postgres','-v','ON_ERROR_STOP=1','-f','/workspace/scripts/test-daily-challenge-leaderboard-v1-3.sql']);
  const learning=await sql(`select jsonb_build_object('attempts',(select count(*) from attempts),'xp',(select count(*) from xp_events),'streak',(select count(*) from user_streaks),'leaguePoints',(select count(*) from league_point_events),'globalRatings',(select count(*) from user_global_ratings),'domainRatings',(select count(*) from user_domain_ratings),'ratingHistory',(select count(*) from user_rating_history),'sessions',(select count(*) from learning_sessions),'runs',(select count(*) from mission_runs),'knowledge',(select count(*) from user_knowledge_states))`);assert.equal(learning,learningBefore,'all existing Learning/economy table snapshots remain identical');
- console.log('Daily Challenge PostgreSQL: V1/V1.1 preservation, V1.2 exact balance, crossed constraints, decimal fallback, 21,000-row stress, 16-way ensure/start/answer/final races, privacy, SECURITY DEFINER ACL and Learning neutrality passed.');
+ console.log('Daily Challenge PostgreSQL: V1/V1.1 preservation, V1.2 balance, V1.3 leaderboard/privacy/DST, concurrency, SECURITY DEFINER ACL and Learning neutrality passed.');
 }finally{if(containerStarted){try{await docker(['stop',name])}catch{}}}
