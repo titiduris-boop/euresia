@@ -9,8 +9,9 @@ const baseline = '8f5f5517a2a5cf9824e76284fcd8abfa9f62525f';
 const initialFiles = execFileSync('git', ['ls-tree', '-r', '--name-only', baseline, 'content/nodes'], {encoding:'utf8'}).trim().split('\n');
 assert.equal(initialFiles.length, 50);
 const catalogue = loadContentCatalog();
+const normalizeFilePath = (file: string) => file.replaceAll('\\', '/');
 for (const file of initialFiles) {
-  const entry = catalogue.find(entry => entry.file.endsWith(file));
+  const entry = catalogue.find(entry => normalizeFilePath(entry.file).endsWith(normalizeFilePath(file)));
   assert.ok(entry, `Existing node retained: ${file}`);
   const old = JSON.parse(execFileSync('git', ['show', `${baseline}:${file}`], {encoding:'utf8'}));
   const node = entry.content;

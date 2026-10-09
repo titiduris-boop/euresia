@@ -1,6 +1,7 @@
 import { buildFactorySteps, editorialErrors, factoryMissionErrors } from "./content/mission-factory-v1.mjs";
 import { loadContentCatalog } from "./content/catalog-v2.mjs";
 import { auditQuality } from "./content/quality-gates-v2.mjs";
+import { parseOnlySlugs, selectMissionContent } from "./content/mission-selection-v1.mjs";
 import fs from "node:fs";
 import path from "node:path";
 import { isDeepStrictEqual } from "node:util";
@@ -30,13 +31,15 @@ import {
 //
 // node scripts/sync-missions.mjs --dry-run
 // node scripts/sync-missions.mjs --sync
+// Optional in either mode: --only-slugs=slug1,slug2,...
 //
 // Safe to run repeatedly.
 // ============================================================
 
+const argv = process.argv.slice(2);
 const args =
   new Set(
-    process.argv.slice(2),
+    argv,
   );
 
 const dryRun =
@@ -54,8 +57,8 @@ if (
     [
       "",
       "Usage:",
-      "  node scripts/sync-missions.mjs --dry-run",
-      "  node scripts/sync-missions.mjs --sync",
+      "  node scripts/sync-missions.mjs --dry-run [--only-slugs=slug1,slug2,...]",
+      "  node scripts/sync-missions.mjs --sync [--only-slugs=slug1,slug2,...]",
       "",
     ].join("\n"),
   );
@@ -66,6 +69,14 @@ if (
 // ------------------------------------------------------------
 // Environment
 // ------------------------------------------------------------
+
+let onlySlugs;
+try {
+  onlySlugs = parseOnlySlugs(argv);
+} catch (error) {
+  console.error(error.message);
+  process.exit(1);
+}
 
 try {
   if (
@@ -228,7 +239,7 @@ if (
   process.exit(1);
 }
 
-const approvedContent =
+const catalog =
   findJsonFiles(
     CONTENT_ROOT,
   )
@@ -241,14 +252,15 @@ const approvedContent =
             filePath,
           ),
       }),
-    )
-    .filter(
-      ({ content }) =>
-        content
-          .editorial_review
-          ?.status ===
-        "approved",
     );
+
+let approvedContent;
+try {
+  approvedContent = selectMissionContent(catalog, onlySlugs);
+} catch (error) {
+  console.error(error.message);
+  process.exit(1);
+}
 
 if (
   approvedContent.length ===
@@ -267,7 +279,9 @@ if (
 
 // Fail before any database request/write if approved content has hard errors.
 const quality = auditQuality(loadContentCatalog().map(entry => entry.content));
-const hardErrors = quality.issues.filter(issue => issue.severity === "ERROR" && issue.status === "approved");
+const selectedSlugs = onlySlugs === null ? null : new Set(onlySlugs);
+const hardErrors = quality.issues.filter(issue => issue.severity === "ERROR" && issue.status === "approved"
+  && (selectedSlugs === null || selectedSlugs.has(issue.slug)));
 if (hardErrors.length) {
   console.error(hardErrors.map(issue => `${issue.slug}: ${issue.code}: ${issue.message}`).join("\n"));
   process.exit(1);
@@ -319,6 +333,7 @@ console.log(
 console.log(
   `Approved content: ${approvedContent.length}`,
 );
+if (onlySlugs !== null) console.log(`Only slugs: ${onlySlugs.join(",")}`);
 
 console.log("");
 
