@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { gradeLevels } from './test-daily-challenge-selection-v1-2.mjs';
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
 const exec=promisify(execFile), root=process.cwd(), name=`euresia-daily-pg-${process.pid}`;
@@ -56,6 +57,43 @@ try{
  await sql(`update interactions set base_difficulty=case when interaction_type='short_answer' then 3 else 1 end`);
  assert.equal((await difficulties(await ensure('2040-04-20'))).filter(d=>d===3).length,1);
  await sql(`update interactions i set base_difficulty=n.base_difficulty from knowledge_nodes n where n.id=i.knowledge_node_id`);
+ // V1.2 must preserve all existing V1 and V1.1 challenge data and security.
+ const v11Questions=await getQuestions(easyChallenge),beforeV12=await historicalSnapshot(),securityV12=await securitySnapshot();
+ await docker(['exec',name,'psql','-U','postgres','-d','postgres','-v','ON_ERROR_STOP=1','-f','/workspace/supabase/migrations/20261009130000_daily_challenge_balanced_levels_v1_2.sql']);
+ assert.equal(await historicalSnapshot(),beforeV12);assert.equal(await securitySnapshot(),securityV12);
+ assert.equal(await ensure('2040-04-01'),easyChallenge);assert.deepEqual(await getQuestions(easyChallenge),v11Questions);
+ const balanced=async date=>{const id=await ensure(date);const qs=await getQuestions(id);assert.equal(qs.length,7);assert.equal(new Set(qs.map(q=>q.domain)).size,7);assert.equal(new Set(qs.map(q=>q.node)).size,7);assert.equal(new Set(qs.map(q=>q.interaction)).size,7);assert.deepEqual(qs.reduce((a,q)=>(a[q.type]++,a),{qcm:0,true_false:0,short_answer:0}),{qcm:4,true_false:2,short_answer:1});return {id,qs,levels:await difficulties(id)}};
+ const assertExact=levels=>assert.deepEqual([...levels].sort((a,b)=>a-b),[1,1,1,2,2,4,5]);
+ assertExact((await balanced('2040-04-21')).levels);
+ assert.equal(await resolve('2040-04-22'),await resolve('2040-04-22'),'V1.2 is deterministic before persistence');
+ // Only domain 1 can provide level 5; reserve it globally, regardless of domain order.
+ await sql(`update interactions i set validation_status='draft' from knowledge_nodes n join chapters c on c.id=n.chapter_id join themes t on t.id=c.theme_id join domains d on d.id=t.domain_id where i.knowledge_node_id=n.id and i.base_difficulty=5 and d.sort_order<>1`);
+ const scarce=await balanced('2040-04-22');assertExact(scarce.levels);
+ const five=scarce.qs[scarce.levels.indexOf(5)];
+ assert.equal(Number(await sql(`select d.sort_order from knowledge_nodes n join chapters c on c.id=n.chapter_id join themes t on t.id=c.theme_id join domains d on d.id=t.domain_id where n.id='${five.node}'`)),1);
+ // Crossed quotas force level-5/free answer, level-4/true-false, level-2/true-false.
+ await sql(`update interactions i set validation_status=case when (d.sort_order=1 and i.interaction_type='short_answer' and i.base_difficulty=5) or (d.sort_order=2 and i.interaction_type='true_false' and i.base_difficulty=4) or (d.sort_order=3 and i.interaction_type='true_false' and i.base_difficulty=2) or (d.sort_order>3 and i.interaction_type='qcm' and i.base_difficulty in (1,2)) then 'validated' else 'draft' end from knowledge_nodes n join chapters c on c.id=n.chapter_id join themes t on t.id=c.theme_id join domains d on d.id=t.domain_id where i.knowledge_node_id=n.id`);
+ assertExact((await balanced('2040-04-23')).levels);
+ await sql(`update interactions set validation_status='validated' where interaction_type in ('qcm','true_false','short_answer')`);
+ await sql(`update interactions set validation_status='draft' where base_difficulty=5`);
+ const fallback=await balanced('2040-04-24');assert.deepEqual(gradeLevels(fallback.levels),{missed:1,distance:1});
+ assert.deepEqual(await balanced('2040-04-24'),fallback);
+ assert.equal(await resolve('2040-04-25'),await resolve('2040-04-25'));
+ // Exercise fractional values without changing the existing numeric schema.
+ await sql(`update interactions set validation_status='validated',base_difficulty=case base_difficulty when 2 then 2.5 when 4 then 3.5 else base_difficulty end; update interactions set validation_status='draft' where base_difficulty=3`);
+ const fractional=await balanced('2040-04-26');assert.deepEqual(gradeLevels(fractional.levels),{missed:3,distance:1.5});
+ assert.ok(fractional.levels.some(d=>!Number.isInteger(d)));
+ await sql(`update interactions i set base_difficulty=n.base_difficulty,validation_status='validated' from knowledge_nodes n where n.id=i.knowledge_node_id`);
+ const previous=await balanced('2041-04-27'),previousNodeIds=new Set(previous.qs.map(q=>q.node));
+ const fresh=await balanced('2041-04-28');assertExact(fresh.levels);
+ assert.ok(fresh.qs.every(q=>!previousNodeIds.has(q.node)));
+ // Benchmark inside PostgreSQL, excluding Docker and psql startup time.
+ // Add 21,000 valid interactions to the disposable catalogue. Domain membership
+ // is unchanged, keeping the representative and DP state bounds stable.
+ await sql(`with copies as (insert into interactions(knowledge_node_id,interaction_type,prompt,public_payload,base_difficulty,validation_status) select i.knowledge_node_id,i.interaction_type,i.prompt,i.public_payload,i.base_difficulty,i.validation_status from interactions i cross join generate_series(1,100) copy where i.prompt like 'Question %' returning id,knowledge_node_id,interaction_type) insert into interaction_solutions(interaction_id,solution_payload,explanation) select copies.id,case copies.interaction_type when 'qcm' then '{"correct_option_id":"a"}'::jsonb when 'true_false' then '{"value":true}'::jsonb else '{"accepted_answers":["answer"]}'::jsonb end,'Stress fixture' from copies`);
+ const measured=Number(await sql(`select extract(epoch from (clock_timestamp()-began))*1000 from (select clock_timestamp() began offset 0) timer cross join lateral (select public.ensure_daily_challenge_v1('2041-04-29') where timer.began is not null offset 0) generated`));
+ assert.ok(measured<5000,'SQL generation must finish in under five seconds');
+ console.log('V1.2 PostgreSQL generation: '+measured.toFixed(1)+'ms');
  const learningBefore=await sql(`select jsonb_build_object('attempts',(select count(*) from attempts),'xp',(select count(*) from xp_events),'streak',(select count(*) from user_streaks),'leaguePoints',(select count(*) from league_point_events),'globalRatings',(select count(*) from user_global_ratings),'domainRatings',(select count(*) from user_domain_ratings),'ratingHistory',(select count(*) from user_rating_history),'sessions',(select count(*) from learning_sessions),'runs',(select count(*) from mission_runs),'knowledge',(select count(*) from user_knowledge_states))`);
  const catalogDates=['2026-10-07','2026-10-08','2026-10-09','2026-11-01','2027-01-01'];
  for(const date of catalogDates){const id=await ensure(date);assert.equal(await ensure(date),id);const selected=await getQuestions(id);assert.equal(selected.length,7);assert.equal(new Set(selected.map(q=>q.domain)).size,7);assert.equal(new Set(selected.map(q=>q.node)).size,7);assert.deepEqual(selected.reduce((a,q)=>(a[q.type]++,a),{qcm:0,true_false:0,short_answer:0}),{qcm:4,true_false:2,short_answer:1});if(date===catalogDates[0]){const interaction=selected[0].interaction;await sql(`update interactions set prompt='Catalog changed later' where id='${interaction}'`);assert.deepEqual(await getQuestions(id),selected)}}
@@ -107,5 +145,5 @@ try{
  assert.deepEqual(await state(legacyDate),legacyState);
  assert.deepEqual(await result(oldCompletedRun),oldResult);
  const learning=await sql(`select jsonb_build_object('attempts',(select count(*) from attempts),'xp',(select count(*) from xp_events),'streak',(select count(*) from user_streaks),'leaguePoints',(select count(*) from league_point_events),'globalRatings',(select count(*) from user_global_ratings),'domainRatings',(select count(*) from user_domain_ratings),'ratingHistory',(select count(*) from user_rating_history),'sessions',(select count(*) from learning_sessions),'runs',(select count(*) from mission_runs),'knowledge',(select count(*) from user_knowledge_states))`);assert.equal(learning,learningBefore,'all existing Learning/economy table snapshots remain identical');
- console.log('Daily Challenge PostgreSQL: migration replay, historical 3/2/2 preservation, exact 4/2/1 snapshots, easy priority and progressive fallback, 16-way ensure/start/answer/final races, ordering, retries, result privacy, SECURITY DEFINER ACL and Learning neutrality passed.');
+ console.log('Daily Challenge PostgreSQL: V1/V1.1 preservation, V1.2 exact balance, crossed constraints, decimal fallback, 21,000-row stress, 16-way ensure/start/answer/final races, privacy, SECURITY DEFINER ACL and Learning neutrality passed.');
 }finally{if(containerStarted){try{await docker(['stop',name])}catch{}}}
