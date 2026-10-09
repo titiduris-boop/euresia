@@ -1,0 +1,108 @@
+{
+  "schema_version": "2.0",
+  "slug": "architecture-gothique-caracteristiques",
+  "title": "Les caractéristiques de l’architecture gothique",
+  "domain": "Arts & Culture",
+  "theme": "Architecture",
+  "chapter": "Architecture gothique",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 2,
+  "importance": 4,
+  "core_idea": "L’architecture gothique associe notamment l’arc brisé, la voûte sur croisées d’ogives et les arcs-boutants pour élever les bâtiments et ouvrir davantage les murs.",
+  "explanation": "À partir du XIIe siècle, des innovations constructives combinées permettent de répartir les charges des voûtes sur des supports plus précis et de contrebuter les poussées vers l’extérieur. L’arc brisé s’adapte à des ouvertures de hauteurs variées ; les nervures de la voûte organisent le report des charges vers les piliers ; les arcs-boutants transmettent une partie des poussées aux contreforts extérieurs. Ces solutions ont permis, dans de nombreux édifices, des murs moins massifs, de plus grandes fenêtres et l’emploi de vitraux. Les bâtiments gothiques varient toutefois selon les régions et les périodes.",
+  "context": "L’abbatiale de Saint-Denis, reconstruite sous l’abbé Suger au XIIe siècle, est un jalon important dans le développement de l’architecture gothique, mais le style s’est formé progressivement et n’est pas l’œuvre d’un seul bâtiment.",
+  "why_it_matters": "Ces caractéristiques permettent de reconnaître le gothique et de comprendre comment des choix techniques ont transformé l’espace et la lumière dans les églises médiévales.",
+  "memory_hook": "Gothique : arc brisé, ogives, arcs-boutants et grandes fenêtres.",
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  },
+  "sources": [
+    {
+      "title": "The Gothic style – an introduction",
+      "publisher": "Victoria and Albert Museum",
+      "url": "https://www.vam.ac.uk/articles/the-gothic-style-an-introduction",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Gothic Art",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/fr/essays/gothic-art",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Gothic architecture",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/art/Gothic-architecture",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "architecture-gothique-caracteristiques-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Quel élément permet de transmettre vers l’extérieur une partie des poussées d’une voûte gothique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L’arc-boutant"
+        },
+        {
+          "id": "b",
+          "text": "Le chapiteau ionique"
+        },
+        {
+          "id": "c",
+          "text": "Le fronton triangulaire"
+        },
+        {
+          "id": "d",
+          "text": "Le tambour de colonne"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "L’arc-boutant reporte une partie des poussées vers un support extérieur, souvent un contrefort."
+    },
+    {
+      "slug": "architecture-gothique-caracteristiques-vf",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "L’architecture gothique a souvent permis d’ouvrir de plus grandes fenêtres dans les murs.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Le système structurel gothique a permis, dans de nombreux édifices, d’alléger les murs et d’agrandir les ouvertures."
+    },
+    {
+      "slug": "architecture-gothique-caracteristiques-short",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": "Citez deux éléments caractéristiques de l’architecture gothique.",
+      "solution": {
+        "accepted_answers": [
+          "arc brisé et arc-boutant",
+          "arc brisé et voûte sur croisées d’ogives",
+          "voûte sur croisées d’ogives et arc-boutant",
+          "arc-boutant et ogive",
+          "arc brisé, ogives"
+        ]
+      },
+      "correction": "Parmi les éléments caractéristiques figurent l’arc brisé, la voûte sur croisées d’ogives et l’arc-boutant."
+    }
+  ],
+  "key_points": [
+    "L’arc brisé est une forme caractéristique du gothique.",
+    "Les nervures des voûtes guident les charges vers des supports.",
+    "Les arcs-boutants contrebutent les poussées vers l’extérieur.",
+    "Ces techniques peuvent permettre de plus grandes ouvertures et davantage de vitraux."
+  ],
+  "connections": [],
+  "common_misconception": {
+    "claim": "Les cathédrales gothiques tiennent debout uniquement grâce à leurs arcs-boutants.",
+    "correction": "La stabilité repose sur un système combiné de voûtes, nervures, piliers, contreforts et, selon les édifices, arcs-boutants."
+  }
+}
