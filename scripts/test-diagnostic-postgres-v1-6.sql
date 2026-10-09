@@ -86,7 +86,7 @@ create function pg_temp.plan_for(p_count int,p_offset int default 0) returns jso
  chosen as(select *,row_number() over(order by ix,sort_order) pos from candidates where ix>p_offset order by ix,sort_order limit p_count)
  select jsonb_agg(jsonb_build_object('position',pos,'interaction_id',id,'domain_id',domain_id,'target_difficulty',base_difficulty,'selection_reason','Test v1.6') order by pos) from chosen
 $$;
-do $$declare actor uuid:='76000000-0000-0000-000000000003';run uuid;deep uuid;plan jsonb;frozen jsonb;done timestamptz;alias_q uuid;begin
+do $$declare actor uuid:='76000000-0000-0000-0000-000000000003';run uuid;deep uuid;plan jsonb;frozen jsonb;done timestamptz;alias_q uuid;begin
  begin perform public.ensure_diagnostic_run_v1_6(actor,'deep');raise exception 'Deep allowed too early';exception when raise_exception then if sqlerrm<>'Initial analysis required' then raise;end if;end;
  run:=(public.ensure_diagnostic_run_v1_6(actor,'initial')->>'id')::uuid;
  plan:=pg_temp.plan_for(10);

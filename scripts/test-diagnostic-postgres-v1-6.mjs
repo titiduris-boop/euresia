@@ -1,6 +1,8 @@
 import assert from 'node:assert/strict';
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
+import { checkDiagnosticFixtureUuidsV1_6 } from './test-diagnostic-fixture-uuids-v1-6.mjs';
+checkDiagnosticFixtureUuidsV1_6(); // Fail before Docker, even when PostgreSQL is unavailable locally.
 const exec=promisify(execFile),name=`euresia-diagnostic-pg-${process.pid}`;
 async function docker(args,options={}){return (await exec('docker',args,{maxBuffer:8*1024*1024,...options})).stdout.trim();}
 async function waitPostgres(){
