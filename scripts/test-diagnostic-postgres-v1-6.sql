@@ -9,7 +9,28 @@ grant usage on schema public,auth to authenticated,service_role;
 \i /workspace/supabase/migrations/20260928125140_core_foundation.sql
 \i /workspace/supabase/migrations/20260928130051_learning_state_foundation.sql
 \i /workspace/supabase/migrations/20260928132024_interaction_security_foundation.sql
+-- Mission foundation extends the original Nantes node and QCM; replay their
+-- actual historical seed instead of manufacturing a row to satisfy the FK.
+\i /workspace/supabase/migrations/20260928133416_seed_first_learning_content.sql
+do $$begin
+ if not exists(
+  select 1 from public.knowledge_nodes n
+  join public.chapters c on c.id=n.chapter_id
+  join public.themes t on t.id=c.theme_id
+  join public.domains d on d.id=t.domain_id
+  join public.interactions i on i.knowledge_node_id=n.id
+  join public.interaction_solutions s on s.interaction_id=i.id
+  where n.id='33333333-3333-4333-8333-333333333333'
+   and n.slug='edit-de-nantes-henri-iv-1598' and d.slug='history'
+   and i.id='44444444-4444-4444-8444-444444444444' and i.interaction_type='qcm'
+ ) then raise exception 'Historical first-learning-content seed incomplete before Mission foundation';end if;
+end $$;
 \i /workspace/supabase/migrations/20260928171801_mission_foundation.sql
+do $$begin
+ if (select count(*) from public.mission_steps where mission_id='77777777-7777-4777-8777-777777777777')<>4
+  or (select count(*) from public.interactions where knowledge_node_id='33333333-3333-4333-8333-333333333333')<>3
+ then raise exception 'Historical first Mission fixture incomplete';end if;
+end $$;
 \i /workspace/supabase/migrations/20260928173056_mission_runs.sql
 \i /workspace/supabase/migrations/20260928213841_knowledge_rating_foundation.sql
 \i /workspace/supabase/migrations/20260928215227_onboarding_diagnostic_foundation.sql
