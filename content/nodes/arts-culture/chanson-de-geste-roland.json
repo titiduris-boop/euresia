@@ -28,6 +28,12 @@
       "publisher": "Encyclopaedia Britannica",
       "url": "https://www.britannica.com/topic/The-Song-of-Roland",
       "accessed_at": "2026-10-10"
+    },
+    {
+      "title": "La Chanson de Roland - Notice et resume",
+      "publisher": "Bibliotheque nationale de France",
+      "url": "https://catalogue.bnf.fr/ark:/12148/cb45868686x",
+      "accessed_at": "2026-10-10"
     }
   ],
   "interactions": [
@@ -67,20 +73,22 @@
       "solution": {
         "correct": true
       },
-      "correction": "Cette affirmation correspond à l’un des points essentiels de la fiche."
+      "correction": "Vrai. Une chanson de geste est un poème épique médiéval consacré aux exploits de héros, comme La Chanson de Roland."
     },
     {
       "slug": "chanson-de-geste-roland-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel empereur est associé à l’armée dont Roland protège l’arrière-garde dans La Chanson de Roland ?",
+      "prompt": "À quel genre de poème épique médiéval appartient La Chanson de Roland ?",
       "solution": {
         "accepted_answers": [
-          "Charlemagne"
+          "chanson de geste",
+          "une chanson de geste",
+          "les chansons de geste"
         ],
-        "answer_kind": "name"
+        "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Charlemagne. Les chansons de geste se développent principalement en langue d’oïl au Moyen Âge central. Elles racontent des exploits guerriers, souvent associés à Charlemagne et à ses barons, et célèbrent des valeurs comme la loyauté, l’honneur et la fidélité au souverain ou à la foi. La Chanson de Roland évoque l’arrière-garde de l’armée de Charlemagne attaquée à Roncevaux. Le récit littéraire transforme un événement historique en épopée héroïque : l’embuscade de 778, probablement menée par des Basques, devient dans le poème une confrontation entre chrétiens et musulmans. La version conservée la plus célèbre est attestée par le manuscrit d’Oxford, généralement daté de la fin du XIe ou du début du XIIe siècle."
+      "correction": "La Chanson de Roland est une chanson de geste, un poème épique médiéval relatant des exploits héroïques. La BnF relie ce récit à l'expédition de Charlemagne en Espagne et à Roncevaux."
     }
   ],
   "editorial_review": {
