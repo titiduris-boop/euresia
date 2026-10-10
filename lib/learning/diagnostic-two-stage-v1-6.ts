@@ -68,7 +68,7 @@ export async function prepareAnalysisV1_6(admin: Admin, userId: string, run: Run
         answers.push({interactionId:i.id,knowledgeNodeId:n.id,domainId,interactionDifficulty:Number(i.base_difficulty),isCorrect:a.is_correct});}
     }
     if(domainMap.size!==7)throw new DiagnosticUnavailableV1_6('Couverture des domaines indisponible');
-    const plan=planDistinctDiagnosticQuestionsV1_6({candidates,used,answers,count:run.target_question_count,variedDifficulty:true,uncertainty:run.analysis_kind==='deep'?uncertainty:new Map()});
+    const plan=planDistinctDiagnosticQuestionsV1_6({candidates,used,answers,count:run.target_question_count,variedDifficulty:true,uncertainty:run.analysis_kind==='deep'?uncertainty:new Map(),onboardingSeed:run.analysis_kind==='initial'?userId:undefined});
     if(plan.status!=='ready'||new Set(plan.questions.map(q=>q.domainId)).size!==7)throw new DiagnosticUnavailableV1_6('Contenu insuffisant sans répétition');
     const {error}=await admin.rpc('persist_diagnostic_plan_v1_6',{p_actor_id:userId,p_run_id:run.id,p_plan:plan.questions.map((q,i)=>({position:i+1,interaction_id:q.interactionId,domain_id:q.domainId,target_difficulty:q.targetDifficulty,selection_reason:q.selectionReason}))});
     if(error)throw new DiagnosticUnavailableV1_6('Enregistrement du plan indisponible');

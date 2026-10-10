@@ -58,6 +58,27 @@ assert.equal(plan({ candidates: pool, used: initialRefs, answers: actualAnswers,
 const adaptive=plan({candidates:pool,used:initialRefs,answers:actualAnswers,count:30,variedDifficulty:true,uncertainty:new Map([...new Set(pool.map(c=>c.domainId))].map((domain,i)=>[domain,i?1:0]))});
 assert.equal(adaptive.status,'ready');assert.equal(new Set(adaptive.questions.map(q=>q.domainId)).size,7,'Initial coverage is not mistaken for deep-stage coverage');
 
+
+const beginnerPool: Candidate[] = Array.from({length:7},(_,domain)=>Array.from({length:12},(_,j)=>
+  candidate(`intro-${domain}-${j}`,`intro-node-${domain}-${j}`,`intro-slug-${domain}-${j}`,
+    `intro-domain-${domain}`, j%4+1))).flat();
+const newcomerA=plan({candidates:beginnerPool,count:10,onboardingSeed:'newcomer-a',variedDifficulty:true});
+const newcomerB=plan({candidates:beginnerPool,count:10,onboardingSeed:'newcomer-b',variedDifficulty:true});
+assert.equal(newcomerA.status,'ready');assert.equal(newcomerB.status,'ready');
+for(const welcome of [newcomerA,newcomerB]){
+  assert.equal(welcome.questions.length,10);
+  assert.equal(new Set(welcome.questions.map(q=>q.domainId)).size,7);
+  assert.ok(welcome.questions.every(q=>q.targetDifficulty<=2),'New players never start on difficulty 3-5');
+  assert.ok(welcome.questions.every(q=>q.selectionReason.includes('gentle_onboarding')));
+  assert.equal(new Set(welcome.questions.map(q=>q.knowledgeNodeId)).size,10,'Onboarding has no repeated knowledge');
+}
+assert.notDeepEqual(newcomerA.questions.map(q=>q.interactionId),newcomerB.questions.map(q=>q.interactionId),
+  'Different new accounts receive a different mix of easy questions');
+assert.deepEqual(plan({candidates:[...beginnerPool].reverse(),count:10,onboardingSeed:'newcomer-a',variedDifficulty:true}),newcomerA,
+  'Same player is deterministic even when the catalog order changes');
+assert.equal(plan({candidates:beginnerPool.filter(q=>q.interactionDifficulty>2),count:10,onboardingSeed:'newcomer-a'}).status,
+  'insufficient_content','Never fill onboarding with harder questions');
+
 // Persisted interrupted stages reserve ALL questions, not only successful attempts.
 const interrupted = deep.questions.slice(0, 12).map(q => pool.find(c => c.interactionId === q.interactionId)!);
 const resumed = plan({ candidates: pool, used: [...initialRefs, ...interrupted], count: 18 });
