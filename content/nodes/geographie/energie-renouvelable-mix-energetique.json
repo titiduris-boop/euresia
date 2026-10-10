@@ -23,6 +23,12 @@
       "publisher": "Ministère de la Transition écologique — SDES",
       "url": "https://www.statistiques.developpement-durable.gouv.fr/chiffres-cles-de-lenergie-edition-2026?rubrique=18",
       "accessed_at": "2026-10-10"
+    },
+    {
+      "title": "L’énergie en France et dans le monde : deux bouquets bien différents",
+      "publisher": "Commissariat général au développement durable",
+      "url": "https://www.notre-environnement.gouv.fr/actualites/breves/article/l-energie-en-france-et-dans-le-monde-deux-bouquets-bien-differents",
+      "accessed_at": "2026-10-10"
     }
   ],
   "interactions": [
@@ -30,39 +36,39 @@
       "slug": "energie-renouvelable-mix-energetique-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Comment appelle-t-on la répartition des sources utilisées pour couvrir les besoins énergétiques d’un territoire ?",
+      "prompt": "Laquelle de ces sources d’énergie est renouvelable et peut figurer dans un mix énergétique ?",
       "options": [
         {
           "id": "a",
-          "text": "Bilan migratoire"
+          "text": "Le charbon"
         },
         {
           "id": "b",
-          "text": "Mix énergétique"
+          "text": "Le pétrole"
         },
         {
           "id": "c",
-          "text": "Solde commercial"
+          "text": "L’énergie éolienne"
         },
         {
           "id": "d",
-          "text": "Densité urbaine"
+          "text": "Le gaz naturel"
         }
       ],
       "solution": {
-        "correct_option_id": "b"
+        "correct_option_id": "c"
       },
-      "correction": "Réponse attendue : Mix énergétique. Il peut inclure combustibles fossiles, nucléaire, hydraulique, éolien, solaire et biomasse. La transition énergétique modifie la production, les réseaux, les usages et les besoins en stockage. Les émissions dépendent de l’ensemble du système, pas uniquement d’une source isolée."
+      "correction": "L’éolien exploite un flux renouvelable. Le mix énergétique peut inclure des sources renouvelables et non renouvelables."
     },
     {
       "slug": "energie-renouvelable-mix-energetique-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Le mix énergétique décrit la répartition des sources utilisées pour satisfaire les besoins en énergie d’un territoire.",
+      "prompt": "Vrai ou faux : le mix énergétique désigne uniquement les sources utilisées pour produire l’électricité.",
       "solution": {
-        "correct": true
+        "correct": false
       },
-      "correction": "Vrai. Il peut inclure combustibles fossiles, nucléaire, hydraulique, éolien, solaire et biomasse. La transition énergétique modifie la production, les réseaux, les usages et les besoins en stockage. Les émissions dépendent de l’ensemble du système, pas uniquement d’une source isolée."
+      "correction": "Faux. Le mix énergétique concerne l’ensemble des énergies consommées ; le mix électrique ne décrit que la production ou la consommation d’électricité."
     },
     {
       "slug": "energie-renouvelable-mix-energetique-reponse-courte",

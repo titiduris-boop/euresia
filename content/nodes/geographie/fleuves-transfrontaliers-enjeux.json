@@ -43,39 +43,39 @@
       "slug": "fleuves-transfrontaliers-enjeux-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel adjectif qualifie un fleuve qui traverse ou borde plusieurs États ?",
+      "prompt": "Quel principe encadre l’usage d’un cours d’eau partagé entre plusieurs États, selon la Convention de l’ONU de 1997 ?",
       "options": [
         {
           "id": "a",
-          "text": "Endoréique"
+          "text": "Le droit d’usage exclusif de l’État situé en amont"
         },
         {
           "id": "b",
-          "text": "Souterrain"
+          "text": "L’interdiction générale des barrages"
         },
         {
           "id": "c",
-          "text": "Transfrontalier"
+          "text": "L’utilisation équitable et raisonnable"
         },
         {
           "id": "d",
-          "text": "Intermittent"
+          "text": "L’absence de coopération entre États"
         }
       ],
       "solution": {
         "correct_option_id": "c"
       },
-      "correction": "Réponse attendue : Transfrontalier. Les États en amont peuvent influencer le débit et la qualité de l’eau en aval par des barrages, prélèvements ou rejets. Ces effets peuvent créer des tensions, mais aussi encourager des accords, des commissions et le partage de données. Le droit international met notamment en avant l’utilisation équitable et raisonnable des cours d’eau internationaux et la prévention des dommages significatifs."
+      "correction": "L’article 5 de la Convention de 1997 pose l’utilisation équitable et raisonnable des cours d’eau internationaux."
     },
     {
       "slug": "fleuves-transfrontaliers-enjeux-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Les aménagements en amont modifient quantité et qualité de l’eau en aval.",
+      "prompt": "Vrai ou faux : un État situé en amont peut utiliser un cours d’eau partagé sans prendre en compte les risques de dommages significatifs en aval.",
       "solution": {
-        "correct": true
+        "correct": false
       },
-      "correction": "Vrai. Les États en amont peuvent influencer le débit et la qualité de l’eau en aval par des barrages, prélèvements ou rejets. Ces effets peuvent créer des tensions, mais aussi encourager des accords, des commissions et le partage de données. Le droit international met notamment en avant l’utilisation équitable et raisonnable des cours d’eau internationaux et la prévention des dommages significatifs."
+      "correction": "Faux. Les articles 5 et 7 de la Convention de 1997 prévoient notamment l’utilisation équitable et raisonnable et la prévention des dommages significatifs."
     },
     {
       "slug": "fleuves-transfrontaliers-enjeux-reponse-courte",

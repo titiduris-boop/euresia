@@ -58,11 +58,11 @@
       "slug": "agriculture-intensive-agroecologie-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : L’agriculture intensive cherche généralement à accroître la production par unité de surface ou de travail, tandis que l’agroécologie mobilise des principes écologiques dans les systèmes agricoles.",
+      "prompt": "Vrai ou faux : l’agroécologie s’intéresse uniquement aux cultures et exclut les dimensions sociales des systèmes alimentaires.",
       "solution": {
-        "correct": true
+        "correct": false
       },
-      "correction": "Vrai. Les pratiques varient fortement : irrigation, fertilisation, mécanisation, rotations, diversité des cultures ou lutte biologique. Les effets sur les sols, l’eau, le climat et les rendements dépendent des techniques et des contextes."
+      "correction": "Faux. Selon la FAO, l’agroécologie applique des principes écologiques et sociaux aux systèmes agricoles et alimentaires, et ne se limite pas aux cultures."
     },
     {
       "slug": "agriculture-intensive-agroecologie-reponse-courte",

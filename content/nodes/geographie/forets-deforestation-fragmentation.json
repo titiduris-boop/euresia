@@ -58,24 +58,25 @@
       "slug": "forets-deforestation-fragmentation-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : La déforestation convertit durablement des surfaces forestières vers d’autres usages, tandis que la fragmentation divise les habitats en parcelles isolées.",
+      "prompt": "Vrai ou faux : la fragmentation d’une forêt signifie nécessairement que tous les arbres ont disparu.",
       "solution": {
-        "correct": true
+        "correct": false
       },
-      "correction": "Vrai. L’expansion agricole, l’exploitation forestière, les infrastructures et les incendies peuvent contribuer à la perte ou à la fragmentation des forêts. Ces phénomènes affectent la biodiversité, les stocks de carbone et les communautés locales."
+      "correction": "Faux. Une forêt fragmentée subsiste en îlots ou parcelles séparés ; la déforestation désigne le passage de terres forestières à un autre usage du sol."
     },
     {
       "slug": "forets-deforestation-fragmentation-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel processus divise un habitat forestier en parcelles isolées ?",
+      "prompt": "Quel phénomène correspond à la conversion durable d’une surface forestière vers un autre usage du sol ?",
       "solution": {
         "accepted_answers": [
-          "Fragmentation"
+          "déforestation",
+          "la déforestation"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Fragmentation. L’expansion agricole, l’exploitation forestière, les infrastructures et les incendies peuvent contribuer à la perte ou à la fragmentation des forêts. Ces phénomènes affectent la biodiversité, les stocks de carbone et les communautés locales."
+      "correction": "La déforestation est la conversion durable des terres forestières ; la fragmentation correspond à leur morcellement."
     }
   ],
   "editorial_review": {
