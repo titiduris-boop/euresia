@@ -66,3 +66,20 @@ Tous les autres couples recensés dans `scripts/audits/mathis-195-v1.md` restent
 6. Revue de la PR #55 et approbations ciblées, puis import ciblé et synchronisation des missions, avec comptages avant/après.
 
 Statut : **revue éditoriale partielle**. Ne pas fusionner ou importer les 195 fiches en tant que contenus validés.
+
+## Revue complémentaire — 10 octobre 2026
+
+### Deux réserves terminologiques corrigées
+- `microbiome-humain-ecosysteme` : distinction explicite microbiote/microbiome, QCM, vrai/faux, question libre et corrections réalignés. Statut inchangé `pending`.
+- `montage-langage-cinematographique` : suppression de la prétention à une définition universelle des termes « montage parallèle » et « montage alterné ». Questions inchangées, car elles n'examinaient pas directement cette distinction. Statut `pending`.
+
+### Comparaison réelle de deux couples à risque
+- **Basketball 24 secondes** : la fiche historique `basketball-24-secondes-possession` teste le délai initial de 24 s et la remise à 14 s après rebond offensif ; la nouvelle `basketball-regle-24-secondes` teste deux fois le délai initial de 24 s et répète ce fait au vrai/faux. **Doublon évaluatif avéré pour la nouvelle fiche** : ne pas approuver telle quelle. Pour l'intégrer, lui donner une connaissance distincte, par exemple les conditions réglementaires de validité du tir au buzzer, avec référence FIBA précise et trois questions différentes.
+- **Football hors-jeu** : l'historique `regle-hors-jeu-football` teste notamment l'absence d'infraction pour une simple position, une rentrée de touche et le numéro de la Loi 11 ; la nouvelle `football-hors-jeu-regle` teste l'exception de la rentrée de touche au QCM et en réponse libre. **Doublon partiel confirmé**, avec une même réponse nouvelle répétée dans deux interactions. Ne pas approuver telle quelle ; préférer soit distinguer un cas particulier non déjà testé, soit ne pas publier la nouvelle.
+
+Ces constats proviennent de la lecture effective des champs `core_idea`, `prompt` et `solution` dans les quatre JSON de la branche, et non de la seule proximité des slugs.
+
+### Reste à faire
+- Examiner de la même manière les autres couples du rapport de 52 rapprochements.
+- Contrôler la pertinence et l'accessibilité des sources avant approbation.
+- Relancer tous les validateurs et tests après modifications.
