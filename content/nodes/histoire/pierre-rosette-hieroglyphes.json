@@ -10,12 +10,12 @@
   "importance": 4,
   "core_idea": "La pierre de Rosette a contribué au déchiffrement des hiéroglyphes grâce à un texte inscrit en plusieurs écritures.",
   "explanation": "Elle présente notamment des inscriptions hiéroglyphiques, démotiques et grecques, utiles aux travaux de Champollion.",
-  "context": "Cette notion aide à interpréter des phénomènes et des situations concrètes.",
-  "why_it_matters": "Une distinction précise évite les confusions dans l'apprentissage.",
+  "context": "Pierre de Rosette : notion utile pour distinguer des phénomènes ou des situations particulières dans le domaine Histoire.",
+  "why_it_matters": "Maîtriser pierre de rosette permet de répondre à des questions de compréhension sans confondre cette notion avec une notion voisine.",
   "key_points": [
-    "Elle présente notamment des inscriptions hiéroglyphiques, démotiques et grecques, utiles aux travaux de Champollion.",
-    "La pierre de Rosette a contribué au déchiffrement des hiéroglyphes grâce à un texte inscrit en plusieurs écritures dans un cadre bien défini.",
-    "La question de contrôle porte sur un fait clairement identifiable."
+    "La pierre présente des inscriptions en hiéroglyphes, démotique et grec ancien.",
+    "Le texte plurilingue a facilité le déchiffrement de l'écriture égyptienne.",
+    "Elle a été découverte en 1799."
   ],
   "sources": [
     {
@@ -30,29 +30,29 @@
       "slug": "pierre-rosette-hieroglyphes-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quel objet découvert en 1799 a aidé à déchiffrer les hiéroglyphes égyptiens ?",
+      "prompt": "Quelle écriture apparaît sur la pierre de Rosette aux côtés des hiéroglyphes et du démotique ?",
       "options": [
         {
           "id": "a",
-          "text": "Code Hammurabi"
+          "text": "Latin"
         },
         {
           "id": "b",
-          "text": "Table de Peutinger"
+          "text": "Sumérien"
         },
         {
           "id": "c",
-          "text": "Pierre de Rosette"
+          "text": "Grec ancien"
         },
         {
           "id": "d",
-          "text": "Papyrus Rhind"
+          "text": "Araméen"
         }
       ],
       "solution": {
         "correct_option_id": "c"
       },
-      "correction": "Réponse attendue : Pierre de Rosette. Elle présente notamment des inscriptions hiéroglyphiques, démotiques et grecques, utiles aux travaux de Champollion."
+      "correction": "Réponse attendue : Grec ancien. Elle présente notamment des inscriptions hiéroglyphiques, démotiques et grecques, utiles aux travaux de Champollion."
     },
     {
       "slug": "pierre-rosette-hieroglyphes-vrai-faux",

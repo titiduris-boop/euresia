@@ -10,12 +10,12 @@
   "importance": 4,
   "core_idea": "La mitose est un processus de division nucléaire répartissant les chromosomes dupliqués entre deux noyaux fils.",
   "explanation": "Dans les cellules eucaryotes, la mitose intervient notamment dans la croissance et le renouvellement, contrairement à la méiose qui réduit le nombre de jeux chromosomiques.",
-  "context": "Cette notion aide à interpréter des phénomènes et des situations concrètes.",
-  "why_it_matters": "Une distinction précise évite les confusions dans l'apprentissage.",
+  "context": "Mitose : notion utile pour distinguer des phénomènes ou des situations particulières dans le domaine Sciences.",
+  "why_it_matters": "Maîtriser mitose permet de répondre à des questions de compréhension sans confondre cette notion avec une notion voisine.",
   "key_points": [
-    "Dans les cellules eucaryotes, la mitose intervient notamment dans la croissance et le renouvellement, contrairement à la méiose qui réduit le nombre de jeux chromosomiques.",
-    "La mitose est un processus de division nucléaire répartissant les chromosomes dupliqués entre deux noyaux fils dans un cadre bien défini.",
-    "La question de contrôle porte sur un fait clairement identifiable."
+    "La mitose répartit des chromosomes dupliqués dans deux noyaux fils.",
+    "La méiose comporte une réduction du nombre de jeux chromosomiques.",
+    "La mitose est impliquée dans la croissance et le renouvellement cellulaire."
   ],
   "sources": [
     {
@@ -30,29 +30,29 @@
       "slug": "mitose-repartition-chromosomes-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quel processus répartit les chromosomes dupliqués entre deux noyaux fils ?",
+      "prompt": "Quel processus réduit généralement de moitié le nombre de jeux chromosomiques ?",
       "options": [
         {
           "id": "a",
-          "text": "Osmose"
-        },
-        {
-          "id": "b",
           "text": "Mitose"
         },
         {
+          "id": "b",
+          "text": "Méiose"
+        },
+        {
           "id": "c",
-          "text": "Fécondation"
+          "text": "Osmose"
         },
         {
           "id": "d",
-          "text": "Méiose"
+          "text": "Diffusion"
         }
       ],
       "solution": {
         "correct_option_id": "b"
       },
-      "correction": "Réponse attendue : Mitose. Dans les cellules eucaryotes, la mitose intervient notamment dans la croissance et le renouvellement, contrairement à la méiose qui réduit le nombre de jeux chromosomiques."
+      "correction": "Réponse attendue : Méiose. Dans les cellules eucaryotes, la mitose intervient notamment dans la croissance et le renouvellement, contrairement à la méiose qui réduit le nombre de jeux chromosomiques."
     },
     {
       "slug": "mitose-repartition-chromosomes-vrai-faux",

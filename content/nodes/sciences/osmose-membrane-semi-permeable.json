@@ -10,12 +10,12 @@
   "importance": 4,
   "core_idea": "L'osmose est le mouvement net d'eau à travers une membrane sélectivement perméable, sous l'effet d'une différence de potentiel chimique de l'eau.",
   "explanation": "L'eau traverse une membrane selon le gradient de potentiel chimique; la membrane n'a pas besoin de laisser passer les solutés.",
-  "context": "Cette notion aide à interpréter des phénomènes et des situations concrètes.",
-  "why_it_matters": "Une distinction précise évite les confusions dans l'apprentissage.",
+  "context": "Osmose : notion utile pour distinguer des phénomènes ou des situations particulières dans le domaine Sciences.",
+  "why_it_matters": "Maîtriser osmose permet de répondre à des questions de compréhension sans confondre cette notion avec une notion voisine.",
   "key_points": [
-    "L'eau traverse une membrane selon le gradient de potentiel chimique.",
-    "L'osmose est le mouvement net d'eau à travers une membrane sélectivement perméable, sous l'effet d'une différence de potentiel chimique de l'eau dans un cadre bien défini.",
-    "La question de contrôle porte sur un fait clairement identifiable."
+    "Le solvant peut traverser une membrane qui bloque certains solutés.",
+    "Le déplacement net dépend de la différence de potentiel chimique de l'eau.",
+    "L'osmose ne suppose pas la diffusion de tous les solutés."
   ],
   "sources": [
     {
@@ -30,29 +30,29 @@
       "slug": "osmose-membrane-semi-permeable-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quel phénomène décrit le passage net d'eau à travers une membrane sélective ?",
+      "prompt": "Une membrane sélectivement perméable doit-elle laisser passer tous les solutés pour permettre l'osmose ?",
       "options": [
         {
           "id": "a",
-          "text": "Diffusion"
+          "text": "Oui, tous les solutés"
         },
         {
           "id": "b",
-          "text": "Osmose"
+          "text": "Non, l'eau peut passer sans les solutés"
         },
         {
           "id": "c",
-          "text": "Conduction"
+          "text": "Oui, uniquement les sels"
         },
         {
           "id": "d",
-          "text": "Photosynthèse"
+          "text": "Aucune molécule ne passe"
         }
       ],
       "solution": {
         "correct_option_id": "b"
       },
-      "correction": "Réponse attendue : Osmose. L'eau traverse une membrane selon le gradient de potentiel chimique; la membrane n'a pas besoin de laisser passer les solutés."
+      "correction": "Réponse attendue : Non, l'eau peut passer sans les solutés. L'eau traverse une membrane selon le gradient de potentiel chimique; la membrane n'a pas besoin de laisser passer les solutés."
     },
     {
       "slug": "osmose-membrane-semi-permeable-vrai-faux",

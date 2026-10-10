@@ -10,12 +10,12 @@
   "importance": 4,
   "core_idea": "Le coût marginal correspond au supplément de coût total lié à la production d'une unité supplémentaire.",
   "explanation": "À la différence du coût moyen qui répartit le coût total sur toutes les unités, le coût marginal mesure une variation de coût.",
-  "context": "Cette notion aide à interpréter des phénomènes et des situations concrètes.",
-  "why_it_matters": "Une distinction précise évite les confusions dans l'apprentissage.",
+  "context": "Coût marginal : notion utile pour distinguer des phénomènes ou des situations particulières dans le domaine Économie.",
+  "why_it_matters": "Maîtriser coût marginal permet de répondre à des questions de compréhension sans confondre cette notion avec une notion voisine.",
   "key_points": [
-    "À la différence du coût moyen qui répartit le coût total sur toutes les unités, le coût marginal mesure une variation de coût.",
-    "Le coût marginal correspond au supplément de coût total lié à la production d'une unité supplémentaire dans un cadre bien défini.",
-    "La question de contrôle porte sur un fait clairement identifiable."
+    "Le coût marginal mesure la variation du coût pour une unité supplémentaire.",
+    "Le coût moyen rapporte le coût total au volume produit.",
+    "Les deux mesures répondent à des questions économiques différentes."
   ],
   "sources": [
     {
@@ -30,7 +30,7 @@
       "slug": "cout-marginal-unite-supplementaire-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Comment appelle-t-on le surcroît de coût de production d'une unité supplémentaire ?",
+      "prompt": "Quel indicateur correspond au coût total divisé par la quantité produite ?",
       "options": [
         {
           "id": "a",
@@ -46,13 +46,13 @@
         },
         {
           "id": "d",
-          "text": "Coût historique"
+          "text": "Coût irrécupérable"
         }
       ],
       "solution": {
-        "correct_option_id": "c"
+        "correct_option_id": "b"
       },
-      "correction": "Réponse attendue : Coût marginal. À la différence du coût moyen qui répartit le coût total sur toutes les unités, le coût marginal mesure une variation de coût."
+      "correction": "Réponse attendue : Coût moyen. À la différence du coût moyen qui répartit le coût total sur toutes les unités, le coût marginal mesure une variation de coût."
     },
     {
       "slug": "cout-marginal-unite-supplementaire-vrai-faux",

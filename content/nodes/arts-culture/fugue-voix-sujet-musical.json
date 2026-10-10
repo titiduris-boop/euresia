@@ -10,12 +10,12 @@
   "importance": 4,
   "core_idea": "La fugue est une composition contrapuntique reposant notamment sur la présentation successive d'un sujet musical par plusieurs voix.",
   "explanation": "Le sujet peut être repris et développé; plusieurs lignes mélodiques se combinent plutôt que d'avancer systématiquement à l'unisson.",
-  "context": "Cette notion aide à interpréter des phénomènes et des situations concrètes.",
-  "why_it_matters": "Une distinction précise évite les confusions dans l'apprentissage.",
+  "context": "Fugue musicale : notion utile pour distinguer des phénomènes ou des situations particulières dans le domaine Arts & Culture.",
+  "why_it_matters": "Maîtriser fugue musicale permet de répondre à des questions de compréhension sans confondre cette notion avec une notion voisine.",
   "key_points": [
-    "Le sujet peut être repris et développé.",
-    "La fugue est une composition contrapuntique reposant notamment sur la présentation successive d'un sujet musical par plusieurs voix dans un cadre bien défini.",
-    "La question de contrôle porte sur un fait clairement identifiable."
+    "Le sujet est présenté successivement dans différentes voix.",
+    "La fugue mobilise une écriture contrapuntique.",
+    "Le sujet peut réapparaître et être transformé au cours de l'œuvre."
   ],
   "sources": [
     {
@@ -30,29 +30,29 @@
       "slug": "fugue-voix-sujet-musical-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Comment nomme-t-on le thème principal présenté successivement par différentes voix d'une fugue ?",
+      "prompt": "Comment nomme-t-on l'écriture qui combine plusieurs lignes mélodiques relativement indépendantes ?",
       "options": [
         {
           "id": "a",
-          "text": "Refrain"
+          "text": "Unisson"
         },
         {
           "id": "b",
-          "text": "Coda"
+          "text": "Contrepoint"
         },
         {
           "id": "c",
-          "text": "Sujet"
+          "text": "Solo"
         },
         {
           "id": "d",
-          "text": "Cadence"
+          "text": "Monodie"
         }
       ],
       "solution": {
-        "correct_option_id": "c"
+        "correct_option_id": "b"
       },
-      "correction": "Réponse attendue : Sujet. Le sujet peut être repris et développé; plusieurs lignes mélodiques se combinent plutôt que d'avancer systématiquement à l'unisson."
+      "correction": "Réponse attendue : Contrepoint. Le sujet peut être repris et développé; plusieurs lignes mélodiques se combinent plutôt que d'avancer systématiquement à l'unisson."
     },
     {
       "slug": "fugue-voix-sujet-musical-vrai-faux",
