@@ -22,8 +22,8 @@ for (const file of historicalPaths) {
 const historical = new Set(historicalPaths);
 const entries = loadContentCatalog();
 const fresh = entries.filter(e => !historical.has(rel(e.file)));
-assert.equal(entries.length, 291);
-assert.equal(fresh.length, 186);
+assert.equal(entries.length, 300);
+assert.equal(fresh.length, 195);
 const nodes = entries.map(e => e.content);
 const quality = auditQuality(nodes);
 const errors = entries.flatMap(({ file, content }) => validateContent(content).map(message => ({ file: rel(file), slug: content.slug, message })));
