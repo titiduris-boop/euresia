@@ -35,7 +35,7 @@
       "slug": "chanson-de-geste-roland-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel empereur est associé à l’armée dont Roland protège l’arrière-garde dans La Chanson de Roland ?",
+      "prompt": "Dans La Chanson de Roland, pour quel empereur Roland combat-il ?",
       "options": [
         {
           "id": "a",
@@ -63,7 +63,7 @@
       "slug": "chanson-de-geste-roland-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Une chanson de geste est un poème épique médiéval centré sur des héros et des exploits.",
+      "prompt": "Une chanson de geste est un poème médiéval qui raconte des exploits héroïques.",
       "solution": {
         "correct": true
       },
@@ -73,7 +73,7 @@
       "slug": "chanson-de-geste-roland-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel empereur est associé à l’armée dont Roland protège l’arrière-garde dans La Chanson de Roland ?",
+      "prompt": "Quel empereur Roland sert-il dans La Chanson de Roland ?",
       "solution": {
         "accepted_answers": [
           "Charlemagne"

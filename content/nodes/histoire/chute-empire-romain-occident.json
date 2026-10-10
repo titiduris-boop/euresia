@@ -43,7 +43,7 @@
       "slug": "chute-empire-romain-occident-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel dirigeant dépose Romulus Augustule en 476 ?",
+      "prompt": "Quel dirigeant renverse Romulus Augustule en 476 ?",
       "options": [
         {
           "id": "a",
@@ -71,7 +71,7 @@
       "slug": "chute-empire-romain-occident-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : 476 est une date conventionnelle liée à Romulus Augustule.",
+      "prompt": "476 est une date conventionnelle liée à la déposition de Romulus Augustule.",
       "solution": {
         "correct": true
       },
@@ -81,7 +81,7 @@
       "slug": "chute-empire-romain-occident-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel dirigeant dépose Romulus Augustule en 476 ?",
+      "prompt": "Qui dépose Romulus Augustule en 476 ?",
       "solution": {
         "accepted_answers": [
           "Odoacre"

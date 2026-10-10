@@ -43,7 +43,7 @@
       "slug": "ressources-renouvelables-non-renouvelables-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel adjectif qualifie une ressource qui se reconstitue naturellement à une échelle de temps pertinente ?",
+      "prompt": "Comment qualifie-t-on une ressource qui se reconstitue naturellement à une échelle de temps pertinente ?",
       "options": [
         {
           "id": "a",
@@ -71,7 +71,7 @@
       "slug": "ressources-renouvelables-non-renouvelables-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Le rythme de régénération définit le caractère renouvelable.",
+      "prompt": "Le rythme auquel une ressource se reconstitue détermine son caractère renouvelable.",
       "solution": {
         "correct": true
       },
@@ -81,7 +81,7 @@
       "slug": "ressources-renouvelables-non-renouvelables-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel adjectif qualifie une ressource qui se reconstitue naturellement à une échelle de temps pertinente ?",
+      "prompt": "Quel adjectif désigne une ressource qui se reconstitue naturellement à une échelle de temps pertinente ?",
       "solution": {
         "accepted_answers": [
           "Renouvelable"

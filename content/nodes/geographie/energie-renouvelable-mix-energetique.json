@@ -30,7 +30,7 @@
       "slug": "energie-renouvelable-mix-energetique-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Comment appelle-t-on la répartition des sources utilisées pour couvrir les besoins énergétiques d’un territoire ?",
+      "prompt": "Comment appelle-t-on la répartition des sources d’énergie utilisées par un territoire ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "energie-renouvelable-mix-energetique-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Le mix énergétique décrit la répartition des sources utilisées pour satisfaire les besoins en énergie d’un territoire.",
+      "prompt": "Le mix énergétique décrit la répartition des sources utilisées pour répondre aux besoins énergétiques d’un territoire.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "energie-renouvelable-mix-energetique-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment appelle-t-on la répartition des sources utilisées pour couvrir les besoins énergétiques d’un territoire ?",
+      "prompt": "Quel nom donne-t-on à la répartition des sources d’énergie utilisées pour répondre aux besoins d’un territoire ?",
       "solution": {
         "accepted_answers": [
           "Mix énergétique"

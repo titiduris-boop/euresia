@@ -43,7 +43,7 @@
       "slug": "ondes-electromagnetiques-spectre-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel type d’ondes comprend notamment les ondes radio et la lumière visible ?",
+      "prompt": "À quel type d’ondes appartiennent les ondes radio et la lumière visible ?",
       "options": [
         {
           "id": "a",
@@ -71,7 +71,7 @@
       "slug": "ondes-electromagnetiques-spectre-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Les ondes électromagnétiques peuvent se propager dans le vide.",
+      "prompt": "Les ondes électromagnétiques peuvent se propager dans le vide.",
       "solution": {
         "correct": true
       },
@@ -81,7 +81,7 @@
       "slug": "ondes-electromagnetiques-spectre-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel type d’ondes comprend notamment les ondes radio et la lumière visible ?",
+      "prompt": "Comment s’appellent les ondes dont font partie la lumière visible et les ondes radio ?",
       "solution": {
         "accepted_answers": [
           "Ondes électromagnétiques"

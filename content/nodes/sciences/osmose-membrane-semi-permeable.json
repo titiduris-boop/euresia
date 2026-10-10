@@ -30,7 +30,7 @@
       "slug": "osmose-membrane-semi-permeable-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Une membrane sélectivement perméable doit-elle laisser passer tous les solutés pour permettre l'osmose ?",
+      "prompt": "Pour permettre l’osmose, une membrane doit-elle laisser passer tous les solutés ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "osmose-membrane-semi-permeable-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : À pression égale, l'eau tend à traverser une membrane sélective vers le compartiment le plus concentré en solutés non diffusibles.",
+      "prompt": "À pression égale, l’eau tend à traverser une membrane sélective vers le côté le plus concentré en solutés qui ne peuvent pas passer.",
       "solution": {
         "correct": true
       },

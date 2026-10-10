@@ -30,7 +30,7 @@
       "slug": "decolonisation-independance-processus-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel processus permet à des territoires colonisés d’accéder à l’indépendance ?",
+      "prompt": "Quel processus permet aux territoires colonisés d’accéder à l’indépendance ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "decolonisation-independance-processus-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : La décolonisation est le processus par lequel des territoires colonisés obtiennent leur indépendance, surtout accéléré après la Seconde Guerre mondiale.",
+      "prompt": "La décolonisation s’accélère surtout après la Seconde Guerre mondiale.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "decolonisation-independance-processus-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel processus permet à des territoires colonisés d’accéder à l’indépendance ?",
+      "prompt": "Comment appelle-t-on le processus par lequel des territoires colonisés obtiennent leur indépendance ?",
       "solution": {
         "accepted_answers": [
           "Décolonisation"

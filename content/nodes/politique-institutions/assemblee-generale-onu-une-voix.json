@@ -50,7 +50,7 @@
       "slug": "assemblee-generale-onu-une-voix-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Selon l’article 18 de la Charte, comment les voix sont-elles attribuées à l’Assemblée générale de l’ONU ?",
+      "prompt": "À l’Assemblée générale de l’ONU, combien de voix possède chaque pays membre ?",
       "options": [
         {
           "id": "a",
@@ -88,7 +88,7 @@
       "slug": "assemblee-generale-onu-une-voix-short",
       "type": "SHORT_ANSWER",
       "difficulty": 2,
-      "prompt": "À l’Assemblée générale de l’ONU, quel seuil s’applique aux autres questions, hors questions importantes, parmi les membres présents et votants ?",
+      "prompt": "Hors questions importantes, quelle majorité faut-il parmi les membres présents et votants pour décider à l’Assemblée générale de l’ONU ?",
       "solution": {
         "accepted_answers": [
           "majorité",

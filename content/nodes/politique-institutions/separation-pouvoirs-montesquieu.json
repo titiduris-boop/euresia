@@ -43,7 +43,7 @@
       "slug": "separation-pouvoirs-montesquieu-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel auteur publie De l’esprit des lois en 1748 ?",
+      "prompt": "Qui a publié De l’esprit des lois en 1748 ?",
       "options": [
         {
           "id": "a",
@@ -71,7 +71,7 @@
       "slug": "separation-pouvoirs-montesquieu-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Montesquieu développe sa réflexion en 1748.",
+      "prompt": "Montesquieu expose sa réflexion sur les pouvoirs dans De l’esprit des lois, publié en 1748.",
       "solution": {
         "correct": true
       },
@@ -81,7 +81,7 @@
       "slug": "separation-pouvoirs-montesquieu-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel auteur publie De l’esprit des lois en 1748 ?",
+      "prompt": "Quel auteur a écrit De l’esprit des lois, publié en 1748 ?",
       "solution": {
         "accepted_answers": [
           "Montesquieu"

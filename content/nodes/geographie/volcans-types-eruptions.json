@@ -30,7 +30,7 @@
       "slug": "volcans-types-eruptions-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quelle propriété décrit la résistance d’un magma à l’écoulement ?",
+      "prompt": "Quelle propriété décrit la résistance d’un magma à l’écoulement ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "volcans-types-eruptions-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Les éruptions dépendent notamment de la composition du magma, de sa viscosité et de la quantité de gaz qu’il contient.",
+      "prompt": "Les éruptions dépendent notamment de la composition du magma, de sa viscosité et des gaz qu’il contient.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "volcans-types-eruptions-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quelle propriété décrit la résistance d’un magma à l’écoulement ?",
+      "prompt": "Comment appelle-t-on la résistance d’un magma à l’écoulement ?",
       "solution": {
         "accepted_answers": [
           "Viscosité"

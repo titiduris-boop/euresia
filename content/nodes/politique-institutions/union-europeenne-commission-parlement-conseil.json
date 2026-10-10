@@ -43,7 +43,7 @@
       "slug": "union-europeenne-commission-parlement-conseil-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quelle institution européenne possède généralement l’initiative législative ?",
+      "prompt": "Quelle institution de l’Union européenne propose généralement les nouveaux textes législatifs ?",
       "options": [
         {
           "id": "a",
@@ -71,7 +71,7 @@
       "slug": "union-europeenne-commission-parlement-conseil-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : La Commission propose généralement les textes.",
+      "prompt": "La Commission européenne propose généralement les nouveaux textes législatifs.",
       "solution": {
         "correct": true
       },
@@ -81,7 +81,7 @@
       "slug": "union-europeenne-commission-parlement-conseil-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quelle institution européenne possède généralement l’initiative législative ?",
+      "prompt": "Quelle institution européenne est généralement à l’origine des propositions de loi de l’Union ?",
       "solution": {
         "accepted_answers": [
           "Commission européenne"

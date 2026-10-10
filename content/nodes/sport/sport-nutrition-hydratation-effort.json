@@ -30,7 +30,7 @@
       "slug": "sport-nutrition-hydratation-effort-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel groupe de nutriments contribue notamment à alimenter les efforts prolongés ?",
+      "prompt": "À quel groupe de nutriments appartiennent les sucres et l’amidon, sources d’énergie pendant l’effort ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "sport-nutrition-hydratation-effort-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Les besoins en énergie et en liquides dépendent de la durée, de l’intensité, de l’environnement et des caractéristiques individuelles.",
+      "prompt": "Les besoins en liquides varient notamment selon la durée et l’intensité de l’effort.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "sport-nutrition-hydratation-effort-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel groupe de nutriments contribue notamment à alimenter les efforts prolongés ?",
+      "prompt": "Comment s’appelle le groupe de nutriments qui comprend les sucres et l’amidon ?",
       "solution": {
         "accepted_answers": [
           "Glucides"

@@ -31,7 +31,7 @@
       "slug": "separation-eglise-etat-laicite-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. En quelle année la loi française de séparation des Églises et de l’État est-elle adoptée ?",
+      "prompt": "En quelle année la France a-t-elle adopté la loi de séparation des Églises et de l’État ?",
       "options": [
         {
           "id": "a",
@@ -59,7 +59,7 @@
       "slug": "separation-eglise-etat-laicite-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : La loi de 1905 pose le principe de séparation.",
+      "prompt": "La loi française de 1905 pose le principe de séparation des Églises et de l’État.",
       "solution": {
         "correct": true
       },
@@ -69,7 +69,7 @@
       "slug": "separation-eglise-etat-laicite-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "En quelle année la loi française de séparation des Églises et de l’État est-elle adoptée ?",
+      "prompt": "Quelle est l’année d’adoption de la loi française de séparation des Églises et de l’État ?",
       "solution": {
         "accepted_answers": [
           "1905"

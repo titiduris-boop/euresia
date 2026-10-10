@@ -47,7 +47,7 @@
       "slug": "mecanismes-panique-bancaire-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Comment appelle-t-on le phénomène où de nombreux déposants retirent simultanément leurs fonds d’une banque ?",
+      "prompt": "Comment appelle-t-on le retrait simultané d’argent par de nombreux clients d’une banque ?",
       "options": [
         {
           "id": "a",
@@ -75,7 +75,7 @@
       "slug": "mecanismes-panique-bancaire-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Les dépôts sont exigibles rapidement alors que certains prêts bancaires sont à long terme.",
+      "prompt": "Les clients peuvent réclamer rapidement leurs dépôts, alors que certains prêts bancaires durent plusieurs années.",
       "solution": {
         "correct": true
       },
@@ -85,7 +85,7 @@
       "slug": "mecanismes-panique-bancaire-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment appelle-t-on le phénomène où de nombreux déposants retirent simultanément leurs fonds d’une banque ?",
+      "prompt": "Quel phénomène se produit quand de nombreux clients cherchent à retirer leur argent d’une banque en même temps ?",
       "solution": {
         "accepted_answers": [
           "Panique bancaire"

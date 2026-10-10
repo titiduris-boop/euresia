@@ -43,7 +43,7 @@
       "slug": "adn-genes-chromosomes-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quelle molécule porte l’information génétique dans les cellules ?",
+      "prompt": "Quelle molécule porte l’information génétique dans les cellules ?",
       "options": [
         {
           "id": "a",
@@ -71,7 +71,7 @@
       "slug": "adn-genes-chromosomes-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : L’ADN porte l’information sous forme de séquence.",
+      "prompt": "L’information génétique de l’ADN dépend de l’ordre de ses bases.",
       "solution": {
         "correct": true
       },
@@ -81,7 +81,7 @@
       "slug": "adn-genes-chromosomes-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quelle molécule porte l’information génétique dans les cellules ?",
+      "prompt": "Comment s’appelle la molécule qui porte l’information génétique dans les cellules ?",
       "solution": {
         "accepted_answers": [
           "ADN"

@@ -30,7 +30,7 @@
       "slug": "chef-etat-chef-gouvernement-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Comment nomme-t-on la fonction qui dirige généralement l’action gouvernementale dans les systèmes où elle est distincte du chef de l’État ?",
+      "prompt": "Qui dirige généralement le gouvernement lorsque ce rôle est distinct de celui du chef de l’État ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "chef-etat-chef-gouvernement-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Le chef de l’État représente la continuité institutionnelle et possède des pouvoirs définis par la Constitution, tandis que le chef du gouvernement dirige généralement l’action gouvernementale.",
+      "prompt": "Le chef du gouvernement dirige généralement l’action gouvernementale.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "chef-etat-chef-gouvernement-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment nomme-t-on la fonction qui dirige généralement l’action gouvernementale dans les systèmes où elle est distincte du chef de l’État ?",
+      "prompt": "Comment appelle-t-on celui qui dirige généralement le gouvernement, quand ce rôle est distinct de celui du chef de l’État ?",
       "solution": {
         "accepted_answers": [
           "Chef du gouvernement"

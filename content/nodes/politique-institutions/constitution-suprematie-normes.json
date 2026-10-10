@@ -43,7 +43,7 @@
       "slug": "constitution-suprematie-normes-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel texte organise les pouvoirs publics au sommet de la hiérarchie des normes internes ?",
+      "prompt": "Quel texte organise les pouvoirs publics au sommet de la hiérarchie des normes internes ?",
       "options": [
         {
           "id": "a",
@@ -71,7 +71,7 @@
       "slug": "constitution-suprematie-normes-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : La Constitution définit les institutions et peut garantir des droits.",
+      "prompt": "Une Constitution peut garantir des droits.",
       "solution": {
         "correct": true
       },
@@ -81,7 +81,7 @@
       "slug": "constitution-suprematie-normes-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel texte organise les pouvoirs publics au sommet de la hiérarchie des normes internes ?",
+      "prompt": "Comment s’appelle le texte qui organise les pouvoirs publics au sommet de la hiérarchie des normes internes ?",
       "solution": {
         "accepted_answers": [
           "Constitution"

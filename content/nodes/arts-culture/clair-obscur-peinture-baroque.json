@@ -47,7 +47,7 @@
       "slug": "clair-obscur-peinture-baroque-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel terme désigne le modelé des formes par des contrastes de lumière et d’ombre en peinture ?",
+      "prompt": "En peinture, quelle technique donne du volume aux formes grâce aux contrastes de lumière et d’ombre ?",
       "options": [
         {
           "id": "a",
@@ -75,7 +75,7 @@
       "slug": "clair-obscur-peinture-baroque-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Le clair-obscur modèle les volumes grâce aux transitions entre lumière et ombre.",
+      "prompt": "Le clair-obscur donne du volume aux formes grâce aux transitions entre lumière et ombre.",
       "solution": {
         "correct": true
       },
@@ -85,7 +85,7 @@
       "slug": "clair-obscur-peinture-baroque-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel terme désigne le modelé des formes par des contrastes de lumière et d’ombre en peinture ?",
+      "prompt": "Comment s’appelle la technique qui donne du volume aux formes en jouant sur la lumière et l’ombre ?",
       "solution": {
         "accepted_answers": [
           "Clair-obscur"

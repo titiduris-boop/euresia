@@ -46,7 +46,7 @@
     {
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quelle est une fonction fréquente du récitatif dans l’opéra ?",
+      "prompt": "À l’opéra, à quoi sert souvent le récitatif ?",
       "options": [
         {
           "id": "a",
@@ -74,7 +74,7 @@
     {
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "L’opéra combine généralement plusieurs arts, notamment la musique, le chant et le théâtre.",
+      "prompt": "L’opéra associe généralement la musique, le chant et le théâtre.",
       "solution": {
         "correct": true
       },
@@ -84,7 +84,7 @@
     {
       "type": "SHORT_ANSWER",
       "difficulty": 2,
-      "prompt": "À l’opéra, quelle forme vocale fait souvent avancer l’action par un chant proche de la parole ?",
+      "prompt": "À l’opéra, comment s’appelle le chant proche de la parole qui fait souvent avancer l’action ?",
       "solution": {
         "accepted_answers": [
           "Récitatif"

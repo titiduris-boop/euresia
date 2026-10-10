@@ -47,7 +47,7 @@
       "slug": "mahabharata-epopee-indienne-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel dialogue entre Arjuna et Krishna fait partie du Mahabharata ?",
+      "prompt": "Quel dialogue entre Arjuna et Krishna fait partie du Mahabharata ?",
       "options": [
         {
           "id": "a",
@@ -75,7 +75,7 @@
       "slug": "mahabharata-epopee-indienne-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Le conflit principal oppose les Pandava aux Kaurava, deux branches d’une même famille.",
+      "prompt": "Dans le Mahabharata, les Pandava et les Kaurava sont deux branches d’une même famille qui s’affrontent.",
       "solution": {
         "correct": true
       },
@@ -85,7 +85,7 @@
       "slug": "mahabharata-epopee-indienne-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel dialogue entre Arjuna et Krishna fait partie du Mahabharata ?",
+      "prompt": "Comment s’appelle le dialogue entre Arjuna et Krishna intégré au Mahabharata ?",
       "solution": {
         "accepted_answers": [
           "Bhagavad-Gita"

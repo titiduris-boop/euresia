@@ -30,7 +30,7 @@
       "slug": "littoral-erosion-submersion-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel phénomène désigne l’inondation temporaire de terres côtières par la mer ?",
+      "prompt": "Comment appelle-t-on l’inondation temporaire de terres côtières par la mer ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "littoral-erosion-submersion-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : L’érosion littorale correspond au recul ou à la transformation du rivage, tandis que la submersion marine est l’inondation temporaire de terres côtières par la mer.",
+      "prompt": "La submersion marine est une inondation temporaire de terres côtières par la mer.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "littoral-erosion-submersion-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel phénomène désigne l’inondation temporaire de terres côtières par la mer ?",
+      "prompt": "Quel phénomène se produit lorsque la mer inonde temporairement des terres côtières ?",
       "solution": {
         "accepted_answers": [
           "Submersion marine"

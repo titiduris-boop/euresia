@@ -30,7 +30,7 @@
       "slug": "sport-sponsoring-droits-medias-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel financement rémunère l’autorisation de diffuser des compétitions ?",
+      "prompt": "Que paient les diffuseurs pour pouvoir retransmettre des compétitions sportives ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "sport-sponsoring-droits-medias-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Le sponsoring finance des équipes, athlètes ou événements en échange de visibilité et d’associations de marque, tandis que les droits médias rémunèrent la diffusion des compétitions.",
+      "prompt": "Le sponsoring finance notamment des événements sportifs en échange de visibilité.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "sport-sponsoring-droits-medias-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel financement rémunère l’autorisation de diffuser des compétitions ?",
+      "prompt": "Comment appelle-t-on les droits payés pour diffuser des compétitions sportives ?",
       "solution": {
         "accepted_answers": [
           "Droits médias"

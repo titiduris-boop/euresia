@@ -30,7 +30,7 @@
       "slug": "administration-prefet-maire-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. En France, quel représentant de l’État assure notamment le contrôle de légalité des actes locaux ?",
+      "prompt": "En France, qui représente l’État et contrôle notamment la légalité des décisions locales ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "administration-prefet-maire-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Le préfet représente l’État dans le territoire départemental ou régional, tandis que le maire dirige l’administration communale et exerce aussi certaines fonctions au nom de l’État.",
+      "prompt": "Le préfet représente l’État dans le département ou la région.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "administration-prefet-maire-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "En France, quel représentant de l’État assure notamment le contrôle de légalité des actes locaux ?",
+      "prompt": "Quel représentant de l’État vérifie notamment la légalité des actes des collectivités locales en France ?",
       "solution": {
         "accepted_answers": [
           "Préfet"

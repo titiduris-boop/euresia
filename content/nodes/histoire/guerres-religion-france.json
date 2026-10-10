@@ -30,7 +30,7 @@
       "slug": "guerres-religion-france-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel édit de 1598 accorde des droits limités aux protestants en France ?",
+      "prompt": "Quel édit accorde des droits limités aux protestants en France en 1598 ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "guerres-religion-france-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Les guerres de Religion françaises sont une série de conflits du XVIe siècle entre catholiques et protestants, dans un contexte de rivalités politiques.",
+      "prompt": "Au XVIe siècle, les guerres de Religion en France opposent catholiques et protestants.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "guerres-religion-france-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel édit de 1598 accorde des droits limités aux protestants en France ?",
+      "prompt": "Comment s’appelle l’édit de 1598 qui accorde des droits limités aux protestants en France ?",
       "solution": {
         "accepted_answers": [
           "Édit de Nantes"

@@ -30,7 +30,7 @@
       "slug": "traite-versailles-ordre-europeen-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel traité de 1919 impose notamment des réparations à l’Allemagne après la Première Guerre mondiale ?",
+      "prompt": "Quel traité de 1919 impose des réparations à l’Allemagne après la Première Guerre mondiale ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "traite-versailles-ordre-europeen-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Le traité de Versailles de 1919 fixe les conditions imposées à l’Allemagne après la Première Guerre mondiale, dans un ensemble plus large de traités qui redessinent l’Europe.",
+      "prompt": "Le traité de Versailles fixe en 1919 les conditions imposées à l’Allemagne après la Première Guerre mondiale.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "traite-versailles-ordre-europeen-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel traité de 1919 impose notamment des réparations à l’Allemagne après la Première Guerre mondiale ?",
+      "prompt": "Quel traité fixe en 1919 les conditions de paix imposées à l’Allemagne ?",
       "solution": {
         "accepted_answers": [
           "Traité de Versailles"

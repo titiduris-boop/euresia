@@ -30,7 +30,7 @@
       "slug": "shoah-genocide-nazi-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel terme désigne le génocide des Juifs d’Europe perpétré par le régime nazi et ses collaborateurs ?",
+      "prompt": "Comment appelle-t-on le génocide des Juifs d’Europe commis par les nazis et leurs collaborateurs ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "shoah-genocide-nazi-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : La Shoah est le génocide des Juifs d’Europe perpétré par l’Allemagne nazie et ses collaborateurs pendant la Seconde Guerre mondiale.",
+      "prompt": "La Shoah est le génocide des Juifs d’Europe commis par les nazis et leurs collaborateurs pendant la Seconde Guerre mondiale.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "shoah-genocide-nazi-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel terme désigne le génocide des Juifs d’Europe perpétré par le régime nazi et ses collaborateurs ?",
+      "prompt": "Quel nom désigne le génocide des Juifs d’Europe commis par les nazis et leurs collaborateurs ?",
       "solution": {
         "accepted_answers": [
           "Shoah"

@@ -47,7 +47,7 @@
       "slug": "valeur-ajoutee-chiffre-affaires-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quelle grandeur mesure la richesse créée après déduction des consommations intermédiaires ?",
+      "prompt": "Quelle grandeur mesure la richesse créée après déduction des consommations intermédiaires ?",
       "options": [
         {
           "id": "a",
@@ -75,7 +75,7 @@
       "slug": "valeur-ajoutee-chiffre-affaires-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Le chiffre d’affaires mesure les ventes sur une période.",
+      "prompt": "Le chiffre d’affaires mesure les ventes sur une période.",
       "solution": {
         "correct": true
       },
@@ -85,7 +85,7 @@
       "slug": "valeur-ajoutee-chiffre-affaires-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quelle grandeur mesure la richesse créée après déduction des consommations intermédiaires ?",
+      "prompt": "Comment appelle-t-on la richesse créée après déduction des consommations intermédiaires ?",
       "solution": {
         "accepted_answers": [
           "Valeur ajoutée"

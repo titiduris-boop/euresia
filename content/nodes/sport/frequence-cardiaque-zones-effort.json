@@ -30,7 +30,7 @@
       "slug": "frequence-cardiaque-zones-effort-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel indicateur compte les battements du cœur par unité de temps pendant l’effort ?",
+      "prompt": "Quel indicateur mesure le nombre de battements du cœur par unité de temps pendant l’effort ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "frequence-cardiaque-zones-effort-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : La fréquence cardiaque est un indicateur de l’effort cardiovasculaire, mais elle varie avec la chaleur, le stress, la fatigue, l’hydratation et les caractéristiques individuelles.",
+      "prompt": "Pendant l’effort, la fréquence cardiaque peut varier avec la chaleur, le stress ou la fatigue.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "frequence-cardiaque-zones-effort-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel indicateur compte les battements du cœur par unité de temps pendant l’effort ?",
+      "prompt": "Comment appelle-t-on le nombre de battements du cœur par unité de temps ?",
       "solution": {
         "accepted_answers": [
           "Fréquence cardiaque"

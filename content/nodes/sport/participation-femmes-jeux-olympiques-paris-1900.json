@@ -40,7 +40,7 @@
       "slug": "participation-femmes-jeux-olympiques-paris-1900-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Lors de quelle édition les femmes prennent-elles pour la première fois part aux épreuves des Jeux olympiques modernes ?",
+      "prompt": "À quels Jeux olympiques modernes les femmes ont-elles participé pour la première fois ?",
       "options": [
         {
           "id": "a",
@@ -68,7 +68,7 @@
       "slug": "participation-femmes-jeux-olympiques-paris-1900-vf",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Les premiers Jeux modernes d’Athènes, en 1896, comptaient des participantes. ",
+      "prompt": "Des femmes ont participé aux premiers Jeux olympiques modernes d’Athènes, en 1896.",
       "solution": {
         "correct": false
       },
@@ -78,7 +78,7 @@
       "slug": "participation-femmes-jeux-olympiques-paris-1900-short",
       "type": "SHORT_ANSWER",
       "difficulty": 2,
-      "prompt": "En quelle année les femmes participent-elles pour la première fois aux épreuves des Jeux olympiques modernes ?",
+      "prompt": "En quelle année les femmes ont-elles participé pour la première fois aux Jeux olympiques modernes ?",
       "solution": {
         "accepted_answers": [
           "1900",

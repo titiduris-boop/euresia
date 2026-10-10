@@ -30,7 +30,7 @@
       "slug": "banque-centrale-politique-monetaire-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Comment appelle-t-on les taux que fixe une banque centrale pour orienter les conditions monétaires ?",
+      "prompt": "Comment appelle-t-on les taux fixés par une banque centrale pour orienter les conditions monétaires ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "banque-centrale-politique-monetaire-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Une banque centrale influence les conditions monétaires, notamment par ses taux directeurs, afin de poursuivre des objectifs définis par son mandat.",
+      "prompt": "Une banque centrale peut influencer les conditions monétaires en fixant ses taux directeurs.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "banque-centrale-politique-monetaire-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment appelle-t-on les taux que fixe une banque centrale pour orienter les conditions monétaires ?",
+      "prompt": "Quel nom donne-t-on aux taux qu’une banque centrale fixe pour orienter les conditions monétaires ?",
       "solution": {
         "accepted_answers": [
           "Taux directeurs"

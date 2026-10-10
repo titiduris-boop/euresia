@@ -43,7 +43,7 @@
       "slug": "imprimerie-gutenberg-revolution-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel inventeur européen est associé à l’imprimerie à caractères métalliques mobiles au XVe siècle ?",
+      "prompt": "Quel inventeur européen est associé à l’imprimerie à caractères métalliques mobiles au XVe siècle ?",
       "options": [
         {
           "id": "a",
@@ -71,7 +71,7 @@
       "slug": "imprimerie-gutenberg-revolution-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Gutenberg développe son système en Europe au XVe siècle.",
+      "prompt": "Gutenberg développe son système d’impression en Europe au XVe siècle.",
       "solution": {
         "correct": true
       },
@@ -81,7 +81,7 @@
       "slug": "imprimerie-gutenberg-revolution-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel inventeur européen est associé à l’imprimerie à caractères métalliques mobiles au XVe siècle ?",
+      "prompt": "Qui développe un système d’imprimerie à caractères métalliques mobiles en Europe au XVe siècle ?",
       "solution": {
         "accepted_answers": [
           "Gutenberg",

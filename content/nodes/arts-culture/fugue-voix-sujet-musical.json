@@ -30,7 +30,7 @@
       "slug": "fugue-voix-sujet-musical-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Comment nomme-t-on l'écriture qui combine plusieurs lignes mélodiques relativement indépendantes ?",
+      "prompt": "Comment appelle-t-on l’écriture musicale qui combine plusieurs mélodies relativement indépendantes ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "fugue-voix-sujet-musical-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Une fugue peut faire entendre le sujet successivement dans plusieurs voix.",
+      "prompt": "Dans une fugue, plusieurs voix peuvent présenter le sujet l’une après l’autre.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "fugue-voix-sujet-musical-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment nomme-t-on le thème principal présenté successivement par différentes voix d'une fugue ?",
+      "prompt": "Dans une fugue, comment s’appelle le thème principal repris par les différentes voix ?",
       "solution": {
         "accepted_answers": [
           "Sujet"

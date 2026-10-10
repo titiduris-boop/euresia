@@ -43,7 +43,7 @@
       "slug": "pax-romana-empire-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. La Pax Romana désigne-t-elle une stabilité relative ou une absence totale de violence ?",
+      "prompt": "La Pax Romana désigne-t-elle une stabilité relative ou une absence totale de violence ?",
       "options": [
         {
           "id": "a",
@@ -71,7 +71,7 @@
       "slug": "pax-romana-empire-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : La Pax Romana est associée aux deux premiers siècles de notre ère.",
+      "prompt": "La Pax Romana est associée aux deux premiers siècles de notre ère.",
       "solution": {
         "correct": true
       },
@@ -81,7 +81,7 @@
       "slug": "pax-romana-empire-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "La Pax Romana désigne-t-elle une stabilité relative ou une absence totale de violence ?",
+      "prompt": "Comment décrit-on la Pax Romana : stabilité relative ou absence totale de violence ?",
       "solution": {
         "accepted_answers": [
           "Stabilité relative"

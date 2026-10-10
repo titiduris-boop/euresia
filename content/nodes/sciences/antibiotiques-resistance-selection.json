@@ -30,7 +30,7 @@
       "slug": "antibiotiques-resistance-selection-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Comment nomme-t-on la résistance de bactéries à des antibiotiques qui les éliminaient auparavant ?",
+      "prompt": "Comment appelle-t-on la résistance de bactéries aux antibiotiques qui les éliminaient auparavant ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "antibiotiques-resistance-selection-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : L’antibiorésistance apparaît lorsque des micro-organismes peuvent survivre à des médicaments qui les éliminaient auparavant ; l’usage des antibiotiques exerce une pression de sélection.",
+      "prompt": "L’usage des antibiotiques exerce une pression de sélection sur les bactéries.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "antibiotiques-resistance-selection-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment nomme-t-on la résistance de bactéries à des antibiotiques qui les éliminaient auparavant ?",
+      "prompt": "Quel nom donne-t-on à la résistance de bactéries aux antibiotiques qui les éliminaient auparavant ?",
       "solution": {
         "accepted_answers": [
           "Antibiorésistance",

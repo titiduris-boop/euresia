@@ -43,7 +43,7 @@
       "slug": "alexandre-grand-conquetes-heritage-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. De quel royaume Alexandre le Grand devient-il roi en 336 avant notre ère ?",
+      "prompt": "De quel royaume Alexandre le Grand devient-il roi en 336 avant notre ère ?",
       "options": [
         {
           "id": "a",
@@ -71,7 +71,7 @@
       "slug": "alexandre-grand-conquetes-heritage-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Alexandre devient roi de Macédoine en 336 av. n. è.",
+      "prompt": "Alexandre devient roi de Macédoine en 336 avant notre ère.",
       "solution": {
         "correct": true
       },
@@ -81,7 +81,7 @@
       "slug": "alexandre-grand-conquetes-heritage-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "De quel royaume Alexandre le Grand devient-il roi en 336 avant notre ère ?",
+      "prompt": "En 336 avant notre ère, de quel royaume Alexandre le Grand devient-il roi ?",
       "solution": {
         "accepted_answers": [
           "Macédoine"

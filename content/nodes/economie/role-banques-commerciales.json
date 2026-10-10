@@ -46,7 +46,7 @@
     {
       "type": "QCM",
       "difficulty": 3,
-      "prompt": "Que se passe-t-il généralement lorsqu’une banque commerciale accorde un nouveau prêt ?",
+      "prompt": "Que se passe-t-il généralement quand une banque commerciale accorde un nouveau prêt ?",
       "options": [
         {
           "id": "a",
@@ -74,7 +74,7 @@
     {
       "type": "TRUE_FALSE",
       "difficulty": 3,
-      "prompt": "La capacité d’une banque à accorder des crédits est illimitée dès lors qu’elle peut créer des dépôts.",
+      "prompt": "Une banque peut accorder des crédits sans aucune limite dès lors qu’elle crée des dépôts.",
       "solution": {
         "correct": false
       },

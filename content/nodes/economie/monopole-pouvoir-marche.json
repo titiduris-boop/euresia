@@ -62,7 +62,7 @@
     {
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Même un monopole reste soumis à certaines contraintes, par exemple la demande et les substituts possibles.",
+      "prompt": "Même un monopole est limité par la demande et les produits qui peuvent remplacer le sien.",
       "solution": {
         "correct": true
       },
@@ -72,7 +72,7 @@
     {
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quelle structure de marché comporte un seul vendeur sans substitut proche pour le produit considéré ?",
+      "prompt": "Comment appelle-t-on un marché avec un seul vendeur et aucun substitut proche au produit ?",
       "solution": {
         "accepted_answers": [
           "Monopole"

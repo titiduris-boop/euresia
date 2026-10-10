@@ -30,7 +30,7 @@
       "slug": "cout-marginal-unite-supplementaire-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quel indicateur correspond au coût total divisé par la quantité produite ?",
+      "prompt": "Quel coût obtient-on en divisant le coût total par la quantité produite ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "cout-marginal-unite-supplementaire-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Si le coût total passe de 150 € à 165 € en produisant une unité supplémentaire, le coût marginal de cette unité est de 15 €.",
+      "prompt": "Produire une unité de plus fait passer le coût total de 150 € à 165 € : son coût marginal vaut 15 €.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "cout-marginal-unite-supplementaire-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment appelle-t-on le surcroît de coût de production d'une unité supplémentaire ?",
+      "prompt": "Comment appelle-t-on le coût ajouté par la production d’une unité de plus ?",
       "solution": {
         "accepted_answers": [
           "Coût marginal"

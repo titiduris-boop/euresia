@@ -47,7 +47,7 @@
       "slug": "arcs-voutes-architecture-romaine-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quelle couverture architecturale résulte de l’intersection de deux voûtes en berceau ?",
+      "prompt": "Quelle voûte forme-t-on en croisant deux voûtes en berceau ?",
       "options": [
         {
           "id": "a",
@@ -75,7 +75,7 @@
       "slug": "arcs-voutes-architecture-romaine-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Un arc est composé de pièces disposées en courbe qui transmettent les charges vers les appuis.",
+      "prompt": "Un arc transmet le poids qu’il supporte vers ses appuis grâce à ses pièces disposées en courbe.",
       "solution": {
         "correct": true
       },
@@ -85,7 +85,7 @@
       "slug": "arcs-voutes-architecture-romaine-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quelle couverture architecturale résulte de l’intersection de deux voûtes en berceau ?",
+      "prompt": "Comment s’appelle la voûte formée par l’intersection de deux voûtes en berceau ?",
       "solution": {
         "accepted_answers": [
           "Voûte d’arêtes"

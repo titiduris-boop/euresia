@@ -30,7 +30,7 @@
       "slug": "declaration-droits-homme-1789-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. En quelle année est adoptée la Déclaration des droits de l’homme et du citoyen française ?",
+      "prompt": "En quelle année la Déclaration des droits de l’homme et du citoyen a-t-elle été adoptée en France ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "declaration-droits-homme-1789-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Adoptée en août 1789, la Déclaration affirme des principes de liberté, d’égalité juridique, de souveraineté nationale et de garanties contre l’arbitraire.",
+      "prompt": "La Déclaration des droits de l’homme et du citoyen affirme le principe d’égalité juridique.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "declaration-droits-homme-1789-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "En quelle année est adoptée la Déclaration des droits de l’homme et du citoyen française ?",
+      "prompt": "En quelle année la France a-t-elle adopté la Déclaration des droits de l’homme et du citoyen ?",
       "solution": {
         "accepted_answers": [
           "1789"

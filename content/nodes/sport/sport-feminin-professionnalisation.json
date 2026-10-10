@@ -30,7 +30,7 @@
       "slug": "sport-feminin-professionnalisation-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Comment appelle-t-on le passage à une pratique sportive rémunérée et structurée comme activité professionnelle ?",
+      "prompt": "Comment appelle-t-on le passage à une pratique sportive rémunérée et organisée comme un métier ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "sport-feminin-professionnalisation-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : La professionnalisation du sport féminin progresse de façon inégale selon les disciplines, pays, ligues et modèles économiques.",
+      "prompt": "Le sport féminin se professionnalise à des rythmes différents selon les disciplines et les pays.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "sport-feminin-professionnalisation-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment appelle-t-on le passage à une pratique sportive rémunérée et structurée comme activité professionnelle ?",
+      "prompt": "Quel terme désigne le passage à une pratique sportive rémunérée et organisée comme un métier ?",
       "solution": {
         "accepted_answers": [
           "Professionnalisation"

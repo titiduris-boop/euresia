@@ -30,7 +30,7 @@
       "slug": "monarchie-absolue-louis-xiv-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel palais devient un centre politique et symbolique du pouvoir de Louis XIV ?",
+      "prompt": "Quel palais devient un centre politique et symbolique du pouvoir de Louis XIV ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "monarchie-absolue-louis-xiv-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Le règne de Louis XIV renforce la centralisation monarchique et la mise en scène du pouvoir royal, sans supprimer tous les contre-pouvoirs locaux et institutionnels.",
+      "prompt": "Louis XIV renforce le pouvoir royal sans supprimer tous les contre-pouvoirs locaux et institutionnels.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "monarchie-absolue-louis-xiv-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel palais devient un centre politique et symbolique du pouvoir de Louis XIV ?",
+      "prompt": "Sous Louis XIV, quel palais devient un centre politique et symbolique du pouvoir royal ?",
       "solution": {
         "accepted_answers": [
           "Versailles",

@@ -74,7 +74,7 @@
     {
       "type": "TRUE_FALSE",
       "difficulty": 3,
-      "prompt": "La sélection adverse concerne généralement la sélection des types ou des risques avant la conclusion du contrat.",
+      "prompt": "La sélection adverse concerne les différences de qualité ou de risque avant la signature d’un contrat.",
       "solution": {
         "correct": true
       },
@@ -84,7 +84,7 @@
     {
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment nomme-t-on une situation où les parties à un échange n’ont pas les mêmes informations pertinentes ?",
+      "prompt": "Comment appelle-t-on une situation où les participants à un échange n’ont pas les mêmes informations pertinentes ?",
       "solution": {
         "accepted_answers": [
           "Asymétrie d’information"

@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
+import { readFileSync } from 'node:fs';
 import { loadContentCatalog, validateV2Fields, catalogErrors, normalizeText } from './content/catalog-v2.mjs';
 import { validateContent } from './validate-content.mjs';
 import { isKnowledgeDiagramV1 } from '../lib/learning/knowledge-diagram-contract-v1.ts';
@@ -12,12 +13,44 @@ const initialFiles = execFileSync('git', ['ls-tree', '-r', '--name-only', baseli
 assert.equal(initialFiles.length, 50);
 const catalogue = loadContentCatalog();
 const normalizeFilePath = (file: string) => file.replaceAll('\\', '/');
+type PromptChange = { file: string; knowledgeSlug: string; interactionSlug: string; before: string; after: string };
+const manifest = JSON.parse(readFileSync(new URL('../docs/editorial/QUESTIONS_CLAIRES_HISTORICAL_PROMPTS_V1.json', import.meta.url), 'utf8'));
+assert.deepEqual(Object.keys(manifest).sort(), ['baseline', 'changes', 'schemaVersion']);
+assert.equal(manifest.schemaVersion, 1);
+assert.equal(manifest.baseline, baseline);
+assert.ok(Array.isArray(manifest.changes));
+const promptChanges: PromptChange[] = manifest.changes;
+const uniqueChanges = new Set<string>();
+for (const change of promptChanges) {
+  assert.deepEqual(Object.keys(change).sort(), ['after', 'before', 'file', 'interactionSlug', 'knowledgeSlug']);
+  for (const value of Object.values(change)) assert.ok(typeof value === 'string' && value.trim().length > 0);
+  assert.ok(initialFiles.includes(change.file), 'Only the 50 historical files may enter the manifest');
+  const key = `${change.file}:${change.interactionSlug}`;
+  assert.ok(!uniqueChanges.has(key), `Duplicate manifest entry: ${key}`);
+  uniqueChanges.add(key);
+  assert.notEqual(change.before, change.after, 'A manifest entry must describe an actual change');
+}
+const assertHistoricalFields = (actual: Record<string, unknown>, expected: Record<string, unknown>, file: string) => {
+  for (const [field, value] of Object.entries(expected)) if (field !== 'schema_version') {
+    assert.deepEqual(actual[field], value, `${file}: historical ${field} preserved except frozen answer deduplication and explicitly manifested prompts`);
+  }
+};
 for (const file of initialFiles) {
   const entry = catalogue.find(entry => normalizeFilePath(entry.file).endsWith(normalizeFilePath(file)));
   assert.ok(entry, `Existing node retained: ${file}`);
   const old = JSON.parse(execFileSync('git', ['show', `${baseline}:${file}`], {encoding:'utf8'}));
   const node = entry.content;
   const expected = structuredClone(old);
+  for (const change of promptChanges.filter(change => change.file === file)) {
+    assert.equal(change.knowledgeSlug, old.slug, `${file}: historical Knowledge Node slug`);
+    const interaction = expected.interactions.find((interaction: { slug: string }) => interaction.slug === change.interactionSlug);
+    assert.ok(interaction, `${file}: historical interaction retained`);
+    assert.equal(change.before, interaction.prompt, `${file}: exact historical prompt, not normalized`);
+    const current = node.interactions.find((interaction: { slug: string }) => interaction.slug === change.interactionSlug);
+    assert.ok(current);
+    assert.equal(current.prompt, change.after, `${file}: exact manifested new prompt`);
+    interaction.prompt = change.after;
+  }
   // 24F permits only removal of answers already equivalent under the frozen runtime.
   for (const interaction of expected.interactions) {
     if (!interaction.solution.accepted_answers) continue;
@@ -28,7 +61,35 @@ for (const file of initialFiles) {
       seen.add(key); return true;
     });
   }
-  for (const [field, value] of Object.entries(expected)) if (field !== 'schema_version') assert.deepEqual(node[field], value, `${file}: approved ${field} unchanged except runtime-equivalent answer deduplication`);
+  assertHistoricalFields(node, expected, file);
+  // Mutation probes exercise the same strict comparator, including listed and unlisted prompts.
+  for (const [index, interaction] of node.interactions.entries()) {
+    const mutated = structuredClone(node);
+    mutated.interactions[index].prompt += ' UNAUTHORIZED_CHANGE';
+    assert.throws(() => assertHistoricalFields(mutated, expected, file), `${interaction.slug}: any prompt outside the exact manifest must fail`);
+  }
+  for (const field of ['solution', 'correction', 'slug', 'type', 'difficulty']) {
+    const mutated = structuredClone(node);
+    mutated.interactions[0][field] = 'UNAUTHORIZED_CHANGE';
+    assert.throws(() => assertHistoricalFields(mutated, expected, file), `${file}: interaction ${field} changes must fail`);
+  }
+  for (const field of ['slug', 'explanation', 'sources', 'editorial_review', 'difficulty']) {
+    const mutated = structuredClone(node);
+    mutated[field] = 'UNAUTHORIZED_CHANGE';
+    assert.throws(() => assertHistoricalFields(mutated, expected, file), `${file}: ${field} changes must fail`);
+  }
+  for (const [index, interaction] of node.interactions.entries()) {
+    if (interaction.options) {
+      const mutated = structuredClone(node);
+      mutated.interactions[index].options[0].text += ' UNAUTHORIZED_CHANGE';
+      assert.throws(() => assertHistoricalFields(mutated, expected, file), `${file}: options must remain protected`);
+    }
+    if (interaction.solution.accepted_answers) {
+      const mutated = structuredClone(node);
+      mutated.interactions[index].solution.accepted_answers.push('UNAUTHORIZED_CHANGE');
+      assert.throws(() => assertHistoricalFields(mutated, expected, file), `${file}: accepted answers must remain protected`);
+    }
+  }
   assert.equal(node.schema_version, '2.0');
   assert.deepEqual(validateContent(node), []);
   assert.ok(node.key_points.length >= 3 && node.key_points.length <= 4);
@@ -51,7 +112,7 @@ for (const {content} of catalogue) {
   assert.deepEqual(validateContent(content), []);
   assert.equal(content.schema_version,'2.0');
 }
-console.log(`Content Model V2 PASS: ${catalogue.length} nodes; all 50 approved originals preserved except runtime-equivalent answer deduplication against ${baseline}; V1 compatibility and invalid fixtures`);
+console.log(`Content Model V2 PASS: ${catalogue.length} nodes; all 50 approved originals protected against ${baseline}; ${promptChanges.length} exact manifested prompts, frozen answer deduplication, unauthorized mutation probes; V1 compatibility and invalid fixtures`);
 
 assert.deepEqual(validateV2Fields({...node,diagram:undefined}), []);
 const validDiagram={type:'concept_map',nodes:['Moment du ballon','Position seule ≠ infraction','Exceptions']};

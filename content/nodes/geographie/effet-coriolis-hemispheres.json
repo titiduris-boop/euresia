@@ -30,7 +30,7 @@
       "slug": "effet-coriolis-hemispheres-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Dans l'hémisphère Sud, la déviation de Coriolis est généralement orientée vers quel côté du mouvement ?",
+      "prompt": "Dans l’hémisphère Sud, vers quel côté du mouvement Coriolis dévie-t-il généralement les déplacements ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "effet-coriolis-hemispheres-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : La déviation de Coriolis s'exerce du même côté dans les deux hémisphères.",
+      "prompt": "Coriolis dévie les déplacements du même côté dans les deux hémisphères.",
       "solution": {
         "correct": false
       },

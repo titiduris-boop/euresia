@@ -30,7 +30,7 @@
       "slug": "regles-arbitrage-var-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Au football, quel sigle désigne l’assistance vidéo à l’arbitrage ?",
+      "prompt": "Au football, quel sigle désigne l’assistance vidéo à l’arbitrage ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "regles-arbitrage-var-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Les systèmes d’assistance vidéo permettent de revoir certaines situations de jeu, mais leur usage est limité par des protocoles propres à chaque sport.",
+      "prompt": "L’assistance vidéo à l’arbitrage ne permet de revoir que certaines situations de jeu, selon le protocole du sport.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "regles-arbitrage-var-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Au football, quel sigle désigne l’assistance vidéo à l’arbitrage ?",
+      "prompt": "Comment s’appelle, en trois lettres, l’assistance vidéo à l’arbitrage au football ?",
       "solution": {
         "accepted_answers": [
           "VAR"

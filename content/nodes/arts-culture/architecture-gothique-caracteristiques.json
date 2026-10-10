@@ -46,7 +46,7 @@
     {
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quel est le rôle principal des arcs-boutants dans une cathédrale gothique ?",
+      "prompt": "À quoi servent principalement les arcs-boutants d’une cathédrale gothique ?",
       "options": [
         {
           "id": "a",
@@ -74,7 +74,7 @@
     {
       "type": "TRUE_FALSE",
       "difficulty": 1,
-      "prompt": "Les grandes fenêtres gothiques sont rendues possibles, entre autres, par l'évolution des systèmes de soutien de la structure.",
+      "prompt": "De meilleurs systèmes de soutien ont aidé à construire de grandes fenêtres dans les cathédrales gothiques.",
       "solution": {
         "correct": true
       },
@@ -84,7 +84,7 @@
     {
       "type": "SHORT_ANSWER",
       "difficulty": 2,
-      "prompt": "Quel support extérieur reporte les poussées des voûtes dans l’architecture gothique ?",
+      "prompt": "Comment s’appelle le support extérieur qui reprend les poussées des voûtes d’une cathédrale gothique ?",
       "solution": {
         "accepted_answers": [
           "Arc-boutant"

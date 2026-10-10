@@ -30,7 +30,7 @@
       "slug": "collectivites-territoriales-competences-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. En France, quel niveau de collectivité exerce notamment des compétences importantes en matière d’action sociale ?",
+      "prompt": "En France, quelle collectivité joue un rôle important dans l’aide sociale ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "collectivites-territoriales-competences-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Les collectivités territoriales françaises — communes, départements, régions et certaines collectivités à statut particulier — disposent d’organes élus et de compétences définies par la loi.",
+      "prompt": "Les compétences des collectivités territoriales françaises sont définies par la loi.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "collectivites-territoriales-competences-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "En France, quel niveau de collectivité exerce notamment des compétences importantes en matière d’action sociale ?",
+      "prompt": "En France, quelle collectivité exerce notamment des compétences importantes dans l’aide sociale ?",
       "solution": {
         "accepted_answers": [
           "Département"

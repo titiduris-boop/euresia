@@ -30,7 +30,7 @@
       "slug": "construction-europeenne-etapes-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel traité, entré en vigueur en 1993, crée l’Union européenne ?",
+      "prompt": "Quel traité crée l’Union européenne en entrant en vigueur en 1993 ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "construction-europeenne-etapes-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : La construction européenne se développe après 1945 par des institutions de coopération économique et politique, qui aboutissent à l’Union européenne actuelle.",
+      "prompt": "Après 1945, la coopération économique et politique européenne se développe par des institutions communes.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "construction-europeenne-etapes-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel traité, entré en vigueur en 1993, crée l’Union européenne ?",
+      "prompt": "Comment s’appelle le traité qui crée l’Union européenne lors de son entrée en vigueur en 1993 ?",
       "solution": {
         "accepted_answers": [
           "Traité de Maastricht"

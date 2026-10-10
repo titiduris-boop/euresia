@@ -30,7 +30,7 @@
       "slug": "corruption-transparence-integrite-publique-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel terme désigne l’abus d’une fonction confiée pour obtenir un avantage indu ?",
+      "prompt": "Comment appelle-t-on l’abus d’une fonction confiée pour obtenir un avantage auquel on n’a pas droit ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "corruption-transparence-integrite-publique-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : La corruption implique l’abus d’une fonction ou d’un pouvoir confié afin d’obtenir un avantage indu ; la prévention repose notamment sur la transparence, le contrôle et les sanctions.",
+      "prompt": "La corruption consiste à abuser d’une fonction ou d’un pouvoir confié pour obtenir un avantage indu.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "corruption-transparence-integrite-publique-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel terme désigne l’abus d’une fonction confiée pour obtenir un avantage indu ?",
+      "prompt": "Quel nom désigne l’abus d’une fonction confiée pour obtenir un avantage auquel on n’a pas droit ?",
       "solution": {
         "accepted_answers": [
           "Corruption"

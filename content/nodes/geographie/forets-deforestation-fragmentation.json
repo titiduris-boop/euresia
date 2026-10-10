@@ -30,7 +30,7 @@
       "slug": "forets-deforestation-fragmentation-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel processus divise un habitat forestier en parcelles isolées ?",
+      "prompt": "Comment appelle-t-on la séparation d’un habitat forestier en parcelles isolées ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "forets-deforestation-fragmentation-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : La déforestation convertit durablement des surfaces forestières vers d’autres usages, tandis que la fragmentation divise les habitats en parcelles isolées.",
+      "prompt": "La fragmentation divise les habitats forestiers en parcelles isolées.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "forets-deforestation-fragmentation-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel processus divise un habitat forestier en parcelles isolées ?",
+      "prompt": "Comment appelle-t-on la division d’une forêt en parcelles isolées ?",
       "solution": {
         "accepted_answers": [
           "Fragmentation"

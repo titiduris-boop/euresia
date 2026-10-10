@@ -43,7 +43,7 @@
       "slug": "risques-naturels-vulnerabilite-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel terme désigne le phénomène potentiellement dangereux, par exemple un séisme, dans l’analyse du risque ?",
+      "prompt": "Dans l’analyse du risque, comment appelle-t-on un phénomène potentiellement dangereux, comme un séisme ?",
       "options": [
         {
           "id": "a",
@@ -71,7 +71,7 @@
       "slug": "risques-naturels-vulnerabilite-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : L’aléa est le phénomène potentiellement dangereux.",
+      "prompt": "Dans l’analyse du risque, l’aléa est le phénomène potentiellement dangereux.",
       "solution": {
         "correct": true
       },
@@ -81,7 +81,7 @@
       "slug": "risques-naturels-vulnerabilite-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel terme désigne le phénomène potentiellement dangereux, par exemple un séisme, dans l’analyse du risque ?",
+      "prompt": "Quel terme désigne un phénomène potentiellement dangereux, comme un séisme, dans l’analyse du risque ?",
       "solution": {
         "accepted_answers": [
           "Aléa"

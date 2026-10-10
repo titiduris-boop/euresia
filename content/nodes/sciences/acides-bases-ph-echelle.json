@@ -30,7 +30,7 @@
       "slug": "acides-bases-ph-echelle-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel indicateur caractérise l’acidité d’une solution aqueuse ?",
+      "prompt": "Quel indicateur mesure l’acidité d’une solution aqueuse ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "acides-bases-ph-echelle-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Le pH caractérise l’acidité d’une solution aqueuse ; à température donnée, une valeur plus basse correspond généralement à une concentration plus élevée en ions hydronium.",
+      "prompt": "Le pH caractérise l’acidité d’une solution aqueuse.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "acides-bases-ph-echelle-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel indicateur caractérise l’acidité d’une solution aqueuse ?",
+      "prompt": "Comment s’appelle l’indicateur qui caractérise l’acidité d’une solution aqueuse ?",
       "solution": {
         "accepted_answers": [
           "pH"

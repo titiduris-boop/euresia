@@ -43,7 +43,7 @@
       "slug": "guerres-mediques-grece-perse-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quelle bataille navale de 480 avant notre ère constitue une victoire grecque contre les Perses ?",
+      "prompt": "Quelle bataille navale voit les Grecs vaincre les Perses en 480 avant notre ère ?",
       "options": [
         {
           "id": "a",
@@ -71,7 +71,7 @@
       "slug": "guerres-mediques-grece-perse-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Les principales campagnes ont lieu au début du Ve siècle av. n. è.",
+      "prompt": "Les principales campagnes des guerres médiques ont lieu au début du Ve siècle avant notre ère.",
       "solution": {
         "correct": true
       },
@@ -81,7 +81,7 @@
       "slug": "guerres-mediques-grece-perse-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quelle bataille navale de 480 avant notre ère constitue une victoire grecque contre les Perses ?",
+      "prompt": "Comment s’appelle la bataille navale remportée par les Grecs contre les Perses en 480 avant notre ère ?",
       "solution": {
         "accepted_answers": [
           "Salamine"

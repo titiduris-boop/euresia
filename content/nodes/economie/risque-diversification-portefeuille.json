@@ -47,7 +47,7 @@
       "slug": "risque-diversification-portefeuille-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quelle stratégie répartit les investissements entre plusieurs actifs pour limiter la dépendance à un seul ?",
+      "prompt": "Quelle stratégie répartit les investissements entre plusieurs actifs pour limiter la dépendance à un seul ?",
       "options": [
         {
           "id": "a",
@@ -75,7 +75,7 @@
       "slug": "risque-diversification-portefeuille-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : La diversification réduit surtout le risque spécifique, pas tout le risque de marché.",
+      "prompt": "Diversifier les investissements réduit surtout le risque lié à certains actifs, sans éliminer tout le risque de marché.",
       "solution": {
         "correct": true
       },
@@ -85,7 +85,7 @@
       "slug": "risque-diversification-portefeuille-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quelle stratégie répartit les investissements entre plusieurs actifs pour limiter la dépendance à un seul ?",
+      "prompt": "Comment appelle-t-on la répartition des investissements entre plusieurs actifs pour limiter la dépendance à un seul ?",
       "solution": {
         "accepted_answers": [
           "Diversification"

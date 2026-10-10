@@ -35,7 +35,7 @@
       "slug": "chomage-structurel-conjoncturel-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel type de chômage est principalement lié aux fluctuations de l’activité économique ?",
+      "prompt": "Quel type de chômage est principalement lié aux variations de l’activité économique ?",
       "options": [
         {
           "id": "a",
@@ -63,7 +63,7 @@
       "slug": "chomage-structurel-conjoncturel-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Le chômage conjoncturel suit les fluctuations de l’activité économique.",
+      "prompt": "Le chômage conjoncturel suit les variations de l’activité économique.",
       "solution": {
         "correct": true
       },
@@ -73,7 +73,7 @@
       "slug": "chomage-structurel-conjoncturel-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel type de chômage est principalement lié aux fluctuations de l’activité économique ?",
+      "prompt": "Comment appelle-t-on le chômage principalement lié aux variations de l’activité économique ?",
       "solution": {
         "accepted_answers": [
           "Chômage conjoncturel"

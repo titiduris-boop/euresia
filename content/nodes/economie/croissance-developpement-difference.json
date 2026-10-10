@@ -47,7 +47,7 @@
       "slug": "croissance-developpement-difference-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel indicateur, corrigé de l’évolution des prix, mesure généralement la croissance de la production ?",
+      "prompt": "Quel indicateur mesure généralement la croissance de la production en corrigeant l’évolution des prix ?",
       "options": [
         {
           "id": "a",
@@ -75,7 +75,7 @@
       "slug": "croissance-developpement-difference-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : La croissance est l’augmentation de la production réelle sur une période.",
+      "prompt": "La croissance correspond à une hausse de la production réelle sur une période.",
       "solution": {
         "correct": true
       },
@@ -85,7 +85,7 @@
       "slug": "croissance-developpement-difference-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel indicateur, corrigé de l’évolution des prix, mesure généralement la croissance de la production ?",
+      "prompt": "Quel indicateur de production, corrigé de l’évolution des prix, sert généralement à mesurer la croissance ?",
       "solution": {
         "accepted_answers": [
           "PIB réel"

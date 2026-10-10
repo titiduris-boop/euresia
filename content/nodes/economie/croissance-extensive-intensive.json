@@ -35,7 +35,7 @@
       "slug": "croissance-extensive-intensive-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel type de croissance repose sur une meilleure efficacité d’utilisation des facteurs de production ?",
+      "prompt": "Quel type de croissance repose sur une utilisation plus efficace du travail et du capital ?",
       "options": [
         {
           "id": "a",
@@ -63,7 +63,7 @@
       "slug": "croissance-extensive-intensive-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : La croissance extensive repose sur une hausse des quantités de facteurs mobilisés.",
+      "prompt": "La croissance extensive repose sur davantage de travail ou de capital utilisé.",
       "solution": {
         "correct": true
       },
@@ -73,7 +73,7 @@
       "slug": "croissance-extensive-intensive-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel type de croissance repose sur une meilleure efficacité d’utilisation des facteurs de production ?",
+      "prompt": "Comment appelle-t-on la croissance fondée sur une utilisation plus efficace du travail et du capital ?",
       "solution": {
         "accepted_answers": [
           "Croissance intensive"

@@ -31,7 +31,7 @@
       "slug": "offre-demande-equilibre-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Dans le modèle simple d'offre et de demande, que représente un équilibre de marché ?",
+      "prompt": "Dans le modèle simple d’offre et de demande, que signifie un équilibre du marché ?",
       "options": [
         {
           "id": "a",
@@ -59,7 +59,7 @@
       "slug": "offre-demande-prix-vf",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Dans le modèle simple, une hausse du prix tend généralement à réduire la quantité demandée, toutes choses égales par ailleurs.",
+      "prompt": "Dans le modèle simple, si le reste ne change pas, une hausse du prix tend à réduire la quantité demandée.",
       "solution": {
         "correct": true
       },

@@ -30,7 +30,7 @@
       "slug": "photosynthese-respiration-cellulaire-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel processus convertit l’énergie lumineuse en énergie chimique stockée ?",
+      "prompt": "Quel processus transforme l’énergie lumineuse en énergie chimique stockée ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "photosynthese-respiration-cellulaire-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : La photosynthèse convertit l’énergie lumineuse en énergie chimique stockée, tandis que la respiration cellulaire libère l’énergie utilisable à partir de molécules organiques.",
+      "prompt": "La respiration cellulaire libère de l’énergie utilisable à partir de molécules organiques.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "photosynthese-respiration-cellulaire-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel processus convertit l’énergie lumineuse en énergie chimique stockée ?",
+      "prompt": "Quel processus permet de stocker l’énergie de la lumière sous forme chimique ?",
       "solution": {
         "accepted_answers": [
           "Photosynthèse"

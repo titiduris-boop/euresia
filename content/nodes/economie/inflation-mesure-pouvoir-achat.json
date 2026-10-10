@@ -30,7 +30,7 @@
       "slug": "inflation-mesure-pouvoir-achat-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Comment appelle-t-on une hausse générale et durable des prix ?",
+      "prompt": "Comment appelle-t-on une hausse générale et durable des prix ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "inflation-mesure-pouvoir-achat-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : L’inflation est une hausse générale et durable des prix, qui réduit le pouvoir d’achat d’une somme fixe si les revenus ne progressent pas autant.",
+      "prompt": "Avec l’inflation, une même somme d’argent permet généralement d’acheter moins.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "inflation-mesure-pouvoir-achat-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment appelle-t-on une hausse générale et durable des prix ?",
+      "prompt": "Quel nom donne-t-on à une hausse générale et durable des prix ?",
       "solution": {
         "accepted_answers": [
           "Inflation"

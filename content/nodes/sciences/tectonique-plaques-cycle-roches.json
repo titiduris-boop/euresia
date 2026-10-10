@@ -30,7 +30,7 @@
       "slug": "tectonique-plaques-cycle-roches-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel type de roches résulte de transformations à l’état solide sous l’effet de pression et de température ?",
+      "prompt": "Quelles roches résultent de transformations à l’état solide sous l’effet de la pression et de la température ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "tectonique-plaques-cycle-roches-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Le cycle des roches décrit les transformations entre roches magmatiques, sédimentaires et métamorphiques sous l’effet de processus géologiques.",
+      "prompt": "Le cycle des roches décrit les transformations entre roches magmatiques, sédimentaires et métamorphiques.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "tectonique-plaques-cycle-roches-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel type de roches résulte de transformations à l’état solide sous l’effet de pression et de température ?",
+      "prompt": "Comment appelle-t-on les roches transformées à l’état solide par la pression et la température ?",
       "solution": {
         "accepted_answers": [
           "Roches métamorphiques"

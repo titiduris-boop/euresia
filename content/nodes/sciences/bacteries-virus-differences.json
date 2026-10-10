@@ -43,7 +43,7 @@
       "slug": "bacteries-virus-differences-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Pour produire de nouvelles particules, un virus dépend de quel type de cellule ?",
+      "prompt": "Comment appelle-t-on la cellule dont un virus dépend pour se multiplier ?",
       "options": [
         {
           "id": "a",
@@ -71,7 +71,7 @@
       "slug": "bacteries-virus-differences-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Les bactéries sont des cellules procaryotes.",
+      "prompt": "Les bactéries sont des cellules procaryotes.",
       "solution": {
         "correct": true
       },
@@ -81,7 +81,7 @@
       "slug": "bacteries-virus-differences-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Pour produire de nouvelles particules, un virus dépend de quel type de cellule ?",
+      "prompt": "Quel nom donne-t-on à la cellule qu’un virus utilise pour produire de nouvelles particules virales ?",
       "solution": {
         "accepted_answers": [
           "Cellule hôte"

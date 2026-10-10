@@ -30,7 +30,7 @@
       "slug": "endurance-aerobie-anaerobie-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quelle filière énergétique utilise l’oxygène et domine généralement les efforts prolongés ?",
+      "prompt": "Quelle filière énergétique utilise l’oxygène et domine généralement pendant les efforts prolongés ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "endurance-aerobie-anaerobie-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Les filières énergétiques contribuent ensemble à fournir l’énergie musculaire ; leur importance relative varie avec l’intensité et la durée de l’effort.",
+      "prompt": "Plusieurs filières énergétiques contribuent ensemble à fournir l’énergie aux muscles.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "endurance-aerobie-anaerobie-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quelle filière énergétique utilise l’oxygène et domine généralement les efforts prolongés ?",
+      "prompt": "Comment s’appelle la filière énergétique qui utilise l’oxygène et domine généralement lors des efforts prolongés ?",
       "solution": {
         "accepted_answers": [
           "Filière aérobie"

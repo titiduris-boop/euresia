@@ -30,7 +30,7 @@
       "slug": "lumiere-refraction-reflexion-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel phénomène renvoie la lumière à la surface séparant deux milieux ?",
+      "prompt": "Quel phénomène renvoie la lumière à la surface séparant deux milieux ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "lumiere-refraction-reflexion-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : La réflexion renvoie la lumière sur une surface, tandis que la réfraction correspond au changement de direction d’une onde lorsqu’elle passe entre des milieux où sa vitesse diffère.",
+      "prompt": "La réflexion renvoie la lumière sur une surface.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "lumiere-refraction-reflexion-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel phénomène renvoie la lumière à la surface séparant deux milieux ?",
+      "prompt": "Comment appelle-t-on le phénomène qui renvoie la lumière sur une surface ?",
       "solution": {
         "accepted_answers": [
           "Réflexion"

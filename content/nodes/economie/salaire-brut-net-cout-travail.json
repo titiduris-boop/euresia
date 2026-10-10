@@ -47,7 +47,7 @@
       "slug": "salaire-brut-net-cout-travail-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel salaire est calculé avant la déduction des cotisations salariales ?",
+      "prompt": "Quel salaire correspond au montant avant déduction des cotisations salariales ?",
       "options": [
         {
           "id": "a",
@@ -75,7 +75,7 @@
       "slug": "salaire-brut-net-cout-travail-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Le brut précède les cotisations salariales.",
+      "prompt": "Les cotisations salariales n’ont pas encore été déduites du salaire brut.",
       "solution": {
         "correct": true
       },
@@ -85,7 +85,7 @@
       "slug": "salaire-brut-net-cout-travail-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel salaire est calculé avant la déduction des cotisations salariales ?",
+      "prompt": "Comment appelle-t-on le salaire avant déduction des cotisations salariales ?",
       "solution": {
         "accepted_answers": [
           "Salaire brut"

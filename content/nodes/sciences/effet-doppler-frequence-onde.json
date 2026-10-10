@@ -58,7 +58,7 @@
       "slug": "effet-doppler-frequence-onde-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : L'effet Doppler exige une immobilité relative de la source et de l'observateur.",
+      "prompt": "L’effet Doppler exige que la source et l’observateur soient immobiles l’un par rapport à l’autre.",
       "solution": {
         "correct": false
       },
@@ -68,7 +68,7 @@
       "slug": "effet-doppler-frequence-onde-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel effet explique le changement de hauteur perçue d'une sirène qui passe ?",
+      "prompt": "Quel effet explique le changement de hauteur du son quand une sirène passe près de nous ?",
       "solution": {
         "accepted_answers": [
           "Effet Doppler"

@@ -30,7 +30,7 @@
       "slug": "agriculture-intensive-agroecologie-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quelle approche mobilise des principes écologiques dans les systèmes agricoles ?",
+      "prompt": "Quelle approche agricole s’appuie sur les principes de l’écologie ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "agriculture-intensive-agroecologie-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : L’agriculture intensive cherche généralement à accroître la production par unité de surface ou de travail, tandis que l’agroécologie mobilise des principes écologiques dans les systèmes agricoles.",
+      "prompt": "L’agroécologie s’appuie sur les principes de l’écologie pour les appliquer à l’agriculture.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "agriculture-intensive-agroecologie-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quelle approche mobilise des principes écologiques dans les systèmes agricoles ?",
+      "prompt": "Comment appelle-t-on l’approche qui applique les principes de l’écologie à l’agriculture ?",
       "solution": {
         "accepted_answers": [
           "Agroécologie"

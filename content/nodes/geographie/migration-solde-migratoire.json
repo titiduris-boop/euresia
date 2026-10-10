@@ -31,7 +31,7 @@
       "slug": "migration-solde-migratoire-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel indicateur est égal aux entrées moins les sorties de population liées aux migrations ?",
+      "prompt": "Quel indicateur correspond aux entrées moins les sorties de population liées aux migrations ?",
       "options": [
         {
           "id": "a",
@@ -59,7 +59,7 @@
       "slug": "migration-solde-migratoire-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Immigration : entrées sur le territoire ; émigration : sorties.",
+      "prompt": "L’immigration correspond aux entrées de population sur un territoire.",
       "solution": {
         "correct": true
       },
@@ -69,7 +69,7 @@
       "slug": "migration-solde-migratoire-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel indicateur est égal aux entrées moins les sorties de population liées aux migrations ?",
+      "prompt": "Comment appelle-t-on la différence entre les entrées et les sorties de population liées aux migrations ?",
       "solution": {
         "accepted_answers": [
           "Solde migratoire"

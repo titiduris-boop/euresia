@@ -30,7 +30,7 @@
       "slug": "tourisme-masse-impacts-territoires-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel type de tourisme concentre un grand nombre de visiteurs dans certains lieux et périodes ?",
+      "prompt": "Quel type de tourisme rassemble beaucoup de visiteurs dans les mêmes lieux et aux mêmes périodes ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "tourisme-masse-impacts-territoires-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Le tourisme de masse concentre un grand nombre de visiteurs dans certains lieux et périodes, avec des effets économiques, sociaux et environnementaux ambivalents.",
+      "prompt": "Le tourisme de masse rassemble beaucoup de visiteurs dans les mêmes lieux et aux mêmes périodes.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "tourisme-masse-impacts-territoires-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel type de tourisme concentre un grand nombre de visiteurs dans certains lieux et périodes ?",
+      "prompt": "Comment appelle-t-on le tourisme qui rassemble beaucoup de visiteurs dans les mêmes lieux et aux mêmes périodes ?",
       "solution": {
         "accepted_answers": [
           "Tourisme de masse"

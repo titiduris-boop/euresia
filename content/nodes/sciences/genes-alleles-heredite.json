@@ -30,7 +30,7 @@
       "slug": "genes-alleles-heredite-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Comment appelle-t-on une version d’une séquence génétique ?",
+      "prompt": "Comment appelle-t-on une version d’une séquence génétique ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "genes-alleles-heredite-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Un allèle est une version d’une séquence génétique ; les différences d’allèles contribuent à la variation héréditaire entre individus.",
+      "prompt": "Un allèle est une version d’une séquence génétique.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "genes-alleles-heredite-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment appelle-t-on une version d’une séquence génétique ?",
+      "prompt": "Quel terme désigne une version d’une séquence génétique ?",
       "solution": {
         "accepted_answers": [
           "Allèle",

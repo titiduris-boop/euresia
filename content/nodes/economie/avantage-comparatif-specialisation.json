@@ -30,7 +30,7 @@
       "slug": "avantage-comparatif-specialisation-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Deux pays produisent du tissu : A renonce à 2 unités de blé et B à 4 pour un tissu. Qui a l'avantage comparatif en tissu ?",
+      "prompt": "Pour produire un tissu, A renonce à 2 unités de blé et B à 4. Qui a l’avantage comparatif ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "avantage-comparatif-specialisation-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Dans cet exemple, le pays B a l'avantage comparatif en tissu parce qu'il renonce à davantage de blé.",
+      "prompt": "Pour produire un tissu, A renonce à 2 unités de blé et B à 4 : B a l’avantage comparatif.",
       "solution": {
         "correct": false
       },
@@ -68,7 +68,7 @@
       "slug": "avantage-comparatif-specialisation-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Si A renonce à 2 unités de blé par tissu et B à 4, quel pays possède l'avantage comparatif en tissu ?",
+      "prompt": "Pour produire un tissu, A renonce à 2 unités de blé et B à 4. Quel pays a l’avantage comparatif ?",
       "solution": {
         "accepted_answers": [
           "Pays A",

@@ -30,7 +30,7 @@
       "slug": "democratie-representative-principes-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Dans quel type de démocratie les citoyens élisent-ils des représentants chargés de décider ?",
+      "prompt": "Dans quel type de démocratie les citoyens élisent-ils des représentants pour prendre les décisions publiques ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "democratie-representative-principes-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Dans une démocratie représentative, les citoyens choisissent des représentants chargés de prendre des décisions publiques dans un cadre juridique et électoral.",
+      "prompt": "Dans une démocratie représentative, les citoyens élisent des représentants pour prendre les décisions publiques.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "democratie-representative-principes-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Dans quel type de démocratie les citoyens élisent-ils des représentants chargés de décider ?",
+      "prompt": "Comment appelle-t-on la démocratie où les citoyens élisent des représentants pour décider en leur nom ?",
       "solution": {
         "accepted_answers": [
           "Démocratie représentative"

@@ -43,7 +43,7 @@
       "slug": "croisades-causes-consequences-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel pape lance en 1095 l’appel qui précède la première croisade ?",
+      "prompt": "Quel pape lance l’appel à la première croisade en 1095 ?",
       "options": [
         {
           "id": "a",
@@ -71,7 +71,7 @@
       "slug": "croisades-causes-consequences-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : L’appel d’Urbain II date de 1095 et Jérusalem est prise en 1099.",
+      "prompt": "Urbain II lance son appel à la première croisade en 1095.",
       "solution": {
         "correct": true
       },
@@ -81,7 +81,7 @@
       "slug": "croisades-causes-consequences-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel pape lance en 1095 l’appel qui précède la première croisade ?",
+      "prompt": "Qui est le pape qui appelle à la première croisade en 1095 ?",
       "solution": {
         "accepted_answers": [
           "Urbain II",

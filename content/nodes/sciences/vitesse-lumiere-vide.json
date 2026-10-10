@@ -39,7 +39,7 @@
       "slug": "vitesse-lumiere-vide-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quel ordre de grandeur correspond à c ?",
+      "prompt": "Quel ordre de grandeur correspond à la vitesse de la lumière dans le vide ?",
       "options": [
         {
           "id": "a",
@@ -67,7 +67,7 @@
       "slug": "vitesse-lumiere-vide-vf",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Dans le SI, la valeur numérique de c est une mesure approximative révisée chaque année.",
+      "prompt": "Dans le Système international, la valeur de la vitesse de la lumière dans le vide est révisée chaque année.",
       "solution": {
         "correct": false
       },
@@ -77,7 +77,7 @@
       "slug": "vitesse-lumiere-vide-short",
       "type": "SHORT_ANSWER",
       "difficulty": 2,
-      "prompt": "Quelle unité de longueur du SI est définie à partir de c et de la seconde ?",
+      "prompt": "Quelle unité de longueur du Système international est définie à partir de la vitesse de la lumière et de la seconde ?",
       "solution": {
         "accepted_answers": [
           "mètre",

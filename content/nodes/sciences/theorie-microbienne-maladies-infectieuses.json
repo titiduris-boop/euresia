@@ -34,7 +34,7 @@
       "slug": "theorie-microbienne-maladies-infectieuses-qcm",
       "type": "QCM",
       "difficulty": 4,
-      "prompt": "Quelle idée centrale la théorie microbienne apporte-t-elle à l’étude des maladies infectieuses ?",
+      "prompt": "Quelle idée la théorie microbienne apporte-t-elle pour expliquer les maladies infectieuses ?",
       "options": [
         {
           "id": "a",
@@ -62,7 +62,7 @@
       "slug": "theorie-microbienne-maladies-infectieuses-vf",
       "type": "TRUE_FALSE",
       "difficulty": 3,
-      "prompt": "Tous les microorganismes présents dans l’environnement sont pathogènes pour l’être humain.",
+      "prompt": "Tous les micro-organismes présents dans l’environnement provoquent des maladies chez l’être humain.",
       "solution": {
         "correct": false
       },
@@ -72,7 +72,7 @@
       "slug": "theorie-microbienne-maladies-infectieuses-short",
       "type": "SHORT_ANSWER",
       "difficulty": 4,
-      "prompt": "Quel type d’organismes la théorie microbienne identifie-t-elle comme cause possible de maladies infectieuses ?",
+      "prompt": "Quel type d’organismes peut causer des maladies infectieuses selon la théorie microbienne ?",
       "solution": {
         "accepted_answers": [
           "les microorganismes",

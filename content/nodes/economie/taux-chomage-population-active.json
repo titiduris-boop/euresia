@@ -50,7 +50,7 @@
       "slug": "taux-chomage-population-active-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quel dénominateur utilise-t-on pour calculer le taux de chômage ?",
+      "prompt": "Par quelle population divise-t-on le nombre de chômeurs pour calculer le taux de chômage ?",
       "options": [
         {
           "id": "a",
@@ -88,7 +88,7 @@
       "slug": "taux-chomage-population-active-short",
       "type": "SHORT_ANSWER",
       "difficulty": 2,
-      "prompt": "Dans un exemple fictif, on compte 10 chômeurs parmi 100 actifs. Quel est le taux de chômage, en pourcentage ?",
+      "prompt": "On compte 10 chômeurs parmi 100 actifs. Quel est le taux de chômage en pourcentage ?",
       "solution": {
         "accepted_answers": [
           "10",

@@ -30,7 +30,7 @@
       "slug": "atome-noyau-electrons-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Le numéro atomique est égal au nombre de quelles particules du noyau ?",
+      "prompt": "Quelles particules du noyau compte-t-on pour obtenir le numéro atomique ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "atome-noyau-electrons-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Le numéro atomique d’un élément correspond au nombre de protons dans son noyau.",
+      "prompt": "Le numéro atomique d’un élément correspond au nombre de protons dans son noyau.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "atome-noyau-electrons-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Le numéro atomique est égal au nombre de quelles particules du noyau ?",
+      "prompt": "Le numéro atomique donne le nombre de quelles particules du noyau ?",
       "solution": {
         "accepted_answers": [
           "Protons",

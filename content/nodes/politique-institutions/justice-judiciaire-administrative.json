@@ -30,7 +30,7 @@
       "slug": "justice-judiciaire-administrative-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. En France, quel ordre de juridiction juge en principe les litiges liés à l’exercice des prérogatives de l’administration ?",
+      "prompt": "En France, quel ordre de justice juge en principe les litiges liés aux pouvoirs publics de l’administration ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "justice-judiciaire-administrative-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : La justice judiciaire traite notamment les litiges entre personnes privées et les infractions, tandis que la justice administrative juge en principe les litiges impliquant l’administration dans l’exercice de ses prérogatives.",
+      "prompt": "En France, la justice judiciaire traite notamment les conflits entre particuliers.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "justice-judiciaire-administrative-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "En France, quel ordre de juridiction juge en principe les litiges liés à l’exercice des prérogatives de l’administration ?",
+      "prompt": "En France, comment s’appelle l’ordre de justice qui juge en principe les litiges liés aux pouvoirs publics de l’administration ?",
       "solution": {
         "accepted_answers": [
           "Ordre administratif"

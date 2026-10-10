@@ -31,7 +31,7 @@
       "slug": "parlement-bicamerisme-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Comment appelle-t-on un système parlementaire à deux chambres ?",
+      "prompt": "Comment appelle-t-on un système parlementaire à deux chambres ?",
       "options": [
         {
           "id": "a",
@@ -59,7 +59,7 @@
       "slug": "parlement-bicamerisme-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Un parlement bicaméral comprend deux chambres.",
+      "prompt": "Un parlement bicaméral comprend deux chambres.",
       "solution": {
         "correct": true
       },
@@ -69,7 +69,7 @@
       "slug": "parlement-bicamerisme-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment appelle-t-on un système parlementaire à deux chambres ?",
+      "prompt": "Quel terme désigne un système parlementaire composé de deux chambres ?",
       "solution": {
         "accepted_answers": [
           "Bicamérisme"

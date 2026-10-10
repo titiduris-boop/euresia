@@ -43,7 +43,7 @@
       "slug": "fleuves-transfrontaliers-enjeux-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel adjectif qualifie un fleuve qui traverse ou borde plusieurs États ?",
+      "prompt": "Quel adjectif décrit un fleuve qui traverse ou borde plusieurs États ?",
       "options": [
         {
           "id": "a",
@@ -71,7 +71,7 @@
       "slug": "fleuves-transfrontaliers-enjeux-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Les aménagements en amont modifient quantité et qualité de l’eau en aval.",
+      "prompt": "Les aménagements en amont peuvent modifier la quantité et la qualité de l’eau en aval.",
       "solution": {
         "correct": true
       },
@@ -81,7 +81,7 @@
       "slug": "fleuves-transfrontaliers-enjeux-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel adjectif qualifie un fleuve qui traverse ou borde plusieurs États ?",
+      "prompt": "Comment qualifie-t-on un fleuve qui traverse ou borde plusieurs États ?",
       "solution": {
         "accepted_answers": [
           "Transfrontalier"

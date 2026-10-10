@@ -43,7 +43,7 @@
       "slug": "urbanisation-etalement-urbain-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel terme désigne l’extension spatiale des zones bâties ?",
+      "prompt": "Comment appelle-t-on l’extension des zones bâties dans l’espace ?",
       "options": [
         {
           "id": "a",
@@ -71,7 +71,7 @@
       "slug": "urbanisation-etalement-urbain-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : L’urbanisation décrit une évolution démographique et fonctionnelle.",
+      "prompt": "L’urbanisation modifie la population et les fonctions des espaces urbains.",
       "solution": {
         "correct": true
       },
@@ -81,7 +81,7 @@
       "slug": "urbanisation-etalement-urbain-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel terme désigne l’extension spatiale des zones bâties ?",
+      "prompt": "Quel terme désigne l’extension des zones bâties dans l’espace ?",
       "solution": {
         "accepted_answers": [
           "Étalement urbain"
