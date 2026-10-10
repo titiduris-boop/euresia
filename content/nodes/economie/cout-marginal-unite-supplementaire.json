@@ -58,11 +58,11 @@
       "slug": "cout-marginal-unite-supplementaire-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Le coût marginal est obligatoirement égal au coût total divisé par le volume produit.",
+      "prompt": "Vrai ou faux : Si le coût total passe de 150 € à 165 € en produisant une unité supplémentaire, le coût marginal de cette unité est de 15 €.",
       "solution": {
-        "correct": false
+        "correct": true
       },
-      "correction": "Faux. À la différence du coût moyen qui répartit le coût total sur toutes les unités, le coût marginal mesure une variation de coût."
+      "correction": "Vrai. Le coût marginal correspond à la variation du coût total, soit ici 165 − 150 = 15 €."
     },
     {
       "slug": "cout-marginal-unite-supplementaire-reponse-courte",
