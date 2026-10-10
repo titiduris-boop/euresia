@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
+import { execFileSync } from "node:child_process";
 const root = path.resolve("content/nodes");
 const files = [];
 function walk(dir) {
@@ -10,8 +11,15 @@ function walk(dir) {
   }
 }
 walk(root);
-const nodes = files.map(file => JSON.parse(fs.readFileSync(file,"utf8")))
-  .filter(node => node.editorial_review?.status === "pending");
+let historical = new Set();
+try {
+  historical = new Set(execFileSync("git",["ls-tree","-r","--name-only","origin/main","content/nodes"],{encoding:"utf8"})
+    .trim().split("\n").map(x=>path.resolve(x)));
+} catch {
+  throw new Error("Missing origin/main baseline: source audit cannot safely identify the 195 new fiches");
+}
+const nodes = files.filter(file => !historical.has(file))
+  .map(file => JSON.parse(fs.readFileSync(file,"utf8")));
 const output = [];
 let index = 0;
 const workers = 12;
