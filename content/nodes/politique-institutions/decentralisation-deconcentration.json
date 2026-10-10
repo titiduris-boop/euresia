@@ -1,0 +1,99 @@
+{
+  "schema_version": "2.0",
+  "slug": "decentralisation-deconcentration",
+  "title": "Décentralisation et déconcentration",
+  "domain": "Politique & Institutions",
+  "theme": "Institutions françaises",
+  "chapter": "Organisation territoriale",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "La décentralisation transfère des compétences à des collectivités territoriales autonomes, tandis que la déconcentration répartit les pouvoirs de l’État entre ses services territoriaux.",
+  "explanation": "Les collectivités territoriales disposent d’organes élus et exercent les compétences que la loi leur attribue. La déconcentration permet à l’État d’agir localement par les préfets et services déconcentrés, qui restent dans sa hiérarchie. Les deux mécanismes peuvent coexister dans une même politique publique, et la répartition des compétences évolue avec les réformes.",
+  "context": "La distinction permet de comprendre qui décide et à quel niveau administratif.",
+  "why_it_matters": "La distinction permet de comprendre qui décide et à quel niveau administratif.",
+  "key_points": [
+    "La décentralisation confie des compétences à des collectivités distinctes de l’État.",
+    "La déconcentration organise les services territoriaux de l’État.",
+    "Les collectivités ont des organes élus.",
+    "Les deux modes d’organisation peuvent fonctionner ensemble."
+  ],
+  "sources": [
+    {
+      "title": "La décentralisation",
+      "publisher": "Vie-publique.fr",
+      "url": "https://www.vie-publique.fr/fiches/20169-quest-ce-que-la-decentralisation",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Organisation du ministère",
+      "publisher": "Ministère de l’Intérieur",
+      "url": "https://www.interieur.gouv.fr/Le-ministere/Organisation",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Local and regional democracy",
+      "publisher": "Council of Europe",
+      "url": "https://www.coe.int/en/web/congress/local-and-regional-democracy",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "decentralisation-deconcentration-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel mécanisme transfère des compétences à des collectivités territoriales autonomes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Déconcentration"
+        },
+        {
+          "id": "b",
+          "text": "Centralisation"
+        },
+        {
+          "id": "c",
+          "text": "Nationalisation"
+        },
+        {
+          "id": "d",
+          "text": "Décentralisation"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "d"
+      },
+      "correction": "Réponse attendue : Décentralisation. Les collectivités territoriales disposent d’organes élus et exercent les compétences que la loi leur attribue. La déconcentration permet à l’État d’agir localement par les préfets et services déconcentrés, qui restent dans sa hiérarchie. Les deux mécanismes peuvent coexister dans une même politique publique, et la répartition des compétences évolue avec les réformes."
+    },
+    {
+      "slug": "decentralisation-deconcentration-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : La décentralisation confie des compétences à des collectivités distinctes de l’État.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Les collectivités territoriales disposent d’organes élus et exercent les compétences que la loi leur attribue. La déconcentration permet à l’État d’agir localement par les préfets et services déconcentrés, qui restent dans sa hiérarchie. Les deux mécanismes peuvent coexister dans une même politique publique, et la répartition des compétences évolue avec les réformes."
+    },
+    {
+      "slug": "decentralisation-deconcentration-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel mécanisme transfère des compétences à des collectivités territoriales autonomes ?",
+      "solution": {
+        "accepted_answers": [
+          "Décentralisation"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Décentralisation. Les collectivités territoriales disposent d’organes élus et exercent les compétences que la loi leur attribue. La déconcentration permet à l’État d’agir localement par les préfets et services déconcentrés, qui restent dans sa hiérarchie. Les deux mécanismes peuvent coexister dans une même politique publique, et la répartition des compétences évolue avec les réformes."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

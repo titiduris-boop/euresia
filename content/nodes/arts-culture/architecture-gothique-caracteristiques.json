@@ -1,0 +1,104 @@
+{
+  "slug": "architecture-gothique-caracteristiques",
+  "title": "Les caractéristiques de l’architecture gothique",
+  "domain": "Arts & Culture",
+  "theme": "Architecture",
+  "chapter": "Architecture gothique",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 2,
+  "importance": 4,
+  "core_idea": "L'architecture gothique associe des solutions structurelles — arc brisé, voûte sur croisée d'ogives et arcs-boutants — qui permettent souvent des édifices plus hauts et des murs plus ouverts aux fenêtres.",
+  "explanation": "Le gothique apparaît dans le nord de la France au XIIe siècle avant de se diffuser et de prendre des formes variées en Europe. L'arc brisé aide à répartir les poussées ; la voûte sur croisée d'ogives organise le plafond autour d'arcs porteurs ; les arcs-boutants reportent une partie des poussées vers des supports extérieurs. Ensemble, ces dispositifs rendent possibles des murs moins massifs et de grandes ouvertures, souvent garnies de vitraux. Le style ne se réduit donc pas à une esthétique pointue : il repose aussi sur une logique constructive.",
+  "context": "Les grandes églises et cathédrales médiévales sont des lieux de culte, des centres urbains et des projets collectifs de longue durée. Les innovations se sont diffusées progressivement et les édifices ont souvent été construits ou modifiés sur plusieurs générations.",
+  "why_it_matters": "Comprendre les éléments structurels permet d'expliquer pourquoi les cathédrales gothiques peuvent sembler élancées et lumineuses, sans confondre les effets visuels et les mécanismes qui les rendent possibles.",
+  "key_points": [
+    "L'arc brisé est un signe visuel fréquent du gothique.",
+    "Les nervures des voûtes organisent la structure et la transmission des charges.",
+    "Les arcs-boutants soutiennent les poussées latérales depuis l'extérieur.",
+    "Le gothique varie selon les lieux et les siècles ; toutes les églises gothiques ne présentent pas les mêmes caractéristiques."
+  ],
+  "memory_hook": "Ogives à l'intérieur, arcs-boutants à l'extérieur : deux éléments complémentaires du système gothique.",
+  "common_misconception": {
+    "claim": "Les arcs-boutants sont uniquement décoratifs.",
+    "correction": "Ils jouent un rôle structurel en contribuant à reprendre les poussées des voûtes et des murs élevés."
+  },
+  "sources": [
+    {
+      "title": "Gothic architecture, an introduction",
+      "publisher": "Smarthistory",
+      "url": "https://smarthistory.org/gothic-architecture-an-introduction/",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "The Gothic style – an introduction",
+      "publisher": "Victoria and Albert Museum",
+      "url": "https://www.vam.ac.uk/articles/the-gothic-style-an-introduction",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Gothic architecture",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/art/Gothic-architecture",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Quel est le rôle principal des arcs-boutants dans une cathédrale gothique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Reprendre une partie des poussées latérales de la structure"
+        },
+        {
+          "id": "b",
+          "text": "Remplacer tous les piliers intérieurs"
+        },
+        {
+          "id": "c",
+          "text": "Servir uniquement de supports aux cloches"
+        },
+        {
+          "id": "d",
+          "text": "Empêcher toute entrée de lumière"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Les arcs-boutants reportent vers l'extérieur une partie des poussées exercées par les voûtes et les parties hautes.",
+      "slug": "architecture-gothique-caracteristiques-qcm"
+    },
+    {
+      "type": "TRUE_FALSE",
+      "difficulty": 1,
+      "prompt": "Les grandes fenêtres gothiques sont rendues possibles, entre autres, par l'évolution des systèmes de soutien de la structure.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Les voûtes, les supports et les arcs-boutants permettent de libérer une partie des murs pour les ouvertures.",
+      "slug": "architecture-gothique-caracteristiques-vf"
+    },
+    {
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": "Quel support extérieur reporte les poussées des voûtes dans l’architecture gothique ?",
+      "solution": {
+        "accepted_answers": [
+          "Arc-boutant"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Arc-boutant. Le gothique apparaît dans le nord de la France au XIIe siècle avant de se diffuser et de prendre des formes variées en Europe. L'arc brisé aide à répartir les poussées ; la voûte sur croisée d'ogives organise le plafond autour d'arcs porteurs ; les arcs-boutants reportent une partie des poussées vers des supports extérieurs. Ensemble, ces dispositifs rendent possibles des murs moins massifs et de grandes ouvertures, souvent garnies de vitraux. Le style ne se réduit donc pas à une esthétique pointue : il repose aussi sur une logique constructive.",
+      "slug": "architecture-gothique-caracteristiques-reponse-courte"
+    }
+  ],
+  "schema_version": "2.0",
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

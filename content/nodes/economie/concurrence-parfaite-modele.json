@@ -1,0 +1,104 @@
+{
+  "slug": "concurrence-parfaite-modele",
+  "title": "La concurrence parfaite : un modèle économique",
+  "domain": "Économie",
+  "theme": "Microéconomie",
+  "chapter": "Marchés et concurrence",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "La concurrence parfaite est un modèle théorique dans lequel de nombreux vendeurs et acheteurs échangent un produit homogène, sans qu’un agent puisse individuellement imposer le prix.",
+  "explanation": "Dans le modèle de concurrence parfaite, les hypothèses usuelles comprennent un grand nombre d'acheteurs et de vendeurs, l'homogénéité du produit, une information parfaite, la libre entrée et sortie du marché et la mobilité des facteurs de production. Les entreprises sont alors « preneuses de prix » : elles considèrent le prix du marché comme donné. Ce cadre sert à analyser l'allocation des ressources et à comparer les marchés réels. Il ne décrit pas parfaitement la plupart des marchés, où existent souvent des coûts de recherche, des différences de qualité, des barrières à l'entrée ou un pouvoir de marché. Les résultats du modèle dépendent de ses hypothèses et ne prouvent pas que tout marché concurrentiel est toujours optimal dans toutes les circonstances.",
+  "context": "La concurrence parfaite est un modèle central de la microéconomie néoclassique, utilisé pour étudier les prix d’équilibre et les conditions dans lesquelles les échanges peuvent produire une allocation efficace.",
+  "why_it_matters": "Ce modèle sert de point de comparaison pour comprendre le monopole, l’oligopole, la différenciation des produits et les limites des marchés réels.",
+  "key_points": [
+    "Le modèle suppose de nombreux acheteurs et vendeurs et un produit homogène.",
+    "Les entreprises sont preneuses de prix plutôt que capables de fixer seules le prix du marché.",
+    "L’information parfaite et la libre entrée sont des hypothèses fortes.",
+    "La concurrence parfaite est un modèle analytique, pas une description exacte de tous les marchés."
+  ],
+  "memory_hook": "Concurrence parfaite : aucun vendeur isolé n’a assez de poids pour dicter le prix.",
+  "common_misconception": {
+    "claim": "La concurrence parfaite décrit exactement la plupart des marchés observables.",
+    "correction": "C’est un modèle fondé sur des hypothèses strictes, utile pour comparer les marchés réels mais rarement satisfait à la lettre."
+  },
+  "sources": [
+    {
+      "title": "Perfect competition",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/money/perfect-competition",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Perfect Competition",
+      "publisher": "OpenStax, Principles of Economics",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/8-introduction-to-perfect-competition",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Competition policy and economic theory",
+      "publisher": "OECD",
+      "url": "https://www.oecd.org/competition/",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Dans le modèle de concurrence parfaite, pourquoi une entreprise est-elle dite « preneuse de prix » ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Parce qu’elle ne peut pas, seule, imposer le prix du marché"
+        },
+        {
+          "id": "b",
+          "text": "Parce qu’elle fixe toujours le prix le plus élevé"
+        },
+        {
+          "id": "c",
+          "text": "Parce que l’État détermine chaque prix"
+        },
+        {
+          "id": "d",
+          "text": "Parce qu’elle vend un produit nécessairement unique"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Avec de nombreux vendeurs et un produit homogène, une entreprise individuelle considère le prix de marché comme donné.",
+      "slug": "concurrence-parfaite-modele-qcm"
+    },
+    {
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "La concurrence parfaite suppose notamment une libre entrée sur le marché et un produit homogène.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Ce sont deux des hypothèses centrales du modèle théorique.",
+      "slug": "concurrence-parfaite-modele-vf"
+    },
+    {
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Dans le modèle de concurrence parfaite, les produits échangés sont-ils homogènes ou différenciés ?",
+      "solution": {
+        "accepted_answers": [
+          "Homogènes"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Homogènes. Dans le modèle de concurrence parfaite, les hypothèses usuelles comprennent un grand nombre d'acheteurs et de vendeurs, l'homogénéité du produit, une information parfaite, la libre entrée et sortie du marché et la mobilité des facteurs de production. Les entreprises sont alors « preneuses de prix » : elles considèrent le prix du marché comme donné. Ce cadre sert à analyser l'allocation des ressources et à comparer les marchés réels. Il ne décrit pas parfaitement la plupart des marchés, où existent souvent des coûts de recherche, des différences de qualité, des barrières à l'entrée ou un pouvoir de marché. Les résultats du modèle dépendent de ses hypothèses et ne prouvent pas que tout marché concurrentiel est toujours optimal dans toutes les circonstances.",
+      "slug": "concurrence-parfaite-modele-reponse-courte"
+    }
+  ],
+  "schema_version": "2.0",
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

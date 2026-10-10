@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.0",
+  "slug": "guerres-religion-france",
+  "title": "Les guerres de Religion en France",
+  "domain": "Histoire",
+  "theme": "Histoire générale",
+  "chapter": "Repères et transformations historiques",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Les guerres de Religion françaises sont une série de conflits du XVIe siècle entre catholiques et protestants, dans un contexte de rivalités politiques.",
+  "explanation": "Les conflits se déroulent principalement de 1562 à 1598 et comprennent des massacres, dont celui de la Saint-Barthélemy en 1572. L’édit de Nantes de 1598 accorde des droits limités aux protestants avant sa révocation en 1685.",
+  "context": "La période montre comment les divisions confessionnelles s’entremêlent aux luttes de pouvoir.",
+  "why_it_matters": "La période montre comment les divisions confessionnelles s’entremêlent aux luttes de pouvoir.",
+  "key_points": [
+    "Les conflits se déroulent principalement de 1562 à 1598 et comprennent des massacres, dont celui de la Saint-Barthélemy en 1572.",
+    "L’édit de Nantes de 1598 accorde des droits limités aux protestants avant sa révocation en 1685.",
+    "La période montre comment les divisions confessionnelles s’entremêlent aux luttes de pouvoir."
+  ],
+  "sources": [
+    {
+      "title": "Guerres de Religion françaises",
+      "publisher": "Larousse",
+      "url": "https://www.larousse.fr/encyclopedie/divers/guerres_de_Religion/140624",
+      "accessed_at": "2026-10-10"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "guerres-religion-france-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel édit de 1598 accorde des droits limités aux protestants en France ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Édit de Nantes"
+        },
+        {
+          "id": "b",
+          "text": "Édit de Fontainebleau"
+        },
+        {
+          "id": "c",
+          "text": "Édit de Milan"
+        },
+        {
+          "id": "d",
+          "text": "Édit de Worms"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Réponse attendue : Édit de Nantes. Les conflits se déroulent principalement de 1562 à 1598 et comprennent des massacres, dont celui de la Saint-Barthélemy en 1572. L’édit de Nantes de 1598 accorde des droits limités aux protestants avant sa révocation en 1685."
+    },
+    {
+      "slug": "guerres-religion-france-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Les guerres de Religion françaises sont une série de conflits du XVIe siècle entre catholiques et protestants, dans un contexte de rivalités politiques.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Les conflits se déroulent principalement de 1562 à 1598 et comprennent des massacres, dont celui de la Saint-Barthélemy en 1572. L’édit de Nantes de 1598 accorde des droits limités aux protestants avant sa révocation en 1685."
+    },
+    {
+      "slug": "guerres-religion-france-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel édit de 1598 accorde des droits limités aux protestants en France ?",
+      "solution": {
+        "accepted_answers": [
+          "Édit de Nantes"
+        ],
+        "answer_kind": "name"
+      },
+      "correction": "Réponse attendue : Édit de Nantes. Les conflits se déroulent principalement de 1562 à 1598 et comprennent des massacres, dont celui de la Saint-Barthélemy en 1572. L’édit de Nantes de 1598 accorde des droits limités aux protestants avant sa révocation en 1685."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

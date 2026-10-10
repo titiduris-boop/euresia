@@ -1,0 +1,104 @@
+{
+  "slug": "utilite-marginale-consommateur",
+  "title": "L’utilité marginale et les choix du consommateur",
+  "domain": "Économie",
+  "theme": "Microéconomie",
+  "chapter": "Comportement du consommateur",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 3,
+  "core_idea": "L’utilité marginale désigne la variation de satisfaction associée à la consommation d’une unité supplémentaire d’un bien ou d’un service.",
+  "explanation": "En microéconomie, l'utilité est une représentation théorique des préférences. L'utilité marginale mesure le changement d'utilité quand la quantité consommée augmente d'une unité, toutes choses égales par ailleurs. La loi de l'utilité marginale décroissante décrit une situation fréquente : les premières unités d'un bien peuvent apporter beaucoup de satisfaction, puis les unités supplémentaires moins, dans un contexte donné. Ce n'est pas une loi psychologique universelle applicable mécaniquement à tous les biens et toutes les situations. Les choix du consommateur dépendent aussi des prix, du revenu, des préférences et des possibilités de substitution. Les modèles modernes n'exigent pas nécessairement de mesurer la satisfaction sur une échelle absolue.",
+  "context": "La théorie du consommateur utilise les préférences et les contraintes budgétaires pour expliquer comment les individus arbitrent entre plusieurs biens. L’utilité est un outil de modélisation, non une mesure directe et universelle du bonheur.",
+  "why_it_matters": "Le concept aide à comprendre pourquoi la valeur accordée à une unité supplémentaire peut différer de la valeur totale d’un bien et comment les consommateurs répartissent un budget limité.",
+  "key_points": [
+    "L’utilité marginale est le changement d’utilité lié à une unité supplémentaire consommée.",
+    "Elle dépend du contexte et de la quantité déjà consommée.",
+    "L’utilité marginale décroissante est une hypothèse ou régularité fréquente, mais pas une règle sans exception.",
+    "Les choix dépendent aussi des prix, du revenu et des préférences relatives entre biens."
+  ],
+  "memory_hook": "Marginale signifie « en plus » : quelle satisfaction apporte la prochaine unité ?",
+  "common_misconception": {
+    "claim": "L’utilité marginale mesure directement et objectivement le bonheur de chacun.",
+    "correction": "C’est une notion théorique représentant les préférences dans un modèle économique, pas une mesure universelle du bonheur."
+  },
+  "sources": [
+    {
+      "title": "Consumer Choices",
+      "publisher": "OpenStax, Principles of Economics",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/6-introduction-to-consumer-choices",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Utility",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/money/utility-economics",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Microeconomics",
+      "publisher": "CORE Econ — The Economy",
+      "url": "https://www.core-econ.org/the-economy/",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Que mesure l’utilité marginale ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La variation d’utilité associée à une unité supplémentaire consommée"
+        },
+        {
+          "id": "b",
+          "text": "Le prix total de tous les biens d’un pays"
+        },
+        {
+          "id": "c",
+          "text": "Le nombre de producteurs sur un marché"
+        },
+        {
+          "id": "d",
+          "text": "Le revenu fiscal de l’État"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "L’utilité marginale porte sur le changement d’utilité provoqué par une unité de consommation supplémentaire.",
+      "slug": "utilite-marginale-consommateur-qcm"
+    },
+    {
+      "type": "TRUE_FALSE",
+      "difficulty": 3,
+      "prompt": "L’utilité marginale décroissante signifie que chaque unité supplémentaire apporte nécessairement moins de satisfaction dans absolument toutes les situations.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. C’est une régularité ou hypothèse fréquente dans certains modèles, mais elle ne doit pas être présentée comme une loi universelle sans exception.",
+      "slug": "utilite-marginale-consommateur-vf"
+    },
+    {
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Comment nomme-t-on la variation de satisfaction procurée par une unité supplémentaire consommée ?",
+      "solution": {
+        "accepted_answers": [
+          "Utilité marginale"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Utilité marginale. En microéconomie, l'utilité est une représentation théorique des préférences. L'utilité marginale mesure le changement d'utilité quand la quantité consommée augmente d'une unité, toutes choses égales par ailleurs. La loi de l'utilité marginale décroissante décrit une situation fréquente : les premières unités d'un bien peuvent apporter beaucoup de satisfaction, puis les unités supplémentaires moins, dans un contexte donné. Ce n'est pas une loi psychologique universelle applicable mécaniquement à tous les biens et toutes les situations. Les choix du consommateur dépendent aussi des prix, du revenu, des préférences et des possibilités de substitution. Les modèles modernes n'exigent pas nécessairement de mesurer la satisfaction sur une échelle absolue.",
+      "slug": "utilite-marginale-consommateur-reponse-courte"
+    }
+  ],
+  "schema_version": "2.0",
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

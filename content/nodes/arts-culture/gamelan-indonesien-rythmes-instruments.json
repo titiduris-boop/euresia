@@ -1,0 +1,92 @@
+{
+  "slug": "gamelan-indonesien-rythmes-instruments",
+  "title": "Le gamelan indonésien : instruments et organisation musicale",
+  "domain": "Arts & Culture",
+  "theme": "Musique du monde",
+  "chapter": "Traditions musicales d’Indonésie",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 3,
+  "core_idea": "Le gamelan désigne des ensembles instrumentaux traditionnels d’Indonésie, souvent dominés par des instruments métallophones, dont l’organisation musicale repose sur des couches rythmiques et mélodiques coordonnées.",
+  "explanation": "Les traditions de gamelan sont particulièrement associées à Java et Bali, mais les ensembles et leurs répertoires diffèrent selon les régions et les communautés. On y trouve fréquemment des gongs, des métallophones, des tambours et parfois des instruments à cordes ou à vent. Les parties peuvent se répondre ou se superposer selon des cycles, avec des instruments qui marquent des repères temporels et d'autres qui développent des motifs plus rapides. Il existe plusieurs systèmes d'accordage et d'organisation mélodique, notamment le sléndro et le pélog dans certaines traditions javanaises et balinaises. Il n'existe donc pas un seul « son du gamelan » uniforme.",
+  "context": "Le gamelan accompagne différents contextes, dont le théâtre d’ombres, la danse, les cérémonies et les concerts. Son rôle social et ses répertoires varient entre les cours, les villages et les institutions contemporaines.",
+  "why_it_matters": "Le gamelan illustre une conception collective de la musique dans laquelle les parties instrumentales s’imbriquent et où le rythme est organisé en cycles plutôt qu’autour d’une mélodie unique.",
+  "key_points": [
+    "Gamelan désigne un ensemble instrumental et les traditions musicales associées, non un instrument unique.",
+    "Les gongs, métallophones et tambours sont fréquents dans de nombreux ensembles.",
+    "Les parties se coordonnent en cycles et en couches complémentaires.",
+    "Les traditions de Java et de Bali sont diverses, avec des différences d’instruments, de répertoires et d’accordages."
+  ],
+  "memory_hook": "Dans le gamelan, écouter les couches et les cycles plutôt que chercher une seule mélodie principale.",
+  "common_misconception": {
+    "claim": "Tous les gamelans d’Indonésie utilisent les mêmes instruments et le même accordage.",
+    "correction": "Les ensembles et les systèmes musicaux varient selon les régions, les communautés et les traditions."
+  },
+  "sources": [
+    {
+      "title": "Le gamelan — patrimoine culturel immatériel",
+      "publisher": "UNESCO",
+      "url": "https://ich.unesco.org/fr/RL/le-gamelan-01607",
+      "accessed_at": "2026-10-10"
+    }
+  ],
+  "interactions": [
+    {
+      "type": "QCM",
+      "difficulty": 3,
+      "prompt": "Que désigne principalement le terme « gamelan » ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Des ensembles instrumentaux et les traditions musicales associées en Indonésie"
+        },
+        {
+          "id": "b",
+          "text": "Un seul instrument à cordes occidental"
+        },
+        {
+          "id": "c",
+          "text": "Un genre de chant grégorien médiéval"
+        },
+        {
+          "id": "d",
+          "text": "Une danse exclusivement pratiquée en Europe"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Le gamelan désigne des ensembles et des traditions musicales, notamment à Java et Bali.",
+      "slug": "gamelan-indonesien-rythmes-instruments-qcm"
+    },
+    {
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Tous les ensembles de gamelan utilisent nécessairement les mêmes instruments et le même accordage.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. Les instruments, les systèmes d’accordage et les pratiques varient selon les régions et les traditions.",
+      "slug": "gamelan-indonesien-rythmes-instruments-vf"
+    },
+    {
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "À quel pays les traditions du gamelan de Java et Bali sont-elles associées ?",
+      "solution": {
+        "accepted_answers": [
+          "Indonésie"
+        ],
+        "answer_kind": "name"
+      },
+      "correction": "Réponse attendue : Indonésie. Les traditions de gamelan sont particulièrement associées à Java et Bali, mais les ensembles et leurs répertoires diffèrent selon les régions et les communautés. On y trouve fréquemment des gongs, des métallophones, des tambours et parfois des instruments à cordes ou à vent. Les parties peuvent se répondre ou se superposer selon des cycles, avec des instruments qui marquent des repères temporels et d'autres qui développent des motifs plus rapides. Il existe plusieurs systèmes d'accordage et d'organisation mélodique, notamment le sléndro et le pélog dans certaines traditions javanaises et balinaises. Il n'existe donc pas un seul « son du gamelan » uniforme.",
+      "slug": "gamelan-indonesien-rythmes-instruments-reponse-courte"
+    }
+  ],
+  "schema_version": "2.0",
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

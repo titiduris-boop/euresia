@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.0",
+  "slug": "cyclisme-dopage-histoire",
+  "title": "Le dopage dans l’histoire du cyclisme",
+  "domain": "Sport",
+  "theme": "Culture sportive",
+  "chapter": "Règles, histoire et performance",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Le cyclisme a connu plusieurs scandales de dopage, qui ont contribué à transformer les contrôles, les règles et la gouvernance du sport.",
+  "explanation": "Les pratiques dopantes ont des causes multiples : pression de performance, culture d’équipe, incitations économiques et contrôle insuffisant. Les programmes antidopage ont évolué, mais l’évaluation historique doit distinguer cas documentés, systèmes organisés et accusations non établies.",
+  "context": "Cette histoire illustre les tensions entre performance, santé et crédibilité sportive.",
+  "why_it_matters": "Cette histoire illustre les tensions entre performance, santé et crédibilité sportive.",
+  "key_points": [
+    "Les pratiques dopantes ont des causes multiples : pression de performance, culture d’équipe, incitations économiques et contrôle insuffisant.",
+    "Les programmes antidopage ont évolué, mais l’évaluation historique doit distinguer cas documentés, systèmes organisés et accusations non établies.",
+    "Cette histoire illustre les tensions entre performance, santé et crédibilité sportive."
+  ],
+  "sources": [
+    {
+      "publisher": "UCI",
+      "title": "Anti-doping controls at the Tour de France",
+      "url": "https://www.uci.org/pressrelease/uci-statement-on-anti-doping-controls-conducted-during-the-tour-de-france/4roVz8eQdAf5xWIcG45a8v",
+      "accessed_at": "2026-10-10"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "cyclisme-dopage-histoire-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quels contrôles visent à détecter les pratiques dopantes dans le cyclisme ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Contrôles de billetterie"
+        },
+        {
+          "id": "b",
+          "text": "Contrôles douaniers uniquement"
+        },
+        {
+          "id": "c",
+          "text": "Contrôles météorologiques"
+        },
+        {
+          "id": "d",
+          "text": "Contrôles antidopage"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "d"
+      },
+      "correction": "Réponse attendue : Contrôles antidopage. Les pratiques dopantes ont des causes multiples : pression de performance, culture d’équipe, incitations économiques et contrôle insuffisant. Les programmes antidopage ont évolué, mais l’évaluation historique doit distinguer cas documentés, systèmes organisés et accusations non établies."
+    },
+    {
+      "slug": "cyclisme-dopage-histoire-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Le cyclisme a connu plusieurs scandales de dopage, qui ont contribué à transformer les contrôles, les règles et la gouvernance du sport.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Les pratiques dopantes ont des causes multiples : pression de performance, culture d’équipe, incitations économiques et contrôle insuffisant. Les programmes antidopage ont évolué, mais l’évaluation historique doit distinguer cas documentés, systèmes organisés et accusations non établies."
+    },
+    {
+      "slug": "cyclisme-dopage-histoire-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quels contrôles visent à détecter les pratiques dopantes dans le cyclisme ?",
+      "solution": {
+        "accepted_answers": [
+          "Contrôles antidopage"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Contrôles antidopage. Les pratiques dopantes ont des causes multiples : pression de performance, culture d’équipe, incitations économiques et contrôle insuffisant. Les programmes antidopage ont évolué, mais l’évaluation historique doit distinguer cas documentés, systèmes organisés et accusations non établies."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

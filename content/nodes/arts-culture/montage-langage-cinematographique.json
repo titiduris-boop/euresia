@@ -1,0 +1,104 @@
+{
+  "slug": "montage-langage-cinematographique",
+  "title": "Le montage, un langage du cinéma",
+  "domain": "Arts & Culture",
+  "theme": "Cinéma",
+  "chapter": "Grammaire du cinéma",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 2,
+  "importance": 4,
+  "core_idea": "Le montage organise des plans dans le temps et dans l’espace afin de construire le récit, guider le regard et produire des effets de sens ou d’émotion.",
+  "explanation": "Un film est constitué de plans assemblés. Leur ordre, leur durée, les raccords, les ellipses et les alternances modifient la compréhension d’une action. Le montage peut créer une continuité ou souligner une rupture, une comparaison ou un rythme particulier. Les expressions « montage parallèle » et « montage alterné » sont employées différemment selon les traditions d’analyse : sans cadre précis, mieux vaut décrire les actions montrées et leur relation temporelle plutôt que leur attribuer une définition universelle.",
+  "context": "Le montage est devenu un élément central du cinéma dès les premières décennies du XXe siècle. Des cinéastes et théoriciens soviétiques, dont Sergueï Eisenstein, ont particulièrement insisté sur la capacité du rapprochement entre images à produire des idées nouvelles.",
+  "why_it_matters": "Comprendre le montage aide à analyser comment un film manipule le temps, l’attention, le suspense et les relations de cause à effet.",
+  "key_points": [
+    "Le montage sélectionne et ordonne les plans d’un film.",
+    "Les raccords et la continuité peuvent rendre une action compréhensible et fluide.",
+    "Les ellipses permettent de supprimer des moments sans importance narrative ou de condenser le temps.",
+    "Le rapprochement de deux plans peut créer une association ou une idée qui n’est contenue dans aucun des deux séparément."
+  ],
+  "memory_hook": "Au cinéma, le sens se trouve souvent aussi dans la relation entre deux plans.",
+  "common_misconception": {
+    "claim": "Le montage sert uniquement à assembler des plans pour rendre le film fluide.",
+    "correction": "Il peut assurer la continuité, mais aussi produire du rythme, des contrastes, des associations d’idées et des ruptures expressives."
+  },
+  "sources": [
+    {
+      "title": "Film Editing",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/art/film-editing",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Soviet Montage",
+      "publisher": "The Museum of Modern Art",
+      "url": "https://www.moma.org/collection/terms/soviet-montage",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Editing",
+      "publisher": "BFI Education",
+      "url": "https://www.bfi.org.uk/education-research/education",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Quel est l’un des effets possibles du montage au cinéma ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Créer des liens de sens ou d’émotion entre des plans"
+        },
+        {
+          "id": "b",
+          "text": "Empêcher toute organisation temporelle du récit"
+        },
+        {
+          "id": "c",
+          "text": "Remplacer systématiquement le jeu des acteurs"
+        },
+        {
+          "id": "d",
+          "text": "Garantir qu’un film n’aura qu’une seule interprétation"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "L’ordre et la durée des plans, ainsi que leurs rapprochements, peuvent créer des associations, du suspense ou des émotions.",
+      "slug": "montage-langage-cinematographique-qcm"
+    },
+    {
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Le montage peut supprimer une partie du temps représenté grâce à une ellipse.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Une ellipse omet une période jugée inutile à montrer en détail et permet de condenser le récit.",
+      "slug": "montage-langage-cinematographique-vf"
+    },
+    {
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": "Quel procédé cinématographique organise l’ordre et la durée des plans ?",
+      "solution": {
+        "accepted_answers": [
+          "Montage"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Montage. Un film est généralement constitué de plans assemblés. Leur ordre, leur durée, les raccords, les ellipses et les alternances modifient la façon dont le public comprend une action. Le montage peut rendre une scène fluide en assurant la continuité, ou au contraire rendre visibles des ruptures pour créer un choc, une comparaison ou un rythme particulier. Le montage parallèle alterne des actions distinctes présentées comme simultanées ou liées ; le montage alterné est souvent employé pour rapprocher des actions qui convergent. Les frontières terminologiques varient selon les traditions d’analyse, mais l’idée centrale est que le sens ne dépend pas seulement de chaque plan isolé : il se construit aussi entre les plans.",
+      "slug": "montage-langage-cinematographique-reponse-courte"
+    }
+  ],
+  "schema_version": "2.0",
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

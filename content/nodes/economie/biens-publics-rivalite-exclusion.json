@@ -1,0 +1,88 @@
+{
+  "schema_version": "2.0",
+  "slug": "biens-publics-rivalite-exclusion",
+  "title": "Distinguer les ressources communes et les biens publics",
+  "domain": "Économie",
+  "theme": "Économie générale",
+  "chapter": "Comprendre les mécanismes économiques",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Les biens communs au sens économique sont rivaux mais non excluables, contrairement aux biens publics purs, non rivaux et non excluables.",
+  "explanation": "Un stock de poissons accessible à tous est une ressource commune : la pêche d'une personne réduit la quantité restant aux autres, alors que l'accès peut être difficile à interdire. Cette classification distingue les ressources communes des biens publics purs et des biens privés.",
+  "context": "Un stock de poissons accessible à tous est une ressource commune : la pêche d'une personne réduit la quantité restant aux autres, alors que l'accès peut être difficile à interdire. Cette classification distingue les ressources communes des biens publics purs et des biens privés.",
+  "why_it_matters": "Cette distinction permet de comprendre une notion précise sans répéter un fait déjà évalué dans le catalogue.",
+  "key_points": [
+    "La rivalité signifie que la consommation réduit la quantité disponible pour les autres.",
+    "La non-excluabilité indique qu'il est difficile d'empêcher l'accès.",
+    "Les ressources communes peuvent subir une surexploitation en accès libre."
+  ],
+  "sources": [
+    {
+      "publisher": "OpenStax",
+      "title": "Principles of Economics 3e — Public Goods and Common Resources",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/13-3-public-goods",
+      "accessed_at": "2026-10-10"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "biens-publics-rivalite-exclusion-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Une pêcherie en libre accès est rivale et non excluable. Comment la classe-t-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bien public pur"
+        },
+        {
+          "id": "b",
+          "text": "Ressource commune"
+        },
+        {
+          "id": "c",
+          "text": "Bien de club"
+        },
+        {
+          "id": "d",
+          "text": "Bien privé classique"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "b"
+      },
+      "correction": "Réponse attendue : Ressource commune. Un stock de poissons accessible à tous est une ressource commune : la pêche d'une personne réduit la quantité restant aux autres, alors que l'accès peut être difficile à interdire. Cette classification distingue les ressources communes des biens publics purs et des biens privés."
+    },
+    {
+      "slug": "biens-publics-rivalite-exclusion-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Dans une pêcherie en libre accès, le poisson prélevé par un pêcheur reste disponible pour tous les autres.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. Un stock de poissons accessible à tous est une ressource commune : la pêche d'une personne réduit la quantité restant aux autres, alors que l'accès peut être difficile à interdire. Cette classification distingue les ressources communes des biens publics purs et des biens privés."
+    },
+    {
+      "slug": "biens-publics-rivalite-exclusion-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Comment appelle-t-on en économie un bien à la fois rival et non excluable ?",
+      "solution": {
+        "accepted_answers": [
+          "Ressource commune",
+          "Bien commun",
+          "Bien commun économique"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Ressource commune. Un stock de poissons accessible à tous est une ressource commune : la pêche d'une personne réduit la quantité restant aux autres, alors que l'accès peut être difficile à interdire. Cette classification distingue les ressources communes des biens publics purs et des biens privés."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.0",
+  "slug": "revolution-industrielle-charbon-usine",
+  "title": "La première révolution industrielle",
+  "domain": "Histoire",
+  "theme": "Histoire générale",
+  "chapter": "Repères et transformations historiques",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "La première révolution industrielle transforme la production grâce à la mécanisation, à l’usage croissant du charbon et au développement des usines, d’abord notamment en Grande-Bretagne.",
+  "explanation": "Les innovations textiles, la machine à vapeur et les transports modifient l’organisation du travail et les villes. Le processus est progressif et inégal selon les régions et secteurs. Il s’accompagne de gains de production, mais aussi de conditions de travail difficiles et de nouvelles inégalités.",
+  "context": "L’industrialisation change profondément les structures sociales et économiques.",
+  "why_it_matters": "L’industrialisation change profondément les structures sociales et économiques.",
+  "key_points": [
+    "Les innovations textiles, la machine à vapeur et les transports modifient l’organisation du travail et les villes.",
+    "Le processus est progressif et inégal selon les régions et secteurs.",
+    "Il s’accompagne de gains de production, mais aussi de conditions de travail difficiles et de nouvelles inégalités."
+  ],
+  "sources": [
+    {
+      "title": "Climate and the collection — Industrial Revolution, Coal and Steam",
+      "publisher": "Science Museum Group",
+      "url": "https://blog.sciencemuseumgroup.org.uk/climate-and-the-collection/",
+      "accessed_at": "2026-10-10"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "revolution-industrielle-charbon-usine-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quelle machine utilisant la vapeur est emblématique des transformations de la première industrialisation ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Machine à vapeur"
+        },
+        {
+          "id": "b",
+          "text": "Moteur électrique"
+        },
+        {
+          "id": "c",
+          "text": "Turbine à gaz"
+        },
+        {
+          "id": "d",
+          "text": "Réacteur nucléaire"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Réponse attendue : Machine à vapeur. Les innovations textiles, la machine à vapeur et les transports modifient l’organisation du travail et les villes. Le processus est progressif et inégal selon les régions et secteurs. Il s’accompagne de gains de production, mais aussi de conditions de travail difficiles et de nouvelles inégalités."
+    },
+    {
+      "slug": "revolution-industrielle-charbon-usine-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : La première révolution industrielle transforme la production grâce à la mécanisation, à l’usage croissant du charbon et au développement des usines, d’abord notamment en Grande-Bretagne.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Les innovations textiles, la machine à vapeur et les transports modifient l’organisation du travail et les villes. Le processus est progressif et inégal selon les régions et secteurs. Il s’accompagne de gains de production, mais aussi de conditions de travail difficiles et de nouvelles inégalités."
+    },
+    {
+      "slug": "revolution-industrielle-charbon-usine-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quelle machine utilisant la vapeur est emblématique des transformations de la première industrialisation ?",
+      "solution": {
+        "accepted_answers": [
+          "Machine à vapeur"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Machine à vapeur. Les innovations textiles, la machine à vapeur et les transports modifient l’organisation du travail et les villes. Le processus est progressif et inégal selon les régions et secteurs. Il s’accompagne de gains de production, mais aussi de conditions de travail difficiles et de nouvelles inégalités."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

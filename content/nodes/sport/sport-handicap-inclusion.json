@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.0",
+  "slug": "sport-handicap-inclusion",
+  "title": "Handicap, accessibilité et inclusion dans le sport",
+  "domain": "Sport",
+  "theme": "Culture sportive",
+  "chapter": "Règles, histoire et performance",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "L’inclusion sportive cherche à permettre une participation équitable en adaptant l’environnement, les règles ou les équipements lorsque c’est pertinent.",
+  "explanation": "Les obstacles peuvent être matériels, économiques, sociaux ou liés à l’information. Les aménagements varient selon l’activité et les besoins des pratiquants ; l’accessibilité des installations et la formation des encadrants sont importantes.",
+  "context": "L’inclusion concerne à la fois la pratique de loisir et la compétition de haut niveau.",
+  "why_it_matters": "L’inclusion concerne à la fois la pratique de loisir et la compétition de haut niveau.",
+  "key_points": [
+    "Les obstacles peuvent être matériels, économiques, sociaux ou liés à l’information.",
+    "Les aménagements varient selon l’activité et les besoins des pratiquants ; l’accessibilité des installations et la formation des encadrants sont importantes.",
+    "L’inclusion concerne à la fois la pratique de loisir et la compétition de haut niveau."
+  ],
+  "sources": [
+    {
+      "publisher": "International Paralympic Committee",
+      "title": "Making Sports Clubs Inclusive",
+      "url": "https://www.paralympic.org/impact/paralympic-games-legacy/making-sports-clubs-inclusive",
+      "accessed_at": "2026-10-10"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "sport-handicap-inclusion-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel objectif vise à permettre une participation sportive équitable par des adaptations de l’environnement ou des règles ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Exclusion"
+        },
+        {
+          "id": "b",
+          "text": "Uniformisation sans adaptation"
+        },
+        {
+          "id": "c",
+          "text": "Ségrégation systématique"
+        },
+        {
+          "id": "d",
+          "text": "Inclusion"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "d"
+      },
+      "correction": "Réponse attendue : Inclusion. Les obstacles peuvent être matériels, économiques, sociaux ou liés à l’information. Les aménagements varient selon l’activité et les besoins des pratiquants ; l’accessibilité des installations et la formation des encadrants sont importantes."
+    },
+    {
+      "slug": "sport-handicap-inclusion-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : L’inclusion sportive cherche à permettre une participation équitable en adaptant l’environnement, les règles ou les équipements lorsque c’est pertinent.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Les obstacles peuvent être matériels, économiques, sociaux ou liés à l’information. Les aménagements varient selon l’activité et les besoins des pratiquants ; l’accessibilité des installations et la formation des encadrants sont importantes."
+    },
+    {
+      "slug": "sport-handicap-inclusion-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel objectif vise à permettre une participation sportive équitable par des adaptations de l’environnement ou des règles ?",
+      "solution": {
+        "accepted_answers": [
+          "Inclusion"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Inclusion. Les obstacles peuvent être matériels, économiques, sociaux ou liés à l’information. Les aménagements varient selon l’activité et les besoins des pratiquants ; l’accessibilité des installations et la formation des encadrants sont importantes."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "schema_version": "2.0",
+  "slug": "desertification-causes-consequences",
+  "title": "La désertification : causes et conséquences",
+  "domain": "Géographie",
+  "theme": "Ressources et environnement",
+  "chapter": "Dégradation des terres",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "La désertification est la dégradation des terres dans les zones arides, semi-arides et subhumides sèches, liée à des facteurs climatiques et humains.",
+  "explanation": "Elle ne signifie pas simplement que le désert avance. Elle concerne la dégradation des sols, de la végétation et des ressources en eau. Les causes peuvent inclure sécheresses, érosion, déboisement, surpâturage et gestion non durable de l’eau. Les effets touchent la productivité des terres et les moyens de subsistance. Les réponses doivent être adaptées aux écosystèmes locaux.",
+  "context": "La notion distingue la dégradation des terres de la simple expansion géographique des déserts.",
+  "why_it_matters": "La notion distingue la dégradation des terres de la simple expansion géographique des déserts.",
+  "key_points": [
+    "La désertification concerne les terres des zones sèches.",
+    "Elle résulte d’interactions entre climat et activités humaines.",
+    "Elle fragilise les sols, l’eau et les moyens de subsistance.",
+    "Les réponses doivent être adaptées aux conditions locales."
+  ],
+  "sources": [
+    {
+      "title": "Desertification",
+      "publisher": "UNCCD",
+      "url": "https://www.unccd.int/land-and-life/desertification/overview",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Desertification",
+      "publisher": "UNEP",
+      "url": "https://www.unep.org/topics/land-restoration/desertification",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Land degradation",
+      "publisher": "FAO",
+      "url": "https://www.fao.org/land-water/land/land-governance/land-degradation-neutrality/en/",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "desertification-causes-consequences-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel processus désigne la dégradation des terres dans les zones arides, semi-arides et subhumides sèches ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Désertification"
+        },
+        {
+          "id": "b",
+          "text": "Urbanisation"
+        },
+        {
+          "id": "c",
+          "text": "Glaciation"
+        },
+        {
+          "id": "d",
+          "text": "Reforestation"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Réponse attendue : Désertification. Elle ne signifie pas simplement que le désert avance. Elle concerne la dégradation des sols, de la végétation et des ressources en eau. Les causes peuvent inclure sécheresses, érosion, déboisement, surpâturage et gestion non durable de l’eau. Les effets touchent la productivité des terres et les moyens de subsistance. Les réponses doivent être adaptées aux écosystèmes locaux."
+    },
+    {
+      "slug": "desertification-causes-consequences-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : La désertification concerne les terres des zones sèches.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Elle ne signifie pas simplement que le désert avance. Elle concerne la dégradation des sols, de la végétation et des ressources en eau. Les causes peuvent inclure sécheresses, érosion, déboisement, surpâturage et gestion non durable de l’eau. Les effets touchent la productivité des terres et les moyens de subsistance. Les réponses doivent être adaptées aux écosystèmes locaux."
+    },
+    {
+      "slug": "desertification-causes-consequences-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel processus désigne la dégradation des terres dans les zones arides, semi-arides et subhumides sèches ?",
+      "solution": {
+        "accepted_answers": [
+          "Désertification"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Désertification. Elle ne signifie pas simplement que le désert avance. Elle concerne la dégradation des sols, de la végétation et des ressources en eau. Les causes peuvent inclure sécheresses, érosion, déboisement, surpâturage et gestion non durable de l’eau. Les effets touchent la productivité des terres et les moyens de subsistance. Les réponses doivent être adaptées aux écosystèmes locaux."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

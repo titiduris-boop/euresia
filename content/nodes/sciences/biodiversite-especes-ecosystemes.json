@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.0",
+  "slug": "biodiversite-especes-ecosystemes",
+  "title": "La biodiversité à plusieurs niveaux",
+  "domain": "Sciences",
+  "theme": "Sciences fondamentales",
+  "chapter": "Principes et méthodes scientifiques",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "La biodiversité comprend la diversité génétique, la diversité des espèces et la diversité des écosystèmes.",
+  "explanation": "Les interactions entre organismes et milieux contribuent au fonctionnement des écosystèmes. Les menaces comprennent la destruction d’habitats, la surexploitation, les espèces invasives, la pollution et le changement climatique. La richesse en espèces ne résume pas à elle seule toutes les dimensions de la biodiversité.",
+  "context": "La biodiversité soutient des fonctions écologiques et des bénéfices pour les sociétés.",
+  "why_it_matters": "La biodiversité soutient des fonctions écologiques et des bénéfices pour les sociétés.",
+  "key_points": [
+    "Les interactions entre organismes et milieux contribuent au fonctionnement des écosystèmes.",
+    "Les menaces comprennent la destruction d’habitats, la surexploitation, les espèces invasives, la pollution et le changement climatique.",
+    "La richesse en espèces ne résume pas à elle seule toutes les dimensions de la biodiversité."
+  ],
+  "sources": [
+    {
+      "publisher": "Convention on Biological Diversity",
+      "title": "Article 2 — Definition of Biological Diversity",
+      "url": "https://www.cbd.int/kb/record/article/6872?RecordType=article",
+      "accessed_at": "2026-10-10"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "biodiversite-especes-ecosystemes-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Outre les espèces et les écosystèmes, quel niveau de diversité constitue la biodiversité ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Diversité monétaire"
+        },
+        {
+          "id": "b",
+          "text": "Diversité génétique"
+        },
+        {
+          "id": "c",
+          "text": "Diversité linguistique"
+        },
+        {
+          "id": "d",
+          "text": "Diversité industrielle"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "b"
+      },
+      "correction": "Réponse attendue : Diversité génétique. Les interactions entre organismes et milieux contribuent au fonctionnement des écosystèmes. Les menaces comprennent la destruction d’habitats, la surexploitation, les espèces invasives, la pollution et le changement climatique. La richesse en espèces ne résume pas à elle seule toutes les dimensions de la biodiversité."
+    },
+    {
+      "slug": "biodiversite-especes-ecosystemes-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : La biodiversité comprend la diversité génétique, la diversité des espèces et la diversité des écosystèmes.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Les interactions entre organismes et milieux contribuent au fonctionnement des écosystèmes. Les menaces comprennent la destruction d’habitats, la surexploitation, les espèces invasives, la pollution et le changement climatique. La richesse en espèces ne résume pas à elle seule toutes les dimensions de la biodiversité."
+    },
+    {
+      "slug": "biodiversite-especes-ecosystemes-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Outre les espèces et les écosystèmes, quel niveau de diversité constitue la biodiversité ?",
+      "solution": {
+        "accepted_answers": [
+          "Diversité génétique"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Diversité génétique. Les interactions entre organismes et milieux contribuent au fonctionnement des écosystèmes. Les menaces comprennent la destruction d’habitats, la surexploitation, les espèces invasives, la pollution et le changement climatique. La richesse en espèces ne résume pas à elle seule toutes les dimensions de la biodiversité."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

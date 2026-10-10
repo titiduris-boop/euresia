@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.0",
+  "slug": "reactions-chimiques-conservation-masse",
+  "title": "Réactions chimiques et conservation de la matière",
+  "domain": "Sciences",
+  "theme": "Sciences fondamentales",
+  "chapter": "Principes et méthodes scientifiques",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Dans une réaction chimique ordinaire, les atomes sont réarrangés ; le nombre de chaque type d’atome est conservé, ce qui impose d’équilibrer l’équation.",
+  "explanation": "Les réactifs se transforment en produits par rupture et formation de liaisons. Une équation équilibrée respecte la conservation des atomes et de la charge. Dans un système fermé, la masse totale se conserve à l’échelle de la réaction chimique.",
+  "context": "L’équilibrage relie les formules chimiques aux quantités de matière.",
+  "why_it_matters": "L’équilibrage relie les formules chimiques aux quantités de matière.",
+  "key_points": [
+    "Les réactifs se transforment en produits par rupture et formation de liaisons.",
+    "Une équation équilibrée respecte la conservation des atomes et de la charge.",
+    "Dans un système fermé, la masse totale se conserve à l’échelle de la réaction chimique."
+  ],
+  "sources": [
+    {
+      "publisher": "OpenStax",
+      "title": "Chemistry Atoms First 2e — Balancing Chemical Equations",
+      "url": "https://openstax.org/books/chemistry-atoms-first-2e/pages/7-1-writing-and-balancing-chemical-equations",
+      "accessed_at": "2026-10-10"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "reactions-chimiques-conservation-masse-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Dans une réaction chimique ordinaire, que doit-on conserver pour chaque élément en équilibrant l’équation ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nombre de molécules"
+        },
+        {
+          "id": "b",
+          "text": "Volume total de gaz"
+        },
+        {
+          "id": "c",
+          "text": "Nombre d’atomes"
+        },
+        {
+          "id": "d",
+          "text": "Température"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "c"
+      },
+      "correction": "Réponse attendue : Nombre d’atomes. Les réactifs se transforment en produits par rupture et formation de liaisons. Une équation équilibrée respecte la conservation des atomes et de la charge. Dans un système fermé, la masse totale se conserve à l’échelle de la réaction chimique."
+    },
+    {
+      "slug": "reactions-chimiques-conservation-masse-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Dans une réaction chimique ordinaire, les atomes sont réarrangés ; le nombre de chaque type d’atome est conservé, ce qui impose d’équilibrer l’équation.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Les réactifs se transforment en produits par rupture et formation de liaisons. Une équation équilibrée respecte la conservation des atomes et de la charge. Dans un système fermé, la masse totale se conserve à l’échelle de la réaction chimique."
+    },
+    {
+      "slug": "reactions-chimiques-conservation-masse-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Dans une réaction chimique ordinaire, que doit-on conserver pour chaque élément en équilibrant l’équation ?",
+      "solution": {
+        "accepted_answers": [
+          "Nombre d’atomes"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Nombre d’atomes. Les réactifs se transforment en produits par rupture et formation de liaisons. Une équation équilibrée respecte la conservation des atomes et de la charge. Dans un système fermé, la masse totale se conserve à l’échelle de la réaction chimique."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.0",
+  "slug": "seismes-magnitude-intensite",
+  "title": "Magnitude et intensité des séismes",
+  "domain": "Géographie",
+  "theme": "Géographie générale",
+  "chapter": "Territoires, milieux et sociétés",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "La magnitude estime la taille physique d’un séisme, tandis que l’intensité décrit les effets et secousses observés en un lieu donné.",
+  "explanation": "Un séisme possède une magnitude déterminée par des mesures instrumentales. L’intensité varie selon la distance à la source, la profondeur, les sols et la vulnérabilité des bâtiments. Un même séisme peut donc avoir des intensités différentes selon les lieux.",
+  "context": "La distinction évite de confondre énergie libérée et dégâts locaux.",
+  "why_it_matters": "La distinction évite de confondre énergie libérée et dégâts locaux.",
+  "key_points": [
+    "Un séisme possède une magnitude déterminée par des mesures instrumentales.",
+    "L’intensité varie selon la distance à la source, la profondeur, les sols et la vulnérabilité des bâtiments.",
+    "Un même séisme peut donc avoir des intensités différentes selon les lieux."
+  ],
+  "sources": [
+    {
+      "title": "Magnitude versus Intensity and the Mercalli Scale",
+      "publisher": "U.S. Geological Survey",
+      "url": "https://www.usgs.gov/faqs/what-difference-between-earthquake-magnitude-and-earthquake-intensity-what-modified-mercalli?items_per_page=6&page=0",
+      "accessed_at": "2026-10-10"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "seismes-magnitude-intensite-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quelle mesure décrit les effets d’un séisme observés en un lieu donné ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Magnitude"
+        },
+        {
+          "id": "b",
+          "text": "Profondeur du foyer"
+        },
+        {
+          "id": "c",
+          "text": "Intensité"
+        },
+        {
+          "id": "d",
+          "text": "Vitesse des plaques"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "c"
+      },
+      "correction": "Réponse attendue : Intensité. Un séisme possède une magnitude déterminée par des mesures instrumentales. L’intensité varie selon la distance à la source, la profondeur, les sols et la vulnérabilité des bâtiments. Un même séisme peut donc avoir des intensités différentes selon les lieux."
+    },
+    {
+      "slug": "seismes-magnitude-intensite-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : La magnitude estime la taille physique d’un séisme, tandis que l’intensité décrit les effets et secousses observés en un lieu donné.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Un séisme possède une magnitude déterminée par des mesures instrumentales. L’intensité varie selon la distance à la source, la profondeur, les sols et la vulnérabilité des bâtiments. Un même séisme peut donc avoir des intensités différentes selon les lieux."
+    },
+    {
+      "slug": "seismes-magnitude-intensite-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quelle mesure décrit les effets d’un séisme observés en un lieu donné ?",
+      "solution": {
+        "accepted_answers": [
+          "Intensité"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Intensité. Un séisme possède une magnitude déterminée par des mesures instrumentales. L’intensité varie selon la distance à la source, la profondeur, les sols et la vulnérabilité des bâtiments. Un même séisme peut donc avoir des intensités différentes selon les lieux."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

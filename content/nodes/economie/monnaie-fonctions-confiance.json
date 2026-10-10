@@ -1,0 +1,87 @@
+{
+  "schema_version": "2.0",
+  "slug": "monnaie-fonctions-confiance",
+  "title": "Confiance et acceptation de la monnaie",
+  "domain": "Économie",
+  "theme": "Économie générale",
+  "chapter": "Comprendre les mécanismes économiques",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "L'usage d'une monnaie fiduciaire repose notamment sur la confiance dans son acceptation future et dans la préservation relative de sa valeur, et non sur la valeur intrinsèque de son support.",
+  "explanation": "Les billets modernes ne sont généralement pas échangeables contre une quantité déterminée d'or. Ils servent de monnaie parce qu'ils sont largement acceptés, disposent d'un cadre juridique et s'appuient sur la confiance et la stabilité monétaire poursuivie par les banques centrales.",
+  "context": "Les billets modernes ne sont généralement pas échangeables contre une quantité déterminée d'or. Ils servent de monnaie parce qu'ils sont largement acceptés, disposent d'un cadre juridique et s'appuient sur la confiance et la stabilité monétaire poursuivie par les banques centrales.",
+  "why_it_matters": "Cette distinction permet de comprendre une notion précise sans répéter un fait déjà évalué dans le catalogue.",
+  "key_points": [
+    "Le support physique d'un billet ne détermine pas sa valeur nominale.",
+    "L'acceptation par les autres acteurs est essentielle pour un moyen de paiement.",
+    "La stabilité monétaire favorise la confiance nécessaire aux échanges."
+  ],
+  "sources": [
+    {
+      "publisher": "Banque centrale européenne",
+      "title": "What is money? — Fiat money and trust",
+      "url": "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me-more/html/what_is_money.en.html",
+      "accessed_at": "2026-10-10"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "monnaie-fonctions-confiance-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Pourquoi un billet dont le papier vaut très peu peut-il être accepté comme paiement ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Parce que son papier est précieux"
+        },
+        {
+          "id": "b",
+          "text": "Parce qu'il est largement accepté et bénéficie de la confiance"
+        },
+        {
+          "id": "c",
+          "text": "Parce qu'il contient toujours de l'or"
+        },
+        {
+          "id": "d",
+          "text": "Parce qu'il est impossible de l'échanger"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "b"
+      },
+      "correction": "Réponse attendue : Parce qu'il est largement accepté et bénéficie de la confiance. Les billets modernes ne sont généralement pas échangeables contre une quantité déterminée d'or. Ils servent de monnaie parce qu'ils sont largement acceptés, disposent d'un cadre juridique et s'appuient sur la confiance et la stabilité monétaire poursuivie par les banques centrales."
+    },
+    {
+      "slug": "monnaie-fonctions-confiance-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Une monnaie fiduciaire doit pouvoir être convertie en or à tout moment.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. Les billets modernes ne sont généralement pas échangeables contre une quantité déterminée d'or. Ils servent de monnaie parce qu'ils sont largement acceptés, disposent d'un cadre juridique et s'appuient sur la confiance et la stabilité monétaire poursuivie par les banques centrales."
+    },
+    {
+      "slug": "monnaie-fonctions-confiance-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quelle condition sociale favorise l'acceptation d'une monnaie par les autres acteurs économiques ?",
+      "solution": {
+        "accepted_answers": [
+          "Confiance",
+          "La confiance"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Confiance. Les billets modernes ne sont généralement pas échangeables contre une quantité déterminée d'or. Ils servent de monnaie parce qu'ils sont largement acceptés, disposent d'un cadre juridique et s'appuient sur la confiance et la stabilité monétaire poursuivie par les banques centrales."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

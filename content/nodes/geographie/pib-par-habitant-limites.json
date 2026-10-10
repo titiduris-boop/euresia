@@ -1,0 +1,99 @@
+{
+  "schema_version": "2.0",
+  "slug": "pib-par-habitant-limites",
+  "title": "Le PIB par habitant et ses limites",
+  "domain": "Géographie",
+  "theme": "Développement",
+  "chapter": "Mesurer les inégalités mondiales",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Le PIB par habitant rapporte la production économique d’un territoire à sa population, mais ne mesure directement ni sa répartition ni toutes les dimensions du bien-être.",
+  "explanation": "Le PIB mesure la valeur des biens et services finaux produits sur un territoire pendant une période. Divisé par la population, il donne une moyenne utile pour comparer la production par personne. Mais une moyenne masque les inégalités et ne renseigne pas directement sur la santé, l’éducation, le travail non rémunéré ou l’environnement. La parité de pouvoir d’achat et des indicateurs complémentaires comme l’IDH apportent d’autres éclairages.",
+  "context": "Le PIB par habitant ne doit pas être confondu avec une mesure complète de la qualité de vie.",
+  "why_it_matters": "Le PIB par habitant ne doit pas être confondu avec une mesure complète de la qualité de vie.",
+  "key_points": [
+    "Le PIB par habitant est une moyenne de production par personne.",
+    "Il ne décrit pas la répartition des revenus.",
+    "Il ne mesure pas toutes les dimensions du bien-être.",
+    "L’IDH complète les mesures économiques par santé et éducation."
+  ],
+  "sources": [
+    {
+      "title": "GDP per capita",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Human Development Index",
+      "publisher": "UNDP",
+      "url": "https://hdr.undp.org/data-center/human-development-index",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Measuring well-being and progress",
+      "publisher": "OECD",
+      "url": "https://www.oecd.org/en/topics/measuring-well-being-and-progress.html",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "pib-par-habitant-limites-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Par quelle grandeur divise-t-on le PIB d’un territoire pour calculer son PIB par habitant ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Superficie"
+        },
+        {
+          "id": "b",
+          "text": "Nombre d’entreprises"
+        },
+        {
+          "id": "c",
+          "text": "Nombre d’actifs"
+        },
+        {
+          "id": "d",
+          "text": "Population"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "d"
+      },
+      "correction": "Réponse attendue : Population. Le PIB mesure la valeur des biens et services finaux produits sur un territoire pendant une période. Divisé par la population, il donne une moyenne utile pour comparer la production par personne. Mais une moyenne masque les inégalités et ne renseigne pas directement sur la santé, l’éducation, le travail non rémunéré ou l’environnement. La parité de pouvoir d’achat et des indicateurs complémentaires comme l’IDH apportent d’autres éclairages."
+    },
+    {
+      "slug": "pib-par-habitant-limites-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Le PIB par habitant est une moyenne de production par personne.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Le PIB mesure la valeur des biens et services finaux produits sur un territoire pendant une période. Divisé par la population, il donne une moyenne utile pour comparer la production par personne. Mais une moyenne masque les inégalités et ne renseigne pas directement sur la santé, l’éducation, le travail non rémunéré ou l’environnement. La parité de pouvoir d’achat et des indicateurs complémentaires comme l’IDH apportent d’autres éclairages."
+    },
+    {
+      "slug": "pib-par-habitant-limites-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Par quelle grandeur divise-t-on le PIB d’un territoire pour calculer son PIB par habitant ?",
+      "solution": {
+        "accepted_answers": [
+          "Population"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Population. Le PIB mesure la valeur des biens et services finaux produits sur un territoire pendant une période. Divisé par la population, il donne une moyenne utile pour comparer la production par personne. Mais une moyenne masque les inégalités et ne renseigne pas directement sur la santé, l’éducation, le travail non rémunéré ou l’environnement. La parité de pouvoir d’achat et des indicateurs complémentaires comme l’IDH apportent d’autres éclairages."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

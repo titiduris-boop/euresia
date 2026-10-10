@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.0",
+  "slug": "methode-scientifique-hypothese-reproductibilite",
+  "title": "La méthode scientifique et la reproductibilité",
+  "domain": "Sciences",
+  "theme": "Sciences fondamentales",
+  "chapter": "Principes et méthodes scientifiques",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "La recherche scientifique formule des hypothèses testables, confronte les prédictions aux observations et expose les méthodes afin que les résultats puissent être évalués et, si possible, reproduits.",
+  "explanation": "Les pratiques varient selon les disciplines, mais incluent souvent mesure, comparaison, analyse et discussion des limites. La reproductibilité n’exige pas toujours des résultats identiques ; elle vise à vérifier la robustesse des méthodes et conclusions.",
+  "context": "La science progresse par vérification, correction et accumulation de preuves plutôt que par certitude instantanée.",
+  "why_it_matters": "La science progresse par vérification, correction et accumulation de preuves plutôt que par certitude instantanée.",
+  "key_points": [
+    "Les pratiques varient selon les disciplines, mais incluent souvent mesure, comparaison, analyse et discussion des limites.",
+    "La reproductibilité n’exige pas toujours des résultats identiques ; elle vise à vérifier la robustesse des méthodes et conclusions.",
+    "La science progresse par vérification, correction et accumulation de preuves plutôt que par certitude instantanée."
+  ],
+  "sources": [
+    {
+      "publisher": "OpenStax",
+      "title": "Biology 2e — The Science of Biology",
+      "url": "https://openstax.org/books/biology-2e/pages/1-1-the-science-of-biology",
+      "accessed_at": "2026-10-10"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "methode-scientifique-hypothese-reproductibilite-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Comment nomme-t-on une proposition scientifique testable que l’on confronte aux observations ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dogme"
+        },
+        {
+          "id": "b",
+          "text": "Hypothèse"
+        },
+        {
+          "id": "c",
+          "text": "Opinion non testable"
+        },
+        {
+          "id": "d",
+          "text": "Certitude irréfutable"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "b"
+      },
+      "correction": "Réponse attendue : Hypothèse. Les pratiques varient selon les disciplines, mais incluent souvent mesure, comparaison, analyse et discussion des limites. La reproductibilité n’exige pas toujours des résultats identiques ; elle vise à vérifier la robustesse des méthodes et conclusions."
+    },
+    {
+      "slug": "methode-scientifique-hypothese-reproductibilite-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : La recherche scientifique formule des hypothèses testables, confronte les prédictions aux observations et expose les méthodes afin que les résultats puissent être évalués et, si possible, reproduits.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Les pratiques varient selon les disciplines, mais incluent souvent mesure, comparaison, analyse et discussion des limites. La reproductibilité n’exige pas toujours des résultats identiques ; elle vise à vérifier la robustesse des méthodes et conclusions."
+    },
+    {
+      "slug": "methode-scientifique-hypothese-reproductibilite-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Comment nomme-t-on une proposition scientifique testable que l’on confronte aux observations ?",
+      "solution": {
+        "accepted_answers": [
+          "Hypothèse"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Hypothèse. Les pratiques varient selon les disciplines, mais incluent souvent mesure, comparaison, analyse et discussion des limites. La reproductibilité n’exige pas toujours des résultats identiques ; elle vise à vérifier la robustesse des méthodes et conclusions."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

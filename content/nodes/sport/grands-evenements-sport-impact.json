@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.0",
+  "slug": "grands-evenements-sport-impact",
+  "title": "L’impact des grands événements sportifs",
+  "domain": "Sport",
+  "theme": "Culture sportive",
+  "chapter": "Règles, histoire et performance",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Les grands événements sportifs peuvent générer des retombées économiques et symboliques, mais aussi des coûts publics, des impacts environnementaux et des risques de dépassement budgétaire.",
+  "explanation": "Les effets dépendent des infrastructures existantes, du financement, de l’usage après événement et de la répartition des bénéfices. Les estimations d’impact sont sensibles aux hypothèses et doivent distinguer dépenses brutes et bénéfices nets.",
+  "context": "L’organisation d’un événement demande d’évaluer les coûts d’opportunité et l’héritage à long terme.",
+  "why_it_matters": "L’organisation d’un événement demande d’évaluer les coûts d’opportunité et l’héritage à long terme.",
+  "key_points": [
+    "Les effets dépendent des infrastructures existantes, du financement, de l’usage après événement et de la répartition des bénéfices.",
+    "Les estimations d’impact sont sensibles aux hypothèses et doivent distinguer dépenses brutes et bénéfices nets.",
+    "L’organisation d’un événement demande d’évaluer les coûts d’opportunité et l’héritage à long terme."
+  ],
+  "sources": [
+    {
+      "publisher": "Centre d'études olympiques",
+      "title": "Olympic Games sustainability, legacy and impact",
+      "url": "https://library.olympics.com/Default/default/basicfilesdownload.ashx?itemId=84444",
+      "accessed_at": "2026-10-10"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "grands-evenements-sport-impact-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Dans un bilan économique d’événement sportif, faut-il comparer les dépenses brutes ou les bénéfices nets pour tenir compte des coûts ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bénéfices nets"
+        },
+        {
+          "id": "b",
+          "text": "Dépenses brutes seules"
+        },
+        {
+          "id": "c",
+          "text": "Nombre de médailles seul"
+        },
+        {
+          "id": "d",
+          "text": "Audience seule"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Réponse attendue : Bénéfices nets. Les effets dépendent des infrastructures existantes, du financement, de l’usage après événement et de la répartition des bénéfices. Les estimations d’impact sont sensibles aux hypothèses et doivent distinguer dépenses brutes et bénéfices nets."
+    },
+    {
+      "slug": "grands-evenements-sport-impact-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Les grands événements sportifs peuvent générer des retombées économiques et symboliques, mais aussi des coûts publics, des impacts environnementaux et des risques de dépassement budgétaire.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Les effets dépendent des infrastructures existantes, du financement, de l’usage après événement et de la répartition des bénéfices. Les estimations d’impact sont sensibles aux hypothèses et doivent distinguer dépenses brutes et bénéfices nets."
+    },
+    {
+      "slug": "grands-evenements-sport-impact-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Dans un bilan économique d’événement sportif, faut-il comparer les dépenses brutes ou les bénéfices nets pour tenir compte des coûts ?",
+      "solution": {
+        "accepted_answers": [
+          "Bénéfices nets"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Bénéfices nets. Les effets dépendent des infrastructures existantes, du financement, de l’usage après événement et de la répartition des bénéfices. Les estimations d’impact sont sensibles aux hypothèses et doivent distinguer dépenses brutes et bénéfices nets."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

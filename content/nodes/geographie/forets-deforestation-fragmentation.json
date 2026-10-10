@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.0",
+  "slug": "forets-deforestation-fragmentation",
+  "title": "Déforestation et fragmentation des forêts",
+  "domain": "Géographie",
+  "theme": "Géographie générale",
+  "chapter": "Territoires, milieux et sociétés",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "La déforestation convertit durablement des surfaces forestières vers d’autres usages, tandis que la fragmentation divise les habitats en parcelles isolées.",
+  "explanation": "L’expansion agricole, l’exploitation forestière, les infrastructures et les incendies peuvent contribuer à la perte ou à la fragmentation des forêts. Ces phénomènes affectent la biodiversité, les stocks de carbone et les communautés locales.",
+  "context": "Distinguer perte de forêt et fragmentation permet de mieux évaluer les politiques de conservation.",
+  "why_it_matters": "Distinguer perte de forêt et fragmentation permet de mieux évaluer les politiques de conservation.",
+  "key_points": [
+    "L’expansion agricole, l’exploitation forestière, les infrastructures et les incendies peuvent contribuer à la perte ou à la fragmentation des forêts.",
+    "Ces phénomènes affectent la biodiversité, les stocks de carbone et les communautés locales.",
+    "Distinguer perte de forêt et fragmentation permet de mieux évaluer les politiques de conservation."
+  ],
+  "sources": [
+    {
+      "title": "Manual on deforestation, degradation and fragmentation",
+      "publisher": "FAO",
+      "url": "https://www.fao.org/4/ap163e/ap163e.pdf",
+      "accessed_at": "2026-10-10"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "forets-deforestation-fragmentation-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel processus divise un habitat forestier en parcelles isolées ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Reforestation"
+        },
+        {
+          "id": "b",
+          "text": "Sédimentation"
+        },
+        {
+          "id": "c",
+          "text": "Afforestation"
+        },
+        {
+          "id": "d",
+          "text": "Fragmentation"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "d"
+      },
+      "correction": "Réponse attendue : Fragmentation. L’expansion agricole, l’exploitation forestière, les infrastructures et les incendies peuvent contribuer à la perte ou à la fragmentation des forêts. Ces phénomènes affectent la biodiversité, les stocks de carbone et les communautés locales."
+    },
+    {
+      "slug": "forets-deforestation-fragmentation-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : La déforestation convertit durablement des surfaces forestières vers d’autres usages, tandis que la fragmentation divise les habitats en parcelles isolées.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. L’expansion agricole, l’exploitation forestière, les infrastructures et les incendies peuvent contribuer à la perte ou à la fragmentation des forêts. Ces phénomènes affectent la biodiversité, les stocks de carbone et les communautés locales."
+    },
+    {
+      "slug": "forets-deforestation-fragmentation-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel processus divise un habitat forestier en parcelles isolées ?",
+      "solution": {
+        "accepted_answers": [
+          "Fragmentation"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Fragmentation. L’expansion agricole, l’exploitation forestière, les infrastructures et les incendies peuvent contribuer à la perte ou à la fragmentation des forêts. Ces phénomènes affectent la biodiversité, les stocks de carbone et les communautés locales."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

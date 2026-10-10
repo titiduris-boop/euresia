@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.0",
+  "slug": "revolution-francaise-1789-causes",
+  "title": "Les causes de la Révolution française de 1789",
+  "domain": "Histoire",
+  "theme": "Histoire générale",
+  "chapter": "Repères et transformations historiques",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "La Révolution française résulte de la combinaison d’une crise financière et politique, de tensions sociales et de nouvelles idées sur la souveraineté.",
+  "explanation": "La monarchie fait face à l’endettement et à des difficultés de réforme fiscale. Les inégalités juridiques, les mauvaises récoltes et les débats des Lumières nourrissent la contestation. Les événements de 1789 ouvrent une transformation rapide des institutions.",
+  "context": "Aucune cause unique ne suffit à expliquer la rupture révolutionnaire.",
+  "why_it_matters": "Aucune cause unique ne suffit à expliquer la rupture révolutionnaire.",
+  "key_points": [
+    "La monarchie fait face à l’endettement et à des difficultés de réforme fiscale.",
+    "Les inégalités juridiques, les mauvaises récoltes et les débats des Lumières nourrissent la contestation.",
+    "Les événements de 1789 ouvrent une transformation rapide des institutions."
+  ],
+  "sources": [
+    {
+      "title": "Les finances publiques — origines financières de la Révolution de 1789",
+      "publisher": "Vie publique",
+      "url": "https://www.vie-publique.fr/files/2025-02/9782111741027-Extrait.pdf",
+      "accessed_at": "2026-10-10"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "revolution-francaise-1789-causes-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. En quelle année la Révolution française débute-t-elle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1776"
+        },
+        {
+          "id": "b",
+          "text": "1815"
+        },
+        {
+          "id": "c",
+          "text": "1848"
+        },
+        {
+          "id": "d",
+          "text": "1789"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "d"
+      },
+      "correction": "Réponse attendue : 1789. La monarchie fait face à l’endettement et à des difficultés de réforme fiscale. Les inégalités juridiques, les mauvaises récoltes et les débats des Lumières nourrissent la contestation. Les événements de 1789 ouvrent une transformation rapide des institutions."
+    },
+    {
+      "slug": "revolution-francaise-1789-causes-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : La Révolution française résulte de la combinaison d’une crise financière et politique, de tensions sociales et de nouvelles idées sur la souveraineté.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. La monarchie fait face à l’endettement et à des difficultés de réforme fiscale. Les inégalités juridiques, les mauvaises récoltes et les débats des Lumières nourrissent la contestation. Les événements de 1789 ouvrent une transformation rapide des institutions."
+    },
+    {
+      "slug": "revolution-francaise-1789-causes-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "En quelle année la Révolution française débute-t-elle ?",
+      "solution": {
+        "accepted_answers": [
+          "1789"
+        ],
+        "answer_kind": "date"
+      },
+      "correction": "Réponse attendue : 1789. La monarchie fait face à l’endettement et à des difficultés de réforme fiscale. Les inégalités juridiques, les mauvaises récoltes et les débats des Lumières nourrissent la contestation. Les événements de 1789 ouvrent une transformation rapide des institutions."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

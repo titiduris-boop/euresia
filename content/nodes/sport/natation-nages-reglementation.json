@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.0",
+  "slug": "natation-nages-reglementation",
+  "title": "Les quatre nages en natation",
+  "domain": "Sport",
+  "theme": "Culture sportive",
+  "chapter": "Règles, histoire et performance",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "En compétition, la nage libre est une catégorie d’épreuve où le crawl est généralement utilisé ; elle ne signifie pas que le crawl est obligatoire dans toutes les courses.",
+  "explanation": "En nage libre, le nageur peut choisir sa nage, sauf dans certaines épreuves de quatre nages où le crawl est la nage restante. Les départs, virages et arrivées obéissent à des règles spécifiques, particulièrement strictes en brasse et en papillon.",
+  "context": "Les règles techniques distinguent les styles et conditionnent la validité d’une performance.",
+  "why_it_matters": "Les règles techniques distinguent les styles et conditionnent la validité d’une performance.",
+  "key_points": [
+    "En nage libre, le nageur peut choisir sa nage, sauf dans certaines épreuves de quatre nages où le crawl est la nage restante.",
+    "Les départs, virages et arrivées obéissent à des règles spécifiques, particulièrement strictes en brasse et en papillon.",
+    "Les règles techniques distinguent les styles et conditionnent la validité d’une performance."
+  ],
+  "sources": [
+    {
+      "publisher": "World Aquatics",
+      "title": "Swimming — History and presentation: freestyle and strokes",
+      "url": "https://www.worldaquatics.com/news/1980866/swimming-history-and-presentation",
+      "accessed_at": "2026-10-10"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "natation-nages-reglementation-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quelle nage est généralement utilisée en nage libre de compétition ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Crawl"
+        },
+        {
+          "id": "b",
+          "text": "Brasse"
+        },
+        {
+          "id": "c",
+          "text": "Papillon"
+        },
+        {
+          "id": "d",
+          "text": "Dos"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Réponse attendue : Crawl. En nage libre, le nageur peut choisir sa nage, sauf dans certaines épreuves de quatre nages où le crawl est la nage restante. Les départs, virages et arrivées obéissent à des règles spécifiques, particulièrement strictes en brasse et en papillon."
+    },
+    {
+      "slug": "natation-nages-reglementation-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : En nage libre, tous les nageurs ont l’obligation d’utiliser le crawl.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. La nage libre permet généralement de choisir sa nage. Le crawl est le plus performant et le plus employé, mais il n’est pas systématiquement imposé ; les épreuves individuelles de quatre nages et relais quatre nages prévoient des règles spécifiques."
+    },
+    {
+      "slug": "natation-nages-reglementation-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quelle nage est généralement utilisée en nage libre de compétition ?",
+      "solution": {
+        "accepted_answers": [
+          "Crawl"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Crawl. En nage libre, le nageur peut choisir sa nage, sauf dans certaines épreuves de quatre nages où le crawl est la nage restante. Les départs, virages et arrivées obéissent à des règles spécifiques, particulièrement strictes en brasse et en papillon."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

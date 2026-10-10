@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.0",
+  "slug": "reforme-protestante-causes",
+  "title": "La Réforme protestante et ses causes",
+  "domain": "Histoire",
+  "theme": "Histoire générale",
+  "chapter": "Repères et transformations historiques",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "La Réforme du XVIe siècle conteste certains enseignements et pratiques de l’Église occidentale et conduit à la formation de plusieurs traditions protestantes.",
+  "explanation": "Les critiques de Martin Luther à partir de 1517 s’inscrivent dans des débats théologiques plus anciens, dans le contexte de l’imprimerie et des pouvoirs politiques. D’autres réformateurs développent des doctrines distinctes. La rupture religieuse entraîne conflits, réorganisations institutionnelles et transformations culturelles.",
+  "context": "La Réforme combine débats religieux, innovations médiatiques et enjeux politiques.",
+  "why_it_matters": "La Réforme combine débats religieux, innovations médiatiques et enjeux politiques.",
+  "key_points": [
+    "Les critiques de Martin Luther à partir de 1517 s’inscrivent dans des débats théologiques plus anciens, dans le contexte de l’imprimerie et des pouvoirs politiques.",
+    "D’autres réformateurs développent des doctrines distinctes.",
+    "La rupture religieuse entraîne conflits, réorganisations institutionnelles et transformations culturelles."
+  ],
+  "sources": [
+    {
+      "title": "Reformation — Protestant Christianity",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/event/Reformation",
+      "accessed_at": "2026-10-10"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "reforme-protestante-causes-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel réformateur est associé aux critiques religieuses de 1517 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Martin Luther"
+        },
+        {
+          "id": "b",
+          "text": "Jean Calvin"
+        },
+        {
+          "id": "c",
+          "text": "Érasme"
+        },
+        {
+          "id": "d",
+          "text": "Thomas More"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Réponse attendue : Martin Luther. Les critiques de Martin Luther à partir de 1517 s’inscrivent dans des débats théologiques plus anciens, dans le contexte de l’imprimerie et des pouvoirs politiques. D’autres réformateurs développent des doctrines distinctes. La rupture religieuse entraîne conflits, réorganisations institutionnelles et transformations culturelles."
+    },
+    {
+      "slug": "reforme-protestante-causes-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : La Réforme du XVIe siècle conteste certains enseignements et pratiques de l’Église occidentale et conduit à la formation de plusieurs traditions protestantes.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Les critiques de Martin Luther à partir de 1517 s’inscrivent dans des débats théologiques plus anciens, dans le contexte de l’imprimerie et des pouvoirs politiques. D’autres réformateurs développent des doctrines distinctes. La rupture religieuse entraîne conflits, réorganisations institutionnelles et transformations culturelles."
+    },
+    {
+      "slug": "reforme-protestante-causes-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel réformateur est associé aux critiques religieuses de 1517 ?",
+      "solution": {
+        "accepted_answers": [
+          "Martin Luther"
+        ],
+        "answer_kind": "name"
+      },
+      "correction": "Réponse attendue : Martin Luther. Les critiques de Martin Luther à partir de 1517 s’inscrivent dans des débats théologiques plus anciens, dans le contexte de l’imprimerie et des pouvoirs politiques. D’autres réformateurs développent des doctrines distinctes. La rupture religieuse entraîne conflits, réorganisations institutionnelles et transformations culturelles."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

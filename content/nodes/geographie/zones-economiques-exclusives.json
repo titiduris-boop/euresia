@@ -1,0 +1,99 @@
+{
+  "schema_version": "2.0",
+  "slug": "zones-economiques-exclusives",
+  "title": "Les zones économiques exclusives (ZEE)",
+  "domain": "Géographie",
+  "theme": "Géopolitique des espaces",
+  "chapter": "Mers et océans",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Une zone économique exclusive peut s’étendre jusqu’à 200 milles marins des lignes de base d’un État côtier, qui y dispose de droits souverains sur certaines ressources.",
+  "explanation": "La Convention des Nations unies sur le droit de la mer ne fait pas de la ZEE une extension complète du territoire national. L’État côtier y exerce des droits sur l’exploration, l’exploitation, la conservation et la gestion de ressources, tandis que d’autres États conservent notamment des libertés de navigation et de survol. Les délimitations peuvent être complexes lorsque les côtes sont proches ou opposées.",
+  "context": "Les ZEE sont centrales dans les enjeux de pêche, d’énergie offshore et de souveraineté maritime.",
+  "why_it_matters": "Les ZEE sont centrales dans les enjeux de pêche, d’énergie offshore et de souveraineté maritime.",
+  "key_points": [
+    "La limite générale maximale est de 200 milles marins.",
+    "La ZEE donne des droits sur certaines ressources, pas une souveraineté territoriale totale.",
+    "D’autres États conservent des libertés de navigation et de survol.",
+    "Les délimitations peuvent nécessiter des accords."
+  ],
+  "sources": [
+    {
+      "title": "UNCLOS Part V",
+      "publisher": "United Nations",
+      "url": "https://www.un.org/depts/los/convention_agreements/texts/unclos/part5.htm",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Exclusive Economic Zone",
+      "publisher": "NOAA",
+      "url": "https://oceanservice.noaa.gov/facts/eez.html",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "The law of the sea",
+      "publisher": "International Tribunal for the Law of the Sea",
+      "url": "https://www.itlos.org/en/main/the-law-of-the-sea/",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "zones-economiques-exclusives-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Jusqu’à combien de milles marins une ZEE peut-elle s’étendre depuis les lignes de base ? Réponds par un nombre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "12"
+        },
+        {
+          "id": "b",
+          "text": "24"
+        },
+        {
+          "id": "c",
+          "text": "350"
+        },
+        {
+          "id": "d",
+          "text": "200"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "d"
+      },
+      "correction": "Réponse attendue : 200. La Convention des Nations unies sur le droit de la mer ne fait pas de la ZEE une extension complète du territoire national. L’État côtier y exerce des droits sur l’exploration, l’exploitation, la conservation et la gestion de ressources, tandis que d’autres États conservent notamment des libertés de navigation et de survol. Les délimitations peuvent être complexes lorsque les côtes sont proches ou opposées."
+    },
+    {
+      "slug": "zones-economiques-exclusives-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : La limite générale maximale est de 200 milles marins.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. La Convention des Nations unies sur le droit de la mer ne fait pas de la ZEE une extension complète du territoire national. L’État côtier y exerce des droits sur l’exploration, l’exploitation, la conservation et la gestion de ressources, tandis que d’autres États conservent notamment des libertés de navigation et de survol. Les délimitations peuvent être complexes lorsque les côtes sont proches ou opposées."
+    },
+    {
+      "slug": "zones-economiques-exclusives-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Jusqu’à combien de milles marins une ZEE peut-elle s’étendre depuis les lignes de base ? Réponds par un nombre.",
+      "solution": {
+        "accepted_answers": [
+          "200"
+        ],
+        "answer_kind": "number"
+      },
+      "correction": "Réponse attendue : 200. La Convention des Nations unies sur le droit de la mer ne fait pas de la ZEE une extension complète du territoire national. L’État côtier y exerce des droits sur l’exploration, l’exploitation, la conservation et la gestion de ressources, tandis que d’autres États conservent notamment des libertés de navigation et de survol. Les délimitations peuvent être complexes lorsque les côtes sont proches ou opposées."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

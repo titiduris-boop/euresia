@@ -1,0 +1,99 @@
+{
+  "schema_version": "2.0",
+  "slug": "mondialisation-flux-reseaux",
+  "title": "La mondialisation : flux et réseaux",
+  "domain": "Géographie",
+  "theme": "Mondialisation",
+  "chapter": "Des territoires interconnectés",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "La mondialisation désigne l’intensification des relations mondiales, portée par les flux de marchandises, capitaux, informations, services et personnes.",
+  "explanation": "Les échanges s’organisent à travers des réseaux de transport, de communication, de finance et de production. Les chaînes de valeur répartissent parfois la conception, la fabrication et la distribution entre plusieurs pays. Les flux restent inégaux et dépendent des coûts, des politiques, des infrastructures et des rapports de pouvoir. L’interdépendance crée des opportunités mais aussi des vulnérabilités.",
+  "context": "Un événement local peut affecter des chaînes de production et des consommateurs à l’échelle mondiale.",
+  "why_it_matters": "Un événement local peut affecter des chaînes de production et des consommateurs à l’échelle mondiale.",
+  "key_points": [
+    "La mondialisation intensifie plusieurs flux transfrontaliers.",
+    "Les réseaux relient les territoires de façon inégale.",
+    "Les chaînes de valeur répartissent les étapes de production.",
+    "L’interdépendance crée opportunités et vulnérabilités."
+  ],
+  "sources": [
+    {
+      "title": "Globalization",
+      "publisher": "International Monetary Fund",
+      "url": "https://www.imf.org/en/Topics/Globalization",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Global value chains",
+      "publisher": "World Bank",
+      "url": "https://www.worldbank.org/en/topic/trade/brief/global-value-chains",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Trade topics",
+      "publisher": "World Trade Organization",
+      "url": "https://www.wto.org/english/tratop_e/tratop_e.htm",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "mondialisation-flux-reseaux-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel processus désigne l’intensification des relations et des flux à l’échelle mondiale ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Autarcie"
+        },
+        {
+          "id": "b",
+          "text": "Relocalisation"
+        },
+        {
+          "id": "c",
+          "text": "Mondialisation"
+        },
+        {
+          "id": "d",
+          "text": "Isolationnisme"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "c"
+      },
+      "correction": "Réponse attendue : Mondialisation. Les échanges s’organisent à travers des réseaux de transport, de communication, de finance et de production. Les chaînes de valeur répartissent parfois la conception, la fabrication et la distribution entre plusieurs pays. Les flux restent inégaux et dépendent des coûts, des politiques, des infrastructures et des rapports de pouvoir. L’interdépendance crée des opportunités mais aussi des vulnérabilités."
+    },
+    {
+      "slug": "mondialisation-flux-reseaux-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : La mondialisation intensifie plusieurs flux transfrontaliers.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Les échanges s’organisent à travers des réseaux de transport, de communication, de finance et de production. Les chaînes de valeur répartissent parfois la conception, la fabrication et la distribution entre plusieurs pays. Les flux restent inégaux et dépendent des coûts, des politiques, des infrastructures et des rapports de pouvoir. L’interdépendance crée des opportunités mais aussi des vulnérabilités."
+    },
+    {
+      "slug": "mondialisation-flux-reseaux-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel processus désigne l’intensification des relations et des flux à l’échelle mondiale ?",
+      "solution": {
+        "accepted_answers": [
+          "Mondialisation"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Mondialisation. Les échanges s’organisent à travers des réseaux de transport, de communication, de finance et de production. Les chaînes de valeur répartissent parfois la conception, la fabrication et la distribution entre plusieurs pays. Les flux restent inégaux et dépendent des coûts, des politiques, des infrastructures et des rapports de pouvoir. L’interdépendance crée des opportunités mais aussi des vulnérabilités."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "slug": "salaire-brut-net-cout-travail",
+  "title": "Salaire brut, salaire net et coût du travail",
+  "domain": "Économie",
+  "theme": "Travail et revenus",
+  "chapter": "Rémunération et cotisations",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 2,
+  "importance": 5,
+  "core_idea": "Le salaire brut précède les cotisations salariales, le salaire net correspond à la rémunération après ces prélèvements selon la définition retenue, et le coût du travail inclut aussi les cotisations patronales.",
+  "explanation": "Sur une fiche de paie française, le salaire brut sert de base à plusieurs cotisations. Le net à payer avant impôt est obtenu après déduction des cotisations et contributions salariales ; le net après prélèvement à la source tient aussi compte de l’impôt sur le revenu prélevé par l’employeur. Pour l’employeur, le coût du travail comprend généralement le salaire brut et les cotisations patronales, diminués le cas échéant d’allègements ou d’aides. Les termes précis peuvent varier selon les indicateurs statistiques : il faut donc vérifier si l’on parle de net avant impôt, net après impôt ou coût total employeur.",
+  "context": "Ces notions sont particulièrement importantes en France pour lire une fiche de paie et comparer la rémunération perçue au coût supporté par l’employeur.",
+  "why_it_matters": "Elles évitent de confondre ce que reçoit le salarié, ce qui est déclaré comme salaire et le coût total de l’emploi.",
+  "key_points": [
+    "Le brut précède les cotisations salariales.",
+    "Le net à payer avant impôt est distinct du net après prélèvement à la source.",
+    "Le coût du travail comprend aussi les cotisations patronales et peut être réduit par des allègements.",
+    "Les définitions statistiques doivent être lues précisément."
+  ],
+  "memory_hook": "Brut → retenues salariales → net ; côté employeur, ajouter les cotisations patronales pour estimer le coût.",
+  "common_misconception": {
+    "claim": "Le salaire net est exactement ce que l’emploi coûte à l’employeur.",
+    "correction": "Le coût employeur comprend notamment les cotisations patronales, en plus du salaire brut."
+  },
+  "sources": [
+    {
+      "title": "Le coût du travail",
+      "publisher": "INSEE",
+      "url": "https://www.insee.fr/fr/metadonnees/definition/c1357",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Comprendre sa fiche de paie",
+      "publisher": "Service-Public.fr",
+      "url": "https://www.service-public.fr/particuliers/vosdroits/F2308",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Labour costs",
+      "publisher": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Labour_costs",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "salaire-brut-net-cout-travail-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel salaire est calculé avant la déduction des cotisations salariales ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Salaire net"
+        },
+        {
+          "id": "b",
+          "text": "Coût du travail"
+        },
+        {
+          "id": "c",
+          "text": "Revenu disponible"
+        },
+        {
+          "id": "d",
+          "text": "Salaire brut"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "d"
+      },
+      "correction": "Réponse attendue : Salaire brut. Sur une fiche de paie française, le salaire brut sert de base à plusieurs cotisations. Le net à payer avant impôt est obtenu après déduction des cotisations et contributions salariales ; le net après prélèvement à la source tient aussi compte de l’impôt sur le revenu prélevé par l’employeur. Pour l’employeur, le coût du travail comprend généralement le salaire brut et les cotisations patronales, diminués le cas échéant d’allègements ou d’aides. Les termes précis peuvent varier selon les indicateurs statistiques : il faut donc vérifier si l’on parle de net avant impôt, net après impôt ou coût total employeur."
+    },
+    {
+      "slug": "salaire-brut-net-cout-travail-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Le brut précède les cotisations salariales.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Cette affirmation correspond à l’un des points essentiels de la fiche."
+    },
+    {
+      "slug": "salaire-brut-net-cout-travail-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel salaire est calculé avant la déduction des cotisations salariales ?",
+      "solution": {
+        "accepted_answers": [
+          "Salaire brut"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Salaire brut. Sur une fiche de paie française, le salaire brut sert de base à plusieurs cotisations. Le net à payer avant impôt est obtenu après déduction des cotisations et contributions salariales ; le net après prélèvement à la source tient aussi compte de l’impôt sur le revenu prélevé par l’employeur. Pour l’employeur, le coût du travail comprend généralement le salaire brut et les cotisations patronales, diminués le cas échéant d’allègements ou d’aides. Les termes précis peuvent varier selon les indicateurs statistiques : il faut donc vérifier si l’on parle de net avant impôt, net après impôt ou coût total employeur."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  },
+  "schema_version": "2.0"
+}

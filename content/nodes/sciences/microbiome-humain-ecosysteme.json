@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.0",
+  "slug": "microbiome-humain-ecosysteme",
+  "title": "Le microbiome humain",
+  "domain": "Sciences",
+  "theme": "Sciences fondamentales",
+  "chapter": "Principes et méthodes scientifiques",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Le microbiote est l’ensemble des micro-organismes d’un milieu ; le microbiome désigne, selon les définitions scientifiques, cet ensemble avec ses gènes, ses fonctions et/ou son environnement.",
+  "explanation": "Sur le corps humain, différents microbiotes vivent notamment dans l’intestin et sur la peau. Leurs micro-organismes peuvent contribuer à la digestion et interagir avec le système immunitaire. Le terme « microbiome » possède plusieurs définitions dans la littérature : il ne faut pas l’employer comme un synonyme strict et universel de « microbiote ».",
+  "context": "Le microbiome est un domaine de recherche actif qui exige de distinguer corrélation et causalité.",
+  "why_it_matters": "Le microbiome est un domaine de recherche actif qui exige de distinguer corrélation et causalité.",
+  "key_points": [
+    "Le microbiote désigne les micro-organismes d’un milieu.",
+    "Le microbiome peut inclure les gènes, fonctions et caractéristiques de leur milieu selon la définition retenue.",
+    "Une association entre microbiote et santé ne prouve pas nécessairement un lien de causalité."
+  ],
+  "sources": [
+    {
+      "publisher": "National Library of Medicine / research article",
+      "title": "Interactions in the microbiome: communities of organisms and genes",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4298764/",
+      "accessed_at": "2026-10-10"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "microbiome-humain-ecosysteme-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel terme désigne l’ensemble des micro-organismes présents dans un milieu donné ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Chromosome"
+        },
+        {
+          "id": "b",
+          "text": "Microbiome"
+        },
+        {
+          "id": "c",
+          "text": "Microbiote"
+        },
+        {
+          "id": "d",
+          "text": "Métabolisme"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "c"
+      },
+      "correction": "Le microbiote correspond à l’ensemble des micro-organismes d’un milieu. Le microbiome peut aussi englober leurs gènes, leurs fonctions et/ou leur environnement selon les définitions retenues."
+    },
+    {
+      "slug": "microbiome-humain-ecosysteme-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Les termes microbiote et microbiome possèdent toujours exactement la même définition scientifique.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Le microbiote correspond à l’ensemble des micro-organismes d’un milieu. Le microbiome peut aussi englober leurs gènes, leurs fonctions et/ou leur environnement selon les définitions retenues."
+    },
+    {
+      "slug": "microbiome-humain-ecosysteme-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Comment nomme-t-on l’ensemble des micro-organismes vivant dans un milieu donné ?",
+      "solution": {
+        "accepted_answers": [
+          "Microbiote"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Le microbiote correspond à l’ensemble des micro-organismes d’un milieu. Le microbiome peut aussi englober leurs gènes, leurs fonctions et/ou leur environnement selon les définitions retenues."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

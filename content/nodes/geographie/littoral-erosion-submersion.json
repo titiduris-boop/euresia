@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.0",
+  "slug": "littoral-erosion-submersion",
+  "title": "Érosion littorale et submersion marine",
+  "domain": "Géographie",
+  "theme": "Géographie générale",
+  "chapter": "Territoires, milieux et sociétés",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "L’érosion littorale correspond au recul ou à la transformation du rivage, tandis que la submersion marine est l’inondation temporaire de terres côtières par la mer.",
+  "explanation": "Vagues, courants, tempêtes, montée du niveau marin et aménagements influencent les côtes. Les dunes, marais et récifs peuvent atténuer certains effets, mais leur protection dépend de leur état et des conditions locales.",
+  "context": "Les politiques littorales combinent prévention, adaptation et choix d’aménagement.",
+  "why_it_matters": "Les politiques littorales combinent prévention, adaptation et choix d’aménagement.",
+  "key_points": [
+    "Vagues, courants, tempêtes, montée du niveau marin et aménagements influencent les côtes.",
+    "Les dunes, marais et récifs peuvent atténuer certains effets, mais leur protection dépend de leur état et des conditions locales.",
+    "Les politiques littorales combinent prévention, adaptation et choix d’aménagement."
+  ],
+  "sources": [
+    {
+      "title": "Guide méthodologique de gestion des risques littoraux",
+      "publisher": "Cerema",
+      "url": "https://www.cerema.fr/system/files/documents/2023/12/guide_de_la_gestion_des_risques_littoraux_volet_2_print_1.pdf",
+      "accessed_at": "2026-10-10"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "littoral-erosion-submersion-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel phénomène désigne l’inondation temporaire de terres côtières par la mer ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Érosion littorale"
+        },
+        {
+          "id": "b",
+          "text": "Sédimentation"
+        },
+        {
+          "id": "c",
+          "text": "Dérive des continents"
+        },
+        {
+          "id": "d",
+          "text": "Submersion marine"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "d"
+      },
+      "correction": "Réponse attendue : Submersion marine. Vagues, courants, tempêtes, montée du niveau marin et aménagements influencent les côtes. Les dunes, marais et récifs peuvent atténuer certains effets, mais leur protection dépend de leur état et des conditions locales."
+    },
+    {
+      "slug": "littoral-erosion-submersion-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : L’érosion littorale correspond au recul ou à la transformation du rivage, tandis que la submersion marine est l’inondation temporaire de terres côtières par la mer.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Vagues, courants, tempêtes, montée du niveau marin et aménagements influencent les côtes. Les dunes, marais et récifs peuvent atténuer certains effets, mais leur protection dépend de leur état et des conditions locales."
+    },
+    {
+      "slug": "littoral-erosion-submersion-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel phénomène désigne l’inondation temporaire de terres côtières par la mer ?",
+      "solution": {
+        "accepted_answers": [
+          "Submersion marine"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Submersion marine. Vagues, courants, tempêtes, montée du niveau marin et aménagements influencent les côtes. Les dunes, marais et récifs peuvent atténuer certains effets, mais leur protection dépend de leur état et des conditions locales."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

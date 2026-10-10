@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.0",
+  "slug": "cyclisme-tour-etapes-maillot",
+  "title": "Le fonctionnement d’une course cycliste par étapes",
+  "domain": "Sport",
+  "theme": "Culture sportive",
+  "chapter": "Règles, histoire et performance",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Une course cycliste par étapes additionne plusieurs journées de compétition ; le classement général dépend généralement du temps cumulé, avec des classements annexes.",
+  "explanation": "Les étapes peuvent être plates, montagneuses ou contre-la-montre. Les équipes organisent protection, relais et stratégie autour de leurs leaders. Les bonifications et règles de classement varient selon l’épreuve.",
+  "context": "Une course par étapes est autant une compétition individuelle qu’un effort tactique collectif.",
+  "why_it_matters": "Une course par étapes est autant une compétition individuelle qu’un effort tactique collectif.",
+  "key_points": [
+    "Les étapes peuvent être plates, montagneuses ou contre-la-montre.",
+    "Les équipes organisent protection, relais et stratégie autour de leurs leaders.",
+    "Les bonifications et règles de classement varient selon l’épreuve."
+  ],
+  "sources": [
+    {
+      "publisher": "Tour de France",
+      "title": "The Yellow Jersey — General Classification",
+      "url": "https://www.letour.fr/en/the-jerseys-tour-de-france/the-yellow-jersey",
+      "accessed_at": "2026-10-10"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "cyclisme-tour-etapes-maillot-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quelle grandeur cumulée détermine généralement le classement général d’une course cycliste par étapes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Temps"
+        },
+        {
+          "id": "b",
+          "text": "Distance seule"
+        },
+        {
+          "id": "c",
+          "text": "Nombre de spectateurs"
+        },
+        {
+          "id": "d",
+          "text": "Puissance maximale seule"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Réponse attendue : Temps. Les étapes peuvent être plates, montagneuses ou contre-la-montre. Les équipes organisent protection, relais et stratégie autour de leurs leaders. Les bonifications et règles de classement varient selon l’épreuve."
+    },
+    {
+      "slug": "cyclisme-tour-etapes-maillot-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Une course cycliste par étapes additionne plusieurs journées de compétition ; le classement général dépend généralement du temps cumulé, avec des classements annexes.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Les étapes peuvent être plates, montagneuses ou contre-la-montre. Les équipes organisent protection, relais et stratégie autour de leurs leaders. Les bonifications et règles de classement varient selon l’épreuve."
+    },
+    {
+      "slug": "cyclisme-tour-etapes-maillot-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quelle grandeur cumulée détermine généralement le classement général d’une course cycliste par étapes ?",
+      "solution": {
+        "accepted_answers": [
+          "Temps"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Temps. Les étapes peuvent être plates, montagneuses ou contre-la-montre. Les équipes organisent protection, relais et stratégie autour de leurs leaders. Les bonifications et règles de classement varient selon l’épreuve."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.0",
+  "slug": "decolonisation-independance-processus",
+  "title": "La décolonisation et les indépendances",
+  "domain": "Histoire",
+  "theme": "Histoire générale",
+  "chapter": "Repères et transformations historiques",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "La décolonisation est le processus par lequel des territoires colonisés obtiennent leur indépendance, surtout accéléré après la Seconde Guerre mondiale.",
+  "explanation": "Les trajectoires vont de négociations à des guerres longues, selon les empires et les mouvements nationalistes. Les facteurs comprennent l’affaiblissement des puissances coloniales, les mobilisations locales et l’évolution du contexte international. L’indépendance ne met pas automatiquement fin aux dépendances économiques ou aux conflits.",
+  "context": "Les indépendances doivent être étudiées à partir des acteurs locaux autant que des puissances impériales.",
+  "why_it_matters": "Les indépendances doivent être étudiées à partir des acteurs locaux autant que des puissances impériales.",
+  "key_points": [
+    "Les trajectoires vont de négociations à des guerres longues, selon les empires et les mouvements nationalistes.",
+    "Les facteurs comprennent l’affaiblissement des puissances coloniales, les mobilisations locales et l’évolution du contexte international.",
+    "L’indépendance ne met pas automatiquement fin aux dépendances économiques ou aux conflits."
+  ],
+  "sources": [
+    {
+      "title": "Décolonisation — Nations unies",
+      "publisher": "Organisation des Nations unies",
+      "url": "https://www.un.org/fr/global-issues/decolonization",
+      "accessed_at": "2026-10-10"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "decolonisation-independance-processus-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel processus permet à des territoires colonisés d’accéder à l’indépendance ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Colonisation"
+        },
+        {
+          "id": "b",
+          "text": "Centralisation"
+        },
+        {
+          "id": "c",
+          "text": "Décolonisation"
+        },
+        {
+          "id": "d",
+          "text": "Industrialisation"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "c"
+      },
+      "correction": "Réponse attendue : Décolonisation. Les trajectoires vont de négociations à des guerres longues, selon les empires et les mouvements nationalistes. Les facteurs comprennent l’affaiblissement des puissances coloniales, les mobilisations locales et l’évolution du contexte international. L’indépendance ne met pas automatiquement fin aux dépendances économiques ou aux conflits."
+    },
+    {
+      "slug": "decolonisation-independance-processus-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : La décolonisation est le processus par lequel des territoires colonisés obtiennent leur indépendance, surtout accéléré après la Seconde Guerre mondiale.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Les trajectoires vont de négociations à des guerres longues, selon les empires et les mouvements nationalistes. Les facteurs comprennent l’affaiblissement des puissances coloniales, les mobilisations locales et l’évolution du contexte international. L’indépendance ne met pas automatiquement fin aux dépendances économiques ou aux conflits."
+    },
+    {
+      "slug": "decolonisation-independance-processus-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel processus permet à des territoires colonisés d’accéder à l’indépendance ?",
+      "solution": {
+        "accepted_answers": [
+          "Décolonisation"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Décolonisation. Les trajectoires vont de négociations à des guerres longues, selon les empires et les mouvements nationalistes. Les facteurs comprennent l’affaiblissement des puissances coloniales, les mobilisations locales et l’évolution du contexte international. L’indépendance ne met pas automatiquement fin aux dépendances économiques ou aux conflits."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.0",
+  "slug": "dopage-sport-controles",
+  "title": "Le dopage et les contrôles antidopage",
+  "domain": "Sport",
+  "theme": "Culture sportive",
+  "chapter": "Règles, histoire et performance",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Le dopage désigne des pratiques interdites par les règles antidopage, notamment l’usage de certaines substances ou méthodes pour améliorer la performance.",
+  "explanation": "La Liste des interdictions est mise à jour par l’Agence mondiale antidopage. Les contrôles peuvent être réalisés en compétition ou hors compétition, et les procédures incluent analyse, résultats et possibilités de contestation. Les règles reposent sur un cadre juridique sportif spécifique.",
+  "context": "L’antidopage vise l’équité, la santé des athlètes et la confiance dans les résultats.",
+  "why_it_matters": "L’antidopage vise l’équité, la santé des athlètes et la confiance dans les résultats.",
+  "key_points": [
+    "La Liste des interdictions est mise à jour par l’Agence mondiale antidopage.",
+    "Les contrôles peuvent être réalisés en compétition ou hors compétition, et les procédures incluent analyse, résultats et possibilités de contestation.",
+    "Les règles reposent sur un cadre juridique sportif spécifique."
+  ],
+  "sources": [
+    {
+      "publisher": "World Anti-Doping Agency",
+      "title": "World Anti-Doping Code 2021 — anti-doping rule violations",
+      "url": "https://www.wada-ama.org/sites/default/files/resources/files/2021_wada_code.pdf",
+      "accessed_at": "2026-10-10"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "dopage-sport-controles-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quelle organisation met à jour la Liste des interdictions antidopage ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Comité international olympique"
+        },
+        {
+          "id": "b",
+          "text": "Agence mondiale antidopage"
+        },
+        {
+          "id": "c",
+          "text": "FIFA"
+        },
+        {
+          "id": "d",
+          "text": "Organisation mondiale du commerce"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "b"
+      },
+      "correction": "Réponse attendue : Agence mondiale antidopage. La Liste des interdictions est mise à jour par l’Agence mondiale antidopage. Les contrôles peuvent être réalisés en compétition ou hors compétition, et les procédures incluent analyse, résultats et possibilités de contestation. Les règles reposent sur un cadre juridique sportif spécifique."
+    },
+    {
+      "slug": "dopage-sport-controles-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Le dopage désigne des pratiques interdites par les règles antidopage, notamment l’usage de certaines substances ou méthodes pour améliorer la performance.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. La Liste des interdictions est mise à jour par l’Agence mondiale antidopage. Les contrôles peuvent être réalisés en compétition ou hors compétition, et les procédures incluent analyse, résultats et possibilités de contestation. Les règles reposent sur un cadre juridique sportif spécifique."
+    },
+    {
+      "slug": "dopage-sport-controles-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quelle organisation met à jour la Liste des interdictions antidopage ?",
+      "solution": {
+        "accepted_answers": [
+          "Agence mondiale antidopage"
+        ],
+        "answer_kind": "name"
+      },
+      "correction": "Réponse attendue : Agence mondiale antidopage. La Liste des interdictions est mise à jour par l’Agence mondiale antidopage. Les contrôles peuvent être réalisés en compétition ou hors compétition, et les procédures incluent analyse, résultats et possibilités de contestation. Les règles reposent sur un cadre juridique sportif spécifique."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

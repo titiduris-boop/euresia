@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.0",
+  "slug": "citoyennete-nationalite-droits",
+  "title": "Nationalité et citoyenneté",
+  "domain": "Politique & Institutions",
+  "theme": "Institutions et vie publique",
+  "chapter": "Comprendre les pouvoirs et les règles collectives",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "La nationalité établit un lien juridique entre une personne et un État, tandis que la citoyenneté renvoie notamment à la participation politique et aux droits associés.",
+  "explanation": "Dans de nombreux pays, la nationalité donne accès à certains droits politiques, mais les résidents étrangers peuvent bénéficier d’autres droits et parfois voter à certaines élections. Les règles varient selon les États et les niveaux de scrutin.",
+  "context": "Les notions sont liées mais ne sont pas parfaitement interchangeables.",
+  "why_it_matters": "Les notions sont liées mais ne sont pas parfaitement interchangeables.",
+  "key_points": [
+    "Dans de nombreux pays, la nationalité donne accès à certains droits politiques, mais les résidents étrangers peuvent bénéficier d’autres droits et parfois voter à certaines élections.",
+    "Les règles varient selon les États et les niveaux de scrutin.",
+    "Les notions sont liées mais ne sont pas parfaitement interchangeables."
+  ],
+  "sources": [
+    {
+      "publisher": "Vie publique",
+      "title": "Citoyenneté et accès à la nationalité — droits politiques",
+      "url": "https://www.vie-publique.fr/files/rapport/pdf/044000033.pdf",
+      "accessed_at": "2026-10-10"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "citoyennete-nationalite-droits-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel terme désigne le lien juridique entre une personne et un État ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Domicile"
+        },
+        {
+          "id": "b",
+          "text": "Profession"
+        },
+        {
+          "id": "c",
+          "text": "Nationalité"
+        },
+        {
+          "id": "d",
+          "text": "Résidence temporaire"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "c"
+      },
+      "correction": "Réponse attendue : Nationalité. Dans de nombreux pays, la nationalité donne accès à certains droits politiques, mais les résidents étrangers peuvent bénéficier d’autres droits et parfois voter à certaines élections. Les règles varient selon les États et les niveaux de scrutin."
+    },
+    {
+      "slug": "citoyennete-nationalite-droits-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : La nationalité établit un lien juridique entre une personne et un État, tandis que la citoyenneté renvoie notamment à la participation politique et aux droits associés.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Dans de nombreux pays, la nationalité donne accès à certains droits politiques, mais les résidents étrangers peuvent bénéficier d’autres droits et parfois voter à certaines élections. Les règles varient selon les États et les niveaux de scrutin."
+    },
+    {
+      "slug": "citoyennete-nationalite-droits-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel terme désigne le lien juridique entre une personne et un État ?",
+      "solution": {
+        "accepted_answers": [
+          "Nationalité"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Nationalité. Dans de nombreux pays, la nationalité donne accès à certains droits politiques, mais les résidents étrangers peuvent bénéficier d’autres droits et parfois voter à certaines élections. Les règles varient selon les États et les niveaux de scrutin."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

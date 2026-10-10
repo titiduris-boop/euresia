@@ -1,0 +1,87 @@
+{
+  "schema_version": "2.0",
+  "slug": "thermodynamique-premier-second-principe",
+  "title": "Le premier principe appliqué à l'énergie interne",
+  "domain": "Sciences",
+  "theme": "Sciences fondamentales",
+  "chapter": "Principes et méthodes scientifiques",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Le premier principe de la thermodynamique relie la variation de l'énergie interne d'un système à la chaleur reçue et au travail échangé, selon une convention de signes explicite.",
+  "explanation": "Avec la convention où W désigne le travail fourni par le système, le bilan s'écrit ΔU = Q − W. Ainsi, si un système reçoit 100 joules de chaleur et effectue 30 joules de travail, son énergie interne augmente de 70 joules.",
+  "context": "Avec la convention où W désigne le travail fourni par le système, le bilan s'écrit ΔU = Q − W. Ainsi, si un système reçoit 100 joules de chaleur et effectue 30 joules de travail, son énergie interne augmente de 70 joules.",
+  "why_it_matters": "Cette distinction permet de comprendre une notion précise sans répéter un fait déjà évalué dans le catalogue.",
+  "key_points": [
+    "L'énergie interne est une propriété d'état du système.",
+    "La chaleur et le travail sont des modes de transfert d'énergie.",
+    "Avec W travail fourni par le système, ΔU = Q − W."
+  ],
+  "sources": [
+    {
+      "publisher": "OpenStax",
+      "title": "University Physics Volume 2 — 3.3 First Law of Thermodynamics",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+      "accessed_at": "2026-10-10"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "thermodynamique-premier-second-principe-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Un système reçoit 100 J de chaleur et fournit 30 J de travail : quelle est la variation de son énergie interne ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "+70 J"
+        },
+        {
+          "id": "b",
+          "text": "+130 J"
+        },
+        {
+          "id": "c",
+          "text": "70 J perdus"
+        },
+        {
+          "id": "d",
+          "text": "0 J"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Réponse attendue : +70 J. Avec la convention où W désigne le travail fourni par le système, le bilan s'écrit ΔU = Q − W. Ainsi, si un système reçoit 100 joules de chaleur et effectue 30 joules de travail, son énergie interne augmente de 70 joules."
+    },
+    {
+      "slug": "thermodynamique-premier-second-principe-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Dans la convention ΔU = Q − W, le travail fourni par le système augmente son énergie interne à chaleur reçue constante.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. Avec la convention où W désigne le travail fourni par le système, le bilan s'écrit ΔU = Q − W. Ainsi, si un système reçoit 100 joules de chaleur et effectue 30 joules de travail, son énergie interne augmente de 70 joules."
+    },
+    {
+      "slug": "thermodynamique-premier-second-principe-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quelle grandeur d'état varie selon le bilan de chaleur et de travail dans le premier principe de la thermodynamique ?",
+      "solution": {
+        "accepted_answers": [
+          "Énergie interne",
+          "L'énergie interne"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Énergie interne. Avec la convention où W désigne le travail fourni par le système, le bilan s'écrit ΔU = Q − W. Ainsi, si un système reçoit 100 joules de chaleur et effectue 30 joules de travail, son énergie interne augmente de 70 joules."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

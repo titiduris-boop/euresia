@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.0",
+  "slug": "endurance-aerobie-anaerobie",
+  "title": "Filières énergétiques aérobie et anaérobie",
+  "domain": "Sport",
+  "theme": "Culture sportive",
+  "chapter": "Règles, histoire et performance",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Les filières énergétiques contribuent ensemble à fournir l’énergie musculaire ; leur importance relative varie avec l’intensité et la durée de l’effort.",
+  "explanation": "La voie aérobie utilise l’oxygène dans la production d’énergie et domine généralement les efforts prolongés. Les voies anaérobies contribuent davantage lors d’efforts très intenses ou lorsque la demande énergétique est rapide. Elles fonctionnent en parallèle plutôt que de manière totalement exclusive.",
+  "context": "Cette distinction aide à comprendre les adaptations à différents types d’entraînement.",
+  "why_it_matters": "Cette distinction aide à comprendre les adaptations à différents types d’entraînement.",
+  "key_points": [
+    "La voie aérobie utilise l’oxygène dans la production d’énergie et domine généralement les efforts prolongés.",
+    "Les voies anaérobies contribuent davantage lors d’efforts très intenses ou lorsque la demande énergétique est rapide.",
+    "Elles fonctionnent en parallèle plutôt que de manière totalement exclusive."
+  ],
+  "sources": [
+    {
+      "publisher": "CDC",
+      "title": "Measuring physical activity intensity: moderate and vigorous exercise",
+      "url": "https://www.cdc.gov/physical-activity-basics/measuring/index.html",
+      "accessed_at": "2026-10-10"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "endurance-aerobie-anaerobie-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quelle filière énergétique utilise l’oxygène et domine généralement les efforts prolongés ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Filière anaérobie lactique"
+        },
+        {
+          "id": "b",
+          "text": "Filière anaérobie alactique"
+        },
+        {
+          "id": "c",
+          "text": "Filière aérobie"
+        },
+        {
+          "id": "d",
+          "text": "Aucune filière"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "c"
+      },
+      "correction": "Réponse attendue : Filière aérobie. La voie aérobie utilise l’oxygène dans la production d’énergie et domine généralement les efforts prolongés. Les voies anaérobies contribuent davantage lors d’efforts très intenses ou lorsque la demande énergétique est rapide. Elles fonctionnent en parallèle plutôt que de manière totalement exclusive."
+    },
+    {
+      "slug": "endurance-aerobie-anaerobie-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Les filières énergétiques contribuent ensemble à fournir l’énergie musculaire ; leur importance relative varie avec l’intensité et la durée de l’effort.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. La voie aérobie utilise l’oxygène dans la production d’énergie et domine généralement les efforts prolongés. Les voies anaérobies contribuent davantage lors d’efforts très intenses ou lorsque la demande énergétique est rapide. Elles fonctionnent en parallèle plutôt que de manière totalement exclusive."
+    },
+    {
+      "slug": "endurance-aerobie-anaerobie-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quelle filière énergétique utilise l’oxygène et domine généralement les efforts prolongés ?",
+      "solution": {
+        "accepted_answers": [
+          "Filière aérobie"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Filière aérobie. La voie aérobie utilise l’oxygène dans la production d’énergie et domine généralement les efforts prolongés. Les voies anaérobies contribuent davantage lors d’efforts très intenses ou lorsque la demande énergétique est rapide. Elles fonctionnent en parallèle plutôt que de manière totalement exclusive."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

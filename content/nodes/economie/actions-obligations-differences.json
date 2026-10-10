@@ -1,0 +1,104 @@
+{
+  "slug": "actions-obligations-differences",
+  "title": "Actions et obligations : deux titres différents",
+  "domain": "Économie",
+  "theme": "Monnaie et finance",
+  "chapter": "Marchés financiers",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 2,
+  "importance": 5,
+  "core_idea": "Une action représente une part de propriété dans une entreprise, tandis qu’une obligation est un titre de dette émis par une entreprise, un État ou une autre organisation.",
+  "explanation": "L’actionnaire détient une fraction du capital et peut bénéficier de dividendes et d’une hausse du cours, mais il supporte le risque de perte et n’a pas de rendement garanti. L’obligataire prête de l’argent à l’émetteur et reçoit normalement des intérêts selon les conditions du titre, puis le remboursement du principal à l’échéance si l’émetteur honore ses engagements. Une obligation peut elle aussi perdre de la valeur avant l’échéance, notamment lorsque les taux d’intérêt montent ou que la solvabilité de l’émetteur se dégrade. Les droits, risques et rendements varient selon les titres.",
+  "context": "Actions et obligations sont deux grandes catégories de titres utilisées par les entreprises et les États pour financer leurs activités.",
+  "why_it_matters": "La distinction est fondamentale pour comprendre le financement des organisations et les risques d’un portefeuille d’investissement.",
+  "key_points": [
+    "Une action correspond à une participation au capital d’une société.",
+    "Une obligation correspond à une créance sur l’émetteur.",
+    "Les dividendes ne sont pas garantis ; les intérêts obligataires dépendent des modalités du titre et de la solvabilité de l’émetteur.",
+    "Le cours des deux types de titres peut fluctuer avant leur échéance ou leur revente."
+  ],
+  "memory_hook": "Action = associé ; obligation = créancier.",
+  "common_misconception": {
+    "claim": "Les obligations sont toujours sans risque et leur valeur ne baisse jamais.",
+    "correction": "Elles exposent notamment au risque de crédit, au risque de taux et parfois au risque de liquidité."
+  },
+  "sources": [
+    {
+      "title": "Stocks and bonds",
+      "publisher": "Investor.gov, U.S. Securities and Exchange Commission",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/stocks",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Obligations",
+      "publisher": "Autorité des marchés financiers (France)",
+      "url": "https://www.amf-france.org/fr/espace-epargnants",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Bonds",
+      "publisher": "FINRA",
+      "url": "https://www.finra.org/investors/investing/investment-products/bonds",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "actions-obligations-differences-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel titre financier représente une part de propriété dans une entreprise ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Obligation"
+        },
+        {
+          "id": "b",
+          "text": "Bon du Trésor"
+        },
+        {
+          "id": "c",
+          "text": "Action"
+        },
+        {
+          "id": "d",
+          "text": "Prêt bancaire"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "c"
+      },
+      "correction": "Réponse attendue : Action. L’actionnaire détient une fraction du capital et peut bénéficier de dividendes et d’une hausse du cours, mais il supporte le risque de perte et n’a pas de rendement garanti. L’obligataire prête de l’argent à l’émetteur et reçoit normalement des intérêts selon les conditions du titre, puis le remboursement du principal à l’échéance si l’émetteur honore ses engagements. Une obligation peut elle aussi perdre de la valeur avant l’échéance, notamment lorsque les taux d’intérêt montent ou que la solvabilité de l’émetteur se dégrade. Les droits, risques et rendements varient selon les titres."
+    },
+    {
+      "slug": "actions-obligations-differences-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Une action correspond à une participation au capital d’une société.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Cette affirmation correspond à l’un des points essentiels de la fiche."
+    },
+    {
+      "slug": "actions-obligations-differences-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel titre financier représente une part de propriété dans une entreprise ?",
+      "solution": {
+        "accepted_answers": [
+          "Action"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Action. L’actionnaire détient une fraction du capital et peut bénéficier de dividendes et d’une hausse du cours, mais il supporte le risque de perte et n’a pas de rendement garanti. L’obligataire prête de l’argent à l’émetteur et reçoit normalement des intérêts selon les conditions du titre, puis le remboursement du principal à l’échéance si l’émetteur honore ses engagements. Une obligation peut elle aussi perdre de la valeur avant l’échéance, notamment lorsque les taux d’intérêt montent ou que la solvabilité de l’émetteur se dégrade. Les droits, risques et rendements varient selon les titres."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  },
+  "schema_version": "2.0"
+}

@@ -1,0 +1,104 @@
+{
+  "slug": "surrealisme-inconscient",
+  "title": "Le surréalisme et l’inconscient",
+  "domain": "Arts & Culture",
+  "theme": "Mouvements artistiques",
+  "chapter": "Avant-gardes du XXe siècle",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 2,
+  "importance": 4,
+  "core_idea": "Le surréalisme est un mouvement artistique et littéraire qui cherche à élargir la création au-delà du contrôle rationnel, notamment en explorant les rêves, les associations libres et l’automatisme.",
+  "explanation": "Le mouvement est organisé autour d'André Breton, dont le Manifeste du surréalisme paraît en 1924. Influencés notamment par les théories psychanalytiques de Freud, les surréalistes expérimentent l'écriture automatique, les associations inattendues, les jeux collectifs comme le cadavre exquis et les images qui rapprochent des éléments normalement sans rapport. Les artistes ne pratiquent pas tous la même méthode : certaines œuvres semblent spontanées, d'autres sont peintes avec une précision minutieuse. Le surréalisme est donc un ensemble de pratiques, de débats et de réseaux plutôt qu'un style visuel unique.",
+  "context": "Le surréalisme se développe dans l'entre-deux-guerres, dans le prolongement partiel du dadaïsme et au milieu de débats sur la société, la raison, la liberté et la psychologie.",
+  "why_it_matters": "Le surréalisme aide à comprendre comment les avant-gardes ont remis en cause les critères traditionnels de représentation et la séparation entre rêve, imagination et réalité.",
+  "key_points": [
+    "Le Manifeste du surréalisme d’André Breton paraît en 1924.",
+    "Le mouvement explore les rêves, l’automatisme et les associations inattendues.",
+    "Les pratiques comprennent aussi bien des images spontanées que des scènes peintes avec précision.",
+    "Le lien aux théories de Freud est important historiquement, mais il ne signifie pas que chaque œuvre révèle scientifiquement l’inconscient."
+  ],
+  "memory_hook": "Surréalisme : rapprocher des éléments inattendus pour déplacer les frontières du réel.",
+  "common_misconception": {
+    "claim": "Toutes les œuvres surréalistes sont peintes spontanément et sans préparation.",
+    "correction": "Le mouvement rassemble des méthodes diverses, dont l’automatisme mais aussi des compositions soigneusement construites."
+  },
+  "sources": [
+    {
+      "title": "Surrealism",
+      "publisher": "The Museum of Modern Art (MoMA)",
+      "url": "https://www.moma.org/collection/terms/surrealism",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Surrealist Strategies",
+      "publisher": "The Museum of Modern Art (MoMA)",
+      "url": "https://www.moma.org/collection/terms/surrealism/surrealist-strategies",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Surrealism and Dreams",
+      "publisher": "The Museum of Modern Art (MoMA)",
+      "url": "https://www.moma.org/collection/terms/surrealism/surrealism-and-dreams",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Quel événement est généralement associé au lancement théorique du surréalisme en 1924 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La publication du Manifeste du surréalisme par André Breton"
+        },
+        {
+          "id": "b",
+          "text": "La première exposition impressionniste de 1874"
+        },
+        {
+          "id": "c",
+          "text": "La fondation du Bauhaus en 1919"
+        },
+        {
+          "id": "d",
+          "text": "La publication du Manifeste futuriste en 1909"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "André Breton publie le Manifeste du surréalisme en 1924, texte de référence du mouvement.",
+      "slug": "surrealisme-inconscient-qcm"
+    },
+    {
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Les artistes surréalistes ont tous utilisé exactement la même méthode de création.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. Le mouvement comprend plusieurs pratiques, de l’automatisme aux compositions minutieusement préparées.",
+      "slug": "surrealisme-inconscient-vf"
+    },
+    {
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": "Quel mouvement artistique explore notamment les rêves et l’automatisme ?",
+      "solution": {
+        "accepted_answers": [
+          "Surréalisme"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Surréalisme. Le mouvement est organisé autour d'André Breton, dont le Manifeste du surréalisme paraît en 1924. Influencés notamment par les théories psychanalytiques de Freud, les surréalistes expérimentent l'écriture automatique, les associations inattendues, les jeux collectifs comme le cadavre exquis et les images qui rapprochent des éléments normalement sans rapport. Les artistes ne pratiquent pas tous la même méthode : certaines œuvres semblent spontanées, d'autres sont peintes avec une précision minutieuse. Le surréalisme est donc un ensemble de pratiques, de débats et de réseaux plutôt qu'un style visuel unique.",
+      "slug": "surrealisme-inconscient-reponse-courte"
+    }
+  ],
+  "schema_version": "2.0",
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

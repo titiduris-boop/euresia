@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.0",
+  "slug": "etat-unitaire-etat-federal",
+  "title": "État unitaire et État fédéral",
+  "domain": "Politique & Institutions",
+  "theme": "Institutions et vie publique",
+  "chapter": "Comprendre les pouvoirs et les règles collectives",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Un État unitaire possède un ordre constitutionnel central unique, tandis qu’un État fédéral répartit constitutionnellement les compétences entre fédération et entités fédérées.",
+  "explanation": "La décentralisation peut exister dans un État unitaire sans transformer celui-ci en fédération. Dans un système fédéral, les entités disposent de compétences garanties et participent souvent aux institutions fédérales. Les modèles concrets varient fortement.",
+  "context": "Cette distinction permet de comparer la distribution territoriale du pouvoir.",
+  "why_it_matters": "Cette distinction permet de comparer la distribution territoriale du pouvoir.",
+  "key_points": [
+    "La décentralisation peut exister dans un État unitaire sans transformer celui-ci en fédération.",
+    "Dans un système fédéral, les entités disposent de compétences garanties et participent souvent aux institutions fédérales.",
+    "Les modèles concrets varient fortement."
+  ],
+  "sources": [
+    {
+      "publisher": "Vie publique",
+      "title": "L'organisation des pouvoirs au sein de l'État — modèles unitaires et fédéraux",
+      "url": "https://www.vie-publique.fr/files/rapport/pdf/004001066.pdf",
+      "accessed_at": "2026-10-10"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "etat-unitaire-etat-federal-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel type d’État répartit constitutionnellement les compétences entre la fédération et des entités fédérées ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "État fédéral"
+        },
+        {
+          "id": "b",
+          "text": "État unitaire"
+        },
+        {
+          "id": "c",
+          "text": "Cité-État"
+        },
+        {
+          "id": "d",
+          "text": "Empire colonial"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Réponse attendue : État fédéral. La décentralisation peut exister dans un État unitaire sans transformer celui-ci en fédération. Dans un système fédéral, les entités disposent de compétences garanties et participent souvent aux institutions fédérales. Les modèles concrets varient fortement."
+    },
+    {
+      "slug": "etat-unitaire-etat-federal-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Un État unitaire possède un ordre constitutionnel central unique, tandis qu’un État fédéral répartit constitutionnellement les compétences entre fédération et entités fédérées.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. La décentralisation peut exister dans un État unitaire sans transformer celui-ci en fédération. Dans un système fédéral, les entités disposent de compétences garanties et participent souvent aux institutions fédérales. Les modèles concrets varient fortement."
+    },
+    {
+      "slug": "etat-unitaire-etat-federal-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel type d’État répartit constitutionnellement les compétences entre la fédération et des entités fédérées ?",
+      "solution": {
+        "accepted_answers": [
+          "État fédéral"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : État fédéral. La décentralisation peut exister dans un État unitaire sans transformer celui-ci en fédération. Dans un système fédéral, les entités disposent de compétences garanties et participent souvent aux institutions fédérales. Les modèles concrets varient fortement."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

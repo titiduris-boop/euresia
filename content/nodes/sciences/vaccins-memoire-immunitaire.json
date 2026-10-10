@@ -1,0 +1,99 @@
+{
+  "schema_version": "2.0",
+  "slug": "vaccins-memoire-immunitaire",
+  "title": "Les vaccins et la mémoire immunitaire",
+  "domain": "Sciences",
+  "theme": "Biologie et santé",
+  "chapter": "Système immunitaire",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Les vaccins entraînent le système immunitaire à reconnaître un agent infectieux ou une partie de celui-ci afin de favoriser une réponse plus rapide lors d’une exposition ultérieure.",
+  "explanation": "Selon la technologie, un vaccin présente un antigène, des instructions permettant de le produire temporairement ou une forme atténuée ou inactivée de l’agent. Le système immunitaire peut produire des anticorps et des cellules mémoire. La protection et sa durée varient selon le vaccin, l’agent, l’âge et d’autres facteurs ; certains vaccins nécessitent des rappels.",
+  "context": "La vaccination prépare la mémoire immunitaire avant une exposition future.",
+  "why_it_matters": "La vaccination prépare la mémoire immunitaire avant une exposition future.",
+  "key_points": [
+    "Les vaccins exposent le système immunitaire à un antigène ou à ses instructions.",
+    "La réponse peut créer des anticorps et des cellules mémoire.",
+    "La protection varie selon les vaccins et les personnes.",
+    "Des rappels peuvent être nécessaires."
+  ],
+  "sources": [
+    {
+      "title": "How vaccines work",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/news-room/feature-stories/detail/how-do-vaccines-work",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Vaccines basics",
+      "publisher": "CDC",
+      "url": "https://www.cdc.gov/vaccines/basics/index.html",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Vaccines",
+      "publisher": "Institut Pasteur",
+      "url": "https://www.pasteur.fr/en/medical-center/disease-sheets/vaccines",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "vaccins-memoire-immunitaire-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel type de mémoire un vaccin cherche-t-il à favoriser pour accélérer la réponse à une exposition ultérieure ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mémoire visuelle"
+        },
+        {
+          "id": "b",
+          "text": "Mémoire musculaire"
+        },
+        {
+          "id": "c",
+          "text": "Mémoire immunitaire"
+        },
+        {
+          "id": "d",
+          "text": "Mémoire autobiographique"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "c"
+      },
+      "correction": "Réponse attendue : Mémoire immunitaire. Selon la technologie, un vaccin présente un antigène, des instructions permettant de le produire temporairement ou une forme atténuée ou inactivée de l’agent. Le système immunitaire peut produire des anticorps et des cellules mémoire. La protection et sa durée varient selon le vaccin, l’agent, l’âge et d’autres facteurs ; certains vaccins nécessitent des rappels."
+    },
+    {
+      "slug": "vaccins-memoire-immunitaire-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Les vaccins exposent le système immunitaire à un antigène ou à ses instructions.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Selon la technologie, un vaccin présente un antigène, des instructions permettant de le produire temporairement ou une forme atténuée ou inactivée de l’agent. Le système immunitaire peut produire des anticorps et des cellules mémoire. La protection et sa durée varient selon le vaccin, l’agent, l’âge et d’autres facteurs ; certains vaccins nécessitent des rappels."
+    },
+    {
+      "slug": "vaccins-memoire-immunitaire-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel type de mémoire un vaccin cherche-t-il à favoriser pour accélérer la réponse à une exposition ultérieure ?",
+      "solution": {
+        "accepted_answers": [
+          "Mémoire immunitaire"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Mémoire immunitaire. Selon la technologie, un vaccin présente un antigène, des instructions permettant de le produire temporairement ou une forme atténuée ou inactivée de l’agent. Le système immunitaire peut produire des anticorps et des cellules mémoire. La protection et sa durée varient selon le vaccin, l’agent, l’âge et d’autres facteurs ; certains vaccins nécessitent des rappels."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

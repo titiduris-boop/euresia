@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.0",
+  "slug": "tectonique-plaques-cycle-roches",
+  "title": "Le cycle des roches",
+  "domain": "Sciences",
+  "theme": "Sciences fondamentales",
+  "chapter": "Principes et méthodes scientifiques",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Le cycle des roches décrit les transformations entre roches magmatiques, sédimentaires et métamorphiques sous l’effet de processus géologiques.",
+  "explanation": "Le refroidissement du magma forme des roches magmatiques ; l’érosion et la lithification contribuent aux roches sédimentaires ; pression et température transforment des roches en roches métamorphiques. Les voies du cycle sont multiples et peuvent se dérouler sur de très longues durées.",
+  "context": "Le cycle relie les processus de surface et l’activité interne de la Terre.",
+  "why_it_matters": "Le cycle relie les processus de surface et l’activité interne de la Terre.",
+  "key_points": [
+    "Le refroidissement du magma forme des roches magmatiques ; l’érosion et la lithification contribuent aux roches sédimentaires ; pression et température transforment des roches en roches métamorphiques.",
+    "Les voies du cycle sont multiples et peuvent se dérouler sur de très longues durées.",
+    "Le cycle relie les processus de surface et l’activité interne de la Terre."
+  ],
+  "sources": [
+    {
+      "publisher": "USGS",
+      "title": "What are metamorphic rocks?",
+      "url": "https://www.usgs.gov/faqs/what-are-metamorphic-rocks?items_per_page=6&page=1",
+      "accessed_at": "2026-10-10"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "tectonique-plaques-cycle-roches-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel type de roches résulte de transformations à l’état solide sous l’effet de pression et de température ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Roches magmatiques"
+        },
+        {
+          "id": "b",
+          "text": "Roches sédimentaires"
+        },
+        {
+          "id": "c",
+          "text": "Sédiments meubles"
+        },
+        {
+          "id": "d",
+          "text": "Roches métamorphiques"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "d"
+      },
+      "correction": "Réponse attendue : Roches métamorphiques. Le refroidissement du magma forme des roches magmatiques ; l’érosion et la lithification contribuent aux roches sédimentaires ; pression et température transforment des roches en roches métamorphiques. Les voies du cycle sont multiples et peuvent se dérouler sur de très longues durées."
+    },
+    {
+      "slug": "tectonique-plaques-cycle-roches-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Le cycle des roches décrit les transformations entre roches magmatiques, sédimentaires et métamorphiques sous l’effet de processus géologiques.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Le refroidissement du magma forme des roches magmatiques ; l’érosion et la lithification contribuent aux roches sédimentaires ; pression et température transforment des roches en roches métamorphiques. Les voies du cycle sont multiples et peuvent se dérouler sur de très longues durées."
+    },
+    {
+      "slug": "tectonique-plaques-cycle-roches-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel type de roches résulte de transformations à l’état solide sous l’effet de pression et de température ?",
+      "solution": {
+        "accepted_answers": [
+          "Roches métamorphiques"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Roches métamorphiques. Le refroidissement du magma forme des roches magmatiques ; l’érosion et la lithification contribuent aux roches sédimentaires ; pression et température transforment des roches en roches métamorphiques. Les voies du cycle sont multiples et peuvent se dérouler sur de très longues durées."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

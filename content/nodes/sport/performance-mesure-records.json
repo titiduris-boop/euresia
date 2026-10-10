@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.0",
+  "slug": "performance-mesure-records",
+  "title": "Mesurer la performance et homologuer un record",
+  "domain": "Sport",
+  "theme": "Culture sportive",
+  "chapter": "Règles, histoire et performance",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Un record sportif homologué doit satisfaire aux règles de la discipline, aux conditions de mesure et aux procédures de validation de l’organisme compétent.",
+  "explanation": "Les records peuvent dépendre de la précision des instruments, du vent, de l’altitude, du parcours ou des contrôles réglementaires. Les comparaisons historiques exigent de tenir compte des changements de règles et de matériel.",
+  "context": "La mesure fiable permet de comparer les performances sans ignorer les conditions de réalisation.",
+  "why_it_matters": "La mesure fiable permet de comparer les performances sans ignorer les conditions de réalisation.",
+  "key_points": [
+    "Les records peuvent dépendre de la précision des instruments, du vent, de l’altitude, du parcours ou des contrôles réglementaires.",
+    "Les comparaisons historiques exigent de tenir compte des changements de règles et de matériel.",
+    "La mesure fiable permet de comparer les performances sans ignorer les conditions de réalisation."
+  ],
+  "sources": [
+    {
+      "publisher": "World Athletics",
+      "title": "World Athletics — Competition Rules and Technical Information",
+      "url": "https://worldathletics.org/about-iaaf/documents/technical-information",
+      "accessed_at": "2026-10-10"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "performance-mesure-records-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Comment qualifie-t-on un record officiellement validé par l’organisme compétent ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Provisoire"
+        },
+        {
+          "id": "b",
+          "text": "Estimé"
+        },
+        {
+          "id": "c",
+          "text": "Homologué"
+        },
+        {
+          "id": "d",
+          "text": "Non vérifié"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "c"
+      },
+      "correction": "Réponse attendue : Homologué. Les records peuvent dépendre de la précision des instruments, du vent, de l’altitude, du parcours ou des contrôles réglementaires. Les comparaisons historiques exigent de tenir compte des changements de règles et de matériel."
+    },
+    {
+      "slug": "performance-mesure-records-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Un record sportif homologué doit satisfaire aux règles de la discipline, aux conditions de mesure et aux procédures de validation de l’organisme compétent.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Les records peuvent dépendre de la précision des instruments, du vent, de l’altitude, du parcours ou des contrôles réglementaires. Les comparaisons historiques exigent de tenir compte des changements de règles et de matériel."
+    },
+    {
+      "slug": "performance-mesure-records-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Comment qualifie-t-on un record officiellement validé par l’organisme compétent ?",
+      "solution": {
+        "accepted_answers": [
+          "Homologué"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Homologué. Les records peuvent dépendre de la précision des instruments, du vent, de l’altitude, du parcours ou des contrôles réglementaires. Les comparaisons historiques exigent de tenir compte des changements de règles et de matériel."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

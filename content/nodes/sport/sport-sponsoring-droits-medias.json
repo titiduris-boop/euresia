@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.0",
+  "slug": "sport-sponsoring-droits-medias",
+  "title": "Sponsoring et droits médias dans le sport",
+  "domain": "Sport",
+  "theme": "Culture sportive",
+  "chapter": "Règles, histoire et performance",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Le sponsoring finance des équipes, athlètes ou événements en échange de visibilité et d’associations de marque, tandis que les droits médias rémunèrent la diffusion des compétitions.",
+  "explanation": "Les revenus commerciaux varient selon l’audience, l’exclusivité et la popularité des disciplines. Ils peuvent soutenir les performances et infrastructures, mais créer une dépendance à quelques financeurs ou accentuer les écarts entre compétitions.",
+  "context": "L’économie du sport repose sur des sources de revenus multiples et inégalement réparties.",
+  "why_it_matters": "L’économie du sport repose sur des sources de revenus multiples et inégalement réparties.",
+  "key_points": [
+    "Les revenus commerciaux varient selon l’audience, l’exclusivité et la popularité des disciplines.",
+    "Ils peuvent soutenir les performances et infrastructures, mais créer une dépendance à quelques financeurs ou accentuer les écarts entre compétitions.",
+    "L’économie du sport repose sur des sources de revenus multiples et inégalement réparties."
+  ],
+  "sources": [
+    {
+      "publisher": "Comité international olympique",
+      "title": "Olympic Marketing Fact File — Broadcasting and Sponsorship",
+      "url": "https://library.olympics.com/default/digitalCollection/DigitalCollectionAttachmentDownloadHandler.ashx?documentId=355226&parentDocumentId=355225&skipCopyright=true&skipWatermark=true",
+      "accessed_at": "2026-10-10"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "sport-sponsoring-droits-medias-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel financement rémunère l’autorisation de diffuser des compétitions ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sponsoring"
+        },
+        {
+          "id": "b",
+          "text": "Droits médias"
+        },
+        {
+          "id": "c",
+          "text": "Billetterie"
+        },
+        {
+          "id": "d",
+          "text": "Cotisations des pratiquants"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "b"
+      },
+      "correction": "Réponse attendue : Droits médias. Les revenus commerciaux varient selon l’audience, l’exclusivité et la popularité des disciplines. Ils peuvent soutenir les performances et infrastructures, mais créer une dépendance à quelques financeurs ou accentuer les écarts entre compétitions."
+    },
+    {
+      "slug": "sport-sponsoring-droits-medias-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Le sponsoring finance des équipes, athlètes ou événements en échange de visibilité et d’associations de marque, tandis que les droits médias rémunèrent la diffusion des compétitions.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Les revenus commerciaux varient selon l’audience, l’exclusivité et la popularité des disciplines. Ils peuvent soutenir les performances et infrastructures, mais créer une dépendance à quelques financeurs ou accentuer les écarts entre compétitions."
+    },
+    {
+      "slug": "sport-sponsoring-droits-medias-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel financement rémunère l’autorisation de diffuser des compétitions ?",
+      "solution": {
+        "accepted_answers": [
+          "Droits médias"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Droits médias. Les revenus commerciaux varient selon l’audience, l’exclusivité et la popularité des disciplines. Ils peuvent soutenir les performances et infrastructures, mais créer une dépendance à quelques financeurs ou accentuer les écarts entre compétitions."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

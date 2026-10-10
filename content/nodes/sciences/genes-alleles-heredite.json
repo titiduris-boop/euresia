@@ -1,0 +1,87 @@
+{
+  "schema_version": "2.0",
+  "slug": "genes-alleles-heredite",
+  "title": "Gènes, allèles et hérédité",
+  "domain": "Sciences",
+  "theme": "Sciences fondamentales",
+  "chapter": "Principes et méthodes scientifiques",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Un allèle est une version d’une séquence génétique ; les différences d’allèles contribuent à la variation héréditaire entre individus.",
+  "explanation": "Un individu peut porter différentes versions d’un gène à un locus. Les effets dépendent de la dominance, des interactions entre gènes et de l’environnement. Beaucoup de caractères sont polygéniques plutôt que déterminés par un seul gène.",
+  "context": "Ces notions évitent les explications simplistes de l’hérédité.",
+  "why_it_matters": "Ces notions évitent les explications simplistes de l’hérédité.",
+  "key_points": [
+    "Un individu peut porter différentes versions d’un gène à un locus.",
+    "Les effets dépendent de la dominance, des interactions entre gènes et de l’environnement.",
+    "Beaucoup de caractères sont polygéniques plutôt que déterminés par un seul gène."
+  ],
+  "sources": [
+    {
+      "publisher": "NHGRI",
+      "title": "Talking Glossary — Allele",
+      "url": "https://www.genome.gov/genetics-glossary/Allele?id=4",
+      "accessed_at": "2026-10-10"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "genes-alleles-heredite-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Comment appelle-t-on une version d’une séquence génétique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Organite"
+        },
+        {
+          "id": "b",
+          "text": "Tissu"
+        },
+        {
+          "id": "c",
+          "text": "Allèle"
+        },
+        {
+          "id": "d",
+          "text": "Espèce"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "c"
+      },
+      "correction": "Réponse attendue : Allèle. Un individu peut porter différentes versions d’un gène à un locus. Les effets dépendent de la dominance, des interactions entre gènes et de l’environnement. Beaucoup de caractères sont polygéniques plutôt que déterminés par un seul gène."
+    },
+    {
+      "slug": "genes-alleles-heredite-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Un allèle est une version d’une séquence génétique ; les différences d’allèles contribuent à la variation héréditaire entre individus.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Un individu peut porter différentes versions d’un gène à un locus. Les effets dépendent de la dominance, des interactions entre gènes et de l’environnement. Beaucoup de caractères sont polygéniques plutôt que déterminés par un seul gène."
+    },
+    {
+      "slug": "genes-alleles-heredite-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Comment appelle-t-on une version d’une séquence génétique ?",
+      "solution": {
+        "accepted_answers": [
+          "Allèle",
+          "Allèles"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Allèle. Un individu peut porter différentes versions d’un gène à un locus. Les effets dépendent de la dominance, des interactions entre gènes et de l’environnement. Beaucoup de caractères sont polygéniques plutôt que déterminés par un seul gène."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

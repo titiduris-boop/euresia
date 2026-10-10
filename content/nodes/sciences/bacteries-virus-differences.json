@@ -1,0 +1,99 @@
+{
+  "schema_version": "2.0",
+  "slug": "bacteries-virus-differences",
+  "title": "Bactéries et virus : les différences essentielles",
+  "domain": "Sciences",
+  "theme": "Biologie et santé",
+  "chapter": "Micro-organismes",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Les bactéries sont des cellules capables de se multiplier par division dans des conditions adaptées, tandis que les virus dépendent d’une cellule hôte pour produire de nouvelles particules.",
+  "explanation": "Les bactéries sont des organismes unicellulaires procaryotes dotés d’une membrane et de matériel génétique. Les virus possèdent un génome entouré d’une coque protéique, parfois d’une enveloppe, et utilisent la machinerie d’une cellule hôte. Les antibiotiques ciblent certaines fonctions bactériennes et n’agissent pas contre les virus. Leur usage inapproprié favorise l’antibiorésistance.",
+  "context": "La distinction explique pourquoi les traitements doivent dépendre de l’agent causal.",
+  "why_it_matters": "La distinction explique pourquoi les traitements doivent dépendre de l’agent causal.",
+  "key_points": [
+    "Les bactéries sont des cellules procaryotes.",
+    "Les virus se répliquent dans une cellule hôte.",
+    "Les antibiotiques n’agissent pas contre les virus.",
+    "L’usage inapproprié des antibiotiques favorise l’antibiorésistance."
+  ],
+  "sources": [
+    {
+      "title": "Bacteria",
+      "publisher": "NIAID",
+      "url": "https://www.niaid.nih.gov/research/bacteria",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Viruses",
+      "publisher": "NIAID",
+      "url": "https://www.niaid.nih.gov/research/viruses",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Antimicrobial resistance",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "bacteries-virus-differences-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Pour produire de nouvelles particules, un virus dépend de quel type de cellule ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cellule hôte"
+        },
+        {
+          "id": "b",
+          "text": "Cellule solaire"
+        },
+        {
+          "id": "c",
+          "text": "Cellule photovoltaïque"
+        },
+        {
+          "id": "d",
+          "text": "Cellule de convection"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Réponse attendue : Cellule hôte. Les bactéries sont des organismes unicellulaires procaryotes dotés d’une membrane et de matériel génétique. Les virus possèdent un génome entouré d’une coque protéique, parfois d’une enveloppe, et utilisent la machinerie d’une cellule hôte. Les antibiotiques ciblent certaines fonctions bactériennes et n’agissent pas contre les virus. Leur usage inapproprié favorise l’antibiorésistance."
+    },
+    {
+      "slug": "bacteries-virus-differences-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Les bactéries sont des cellules procaryotes.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Les bactéries sont des organismes unicellulaires procaryotes dotés d’une membrane et de matériel génétique. Les virus possèdent un génome entouré d’une coque protéique, parfois d’une enveloppe, et utilisent la machinerie d’une cellule hôte. Les antibiotiques ciblent certaines fonctions bactériennes et n’agissent pas contre les virus. Leur usage inapproprié favorise l’antibiorésistance."
+    },
+    {
+      "slug": "bacteries-virus-differences-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Pour produire de nouvelles particules, un virus dépend de quel type de cellule ?",
+      "solution": {
+        "accepted_answers": [
+          "Cellule hôte"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Cellule hôte. Les bactéries sont des organismes unicellulaires procaryotes dotés d’une membrane et de matériel génétique. Les virus possèdent un génome entouré d’une coque protéique, parfois d’une enveloppe, et utilisent la machinerie d’une cellule hôte. Les antibiotiques ciblent certaines fonctions bactériennes et n’agissent pas contre les virus. Leur usage inapproprié favorise l’antibiorésistance."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "slug": "estampe-japonaise-ukiyo-e",
+  "title": "L’ukiyo-e, l’estampe japonaise du « monde flottant »",
+  "domain": "Arts & Culture",
+  "theme": "Arts du monde",
+  "chapter": "Arts du Japon à l’époque d’Edo",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 2,
+  "importance": 4,
+  "core_idea": "L’ukiyo-e est un genre artistique japonais particulièrement associé à l’époque d’Edo, qui a diffusé des images de la vie urbaine, des acteurs, des courtisanes et des paysages grâce à l’estampe sur bois.",
+  "explanation": "Le terme ukiyo-e signifie approximativement « images du monde flottant ». À l'époque d'Edo, les estampes représentent notamment les quartiers de divertissement, le théâtre kabuki, des célébrités, des scènes de la vie quotidienne et des paysages. La production d'une estampe polychrome implique généralement plusieurs métiers : le dessinateur, le graveur, l'imprimeur et l'éditeur. L'impression en plusieurs couleurs se développe au XVIIIe siècle, et des artistes comme Suzuki Harunobu, Kitagawa Utamaro, Katsushika Hokusai et Utagawa Hiroshige deviennent célèbres. Au XIXe siècle, ces images circulent en Europe et influencent plusieurs artistes, mais leur réception occidentale ne résume pas leur histoire japonaise.",
+  "context": "L’ukiyo-e se développe dans les villes de l’époque d’Edo (1603–1868), dans un marché où les images imprimées peuvent être produites en plusieurs exemplaires et vendues à un public urbain.",
+  "why_it_matters": "L’ukiyo-e illustre le lien entre technique d’impression, culture populaire et marché artistique, ainsi que les échanges culturels entre le Japon et l’Europe au XIXe siècle.",
+  "key_points": [
+    "Ukiyo-e signifie approximativement « images du monde flottant ».",
+    "Les sujets comprennent acteurs de kabuki, courtisanes, scènes urbaines et paysages.",
+    "L’estampe polychrome repose sur la gravure de plusieurs blocs et le travail coordonné de plusieurs artisans.",
+    "Les estampes japonaises ont influencé des artistes européens, notamment à travers le japonisme."
+  ],
+  "memory_hook": "Une estampe ukiyo-e est à la fois une image artistique et le résultat d’une chaîne de production collective.",
+  "common_misconception": {
+    "claim": "Une estampe ukiyo-e est toujours une œuvre imprimée et signée par une seule personne.",
+    "correction": "La production traditionnelle mobilise plusieurs spécialistes, notamment le dessinateur, le graveur, l’imprimeur et l’éditeur."
+  },
+  "sources": [
+    {
+      "title": "Woodblock Prints in the Ukiyo-e Style",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/pt/essays/woodblock-prints-in-the-ukiyo-e-style",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Japonisme",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/ja/essays/japonisme",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Ukiyo-e",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/art/ukiyo-e",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Quels sujets sont fréquemment représentés dans les estampes ukiyo-e de l’époque d’Edo ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Acteurs de kabuki, courtisanes et paysages"
+        },
+        {
+          "id": "b",
+          "text": "Uniquement des scènes bibliques européennes"
+        },
+        {
+          "id": "c",
+          "text": "Seulement des cartes militaires secrètes"
+        },
+        {
+          "id": "d",
+          "text": "Exclusivement des portraits de dirigeants modernes"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "L’ukiyo-e représente notamment les divertissements urbains, les acteurs, les courtisanes et, de plus en plus, les paysages.",
+      "slug": "estampe-japonaise-ukiyo-e-qcm"
+    },
+    {
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "La production d’une estampe polychrome traditionnelle peut mobiliser plusieurs artisans spécialisés.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Le dessinateur, le graveur, l’imprimeur et l’éditeur ont des rôles distincts dans la production.",
+      "slug": "estampe-japonaise-ukiyo-e-vf"
+    },
+    {
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": "Sur quel matériau grave-t-on traditionnellement les matrices des estampes ukiyo-e ?",
+      "solution": {
+        "accepted_answers": [
+          "Bois"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Bois. Le terme ukiyo-e signifie approximativement « images du monde flottant ». À l'époque d'Edo, les estampes représentent notamment les quartiers de divertissement, le théâtre kabuki, des célébrités, des scènes de la vie quotidienne et des paysages. La production d'une estampe polychrome implique généralement plusieurs métiers : le dessinateur, le graveur, l'imprimeur et l'éditeur. L'impression en plusieurs couleurs se développe au XVIIIe siècle, et des artistes comme Suzuki Harunobu, Kitagawa Utamaro, Katsushika Hokusai et Utagawa Hiroshige deviennent célèbres. Au XIXe siècle, ces images circulent en Europe et influencent plusieurs artistes, mais leur réception occidentale ne résume pas leur histoire japonaise.",
+      "slug": "estampe-japonaise-ukiyo-e-reponse-courte"
+    }
+  ],
+  "schema_version": "2.0",
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

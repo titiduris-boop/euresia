@@ -1,0 +1,100 @@
+{
+  "schema_version": "2.0",
+  "slug": "imprimerie-gutenberg-revolution",
+  "title": "L’imprimerie de Gutenberg et ses effets",
+  "domain": "Histoire",
+  "theme": "Époque moderne",
+  "chapter": "Circulation des savoirs",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "L’imprimerie à caractères métalliques mobiles développée par Gutenberg en Europe au XVe siècle accélère la reproduction des textes et transforme progressivement la circulation du savoir.",
+  "explanation": "Des techniques d’impression existaient auparavant en Asie. L’innovation européenne de Gutenberg associe caractères métalliques réutilisables, presse et encres adaptées. La Bible de Gutenberg est un ouvrage emblématique. L’imprimerie facilite la diffusion des textes, mais son impact dépend aussi de l’alphabétisation, des réseaux commerciaux et de la censure ; elle ne rend pas immédiatement le savoir accessible à tous.",
+  "context": "L’imprimerie contribue aux transformations de la Réforme, des sciences et des cultures écrites.",
+  "why_it_matters": "L’imprimerie contribue aux transformations de la Réforme, des sciences et des cultures écrites.",
+  "key_points": [
+    "Gutenberg développe son système en Europe au XVe siècle.",
+    "Des techniques d’impression existaient auparavant en Asie.",
+    "La multiplication des copies facilite la circulation des textes.",
+    "L’accès au savoir dépend aussi du prix, de l’alphabétisation et de la censure."
+  ],
+  "sources": [
+    {
+      "title": "Printing press",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/technology/printing-press",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Gutenberg Bible",
+      "publisher": "British Library",
+      "url": "https://www.bl.uk/collection-items/gutenberg-bible",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "The printing revolution",
+      "publisher": "Library of Congress",
+      "url": "https://www.loc.gov/exhibits/bibles/the-printing-revolution.html",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "imprimerie-gutenberg-revolution-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel inventeur européen est associé à l’imprimerie à caractères métalliques mobiles au XVe siècle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Léonard de Vinci"
+        },
+        {
+          "id": "b",
+          "text": "Gutenberg"
+        },
+        {
+          "id": "c",
+          "text": "Galilée"
+        },
+        {
+          "id": "d",
+          "text": "Newton"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "b"
+      },
+      "correction": "Réponse attendue : Gutenberg. Des techniques d’impression existaient auparavant en Asie. L’innovation européenne de Gutenberg associe caractères métalliques réutilisables, presse et encres adaptées. La Bible de Gutenberg est un ouvrage emblématique. L’imprimerie facilite la diffusion des textes, mais son impact dépend aussi de l’alphabétisation, des réseaux commerciaux et de la censure ; elle ne rend pas immédiatement le savoir accessible à tous."
+    },
+    {
+      "slug": "imprimerie-gutenberg-revolution-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Gutenberg développe son système en Europe au XVe siècle.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Des techniques d’impression existaient auparavant en Asie. L’innovation européenne de Gutenberg associe caractères métalliques réutilisables, presse et encres adaptées. La Bible de Gutenberg est un ouvrage emblématique. L’imprimerie facilite la diffusion des textes, mais son impact dépend aussi de l’alphabétisation, des réseaux commerciaux et de la censure ; elle ne rend pas immédiatement le savoir accessible à tous."
+    },
+    {
+      "slug": "imprimerie-gutenberg-revolution-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel inventeur européen est associé à l’imprimerie à caractères métalliques mobiles au XVe siècle ?",
+      "solution": {
+        "accepted_answers": [
+          "Gutenberg",
+          "Johannes Gutenberg"
+        ],
+        "answer_kind": "name"
+      },
+      "correction": "Réponse attendue : Gutenberg. Des techniques d’impression existaient auparavant en Asie. L’innovation européenne de Gutenberg associe caractères métalliques réutilisables, presse et encres adaptées. La Bible de Gutenberg est un ouvrage emblématique. L’imprimerie facilite la diffusion des textes, mais son impact dépend aussi de l’alphabétisation, des réseaux commerciaux et de la censure ; elle ne rend pas immédiatement le savoir accessible à tous."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.0",
+  "slug": "sport-feminin-professionnalisation",
+  "title": "La professionnalisation du sport féminin",
+  "domain": "Sport",
+  "theme": "Culture sportive",
+  "chapter": "Règles, histoire et performance",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "La professionnalisation du sport féminin progresse de façon inégale selon les disciplines, pays, ligues et modèles économiques.",
+  "explanation": "Les salaires, infrastructures, temps d’antenne et conditions de travail peuvent différer fortement du sport masculin. Les progrès dépendent de la gouvernance, des investissements, des publics et des droits des athlètes. Il faut éviter de généraliser à partir d’une seule discipline.",
+  "context": "La professionnalisation est liée à l’égalité d’accès, aux revenus et à la visibilité médiatique.",
+  "why_it_matters": "La professionnalisation est liée à l’égalité d’accès, aux revenus et à la visibilité médiatique.",
+  "key_points": [
+    "Les salaires, infrastructures, temps d’antenne et conditions de travail peuvent différer fortement du sport masculin.",
+    "Les progrès dépendent de la gouvernance, des investissements, des publics et des droits des athlètes.",
+    "Il faut éviter de généraliser à partir d’une seule discipline."
+  ],
+  "sources": [
+    {
+      "publisher": "FIFA",
+      "title": "Professionalisation of Women's Football",
+      "url": "https://inside.fifa.com/womens-football/professionalisation",
+      "accessed_at": "2026-10-10"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "sport-feminin-professionnalisation-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Comment appelle-t-on le passage à une pratique sportive rémunérée et structurée comme activité professionnelle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Amateurisme"
+        },
+        {
+          "id": "b",
+          "text": "Bénévolat"
+        },
+        {
+          "id": "c",
+          "text": "Professionnalisation"
+        },
+        {
+          "id": "d",
+          "text": "Loisir occasionnel"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "c"
+      },
+      "correction": "Réponse attendue : Professionnalisation. Les salaires, infrastructures, temps d’antenne et conditions de travail peuvent différer fortement du sport masculin. Les progrès dépendent de la gouvernance, des investissements, des publics et des droits des athlètes. Il faut éviter de généraliser à partir d’une seule discipline."
+    },
+    {
+      "slug": "sport-feminin-professionnalisation-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : La professionnalisation du sport féminin progresse de façon inégale selon les disciplines, pays, ligues et modèles économiques.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Les salaires, infrastructures, temps d’antenne et conditions de travail peuvent différer fortement du sport masculin. Les progrès dépendent de la gouvernance, des investissements, des publics et des droits des athlètes. Il faut éviter de généraliser à partir d’une seule discipline."
+    },
+    {
+      "slug": "sport-feminin-professionnalisation-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Comment appelle-t-on le passage à une pratique sportive rémunérée et structurée comme activité professionnelle ?",
+      "solution": {
+        "accepted_answers": [
+          "Professionnalisation"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Professionnalisation. Les salaires, infrastructures, temps d’antenne et conditions de travail peuvent différer fortement du sport masculin. Les progrès dépendent de la gouvernance, des investissements, des publics et des droits des athlètes. Il faut éviter de généraliser à partir d’une seule discipline."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

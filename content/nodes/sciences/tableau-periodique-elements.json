@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.0",
+  "slug": "tableau-periodique-elements",
+  "title": "Le tableau périodique des éléments",
+  "domain": "Sciences",
+  "theme": "Sciences fondamentales",
+  "chapter": "Principes et méthodes scientifiques",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Le tableau périodique organise les éléments selon leur numéro atomique et fait apparaître des régularités dans leurs propriétés chimiques.",
+  "explanation": "Les éléments d’une même colonne partagent souvent des propriétés liées à leur configuration électronique. Les périodes reflètent l’organisation des couches électroniques. Le tableau permet de prévoir des tendances, mais les propriétés réelles dépendent de structures et contextes chimiques précis.",
+  "context": "Le tableau périodique est un outil de synthèse et de prédiction en chimie.",
+  "why_it_matters": "Le tableau périodique est un outil de synthèse et de prédiction en chimie.",
+  "key_points": [
+    "Les éléments d’une même colonne partagent souvent des propriétés liées à leur configuration électronique.",
+    "Les périodes reflètent l’organisation des couches électroniques.",
+    "Le tableau permet de prévoir des tendances, mais les propriétés réelles dépendent de structures et contextes chimiques précis."
+  ],
+  "sources": [
+    {
+      "publisher": "Royal Society of Chemistry",
+      "title": "Development of the periodic table — atomic number",
+      "url": "https://periodic-table.rsc.org/about",
+      "accessed_at": "2026-10-10"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "tableau-periodique-elements-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Selon quelle grandeur les éléments sont-ils ordonnés dans le tableau périodique moderne ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Masse volumique"
+        },
+        {
+          "id": "b",
+          "text": "Température de fusion"
+        },
+        {
+          "id": "c",
+          "text": "Numéro atomique"
+        },
+        {
+          "id": "d",
+          "text": "Abondance terrestre"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "c"
+      },
+      "correction": "Réponse attendue : Numéro atomique. Les éléments d’une même colonne partagent souvent des propriétés liées à leur configuration électronique. Les périodes reflètent l’organisation des couches électroniques. Le tableau permet de prévoir des tendances, mais les propriétés réelles dépendent de structures et contextes chimiques précis."
+    },
+    {
+      "slug": "tableau-periodique-elements-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Le tableau périodique organise les éléments selon leur numéro atomique et fait apparaître des régularités dans leurs propriétés chimiques.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Les éléments d’une même colonne partagent souvent des propriétés liées à leur configuration électronique. Les périodes reflètent l’organisation des couches électroniques. Le tableau permet de prévoir des tendances, mais les propriétés réelles dépendent de structures et contextes chimiques précis."
+    },
+    {
+      "slug": "tableau-periodique-elements-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Selon quelle grandeur les éléments sont-ils ordonnés dans le tableau périodique moderne ?",
+      "solution": {
+        "accepted_answers": [
+          "Numéro atomique"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Numéro atomique. Les éléments d’une même colonne partagent souvent des propriétés liées à leur configuration électronique. Les périodes reflètent l’organisation des couches électroniques. Le tableau permet de prévoir des tendances, mais les propriétés réelles dépendent de structures et contextes chimiques précis."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

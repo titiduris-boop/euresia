@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.0",
+  "slug": "entrainement-surcharge-recuperation",
+  "title": "Surcharge progressive et récupération sportive",
+  "domain": "Sport",
+  "theme": "Culture sportive",
+  "chapter": "Règles, histoire et performance",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "L’entraînement efficace combine une charge adaptée, une progression graduelle et une récupération suffisante pour permettre l’adaptation.",
+  "explanation": "La charge comprend volume, intensité et fréquence, mais aussi contraintes de vie et sommeil. Une hausse trop rapide peut accroître le risque de blessure ou de fatigue excessive. L’adaptation varie selon les personnes, les disciplines et l’expérience.",
+  "context": "La progression ne dépend pas seulement de l’effort maximal, mais de sa répétition et de sa récupération.",
+  "why_it_matters": "La progression ne dépend pas seulement de l’effort maximal, mais de sa répétition et de sa récupération.",
+  "key_points": [
+    "La charge comprend volume, intensité et fréquence, mais aussi contraintes de vie et sommeil.",
+    "Une hausse trop rapide peut accroître le risque de blessure ou de fatigue excessive.",
+    "L’adaptation varie selon les personnes, les disciplines et l’expérience."
+  ],
+  "sources": [
+    {
+      "publisher": "IOC",
+      "title": "IOC consensus: how much is too much? Load in sport and risk of injury",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27535989/",
+      "accessed_at": "2026-10-10"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "entrainement-surcharge-recuperation-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quelle phase, complémentaire à la charge d’entraînement, permet à l’organisme de récupérer et de s’adapter ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Surcharge continue"
+        },
+        {
+          "id": "b",
+          "text": "Privation de sommeil"
+        },
+        {
+          "id": "c",
+          "text": "Accumulation sans repos"
+        },
+        {
+          "id": "d",
+          "text": "Récupération"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "d"
+      },
+      "correction": "Réponse attendue : Récupération. La charge comprend volume, intensité et fréquence, mais aussi contraintes de vie et sommeil. Une hausse trop rapide peut accroître le risque de blessure ou de fatigue excessive. L’adaptation varie selon les personnes, les disciplines et l’expérience."
+    },
+    {
+      "slug": "entrainement-surcharge-recuperation-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : L’entraînement efficace combine une charge adaptée, une progression graduelle et une récupération suffisante pour permettre l’adaptation.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. La charge comprend volume, intensité et fréquence, mais aussi contraintes de vie et sommeil. Une hausse trop rapide peut accroître le risque de blessure ou de fatigue excessive. L’adaptation varie selon les personnes, les disciplines et l’expérience."
+    },
+    {
+      "slug": "entrainement-surcharge-recuperation-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quelle phase, complémentaire à la charge d’entraînement, permet à l’organisme de récupérer et de s’adapter ?",
+      "solution": {
+        "accepted_answers": [
+          "Récupération"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Récupération. La charge comprend volume, intensité et fréquence, mais aussi contraintes de vie et sommeil. Une hausse trop rapide peut accroître le risque de blessure ou de fatigue excessive. L’adaptation varie selon les personnes, les disciplines et l’expérience."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

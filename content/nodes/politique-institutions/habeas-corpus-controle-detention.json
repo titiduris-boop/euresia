@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.0",
+  "slug": "habeas-corpus-controle-detention",
+  "title": "Habeas corpus",
+  "domain": "Politique & Institutions",
+  "theme": "Politique & Institutions",
+  "chapter": "Notions fondamentales",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "L'habeas corpus permet de demander le contrôle judiciaire de la légalité d'une détention dans les systèmes où ce recours existe.",
+  "explanation": "Ce mécanisme contribue à protéger contre la détention arbitraire; ses modalités dépendent des traditions et systèmes juridiques.",
+  "context": "Habeas corpus : notion utile pour distinguer des phénomènes ou des situations particulières dans le domaine Politique & Institutions.",
+  "why_it_matters": "Maîtriser habeas corpus permet de répondre à des questions de compréhension sans confondre cette notion avec une notion voisine.",
+  "key_points": [
+    "Un juge peut être saisi pour contrôler la légalité d'une détention.",
+    "Le mécanisme contribue à limiter les détentions arbitraires.",
+    "Ses conditions concrètes dépendent du système juridique."
+  ],
+  "sources": [
+    {
+      "title": "Legal Information Institute — Habeas Corpus",
+      "publisher": "Cornell Law School",
+      "url": "https://www.law.cornell.edu/wex/habeas_corpus",
+      "accessed_at": "2026-10-10"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "habeas-corpus-controle-detention-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Contre quel risque juridique l'habeas corpus offre-t-il principalement une protection ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Détention arbitraire"
+        },
+        {
+          "id": "b",
+          "text": "Double imposition"
+        },
+        {
+          "id": "c",
+          "text": "Censure préalable"
+        },
+        {
+          "id": "d",
+          "text": "Fraude électorale"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Réponse attendue : Détention arbitraire. Ce mécanisme contribue à protéger contre la détention arbitraire; ses modalités dépendent des traditions et systèmes juridiques."
+    },
+    {
+      "slug": "habeas-corpus-controle-detention-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : L'habeas corpus est un mode de scrutin proportionnel.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. Ce mécanisme contribue à protéger contre la détention arbitraire; ses modalités dépendent des traditions et systèmes juridiques."
+    },
+    {
+      "slug": "habeas-corpus-controle-detention-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel recours permet de faire contrôler la légalité d'une détention par un juge ?",
+      "solution": {
+        "accepted_answers": [
+          "Habeas corpus"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Habeas corpus. Ce mécanisme contribue à protéger contre la détention arbitraire; ses modalités dépendent des traditions et systèmes juridiques."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

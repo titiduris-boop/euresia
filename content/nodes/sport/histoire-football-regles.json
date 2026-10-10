@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.0",
+  "slug": "histoire-football-regles",
+  "title": "L’évolution historique des règles du football",
+  "domain": "Sport",
+  "theme": "Culture sportive",
+  "chapter": "Règles, histoire et performance",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Le football moderne se structure au XIXe siècle en Grande-Bretagne, avec la codification progressive de règles communes et la création d’organisations sportives.",
+  "explanation": "Les règles se distinguent progressivement d’autres formes de football et évoluent ensuite avec les institutions internationales. Le hors-jeu, les équipements, l’arbitrage et les compétitions changent au fil du temps.",
+  "context": "Les règles sportives sont des constructions historiques et institutionnelles.",
+  "why_it_matters": "Les règles sportives sont des constructions historiques et institutionnelles.",
+  "key_points": [
+    "Les règles se distinguent progressivement d’autres formes de football et évoluent ensuite avec les institutions internationales.",
+    "Le hors-jeu, les équipements, l’arbitrage et les compétitions changent au fil du temps.",
+    "Les règles sportives sont des constructions historiques et institutionnelles."
+  ],
+  "sources": [
+    {
+      "publisher": "The Football Association",
+      "title": "The History of The FA — 1863",
+      "url": "https://www.thefa.com/about-football-association/who-we-are/history",
+      "accessed_at": "2026-10-10"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "histoire-football-regles-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Dans quel espace géographique le football moderne se structure-t-il au XIXe siècle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Brésil"
+        },
+        {
+          "id": "b",
+          "text": "Grande-Bretagne"
+        },
+        {
+          "id": "c",
+          "text": "France"
+        },
+        {
+          "id": "d",
+          "text": "Italie"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "b"
+      },
+      "correction": "Réponse attendue : Grande-Bretagne. Les règles se distinguent progressivement d’autres formes de football et évoluent ensuite avec les institutions internationales. Le hors-jeu, les équipements, l’arbitrage et les compétitions changent au fil du temps."
+    },
+    {
+      "slug": "histoire-football-regles-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Le football moderne se structure au XIXe siècle en Grande-Bretagne, avec la codification progressive de règles communes et la création d’organisations sportives.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Les règles se distinguent progressivement d’autres formes de football et évoluent ensuite avec les institutions internationales. Le hors-jeu, les équipements, l’arbitrage et les compétitions changent au fil du temps."
+    },
+    {
+      "slug": "histoire-football-regles-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Dans quel espace géographique le football moderne se structure-t-il au XIXe siècle ?",
+      "solution": {
+        "accepted_answers": [
+          "Grande-Bretagne"
+        ],
+        "answer_kind": "name"
+      },
+      "correction": "Réponse attendue : Grande-Bretagne. Les règles se distinguent progressivement d’autres formes de football et évoluent ensuite avec les institutions internationales. Le hors-jeu, les équipements, l’arbitrage et les compétitions changent au fil du temps."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

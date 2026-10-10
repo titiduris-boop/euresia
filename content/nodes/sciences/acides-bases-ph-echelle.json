@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.0",
+  "slug": "acides-bases-ph-echelle",
+  "title": "Acides, bases et échelle de pH",
+  "domain": "Sciences",
+  "theme": "Sciences fondamentales",
+  "chapter": "Principes et méthodes scientifiques",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Le pH caractérise l’acidité d’une solution aqueuse ; à température donnée, une valeur plus basse correspond généralement à une concentration plus élevée en ions hydronium.",
+  "explanation": "L’échelle de pH est logarithmique : une différence d’une unité correspond à un facteur dix dans l’activité des ions hydronium dans les conditions usuelles. Acides et bases se définissent plus largement par leur comportement chimique, notamment dans les réactions de transfert de proton.",
+  "context": "Le pH est utilisé en chimie, biologie, agriculture et traitement de l’eau.",
+  "why_it_matters": "Le pH est utilisé en chimie, biologie, agriculture et traitement de l’eau.",
+  "key_points": [
+    "L’échelle de pH est logarithmique : une différence d’une unité correspond à un facteur dix dans l’activité des ions hydronium dans les conditions usuelles.",
+    "Acides et bases se définissent plus largement par leur comportement chimique, notamment dans les réactions de transfert de proton.",
+    "Le pH est utilisé en chimie, biologie, agriculture et traitement de l’eau."
+  ],
+  "sources": [
+    {
+      "publisher": "OpenStax",
+      "title": "Chemistry — 14.2 pH and pOH",
+      "url": "https://openstax.org/books/chemistry/pages/14-2-ph-and-poh",
+      "accessed_at": "2026-10-10"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "acides-bases-ph-echelle-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel indicateur caractérise l’acidité d’une solution aqueuse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "pH"
+        },
+        {
+          "id": "b",
+          "text": "Masse volumique"
+        },
+        {
+          "id": "c",
+          "text": "Température"
+        },
+        {
+          "id": "d",
+          "text": "Conductivité seule"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Réponse attendue : pH. L’échelle de pH est logarithmique : une différence d’une unité correspond à un facteur dix dans l’activité des ions hydronium dans les conditions usuelles. Acides et bases se définissent plus largement par leur comportement chimique, notamment dans les réactions de transfert de proton."
+    },
+    {
+      "slug": "acides-bases-ph-echelle-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Le pH caractérise l’acidité d’une solution aqueuse ; à température donnée, une valeur plus basse correspond généralement à une concentration plus élevée en ions hydronium.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. L’échelle de pH est logarithmique : une différence d’une unité correspond à un facteur dix dans l’activité des ions hydronium dans les conditions usuelles. Acides et bases se définissent plus largement par leur comportement chimique, notamment dans les réactions de transfert de proton."
+    },
+    {
+      "slug": "acides-bases-ph-echelle-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel indicateur caractérise l’acidité d’une solution aqueuse ?",
+      "solution": {
+        "accepted_answers": [
+          "pH"
+        ],
+        "answer_kind": "acronym"
+      },
+      "correction": "Réponse attendue : pH. L’échelle de pH est logarithmique : une différence d’une unité correspond à un facteur dix dans l’activité des ions hydronium dans les conditions usuelles. Acides et bases se définissent plus largement par leur comportement chimique, notamment dans les réactions de transfert de proton."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

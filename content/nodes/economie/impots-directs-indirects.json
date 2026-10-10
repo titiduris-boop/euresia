@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.0",
+  "slug": "impots-directs-indirects",
+  "title": "Impôts directs et impôts indirects",
+  "domain": "Économie",
+  "theme": "Économie générale",
+  "chapter": "Comprendre les mécanismes économiques",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Les impôts directs sont acquittés directement par le contribuable identifié, tandis que les impôts indirects sont généralement collectés lors d’une transaction ou d’une consommation.",
+  "explanation": "L’impôt sur le revenu est un exemple d’impôt direct ; la TVA est un impôt indirect collecté par les entreprises puis reversé. L’incidence économique finale peut différer du redevable légal, selon les réactions des prix, salaires et marges.",
+  "context": "Les catégories fiscales permettent de comparer rendement, progressivité et effets distributifs.",
+  "why_it_matters": "Les catégories fiscales permettent de comparer rendement, progressivité et effets distributifs.",
+  "key_points": [
+    "L’impôt sur le revenu est un exemple d’impôt direct ; la TVA est un impôt indirect collecté par les entreprises puis reversé.",
+    "L’incidence économique finale peut différer du redevable légal, selon les réactions des prix, salaires et marges.",
+    "Les catégories fiscales permettent de comparer rendement, progressivité et effets distributifs."
+  ],
+  "sources": [
+    {
+      "title": "Les impôts : directs et indirects",
+      "publisher": "DGFiP",
+      "url": "https://www.impots.gouv.fr/www2/minisite/kezako/document/depliant_kesako.pdf",
+      "accessed_at": "2026-10-10"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "impots-directs-indirects-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel type d’impôt est généralement collecté lors d’une transaction ou d’une consommation ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Impôt indirect"
+        },
+        {
+          "id": "b",
+          "text": "Impôt direct"
+        },
+        {
+          "id": "c",
+          "text": "Cotisation patronale"
+        },
+        {
+          "id": "d",
+          "text": "Subvention"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Réponse attendue : Impôt indirect. L’impôt sur le revenu est un exemple d’impôt direct ; la TVA est un impôt indirect collecté par les entreprises puis reversé. L’incidence économique finale peut différer du redevable légal, selon les réactions des prix, salaires et marges."
+    },
+    {
+      "slug": "impots-directs-indirects-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Les impôts directs sont acquittés directement par le contribuable identifié, tandis que les impôts indirects sont généralement collectés lors d’une transaction ou d’une consommation.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. L’impôt sur le revenu est un exemple d’impôt direct ; la TVA est un impôt indirect collecté par les entreprises puis reversé. L’incidence économique finale peut différer du redevable légal, selon les réactions des prix, salaires et marges."
+    },
+    {
+      "slug": "impots-directs-indirects-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel type d’impôt est généralement collecté lors d’une transaction ou d’une consommation ?",
+      "solution": {
+        "accepted_answers": [
+          "Impôt indirect"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Impôt indirect. L’impôt sur le revenu est un exemple d’impôt direct ; la TVA est un impôt indirect collecté par les entreprises puis reversé. L’incidence économique finale peut différer du redevable légal, selon les réactions des prix, salaires et marges."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

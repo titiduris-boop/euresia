@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.0",
+  "slug": "agriculture-intensive-agroecologie",
+  "title": "Agriculture intensive et agroécologie",
+  "domain": "Géographie",
+  "theme": "Géographie générale",
+  "chapter": "Territoires, milieux et sociétés",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "L’agriculture intensive cherche généralement à accroître la production par unité de surface ou de travail, tandis que l’agroécologie mobilise des principes écologiques dans les systèmes agricoles.",
+  "explanation": "Les pratiques varient fortement : irrigation, fertilisation, mécanisation, rotations, diversité des cultures ou lutte biologique. Les effets sur les sols, l’eau, le climat et les rendements dépendent des techniques et des contextes.",
+  "context": "La comparaison permet de discuter productivité, résilience et impacts environnementaux.",
+  "why_it_matters": "La comparaison permet de discuter productivité, résilience et impacts environnementaux.",
+  "key_points": [
+    "Les pratiques varient fortement : irrigation, fertilisation, mécanisation, rotations, diversité des cultures ou lutte biologique.",
+    "Les effets sur les sols, l’eau, le climat et les rendements dépendent des techniques et des contextes.",
+    "La comparaison permet de discuter productivité, résilience et impacts environnementaux."
+  ],
+  "sources": [
+    {
+      "title": "Qu'est-ce que l'agroécologie ?",
+      "publisher": "FAO",
+      "url": "https://www.fao.org/agroecology/overview/what-is-agroecology/fr",
+      "accessed_at": "2026-10-10"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "agriculture-intensive-agroecologie-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quelle approche mobilise des principes écologiques dans les systèmes agricoles ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Agriculture intensive"
+        },
+        {
+          "id": "b",
+          "text": "Monoculture systématique"
+        },
+        {
+          "id": "c",
+          "text": "Artificialisation"
+        },
+        {
+          "id": "d",
+          "text": "Agroécologie"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "d"
+      },
+      "correction": "Réponse attendue : Agroécologie. Les pratiques varient fortement : irrigation, fertilisation, mécanisation, rotations, diversité des cultures ou lutte biologique. Les effets sur les sols, l’eau, le climat et les rendements dépendent des techniques et des contextes."
+    },
+    {
+      "slug": "agriculture-intensive-agroecologie-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : L’agriculture intensive cherche généralement à accroître la production par unité de surface ou de travail, tandis que l’agroécologie mobilise des principes écologiques dans les systèmes agricoles.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Les pratiques varient fortement : irrigation, fertilisation, mécanisation, rotations, diversité des cultures ou lutte biologique. Les effets sur les sols, l’eau, le climat et les rendements dépendent des techniques et des contextes."
+    },
+    {
+      "slug": "agriculture-intensive-agroecologie-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quelle approche mobilise des principes écologiques dans les systèmes agricoles ?",
+      "solution": {
+        "accepted_answers": [
+          "Agroécologie"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Agroécologie. Les pratiques varient fortement : irrigation, fertilisation, mécanisation, rotations, diversité des cultures ou lutte biologique. Les effets sur les sols, l’eau, le climat et les rendements dépendent des techniques et des contextes."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

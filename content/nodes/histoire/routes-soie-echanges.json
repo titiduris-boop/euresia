@@ -1,0 +1,87 @@
+{
+  "schema_version": "2.0",
+  "slug": "routes-soie-echanges",
+  "title": "Diffusion des religions sur les routes de la soie",
+  "domain": "Histoire",
+  "theme": "Moyen Âge",
+  "chapter": "Réseaux eurasiatiques",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Les échanges le long des routes de la soie ont facilité la circulation de religions et de textes, en particulier la diffusion du bouddhisme de l'Asie du Sud vers l'Asie centrale et la Chine.",
+  "explanation": "Marchands, voyageurs et moines ont transporté des textes, des idées et des pratiques religieuses en même temps que des marchandises. Le bouddhisme est un exemple attesté de diffusion culturelle le long de ces réseaux pluriels, sans en être la seule religion.",
+  "context": "Marchands, voyageurs et moines ont transporté des textes, des idées et des pratiques religieuses en même temps que des marchandises. Le bouddhisme est un exemple attesté de diffusion culturelle le long de ces réseaux pluriels, sans en être la seule religion.",
+  "why_it_matters": "Cette distinction permet de comprendre une notion précise sans répéter un fait déjà évalué dans le catalogue.",
+  "key_points": [
+    "Les routes de la soie transportaient aussi des croyances et des savoirs.",
+    "Les pèlerins et les marchands ont contribué à ces échanges culturels.",
+    "Le bouddhisme s'est diffusé à travers une partie de l'Eurasie via ces réseaux."
+  ],
+  "sources": [
+    {
+      "publisher": "UNESCO",
+      "title": "À propos des routes de la soie — circulation des religions",
+      "url": "https://www.unesco.org/fr/silk-roads/about-silk-roads",
+      "accessed_at": "2026-10-10"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "routes-soie-echanges-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Parmi ces phénomènes, lequel illustre un échange culturel sur les routes de la soie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La diffusion du bouddhisme"
+        },
+        {
+          "id": "b",
+          "text": "La création d'une monnaie unique mondiale"
+        },
+        {
+          "id": "c",
+          "text": "La disparition de toutes les langues locales"
+        },
+        {
+          "id": "d",
+          "text": "L'interdiction de toute circulation religieuse"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Réponse attendue : La diffusion du bouddhisme. Marchands, voyageurs et moines ont transporté des textes, des idées et des pratiques religieuses en même temps que des marchandises. Le bouddhisme est un exemple attesté de diffusion culturelle le long de ces réseaux pluriels, sans en être la seule religion."
+    },
+    {
+      "slug": "routes-soie-echanges-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Les routes de la soie n'ont servi qu'à transporter des marchandises.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. Marchands, voyageurs et moines ont transporté des textes, des idées et des pratiques religieuses en même temps que des marchandises. Le bouddhisme est un exemple attesté de diffusion culturelle le long de ces réseaux pluriels, sans en être la seule religion."
+    },
+    {
+      "slug": "routes-soie-echanges-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quelle religion, née en Asie du Sud, s'est notamment diffusée vers l'Asie centrale et la Chine grâce aux routes de la soie ?",
+      "solution": {
+        "accepted_answers": [
+          "Bouddhisme",
+          "Le bouddhisme"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Bouddhisme. Marchands, voyageurs et moines ont transporté des textes, des idées et des pratiques religieuses en même temps que des marchandises. Le bouddhisme est un exemple attesté de diffusion culturelle le long de ces réseaux pluriels, sans en être la seule religion."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

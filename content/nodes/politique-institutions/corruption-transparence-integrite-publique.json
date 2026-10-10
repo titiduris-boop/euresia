@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.0",
+  "slug": "corruption-transparence-integrite-publique",
+  "title": "Corruption et intégrité de la vie publique",
+  "domain": "Politique & Institutions",
+  "theme": "Institutions et vie publique",
+  "chapter": "Comprendre les pouvoirs et les règles collectives",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "La corruption implique l’abus d’une fonction ou d’un pouvoir confié afin d’obtenir un avantage indu ; la prévention repose notamment sur la transparence, le contrôle et les sanctions.",
+  "explanation": "Les formes comprennent pots-de-vin, détournements et conflits d’intérêts selon les cadres juridiques. Les politiques d’intégrité peuvent inclure déclarations d’intérêts, marchés transparents, protection des lanceurs d’alerte et institutions de contrôle.",
+  "context": "La corruption affaiblit la confiance, l’égalité devant la loi et l’efficacité des politiques publiques.",
+  "why_it_matters": "La corruption affaiblit la confiance, l’égalité devant la loi et l’efficacité des politiques publiques.",
+  "key_points": [
+    "Les formes comprennent pots-de-vin, détournements et conflits d’intérêts selon les cadres juridiques.",
+    "Les politiques d’intégrité peuvent inclure déclarations d’intérêts, marchés transparents, protection des lanceurs d’alerte et institutions de contrôle.",
+    "La corruption affaiblit la confiance, l’égalité devant la loi et l’efficacité des politiques publiques."
+  ],
+  "sources": [
+    {
+      "publisher": "Transparency International",
+      "title": "What is corruption? — Abuse of entrusted power",
+      "url": "https://www.transparency.org/en/what-is-corruption",
+      "accessed_at": "2026-10-10"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "corruption-transparence-integrite-publique-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel terme désigne l’abus d’une fonction confiée pour obtenir un avantage indu ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Décentralisation"
+        },
+        {
+          "id": "b",
+          "text": "Corruption"
+        },
+        {
+          "id": "c",
+          "text": "Délibération"
+        },
+        {
+          "id": "d",
+          "text": "Médiation"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "b"
+      },
+      "correction": "Réponse attendue : Corruption. Les formes comprennent pots-de-vin, détournements et conflits d’intérêts selon les cadres juridiques. Les politiques d’intégrité peuvent inclure déclarations d’intérêts, marchés transparents, protection des lanceurs d’alerte et institutions de contrôle."
+    },
+    {
+      "slug": "corruption-transparence-integrite-publique-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : La corruption implique l’abus d’une fonction ou d’un pouvoir confié afin d’obtenir un avantage indu ; la prévention repose notamment sur la transparence, le contrôle et les sanctions.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Les formes comprennent pots-de-vin, détournements et conflits d’intérêts selon les cadres juridiques. Les politiques d’intégrité peuvent inclure déclarations d’intérêts, marchés transparents, protection des lanceurs d’alerte et institutions de contrôle."
+    },
+    {
+      "slug": "corruption-transparence-integrite-publique-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel terme désigne l’abus d’une fonction confiée pour obtenir un avantage indu ?",
+      "solution": {
+        "accepted_answers": [
+          "Corruption"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Corruption. Les formes comprennent pots-de-vin, détournements et conflits d’intérêts selon les cadres juridiques. Les politiques d’intégrité peuvent inclure déclarations d’intérêts, marchés transparents, protection des lanceurs d’alerte et institutions de contrôle."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

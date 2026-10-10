@@ -1,0 +1,92 @@
+{
+  "slug": "chanson-de-geste-roland",
+  "title": "La chanson de geste et La Chanson de Roland",
+  "domain": "Arts & Culture",
+  "theme": "Littérature",
+  "chapter": "Littérature médiévale",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 2,
+  "importance": 3,
+  "core_idea": "La chanson de geste est un poème épique médiéval qui met en scène les exploits de héros et les valeurs d’un groupe ; La Chanson de Roland en est un exemple majeur.",
+  "explanation": "Les chansons de geste se développent principalement en langue d’oïl au Moyen Âge central. Elles racontent des exploits guerriers, souvent associés à Charlemagne et à ses barons, et célèbrent des valeurs comme la loyauté, l’honneur et la fidélité au souverain ou à la foi. La Chanson de Roland évoque l’arrière-garde de l’armée de Charlemagne attaquée à Roncevaux. Le récit littéraire transforme un événement historique en épopée héroïque : l’embuscade de 778, probablement menée par des Basques, devient dans le poème une confrontation entre chrétiens et musulmans. La version conservée la plus célèbre est attestée par le manuscrit d’Oxford, généralement daté de la fin du XIe ou du début du XIIe siècle.",
+  "context": "Les chansons de geste participaient à une culture médiévale de récitation et de performance, où mémoire collective, histoire et fiction se mêlaient.",
+  "why_it_matters": "Cette forme littéraire aide à comprendre les idéaux chevaleresques et la manière dont les sociétés médiévales réécrivaient leur passé.",
+  "key_points": [
+    "Une chanson de geste est un poème épique médiéval centré sur des héros et des exploits.",
+    "La Chanson de Roland raconte la mort de Roland à Roncevaux dans une version héroïsée.",
+    "Le poème mêle un arrière-plan historique à des transformations littéraires et idéologiques.",
+    "L’honneur, la loyauté et la foi sont des valeurs structurantes du récit."
+  ],
+  "memory_hook": "Geste = hauts faits : une chanson de geste célèbre les exploits d’un héros.",
+  "common_misconception": {
+    "claim": "La Chanson de Roland est un compte rendu fidèle de la bataille de 778.",
+    "correction": "Elle transforme un épisode historique en récit épique, en modifiant notamment l’identité des adversaires et le sens de l’événement."
+  },
+  "sources": [
+    {
+      "title": "The Song of Roland",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/The-Song-of-Roland",
+      "accessed_at": "2026-10-10"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "chanson-de-geste-roland-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel empereur est associé à l’armée dont Roland protège l’arrière-garde dans La Chanson de Roland ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Napoléon"
+        },
+        {
+          "id": "b",
+          "text": "Charlemagne"
+        },
+        {
+          "id": "c",
+          "text": "Auguste"
+        },
+        {
+          "id": "d",
+          "text": "Constantin"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "b"
+      },
+      "correction": "Réponse attendue : Charlemagne. Les chansons de geste se développent principalement en langue d’oïl au Moyen Âge central. Elles racontent des exploits guerriers, souvent associés à Charlemagne et à ses barons, et célèbrent des valeurs comme la loyauté, l’honneur et la fidélité au souverain ou à la foi. La Chanson de Roland évoque l’arrière-garde de l’armée de Charlemagne attaquée à Roncevaux. Le récit littéraire transforme un événement historique en épopée héroïque : l’embuscade de 778, probablement menée par des Basques, devient dans le poème une confrontation entre chrétiens et musulmans. La version conservée la plus célèbre est attestée par le manuscrit d’Oxford, généralement daté de la fin du XIe ou du début du XIIe siècle."
+    },
+    {
+      "slug": "chanson-de-geste-roland-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Une chanson de geste est un poème épique médiéval centré sur des héros et des exploits.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Cette affirmation correspond à l’un des points essentiels de la fiche."
+    },
+    {
+      "slug": "chanson-de-geste-roland-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel empereur est associé à l’armée dont Roland protège l’arrière-garde dans La Chanson de Roland ?",
+      "solution": {
+        "accepted_answers": [
+          "Charlemagne"
+        ],
+        "answer_kind": "name"
+      },
+      "correction": "Réponse attendue : Charlemagne. Les chansons de geste se développent principalement en langue d’oïl au Moyen Âge central. Elles racontent des exploits guerriers, souvent associés à Charlemagne et à ses barons, et célèbrent des valeurs comme la loyauté, l’honneur et la fidélité au souverain ou à la foi. La Chanson de Roland évoque l’arrière-garde de l’armée de Charlemagne attaquée à Roncevaux. Le récit littéraire transforme un événement historique en épopée héroïque : l’embuscade de 778, probablement menée par des Basques, devient dans le poème une confrontation entre chrétiens et musulmans. La version conservée la plus célèbre est attestée par le manuscrit d’Oxford, généralement daté de la fin du XIe ou du début du XIIe siècle."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  },
+  "schema_version": "2.0"
+}

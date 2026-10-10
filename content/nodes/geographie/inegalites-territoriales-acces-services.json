@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.0",
+  "slug": "inegalites-territoriales-acces-services",
+  "title": "Les inégalités territoriales d’accès aux services",
+  "domain": "Géographie",
+  "theme": "Géographie générale",
+  "chapter": "Territoires, milieux et sociétés",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Les inégalités territoriales apparaissent lorsque les populations n’ont pas un accès comparable aux emplois, soins, transports, éducation ou services publics selon leur lieu de vie.",
+  "explanation": "La distance, les revenus, les infrastructures, la densité et les politiques publiques influencent l’accès réel. Un service proche géographiquement peut rester difficile d’accès sans transport adapté ou pour les personnes à mobilité réduite.",
+  "context": "La notion éclaire les enjeux d’aménagement du territoire et de cohésion sociale.",
+  "why_it_matters": "La notion éclaire les enjeux d’aménagement du territoire et de cohésion sociale.",
+  "key_points": [
+    "La distance, les revenus, les infrastructures, la densité et les politiques publiques influencent l’accès réel.",
+    "Un service proche géographiquement peut rester difficile d’accès sans transport adapté ou pour les personnes à mobilité réduite.",
+    "La notion éclaire les enjeux d’aménagement du territoire et de cohésion sociale."
+  ],
+  "sources": [
+    {
+      "title": "Geographic disparities and essential services — Employment Outlook 2026",
+      "publisher": "OCDE",
+      "url": "https://www.oecd.org/en/publications/oecd-employment-outlook-2026_7e710f54-en/full-report/workers-households-regions-geographic-disparities-in-labour-market-outcomes-and-the-distribution-of-income_1e6f0949.html",
+      "accessed_at": "2026-10-10"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "inegalites-territoriales-acces-services-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Comment qualifie-t-on les inégalités d’accès aux soins ou aux transports qui dépendent du lieu de vie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Saisonnières"
+        },
+        {
+          "id": "b",
+          "text": "Territoriales"
+        },
+        {
+          "id": "c",
+          "text": "Générationnelles"
+        },
+        {
+          "id": "d",
+          "text": "Chronologiques"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "b"
+      },
+      "correction": "Réponse attendue : Territoriales. La distance, les revenus, les infrastructures, la densité et les politiques publiques influencent l’accès réel. Un service proche géographiquement peut rester difficile d’accès sans transport adapté ou pour les personnes à mobilité réduite."
+    },
+    {
+      "slug": "inegalites-territoriales-acces-services-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Les inégalités territoriales apparaissent lorsque les populations n’ont pas un accès comparable aux emplois, soins, transports, éducation ou services publics selon leur lieu de vie.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. La distance, les revenus, les infrastructures, la densité et les politiques publiques influencent l’accès réel. Un service proche géographiquement peut rester difficile d’accès sans transport adapté ou pour les personnes à mobilité réduite."
+    },
+    {
+      "slug": "inegalites-territoriales-acces-services-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Comment qualifie-t-on les inégalités d’accès aux soins ou aux transports qui dépendent du lieu de vie ?",
+      "solution": {
+        "accepted_answers": [
+          "Territoriales"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Territoriales. La distance, les revenus, les infrastructures, la densité et les politiques publiques influencent l’accès réel. Un service proche géographiquement peut rester difficile d’accès sans transport adapté ou pour les personnes à mobilité réduite."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

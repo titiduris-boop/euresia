@@ -1,0 +1,105 @@
+{
+  "slug": "dante-divine-comedie",
+  "title": "Dante et la Divine Comédie",
+  "domain": "Arts & Culture",
+  "theme": "Littérature",
+  "chapter": "Littérature médiévale italienne",
+  "knowledge_type": "ENTITY",
+  "difficulty": 2,
+  "importance": 5,
+  "core_idea": "La Divine Comédie de Dante est un poème narratif et allégorique qui met en scène un voyage à travers l’Enfer, le Purgatoire et le Paradis, tout en proposant une vision morale, politique et théologique du monde médiéval.",
+  "explanation": "Dante Alighieri compose la Commedia au début du XIVe siècle, probablement durant ses années d'exil, et meurt en 1321. Le narrateur raconte un voyage guidé d'abord par Virgile, puis par Béatrice et d'autres figures, à travers trois royaumes de l'au-delà : Inferno, Purgatorio et Paradiso. Le texte associe une architecture imaginaire précise à des références bibliques, classiques, philosophiques et politiques. Écrit en langue vernaculaire florentine plutôt qu'en latin, il contribue au prestige littéraire de cette langue. L'adjectif « divine » s'est imposé dans la tradition postérieure : le titre de l'œuvre est simplement Commedia dans le texte de Dante.",
+  "context": "L’œuvre reflète le monde intellectuel chrétien médiéval, tout en intégrant la culture classique et les conflits politiques de l’Italie de Dante. Sa réception a contribué à faire de Dante une figure centrale de la littérature italienne.",
+  "why_it_matters": "La Divine Comédie permet de comprendre la littérature médiévale comme un espace où se rencontrent poésie, philosophie, théologie et politique.",
+  "key_points": [
+    "Dante Alighieri vit de 1265 à 1321.",
+    "Le poème se compose de trois grandes parties : Enfer, Purgatoire et Paradis.",
+    "Le voyage est à la fois narratif, moral et allégorique.",
+    "L’œuvre est écrite en langue vernaculaire florentine et a fortement marqué la tradition littéraire italienne."
+  ],
+  "memory_hook": "Enfer → Purgatoire → Paradis : le parcours est aussi une transformation morale et spirituelle.",
+  "common_misconception": {
+    "claim": "Dante a écrit son poème en latin, comme tout grand ouvrage savant médiéval.",
+    "correction": "La Divine Comédie est écrite en langue vernaculaire florentine, ce qui contribue à son importance dans l’histoire de l’italien littéraire."
+  },
+  "sources": [
+    {
+      "title": "Dante Alighieri",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Dante-Alighieri",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Dante Alighieri",
+      "publisher": "Larousse — Encyclopédie",
+      "url": "https://www.larousse.fr/encyclopedie/personnage/Dante_Alighieri/115628",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "The Divine Comedy",
+      "publisher": "World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Divine_Comedy/",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Quelles sont les trois parties de la Divine Comédie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Enfer, Purgatoire et Paradis"
+        },
+        {
+          "id": "b",
+          "text": "Passé, Présent et Futur"
+        },
+        {
+          "id": "c",
+          "text": "Jeunesse, Maturité et Vieillesse"
+        },
+        {
+          "id": "d",
+          "text": "Rome, Florence et Venise"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Le voyage de Dante traverse l’Enfer, le Purgatoire et le Paradis.",
+      "slug": "dante-divine-comedie-qcm"
+    },
+    {
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "La Divine Comédie est écrite en langue vernaculaire florentine plutôt qu’en latin.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Le choix de la langue vernaculaire a contribué à l’importance de Dante dans l’histoire littéraire italienne.",
+      "slug": "dante-divine-comedie-vf"
+    },
+    {
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": "Qui est l’auteur de la Divine Comédie ?",
+      "solution": {
+        "accepted_answers": [
+          "Dante Alighieri",
+          "Dante"
+        ],
+        "answer_kind": "name"
+      },
+      "correction": "Réponse attendue : Dante Alighieri. Dante Alighieri compose la Commedia au début du XIVe siècle, probablement durant ses années d'exil, et meurt en 1321. Le narrateur raconte un voyage guidé d'abord par Virgile, puis par Béatrice et d'autres figures, à travers trois royaumes de l'au-delà : Inferno, Purgatorio et Paradiso. Le texte associe une architecture imaginaire précise à des références bibliques, classiques, philosophiques et politiques. Écrit en langue vernaculaire florentine plutôt qu'en latin, il contribue au prestige littéraire de cette langue. L'adjectif « divine » s'est imposé dans la tradition postérieure : le titre de l'œuvre est simplement Commedia dans le texte de Dante.",
+      "slug": "dante-divine-comedie-reponse-courte"
+    }
+  ],
+  "schema_version": "2.0",
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

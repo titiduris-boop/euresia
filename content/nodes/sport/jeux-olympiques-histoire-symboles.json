@@ -1,0 +1,87 @@
+{
+  "schema_version": "2.0",
+  "slug": "jeux-olympiques-histoire-symboles",
+  "title": "Les cinq anneaux olympiques",
+  "domain": "Sport",
+  "theme": "Culture sportive",
+  "chapter": "Règles, histoire et performance",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Le symbole olympique comporte cinq anneaux entrelacés représentant l'union des cinq continents et la rencontre des athlètes du monde entier ; aucune couleur n'est officiellement réservée à un continent.",
+  "explanation": "Pierre de Coubertin a dessiné les anneaux en 1913 ; ils apparaissent sur le drapeau olympique aux Jeux d'Anvers en 1920. Les anneaux incarnent l'universalité du mouvement olympique et ne codent pas chacun un continent par une couleur particulière.",
+  "context": "Pierre de Coubertin a dessiné les anneaux en 1913 ; ils apparaissent sur le drapeau olympique aux Jeux d'Anvers en 1920. Les anneaux incarnent l'universalité du mouvement olympique et ne codent pas chacun un continent par une couleur particulière.",
+  "why_it_matters": "Cette distinction permet de comprendre une notion précise sans répéter un fait déjà évalué dans le catalogue.",
+  "key_points": [
+    "Le symbole comporte cinq anneaux entrelacés.",
+    "Il représente l'union des continents et la rencontre des athlètes.",
+    "Aucune correspondance officielle ne lie une couleur donnée à un continent."
+  ],
+  "sources": [
+    {
+      "publisher": "Comité international olympique",
+      "title": "Olympic Symbol — Olympic Brand Centre",
+      "url": "https://brand-centre.olympic.org/olympic_symbol",
+      "accessed_at": "2026-10-10"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "jeux-olympiques-histoire-symboles-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Que symbolisent principalement les cinq anneaux olympiques ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cinq sports obligatoires"
+        },
+        {
+          "id": "b",
+          "text": "L'union des continents et des athlètes"
+        },
+        {
+          "id": "c",
+          "text": "Cinq médailles par épreuve"
+        },
+        {
+          "id": "d",
+          "text": "Les cinq premières villes hôtes"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "b"
+      },
+      "correction": "Réponse attendue : L'union des continents et des athlètes. Pierre de Coubertin a dessiné les anneaux en 1913 ; ils apparaissent sur le drapeau olympique aux Jeux d'Anvers en 1920. Les anneaux incarnent l'universalité du mouvement olympique et ne codent pas chacun un continent par une couleur particulière."
+    },
+    {
+      "slug": "jeux-olympiques-histoire-symboles-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : L'anneau vert représente officiellement et exclusivement l'Océanie.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. Pierre de Coubertin a dessiné les anneaux en 1913 ; ils apparaissent sur le drapeau olympique aux Jeux d'Anvers en 1920. Les anneaux incarnent l'universalité du mouvement olympique et ne codent pas chacun un continent par une couleur particulière."
+    },
+    {
+      "slug": "jeux-olympiques-histoire-symboles-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Combien d'anneaux entrelacés comporte le symbole olympique ?",
+      "solution": {
+        "accepted_answers": [
+          "5",
+          "cinq"
+        ],
+        "answer_kind": "number"
+      },
+      "correction": "Réponse attendue : 5. Pierre de Coubertin a dessiné les anneaux en 1913 ; ils apparaissent sur le drapeau olympique aux Jeux d'Anvers en 1920. Les anneaux incarnent l'universalité du mouvement olympique et ne codent pas chacun un continent par une couleur particulière."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "schema_version": "2.0",
+  "slug": "theorie-big-bang-expansion",
+  "title": "Le Big Bang et l’expansion de l’Univers",
+  "domain": "Sciences",
+  "theme": "Astronomie",
+  "chapter": "Origines et évolution de l’Univers",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Le modèle du Big Bang décrit l’évolution de l’Univers à partir d’un état primordial extrêmement chaud et dense, suivi d’une expansion de l’espace.",
+  "explanation": "L’Univers observable était autrefois beaucoup plus chaud et dense. Les indices majeurs comprennent l’expansion des galaxies, le fond diffus cosmologique et les abondances de certains éléments légers. Le Big Bang n’est pas une explosion classique dans un espace vide : c’est l’espace lui-même qui se dilate. Les questions sur les conditions initiales ultimes restent des domaines de recherche.",
+  "context": "Le modèle est central en cosmologie et s’appuie sur plusieurs observations indépendantes.",
+  "why_it_matters": "Le modèle est central en cosmologie et s’appuie sur plusieurs observations indépendantes.",
+  "key_points": [
+    "L’Univers était plus chaud et dense dans le passé.",
+    "L’expansion est étayée par plusieurs observations.",
+    "Le fond diffus cosmologique est un indice majeur.",
+    "Le Big Bang n’est pas une explosion ordinaire dans un espace préexistant."
+  ],
+  "sources": [
+    {
+      "title": "Universe overview",
+      "publisher": "NASA Science",
+      "url": "https://science.nasa.gov/universe/overview/",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Space science",
+      "publisher": "European Space Agency",
+      "url": "https://www.esa.int/Science_Exploration/Space_Science",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Cosmology",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/science/cosmology-astronomy",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "theorie-big-bang-expansion-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel modèle décrit l’évolution de l’Univers depuis un état primordial chaud et dense ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Big Bang"
+        },
+        {
+          "id": "b",
+          "text": "État stationnaire"
+        },
+        {
+          "id": "c",
+          "text": "Géocentrisme"
+        },
+        {
+          "id": "d",
+          "text": "Modèle de l’atome de Bohr"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Réponse attendue : Big Bang. L’Univers observable était autrefois beaucoup plus chaud et dense. Les indices majeurs comprennent l’expansion des galaxies, le fond diffus cosmologique et les abondances de certains éléments légers. Le Big Bang n’est pas une explosion classique dans un espace vide : c’est l’espace lui-même qui se dilate. Les questions sur les conditions initiales ultimes restent des domaines de recherche."
+    },
+    {
+      "slug": "theorie-big-bang-expansion-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : L’Univers était plus chaud et dense dans le passé.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. L’Univers observable était autrefois beaucoup plus chaud et dense. Les indices majeurs comprennent l’expansion des galaxies, le fond diffus cosmologique et les abondances de certains éléments légers. Le Big Bang n’est pas une explosion classique dans un espace vide : c’est l’espace lui-même qui se dilate. Les questions sur les conditions initiales ultimes restent des domaines de recherche."
+    },
+    {
+      "slug": "theorie-big-bang-expansion-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel modèle décrit l’évolution de l’Univers depuis un état primordial chaud et dense ?",
+      "solution": {
+        "accepted_answers": [
+          "Big Bang"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Big Bang. L’Univers observable était autrefois beaucoup plus chaud et dense. Les indices majeurs comprennent l’expansion des galaxies, le fond diffus cosmologique et les abondances de certains éléments légers. Le Big Bang n’est pas une explosion classique dans un espace vide : c’est l’espace lui-même qui se dilate. Les questions sur les conditions initiales ultimes restent des domaines de recherche."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

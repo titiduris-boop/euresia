@@ -1,0 +1,92 @@
+{
+  "slug": "offre-demande-travail",
+  "title": "L’offre et la demande de travail",
+  "domain": "Économie",
+  "theme": "Travail et revenus",
+  "chapter": "Marché du travail",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Sur le marché du travail, l’offre de travail provient des personnes qui proposent leur temps et leurs compétences, tandis que la demande émane des employeurs qui souhaitent embaucher.",
+  "explanation": "Dans une représentation simple, les travailleurs offrent du travail en fonction notamment du salaire, de leurs préférences et de leurs possibilités ; les entreprises demandent du travail selon les besoins de production, les coûts et la productivité attendue. Le salaire joue un rôle de prix, mais le marché du travail ne fonctionne pas comme un marché parfaitement concurrentiel : compétences, contrats, institutions, négociation collective, discriminations, coûts de recherche et mobilité influencent les résultats. Le chômage peut persister même si des offres et des demandeurs coexistent, notamment lorsque les compétences, les lieux ou les conditions proposées ne correspondent pas.",
+  "context": "L’analyse de l’offre et de la demande de travail est un outil de base de l’économie du travail ; les institutions et les frictions réelles en précisent les limites.",
+  "why_it_matters": "Elle aide à interpréter les variations de salaires, les pénuries de compétences et les difficultés de recrutement.",
+  "key_points": [
+    "Les travailleurs constituent l’offre de travail ; les employeurs, la demande.",
+    "Les salaires influencent les décisions, mais ne sont pas le seul facteur.",
+    "Compétences, institutions et frictions modifient l’équilibre théorique.",
+    "Des postes vacants et du chômage peuvent coexister si l’appariement est difficile."
+  ],
+  "memory_hook": "Offre = personnes disponibles pour travailler ; demande = employeurs qui recrutent.",
+  "common_misconception": {
+    "claim": "Le salaire suffit à équilibrer automatiquement tous les marchés du travail.",
+    "correction": "Les qualifications, la localisation, les institutions et les coûts de recherche créent des frictions durables."
+  },
+  "sources": [
+    {
+      "publisher": "OpenStax",
+      "title": "14.1 The Theory of Labor Markets",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/14-1-the-theory-of-labor-markets",
+      "accessed_at": "2026-10-10"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "offre-demande-travail-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Sur le marché du travail, qui constitue l’offre de travail : les travailleurs ou les employeurs ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Employeurs"
+        },
+        {
+          "id": "b",
+          "text": "Travailleurs"
+        },
+        {
+          "id": "c",
+          "text": "Banques centrales"
+        },
+        {
+          "id": "d",
+          "text": "Administrations fiscales"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "b"
+      },
+      "correction": "Réponse attendue : Travailleurs. Dans une représentation simple, les travailleurs offrent du travail en fonction notamment du salaire, de leurs préférences et de leurs possibilités ; les entreprises demandent du travail selon les besoins de production, les coûts et la productivité attendue. Le salaire joue un rôle de prix, mais le marché du travail ne fonctionne pas comme un marché parfaitement concurrentiel : compétences, contrats, institutions, négociation collective, discriminations, coûts de recherche et mobilité influencent les résultats. Le chômage peut persister même si des offres et des demandeurs coexistent, notamment lorsque les compétences, les lieux ou les conditions proposées ne correspondent pas."
+    },
+    {
+      "slug": "offre-demande-travail-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Les travailleurs constituent l’offre de travail ; les employeurs, la demande.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Cette affirmation correspond à l’un des points essentiels de la fiche."
+    },
+    {
+      "slug": "offre-demande-travail-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Sur le marché du travail, qui constitue l’offre de travail : les travailleurs ou les employeurs ?",
+      "solution": {
+        "accepted_answers": [
+          "Travailleurs"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Travailleurs. Dans une représentation simple, les travailleurs offrent du travail en fonction notamment du salaire, de leurs préférences et de leurs possibilités ; les entreprises demandent du travail selon les besoins de production, les coûts et la productivité attendue. Le salaire joue un rôle de prix, mais le marché du travail ne fonctionne pas comme un marché parfaitement concurrentiel : compétences, contrats, institutions, négociation collective, discriminations, coûts de recherche et mobilité influencent les résultats. Le chômage peut persister même si des offres et des demandeurs coexistent, notamment lorsque les compétences, les lieux ou les conditions proposées ne correspondent pas."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  },
+  "schema_version": "2.0"
+}

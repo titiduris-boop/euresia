@@ -1,0 +1,87 @@
+{
+  "schema_version": "2.0",
+  "slug": "separation-eglise-etat-laicite",
+  "title": "La laïcité et la séparation des Églises et de l’État en France",
+  "domain": "Politique & Institutions",
+  "theme": "Institutions françaises",
+  "chapter": "Religion et République",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "La loi française de 1905 établit la séparation des Églises et de l’État tout en garantissant la liberté de conscience et le libre exercice des cultes dans les limites légales.",
+  "explanation": "La loi du 9 décembre 1905 affirme la liberté de conscience et le libre exercice des cultes sous réserve de l’ordre public, et prévoit que la République ne reconnaît, ne salarie ni ne subventionne aucun culte selon les dispositions légales. Il existe des exceptions et particularités territoriales, notamment en Alsace-Moselle. La laïcité ne signifie pas l’interdiction générale de toute expression religieuse dans l’espace public : les obligations varient selon le statut et le lieu.",
+  "context": "La notion distingue liberté de conscience, neutralité de l’État et règles applicables aux agents publics.",
+  "why_it_matters": "La notion distingue liberté de conscience, neutralité de l’État et règles applicables aux agents publics.",
+  "key_points": [
+    "La loi de 1905 pose le principe de séparation.",
+    "La liberté de conscience et le libre exercice des cultes sont garantis dans le cadre légal.",
+    "La neutralité s’applique aux institutions et agents publics selon des règles précises.",
+    "La laïcité n’interdit pas toute expression religieuse dans l’espace public."
+  ],
+  "sources": [
+    {
+      "publisher": "Légifrance",
+      "title": "Loi du 9 décembre 1905 concernant la séparation des Églises et de l'État",
+      "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000508749",
+      "accessed_at": "2026-10-10"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "separation-eglise-etat-laicite-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. En quelle année la loi française de séparation des Églises et de l’État est-elle adoptée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1789"
+        },
+        {
+          "id": "b",
+          "text": "1848"
+        },
+        {
+          "id": "c",
+          "text": "1958"
+        },
+        {
+          "id": "d",
+          "text": "1905"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "d"
+      },
+      "correction": "Réponse attendue : 1905. La loi du 9 décembre 1905 affirme la liberté de conscience et le libre exercice des cultes sous réserve de l’ordre public, et prévoit que la République ne reconnaît, ne salarie ni ne subventionne aucun culte selon les dispositions légales. Il existe des exceptions et particularités territoriales, notamment en Alsace-Moselle. La laïcité ne signifie pas l’interdiction générale de toute expression religieuse dans l’espace public : les obligations varient selon le statut et le lieu."
+    },
+    {
+      "slug": "separation-eglise-etat-laicite-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : La loi de 1905 pose le principe de séparation.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. La loi du 9 décembre 1905 affirme la liberté de conscience et le libre exercice des cultes sous réserve de l’ordre public, et prévoit que la République ne reconnaît, ne salarie ni ne subventionne aucun culte selon les dispositions légales. Il existe des exceptions et particularités territoriales, notamment en Alsace-Moselle. La laïcité ne signifie pas l’interdiction générale de toute expression religieuse dans l’espace public : les obligations varient selon le statut et le lieu."
+    },
+    {
+      "slug": "separation-eglise-etat-laicite-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "En quelle année la loi française de séparation des Églises et de l’État est-elle adoptée ?",
+      "solution": {
+        "accepted_answers": [
+          "1905"
+        ],
+        "answer_kind": "date"
+      },
+      "correction": "Réponse attendue : 1905. La loi du 9 décembre 1905 affirme la liberté de conscience et le libre exercice des cultes sous réserve de l’ordre public, et prévoit que la République ne reconnaît, ne salarie ni ne subventionne aucun culte selon les dispositions légales. Il existe des exceptions et particularités territoriales, notamment en Alsace-Moselle. La laïcité ne signifie pas l’interdiction générale de toute expression religieuse dans l’espace public : les obligations varient selon le statut et le lieu."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

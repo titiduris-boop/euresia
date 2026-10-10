@@ -1,0 +1,99 @@
+{
+  "schema_version": "2.0",
+  "slug": "conteneurisation-commerce-mondial",
+  "title": "La conteneurisation et le commerce mondial",
+  "domain": "Géographie",
+  "theme": "Mondialisation",
+  "chapter": "Transports et échanges",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "La conteneurisation standardise le transport des marchandises et facilite leur transfert entre navires, trains et camions.",
+  "explanation": "Un conteneur standard peut être déplacé sans décharger sa cargaison à chaque changement de mode de transport. Cette intermodalité accélère la manutention, améliore la sécurité de certaines marchandises et transforme les chaînes logistiques. Elle exige des ports et des infrastructures adaptés. Elle contribue à la mondialisation sans en être l’unique cause.",
+  "context": "Une innovation logistique peut transformer l’organisation des échanges et la géographie industrielle.",
+  "why_it_matters": "Une innovation logistique peut transformer l’organisation des échanges et la géographie industrielle.",
+  "key_points": [
+    "Le conteneur facilite les transferts entre modes de transport.",
+    "La manutention plus rapide réduit certains coûts et délais.",
+    "Le système exige des infrastructures adaptées.",
+    "La conteneurisation est un facteur parmi d’autres de mondialisation."
+  ],
+  "sources": [
+    {
+      "title": "Containerization",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/technology/containerization",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "The Box",
+      "publisher": "Princeton University Press",
+      "url": "https://press.princeton.edu/books/paperback/9780691136400/the-box",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Review of Maritime Transport",
+      "publisher": "UNCTAD",
+      "url": "https://unctad.org/topic/transport-and-trade-logistics/review-of-maritime-transport",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "conteneurisation-commerce-mondial-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel procédé standardise les unités de chargement pour faciliter le transfert entre navire, train et camion ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Délocalisation"
+        },
+        {
+          "id": "b",
+          "text": "Conteneurisation"
+        },
+        {
+          "id": "c",
+          "text": "Urbanisation"
+        },
+        {
+          "id": "d",
+          "text": "Déforestation"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "b"
+      },
+      "correction": "Réponse attendue : Conteneurisation. Un conteneur standard peut être déplacé sans décharger sa cargaison à chaque changement de mode de transport. Cette intermodalité accélère la manutention, améliore la sécurité de certaines marchandises et transforme les chaînes logistiques. Elle exige des ports et des infrastructures adaptés. Elle contribue à la mondialisation sans en être l’unique cause."
+    },
+    {
+      "slug": "conteneurisation-commerce-mondial-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Le conteneur facilite les transferts entre modes de transport.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Un conteneur standard peut être déplacé sans décharger sa cargaison à chaque changement de mode de transport. Cette intermodalité accélère la manutention, améliore la sécurité de certaines marchandises et transforme les chaînes logistiques. Elle exige des ports et des infrastructures adaptés. Elle contribue à la mondialisation sans en être l’unique cause."
+    },
+    {
+      "slug": "conteneurisation-commerce-mondial-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel procédé standardise les unités de chargement pour faciliter le transfert entre navire, train et camion ?",
+      "solution": {
+        "accepted_answers": [
+          "Conteneurisation"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Conteneurisation. Un conteneur standard peut être déplacé sans décharger sa cargaison à chaque changement de mode de transport. Cette intermodalité accélère la manutention, améliore la sécurité de certaines marchandises et transforme les chaînes logistiques. Elle exige des ports et des infrastructures adaptés. Elle contribue à la mondialisation sans en être l’unique cause."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

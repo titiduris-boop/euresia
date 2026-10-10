@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.0",
+  "slug": "effet-doppler-frequence-onde",
+  "title": "Effet Doppler",
+  "domain": "Sciences",
+  "theme": "Sciences",
+  "chapter": "Notions fondamentales",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "L'effet Doppler est une variation de fréquence observée d'une onde liée au mouvement relatif entre émetteur et observateur.",
+  "explanation": "La hauteur d'une sirène en mouvement peut sembler changer lors de son passage; le même principe concerne aussi les ondes lumineuses.",
+  "context": "Effet Doppler : notion utile pour distinguer des phénomènes ou des situations particulières dans le domaine Sciences.",
+  "why_it_matters": "Maîtriser effet doppler permet de répondre à des questions de compréhension sans confondre cette notion avec une notion voisine.",
+  "key_points": [
+    "Le mouvement relatif modifie la fréquence perçue.",
+    "Une source sonore qui approche paraît généralement plus aiguë.",
+    "Ce phénomène concerne aussi les ondes électromagnétiques."
+  ],
+  "sources": [
+    {
+      "title": "Exploring the Doppler Effect With NASA",
+      "publisher": "NASA JPL",
+      "url": "https://www.jpl.nasa.gov/edu/resources/lesson-plan/exploring-the-doppler-effect-with-nasa/",
+      "accessed_at": "2026-10-10"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "effet-doppler-frequence-onde-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Que devient généralement la fréquence sonore perçue lorsqu'une sirène se rapproche ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle diminue"
+        },
+        {
+          "id": "b",
+          "text": "Elle ne change jamais"
+        },
+        {
+          "id": "c",
+          "text": "Elle augmente"
+        },
+        {
+          "id": "d",
+          "text": "Elle devient nulle"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "c"
+      },
+      "correction": "Réponse attendue : Elle augmente. La hauteur d'une sirène en mouvement peut sembler changer lors de son passage; le même principe concerne aussi les ondes lumineuses."
+    },
+    {
+      "slug": "effet-doppler-frequence-onde-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : L'effet Doppler exige une immobilité relative de la source et de l'observateur.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. La hauteur d'une sirène en mouvement peut sembler changer lors de son passage; le même principe concerne aussi les ondes lumineuses."
+    },
+    {
+      "slug": "effet-doppler-frequence-onde-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel effet explique le changement de hauteur perçue d'une sirène qui passe ?",
+      "solution": {
+        "accepted_answers": [
+          "Effet Doppler"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Effet Doppler. La hauteur d'une sirène en mouvement peut sembler changer lors de son passage; le même principe concerne aussi les ondes lumineuses."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

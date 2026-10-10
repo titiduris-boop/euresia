@@ -1,0 +1,88 @@
+{
+  "schema_version": "2.0",
+  "slug": "energie-puissance-difference",
+  "title": "Unités d'énergie et de puissance",
+  "domain": "Sciences",
+  "theme": "Sciences fondamentales",
+  "chapter": "Principes et méthodes scientifiques",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Dans le Système international, l'énergie s'exprime en joules (J) et la puissance en watts (W), un watt correspondant à un joule transféré par seconde.",
+  "explanation": "La puissance mesure le rythme de transfert de l'énergie et non une quantité d'énergie accumulée. Un appareil de puissance constante de 100 W transfère une énergie de 100 J à chaque seconde ; le joule et le watt désignent donc des grandeurs distinctes.",
+  "context": "La puissance mesure le rythme de transfert de l'énergie et non une quantité d'énergie accumulée. Un appareil de puissance constante de 100 W transfère une énergie de 100 J à chaque seconde ; le joule et le watt désignent donc des grandeurs distinctes.",
+  "why_it_matters": "Cette distinction permet de comprendre une notion précise sans répéter un fait déjà évalué dans le catalogue.",
+  "key_points": [
+    "Le joule (J) est une unité d'énergie ou de travail.",
+    "Le watt (W) est une unité de puissance égale à un joule par seconde.",
+    "Deux appareils de même énergie consommée peuvent avoir des puissances différentes selon la durée."
+  ],
+  "sources": [
+    {
+      "publisher": "Bureau international des poids et mesures",
+      "title": "Le Système international d'unités — joule et watt",
+      "url": "https://www.bipm.org/fr/measurement-units/",
+      "accessed_at": "2026-10-10"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "energie-puissance-difference-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Quelle unité du Système international mesure la puissance ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Watt"
+        },
+        {
+          "id": "b",
+          "text": "Joule"
+        },
+        {
+          "id": "c",
+          "text": "Newton"
+        },
+        {
+          "id": "d",
+          "text": "Kelvin"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Réponse attendue : Watt. La puissance mesure le rythme de transfert de l'énergie et non une quantité d'énergie accumulée. Un appareil de puissance constante de 100 W transfère une énergie de 100 J à chaque seconde ; le joule et le watt désignent donc des grandeurs distinctes."
+    },
+    {
+      "slug": "energie-puissance-difference-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Un watt correspond à un joule transféré par seconde.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. La puissance mesure le rythme de transfert de l'énergie et non une quantité d'énergie accumulée. Un appareil de puissance constante de 100 W transfère une énergie de 100 J à chaque seconde ; le joule et le watt désignent donc des grandeurs distinctes."
+    },
+    {
+      "slug": "energie-puissance-difference-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quelle unité du SI mesure une quantité d'énergie ?",
+      "solution": {
+        "accepted_answers": [
+          "Joule",
+          "Le joule",
+          "J"
+        ],
+        "answer_kind": "unit"
+      },
+      "correction": "Réponse attendue : Joule. La puissance mesure le rythme de transfert de l'énergie et non une quantité d'énergie accumulée. Un appareil de puissance constante de 100 W transfère une énergie de 100 J à chaque seconde ; le joule et le watt désignent donc des grandeurs distinctes."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

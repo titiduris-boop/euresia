@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.0",
+  "slug": "paralympiques-origines-classification",
+  "title": "Les Jeux paralympiques et la classification",
+  "domain": "Sport",
+  "theme": "Culture sportive",
+  "chapter": "Règles, histoire et performance",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Les Jeux paralympiques sont une compétition internationale pour des athlètes en situation de handicap, avec des catégories visant à rendre la compétition équitable.",
+  "explanation": "La classification sportive vise à limiter l’impact des types et degrés de handicap admissibles sur le résultat, selon des critères propres à chaque sport. Elle ne classe pas les athlètes selon leur valeur humaine et reste un système technique susceptible d’évoluer.",
+  "context": "La classification est centrale pour l’équité et l’intégrité des compétitions paralympiques.",
+  "why_it_matters": "La classification est centrale pour l’équité et l’intégrité des compétitions paralympiques.",
+  "key_points": [
+    "La classification sportive vise à limiter l’impact des types et degrés de handicap admissibles sur le résultat, selon des critères propres à chaque sport.",
+    "Elle ne classe pas les athlètes selon leur valeur humaine et reste un système technique susceptible d’évoluer.",
+    "La classification est centrale pour l’équité et l’intégrité des compétitions paralympiques."
+  ],
+  "sources": [
+    {
+      "publisher": "International Paralympic Committee",
+      "title": "Classification — Fair competition in Paralympic Sport",
+      "url": "https://www.paralympic.org/classification",
+      "accessed_at": "2026-10-10"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "paralympiques-origines-classification-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Comment nomme-t-on le système qui regroupe les athlètes selon l’impact du handicap admissible dans un sport paralympique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Classement général"
+        },
+        {
+          "id": "b",
+          "text": "Classification sportive"
+        },
+        {
+          "id": "c",
+          "text": "Tirage au sort"
+        },
+        {
+          "id": "d",
+          "text": "Sélection par nationalité"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "b"
+      },
+      "correction": "Réponse attendue : Classification sportive. La classification sportive vise à limiter l’impact des types et degrés de handicap admissibles sur le résultat, selon des critères propres à chaque sport. Elle ne classe pas les athlètes selon leur valeur humaine et reste un système technique susceptible d’évoluer."
+    },
+    {
+      "slug": "paralympiques-origines-classification-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Les Jeux paralympiques sont une compétition internationale pour des athlètes en situation de handicap, avec des catégories visant à rendre la compétition équitable.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. La classification sportive vise à limiter l’impact des types et degrés de handicap admissibles sur le résultat, selon des critères propres à chaque sport. Elle ne classe pas les athlètes selon leur valeur humaine et reste un système technique susceptible d’évoluer."
+    },
+    {
+      "slug": "paralympiques-origines-classification-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Comment nomme-t-on le système qui regroupe les athlètes selon l’impact du handicap admissible dans un sport paralympique ?",
+      "solution": {
+        "accepted_answers": [
+          "Classification sportive"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Classification sportive. La classification sportive vise à limiter l’impact des types et degrés de handicap admissibles sur le résultat, selon des critères propres à chaque sport. Elle ne classe pas les athlètes selon leur valeur humaine et reste un système technique susceptible d’évoluer."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

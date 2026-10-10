@@ -1,0 +1,99 @@
+{
+  "schema_version": "2.0",
+  "slug": "ondes-electromagnetiques-spectre",
+  "title": "Les ondes électromagnétiques et le spectre",
+  "domain": "Sciences",
+  "theme": "Physique",
+  "chapter": "Lumière et rayonnement",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Les ondes électromagnétiques transportent de l’énergie et comprennent les ondes radio, micro-ondes, infrarouges, lumière visible, ultraviolets, rayons X et rayons gamma.",
+  "explanation": "Les ondes électromagnétiques sont des oscillations des champs électrique et magnétique et peuvent se propager dans le vide. Le spectre se classe selon la fréquence ou la longueur d’onde ; plus la fréquence est élevée, plus l’énergie d’un photon est grande. Le visible ne représente qu’une petite partie du spectre accessible aux instruments.",
+  "context": "Le spectre est utilisé en télécommunications, médecine et astronomie.",
+  "why_it_matters": "Le spectre est utilisé en télécommunications, médecine et astronomie.",
+  "key_points": [
+    "Les ondes électromagnétiques peuvent se propager dans le vide.",
+    "Le spectre comprend des fréquences très différentes.",
+    "Une fréquence plus élevée correspond à une énergie de photon plus grande.",
+    "La lumière visible n’est qu’une petite partie du spectre."
+  ],
+  "sources": [
+    {
+      "title": "The electromagnetic spectrum",
+      "publisher": "NASA Science",
+      "url": "https://science.nasa.gov/ems/",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Electromagnetic radiation",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/science/electromagnetic-radiation",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Electromagnetic spectrum",
+      "publisher": "National Geographic Education",
+      "url": "https://education.nationalgeographic.org/resource/electromagnetic-spectrum/",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "ondes-electromagnetiques-spectre-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel type d’ondes comprend notamment les ondes radio et la lumière visible ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ondes sonores"
+        },
+        {
+          "id": "b",
+          "text": "Ondes sismiques"
+        },
+        {
+          "id": "c",
+          "text": "Vagues océaniques"
+        },
+        {
+          "id": "d",
+          "text": "Ondes électromagnétiques"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "d"
+      },
+      "correction": "Réponse attendue : Ondes électromagnétiques. Les ondes électromagnétiques sont des oscillations des champs électrique et magnétique et peuvent se propager dans le vide. Le spectre se classe selon la fréquence ou la longueur d’onde ; plus la fréquence est élevée, plus l’énergie d’un photon est grande. Le visible ne représente qu’une petite partie du spectre accessible aux instruments."
+    },
+    {
+      "slug": "ondes-electromagnetiques-spectre-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Les ondes électromagnétiques peuvent se propager dans le vide.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Les ondes électromagnétiques sont des oscillations des champs électrique et magnétique et peuvent se propager dans le vide. Le spectre se classe selon la fréquence ou la longueur d’onde ; plus la fréquence est élevée, plus l’énergie d’un photon est grande. Le visible ne représente qu’une petite partie du spectre accessible aux instruments."
+    },
+    {
+      "slug": "ondes-electromagnetiques-spectre-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel type d’ondes comprend notamment les ondes radio et la lumière visible ?",
+      "solution": {
+        "accepted_answers": [
+          "Ondes électromagnétiques"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Ondes électromagnétiques. Les ondes électromagnétiques sont des oscillations des champs électrique et magnétique et peuvent se propager dans le vide. Le spectre se classe selon la fréquence ou la longueur d’onde ; plus la fréquence est élevée, plus l’énergie d’un photon est grande. Le visible ne représente qu’une petite partie du spectre accessible aux instruments."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

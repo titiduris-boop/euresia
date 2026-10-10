@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.0",
+  "slug": "osmose-membrane-semi-permeable",
+  "title": "Osmose",
+  "domain": "Sciences",
+  "theme": "Sciences",
+  "chapter": "Notions fondamentales",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "L'osmose est le mouvement net d'eau à travers une membrane sélectivement perméable, sous l'effet d'une différence de potentiel chimique de l'eau.",
+  "explanation": "L'eau traverse une membrane selon le gradient de potentiel chimique; la membrane n'a pas besoin de laisser passer les solutés.",
+  "context": "Osmose : notion utile pour distinguer des phénomènes ou des situations particulières dans le domaine Sciences.",
+  "why_it_matters": "Maîtriser osmose permet de répondre à des questions de compréhension sans confondre cette notion avec une notion voisine.",
+  "key_points": [
+    "Le solvant peut traverser une membrane qui bloque certains solutés.",
+    "Le déplacement net dépend de la différence de potentiel chimique de l'eau.",
+    "L'osmose ne suppose pas la diffusion de tous les solutés."
+  ],
+  "sources": [
+    {
+      "title": "Biology 2e — 5.2 Passive Transport (osmosis)",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/biology-2e/pages/5-2-passive-transport",
+      "accessed_at": "2026-10-10"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "osmose-membrane-semi-permeable-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Une membrane sélectivement perméable doit-elle laisser passer tous les solutés pour permettre l'osmose ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Oui, tous les solutés"
+        },
+        {
+          "id": "b",
+          "text": "Non, l'eau peut passer sans les solutés"
+        },
+        {
+          "id": "c",
+          "text": "Oui, uniquement les sels"
+        },
+        {
+          "id": "d",
+          "text": "Aucune molécule ne passe"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "b"
+      },
+      "correction": "Réponse attendue : Non, l'eau peut passer sans les solutés. L'eau traverse une membrane selon le gradient de potentiel chimique; la membrane n'a pas besoin de laisser passer les solutés."
+    },
+    {
+      "slug": "osmose-membrane-semi-permeable-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : À pression égale, l'eau tend à traverser une membrane sélective vers le compartiment le plus concentré en solutés non diffusibles.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. L'eau tend à passer vers le milieu le plus concentré en solutés qui ne traversent pas la membrane, à pression égale."
+    },
+    {
+      "slug": "osmose-membrane-semi-permeable-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel phénomène décrit le passage net d'eau à travers une membrane sélective ?",
+      "solution": {
+        "accepted_answers": [
+          "Osmose"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Osmose. L'eau traverse une membrane selon le gradient de potentiel chimique; la membrane n'a pas besoin de laisser passer les solutés."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.0",
+  "slug": "abolition-esclavage-atlantique",
+  "title": "L’abolition de la traite et de l’esclavage dans l’Atlantique",
+  "domain": "Histoire",
+  "theme": "Histoire générale",
+  "chapter": "Repères et transformations historiques",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "L’abolition de la traite et de l’esclavage s’effectue à des dates différentes selon les empires et États, sous l’effet de résistances des personnes esclavisées et de mobilisations politiques.",
+  "explanation": "La traite atlantique déplace de force des millions d’Africains vers les Amériques. Des révoltes, notamment la Révolution haïtienne, jouent un rôle historique majeur. Les abolitions légales n’effacent pas les inégalités et les systèmes de travail coercitif.",
+  "context": "L’histoire de l’abolition doit inclure l’action des personnes esclavisées et les héritages durables de l’esclavage.",
+  "why_it_matters": "L’histoire de l’abolition doit inclure l’action des personnes esclavisées et les héritages durables de l’esclavage.",
+  "key_points": [
+    "La traite atlantique déplace de force des millions d’Africains vers les Amériques.",
+    "Des révoltes, notamment la Révolution haïtienne, jouent un rôle historique majeur.",
+    "Les abolitions légales n’effacent pas les inégalités et les systèmes de travail coercitif."
+  ],
+  "sources": [
+    {
+      "title": "Parc national historique d'Haïti — Révolution et abolition",
+      "publisher": "UNESCO",
+      "url": "https://whc.unesco.org/fr/list/180/",
+      "accessed_at": "2026-10-10"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "abolition-esclavage-atlantique-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quelle révolution de Saint-Domingue est citée comme une résistance majeure à l’esclavage ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Révolution haïtienne"
+        },
+        {
+          "id": "b",
+          "text": "Révolution française"
+        },
+        {
+          "id": "c",
+          "text": "Révolution industrielle"
+        },
+        {
+          "id": "d",
+          "text": "Révolution russe"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Réponse attendue : Révolution haïtienne. La traite atlantique déplace de force des millions d’Africains vers les Amériques. Des révoltes, notamment la Révolution haïtienne, jouent un rôle historique majeur. Les abolitions légales n’effacent pas les inégalités et les systèmes de travail coercitif."
+    },
+    {
+      "slug": "abolition-esclavage-atlantique-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : L’abolition de la traite et de l’esclavage s’effectue à des dates différentes selon les empires et États, sous l’effet de résistances des personnes esclavisées et de mobilisations politiques.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. La traite atlantique déplace de force des millions d’Africains vers les Amériques. Des révoltes, notamment la Révolution haïtienne, jouent un rôle historique majeur. Les abolitions légales n’effacent pas les inégalités et les systèmes de travail coercitif."
+    },
+    {
+      "slug": "abolition-esclavage-atlantique-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quelle révolution de Saint-Domingue est citée comme une résistance majeure à l’esclavage ?",
+      "solution": {
+        "accepted_answers": [
+          "Révolution haïtienne"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Révolution haïtienne. La traite atlantique déplace de force des millions d’Africains vers les Amériques. Des révoltes, notamment la Révolution haïtienne, jouent un rôle historique majeur. Les abolitions légales n’effacent pas les inégalités et les systèmes de travail coercitif."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

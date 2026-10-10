@@ -1,0 +1,99 @@
+{
+  "schema_version": "2.0",
+  "slug": "risques-naturels-vulnerabilite",
+  "title": "Aléa, vulnérabilité et risque naturel",
+  "domain": "Géographie",
+  "theme": "Risques",
+  "chapter": "Prévention des catastrophes",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Le risque de catastrophe dépend de l’interaction entre un aléa, l’exposition des personnes et des biens, leur vulnérabilité et les capacités de prévention et de réponse.",
+  "explanation": "Un aléa est un phénomène potentiellement dommageable, comme un séisme ou une inondation. L’exposition indique qui ou quoi se trouve dans la zone concernée. La vulnérabilité décrit la propension à subir des dommages, selon la qualité des bâtiments, les ressources ou l’accès à l’information. La préparation et la réponse peuvent réduire les conséquences ; un même aléa produit donc des pertes différentes selon les sociétés.",
+  "context": "Les catastrophes ne sont pas uniquement naturelles : aménagement et inégalités influencent leurs effets.",
+  "why_it_matters": "Les catastrophes ne sont pas uniquement naturelles : aménagement et inégalités influencent leurs effets.",
+  "key_points": [
+    "L’aléa est le phénomène potentiellement dangereux.",
+    "L’exposition situe les personnes et biens concernés.",
+    "La vulnérabilité influence la gravité des dommages.",
+    "Prévention et préparation peuvent réduire les pertes."
+  ],
+  "sources": [
+    {
+      "title": "Terminology on disaster risk reduction",
+      "publisher": "UNDRR",
+      "url": "https://www.undrr.org/terminology",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Disaster risk reduction",
+      "publisher": "WMO",
+      "url": "https://wmo.int/topics/disaster-risk-reduction",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Disaster risk management",
+      "publisher": "European Commission",
+      "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/what/civil-protection/disaster-risk-management_en",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "risques-naturels-vulnerabilite-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel terme désigne le phénomène potentiellement dangereux, par exemple un séisme, dans l’analyse du risque ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Exposition"
+        },
+        {
+          "id": "b",
+          "text": "Aléa"
+        },
+        {
+          "id": "c",
+          "text": "Vulnérabilité"
+        },
+        {
+          "id": "d",
+          "text": "Résilience"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "b"
+      },
+      "correction": "Réponse attendue : Aléa. Un aléa est un phénomène potentiellement dommageable, comme un séisme ou une inondation. L’exposition indique qui ou quoi se trouve dans la zone concernée. La vulnérabilité décrit la propension à subir des dommages, selon la qualité des bâtiments, les ressources ou l’accès à l’information. La préparation et la réponse peuvent réduire les conséquences ; un même aléa produit donc des pertes différentes selon les sociétés."
+    },
+    {
+      "slug": "risques-naturels-vulnerabilite-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : L’aléa est le phénomène potentiellement dangereux.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Un aléa est un phénomène potentiellement dommageable, comme un séisme ou une inondation. L’exposition indique qui ou quoi se trouve dans la zone concernée. La vulnérabilité décrit la propension à subir des dommages, selon la qualité des bâtiments, les ressources ou l’accès à l’information. La préparation et la réponse peuvent réduire les conséquences ; un même aléa produit donc des pertes différentes selon les sociétés."
+    },
+    {
+      "slug": "risques-naturels-vulnerabilite-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel terme désigne le phénomène potentiellement dangereux, par exemple un séisme, dans l’analyse du risque ?",
+      "solution": {
+        "accepted_answers": [
+          "Aléa"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Aléa. Un aléa est un phénomène potentiellement dommageable, comme un séisme ou une inondation. L’exposition indique qui ou quoi se trouve dans la zone concernée. La vulnérabilité décrit la propension à subir des dommages, selon la qualité des bâtiments, les ressources ou l’accès à l’information. La préparation et la réponse peuvent réduire les conséquences ; un même aléa produit donc des pertes différentes selon les sociétés."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

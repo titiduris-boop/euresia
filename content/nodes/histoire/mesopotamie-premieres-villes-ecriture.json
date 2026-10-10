@@ -1,0 +1,99 @@
+{
+  "schema_version": "2.0",
+  "slug": "mesopotamie-premieres-villes-ecriture",
+  "title": "La Mésopotamie, les premières villes et l’écriture",
+  "domain": "Histoire",
+  "theme": "Antiquité",
+  "chapter": "Premières civilisations urbaines",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Dans le sud de la Mésopotamie, des sociétés urbaines se développent au IVe millénaire avant notre ère et l’écriture apparaît notamment pour gérer des activités administratives et économiques.",
+  "explanation": "Des centres comme Uruk grandissent grâce à une agriculture productive et à des institutions qui organisent ressources et échanges. Les premières formes d’écriture cunéiforme apparaissent à la fin du IVe millénaire avant notre ère et servent notamment à la comptabilité. L’écriture se développe aussi dans d’autres régions du monde selon des histoires distinctes.",
+  "context": "Le cas mésopotamien illustre les liens entre villes, administration et systèmes d’enregistrement.",
+  "why_it_matters": "Le cas mésopotamien illustre les liens entre villes, administration et systèmes d’enregistrement.",
+  "key_points": [
+    "Uruk est l’un des grands centres urbains anciens.",
+    "L’écriture cunéiforme apparaît à la fin du IVe millénaire av. n. è.",
+    "Les premières tablettes ont notamment des fonctions comptables.",
+    "D’autres sociétés développent leurs systèmes d’écriture dans des contextes distincts."
+  ],
+  "sources": [
+    {
+      "title": "Mesopotamia",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/toah/hd/meso/hd_meso.htm",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Mesopotamia collection",
+      "publisher": "British Museum",
+      "url": "https://www.britishmuseum.org/collection/galleries/mesopotamia",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Origins of writing",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/writing/Origins-of-writing",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "mesopotamie-premieres-villes-ecriture-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel type d’écriture apparaît en Mésopotamie à la fin du IVe millénaire avant notre ère ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hiéroglyphique égyptienne"
+        },
+        {
+          "id": "b",
+          "text": "Alphabet latin"
+        },
+        {
+          "id": "c",
+          "text": "Cunéiforme"
+        },
+        {
+          "id": "d",
+          "text": "Alphabet cyrillique"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "c"
+      },
+      "correction": "Réponse attendue : Cunéiforme. Des centres comme Uruk grandissent grâce à une agriculture productive et à des institutions qui organisent ressources et échanges. Les premières formes d’écriture cunéiforme apparaissent à la fin du IVe millénaire avant notre ère et servent notamment à la comptabilité. L’écriture se développe aussi dans d’autres régions du monde selon des histoires distinctes."
+    },
+    {
+      "slug": "mesopotamie-premieres-villes-ecriture-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Uruk est l’un des grands centres urbains anciens.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Des centres comme Uruk grandissent grâce à une agriculture productive et à des institutions qui organisent ressources et échanges. Les premières formes d’écriture cunéiforme apparaissent à la fin du IVe millénaire avant notre ère et servent notamment à la comptabilité. L’écriture se développe aussi dans d’autres régions du monde selon des histoires distinctes."
+    },
+    {
+      "slug": "mesopotamie-premieres-villes-ecriture-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel type d’écriture apparaît en Mésopotamie à la fin du IVe millénaire avant notre ère ?",
+      "solution": {
+        "accepted_answers": [
+          "Cunéiforme"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Cunéiforme. Des centres comme Uruk grandissent grâce à une agriculture productive et à des institutions qui organisent ressources et échanges. Les premières formes d’écriture cunéiforme apparaissent à la fin du IVe millénaire avant notre ère et servent notamment à la comptabilité. L’écriture se développe aussi dans d’autres régions du monde selon des histoires distinctes."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

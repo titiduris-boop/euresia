@@ -1,0 +1,99 @@
+{
+  "schema_version": "2.0",
+  "slug": "lobbying-representation-interets",
+  "title": "Le lobbying et la représentation des intérêts",
+  "domain": "Politique & Institutions",
+  "theme": "Vie politique",
+  "chapter": "Influence et décision publique",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Le lobbying consiste à chercher à influencer les décisions publiques au nom d’intérêts organisés ; il peut apporter de l’expertise mais soulève des questions de transparence et d’égalité d’accès.",
+  "explanation": "Entreprises, syndicats, associations et ONG transmettent aux décideurs informations, arguments et demandes. Cette activité peut enrichir la décision, mais un accès inégal, un financement opaque ou des conflits d’intérêts créent des risques de capture. Les registres de représentants d’intérêts, déclarations de rencontres et codes de conduite visent à rendre les pratiques plus transparentes.",
+  "context": "Le lobbying est une composante des systèmes politiques contemporains qui nécessite des règles de transparence.",
+  "why_it_matters": "Le lobbying est une composante des systèmes politiques contemporains qui nécessite des règles de transparence.",
+  "key_points": [
+    "Le lobbying cherche à influencer une décision publique.",
+    "Il peut apporter expertise et informations.",
+    "L’opacité et l’accès inégal peuvent créer des conflits d’intérêts.",
+    "Les règles de transparence varient selon les institutions."
+  ],
+  "sources": [
+    {
+      "title": "Lobbying",
+      "publisher": "OECD",
+      "url": "https://www.oecd.org/en/topics/policy-issues/lobbying.html",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "EU Transparency Register",
+      "publisher": "European Union",
+      "url": "https://transparency-register.europa.eu/index_en",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Répertoire des représentants d’intérêts",
+      "publisher": "HATVP",
+      "url": "https://www.hatvp.fr/le-repertoire/",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "lobbying-representation-interets-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel terme désigne l’activité visant à influencer les décisions publiques au nom d’intérêts organisés ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Lobbying"
+        },
+        {
+          "id": "b",
+          "text": "Arbitrage"
+        },
+        {
+          "id": "c",
+          "text": "Scrutin"
+        },
+        {
+          "id": "d",
+          "text": "Référendum"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Réponse attendue : Lobbying. Entreprises, syndicats, associations et ONG transmettent aux décideurs informations, arguments et demandes. Cette activité peut enrichir la décision, mais un accès inégal, un financement opaque ou des conflits d’intérêts créent des risques de capture. Les registres de représentants d’intérêts, déclarations de rencontres et codes de conduite visent à rendre les pratiques plus transparentes."
+    },
+    {
+      "slug": "lobbying-representation-interets-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Le lobbying cherche à influencer une décision publique.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Entreprises, syndicats, associations et ONG transmettent aux décideurs informations, arguments et demandes. Cette activité peut enrichir la décision, mais un accès inégal, un financement opaque ou des conflits d’intérêts créent des risques de capture. Les registres de représentants d’intérêts, déclarations de rencontres et codes de conduite visent à rendre les pratiques plus transparentes."
+    },
+    {
+      "slug": "lobbying-representation-interets-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel terme désigne l’activité visant à influencer les décisions publiques au nom d’intérêts organisés ?",
+      "solution": {
+        "accepted_answers": [
+          "Lobbying"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Lobbying. Entreprises, syndicats, associations et ONG transmettent aux décideurs informations, arguments et demandes. Cette activité peut enrichir la décision, mais un accès inégal, un financement opaque ou des conflits d’intérêts créent des risques de capture. Les registres de représentants d’intérêts, déclarations de rencontres et codes de conduite visent à rendre les pratiques plus transparentes."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

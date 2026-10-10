@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.0",
+  "slug": "cellule-organites-fonctions",
+  "title": "La cellule et ses principaux organites",
+  "domain": "Sciences",
+  "theme": "Sciences fondamentales",
+  "chapter": "Principes et méthodes scientifiques",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "La cellule est l’unité de base du vivant ; ses structures spécialisées assurent des fonctions différentes selon le type cellulaire.",
+  "explanation": "La membrane délimite la cellule, le cytoplasme accueille de nombreuses réactions et l’ADN porte l’information génétique. Les cellules eucaryotes possèdent notamment un noyau et des organites comme les mitochondries ; les cellules procaryotes ont une organisation différente.",
+  "context": "La théorie cellulaire relie l’organisation microscopique à la diversité du vivant.",
+  "why_it_matters": "La théorie cellulaire relie l’organisation microscopique à la diversité du vivant.",
+  "key_points": [
+    "La membrane délimite la cellule, le cytoplasme accueille de nombreuses réactions et l’ADN porte l’information génétique.",
+    "Les cellules eucaryotes possèdent notamment un noyau et des organites comme les mitochondries ; les cellules procaryotes ont une organisation différente.",
+    "La théorie cellulaire relie l’organisation microscopique à la diversité du vivant."
+  ],
+  "sources": [
+    {
+      "publisher": "NHGRI",
+      "title": "Deoxyribonucleic Acid (DNA) Fact Sheet — DNA in nucleus",
+      "url": "https://www.genome.gov/about-genomics/fact-sheets/Deoxyribonucleic-Acid-Fact-Sheet",
+      "accessed_at": "2026-10-10"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "cellule-organites-fonctions-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel compartiment contient notamment l’ADN dans une cellule eucaryote ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Membrane plasmique"
+        },
+        {
+          "id": "b",
+          "text": "Ribosome"
+        },
+        {
+          "id": "c",
+          "text": "Noyau"
+        },
+        {
+          "id": "d",
+          "text": "Lysosome"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "c"
+      },
+      "correction": "Réponse attendue : Noyau. La membrane délimite la cellule, le cytoplasme accueille de nombreuses réactions et l’ADN porte l’information génétique. Les cellules eucaryotes possèdent notamment un noyau et des organites comme les mitochondries ; les cellules procaryotes ont une organisation différente."
+    },
+    {
+      "slug": "cellule-organites-fonctions-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : La cellule est l’unité de base du vivant ; ses structures spécialisées assurent des fonctions différentes selon le type cellulaire.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. La membrane délimite la cellule, le cytoplasme accueille de nombreuses réactions et l’ADN porte l’information génétique. Les cellules eucaryotes possèdent notamment un noyau et des organites comme les mitochondries ; les cellules procaryotes ont une organisation différente."
+    },
+    {
+      "slug": "cellule-organites-fonctions-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel compartiment contient notamment l’ADN dans une cellule eucaryote ?",
+      "solution": {
+        "accepted_answers": [
+          "Noyau"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Noyau. La membrane délimite la cellule, le cytoplasme accueille de nombreuses réactions et l’ADN porte l’information génétique. Les cellules eucaryotes possèdent notamment un noyau et des organites comme les mitochondries ; les cellules procaryotes ont une organisation différente."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

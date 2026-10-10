@@ -1,0 +1,104 @@
+{
+  "slug": "mecanismes-panique-bancaire",
+  "title": "Les mécanismes d’une panique bancaire",
+  "domain": "Économie",
+  "theme": "Monnaie et finance",
+  "chapter": "Banques et stabilité financière",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 4,
+  "importance": 4,
+  "core_idea": "Une panique bancaire survient lorsque de nombreux déposants cherchent simultanément à retirer leurs fonds, ce qui peut mettre sous pression une banque qui ne conserve pas immédiatement en liquidités la totalité des dépôts.",
+  "explanation": "Les banques transforment une partie des dépôts à court terme en prêts souvent plus longs. Elles détiennent des liquidités et des actifs mobilisables, mais ne gardent généralement pas en caisse l’intégralité des dépôts. Si les clients craignent que la banque ne puisse pas rembourser tout le monde, chacun peut avoir intérêt à retirer son argent rapidement ; les retraits peuvent alors aggraver le problème. Une banque peut ainsi subir une crise de liquidité même si la valeur de ses actifs à long terme dépasse ses dettes, tandis qu’une insolvabilité signifie que ses pertes compromettent sa capacité à couvrir ses engagements. Les garanties de dépôts, la banque centrale et la supervision cherchent à limiter ces risques.",
+  "context": "Les paniques bancaires ont marqué l’histoire financière et ont contribué à la création de dispositifs de garantie des dépôts et de prêteur en dernier ressort.",
+  "why_it_matters": "Le phénomène montre comment la confiance et les anticipations collectives peuvent transformer une inquiétude en crise financière.",
+  "key_points": [
+    "Les dépôts sont exigibles rapidement alors que certains prêts bancaires sont à long terme.",
+    "Des retraits simultanés peuvent créer un problème de liquidité.",
+    "Liquidité insuffisante et insolvabilité sont deux problèmes distincts, même s’ils peuvent se renforcer.",
+    "Garanties de dépôts, supervision et interventions de la banque centrale visent à limiter les paniques."
+  ],
+  "memory_hook": "La peur de ne pas être remboursé peut pousser tout le monde à demander son argent en même temps.",
+  "common_misconception": {
+    "claim": "Toute banque qui connaît des retraits importants est nécessairement insolvable.",
+    "correction": "Elle peut être solvable mais manquer temporairement de liquidités ; il faut distinguer ces situations."
+  },
+  "sources": [
+    {
+      "title": "Bank runs",
+      "publisher": "Federal Reserve History",
+      "url": "https://www.federalreservehistory.org/essays/bank-panic-of-1930-31",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Deposit guarantee schemes",
+      "publisher": "European Commission",
+      "url": "https://finance.ec.europa.eu/banking/banking-regulation/deposit-guarantee-schemes_en",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Financial stability",
+      "publisher": "Banque de France",
+      "url": "https://www.banque-france.fr/fr/stabilite-financiere",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "mecanismes-panique-bancaire-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Comment appelle-t-on le phénomène où de nombreux déposants retirent simultanément leurs fonds d’une banque ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Diversification"
+        },
+        {
+          "id": "b",
+          "text": "Amortissement"
+        },
+        {
+          "id": "c",
+          "text": "Panique bancaire"
+        },
+        {
+          "id": "d",
+          "text": "Capitalisation"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "c"
+      },
+      "correction": "Réponse attendue : Panique bancaire. Les banques transforment une partie des dépôts à court terme en prêts souvent plus longs. Elles détiennent des liquidités et des actifs mobilisables, mais ne gardent généralement pas en caisse l’intégralité des dépôts. Si les clients craignent que la banque ne puisse pas rembourser tout le monde, chacun peut avoir intérêt à retirer son argent rapidement ; les retraits peuvent alors aggraver le problème. Une banque peut ainsi subir une crise de liquidité même si la valeur de ses actifs à long terme dépasse ses dettes, tandis qu’une insolvabilité signifie que ses pertes compromettent sa capacité à couvrir ses engagements. Les garanties de dépôts, la banque centrale et la supervision cherchent à limiter ces risques."
+    },
+    {
+      "slug": "mecanismes-panique-bancaire-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Les dépôts sont exigibles rapidement alors que certains prêts bancaires sont à long terme.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Cette affirmation correspond à l’un des points essentiels de la fiche."
+    },
+    {
+      "slug": "mecanismes-panique-bancaire-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Comment appelle-t-on le phénomène où de nombreux déposants retirent simultanément leurs fonds d’une banque ?",
+      "solution": {
+        "accepted_answers": [
+          "Panique bancaire"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Panique bancaire. Les banques transforment une partie des dépôts à court terme en prêts souvent plus longs. Elles détiennent des liquidités et des actifs mobilisables, mais ne gardent généralement pas en caisse l’intégralité des dépôts. Si les clients craignent que la banque ne puisse pas rembourser tout le monde, chacun peut avoir intérêt à retirer son argent rapidement ; les retraits peuvent alors aggraver le problème. Une banque peut ainsi subir une crise de liquidité même si la valeur de ses actifs à long terme dépasse ses dettes, tandis qu’une insolvabilité signifie que ses pertes compromettent sa capacité à couvrir ses engagements. Les garanties de dépôts, la banque centrale et la supervision cherchent à limiter ces risques."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  },
+  "schema_version": "2.0"
+}

@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.0",
+  "slug": "metropolisation-fonctions-commandement",
+  "title": "La métropolisation et les fonctions de commandement",
+  "domain": "Géographie",
+  "theme": "Géographie générale",
+  "chapter": "Territoires, milieux et sociétés",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "La métropolisation est la concentration de populations, activités stratégiques et fonctions de décision dans les grandes villes et leurs réseaux.",
+  "explanation": "Les métropoles regroupent souvent sièges sociaux, universités, services spécialisés et infrastructures de transport. Cette concentration peut stimuler innovation et emplois, mais aussi renforcer les prix immobiliers et les écarts avec des territoires moins connectés.",
+  "context": "La métropolisation explique une partie de la hiérarchie urbaine contemporaine.",
+  "why_it_matters": "La métropolisation explique une partie de la hiérarchie urbaine contemporaine.",
+  "key_points": [
+    "Les métropoles regroupent souvent sièges sociaux, universités, services spécialisés et infrastructures de transport.",
+    "Cette concentration peut stimuler innovation et emplois, mais aussi renforcer les prix immobiliers et les écarts avec des territoires moins connectés.",
+    "La métropolisation explique une partie de la hiérarchie urbaine contemporaine."
+  ],
+  "sources": [
+    {
+      "title": "Métropolisation — définition",
+      "publisher": "ENS de Lyon — Géoconfluences",
+      "url": "https://geoconfluences.ens-lyon.fr/glossaire/metropolisation/%40%40openPDF?id=metropolisation&uid=9c233fadbb2a5784750f7042fe106f38",
+      "accessed_at": "2026-10-10"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "metropolisation-fonctions-commandement-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Comment appelle-t-on la concentration des fonctions de décision et d’activités stratégiques dans les grandes villes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Métropolisation"
+        },
+        {
+          "id": "b",
+          "text": "Désertification"
+        },
+        {
+          "id": "c",
+          "text": "Déforestation"
+        },
+        {
+          "id": "d",
+          "text": "Sédimentation"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Réponse attendue : Métropolisation. Les métropoles regroupent souvent sièges sociaux, universités, services spécialisés et infrastructures de transport. Cette concentration peut stimuler innovation et emplois, mais aussi renforcer les prix immobiliers et les écarts avec des territoires moins connectés."
+    },
+    {
+      "slug": "metropolisation-fonctions-commandement-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : La métropolisation est la concentration de populations, activités stratégiques et fonctions de décision dans les grandes villes et leurs réseaux.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Les métropoles regroupent souvent sièges sociaux, universités, services spécialisés et infrastructures de transport. Cette concentration peut stimuler innovation et emplois, mais aussi renforcer les prix immobiliers et les écarts avec des territoires moins connectés."
+    },
+    {
+      "slug": "metropolisation-fonctions-commandement-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Comment appelle-t-on la concentration des fonctions de décision et d’activités stratégiques dans les grandes villes ?",
+      "solution": {
+        "accepted_answers": [
+          "Métropolisation"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Métropolisation. Les métropoles regroupent souvent sièges sociaux, universités, services spécialisés et infrastructures de transport. Cette concentration peut stimuler innovation et emplois, mais aussi renforcer les prix immobiliers et les écarts avec des territoires moins connectés."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

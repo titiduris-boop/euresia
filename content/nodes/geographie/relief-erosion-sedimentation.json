@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.0",
+  "slug": "relief-erosion-sedimentation",
+  "title": "Érosion et sédimentation des paysages",
+  "domain": "Géographie",
+  "theme": "Géographie générale",
+  "chapter": "Territoires, milieux et sociétés",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "L’érosion arrache et transporte des matériaux, tandis que la sédimentation correspond à leur dépôt lorsque les conditions de transport changent.",
+  "explanation": "L’eau, le vent, la glace et la gravité transforment les reliefs. Les matériaux transportés peuvent se déposer dans les vallées, deltas, lacs ou océans. Les activités humaines modifient parfois fortement ces processus.",
+  "context": "Ces mécanismes expliquent la formation et l’évolution de nombreux paysages.",
+  "why_it_matters": "Ces mécanismes expliquent la formation et l’évolution de nombreux paysages.",
+  "key_points": [
+    "L’eau, le vent, la glace et la gravité transforment les reliefs.",
+    "Les matériaux transportés peuvent se déposer dans les vallées, deltas, lacs ou océans.",
+    "Les activités humaines modifient parfois fortement ces processus."
+  ],
+  "sources": [
+    {
+      "title": "Sedimentology: erosion, transportation and deposition",
+      "publisher": "U.S. Geological Survey",
+      "url": "https://www.usgs.gov/publications/sedimentology-general-introduction-and-definitions-fluvial-sediment-and-channel",
+      "accessed_at": "2026-10-10"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "relief-erosion-sedimentation-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel processus correspond au dépôt des matériaux transportés ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Érosion"
+        },
+        {
+          "id": "b",
+          "text": "Subduction"
+        },
+        {
+          "id": "c",
+          "text": "Sédimentation"
+        },
+        {
+          "id": "d",
+          "text": "Évaporation"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "c"
+      },
+      "correction": "Réponse attendue : Sédimentation. L’eau, le vent, la glace et la gravité transforment les reliefs. Les matériaux transportés peuvent se déposer dans les vallées, deltas, lacs ou océans. Les activités humaines modifient parfois fortement ces processus."
+    },
+    {
+      "slug": "relief-erosion-sedimentation-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : L’érosion arrache et transporte des matériaux, tandis que la sédimentation correspond à leur dépôt lorsque les conditions de transport changent.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. L’eau, le vent, la glace et la gravité transforment les reliefs. Les matériaux transportés peuvent se déposer dans les vallées, deltas, lacs ou océans. Les activités humaines modifient parfois fortement ces processus."
+    },
+    {
+      "slug": "relief-erosion-sedimentation-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel processus correspond au dépôt des matériaux transportés ?",
+      "solution": {
+        "accepted_answers": [
+          "Sédimentation"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Sédimentation. L’eau, le vent, la glace et la gravité transforment les reliefs. Les matériaux transportés peuvent se déposer dans les vallées, deltas, lacs ou océans. Les activités humaines modifient parfois fortement ces processus."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "schema_version": "2.0",
+  "slug": "atome-noyau-electrons",
+  "title": "La structure de l’atome",
+  "domain": "Sciences",
+  "theme": "Sciences fondamentales",
+  "chapter": "Principes et méthodes scientifiques",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Un atome possède un noyau contenant des protons et, selon l’isotope, des neutrons, entouré d’électrons ; son numéro atomique est le nombre de protons.",
+  "explanation": "Les atomes neutres ont autant d’électrons que de protons. Les isotopes d’un même élément possèdent le même nombre de protons mais un nombre de neutrons différent. Les électrons occupent des états quantifiés plutôt que des orbites planétaires classiques.",
+  "context": "La structure atomique explique les éléments chimiques et de nombreuses propriétés de la matière.",
+  "why_it_matters": "La structure atomique explique les éléments chimiques et de nombreuses propriétés de la matière.",
+  "key_points": [
+    "Les atomes neutres ont autant d’électrons que de protons.",
+    "Les isotopes d’un même élément possèdent le même nombre de protons mais un nombre de neutrons différent.",
+    "Les électrons occupent des états quantifiés plutôt que des orbites planétaires classiques."
+  ],
+  "sources": [
+    {
+      "publisher": "U.S. Department of Energy",
+      "title": "DOE Explains — Protons and atomic number",
+      "url": "https://www.energy.gov/science/doe-explainsprotons",
+      "accessed_at": "2026-10-10"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "atome-noyau-electrons-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Le numéro atomique est égal au nombre de quelles particules du noyau ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Neutrons"
+        },
+        {
+          "id": "b",
+          "text": "Électrons"
+        },
+        {
+          "id": "c",
+          "text": "Photons"
+        },
+        {
+          "id": "d",
+          "text": "Protons"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "d"
+      },
+      "correction": "Réponse attendue : Protons. Les atomes neutres ont autant d’électrons que de protons. Les isotopes d’un même élément possèdent le même nombre de protons mais un nombre de neutrons différent. Les électrons occupent des états quantifiés plutôt que des orbites planétaires classiques."
+    },
+    {
+      "slug": "atome-noyau-electrons-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Le numéro atomique d’un élément correspond au nombre de protons dans son noyau.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Le numéro atomique correspond au nombre de protons. Le noyau de l’hydrogène-1 ne contient aucun neutron, contrairement à la plupart des autres noyaux."
+    },
+    {
+      "slug": "atome-noyau-electrons-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Le numéro atomique est égal au nombre de quelles particules du noyau ?",
+      "solution": {
+        "accepted_answers": [
+          "Protons",
+          "Proton"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Protons. Les atomes neutres ont autant d’électrons que de protons. Les isotopes d’un même élément possèdent le même nombre de protons mais un nombre de neutrons différent. Les électrons occupent des états quantifiés plutôt que des orbites planétaires classiques."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

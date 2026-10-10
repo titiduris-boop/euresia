@@ -1,0 +1,104 @@
+{
+  "slug": "valeur-ajoutee-chiffre-affaires",
+  "title": "Valeur ajoutée et chiffre d’affaires : deux notions distinctes",
+  "domain": "Économie",
+  "theme": "Production et croissance",
+  "chapter": "Mesurer l’activité d’une entreprise",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 2,
+  "importance": 4,
+  "core_idea": "Le chiffre d’affaires mesure les ventes réalisées, tandis que la valeur ajoutée mesure la richesse créée par l’activité productive après déduction des consommations intermédiaires.",
+  "explanation": "Le chiffre d’affaires correspond généralement au montant des ventes de biens et services sur une période, hors taxes dans les usages comptables français courants. La valeur ajoutée se calcule en retranchant les consommations intermédiaires de la production : elle mesure la contribution propre de l’entreprise à la création de richesse. Une entreprise peut avoir un chiffre d’affaires élevé mais une valeur ajoutée relativement faible si elle achète beaucoup de biens et services à d’autres entreprises. La valeur ajoutée sert aussi de base à la mesure du PIB, qui agrège la valeur ajoutée créée dans l’économie en tenant compte des ajustements comptables nécessaires.",
+  "context": "Ces indicateurs sont employés en comptabilité d’entreprise et en comptabilité nationale, mais ils ne répondent pas à la même question.",
+  "why_it_matters": "La distinction évite de confondre le volume des ventes avec la richesse réellement créée par une organisation.",
+  "key_points": [
+    "Le chiffre d’affaires mesure les ventes sur une période.",
+    "La valeur ajoutée est la production diminuée des consommations intermédiaires.",
+    "Un chiffre d’affaires élevé n’implique pas nécessairement une forte valeur ajoutée.",
+    "La somme des valeurs ajoutées est un élément central du calcul du PIB."
+  ],
+  "memory_hook": "Ventes = chiffre d’affaires ; richesse créée après achats intermédiaires = valeur ajoutée.",
+  "common_misconception": {
+    "claim": "Le chiffre d’affaires correspond au bénéfice de l’entreprise.",
+    "correction": "Il ne déduit pas les coûts ; le bénéfice tient compte des charges et produits selon les règles comptables."
+  },
+  "sources": [
+    {
+      "title": "Définition de la valeur ajoutée",
+      "publisher": "INSEE",
+      "url": "https://www.insee.fr/fr/metadonnees/definition/c1354",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Chiffre d’affaires",
+      "publisher": "Bpifrance Création",
+      "url": "https://bpifrance-creation.fr/encyclopedie/gerer-lentreprise/comptabilite-gestion/chiffre-daffaires",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Gross domestic product (GDP)",
+      "publisher": "OECD Data",
+      "url": "https://www.oecd.org/en/data/indicators/gross-domestic-product-gdp.html",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "valeur-ajoutee-chiffre-affaires-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quelle grandeur mesure la richesse créée après déduction des consommations intermédiaires ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Chiffre d’affaires"
+        },
+        {
+          "id": "b",
+          "text": "Masse salariale"
+        },
+        {
+          "id": "c",
+          "text": "Valeur ajoutée"
+        },
+        {
+          "id": "d",
+          "text": "Dette"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "c"
+      },
+      "correction": "Réponse attendue : Valeur ajoutée. Le chiffre d’affaires correspond généralement au montant des ventes de biens et services sur une période, hors taxes dans les usages comptables français courants. La valeur ajoutée se calcule en retranchant les consommations intermédiaires de la production : elle mesure la contribution propre de l’entreprise à la création de richesse. Une entreprise peut avoir un chiffre d’affaires élevé mais une valeur ajoutée relativement faible si elle achète beaucoup de biens et services à d’autres entreprises. La valeur ajoutée sert aussi de base à la mesure du PIB, qui agrège la valeur ajoutée créée dans l’économie en tenant compte des ajustements comptables nécessaires."
+    },
+    {
+      "slug": "valeur-ajoutee-chiffre-affaires-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Le chiffre d’affaires mesure les ventes sur une période.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Cette affirmation correspond à l’un des points essentiels de la fiche."
+    },
+    {
+      "slug": "valeur-ajoutee-chiffre-affaires-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quelle grandeur mesure la richesse créée après déduction des consommations intermédiaires ?",
+      "solution": {
+        "accepted_answers": [
+          "Valeur ajoutée"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Valeur ajoutée. Le chiffre d’affaires correspond généralement au montant des ventes de biens et services sur une période, hors taxes dans les usages comptables français courants. La valeur ajoutée se calcule en retranchant les consommations intermédiaires de la production : elle mesure la contribution propre de l’entreprise à la création de richesse. Une entreprise peut avoir un chiffre d’affaires élevé mais une valeur ajoutée relativement faible si elle achète beaucoup de biens et services à d’autres entreprises. La valeur ajoutée sert aussi de base à la mesure du PIB, qui agrège la valeur ajoutée créée dans l’économie en tenant compte des ajustements comptables nécessaires."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  },
+  "schema_version": "2.0"
+}

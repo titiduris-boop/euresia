@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.0",
+  "slug": "deficit-public-dette-publique",
+  "title": "Déficit public et dette publique",
+  "domain": "Économie",
+  "theme": "Économie générale",
+  "chapter": "Comprendre les mécanismes économiques",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Le déficit public est un flux sur une période, tandis que la dette publique est un stock d’engagements accumulés.",
+  "explanation": "Un déficit apparaît lorsque les dépenses publiques dépassent les recettes sur une période. Il peut accroître la dette, mais la variation de dette dépend aussi d’autres opérations. Le ratio dette/PIB compare l’encours à la taille de l’économie et ne suffit pas seul à juger la soutenabilité.",
+  "context": "Cette distinction est indispensable pour comprendre les budgets et les débats de finances publiques.",
+  "why_it_matters": "Cette distinction est indispensable pour comprendre les budgets et les débats de finances publiques.",
+  "key_points": [
+    "Un déficit apparaît lorsque les dépenses publiques dépassent les recettes sur une période.",
+    "Il peut accroître la dette, mais la variation de dette dépend aussi d’autres opérations.",
+    "Le ratio dette/PIB compare l’encours à la taille de l’économie et ne suffit pas seul à juger la soutenabilité."
+  ],
+  "sources": [
+    {
+      "title": "Dette et déficit publics au sens de Maastricht",
+      "publisher": "Insee",
+      "url": "https://www.insee.fr/fr/statistiques/8988843",
+      "accessed_at": "2026-10-10"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "deficit-public-dette-publique-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. La dette publique est-elle un stock ou un flux ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Flux"
+        },
+        {
+          "id": "b",
+          "text": "Taux"
+        },
+        {
+          "id": "c",
+          "text": "Stock"
+        },
+        {
+          "id": "d",
+          "text": "Prix"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "c"
+      },
+      "correction": "Réponse attendue : Stock. Un déficit apparaît lorsque les dépenses publiques dépassent les recettes sur une période. Il peut accroître la dette, mais la variation de dette dépend aussi d’autres opérations. Le ratio dette/PIB compare l’encours à la taille de l’économie et ne suffit pas seul à juger la soutenabilité."
+    },
+    {
+      "slug": "deficit-public-dette-publique-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Le déficit public est un flux sur une période, tandis que la dette publique est un stock d’engagements accumulés.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Un déficit apparaît lorsque les dépenses publiques dépassent les recettes sur une période. Il peut accroître la dette, mais la variation de dette dépend aussi d’autres opérations. Le ratio dette/PIB compare l’encours à la taille de l’économie et ne suffit pas seul à juger la soutenabilité."
+    },
+    {
+      "slug": "deficit-public-dette-publique-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "La dette publique est-elle un stock ou un flux ?",
+      "solution": {
+        "accepted_answers": [
+          "Stock"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Stock. Un déficit apparaît lorsque les dépenses publiques dépassent les recettes sur une période. Il peut accroître la dette, mais la variation de dette dépend aussi d’autres opérations. Le ratio dette/PIB compare l’encours à la taille de l’économie et ne suffit pas seul à juger la soutenabilité."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

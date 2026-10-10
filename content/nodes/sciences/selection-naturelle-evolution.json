@@ -1,0 +1,87 @@
+{
+  "schema_version": "2.0",
+  "slug": "selection-naturelle-evolution",
+  "title": "Dérive génétique et sélection naturelle",
+  "domain": "Sciences",
+  "theme": "Biologie",
+  "chapter": "Évolution du vivant",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "La sélection naturelle et la dérive génétique peuvent modifier les fréquences des variantes héréditaires dans une population, mais la dérive désigne des fluctuations dues au hasard.",
+  "explanation": "La sélection naturelle dépend de différences de survie et de reproduction associées à des caractères héritables. La dérive génétique est un changement aléatoire de fréquence des allèles, particulièrement sensible dans de petites populations ; elle n'implique pas qu'une variante donne un avantage adaptatif.",
+  "context": "La sélection naturelle dépend de différences de survie et de reproduction associées à des caractères héritables. La dérive génétique est un changement aléatoire de fréquence des allèles, particulièrement sensible dans de petites populations ; elle n'implique pas qu'une variante donne un avantage adaptatif.",
+  "why_it_matters": "Cette distinction permet de comprendre une notion précise sans répéter un fait déjà évalué dans le catalogue.",
+  "key_points": [
+    "La sélection naturelle implique des différences de succès reproducteur.",
+    "La dérive génétique désigne une fluctuation aléatoire des fréquences des allèles.",
+    "La dérive génétique peut entraîner la disparition d'une variante sans sélection adaptative."
+  ],
+  "sources": [
+    {
+      "publisher": "National Human Genome Research Institute",
+      "title": "Genetic Drift — Talking Glossary",
+      "url": "https://www.genome.gov/genetics-glossary/Genetic-Drift",
+      "accessed_at": "2026-10-10"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "selection-naturelle-evolution-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Quel mécanisme évolutif peut faire varier les fréquences alléliques au hasard, surtout dans une petite population ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dérive génétique"
+        },
+        {
+          "id": "b",
+          "text": "Photosynthèse"
+        },
+        {
+          "id": "c",
+          "text": "Méiose"
+        },
+        {
+          "id": "d",
+          "text": "Sélection artificielle uniquement"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Réponse attendue : Dérive génétique. La sélection naturelle dépend de différences de survie et de reproduction associées à des caractères héritables. La dérive génétique est un changement aléatoire de fréquence des allèles, particulièrement sensible dans de petites populations ; elle n'implique pas qu'une variante donne un avantage adaptatif."
+    },
+    {
+      "slug": "selection-naturelle-evolution-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Toutes les modifications des fréquences alléliques sont obligatoirement dues à une sélection naturelle favorable.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. La sélection naturelle dépend de différences de survie et de reproduction associées à des caractères héritables. La dérive génétique est un changement aléatoire de fréquence des allèles, particulièrement sensible dans de petites populations ; elle n'implique pas qu'une variante donne un avantage adaptatif."
+    },
+    {
+      "slug": "selection-naturelle-evolution-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel mécanisme évolutif provoque des fluctuations aléatoires des fréquences des allèles ?",
+      "solution": {
+        "accepted_answers": [
+          "Dérive génétique",
+          "La dérive génétique"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Dérive génétique. La sélection naturelle dépend de différences de survie et de reproduction associées à des caractères héritables. La dérive génétique est un changement aléatoire de fréquence des allèles, particulièrement sensible dans de petites populations ; elle n'implique pas qu'une variante donne un avantage adaptatif."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

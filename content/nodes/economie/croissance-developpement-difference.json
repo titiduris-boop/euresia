@@ -1,0 +1,104 @@
+{
+  "slug": "croissance-developpement-difference",
+  "title": "La différence entre croissance et développement",
+  "domain": "Économie",
+  "theme": "Production et croissance",
+  "chapter": "Mesurer le progrès économique",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 2,
+  "importance": 5,
+  "core_idea": "La croissance économique désigne l’augmentation de la production, généralement mesurée par le PIB réel, alors que le développement renvoie à des transformations plus larges des conditions de vie et des capacités humaines.",
+  "explanation": "La croissance mesure une évolution quantitative de l’activité économique ; pour comparer les volumes produits dans le temps, on utilise le PIB en volume, corrigé de l’évolution des prix. Le développement est plus large : il inclut notamment la santé, l’éducation, les conditions de vie, les possibilités offertes aux personnes et certaines dimensions institutionnelles ou environnementales. Une croissance soutenue peut financer des services publics et améliorer le niveau de vie, mais ces résultats ne sont pas automatiques : ils dépendent de la répartition des revenus, des politiques publiques et des coûts sociaux ou écologiques. L’indice de développement humain combine trois dimensions principales : santé, éducation et niveau de vie.",
+  "context": "Les économistes et les organisations internationales distinguent depuis longtemps l’augmentation de la production de l’amélioration multidimensionnelle du bien-être.",
+  "why_it_matters": "Cette distinction aide à ne pas utiliser le PIB seul comme mesure complète du progrès d’une société.",
+  "key_points": [
+    "La croissance est l’augmentation de la production réelle sur une période.",
+    "Le développement comprend des dimensions économiques, sociales et humaines.",
+    "La croissance peut faciliter le développement sans le garantir automatiquement.",
+    "L’IDH complète le PIB par des indicateurs de santé et d’éducation."
+  ],
+  "memory_hook": "Croissance : produire plus ; développement : vivre mieux, au sens large.",
+  "common_misconception": {
+    "claim": "Si le PIB augmente, le bien-être de tous augmente nécessairement dans la même proportion.",
+    "correction": "Les effets dépendent notamment de la répartition, de l’accès aux services, de la santé, de l’éducation et des externalités."
+  },
+  "sources": [
+    {
+      "title": "Human Development Index (HDI)",
+      "publisher": "United Nations Development Programme",
+      "url": "https://hdr.undp.org/data-center/human-development-index",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "GDP and well-being",
+      "publisher": "OECD Better Life Initiative",
+      "url": "https://www.oecd.org/en/topics/measuring-well-being-and-progress.html",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "PIB - Croissance",
+      "publisher": "INSEE",
+      "url": "https://www.insee.fr/fr/information/2549709",
+      "accessed_at": "2026-10-10"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "croissance-developpement-difference-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel indicateur, corrigé de l’évolution des prix, mesure généralement la croissance de la production ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "PIB nominal"
+        },
+        {
+          "id": "b",
+          "text": "Taux de chômage"
+        },
+        {
+          "id": "c",
+          "text": "Indice des prix"
+        },
+        {
+          "id": "d",
+          "text": "PIB réel"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "d"
+      },
+      "correction": "Réponse attendue : PIB réel. La croissance mesure une évolution quantitative de l’activité économique ; pour comparer les volumes produits dans le temps, on utilise le PIB en volume, corrigé de l’évolution des prix. Le développement est plus large : il inclut notamment la santé, l’éducation, les conditions de vie, les possibilités offertes aux personnes et certaines dimensions institutionnelles ou environnementales. Une croissance soutenue peut financer des services publics et améliorer le niveau de vie, mais ces résultats ne sont pas automatiques : ils dépendent de la répartition des revenus, des politiques publiques et des coûts sociaux ou écologiques. L’indice de développement humain combine trois dimensions principales : santé, éducation et niveau de vie."
+    },
+    {
+      "slug": "croissance-developpement-difference-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : La croissance est l’augmentation de la production réelle sur une période.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Cette affirmation correspond à l’un des points essentiels de la fiche."
+    },
+    {
+      "slug": "croissance-developpement-difference-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel indicateur, corrigé de l’évolution des prix, mesure généralement la croissance de la production ?",
+      "solution": {
+        "accepted_answers": [
+          "PIB réel"
+        ],
+        "answer_kind": "acronym"
+      },
+      "correction": "Réponse attendue : PIB réel. La croissance mesure une évolution quantitative de l’activité économique ; pour comparer les volumes produits dans le temps, on utilise le PIB en volume, corrigé de l’évolution des prix. Le développement est plus large : il inclut notamment la santé, l’éducation, les conditions de vie, les possibilités offertes aux personnes et certaines dimensions institutionnelles ou environnementales. Une croissance soutenue peut financer des services publics et améliorer le niveau de vie, mais ces résultats ne sont pas automatiques : ils dépendent de la répartition des revenus, des politiques publiques et des coûts sociaux ou écologiques. L’indice de développement humain combine trois dimensions principales : santé, éducation et niveau de vie."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  },
+  "schema_version": "2.0"
+}

@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.0",
+  "slug": "photosynthese-respiration-cellulaire",
+  "title": "Photosynthèse et respiration cellulaire",
+  "domain": "Sciences",
+  "theme": "Sciences fondamentales",
+  "chapter": "Principes et méthodes scientifiques",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "La photosynthèse convertit l’énergie lumineuse en énergie chimique stockée, tandis que la respiration cellulaire libère l’énergie utilisable à partir de molécules organiques.",
+  "explanation": "Chez les plantes, la photosynthèse utilise lumière, eau et dioxyde de carbone pour produire des composés organiques et libérer de l’oxygène. La respiration utilise des molécules organiques pour fournir de l’énergie aux cellules. Les deux processus sont liés mais ne sont pas de simples inverses en toutes circonstances.",
+  "context": "Ces mécanismes soutiennent les chaînes alimentaires et les cycles du carbone et de l’oxygène.",
+  "why_it_matters": "Ces mécanismes soutiennent les chaînes alimentaires et les cycles du carbone et de l’oxygène.",
+  "key_points": [
+    "Chez les plantes, la photosynthèse utilise lumière, eau et dioxyde de carbone pour produire des composés organiques et libérer de l’oxygène.",
+    "La respiration utilise des molécules organiques pour fournir de l’énergie aux cellules.",
+    "Les deux processus sont liés mais ne sont pas de simples inverses en toutes circonstances."
+  ],
+  "sources": [
+    {
+      "publisher": "OpenStax",
+      "title": "Biology 2e — Using Light Energy to Make Organic Molecules",
+      "url": "https://openstax.org/books/biology-2e/pages/8-3-using-light-energy-to-make-organic-molecules",
+      "accessed_at": "2026-10-10"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "photosynthese-respiration-cellulaire-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel processus convertit l’énergie lumineuse en énergie chimique stockée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Photosynthèse"
+        },
+        {
+          "id": "b",
+          "text": "Respiration cellulaire"
+        },
+        {
+          "id": "c",
+          "text": "Fermentation"
+        },
+        {
+          "id": "d",
+          "text": "Digestion"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Réponse attendue : Photosynthèse. Chez les plantes, la photosynthèse utilise lumière, eau et dioxyde de carbone pour produire des composés organiques et libérer de l’oxygène. La respiration utilise des molécules organiques pour fournir de l’énergie aux cellules. Les deux processus sont liés mais ne sont pas de simples inverses en toutes circonstances."
+    },
+    {
+      "slug": "photosynthese-respiration-cellulaire-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : La photosynthèse convertit l’énergie lumineuse en énergie chimique stockée, tandis que la respiration cellulaire libère l’énergie utilisable à partir de molécules organiques.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Chez les plantes, la photosynthèse utilise lumière, eau et dioxyde de carbone pour produire des composés organiques et libérer de l’oxygène. La respiration utilise des molécules organiques pour fournir de l’énergie aux cellules. Les deux processus sont liés mais ne sont pas de simples inverses en toutes circonstances."
+    },
+    {
+      "slug": "photosynthese-respiration-cellulaire-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel processus convertit l’énergie lumineuse en énergie chimique stockée ?",
+      "solution": {
+        "accepted_answers": [
+          "Photosynthèse"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Photosynthèse. Chez les plantes, la photosynthèse utilise lumière, eau et dioxyde de carbone pour produire des composés organiques et libérer de l’oxygène. La respiration utilise des molécules organiques pour fournir de l’énergie aux cellules. Les deux processus sont liés mais ne sont pas de simples inverses en toutes circonstances."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

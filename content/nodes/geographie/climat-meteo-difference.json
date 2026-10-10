@@ -1,0 +1,99 @@
+{
+  "schema_version": "2.0",
+  "slug": "climat-meteo-difference",
+  "title": "Météo et climat : quelle différence ?",
+  "domain": "Géographie",
+  "theme": "Climatologie",
+  "chapter": "Comprendre le climat",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "La météo décrit l’état de l’atmosphère à court terme, tandis que le climat caractérise les statistiques météorologiques sur de longues périodes.",
+  "explanation": "Une prévision météo porte sur les prochains jours et des variables comme la température, les précipitations ou le vent. Le climat décrit les moyennes, la variabilité et les extrêmes sur de longues périodes, souvent à partir de normales de 30 ans. Un jour froid ne réfute donc pas à lui seul une tendance au réchauffement ; un épisode chaud isolé ne suffit pas non plus à démontrer un changement climatique.",
+  "context": "Cette distinction évite de confondre événement ponctuel et tendance à long terme.",
+  "why_it_matters": "Cette distinction évite de confondre événement ponctuel et tendance à long terme.",
+  "key_points": [
+    "La météo concerne les échéances courtes.",
+    "Le climat repose sur des statistiques de long terme.",
+    "Les normales climatiques sont souvent calculées sur 30 ans.",
+    "Un événement isolé ne confirme ni ne réfute une tendance."
+  ],
+  "sources": [
+    {
+      "title": "Climate",
+      "publisher": "World Meteorological Organization",
+      "url": "https://wmo.int/topics/climate",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "What is climate change?",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/climate-change/what-is-climate-change/",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Climate normals",
+      "publisher": "NOAA",
+      "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "climat-meteo-difference-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quelle notion décrit l’état de l’atmosphère à court terme : la météo ou le climat ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Météo"
+        },
+        {
+          "id": "b",
+          "text": "Climat"
+        },
+        {
+          "id": "c",
+          "text": "Latitude"
+        },
+        {
+          "id": "d",
+          "text": "Relief"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Réponse attendue : Météo. Une prévision météo porte sur les prochains jours et des variables comme la température, les précipitations ou le vent. Le climat décrit les moyennes, la variabilité et les extrêmes sur de longues périodes, souvent à partir de normales de 30 ans. Un jour froid ne réfute donc pas à lui seul une tendance au réchauffement ; un épisode chaud isolé ne suffit pas non plus à démontrer un changement climatique."
+    },
+    {
+      "slug": "climat-meteo-difference-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : La météo concerne les échéances courtes.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Une prévision météo porte sur les prochains jours et des variables comme la température, les précipitations ou le vent. Le climat décrit les moyennes, la variabilité et les extrêmes sur de longues périodes, souvent à partir de normales de 30 ans. Un jour froid ne réfute donc pas à lui seul une tendance au réchauffement ; un épisode chaud isolé ne suffit pas non plus à démontrer un changement climatique."
+    },
+    {
+      "slug": "climat-meteo-difference-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quelle notion décrit l’état de l’atmosphère à court terme : la météo ou le climat ?",
+      "solution": {
+        "accepted_answers": [
+          "Météo"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Météo. Une prévision météo porte sur les prochains jours et des variables comme la température, les précipitations ou le vent. Le climat décrit les moyennes, la variabilité et les extrêmes sur de longues périodes, souvent à partir de normales de 30 ans. Un jour froid ne réfute donc pas à lui seul une tendance au réchauffement ; un épisode chaud isolé ne suffit pas non plus à démontrer un changement climatique."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

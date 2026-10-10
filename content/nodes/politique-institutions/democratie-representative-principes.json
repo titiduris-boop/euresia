@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.0",
+  "slug": "democratie-representative-principes",
+  "title": "La démocratie représentative",
+  "domain": "Politique & Institutions",
+  "theme": "Institutions et vie publique",
+  "chapter": "Comprendre les pouvoirs et les règles collectives",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Dans une démocratie représentative, les citoyens choisissent des représentants chargés de prendre des décisions publiques dans un cadre juridique et électoral.",
+  "explanation": "Les élections permettent l’alternance et la responsabilité politique, mais la qualité démocratique dépend aussi des libertés, de l’information, du pluralisme et de l’État de droit. Les dispositifs participatifs peuvent compléter la représentation sans s’y substituer nécessairement.",
+  "context": "La démocratie ne se réduit pas au seul fait d’organiser des élections.",
+  "why_it_matters": "La démocratie ne se réduit pas au seul fait d’organiser des élections.",
+  "key_points": [
+    "Les élections permettent l’alternance et la responsabilité politique, mais la qualité démocratique dépend aussi des libertés, de l’information, du pluralisme et de l’État de droit.",
+    "Les dispositifs participatifs peuvent compléter la représentation sans s’y substituer nécessairement.",
+    "La démocratie ne se réduit pas au seul fait d’organiser des élections."
+  ],
+  "sources": [
+    {
+      "publisher": "Vie publique",
+      "title": "Comment définir le Parlement ? Représentation des citoyens",
+      "url": "https://www.vie-publique.fr/fiches/19485-comment-definir-le-parlement",
+      "accessed_at": "2026-10-10"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "democratie-representative-principes-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Dans quel type de démocratie les citoyens élisent-ils des représentants chargés de décider ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Démocratie représentative"
+        },
+        {
+          "id": "b",
+          "text": "Démocratie directe"
+        },
+        {
+          "id": "c",
+          "text": "Monarchie absolue"
+        },
+        {
+          "id": "d",
+          "text": "Oligarchie héréditaire"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Réponse attendue : Démocratie représentative. Les élections permettent l’alternance et la responsabilité politique, mais la qualité démocratique dépend aussi des libertés, de l’information, du pluralisme et de l’État de droit. Les dispositifs participatifs peuvent compléter la représentation sans s’y substituer nécessairement."
+    },
+    {
+      "slug": "democratie-representative-principes-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Dans une démocratie représentative, les citoyens choisissent des représentants chargés de prendre des décisions publiques dans un cadre juridique et électoral.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Les élections permettent l’alternance et la responsabilité politique, mais la qualité démocratique dépend aussi des libertés, de l’information, du pluralisme et de l’État de droit. Les dispositifs participatifs peuvent compléter la représentation sans s’y substituer nécessairement."
+    },
+    {
+      "slug": "democratie-representative-principes-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Dans quel type de démocratie les citoyens élisent-ils des représentants chargés de décider ?",
+      "solution": {
+        "accepted_answers": [
+          "Démocratie représentative"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Démocratie représentative. Les élections permettent l’alternance et la responsabilité politique, mais la qualité démocratique dépend aussi des libertés, de l’information, du pluralisme et de l’État de droit. Les dispositifs participatifs peuvent compléter la représentation sans s’y substituer nécessairement."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

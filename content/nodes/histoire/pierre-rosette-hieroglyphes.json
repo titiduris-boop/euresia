@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.0",
+  "slug": "pierre-rosette-hieroglyphes",
+  "title": "Pierre de Rosette",
+  "domain": "Histoire",
+  "theme": "Histoire",
+  "chapter": "Notions fondamentales",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "La pierre de Rosette a contribué au déchiffrement des hiéroglyphes grâce à un texte inscrit en plusieurs écritures.",
+  "explanation": "Elle présente notamment des inscriptions hiéroglyphiques, démotiques et grecques, utiles aux travaux de Champollion.",
+  "context": "Pierre de Rosette : notion utile pour distinguer des phénomènes ou des situations particulières dans le domaine Histoire.",
+  "why_it_matters": "Maîtriser pierre de rosette permet de répondre à des questions de compréhension sans confondre cette notion avec une notion voisine.",
+  "key_points": [
+    "La pierre présente des inscriptions en hiéroglyphes, démotique et grec ancien.",
+    "Le texte plurilingue a facilité le déchiffrement de l'écriture égyptienne.",
+    "Elle a été découverte en 1799."
+  ],
+  "sources": [
+    {
+      "title": "Everything you ever wanted to know about the Rosetta Stone",
+      "publisher": "British Museum",
+      "url": "https://www.britishmuseum.org/collection/object/Y_EA24",
+      "accessed_at": "2026-10-10"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "pierre-rosette-hieroglyphes-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Quelle écriture apparaît sur la pierre de Rosette aux côtés des hiéroglyphes et du démotique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Latin"
+        },
+        {
+          "id": "b",
+          "text": "Sumérien"
+        },
+        {
+          "id": "c",
+          "text": "Grec ancien"
+        },
+        {
+          "id": "d",
+          "text": "Araméen"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "c"
+      },
+      "correction": "Réponse attendue : Grec ancien. Elle présente notamment des inscriptions hiéroglyphiques, démotiques et grecques, utiles aux travaux de Champollion."
+    },
+    {
+      "slug": "pierre-rosette-hieroglyphes-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : La pierre de Rosette porte un décret de l'époque du pharaon Ptolémée V.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Les trois versions du texte gravé sur la pierre correspondent à un décret sacerdotal de 196 av. J.-C., sous le règne de Ptolémée V."
+    },
+    {
+      "slug": "pierre-rosette-hieroglyphes-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel objet découvert en 1799 a aidé à déchiffrer les hiéroglyphes égyptiens ?",
+      "solution": {
+        "accepted_answers": [
+          "Pierre de Rosette"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Pierre de Rosette. Elle présente notamment des inscriptions hiéroglyphiques, démotiques et grecques, utiles aux travaux de Champollion."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

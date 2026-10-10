@@ -1,0 +1,99 @@
+{
+  "schema_version": "2.0",
+  "slug": "union-europeenne-commission-parlement-conseil",
+  "title": "Commission, Parlement et Conseil de l’Union européenne",
+  "domain": "Politique & Institutions",
+  "theme": "Institutions européennes",
+  "chapter": "Fonctionnement de l’UE",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Dans l’Union européenne, la Commission propose généralement les textes législatifs, tandis que le Parlement européen et le Conseil de l’UE les examinent et les adoptent le plus souvent ensemble.",
+  "explanation": "La Commission défend l’intérêt général de l’Union et dispose, dans la plupart des domaines, de l’initiative législative. Le Parlement européen est élu directement et représente les citoyens ; le Conseil de l’UE réunit les ministres des États membres selon le sujet. Dans la procédure ordinaire, Parlement et Conseil doivent généralement s’accorder. Le Conseil européen fixe les grandes orientations et ne doit pas être confondu avec le Conseil de l’UE.",
+  "context": "Ces distinctions évitent de confondre des institutions aux noms proches.",
+  "why_it_matters": "Ces distinctions évitent de confondre des institutions aux noms proches.",
+  "key_points": [
+    "La Commission propose généralement les textes.",
+    "Le Parlement européen représente les citoyens et est élu directement.",
+    "Le Conseil de l’UE réunit les ministres des États membres.",
+    "Le Conseil européen fixe les grandes orientations politiques."
+  ],
+  "sources": [
+    {
+      "title": "EU institutions and bodies",
+      "publisher": "European Union",
+      "url": "https://european-union.europa.eu/institutions-law-budget/institutions-and-bodies_en",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Ordinary legislative procedure",
+      "publisher": "European Parliament",
+      "url": "https://www.europarl.europa.eu/olp/en/ordinary-legislative-procedure/overview",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "The European Commission",
+      "publisher": "European Commission",
+      "url": "https://commission.europa.eu/about/organisation_en",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "union-europeenne-commission-parlement-conseil-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quelle institution européenne possède généralement l’initiative législative ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Conseil européen"
+        },
+        {
+          "id": "b",
+          "text": "Banque centrale européenne"
+        },
+        {
+          "id": "c",
+          "text": "Cour de justice de l’Union européenne"
+        },
+        {
+          "id": "d",
+          "text": "Commission européenne"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "d"
+      },
+      "correction": "Réponse attendue : Commission européenne. La Commission défend l’intérêt général de l’Union et dispose, dans la plupart des domaines, de l’initiative législative. Le Parlement européen est élu directement et représente les citoyens ; le Conseil de l’UE réunit les ministres des États membres selon le sujet. Dans la procédure ordinaire, Parlement et Conseil doivent généralement s’accorder. Le Conseil européen fixe les grandes orientations et ne doit pas être confondu avec le Conseil de l’UE."
+    },
+    {
+      "slug": "union-europeenne-commission-parlement-conseil-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : La Commission propose généralement les textes.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. La Commission défend l’intérêt général de l’Union et dispose, dans la plupart des domaines, de l’initiative législative. Le Parlement européen est élu directement et représente les citoyens ; le Conseil de l’UE réunit les ministres des États membres selon le sujet. Dans la procédure ordinaire, Parlement et Conseil doivent généralement s’accorder. Le Conseil européen fixe les grandes orientations et ne doit pas être confondu avec le Conseil de l’UE."
+    },
+    {
+      "slug": "union-europeenne-commission-parlement-conseil-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quelle institution européenne possède généralement l’initiative législative ?",
+      "solution": {
+        "accepted_answers": [
+          "Commission européenne"
+        ],
+        "answer_kind": "name"
+      },
+      "correction": "Réponse attendue : Commission européenne. La Commission défend l’intérêt général de l’Union et dispose, dans la plupart des domaines, de l’initiative législative. Le Parlement européen est élu directement et représente les citoyens ; le Conseil de l’UE réunit les ministres des États membres selon le sujet. Dans la procédure ordinaire, Parlement et Conseil doivent généralement s’accorder. Le Conseil européen fixe les grandes orientations et ne doit pas être confondu avec le Conseil de l’UE."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}

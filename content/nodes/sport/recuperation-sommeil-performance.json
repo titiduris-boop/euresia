@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.0",
+  "slug": "recuperation-sommeil-performance",
+  "title": "Sommeil et récupération de la performance",
+  "domain": "Sport",
+  "theme": "Culture sportive",
+  "chapter": "Règles, histoire et performance",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Le sommeil contribue à la récupération physique et cognitive, à l’apprentissage moteur et à la régulation de nombreux processus physiologiques.",
+  "explanation": "Les besoins varient selon l’âge, la charge d’entraînement et les individus. Le sommeil insuffisant peut altérer attention, humeur et capacité de récupération. Les stratégies doivent considérer régularité, environnement et contraintes de vie plutôt que rechercher une seule durée universelle.",
+  "context": "La récupération fait partie de l’entraînement et pas seulement du temps hors activité.",
+  "why_it_matters": "La récupération fait partie de l’entraînement et pas seulement du temps hors activité.",
+  "key_points": [
+    "Les besoins varient selon l’âge, la charge d’entraînement et les individus.",
+    "Le sommeil insuffisant peut altérer attention, humeur et capacité de récupération.",
+    "Les stratégies doivent considérer régularité, environnement et contraintes de vie plutôt que rechercher une seule durée universelle."
+  ],
+  "sources": [
+    {
+      "publisher": "PubMed / Neurology Clinics",
+      "title": "Sleep, Recovery, and Performance in Sports",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28673415/",
+      "accessed_at": "2026-10-10"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "recuperation-sommeil-performance-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quelle période quotidienne de repos contribue à la récupération physique et à l’apprentissage moteur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Veille prolongée"
+        },
+        {
+          "id": "b",
+          "text": "Compétition"
+        },
+        {
+          "id": "c",
+          "text": "Surcharge"
+        },
+        {
+          "id": "d",
+          "text": "Sommeil"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "d"
+      },
+      "correction": "Réponse attendue : Sommeil. Les besoins varient selon l’âge, la charge d’entraînement et les individus. Le sommeil insuffisant peut altérer attention, humeur et capacité de récupération. Les stratégies doivent considérer régularité, environnement et contraintes de vie plutôt que rechercher une seule durée universelle."
+    },
+    {
+      "slug": "recuperation-sommeil-performance-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Le sommeil contribue à la récupération physique et cognitive, à l’apprentissage moteur et à la régulation de nombreux processus physiologiques.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Les besoins varient selon l’âge, la charge d’entraînement et les individus. Le sommeil insuffisant peut altérer attention, humeur et capacité de récupération. Les stratégies doivent considérer régularité, environnement et contraintes de vie plutôt que rechercher une seule durée universelle."
+    },
+    {
+      "slug": "recuperation-sommeil-performance-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quelle période quotidienne de repos contribue à la récupération physique et à l’apprentissage moteur ?",
+      "solution": {
+        "accepted_answers": [
+          "Sommeil"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Sommeil. Les besoins varient selon l’âge, la charge d’entraînement et les individus. Le sommeil insuffisant peut altérer attention, humeur et capacité de récupération. Les stratégies doivent considérer régularité, environnement et contraintes de vie plutôt que rechercher une seule durée universelle."
+    }
+  ],
+  "editorial_review": {
+    "status": "approved",
+    "reviewed_by": "ChatGPT - revue editoriale assistee IA Euresia",
+    "reviewed_at": "2026-10-10"
+  }
+}
