@@ -1,40 +1,28 @@
 {
   "schema_version": "2.0",
   "slug": "externalites-couts-sociaux",
-  "title": "Les externalités et les coûts sociaux",
+  "title": "Coûts sociaux d'une externalité négative",
   "domain": "Économie",
   "theme": "Économie générale",
   "chapter": "Comprendre les mécanismes économiques",
   "knowledge_type": "CONCEPT",
   "difficulty": 3,
   "importance": 4,
-  "core_idea": "Une externalité existe lorsqu’une activité affecte des tiers sans que cet effet soit entièrement reflété dans le prix de marché.",
-  "explanation": "La pollution peut imposer des coûts à des personnes non impliquées dans la transaction ; la vaccination ou l’éducation peuvent produire des bénéfices pour autrui. Taxes, normes, subventions ou droits échangeables sont des réponses possibles, selon le contexte.",
-  "context": "La notion explique pourquoi un marché peut produire une quantité différente de celle qui serait socialement souhaitable.",
-  "why_it_matters": "La notion explique pourquoi un marché peut produire une quantité différente de celle qui serait socialement souhaitable.",
+  "core_idea": "En présence d'une externalité négative comme la pollution, le coût social de la production comprend le coût privé supporté par le producteur et les coûts externes imposés à des tiers.",
+  "explanation": "Si une entreprise supporte 100 euros de coûts privés et cause 30 euros de dommages externes, le coût social atteint 130 euros dans cet exemple. Le prix de marché ne reflète pas nécessairement la totalité des dommages causés à des tiers.",
+  "context": "Si une entreprise supporte 100 euros de coûts privés et cause 30 euros de dommages externes, le coût social atteint 130 euros dans cet exemple. Le prix de marché ne reflète pas nécessairement la totalité des dommages causés à des tiers.",
+  "why_it_matters": "Cette distinction permet de comprendre une notion précise sans répéter un fait déjà évalué dans le catalogue.",
   "key_points": [
-    "La pollution peut imposer des coûts à des personnes non impliquées dans la transaction ; la vaccination ou l’éducation peuvent produire des bénéfices pour autrui.",
-    "Taxes, normes, subventions ou droits échangeables sont des réponses possibles, selon le contexte.",
-    "La notion explique pourquoi un marché peut produire une quantité différente de celle qui serait socialement souhaitable."
+    "Les coûts privés sont supportés directement par le producteur.",
+    "Les coûts externes peuvent toucher des tiers, par exemple en cas de pollution.",
+    "Le coût social est la somme des coûts privés et des coûts externes dans le modèle étudié."
   ],
   "sources": [
     {
-      "title": "Economics and finance topics",
-      "publisher": "International Monetary Fund",
-      "url": "https://www.imf.org/en/Topics",
-      "accessed_at": "2026-10-09"
-    },
-    {
-      "title": "Economy",
-      "publisher": "World Bank",
-      "url": "https://www.worldbank.org/en/topic",
-      "accessed_at": "2026-10-09"
-    },
-    {
-      "title": "Economy and finance",
-      "publisher": "OECD",
-      "url": "https://www.oecd.org/en/topics/economy.html",
-      "accessed_at": "2026-10-09"
+      "publisher": "OpenStax",
+      "title": "Principles of Microeconomics 3e — The Economics of Pollution",
+      "url": "https://openstax.org/books/principles-microeconomics-3e/pages/12-1-the-economics-of-pollution",
+      "accessed_at": "2026-10-10"
     }
   ],
   "interactions": [
@@ -42,52 +30,53 @@
       "slug": "externalites-couts-sociaux-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel terme désigne l’effet d’une activité sur des tiers qui n’est pas entièrement reflété dans son prix ?",
+      "prompt": "Une production coûte 100 € à une entreprise et cause 30 € de dommages externes. Quel est son coût social total ?",
       "options": [
         {
           "id": "a",
-          "text": "Inflation"
+          "text": "70 €"
         },
         {
           "id": "b",
-          "text": "Productivité"
+          "text": "100 €"
         },
         {
           "id": "c",
-          "text": "Amortissement"
+          "text": "130 €"
         },
         {
           "id": "d",
-          "text": "Externalité"
+          "text": "300 €"
         }
       ],
       "solution": {
-        "correct_option_id": "d"
+        "correct_option_id": "c"
       },
-      "correction": "Réponse attendue : Externalité. La pollution peut imposer des coûts à des personnes non impliquées dans la transaction ; la vaccination ou l’éducation peuvent produire des bénéfices pour autrui. Taxes, normes, subventions ou droits échangeables sont des réponses possibles, selon le contexte."
+      "correction": "Réponse attendue : 130 €. Si une entreprise supporte 100 euros de coûts privés et cause 30 euros de dommages externes, le coût social atteint 130 euros dans cet exemple. Le prix de marché ne reflète pas nécessairement la totalité des dommages causés à des tiers."
     },
     {
       "slug": "externalites-couts-sociaux-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Une externalité existe lorsqu’une activité affecte des tiers sans que cet effet soit entièrement reflété dans le prix de marché.",
+      "prompt": "Vrai ou faux : Lorsqu'une externalité négative existe, le coût social peut dépasser le coût privé.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. La pollution peut imposer des coûts à des personnes non impliquées dans la transaction ; la vaccination ou l’éducation peuvent produire des bénéfices pour autrui. Taxes, normes, subventions ou droits échangeables sont des réponses possibles, selon le contexte."
+      "correction": "Vrai. Si une entreprise supporte 100 euros de coûts privés et cause 30 euros de dommages externes, le coût social atteint 130 euros dans cet exemple. Le prix de marché ne reflète pas nécessairement la totalité des dommages causés à des tiers."
     },
     {
       "slug": "externalites-couts-sociaux-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel terme désigne l’effet d’une activité sur des tiers qui n’est pas entièrement reflété dans son prix ?",
+      "prompt": "Quel nom donne-t-on à la somme du coût privé et des coûts externes d'une production ?",
       "solution": {
         "accepted_answers": [
-          "Externalité"
+          "Coût social",
+          "Le coût social"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Externalité. La pollution peut imposer des coûts à des personnes non impliquées dans la transaction ; la vaccination ou l’éducation peuvent produire des bénéfices pour autrui. Taxes, normes, subventions ou droits échangeables sont des réponses possibles, selon le contexte."
+      "correction": "Réponse attendue : Coût social. Si une entreprise supporte 100 euros de coûts privés et cause 30 euros de dommages externes, le coût social atteint 130 euros dans cet exemple. Le prix de marché ne reflète pas nécessairement la totalité des dommages causés à des tiers."
     }
   ],
   "editorial_review": {

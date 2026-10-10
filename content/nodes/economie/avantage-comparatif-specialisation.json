@@ -8,20 +8,20 @@
   "knowledge_type": "CONCEPT",
   "difficulty": 3,
   "importance": 4,
-  "core_idea": "On applique l’avantage comparatif en comparant le coût d’opportunité d’un même bien entre producteurs, et non leurs volumes absolus de production.",
-  "explanation": "Exemple fictif : pour fabriquer un vélo supplémentaire, le pays A renonce à quatre sacs et le pays B à deux sacs. Le coût d’opportunité du vélo est donc plus faible dans B. Pour ce bien, B a l’avantage comparatif, quels que soient les écarts de productivité absolue. La comparaison doit toujours porter sur une même unité et une même alternative.",
-  "context": "Un exercice chiffré permet de passer de la définition du concept à une décision de spécialisation, sans supposer que les échanges réels répartissent également les gains.",
-  "why_it_matters": "Calculer plutôt que mémoriser la définition évite de confondre avantage absolu et comparatif.",
+  "core_idea": "L'avantage comparatif se détermine en comparant les coûts d'opportunité de production ; un pays peut posséder cet avantage sans être le plus productif en valeur absolue.",
+  "explanation": "Dans un exemple simplifié, si produire un tissu oblige le pays A à renoncer à deux unités de blé et le pays B à quatre unités, A possède l'avantage comparatif pour le tissu. La notion compare les renoncements relatifs, et non simplement les quantités produites.",
+  "context": "Dans un exemple simplifié, si produire un tissu oblige le pays A à renoncer à deux unités de blé et le pays B à quatre unités, A possède l'avantage comparatif pour le tissu. La notion compare les renoncements relatifs, et non simplement les quantités produites.",
+  "why_it_matters": "Cette distinction permet de comprendre une notion précise sans répéter un fait déjà évalué dans le catalogue.",
   "key_points": [
-    "Comparer le coût d’opportunité du même bien chez chaque producteur.",
-    "Dans l’exemple, deux sacs sacrifiés coûtent moins que quatre pour un vélo.",
-    "Une productivité absolue élevée ne suffit pas à déterminer l’avantage comparatif."
+    "Le coût d'opportunité mesure ce à quoi on renonce pour produire un bien.",
+    "Un coût d'opportunité plus faible signale l'avantage comparatif pour ce bien.",
+    "L'avantage comparatif n'exige pas de posséder un avantage absolu."
   ],
   "sources": [
     {
-      "title": "Principles of Economics 3e, 33.1 — Absolute and Comparative Advantage",
-      "publisher": "OpenStax",
-      "url": "https://openstax.org/books/principles-economics-3e/pages/33-1-absolute-and-comparative-advantage",
+      "publisher": "WTO",
+      "title": "World Trade Report 2008 — comparative advantage and opportunity cost",
+      "url": "https://www.wto.org/english/res_e/booksp_e/anrep_e/world_trade_report08_e.pdf",
       "accessed_at": "2026-10-10"
     }
   ],
@@ -30,53 +30,53 @@
       "slug": "avantage-comparatif-specialisation-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Dans un exemple fictif, produire un vélo fait renoncer à 4 sacs dans le pays A et à 2 sacs dans le pays B. Quel pays a l’avantage comparatif pour les vélos ?",
+      "prompt": "Deux pays produisent du tissu : A renonce à 2 unités de blé et B à 4 pour un tissu. Qui a l'avantage comparatif en tissu ?",
       "options": [
         {
           "id": "a",
-          "text": "Le pays A"
+          "text": "Pays A"
         },
         {
           "id": "b",
-          "text": "Le pays B"
+          "text": "Pays B"
         },
         {
           "id": "c",
-          "text": "Les deux forcément"
+          "text": "Les deux également"
         },
         {
           "id": "d",
-          "text": "Impossible, car il faudrait connaître le prix des sacs en euros"
+          "text": "Impossible avec ces coûts"
         }
       ],
       "solution": {
-        "correct_option_id": "b"
+        "correct_option_id": "a"
       },
-      "correction": "Le pays B renonce à seulement 2 sacs pour un vélo, contre 4 dans A : son coût d’opportunité est plus faible."
+      "correction": "Réponse attendue : Pays A. Dans un exemple simplifié, si produire un tissu oblige le pays A à renoncer à deux unités de blé et le pays B à quatre unités, A possède l'avantage comparatif pour le tissu. La notion compare les renoncements relatifs, et non simplement les quantités produites."
     },
     {
       "slug": "avantage-comparatif-specialisation-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Si le pays A produit davantage de vélos par heure, cela suffit à prouver qu’il a un avantage comparatif pour les vélos.",
+      "prompt": "Vrai ou faux : Dans cet exemple, le pays B a l'avantage comparatif en tissu parce qu'il renonce à davantage de blé.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. C’est le coût d’opportunité relatif qui détermine l’avantage comparatif, pas le seul volume produit par heure."
+      "correction": "Faux. Dans un exemple simplifié, si produire un tissu oblige le pays A à renoncer à deux unités de blé et le pays B à quatre unités, A possède l'avantage comparatif pour le tissu. La notion compare les renoncements relatifs, et non simplement les quantités produites."
     },
     {
       "slug": "avantage-comparatif-specialisation-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Pour un vélo, A sacrifie 4 sacs et B en sacrifie 2. Quel pays supporte le coût d’opportunité le plus faible ?",
+      "prompt": "Si A renonce à 2 unités de blé par tissu et B à 4, quel pays possède l'avantage comparatif en tissu ?",
       "solution": {
         "accepted_answers": [
-          "pays B",
-          "le pays B"
+          "Pays A",
+          "A"
         ],
-        "answer_kind": "name"
+        "answer_kind": "term"
       },
-      "correction": "Le pays B : il abandonne 2 sacs plutôt que 4 pour fabriquer un vélo."
+      "correction": "Réponse attendue : Pays A. Dans un exemple simplifié, si produire un tissu oblige le pays A à renoncer à deux unités de blé et le pays B à quatre unités, A possède l'avantage comparatif pour le tissu. La notion compare les renoncements relatifs, et non simplement les quantités produites."
     }
   ],
   "editorial_review": {

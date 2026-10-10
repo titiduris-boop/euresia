@@ -1,27 +1,27 @@
 {
   "schema_version": "2.0",
   "slug": "routes-soie-echanges",
-  "title": "Les caravansérails des routes de la soie",
+  "title": "Diffusion des religions sur les routes de la soie",
   "domain": "Histoire",
   "theme": "Moyen Âge",
   "chapter": "Réseaux eurasiatiques",
   "knowledge_type": "CONCEPT",
   "difficulty": 3,
   "importance": 4,
-  "core_idea": "Sur les routes terrestres de la soie, les caravansérails offraient des haltes où les marchands pouvaient se reposer, ravitailler leurs caravanes et échanger des marchandises.",
-  "explanation": "Le commerce à grande distance reposait souvent sur plusieurs intermédiaires qui parcouraient des tronçons différents. Les caravansérails fournissaient aux voyageurs des lieux d’hébergement, de repos et de ravitaillement. Les marchandises y changeaient de mains et les échanges culturels s’y développaient aussi. Ces relais facilitaient les circulations sans supposer qu’un commerçant parcourait l’ensemble du réseau.",
-  "context": "Les infrastructures d’étape éclairent le fonctionnement quotidien des réseaux commerciaux terrestres.",
-  "why_it_matters": "Cette connaissance montre comment le commerce eurasiatique fonctionnait concrètement, au-delà de la simple carte des itinéraires.",
+  "core_idea": "Les échanges le long des routes de la soie ont facilité la circulation de religions et de textes, en particulier la diffusion du bouddhisme de l'Asie du Sud vers l'Asie centrale et la Chine.",
+  "explanation": "Marchands, voyageurs et moines ont transporté des textes, des idées et des pratiques religieuses en même temps que des marchandises. Le bouddhisme est un exemple attesté de diffusion culturelle le long de ces réseaux pluriels, sans en être la seule religion.",
+  "context": "Marchands, voyageurs et moines ont transporté des textes, des idées et des pratiques religieuses en même temps que des marchandises. Le bouddhisme est un exemple attesté de diffusion culturelle le long de ces réseaux pluriels, sans en être la seule religion.",
+  "why_it_matters": "Cette distinction permet de comprendre une notion précise sans répéter un fait déjà évalué dans le catalogue.",
   "key_points": [
-    "Les caravansérails servaient de relais aux caravanes.",
-    "Les commerçants empruntaient souvent seulement une partie des itinéraires.",
-    "Les haltes favorisaient aussi la rencontre entre voyageurs."
+    "Les routes de la soie transportaient aussi des croyances et des savoirs.",
+    "Les pèlerins et les marchands ont contribué à ces échanges culturels.",
+    "Le bouddhisme s'est diffusé à travers une partie de l'Eurasie via ces réseaux."
   ],
   "sources": [
     {
-      "title": "About the Silk Roads — Travelling the Silk Roads",
       "publisher": "UNESCO",
-      "url": "https://www.unesco.org/en/silk-roads/about-silk-roads",
+      "title": "À propos des routes de la soie — circulation des religions",
+      "url": "https://www.unesco.org/fr/silk-roads/about-silk-roads",
       "accessed_at": "2026-10-10"
     }
   ],
@@ -30,55 +30,53 @@
       "slug": "routes-soie-echanges-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Comment appelait-on les relais offrant repos et ravitaillement aux caravanes sur les routes terrestres de la soie ?",
+      "prompt": "Parmi ces phénomènes, lequel illustre un échange culturel sur les routes de la soie ?",
       "options": [
         {
           "id": "a",
-          "text": "Aqueducs"
+          "text": "La diffusion du bouddhisme"
         },
         {
           "id": "b",
-          "text": "Caravansérails"
+          "text": "La création d'une monnaie unique mondiale"
         },
         {
           "id": "c",
-          "text": "Amphithéâtres"
+          "text": "La disparition de toutes les langues locales"
         },
         {
           "id": "d",
-          "text": "Phares"
+          "text": "L'interdiction de toute circulation religieuse"
         }
       ],
       "solution": {
-        "correct_option_id": "b"
+        "correct_option_id": "a"
       },
-      "correction": "Les caravansérails accueillaient les marchands et leurs caravanes durant les trajets."
+      "correction": "Réponse attendue : La diffusion du bouddhisme. Marchands, voyageurs et moines ont transporté des textes, des idées et des pratiques religieuses en même temps que des marchandises. Le bouddhisme est un exemple attesté de diffusion culturelle le long de ces réseaux pluriels, sans en être la seule religion."
     },
     {
       "slug": "routes-soie-echanges-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Un marchand des routes de la soie devait nécessairement parcourir seul tout le réseau, de la Chine à la Méditerranée.",
+      "prompt": "Vrai ou faux : Les routes de la soie n'ont servi qu'à transporter des marchandises.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. Les marchands et leurs marchandises transitaient fréquemment par des relais et plusieurs intermédiaires."
+      "correction": "Faux. Marchands, voyageurs et moines ont transporté des textes, des idées et des pratiques religieuses en même temps que des marchandises. Le bouddhisme est un exemple attesté de diffusion culturelle le long de ces réseaux pluriels, sans en être la seule religion."
     },
     {
       "slug": "routes-soie-echanges-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel nom donnait-on aux établissements servant de halte et de ravitaillement aux caravanes sur les routes de la soie ?",
+      "prompt": "Quelle religion, née en Asie du Sud, s'est notamment diffusée vers l'Asie centrale et la Chine grâce aux routes de la soie ?",
       "solution": {
         "accepted_answers": [
-          "caravansérail",
-          "un caravansérail",
-          "caravanserail",
-          "caravansérails"
+          "Bouddhisme",
+          "Le bouddhisme"
         ],
         "answer_kind": "term"
       },
-      "correction": "Un caravansérail était un relais de repos, de commerce et de ravitaillement."
+      "correction": "Réponse attendue : Bouddhisme. Marchands, voyageurs et moines ont transporté des textes, des idées et des pratiques religieuses en même temps que des marchandises. Le bouddhisme est un exemple attesté de diffusion culturelle le long de ces réseaux pluriels, sans en être la seule religion."
     }
   ],
   "editorial_review": {

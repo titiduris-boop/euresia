@@ -1,40 +1,28 @@
 {
   "schema_version": "2.0",
   "slug": "jeux-olympiques-histoire-symboles",
-  "title": "Les Jeux olympiques modernes",
+  "title": "Les cinq anneaux olympiques",
   "domain": "Sport",
   "theme": "Culture sportive",
   "chapter": "Règles, histoire et performance",
   "knowledge_type": "CONCEPT",
   "difficulty": 3,
   "importance": 4,
-  "core_idea": "Les Jeux olympiques modernes sont relancés en 1896 à Athènes sous l’impulsion de Pierre de Coubertin et sont organisés aujourd’hui sous l’autorité du Comité international olympique.",
-  "explanation": "Le mouvement olympique associe Jeux d’été et d’hiver, symboles et règles de participation. Son histoire comprend une expansion du nombre de sports et de participants, mais aussi des enjeux de politique, de financement, de dopage et d’inclusion.",
-  "context": "Les Jeux sont un événement sportif mondial et une institution politique et culturelle.",
-  "why_it_matters": "Les Jeux sont un événement sportif mondial et une institution politique et culturelle.",
+  "core_idea": "Le symbole olympique comporte cinq anneaux entrelacés représentant l'union des cinq continents et la rencontre des athlètes du monde entier ; aucune couleur n'est officiellement réservée à un continent.",
+  "explanation": "Pierre de Coubertin a dessiné les anneaux en 1913 ; ils apparaissent sur le drapeau olympique aux Jeux d'Anvers en 1920. Les anneaux incarnent l'universalité du mouvement olympique et ne codent pas chacun un continent par une couleur particulière.",
+  "context": "Pierre de Coubertin a dessiné les anneaux en 1913 ; ils apparaissent sur le drapeau olympique aux Jeux d'Anvers en 1920. Les anneaux incarnent l'universalité du mouvement olympique et ne codent pas chacun un continent par une couleur particulière.",
+  "why_it_matters": "Cette distinction permet de comprendre une notion précise sans répéter un fait déjà évalué dans le catalogue.",
   "key_points": [
-    "Le mouvement olympique associe Jeux d’été et d’hiver, symboles et règles de participation.",
-    "Son histoire comprend une expansion du nombre de sports et de participants, mais aussi des enjeux de politique, de financement, de dopage et d’inclusion.",
-    "Les Jeux sont un événement sportif mondial et une institution politique et culturelle."
+    "Le symbole comporte cinq anneaux entrelacés.",
+    "Il représente l'union des continents et la rencontre des athlètes.",
+    "Aucune correspondance officielle ne lie une couleur donnée à un continent."
   ],
   "sources": [
     {
-      "title": "Olympic resources",
-      "publisher": "International Olympic Committee",
-      "url": "https://olympics.com/ioc",
-      "accessed_at": "2026-10-09"
-    },
-    {
-      "title": "Sports",
-      "publisher": "Encyclopaedia Britannica",
-      "url": "https://www.britannica.com/sports",
-      "accessed_at": "2026-10-09"
-    },
-    {
-      "title": "Sport and physical activity",
-      "publisher": "World Health Organization",
-      "url": "https://www.who.int/health-topics/physical-activity",
-      "accessed_at": "2026-10-09"
+      "publisher": "Comité international olympique",
+      "title": "Olympic Symbol — Olympic Brand Centre",
+      "url": "https://brand-centre.olympic.org/olympic_symbol",
+      "accessed_at": "2026-10-10"
     }
   ],
   "interactions": [
@@ -42,52 +30,53 @@
       "slug": "jeux-olympiques-histoire-symboles-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Dans quelle ville les premiers Jeux olympiques modernes se tiennent-ils en 1896 ?",
+      "prompt": "Que symbolisent principalement les cinq anneaux olympiques ?",
       "options": [
         {
           "id": "a",
-          "text": "Paris"
+          "text": "Cinq sports obligatoires"
         },
         {
           "id": "b",
-          "text": "Londres"
+          "text": "L'union des continents et des athlètes"
         },
         {
           "id": "c",
-          "text": "Athènes"
+          "text": "Cinq médailles par épreuve"
         },
         {
           "id": "d",
-          "text": "Rome"
+          "text": "Les cinq premières villes hôtes"
         }
       ],
       "solution": {
-        "correct_option_id": "c"
+        "correct_option_id": "b"
       },
-      "correction": "Réponse attendue : Athènes. Le mouvement olympique associe Jeux d’été et d’hiver, symboles et règles de participation. Son histoire comprend une expansion du nombre de sports et de participants, mais aussi des enjeux de politique, de financement, de dopage et d’inclusion."
+      "correction": "Réponse attendue : L'union des continents et des athlètes. Pierre de Coubertin a dessiné les anneaux en 1913 ; ils apparaissent sur le drapeau olympique aux Jeux d'Anvers en 1920. Les anneaux incarnent l'universalité du mouvement olympique et ne codent pas chacun un continent par une couleur particulière."
     },
     {
       "slug": "jeux-olympiques-histoire-symboles-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Les Jeux olympiques modernes sont relancés en 1896 à Athènes sous l’impulsion de Pierre de Coubertin et sont organisés aujourd’hui sous l’autorité du Comité international olympique.",
+      "prompt": "Vrai ou faux : L'anneau vert représente officiellement et exclusivement l'Océanie.",
       "solution": {
-        "correct": true
+        "correct": false
       },
-      "correction": "Vrai. Le mouvement olympique associe Jeux d’été et d’hiver, symboles et règles de participation. Son histoire comprend une expansion du nombre de sports et de participants, mais aussi des enjeux de politique, de financement, de dopage et d’inclusion."
+      "correction": "Faux. Pierre de Coubertin a dessiné les anneaux en 1913 ; ils apparaissent sur le drapeau olympique aux Jeux d'Anvers en 1920. Les anneaux incarnent l'universalité du mouvement olympique et ne codent pas chacun un continent par une couleur particulière."
     },
     {
       "slug": "jeux-olympiques-histoire-symboles-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Dans quelle ville les premiers Jeux olympiques modernes se tiennent-ils en 1896 ?",
+      "prompt": "Combien d'anneaux entrelacés comporte le symbole olympique ?",
       "solution": {
         "accepted_answers": [
-          "Athènes"
+          "5",
+          "cinq"
         ],
-        "answer_kind": "name"
+        "answer_kind": "number"
       },
-      "correction": "Réponse attendue : Athènes. Le mouvement olympique associe Jeux d’été et d’hiver, symboles et règles de participation. Son histoire comprend une expansion du nombre de sports et de participants, mais aussi des enjeux de politique, de financement, de dopage et d’inclusion."
+      "correction": "Réponse attendue : 5. Pierre de Coubertin a dessiné les anneaux en 1913 ; ils apparaissent sur le drapeau olympique aux Jeux d'Anvers en 1920. Les anneaux incarnent l'universalité du mouvement olympique et ne codent pas chacun un continent par une couleur particulière."
     }
   ],
   "editorial_review": {

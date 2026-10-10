@@ -1,41 +1,28 @@
 {
   "schema_version": "2.0",
   "slug": "selection-naturelle-evolution",
-  "title": "La sélection naturelle et l’évolution",
+  "title": "Dérive génétique et sélection naturelle",
   "domain": "Sciences",
   "theme": "Biologie",
   "chapter": "Évolution du vivant",
   "knowledge_type": "CONCEPT",
   "difficulty": 3,
   "importance": 4,
-  "core_idea": "La sélection naturelle peut faire évoluer une population lorsque des variations héréditaires influencent la survie ou la reproduction dans un environnement donné.",
-  "explanation": "Les individus d’une population présentent des variations, dont certaines sont héréditaires. Si une variation influence le succès reproducteur, les variantes associées peuvent devenir plus ou moins fréquentes au fil des générations. La sélection naturelle est un mécanisme parmi d’autres de l’évolution, avec la dérive génétique, les mutations et les migrations. Elle ne suppose ni intention ni progression vers une forme supérieure.",
-  "context": "Elle explique l’adaptation des populations sans confondre évolution et progrès intentionnel.",
-  "why_it_matters": "Elle explique l’adaptation des populations sans confondre évolution et progrès intentionnel.",
+  "core_idea": "La sélection naturelle et la dérive génétique peuvent modifier les fréquences des variantes héréditaires dans une population, mais la dérive désigne des fluctuations dues au hasard.",
+  "explanation": "La sélection naturelle dépend de différences de survie et de reproduction associées à des caractères héritables. La dérive génétique est un changement aléatoire de fréquence des allèles, particulièrement sensible dans de petites populations ; elle n'implique pas qu'une variante donne un avantage adaptatif.",
+  "context": "La sélection naturelle dépend de différences de survie et de reproduction associées à des caractères héritables. La dérive génétique est un changement aléatoire de fréquence des allèles, particulièrement sensible dans de petites populations ; elle n'implique pas qu'une variante donne un avantage adaptatif.",
+  "why_it_matters": "Cette distinction permet de comprendre une notion précise sans répéter un fait déjà évalué dans le catalogue.",
   "key_points": [
-    "La sélection agit sur des variations influençant le succès reproducteur.",
-    "L’hérédité transmet certaines variations.",
-    "La sélection est un mécanisme parmi plusieurs de l’évolution.",
-    "Un avantage dépend de l’environnement."
+    "La sélection naturelle implique des différences de succès reproducteur.",
+    "La dérive génétique désigne une fluctuation aléatoire des fréquences des allèles.",
+    "La dérive génétique peut entraîner la disparition d'une variante sans sélection adaptative."
   ],
   "sources": [
     {
-      "title": "Natural selection",
-      "publisher": "UC Berkeley Museum of Paleontology",
-      "url": "https://evolution.berkeley.edu/evolution-101/mechanisms-the-processes-of-evolution/natural-selection/",
-      "accessed_at": "2026-10-09"
-    },
-    {
-      "title": "Evolution",
-      "publisher": "National Academy of Sciences",
-      "url": "https://www.nationalacademies.org/evolution",
-      "accessed_at": "2026-10-09"
-    },
-    {
-      "title": "Natural selection",
-      "publisher": "Encyclopaedia Britannica",
-      "url": "https://www.britannica.com/science/natural-selection",
-      "accessed_at": "2026-10-09"
+      "publisher": "National Human Genome Research Institute",
+      "title": "Genetic Drift — Talking Glossary",
+      "url": "https://www.genome.gov/genetics-glossary/Genetic-Drift",
+      "accessed_at": "2026-10-10"
     }
   ],
   "interactions": [
@@ -43,52 +30,53 @@
       "slug": "selection-naturelle-evolution-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel mécanisme favorise la transmission de variations héréditaires influençant la survie ou la reproduction ?",
+      "prompt": "Quel mécanisme évolutif peut faire varier les fréquences alléliques au hasard, surtout dans une petite population ?",
       "options": [
         {
           "id": "a",
-          "text": "Sélection naturelle"
+          "text": "Dérive génétique"
         },
         {
           "id": "b",
-          "text": "Dérive des continents"
+          "text": "Photosynthèse"
         },
         {
           "id": "c",
-          "text": "Érosion"
+          "text": "Méiose"
         },
         {
           "id": "d",
-          "text": "Photosynthèse"
+          "text": "Sélection artificielle uniquement"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Réponse attendue : Sélection naturelle. Les individus d’une population présentent des variations, dont certaines sont héréditaires. Si une variation influence le succès reproducteur, les variantes associées peuvent devenir plus ou moins fréquentes au fil des générations. La sélection naturelle est un mécanisme parmi d’autres de l’évolution, avec la dérive génétique, les mutations et les migrations. Elle ne suppose ni intention ni progression vers une forme supérieure."
+      "correction": "Réponse attendue : Dérive génétique. La sélection naturelle dépend de différences de survie et de reproduction associées à des caractères héritables. La dérive génétique est un changement aléatoire de fréquence des allèles, particulièrement sensible dans de petites populations ; elle n'implique pas qu'une variante donne un avantage adaptatif."
     },
     {
       "slug": "selection-naturelle-evolution-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : La sélection agit sur des variations influençant le succès reproducteur.",
+      "prompt": "Vrai ou faux : Toutes les modifications des fréquences alléliques sont obligatoirement dues à une sélection naturelle favorable.",
       "solution": {
-        "correct": true
+        "correct": false
       },
-      "correction": "Vrai. Les individus d’une population présentent des variations, dont certaines sont héréditaires. Si une variation influence le succès reproducteur, les variantes associées peuvent devenir plus ou moins fréquentes au fil des générations. La sélection naturelle est un mécanisme parmi d’autres de l’évolution, avec la dérive génétique, les mutations et les migrations. Elle ne suppose ni intention ni progression vers une forme supérieure."
+      "correction": "Faux. La sélection naturelle dépend de différences de survie et de reproduction associées à des caractères héritables. La dérive génétique est un changement aléatoire de fréquence des allèles, particulièrement sensible dans de petites populations ; elle n'implique pas qu'une variante donne un avantage adaptatif."
     },
     {
       "slug": "selection-naturelle-evolution-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel mécanisme favorise la transmission de variations héréditaires influençant la survie ou la reproduction ?",
+      "prompt": "Quel mécanisme évolutif provoque des fluctuations aléatoires des fréquences des allèles ?",
       "solution": {
         "accepted_answers": [
-          "Sélection naturelle"
+          "Dérive génétique",
+          "La dérive génétique"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Sélection naturelle. Les individus d’une population présentent des variations, dont certaines sont héréditaires. Si une variation influence le succès reproducteur, les variantes associées peuvent devenir plus ou moins fréquentes au fil des générations. La sélection naturelle est un mécanisme parmi d’autres de l’évolution, avec la dérive génétique, les mutations et les migrations. Elle ne suppose ni intention ni progression vers une forme supérieure."
+      "correction": "Réponse attendue : Dérive génétique. La sélection naturelle dépend de différences de survie et de reproduction associées à des caractères héritables. La dérive génétique est un changement aléatoire de fréquence des allèles, particulièrement sensible dans de petites populations ; elle n'implique pas qu'une variante donne un avantage adaptatif."
     }
   ],
   "editorial_review": {

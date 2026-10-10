@@ -1,40 +1,28 @@
 {
   "schema_version": "2.0",
   "slug": "energie-puissance-difference",
-  "title": "Énergie et puissance",
+  "title": "Unités d'énergie et de puissance",
   "domain": "Sciences",
   "theme": "Sciences fondamentales",
   "chapter": "Principes et méthodes scientifiques",
   "knowledge_type": "CONCEPT",
   "difficulty": 3,
   "importance": 4,
-  "core_idea": "L’énergie mesure une capacité de transfert ou de transformation, tandis que la puissance mesure la vitesse à laquelle l’énergie est transférée ou consommée.",
-  "explanation": "L’énergie s’exprime en joules et la puissance en watts, un watt équivalant à un joule par seconde. Une même quantité d’énergie peut être utilisée à faible puissance sur une longue durée ou à forte puissance sur une durée courte.",
-  "context": "Cette distinction est utile pour comprendre appareils électriques, moteurs et factures d’énergie.",
-  "why_it_matters": "Cette distinction est utile pour comprendre appareils électriques, moteurs et factures d’énergie.",
+  "core_idea": "Dans le Système international, l'énergie s'exprime en joules (J) et la puissance en watts (W), un watt correspondant à un joule transféré par seconde.",
+  "explanation": "La puissance mesure le rythme de transfert de l'énergie et non une quantité d'énergie accumulée. Un appareil de puissance constante de 100 W transfère une énergie de 100 J à chaque seconde ; le joule et le watt désignent donc des grandeurs distinctes.",
+  "context": "La puissance mesure le rythme de transfert de l'énergie et non une quantité d'énergie accumulée. Un appareil de puissance constante de 100 W transfère une énergie de 100 J à chaque seconde ; le joule et le watt désignent donc des grandeurs distinctes.",
+  "why_it_matters": "Cette distinction permet de comprendre une notion précise sans répéter un fait déjà évalué dans le catalogue.",
   "key_points": [
-    "L’énergie s’exprime en joules et la puissance en watts, un watt équivalant à un joule par seconde.",
-    "Une même quantité d’énergie peut être utilisée à faible puissance sur une longue durée ou à forte puissance sur une durée courte.",
-    "Cette distinction est utile pour comprendre appareils électriques, moteurs et factures d’énergie."
+    "Le joule (J) est une unité d'énergie ou de travail.",
+    "Le watt (W) est une unité de puissance égale à un joule par seconde.",
+    "Deux appareils de même énergie consommée peuvent avoir des puissances différentes selon la durée."
   ],
   "sources": [
     {
-      "title": "Science topics",
-      "publisher": "NASA Science",
-      "url": "https://science.nasa.gov/",
-      "accessed_at": "2026-10-09"
-    },
-    {
-      "title": "Science",
-      "publisher": "Encyclopaedia Britannica",
-      "url": "https://www.britannica.com/science",
-      "accessed_at": "2026-10-09"
-    },
-    {
-      "title": "Health and genetics information",
-      "publisher": "National Institutes of Health",
-      "url": "https://www.nih.gov/health-information",
-      "accessed_at": "2026-10-09"
+      "publisher": "Bureau international des poids et mesures",
+      "title": "Le Système international d'unités — joule et watt",
+      "url": "https://www.bipm.org/fr/measurement-units/",
+      "accessed_at": "2026-10-10"
     }
   ],
   "interactions": [
@@ -42,52 +30,54 @@
       "slug": "energie-puissance-difference-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quelle grandeur mesure la vitesse de transfert ou de consommation de l’énergie ?",
+      "prompt": "Quelle unité du Système international mesure la puissance ?",
       "options": [
         {
           "id": "a",
-          "text": "Énergie"
+          "text": "Watt"
         },
         {
           "id": "b",
-          "text": "Puissance"
+          "text": "Joule"
         },
         {
           "id": "c",
-          "text": "Masse"
+          "text": "Newton"
         },
         {
           "id": "d",
-          "text": "Longueur"
+          "text": "Kelvin"
         }
       ],
       "solution": {
-        "correct_option_id": "b"
+        "correct_option_id": "a"
       },
-      "correction": "Réponse attendue : Puissance. L’énergie s’exprime en joules et la puissance en watts, un watt équivalant à un joule par seconde. Une même quantité d’énergie peut être utilisée à faible puissance sur une longue durée ou à forte puissance sur une durée courte."
+      "correction": "Réponse attendue : Watt. La puissance mesure le rythme de transfert de l'énergie et non une quantité d'énergie accumulée. Un appareil de puissance constante de 100 W transfère une énergie de 100 J à chaque seconde ; le joule et le watt désignent donc des grandeurs distinctes."
     },
     {
       "slug": "energie-puissance-difference-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : L’énergie mesure une capacité de transfert ou de transformation, tandis que la puissance mesure la vitesse à laquelle l’énergie est transférée ou consommée.",
+      "prompt": "Vrai ou faux : Un watt correspond à un joule transféré par seconde.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. L’énergie s’exprime en joules et la puissance en watts, un watt équivalant à un joule par seconde. Une même quantité d’énergie peut être utilisée à faible puissance sur une longue durée ou à forte puissance sur une durée courte."
+      "correction": "Vrai. La puissance mesure le rythme de transfert de l'énergie et non une quantité d'énergie accumulée. Un appareil de puissance constante de 100 W transfère une énergie de 100 J à chaque seconde ; le joule et le watt désignent donc des grandeurs distinctes."
     },
     {
       "slug": "energie-puissance-difference-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quelle grandeur mesure la vitesse de transfert ou de consommation de l’énergie ?",
+      "prompt": "Quelle unité du SI mesure une quantité d'énergie ?",
       "solution": {
         "accepted_answers": [
-          "Puissance"
+          "Joule",
+          "Le joule",
+          "J"
         ],
-        "answer_kind": "term"
+        "answer_kind": "unit"
       },
-      "correction": "Réponse attendue : Puissance. L’énergie s’exprime en joules et la puissance en watts, un watt équivalant à un joule par seconde. Une même quantité d’énergie peut être utilisée à faible puissance sur une longue durée ou à forte puissance sur une durée courte."
+      "correction": "Réponse attendue : Joule. La puissance mesure le rythme de transfert de l'énergie et non une quantité d'énergie accumulée. Un appareil de puissance constante de 100 W transfère une énergie de 100 J à chaque seconde ; le joule et le watt désignent donc des grandeurs distinctes."
     }
   ],
   "editorial_review": {

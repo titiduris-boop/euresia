@@ -1,40 +1,28 @@
 {
   "schema_version": "2.0",
   "slug": "monnaie-fonctions-confiance",
-  "title": "Les fonctions de la monnaie",
+  "title": "Confiance et acceptation de la monnaie",
   "domain": "Économie",
   "theme": "Économie générale",
   "chapter": "Comprendre les mécanismes économiques",
   "knowledge_type": "CONCEPT",
   "difficulty": 3,
   "importance": 4,
-  "core_idea": "La monnaie remplit classiquement trois fonctions : intermédiaire des échanges, unité de compte et réserve de valeur.",
-  "explanation": "La monnaie simplifie les échanges par rapport au troc et fournit une unité commune pour exprimer les prix. Sa fonction de réserve de valeur dépend notamment de la stabilité du pouvoir d’achat et de la confiance dans les institutions qui l’émettent.",
-  "context": "Ces fonctions permettent de distinguer la monnaie des autres actifs financiers.",
-  "why_it_matters": "Ces fonctions permettent de distinguer la monnaie des autres actifs financiers.",
+  "core_idea": "L'usage d'une monnaie fiduciaire repose notamment sur la confiance dans son acceptation future et dans la préservation relative de sa valeur, et non sur la valeur intrinsèque de son support.",
+  "explanation": "Les billets modernes ne sont généralement pas échangeables contre une quantité déterminée d'or. Ils servent de monnaie parce qu'ils sont largement acceptés, disposent d'un cadre juridique et s'appuient sur la confiance et la stabilité monétaire poursuivie par les banques centrales.",
+  "context": "Les billets modernes ne sont généralement pas échangeables contre une quantité déterminée d'or. Ils servent de monnaie parce qu'ils sont largement acceptés, disposent d'un cadre juridique et s'appuient sur la confiance et la stabilité monétaire poursuivie par les banques centrales.",
+  "why_it_matters": "Cette distinction permet de comprendre une notion précise sans répéter un fait déjà évalué dans le catalogue.",
   "key_points": [
-    "La monnaie simplifie les échanges par rapport au troc et fournit une unité commune pour exprimer les prix.",
-    "Sa fonction de réserve de valeur dépend notamment de la stabilité du pouvoir d’achat et de la confiance dans les institutions qui l’émettent.",
-    "Ces fonctions permettent de distinguer la monnaie des autres actifs financiers."
+    "Le support physique d'un billet ne détermine pas sa valeur nominale.",
+    "L'acceptation par les autres acteurs est essentielle pour un moyen de paiement.",
+    "La stabilité monétaire favorise la confiance nécessaire aux échanges."
   ],
   "sources": [
     {
-      "title": "Economics and finance topics",
-      "publisher": "International Monetary Fund",
-      "url": "https://www.imf.org/en/Topics",
-      "accessed_at": "2026-10-09"
-    },
-    {
-      "title": "Economy",
-      "publisher": "World Bank",
-      "url": "https://www.worldbank.org/en/topic",
-      "accessed_at": "2026-10-09"
-    },
-    {
-      "title": "Economy and finance",
-      "publisher": "OECD",
-      "url": "https://www.oecd.org/en/topics/economy.html",
-      "accessed_at": "2026-10-09"
+      "publisher": "Banque centrale européenne",
+      "title": "What is money? — Fiat money and trust",
+      "url": "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me-more/html/what_is_money.en.html",
+      "accessed_at": "2026-10-10"
     }
   ],
   "interactions": [
@@ -42,52 +30,53 @@
       "slug": "monnaie-fonctions-confiance-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quelle fonction de la monnaie permet d’exprimer et de comparer les prix ?",
+      "prompt": "Pourquoi un billet dont le papier vaut très peu peut-il être accepté comme paiement ?",
       "options": [
         {
           "id": "a",
-          "text": "Réserve de valeur"
+          "text": "Parce que son papier est précieux"
         },
         {
           "id": "b",
-          "text": "Intermédiaire des échanges"
+          "text": "Parce qu'il est largement accepté et bénéficie de la confiance"
         },
         {
           "id": "c",
-          "text": "Instrument de production"
+          "text": "Parce qu'il contient toujours de l'or"
         },
         {
           "id": "d",
-          "text": "Unité de compte"
+          "text": "Parce qu'il est impossible de l'échanger"
         }
       ],
       "solution": {
-        "correct_option_id": "d"
+        "correct_option_id": "b"
       },
-      "correction": "Réponse attendue : Unité de compte. La monnaie simplifie les échanges par rapport au troc et fournit une unité commune pour exprimer les prix. Sa fonction de réserve de valeur dépend notamment de la stabilité du pouvoir d’achat et de la confiance dans les institutions qui l’émettent."
+      "correction": "Réponse attendue : Parce qu'il est largement accepté et bénéficie de la confiance. Les billets modernes ne sont généralement pas échangeables contre une quantité déterminée d'or. Ils servent de monnaie parce qu'ils sont largement acceptés, disposent d'un cadre juridique et s'appuient sur la confiance et la stabilité monétaire poursuivie par les banques centrales."
     },
     {
       "slug": "monnaie-fonctions-confiance-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : La monnaie remplit classiquement trois fonctions : intermédiaire des échanges, unité de compte et réserve de valeur.",
+      "prompt": "Vrai ou faux : Une monnaie fiduciaire doit pouvoir être convertie en or à tout moment.",
       "solution": {
-        "correct": true
+        "correct": false
       },
-      "correction": "Vrai. La monnaie simplifie les échanges par rapport au troc et fournit une unité commune pour exprimer les prix. Sa fonction de réserve de valeur dépend notamment de la stabilité du pouvoir d’achat et de la confiance dans les institutions qui l’émettent."
+      "correction": "Faux. Les billets modernes ne sont généralement pas échangeables contre une quantité déterminée d'or. Ils servent de monnaie parce qu'ils sont largement acceptés, disposent d'un cadre juridique et s'appuient sur la confiance et la stabilité monétaire poursuivie par les banques centrales."
     },
     {
       "slug": "monnaie-fonctions-confiance-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quelle fonction de la monnaie permet d’exprimer et de comparer les prix ?",
+      "prompt": "Quelle condition sociale favorise l'acceptation d'une monnaie par les autres acteurs économiques ?",
       "solution": {
         "accepted_answers": [
-          "Unité de compte"
+          "Confiance",
+          "La confiance"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Unité de compte. La monnaie simplifie les échanges par rapport au troc et fournit une unité commune pour exprimer les prix. Sa fonction de réserve de valeur dépend notamment de la stabilité du pouvoir d’achat et de la confiance dans les institutions qui l’émettent."
+      "correction": "Réponse attendue : Confiance. Les billets modernes ne sont généralement pas échangeables contre une quantité déterminée d'or. Ils servent de monnaie parce qu'ils sont largement acceptés, disposent d'un cadre juridique et s'appuient sur la confiance et la stabilité monétaire poursuivie par les banques centrales."
     }
   ],
   "editorial_review": {
