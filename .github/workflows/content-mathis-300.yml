@@ -9,6 +9,9 @@ on:
       - 'scripts/audits/mathis-195-v1.*'
       - '.github/workflows/content-mathis-300.yml'
   workflow_dispatch:
+concurrency:
+  group: content-mathis-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
 permissions:
   contents: read
 jobs:
