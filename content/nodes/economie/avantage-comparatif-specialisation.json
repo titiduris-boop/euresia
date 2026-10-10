@@ -1,40 +1,28 @@
 {
   "schema_version": "2.0",
   "slug": "avantage-comparatif-specialisation",
-  "title": "L’avantage comparatif et la spécialisation",
+  "title": "Calculer un avantage comparatif",
   "domain": "Économie",
   "theme": "Économie générale",
   "chapter": "Comprendre les mécanismes économiques",
   "knowledge_type": "CONCEPT",
   "difficulty": 3,
   "importance": 4,
-  "core_idea": "Un pays ou un agent possède un avantage comparatif lorsqu’il supporte un coût d’opportunité inférieur pour produire un bien donné.",
-  "explanation": "L’avantage comparatif ne signifie pas être le plus productif dans l’absolu. La spécialisation et l’échange peuvent créer des gains mutuels, mais leurs bénéfices sont distribués de façon inégale et les ajustements peuvent être coûteux.",
-  "context": "Le concept est central pour comprendre les arguments économiques en faveur du commerce.",
-  "why_it_matters": "Le concept est central pour comprendre les arguments économiques en faveur du commerce.",
+  "core_idea": "On applique l’avantage comparatif en comparant le coût d’opportunité d’un même bien entre producteurs, et non leurs volumes absolus de production.",
+  "explanation": "Exemple fictif : pour fabriquer un vélo supplémentaire, le pays A renonce à quatre sacs et le pays B à deux sacs. Le coût d’opportunité du vélo est donc plus faible dans B. Pour ce bien, B a l’avantage comparatif, quels que soient les écarts de productivité absolue. La comparaison doit toujours porter sur une même unité et une même alternative.",
+  "context": "Un exercice chiffré permet de passer de la définition du concept à une décision de spécialisation, sans supposer que les échanges réels répartissent également les gains.",
+  "why_it_matters": "Calculer plutôt que mémoriser la définition évite de confondre avantage absolu et comparatif.",
   "key_points": [
-    "L’avantage comparatif ne signifie pas être le plus productif dans l’absolu.",
-    "La spécialisation et l’échange peuvent créer des gains mutuels, mais leurs bénéfices sont distribués de façon inégale et les ajustements peuvent être coûteux.",
-    "Le concept est central pour comprendre les arguments économiques en faveur du commerce."
+    "Comparer le coût d’opportunité du même bien chez chaque producteur.",
+    "Dans l’exemple, deux sacs sacrifiés coûtent moins que quatre pour un vélo.",
+    "Une productivité absolue élevée ne suffit pas à déterminer l’avantage comparatif."
   ],
   "sources": [
     {
-      "title": "Economics and finance topics",
-      "publisher": "International Monetary Fund",
-      "url": "https://www.imf.org/en/Topics",
-      "accessed_at": "2026-10-09"
-    },
-    {
-      "title": "Economy",
-      "publisher": "World Bank",
-      "url": "https://www.worldbank.org/en/topic",
-      "accessed_at": "2026-10-09"
-    },
-    {
-      "title": "Economy and finance",
-      "publisher": "OECD",
-      "url": "https://www.oecd.org/en/topics/economy.html",
-      "accessed_at": "2026-10-09"
+      "title": "Principles of Economics 3e, 33.1 — Absolute and Comparative Advantage",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/33-1-absolute-and-comparative-advantage",
+      "accessed_at": "2026-10-10"
     }
   ],
   "interactions": [
@@ -42,52 +30,53 @@
       "slug": "avantage-comparatif-specialisation-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel type de coût compare-t-on pour déterminer un avantage comparatif ?",
+      "prompt": "Dans un exemple fictif, produire un vélo fait renoncer à 4 sacs dans le pays A et à 2 sacs dans le pays B. Quel pays a l’avantage comparatif pour les vélos ?",
       "options": [
         {
           "id": "a",
-          "text": "Coût d’opportunité"
+          "text": "Le pays A"
         },
         {
           "id": "b",
-          "text": "Coût irrécupérable"
+          "text": "Le pays B"
         },
         {
           "id": "c",
-          "text": "Coût comptable total"
+          "text": "Les deux forcément"
         },
         {
           "id": "d",
-          "text": "Coût fixe"
+          "text": "Impossible, car il faudrait connaître le prix des sacs en euros"
         }
       ],
       "solution": {
-        "correct_option_id": "a"
+        "correct_option_id": "b"
       },
-      "correction": "Réponse attendue : Coût d’opportunité. L’avantage comparatif ne signifie pas être le plus productif dans l’absolu. La spécialisation et l’échange peuvent créer des gains mutuels, mais leurs bénéfices sont distribués de façon inégale et les ajustements peuvent être coûteux."
+      "correction": "Le pays B renonce à seulement 2 sacs pour un vélo, contre 4 dans A : son coût d’opportunité est plus faible."
     },
     {
       "slug": "avantage-comparatif-specialisation-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Un pays ou un agent possède un avantage comparatif lorsqu’il supporte un coût d’opportunité inférieur pour produire un bien donné.",
+      "prompt": "Si le pays A produit davantage de vélos par heure, cela suffit à prouver qu’il a un avantage comparatif pour les vélos.",
       "solution": {
-        "correct": true
+        "correct": false
       },
-      "correction": "Vrai. L’avantage comparatif ne signifie pas être le plus productif dans l’absolu. La spécialisation et l’échange peuvent créer des gains mutuels, mais leurs bénéfices sont distribués de façon inégale et les ajustements peuvent être coûteux."
+      "correction": "Faux. C’est le coût d’opportunité relatif qui détermine l’avantage comparatif, pas le seul volume produit par heure."
     },
     {
       "slug": "avantage-comparatif-specialisation-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel type de coût compare-t-on pour déterminer un avantage comparatif ?",
+      "prompt": "Pour un vélo, A sacrifie 4 sacs et B en sacrifie 2. Quel pays supporte le coût d’opportunité le plus faible ?",
       "solution": {
         "accepted_answers": [
-          "Coût d’opportunité"
+          "pays B",
+          "le pays B"
         ],
-        "answer_kind": "term"
+        "answer_kind": "name"
       },
-      "correction": "Réponse attendue : Coût d’opportunité. L’avantage comparatif ne signifie pas être le plus productif dans l’absolu. La spécialisation et l’échange peuvent créer des gains mutuels, mais leurs bénéfices sont distribués de façon inégale et les ajustements peuvent être coûteux."
+      "correction": "Le pays B : il abandonne 2 sacs plutôt que 4 pour fabriquer un vélo."
     }
   ],
   "editorial_review": {
