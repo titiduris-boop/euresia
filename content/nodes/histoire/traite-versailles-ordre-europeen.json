@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.0",
+  "slug": "traite-versailles-ordre-europeen",
+  "title": "Le traité de Versailles et l’ordre d’après-guerre",
+  "domain": "Histoire",
+  "theme": "Histoire générale",
+  "chapter": "Repères et transformations historiques",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Le traité de Versailles de 1919 fixe les conditions imposées à l’Allemagne après la Première Guerre mondiale, dans un ensemble plus large de traités qui redessinent l’Europe.",
+  "explanation": "Le traité impose notamment des pertes territoriales, des limitations militaires et des réparations à l’Allemagne. Son interprétation et ses effets sont débattus par les historiens ; il ne suffit pas à expliquer seul la Seconde Guerre mondiale. La Société des Nations vise à soutenir une sécurité collective fragile.",
+  "context": "L’ordre d’après-guerre associe aspirations pacifistes, intérêts nationaux et tensions persistantes.",
+  "why_it_matters": "L’ordre d’après-guerre associe aspirations pacifistes, intérêts nationaux et tensions persistantes.",
+  "key_points": [
+    "Le traité impose notamment des pertes territoriales, des limitations militaires et des réparations à l’Allemagne.",
+    "Son interprétation et ses effets sont débattus par les historiens ; il ne suffit pas à expliquer seul la Seconde Guerre mondiale.",
+    "La Société des Nations vise à soutenir une sécurité collective fragile."
+  ],
+  "sources": [
+    {
+      "title": "History",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/history",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Heilbrunn Timeline of Art History",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/toah/",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "World history resources",
+      "publisher": "World History Encyclopedia",
+      "url": "https://www.worldhistory.org/",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "traite-versailles-ordre-europeen-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel traité de 1919 impose notamment des réparations à l’Allemagne après la Première Guerre mondiale ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Traité de Maastricht"
+        },
+        {
+          "id": "b",
+          "text": "Traité de Rome"
+        },
+        {
+          "id": "c",
+          "text": "Traité de Vienne"
+        },
+        {
+          "id": "d",
+          "text": "Traité de Versailles"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "d"
+      },
+      "correction": "Réponse attendue : Traité de Versailles. Le traité impose notamment des pertes territoriales, des limitations militaires et des réparations à l’Allemagne. Son interprétation et ses effets sont débattus par les historiens ; il ne suffit pas à expliquer seul la Seconde Guerre mondiale. La Société des Nations vise à soutenir une sécurité collective fragile."
+    },
+    {
+      "slug": "traite-versailles-ordre-europeen-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Le traité de Versailles de 1919 fixe les conditions imposées à l’Allemagne après la Première Guerre mondiale, dans un ensemble plus large de traités qui redessinent l’Europe.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Le traité impose notamment des pertes territoriales, des limitations militaires et des réparations à l’Allemagne. Son interprétation et ses effets sont débattus par les historiens ; il ne suffit pas à expliquer seul la Seconde Guerre mondiale. La Société des Nations vise à soutenir une sécurité collective fragile."
+    },
+    {
+      "slug": "traite-versailles-ordre-europeen-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel traité de 1919 impose notamment des réparations à l’Allemagne après la Première Guerre mondiale ?",
+      "solution": {
+        "accepted_answers": [
+          "Traité de Versailles"
+        ],
+        "answer_kind": "name"
+      },
+      "correction": "Réponse attendue : Traité de Versailles. Le traité impose notamment des pertes territoriales, des limitations militaires et des réparations à l’Allemagne. Son interprétation et ses effets sont débattus par les historiens ; il ne suffit pas à expliquer seul la Seconde Guerre mondiale. La Société des Nations vise à soutenir une sécurité collective fragile."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

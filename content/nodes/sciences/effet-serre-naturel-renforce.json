@@ -1,0 +1,99 @@
+{
+  "schema_version": "2.0",
+  "slug": "effet-serre-naturel-renforce",
+  "title": "L’effet de serre naturel et son renforcement",
+  "domain": "Sciences",
+  "theme": "Climat et environnement",
+  "chapter": "Physique du climat",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "L’effet de serre naturel réchauffe la surface terrestre ; l’augmentation anthropique des gaz à effet de serre renforce cet effet et réchauffe le climat.",
+  "explanation": "La surface terrestre absorbe une partie du rayonnement solaire et émet de l’infrarouge. Des gaz comme le CO₂ et le méthane absorbent et réémettent une partie de ce rayonnement, contribuant à une température moyenne plus élevée. Les activités humaines augmentent les concentrations de gaz à effet de serre. La vapeur d’eau agit surtout comme une rétroaction, car son abondance dépend fortement de la température.",
+  "context": "Ce mécanisme physique est central pour comprendre le réchauffement climatique contemporain.",
+  "why_it_matters": "Ce mécanisme physique est central pour comprendre le réchauffement climatique contemporain.",
+  "key_points": [
+    "La Terre absorbe du rayonnement solaire et émet de l’infrarouge.",
+    "Les gaz à effet de serre absorbent et réémettent une partie de l’infrarouge.",
+    "Les activités humaines renforcent l’effet naturel.",
+    "La vapeur d’eau est une rétroaction importante."
+  ],
+  "sources": [
+    {
+      "title": "Greenhouse effect",
+      "publisher": "NASA Science",
+      "url": "https://science.nasa.gov/climate-change/faq/what-is-the-greenhouse-effect/",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Climate Change 2021: Physical Science Basis",
+      "publisher": "IPCC",
+      "url": "https://www.ipcc.ch/report/ar6/wg1/",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Causes of climate change",
+      "publisher": "Met Office",
+      "url": "https://www.metoffice.gov.uk/weather/climate-change/causes-of-climate-change",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "effet-serre-naturel-renforce-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel phénomène naturel réchauffe la surface terrestre par l’action de certains gaz atmosphériques ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Marée"
+        },
+        {
+          "id": "b",
+          "text": "Dérive des continents"
+        },
+        {
+          "id": "c",
+          "text": "Érosion"
+        },
+        {
+          "id": "d",
+          "text": "Effet de serre"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "d"
+      },
+      "correction": "Réponse attendue : Effet de serre. La surface terrestre absorbe une partie du rayonnement solaire et émet de l’infrarouge. Des gaz comme le CO₂ et le méthane absorbent et réémettent une partie de ce rayonnement, contribuant à une température moyenne plus élevée. Les activités humaines augmentent les concentrations de gaz à effet de serre. La vapeur d’eau agit surtout comme une rétroaction, car son abondance dépend fortement de la température."
+    },
+    {
+      "slug": "effet-serre-naturel-renforce-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : La Terre absorbe du rayonnement solaire et émet de l’infrarouge.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. La surface terrestre absorbe une partie du rayonnement solaire et émet de l’infrarouge. Des gaz comme le CO₂ et le méthane absorbent et réémettent une partie de ce rayonnement, contribuant à une température moyenne plus élevée. Les activités humaines augmentent les concentrations de gaz à effet de serre. La vapeur d’eau agit surtout comme une rétroaction, car son abondance dépend fortement de la température."
+    },
+    {
+      "slug": "effet-serre-naturel-renforce-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel phénomène naturel réchauffe la surface terrestre par l’action de certains gaz atmosphériques ?",
+      "solution": {
+        "accepted_answers": [
+          "Effet de serre"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Effet de serre. La surface terrestre absorbe une partie du rayonnement solaire et émet de l’infrarouge. Des gaz comme le CO₂ et le méthane absorbent et réémettent une partie de ce rayonnement, contribuant à une température moyenne plus élevée. Les activités humaines augmentent les concentrations de gaz à effet de serre. La vapeur d’eau agit surtout comme une rétroaction, car son abondance dépend fortement de la température."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

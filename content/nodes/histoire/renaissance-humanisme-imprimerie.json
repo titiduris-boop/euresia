@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.0",
+  "slug": "renaissance-humanisme-imprimerie",
+  "title": "Humanisme et Renaissance",
+  "domain": "Histoire",
+  "theme": "Histoire générale",
+  "chapter": "Repères et transformations historiques",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "La Renaissance est un ensemble de transformations artistiques, intellectuelles et scientifiques qui valorisent notamment les textes antiques et les capacités humaines.",
+  "explanation": "Le mouvement se développe d’abord dans plusieurs cités italiennes avant de se diffuser diversement en Europe. L’humanisme philologique encourage l’étude critique des textes. L’imprimerie, les mécènes et les échanges contribuent à la circulation des idées.",
+  "context": "La Renaissance n’est pas un simple retour à l’Antiquité, mais une réinterprétation créative des héritages.",
+  "why_it_matters": "La Renaissance n’est pas un simple retour à l’Antiquité, mais une réinterprétation créative des héritages.",
+  "key_points": [
+    "Le mouvement se développe d’abord dans plusieurs cités italiennes avant de se diffuser diversement en Europe.",
+    "L’humanisme philologique encourage l’étude critique des textes.",
+    "L’imprimerie, les mécènes et les échanges contribuent à la circulation des idées."
+  ],
+  "sources": [
+    {
+      "title": "History",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/history",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Heilbrunn Timeline of Art History",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/toah/",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "World history resources",
+      "publisher": "World History Encyclopedia",
+      "url": "https://www.worldhistory.org/",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "renaissance-humanisme-imprimerie-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel courant de la Renaissance encourage l’étude critique des textes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Romantisme"
+        },
+        {
+          "id": "b",
+          "text": "Humanisme"
+        },
+        {
+          "id": "c",
+          "text": "Positivisme"
+        },
+        {
+          "id": "d",
+          "text": "Surréalisme"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "b"
+      },
+      "correction": "Réponse attendue : Humanisme. Le mouvement se développe d’abord dans plusieurs cités italiennes avant de se diffuser diversement en Europe. L’humanisme philologique encourage l’étude critique des textes. L’imprimerie, les mécènes et les échanges contribuent à la circulation des idées."
+    },
+    {
+      "slug": "renaissance-humanisme-imprimerie-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : La Renaissance est un ensemble de transformations artistiques, intellectuelles et scientifiques qui valorisent notamment les textes antiques et les capacités humaines.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Le mouvement se développe d’abord dans plusieurs cités italiennes avant de se diffuser diversement en Europe. L’humanisme philologique encourage l’étude critique des textes. L’imprimerie, les mécènes et les échanges contribuent à la circulation des idées."
+    },
+    {
+      "slug": "renaissance-humanisme-imprimerie-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel courant de la Renaissance encourage l’étude critique des textes ?",
+      "solution": {
+        "accepted_answers": [
+          "Humanisme"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Humanisme. Le mouvement se développe d’abord dans plusieurs cités italiennes avant de se diffuser diversement en Europe. L’humanisme philologique encourage l’étude critique des textes. L’imprimerie, les mécènes et les échanges contribuent à la circulation des idées."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

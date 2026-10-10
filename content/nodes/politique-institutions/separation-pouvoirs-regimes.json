@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.0",
+  "slug": "separation-pouvoirs-regimes",
+  "title": "Régime parlementaire et régime présidentiel",
+  "domain": "Politique & Institutions",
+  "theme": "Institutions et vie publique",
+  "chapter": "Comprendre les pouvoirs et les règles collectives",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Les régimes parlementaires reposent sur la responsabilité politique du gouvernement devant le Parlement, tandis que les régimes présidentiels distinguent davantage les mandats exécutif et législatif.",
+  "explanation": "Les systèmes concrets varient : un régime parlementaire peut être dominé par le gouvernement, et un régime présidentiel peut connaître des conflits entre branches. Certains pays combinent des éléments des deux modèles.",
+  "context": "La distinction permet de comprendre les relations entre exécutif et législatif.",
+  "why_it_matters": "La distinction permet de comprendre les relations entre exécutif et législatif.",
+  "key_points": [
+    "Les systèmes concrets varient : un régime parlementaire peut être dominé par le gouvernement, et un régime présidentiel peut connaître des conflits entre branches.",
+    "Certains pays combinent des éléments des deux modèles.",
+    "La distinction permet de comprendre les relations entre exécutif et législatif."
+  ],
+  "sources": [
+    {
+      "title": "Political systems and institutions",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/political-system",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Vie publique — institutions",
+      "publisher": "Vie-publique.fr",
+      "url": "https://www.vie-publique.fr/",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Democracy and rule of law",
+      "publisher": "Council of Europe",
+      "url": "https://www.coe.int/en/web/portal/home",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "separation-pouvoirs-regimes-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel type de régime repose sur la responsabilité politique du gouvernement devant le Parlement ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Régime présidentiel"
+        },
+        {
+          "id": "b",
+          "text": "Régime parlementaire"
+        },
+        {
+          "id": "c",
+          "text": "Monarchie absolue"
+        },
+        {
+          "id": "d",
+          "text": "Dictature militaire"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "b"
+      },
+      "correction": "Réponse attendue : Régime parlementaire. Les systèmes concrets varient : un régime parlementaire peut être dominé par le gouvernement, et un régime présidentiel peut connaître des conflits entre branches. Certains pays combinent des éléments des deux modèles."
+    },
+    {
+      "slug": "separation-pouvoirs-regimes-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Les régimes parlementaires reposent sur la responsabilité politique du gouvernement devant le Parlement, tandis que les régimes présidentiels distinguent davantage les mandats exécutif et législatif.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Les systèmes concrets varient : un régime parlementaire peut être dominé par le gouvernement, et un régime présidentiel peut connaître des conflits entre branches. Certains pays combinent des éléments des deux modèles."
+    },
+    {
+      "slug": "separation-pouvoirs-regimes-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel type de régime repose sur la responsabilité politique du gouvernement devant le Parlement ?",
+      "solution": {
+        "accepted_answers": [
+          "Régime parlementaire"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Régime parlementaire. Les systèmes concrets varient : un régime parlementaire peut être dominé par le gouvernement, et un régime présidentiel peut connaître des conflits entre branches. Certains pays combinent des éléments des deux modèles."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

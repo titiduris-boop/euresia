@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.0",
+  "slug": "tennis-jeu-set-match",
+  "title": "Jeu, set et match au tennis",
+  "domain": "Sport",
+  "theme": "Culture sportive",
+  "chapter": "Règles, histoire et performance",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Au tennis, les points composent un jeu, les jeux composent un set et les sets déterminent le vainqueur du match selon le format prévu.",
+  "explanation": "Les règles usuelles exigent souvent deux points d’écart pour gagner un jeu et six jeux avec deux d’écart pour gagner un set, avec des tie-breaks selon les formats. Le nombre de sets et les règles du dernier set varient selon les compétitions.",
+  "context": "Cette structure explique le score particulier du tennis.",
+  "why_it_matters": "Cette structure explique le score particulier du tennis.",
+  "key_points": [
+    "Les règles usuelles exigent souvent deux points d’écart pour gagner un jeu et six jeux avec deux d’écart pour gagner un set, avec des tie-breaks selon les formats.",
+    "Le nombre de sets et les règles du dernier set varient selon les compétitions.",
+    "Cette structure explique le score particulier du tennis."
+  ],
+  "sources": [
+    {
+      "title": "Olympic resources",
+      "publisher": "International Olympic Committee",
+      "url": "https://olympics.com/ioc",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Sports",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/sports",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Sport and physical activity",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/health-topics/physical-activity",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "tennis-jeu-set-match-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Au tennis, quelle unité de score est composée de plusieurs jeux ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Point"
+        },
+        {
+          "id": "b",
+          "text": "Échange"
+        },
+        {
+          "id": "c",
+          "text": "Set"
+        },
+        {
+          "id": "d",
+          "text": "Service"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "c"
+      },
+      "correction": "Réponse attendue : Set. Les règles usuelles exigent souvent deux points d’écart pour gagner un jeu et six jeux avec deux d’écart pour gagner un set, avec des tie-breaks selon les formats. Le nombre de sets et les règles du dernier set varient selon les compétitions."
+    },
+    {
+      "slug": "tennis-jeu-set-match-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Au tennis, les points composent un jeu, les jeux composent un set et les sets déterminent le vainqueur du match selon le format prévu.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Les règles usuelles exigent souvent deux points d’écart pour gagner un jeu et six jeux avec deux d’écart pour gagner un set, avec des tie-breaks selon les formats. Le nombre de sets et les règles du dernier set varient selon les compétitions."
+    },
+    {
+      "slug": "tennis-jeu-set-match-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Au tennis, quelle unité de score est composée de plusieurs jeux ?",
+      "solution": {
+        "accepted_answers": [
+          "Set"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Set. Les règles usuelles exigent souvent deux points d’écart pour gagner un jeu et six jeux avec deux d’écart pour gagner un set, avec des tie-breaks selon les formats. Le nombre de sets et les règles du dernier set varient selon les compétitions."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

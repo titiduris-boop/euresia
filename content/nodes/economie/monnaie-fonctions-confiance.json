@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.0",
+  "slug": "monnaie-fonctions-confiance",
+  "title": "Les fonctions de la monnaie",
+  "domain": "Économie",
+  "theme": "Économie générale",
+  "chapter": "Comprendre les mécanismes économiques",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "La monnaie remplit classiquement trois fonctions : intermédiaire des échanges, unité de compte et réserve de valeur.",
+  "explanation": "La monnaie simplifie les échanges par rapport au troc et fournit une unité commune pour exprimer les prix. Sa fonction de réserve de valeur dépend notamment de la stabilité du pouvoir d’achat et de la confiance dans les institutions qui l’émettent.",
+  "context": "Ces fonctions permettent de distinguer la monnaie des autres actifs financiers.",
+  "why_it_matters": "Ces fonctions permettent de distinguer la monnaie des autres actifs financiers.",
+  "key_points": [
+    "La monnaie simplifie les échanges par rapport au troc et fournit une unité commune pour exprimer les prix.",
+    "Sa fonction de réserve de valeur dépend notamment de la stabilité du pouvoir d’achat et de la confiance dans les institutions qui l’émettent.",
+    "Ces fonctions permettent de distinguer la monnaie des autres actifs financiers."
+  ],
+  "sources": [
+    {
+      "title": "Economics and finance topics",
+      "publisher": "International Monetary Fund",
+      "url": "https://www.imf.org/en/Topics",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Economy",
+      "publisher": "World Bank",
+      "url": "https://www.worldbank.org/en/topic",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Economy and finance",
+      "publisher": "OECD",
+      "url": "https://www.oecd.org/en/topics/economy.html",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "monnaie-fonctions-confiance-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quelle fonction de la monnaie permet d’exprimer et de comparer les prix ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Réserve de valeur"
+        },
+        {
+          "id": "b",
+          "text": "Intermédiaire des échanges"
+        },
+        {
+          "id": "c",
+          "text": "Instrument de production"
+        },
+        {
+          "id": "d",
+          "text": "Unité de compte"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "d"
+      },
+      "correction": "Réponse attendue : Unité de compte. La monnaie simplifie les échanges par rapport au troc et fournit une unité commune pour exprimer les prix. Sa fonction de réserve de valeur dépend notamment de la stabilité du pouvoir d’achat et de la confiance dans les institutions qui l’émettent."
+    },
+    {
+      "slug": "monnaie-fonctions-confiance-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : La monnaie remplit classiquement trois fonctions : intermédiaire des échanges, unité de compte et réserve de valeur.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. La monnaie simplifie les échanges par rapport au troc et fournit une unité commune pour exprimer les prix. Sa fonction de réserve de valeur dépend notamment de la stabilité du pouvoir d’achat et de la confiance dans les institutions qui l’émettent."
+    },
+    {
+      "slug": "monnaie-fonctions-confiance-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quelle fonction de la monnaie permet d’exprimer et de comparer les prix ?",
+      "solution": {
+        "accepted_answers": [
+          "Unité de compte"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Unité de compte. La monnaie simplifie les échanges par rapport au troc et fournit une unité commune pour exprimer les prix. Sa fonction de réserve de valeur dépend notamment de la stabilité du pouvoir d’achat et de la confiance dans les institutions qui l’émettent."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

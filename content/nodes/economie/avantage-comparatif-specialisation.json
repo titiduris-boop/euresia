@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.0",
+  "slug": "avantage-comparatif-specialisation",
+  "title": "L’avantage comparatif et la spécialisation",
+  "domain": "Économie",
+  "theme": "Économie générale",
+  "chapter": "Comprendre les mécanismes économiques",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Un pays ou un agent possède un avantage comparatif lorsqu’il supporte un coût d’opportunité inférieur pour produire un bien donné.",
+  "explanation": "L’avantage comparatif ne signifie pas être le plus productif dans l’absolu. La spécialisation et l’échange peuvent créer des gains mutuels, mais leurs bénéfices sont distribués de façon inégale et les ajustements peuvent être coûteux.",
+  "context": "Le concept est central pour comprendre les arguments économiques en faveur du commerce.",
+  "why_it_matters": "Le concept est central pour comprendre les arguments économiques en faveur du commerce.",
+  "key_points": [
+    "L’avantage comparatif ne signifie pas être le plus productif dans l’absolu.",
+    "La spécialisation et l’échange peuvent créer des gains mutuels, mais leurs bénéfices sont distribués de façon inégale et les ajustements peuvent être coûteux.",
+    "Le concept est central pour comprendre les arguments économiques en faveur du commerce."
+  ],
+  "sources": [
+    {
+      "title": "Economics and finance topics",
+      "publisher": "International Monetary Fund",
+      "url": "https://www.imf.org/en/Topics",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Economy",
+      "publisher": "World Bank",
+      "url": "https://www.worldbank.org/en/topic",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Economy and finance",
+      "publisher": "OECD",
+      "url": "https://www.oecd.org/en/topics/economy.html",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "avantage-comparatif-specialisation-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel type de coût compare-t-on pour déterminer un avantage comparatif ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Coût d’opportunité"
+        },
+        {
+          "id": "b",
+          "text": "Coût irrécupérable"
+        },
+        {
+          "id": "c",
+          "text": "Coût comptable total"
+        },
+        {
+          "id": "d",
+          "text": "Coût fixe"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Réponse attendue : Coût d’opportunité. L’avantage comparatif ne signifie pas être le plus productif dans l’absolu. La spécialisation et l’échange peuvent créer des gains mutuels, mais leurs bénéfices sont distribués de façon inégale et les ajustements peuvent être coûteux."
+    },
+    {
+      "slug": "avantage-comparatif-specialisation-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Un pays ou un agent possède un avantage comparatif lorsqu’il supporte un coût d’opportunité inférieur pour produire un bien donné.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. L’avantage comparatif ne signifie pas être le plus productif dans l’absolu. La spécialisation et l’échange peuvent créer des gains mutuels, mais leurs bénéfices sont distribués de façon inégale et les ajustements peuvent être coûteux."
+    },
+    {
+      "slug": "avantage-comparatif-specialisation-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel type de coût compare-t-on pour déterminer un avantage comparatif ?",
+      "solution": {
+        "accepted_answers": [
+          "Coût d’opportunité"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Coût d’opportunité. L’avantage comparatif ne signifie pas être le plus productif dans l’absolu. La spécialisation et l’échange peuvent créer des gains mutuels, mais leurs bénéfices sont distribués de façon inégale et les ajustements peuvent être coûteux."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.0",
+  "slug": "inflation-mesure-pouvoir-achat",
+  "title": "L’inflation et le pouvoir d’achat",
+  "domain": "Économie",
+  "theme": "Économie générale",
+  "chapter": "Comprendre les mécanismes économiques",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "L’inflation est une hausse générale et durable des prix, qui réduit le pouvoir d’achat d’une somme fixe si les revenus ne progressent pas autant.",
+  "explanation": "L’indice des prix mesure l’évolution d’un panier représentatif. L’inflation ne signifie pas que tous les prix augmentent au même rythme. Le pouvoir d’achat dépend aussi des revenus, des impôts et des transferts.",
+  "context": "Une inflation modérée, forte ou négative a des effets différents sur ménages, entreprises et épargnants.",
+  "why_it_matters": "Une inflation modérée, forte ou négative a des effets différents sur ménages, entreprises et épargnants.",
+  "key_points": [
+    "L’indice des prix mesure l’évolution d’un panier représentatif.",
+    "L’inflation ne signifie pas que tous les prix augmentent au même rythme.",
+    "Le pouvoir d’achat dépend aussi des revenus, des impôts et des transferts."
+  ],
+  "sources": [
+    {
+      "title": "Economics and finance topics",
+      "publisher": "International Monetary Fund",
+      "url": "https://www.imf.org/en/Topics",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Economy",
+      "publisher": "World Bank",
+      "url": "https://www.worldbank.org/en/topic",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Economy and finance",
+      "publisher": "OECD",
+      "url": "https://www.oecd.org/en/topics/economy.html",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "inflation-mesure-pouvoir-achat-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Comment appelle-t-on une hausse générale et durable des prix ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Déflation"
+        },
+        {
+          "id": "b",
+          "text": "Inflation"
+        },
+        {
+          "id": "c",
+          "text": "Désinflation"
+        },
+        {
+          "id": "d",
+          "text": "Stagnation"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "b"
+      },
+      "correction": "Réponse attendue : Inflation. L’indice des prix mesure l’évolution d’un panier représentatif. L’inflation ne signifie pas que tous les prix augmentent au même rythme. Le pouvoir d’achat dépend aussi des revenus, des impôts et des transferts."
+    },
+    {
+      "slug": "inflation-mesure-pouvoir-achat-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : L’inflation est une hausse générale et durable des prix, qui réduit le pouvoir d’achat d’une somme fixe si les revenus ne progressent pas autant.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. L’indice des prix mesure l’évolution d’un panier représentatif. L’inflation ne signifie pas que tous les prix augmentent au même rythme. Le pouvoir d’achat dépend aussi des revenus, des impôts et des transferts."
+    },
+    {
+      "slug": "inflation-mesure-pouvoir-achat-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Comment appelle-t-on une hausse générale et durable des prix ?",
+      "solution": {
+        "accepted_answers": [
+          "Inflation"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Inflation. L’indice des prix mesure l’évolution d’un panier représentatif. L’inflation ne signifie pas que tous les prix augmentent au même rythme. Le pouvoir d’achat dépend aussi des revenus, des impôts et des transferts."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

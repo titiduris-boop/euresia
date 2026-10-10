@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.0",
+  "slug": "regles-arbitrage-var",
+  "title": "L’arbitrage vidéo et l’assistance technologique",
+  "domain": "Sport",
+  "theme": "Culture sportive",
+  "chapter": "Règles, histoire et performance",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Les systèmes d’assistance vidéo permettent de revoir certaines situations de jeu, mais leur usage est limité par des protocoles propres à chaque sport.",
+  "explanation": "Au football, l’assistance vidéo à l’arbitrage intervient dans des catégories de décisions définies par le protocole. Elle ne revoit pas automatiquement toute action et la décision finale suit les procédures officielles. D’autres sports utilisent des technologies différentes.",
+  "context": "La technologie vise à améliorer certaines décisions sans supprimer toute interprétation humaine.",
+  "why_it_matters": "La technologie vise à améliorer certaines décisions sans supprimer toute interprétation humaine.",
+  "key_points": [
+    "Au football, l’assistance vidéo à l’arbitrage intervient dans des catégories de décisions définies par le protocole.",
+    "Elle ne revoit pas automatiquement toute action et la décision finale suit les procédures officielles.",
+    "D’autres sports utilisent des technologies différentes."
+  ],
+  "sources": [
+    {
+      "title": "Olympic resources",
+      "publisher": "International Olympic Committee",
+      "url": "https://olympics.com/ioc",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Sports",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/sports",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Sport and physical activity",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/health-topics/physical-activity",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "regles-arbitrage-var-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Au football, quel sigle désigne l’assistance vidéo à l’arbitrage ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "VAR"
+        },
+        {
+          "id": "b",
+          "text": "GPS"
+        },
+        {
+          "id": "c",
+          "text": "ATP"
+        },
+        {
+          "id": "d",
+          "text": "FIBA"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Réponse attendue : VAR. Au football, l’assistance vidéo à l’arbitrage intervient dans des catégories de décisions définies par le protocole. Elle ne revoit pas automatiquement toute action et la décision finale suit les procédures officielles. D’autres sports utilisent des technologies différentes."
+    },
+    {
+      "slug": "regles-arbitrage-var-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Les systèmes d’assistance vidéo permettent de revoir certaines situations de jeu, mais leur usage est limité par des protocoles propres à chaque sport.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Au football, l’assistance vidéo à l’arbitrage intervient dans des catégories de décisions définies par le protocole. Elle ne revoit pas automatiquement toute action et la décision finale suit les procédures officielles. D’autres sports utilisent des technologies différentes."
+    },
+    {
+      "slug": "regles-arbitrage-var-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Au football, quel sigle désigne l’assistance vidéo à l’arbitrage ?",
+      "solution": {
+        "accepted_answers": [
+          "VAR"
+        ],
+        "answer_kind": "acronym"
+      },
+      "correction": "Réponse attendue : VAR. Au football, l’assistance vidéo à l’arbitrage intervient dans des catégories de décisions définies par le protocole. Elle ne revoit pas automatiquement toute action et la décision finale suit les procédures officielles. D’autres sports utilisent des technologies différentes."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

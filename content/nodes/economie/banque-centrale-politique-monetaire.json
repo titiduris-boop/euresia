@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.0",
+  "slug": "banque-centrale-politique-monetaire",
+  "title": "La banque centrale et la politique monétaire",
+  "domain": "Économie",
+  "theme": "Économie générale",
+  "chapter": "Comprendre les mécanismes économiques",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Une banque centrale influence les conditions monétaires, notamment par ses taux directeurs, afin de poursuivre des objectifs définis par son mandat.",
+  "explanation": "Les taux directeurs influencent le coût du crédit et les décisions d’épargne et d’investissement. La transmission à l’économie prend du temps et dépend des banques, des anticipations et de la conjoncture. Les mandats diffèrent selon les pays.",
+  "context": "La politique monétaire agit sur l’inflation, l’activité et les conditions de financement.",
+  "why_it_matters": "La politique monétaire agit sur l’inflation, l’activité et les conditions de financement.",
+  "key_points": [
+    "Les taux directeurs influencent le coût du crédit et les décisions d’épargne et d’investissement.",
+    "La transmission à l’économie prend du temps et dépend des banques, des anticipations et de la conjoncture.",
+    "Les mandats diffèrent selon les pays."
+  ],
+  "sources": [
+    {
+      "title": "Economics and finance topics",
+      "publisher": "International Monetary Fund",
+      "url": "https://www.imf.org/en/Topics",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Economy",
+      "publisher": "World Bank",
+      "url": "https://www.worldbank.org/en/topic",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Economy and finance",
+      "publisher": "OECD",
+      "url": "https://www.oecd.org/en/topics/economy.html",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "banque-centrale-politique-monetaire-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Comment appelle-t-on les taux que fixe une banque centrale pour orienter les conditions monétaires ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Taux de chômage"
+        },
+        {
+          "id": "b",
+          "text": "Taux de natalité"
+        },
+        {
+          "id": "c",
+          "text": "Taux directeurs"
+        },
+        {
+          "id": "d",
+          "text": "Taux de change fixes"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "c"
+      },
+      "correction": "Réponse attendue : Taux directeurs. Les taux directeurs influencent le coût du crédit et les décisions d’épargne et d’investissement. La transmission à l’économie prend du temps et dépend des banques, des anticipations et de la conjoncture. Les mandats diffèrent selon les pays."
+    },
+    {
+      "slug": "banque-centrale-politique-monetaire-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Une banque centrale influence les conditions monétaires, notamment par ses taux directeurs, afin de poursuivre des objectifs définis par son mandat.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Les taux directeurs influencent le coût du crédit et les décisions d’épargne et d’investissement. La transmission à l’économie prend du temps et dépend des banques, des anticipations et de la conjoncture. Les mandats diffèrent selon les pays."
+    },
+    {
+      "slug": "banque-centrale-politique-monetaire-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Comment appelle-t-on les taux que fixe une banque centrale pour orienter les conditions monétaires ?",
+      "solution": {
+        "accepted_answers": [
+          "Taux directeurs"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Taux directeurs. Les taux directeurs influencent le coût du crédit et les décisions d’épargne et d’investissement. La transmission à l’économie prend du temps et dépend des banques, des anticipations et de la conjoncture. Les mandats diffèrent selon les pays."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

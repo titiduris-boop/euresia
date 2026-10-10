@@ -1,0 +1,99 @@
+{
+  "schema_version": "2.0",
+  "slug": "latitude-longitude-coordonnees",
+  "title": "Latitude, longitude et coordonnées géographiques",
+  "domain": "Géographie",
+  "theme": "Cartographie",
+  "chapter": "Se repérer sur Terre",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "La latitude situe un point au nord ou au sud de l’équateur, tandis que la longitude le situe à l’est ou à l’ouest du méridien de référence.",
+  "explanation": "La latitude est un angle mesuré depuis l’équateur, de 0° à 90° vers le nord ou le sud. La longitude est mesurée depuis le méridien de Greenwich, vers l’est ou l’ouest jusqu’à 180°. Ensemble, elles localisent un point sur le globe. Pour une localisation précise, il faut aussi connaître le format des coordonnées et le système de référence employé.",
+  "context": "Les coordonnées géographiques sont utilisées en cartographie, navigation et géolocalisation.",
+  "why_it_matters": "Les coordonnées géographiques sont utilisées en cartographie, navigation et géolocalisation.",
+  "key_points": [
+    "La latitude est mesurée depuis l’équateur.",
+    "La longitude est mesurée depuis le méridien de Greenwich.",
+    "Les deux coordonnées localisent un point sur le globe.",
+    "Le format et le système de référence comptent pour la précision."
+  ],
+  "sources": [
+    {
+      "title": "Latitude and longitude",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/science/latitude",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Geographic coordinate system",
+      "publisher": "US Geological Survey",
+      "url": "https://www.usgs.gov/faqs/what-geographic-coordinate-system-gcs",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Latitude and longitude",
+      "publisher": "National Geographic Education",
+      "url": "https://education.nationalgeographic.org/resource/latitude-and-longitude/",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "latitude-longitude-coordonnees-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quelle coordonnée situe un point au nord ou au sud de l’équateur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Longitude"
+        },
+        {
+          "id": "b",
+          "text": "Altitude"
+        },
+        {
+          "id": "c",
+          "text": "Latitude"
+        },
+        {
+          "id": "d",
+          "text": "Profondeur"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "c"
+      },
+      "correction": "Réponse attendue : Latitude. La latitude est un angle mesuré depuis l’équateur, de 0° à 90° vers le nord ou le sud. La longitude est mesurée depuis le méridien de Greenwich, vers l’est ou l’ouest jusqu’à 180°. Ensemble, elles localisent un point sur le globe. Pour une localisation précise, il faut aussi connaître le format des coordonnées et le système de référence employé."
+    },
+    {
+      "slug": "latitude-longitude-coordonnees-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : La latitude est mesurée depuis l’équateur.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. La latitude est un angle mesuré depuis l’équateur, de 0° à 90° vers le nord ou le sud. La longitude est mesurée depuis le méridien de Greenwich, vers l’est ou l’ouest jusqu’à 180°. Ensemble, elles localisent un point sur le globe. Pour une localisation précise, il faut aussi connaître le format des coordonnées et le système de référence employé."
+    },
+    {
+      "slug": "latitude-longitude-coordonnees-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quelle coordonnée situe un point au nord ou au sud de l’équateur ?",
+      "solution": {
+        "accepted_answers": [
+          "Latitude"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Latitude. La latitude est un angle mesuré depuis l’équateur, de 0° à 90° vers le nord ou le sud. La longitude est mesurée depuis le méridien de Greenwich, vers l’est ou l’ouest jusqu’à 180°. Ensemble, elles localisent un point sur le globe. Pour une localisation précise, il faut aussi connaître le format des coordonnées et le système de référence employé."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

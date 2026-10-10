@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.0",
+  "slug": "taux-interet-nominal-reel",
+  "title": "Taux d’intérêt nominal et taux réel",
+  "domain": "Économie",
+  "theme": "Économie générale",
+  "chapter": "Comprendre les mécanismes économiques",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Le taux réel tient compte de l’inflation : approximativement, il correspond au taux nominal diminué du taux d’inflation attendu.",
+  "explanation": "Le taux nominal est celui affiché sur un prêt ou un placement. Le taux réel mesure l’évolution du pouvoir d’achat associé au rendement ou au coût. La formule exacte dépend des taux et de l’inflation considérés, notamment attendue ou observée.",
+  "context": "Comparer taux nominaux et inflation permet d’évaluer le coût économique d’un crédit ou le rendement d’une épargne.",
+  "why_it_matters": "Comparer taux nominaux et inflation permet d’évaluer le coût économique d’un crédit ou le rendement d’une épargne.",
+  "key_points": [
+    "Le taux nominal est celui affiché sur un prêt ou un placement.",
+    "Le taux réel mesure l’évolution du pouvoir d’achat associé au rendement ou au coût.",
+    "La formule exacte dépend des taux et de l’inflation considérés, notamment attendue ou observée."
+  ],
+  "sources": [
+    {
+      "title": "Economics and finance topics",
+      "publisher": "International Monetary Fund",
+      "url": "https://www.imf.org/en/Topics",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Economy",
+      "publisher": "World Bank",
+      "url": "https://www.worldbank.org/en/topic",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Economy and finance",
+      "publisher": "OECD",
+      "url": "https://www.oecd.org/en/topics/economy.html",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "taux-interet-nominal-reel-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quelle grandeur soustrait-on approximativement au taux nominal pour obtenir le taux réel attendu ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Taux d’inflation attendu"
+        },
+        {
+          "id": "b",
+          "text": "Taux de chômage"
+        },
+        {
+          "id": "c",
+          "text": "Taux de natalité"
+        },
+        {
+          "id": "d",
+          "text": "Taux de croissance démographique"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Réponse attendue : Taux d’inflation attendu. Le taux nominal est celui affiché sur un prêt ou un placement. Le taux réel mesure l’évolution du pouvoir d’achat associé au rendement ou au coût. La formule exacte dépend des taux et de l’inflation considérés, notamment attendue ou observée."
+    },
+    {
+      "slug": "taux-interet-nominal-reel-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Le taux réel tient compte de l’inflation : approximativement, il correspond au taux nominal diminué du taux d’inflation attendu.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Le taux nominal est celui affiché sur un prêt ou un placement. Le taux réel mesure l’évolution du pouvoir d’achat associé au rendement ou au coût. La formule exacte dépend des taux et de l’inflation considérés, notamment attendue ou observée."
+    },
+    {
+      "slug": "taux-interet-nominal-reel-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quelle grandeur soustrait-on approximativement au taux nominal pour obtenir le taux réel attendu ?",
+      "solution": {
+        "accepted_answers": [
+          "Taux d’inflation attendu"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Taux d’inflation attendu. Le taux nominal est celui affiché sur un prêt ou un placement. Le taux réel mesure l’évolution du pouvoir d’achat associé au rendement ou au coût. La formule exacte dépend des taux et de l’inflation considérés, notamment attendue ou observée."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

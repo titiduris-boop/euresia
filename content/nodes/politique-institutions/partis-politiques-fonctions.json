@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.0",
+  "slug": "partis-politiques-fonctions",
+  "title": "Les partis politiques et leurs fonctions",
+  "domain": "Politique & Institutions",
+  "theme": "Institutions et vie publique",
+  "chapter": "Comprendre les pouvoirs et les règles collectives",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Les partis politiques agrègent des préférences, sélectionnent des candidats, structurent les débats et organisent la compétition électorale.",
+  "explanation": "Ils élaborent des programmes, recrutent des responsables et coordonnent l’action des élus. Leur rôle dépend des règles électorales, du financement, de la culture politique et de la confiance publique. Ils peuvent aussi connaître des tensions entre direction, militants et électeurs.",
+  "context": "Les partis relient société, élections et institutions.",
+  "why_it_matters": "Les partis relient société, élections et institutions.",
+  "key_points": [
+    "Ils élaborent des programmes, recrutent des responsables et coordonnent l’action des élus.",
+    "Leur rôle dépend des règles électorales, du financement, de la culture politique et de la confiance publique.",
+    "Ils peuvent aussi connaître des tensions entre direction, militants et électeurs."
+  ],
+  "sources": [
+    {
+      "title": "Political systems and institutions",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/political-system",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Vie publique — institutions",
+      "publisher": "Vie-publique.fr",
+      "url": "https://www.vie-publique.fr/",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Democracy and rule of law",
+      "publisher": "Council of Europe",
+      "url": "https://www.coe.int/en/web/portal/home",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "partis-politiques-fonctions-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quelle organisation politique élabore un programme et sélectionne des candidats aux élections ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tribunal"
+        },
+        {
+          "id": "b",
+          "text": "Ambassade"
+        },
+        {
+          "id": "c",
+          "text": "Banque centrale"
+        },
+        {
+          "id": "d",
+          "text": "Parti politique"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "d"
+      },
+      "correction": "Réponse attendue : Parti politique. Ils élaborent des programmes, recrutent des responsables et coordonnent l’action des élus. Leur rôle dépend des règles électorales, du financement, de la culture politique et de la confiance publique. Ils peuvent aussi connaître des tensions entre direction, militants et électeurs."
+    },
+    {
+      "slug": "partis-politiques-fonctions-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Les partis politiques agrègent des préférences, sélectionnent des candidats, structurent les débats et organisent la compétition électorale.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Ils élaborent des programmes, recrutent des responsables et coordonnent l’action des élus. Leur rôle dépend des règles électorales, du financement, de la culture politique et de la confiance publique. Ils peuvent aussi connaître des tensions entre direction, militants et électeurs."
+    },
+    {
+      "slug": "partis-politiques-fonctions-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quelle organisation politique élabore un programme et sélectionne des candidats aux élections ?",
+      "solution": {
+        "accepted_answers": [
+          "Parti politique"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Parti politique. Ils élaborent des programmes, recrutent des responsables et coordonnent l’action des élus. Leur rôle dépend des règles électorales, du financement, de la culture politique et de la confiance publique. Ils peuvent aussi connaître des tensions entre direction, militants et électeurs."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

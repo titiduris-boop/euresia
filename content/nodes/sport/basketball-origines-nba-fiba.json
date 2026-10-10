@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.0",
+  "slug": "basketball-origines-nba-fiba",
+  "title": "Les origines du basketball et ses institutions",
+  "domain": "Sport",
+  "theme": "Culture sportive",
+  "chapter": "Règles, histoire et performance",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Le basketball est inventé en 1891 par James Naismith aux États-Unis ; ses règles et compétitions se diffusent ensuite à l’échelle mondiale.",
+  "explanation": "Le jeu se développe dans les écoles et associations avant l’essor des ligues professionnelles. La NBA et la FIBA sont des institutions différentes avec des cadres de compétition et des règles parfois distincts.",
+  "context": "Le basketball mondial associe des traditions locales et des systèmes de compétition variés.",
+  "why_it_matters": "Le basketball mondial associe des traditions locales et des systèmes de compétition variés.",
+  "key_points": [
+    "Le jeu se développe dans les écoles et associations avant l’essor des ligues professionnelles.",
+    "La NBA et la FIBA sont des institutions différentes avec des cadres de compétition et des règles parfois distincts.",
+    "Le basketball mondial associe des traditions locales et des systèmes de compétition variés."
+  ],
+  "sources": [
+    {
+      "title": "Olympic resources",
+      "publisher": "International Olympic Committee",
+      "url": "https://olympics.com/ioc",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Sports",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/sports",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Sport and physical activity",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/health-topics/physical-activity",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "basketball-origines-nba-fiba-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Qui invente le basketball en 1891 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "James Naismith"
+        },
+        {
+          "id": "b",
+          "text": "Jigoro Kano"
+        },
+        {
+          "id": "c",
+          "text": "Pierre de Coubertin"
+        },
+        {
+          "id": "d",
+          "text": "William Webb Ellis"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Réponse attendue : James Naismith. Le jeu se développe dans les écoles et associations avant l’essor des ligues professionnelles. La NBA et la FIBA sont des institutions différentes avec des cadres de compétition et des règles parfois distincts."
+    },
+    {
+      "slug": "basketball-origines-nba-fiba-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Le basketball est inventé en 1891 par James Naismith aux États-Unis ; ses règles et compétitions se diffusent ensuite à l’échelle mondiale.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Le jeu se développe dans les écoles et associations avant l’essor des ligues professionnelles. La NBA et la FIBA sont des institutions différentes avec des cadres de compétition et des règles parfois distincts."
+    },
+    {
+      "slug": "basketball-origines-nba-fiba-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Qui invente le basketball en 1891 ?",
+      "solution": {
+        "accepted_answers": [
+          "James Naismith"
+        ],
+        "answer_kind": "name"
+      },
+      "correction": "Réponse attendue : James Naismith. Le jeu se développe dans les écoles et associations avant l’essor des ligues professionnelles. La NBA et la FIBA sont des institutions différentes avec des cadres de compétition et des règles parfois distincts."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

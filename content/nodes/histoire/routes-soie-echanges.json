@@ -1,0 +1,99 @@
+{
+  "schema_version": "2.0",
+  "slug": "routes-soie-echanges",
+  "title": "Les routes de la soie : échanges et connexions",
+  "domain": "Histoire",
+  "theme": "Moyen Âge",
+  "chapter": "Réseaux eurasiatiques",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Les routes de la soie sont un ensemble changeant de réseaux terrestres et maritimes reliant l’Asie, le Moyen-Orient, l’Afrique et l’Europe, et non une route unique.",
+  "explanation": "Les réseaux transportent soie, épices, métaux, techniques, religions et maladies. Les itinéraires changent selon les périodes, les pouvoirs politiques et les conditions de sécurité. Les marchands et intermédiaires relient les marchés sans nécessairement parcourir tout le trajet. Il s’agit de réseaux à géométrie variable, pas d’une route permanente contrôlée par un seul empire.",
+  "context": "Ils montrent que les sociétés pré-modernes étaient déjà reliées par des échanges à longue distance.",
+  "why_it_matters": "Ils montrent que les sociétés pré-modernes étaient déjà reliées par des échanges à longue distance.",
+  "key_points": [
+    "Il existe plusieurs routes terrestres et maritimes.",
+    "Les marchandises, techniques et idées circulent ensemble.",
+    "Les itinéraires dépendent des conditions politiques et géographiques.",
+    "Les échanges reposent souvent sur des intermédiaires."
+  ],
+  "sources": [
+    {
+      "title": "The Silk Road",
+      "publisher": "UNESCO",
+      "url": "https://en.unesco.org/silkroad/about-silk-road",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Silk Road",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Silk-Road-trade-route",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "The Silk Road",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/toah/hd/silk/hd_silk.htm",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "routes-soie-echanges-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quelle matière textile donne son nom aux réseaux commerciaux reliant notamment l’Asie et l’Europe ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Coton"
+        },
+        {
+          "id": "b",
+          "text": "Soie"
+        },
+        {
+          "id": "c",
+          "text": "Lin"
+        },
+        {
+          "id": "d",
+          "text": "Laine"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "b"
+      },
+      "correction": "Réponse attendue : Soie. Les réseaux transportent soie, épices, métaux, techniques, religions et maladies. Les itinéraires changent selon les périodes, les pouvoirs politiques et les conditions de sécurité. Les marchands et intermédiaires relient les marchés sans nécessairement parcourir tout le trajet. Il s’agit de réseaux à géométrie variable, pas d’une route permanente contrôlée par un seul empire."
+    },
+    {
+      "slug": "routes-soie-echanges-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Il existe plusieurs routes terrestres et maritimes.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Les réseaux transportent soie, épices, métaux, techniques, religions et maladies. Les itinéraires changent selon les périodes, les pouvoirs politiques et les conditions de sécurité. Les marchands et intermédiaires relient les marchés sans nécessairement parcourir tout le trajet. Il s’agit de réseaux à géométrie variable, pas d’une route permanente contrôlée par un seul empire."
+    },
+    {
+      "slug": "routes-soie-echanges-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quelle matière textile donne son nom aux réseaux commerciaux reliant notamment l’Asie et l’Europe ?",
+      "solution": {
+        "accepted_answers": [
+          "Soie"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Soie. Les réseaux transportent soie, épices, métaux, techniques, religions et maladies. Les itinéraires changent selon les périodes, les pouvoirs politiques et les conditions de sécurité. Les marchands et intermédiaires relient les marchés sans nécessairement parcourir tout le trajet. Il s’agit de réseaux à géométrie variable, pas d’une route permanente contrôlée par un seul empire."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

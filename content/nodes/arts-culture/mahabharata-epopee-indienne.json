@@ -1,0 +1,104 @@
+{
+  "slug": "mahabharata-epopee-indienne",
+  "title": "Le Mahabharata, grande épopée indienne",
+  "domain": "Arts & Culture",
+  "theme": "Littérature",
+  "chapter": "Épopées et traditions orales",
+  "knowledge_type": "ENTITY",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Le Mahabharata est une vaste épopée sanskrite qui raconte notamment le conflit entre les Pandava et les Kaurava et explore les devoirs, la justice et les dilemmes moraux.",
+  "explanation": "Le Mahabharata est l’un des grands textes de la tradition indienne ancienne. Son récit central porte sur une lutte dynastique au sein de la famille Bharata, mais il contient aussi des récits secondaires, des enseignements religieux et philosophiques et des réflexions sur le dharma, notion complexe de devoir, d’ordre et de conduite juste. La Bhagavad-Gita, dialogue entre Arjuna et Krishna à la veille du combat, est intégrée à l’épopée. Le texte s’est formé et développé sur une longue période ; il ne doit donc pas être traité comme l’œuvre certaine d’un auteur unique à une date précise.",
+  "context": "Transmis et remanié au fil des siècles, le Mahabharata demeure central dans les traditions littéraires, religieuses et culturelles du sous-continent indien.",
+  "why_it_matters": "Il montre comment une épopée peut être à la fois récit de guerre, réflexion morale, encyclopédie culturelle et texte vivant dans différentes traditions.",
+  "key_points": [
+    "Le conflit principal oppose les Pandava aux Kaurava, deux branches d’une même famille.",
+    "Le dharma et les conflits entre devoirs sont des thèmes centraux.",
+    "La Bhagavad-Gita est un épisode célèbre intégré au Mahabharata.",
+    "Le texte est le résultat d’une longue histoire de composition et de transmission."
+  ],
+  "memory_hook": "Une guerre de famille devient une réflexion sur le devoir et la conduite juste.",
+  "common_misconception": {
+    "claim": "Le Mahabharata est un roman écrit d’un seul jet par un auteur identifié.",
+    "correction": "C’est une épopée composite dont la formation s’est étendue sur plusieurs siècles."
+  },
+  "sources": [
+    {
+      "title": "Mahabharata",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Mahabharata",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "The Mahabharata",
+      "publisher": "World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Mahabharata/",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "The Bhagavad Gita",
+      "publisher": "Oxford Reference",
+      "url": "https://www.oxfordreference.com/",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "mahabharata-epopee-indienne-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel dialogue entre Arjuna et Krishna fait partie du Mahabharata ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ramayana"
+        },
+        {
+          "id": "b",
+          "text": "Iliade"
+        },
+        {
+          "id": "c",
+          "text": "Odyssée"
+        },
+        {
+          "id": "d",
+          "text": "Bhagavad-Gita"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "d"
+      },
+      "correction": "Réponse attendue : Bhagavad-Gita. Le Mahabharata est l’un des grands textes de la tradition indienne ancienne. Son récit central porte sur une lutte dynastique au sein de la famille Bharata, mais il contient aussi des récits secondaires, des enseignements religieux et philosophiques et des réflexions sur le dharma, notion complexe de devoir, d’ordre et de conduite juste. La Bhagavad-Gita, dialogue entre Arjuna et Krishna à la veille du combat, est intégrée à l’épopée. Le texte s’est formé et développé sur une longue période ; il ne doit donc pas être traité comme l’œuvre certaine d’un auteur unique à une date précise."
+    },
+    {
+      "slug": "mahabharata-epopee-indienne-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Le conflit principal oppose les Pandava aux Kaurava, deux branches d’une même famille.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Cette affirmation correspond à l’un des points essentiels de la fiche."
+    },
+    {
+      "slug": "mahabharata-epopee-indienne-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel dialogue entre Arjuna et Krishna fait partie du Mahabharata ?",
+      "solution": {
+        "accepted_answers": [
+          "Bhagavad-Gita"
+        ],
+        "answer_kind": "name"
+      },
+      "correction": "Réponse attendue : Bhagavad-Gita. Le Mahabharata est l’un des grands textes de la tradition indienne ancienne. Son récit central porte sur une lutte dynastique au sein de la famille Bharata, mais il contient aussi des récits secondaires, des enseignements religieux et philosophiques et des réflexions sur le dharma, notion complexe de devoir, d’ordre et de conduite juste. La Bhagavad-Gita, dialogue entre Arjuna et Krishna à la veille du combat, est intégrée à l’épopée. Le texte s’est formé et développé sur une longue période ; il ne doit donc pas être traité comme l’œuvre certaine d’un auteur unique à une date précise."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  },
+  "schema_version": "2.0"
+}

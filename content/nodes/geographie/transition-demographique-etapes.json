@@ -1,0 +1,99 @@
+{
+  "schema_version": "2.0",
+  "slug": "transition-demographique-etapes",
+  "title": "Les étapes de la transition démographique",
+  "domain": "Géographie",
+  "theme": "Population",
+  "chapter": "Dynamiques démographiques",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "La transition démographique décrit le passage d’un régime de forte natalité et forte mortalité à un régime où les deux sont faibles, avec une phase intermédiaire de croissance rapide.",
+  "explanation": "Dans le modèle classique, la mortalité baisse d’abord tandis que la natalité reste élevée, ce qui accélère la croissance. Plus tard, la natalité baisse à son tour et la croissance ralentit. Le schéma est simplifié : les rythmes et les causes diffèrent selon les sociétés, et les migrations influencent également la population sans appartenir directement au mécanisme natalité-mortalité.",
+  "context": "Ce modèle aide à comprendre les écarts de croissance et le vieillissement des populations.",
+  "why_it_matters": "Ce modèle aide à comprendre les écarts de croissance et le vieillissement des populations.",
+  "key_points": [
+    "La mortalité baisse généralement avant la natalité dans le modèle classique.",
+    "L’écart entre naissances et décès produit une croissance rapide.",
+    "La baisse de la natalité ralentit ensuite la croissance.",
+    "Les trajectoires historiques varient selon les régions."
+  ],
+  "sources": [
+    {
+      "title": "Demographic transition",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/demographic-transition",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "World Population Prospects",
+      "publisher": "United Nations",
+      "url": "https://population.un.org/wpp/",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Demographic transition",
+      "publisher": "Our World in Data",
+      "url": "https://ourworldindata.org/demographic-transition",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "transition-demographique-etapes-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Dans la phase finale du modèle de transition démographique, natalité et mortalité sont-elles faibles ou fortes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Faibles"
+        },
+        {
+          "id": "b",
+          "text": "Fortes"
+        },
+        {
+          "id": "c",
+          "text": "Toutes deux maximales"
+        },
+        {
+          "id": "d",
+          "text": "Toutes deux en hausse continue"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Réponse attendue : Faibles. Dans le modèle classique, la mortalité baisse d’abord tandis que la natalité reste élevée, ce qui accélère la croissance. Plus tard, la natalité baisse à son tour et la croissance ralentit. Le schéma est simplifié : les rythmes et les causes diffèrent selon les sociétés, et les migrations influencent également la population sans appartenir directement au mécanisme natalité-mortalité."
+    },
+    {
+      "slug": "transition-demographique-etapes-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : La mortalité baisse généralement avant la natalité dans le modèle classique.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Dans le modèle classique, la mortalité baisse d’abord tandis que la natalité reste élevée, ce qui accélère la croissance. Plus tard, la natalité baisse à son tour et la croissance ralentit. Le schéma est simplifié : les rythmes et les causes diffèrent selon les sociétés, et les migrations influencent également la population sans appartenir directement au mécanisme natalité-mortalité."
+    },
+    {
+      "slug": "transition-demographique-etapes-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Dans la phase finale du modèle de transition démographique, natalité et mortalité sont-elles faibles ou fortes ?",
+      "solution": {
+        "accepted_answers": [
+          "Faibles"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Faibles. Dans le modèle classique, la mortalité baisse d’abord tandis que la natalité reste élevée, ce qui accélère la croissance. Plus tard, la natalité baisse à son tour et la croissance ralentit. Le schéma est simplifié : les rythmes et les causes diffèrent selon les sociétés, et les migrations influencent également la population sans appartenir directement au mécanisme natalité-mortalité."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

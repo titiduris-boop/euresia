@@ -1,0 +1,104 @@
+{
+  "slug": "risque-diversification-portefeuille",
+  "title": "Le risque et la diversification d’un portefeuille",
+  "domain": "Économie",
+  "theme": "Monnaie et finance",
+  "chapter": "Investissement et risque",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "La diversification consiste à répartir les investissements entre plusieurs actifs afin de réduire la dépendance du portefeuille à un seul émetteur, secteur ou facteur de risque.",
+  "explanation": "Un portefeuille diversifié associe des actifs dont les rendements ne réagissent pas tous de la même manière aux événements économiques. Cette combinaison peut réduire le risque spécifique, c’est-à-dire celui lié à une entreprise ou à un secteur. Elle n’élimine pas le risque de marché : lors d’un choc généralisé, de nombreux actifs peuvent baisser ensemble. Le nombre de lignes ne suffit pas non plus si elles sont très corrélées ou exposées aux mêmes facteurs. La diversification doit être envisagée selon l’horizon, les objectifs, la liquidité nécessaire et la tolérance au risque.",
+  "context": "La théorie moderne du portefeuille, notamment associée à Harry Markowitz, formalise le rôle de la combinaison d’actifs dans le rapport entre risque et rendement attendu.",
+  "why_it_matters": "Elle permet de comprendre pourquoi investir dans plusieurs actifs différents peut limiter certains risques sans garantir un gain.",
+  "key_points": [
+    "La diversification réduit surtout le risque spécifique, pas tout le risque de marché.",
+    "La corrélation entre actifs compte autant que leur nombre.",
+    "Des actifs de secteurs différents peuvent rester exposés aux mêmes facteurs économiques.",
+    "La diversification ne garantit ni rendement positif ni protection complète contre les pertes."
+  ],
+  "memory_hook": "Ne pas mettre tous ses œufs dans le même panier — et vérifier que les paniers ne sont pas identiques.",
+  "common_misconception": {
+    "claim": "Un portefeuille composé de nombreux titres ne peut pas perdre fortement.",
+    "correction": "Une baisse générale des marchés peut toucher simultanément des titres nombreux et diversifiés."
+  },
+  "sources": [
+    {
+      "title": "Diversification",
+      "publisher": "Investor.gov, U.S. Securities and Exchange Commission",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/mutual-funds-and-exchange-traded-funds",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Portfolio diversification",
+      "publisher": "FINRA",
+      "url": "https://www.finra.org/investors/investing/investing-basics/diversification",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Portfolio Selection",
+      "publisher": "The Journal of Finance / Wiley",
+      "url": "https://doi.org/10.1111/j.1540-6261.1952.tb01525.x",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "risque-diversification-portefeuille-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quelle stratégie répartit les investissements entre plusieurs actifs pour limiter la dépendance à un seul ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Concentration"
+        },
+        {
+          "id": "b",
+          "text": "Diversification"
+        },
+        {
+          "id": "c",
+          "text": "Spéculation sur un titre unique"
+        },
+        {
+          "id": "d",
+          "text": "Endettement"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "b"
+      },
+      "correction": "Réponse attendue : Diversification. Un portefeuille diversifié associe des actifs dont les rendements ne réagissent pas tous de la même manière aux événements économiques. Cette combinaison peut réduire le risque spécifique, c’est-à-dire celui lié à une entreprise ou à un secteur. Elle n’élimine pas le risque de marché : lors d’un choc généralisé, de nombreux actifs peuvent baisser ensemble. Le nombre de lignes ne suffit pas non plus si elles sont très corrélées ou exposées aux mêmes facteurs. La diversification doit être envisagée selon l’horizon, les objectifs, la liquidité nécessaire et la tolérance au risque."
+    },
+    {
+      "slug": "risque-diversification-portefeuille-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : La diversification réduit surtout le risque spécifique, pas tout le risque de marché.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Cette affirmation correspond à l’un des points essentiels de la fiche."
+    },
+    {
+      "slug": "risque-diversification-portefeuille-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quelle stratégie répartit les investissements entre plusieurs actifs pour limiter la dépendance à un seul ?",
+      "solution": {
+        "accepted_answers": [
+          "Diversification"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Diversification. Un portefeuille diversifié associe des actifs dont les rendements ne réagissent pas tous de la même manière aux événements économiques. Cette combinaison peut réduire le risque spécifique, c’est-à-dire celui lié à une entreprise ou à un secteur. Elle n’élimine pas le risque de marché : lors d’un choc généralisé, de nombreux actifs peuvent baisser ensemble. Le nombre de lignes ne suffit pas non plus si elles sont très corrélées ou exposées aux mêmes facteurs. La diversification doit être envisagée selon l’horizon, les objectifs, la liquidité nécessaire et la tolérance au risque."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  },
+  "schema_version": "2.0"
+}

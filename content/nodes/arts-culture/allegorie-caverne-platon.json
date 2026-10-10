@@ -1,0 +1,104 @@
+{
+  "slug": "allegorie-caverne-platon",
+  "title": "L’allégorie de la caverne de Platon",
+  "domain": "Arts & Culture",
+  "theme": "Philosophie",
+  "chapter": "Platon et la connaissance",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 5,
+  "core_idea": "Dans l’allégorie de la caverne, Platon décrit des prisonniers qui prennent des ombres pour la réalité afin d’interroger l’éducation, l’apparence et l’accès à la connaissance.",
+  "explanation": "Dans le livre VII de La République, Platon imagine des personnes enchaînées depuis leur naissance dans une caverne. Elles ne voient que des ombres projetées sur un mur et les considèrent comme la réalité. L'un des prisonniers est libéré : son adaptation à la lumière est douloureuse, puis il découvre progressivement des objets et enfin le monde extérieur. Le retour dans la caverne est également difficile, car les autres prisonniers peuvent rejeter son témoignage. Le récit est une allégorie, pas une expérience scientifique. Il s'inscrit dans la réflexion de Platon sur l'éducation, l'opinion, la connaissance et la difficulté de transformer sa manière de voir. L'interprétation précise de chaque élément peut varier selon les lectures philosophiques.",
+  "context": "La République est un dialogue philosophique composé par Platon au IVe siècle av. J.-C. L’allégorie apparaît dans une discussion sur l’éducation des philosophes et la connaissance du Bien.",
+  "why_it_matters": "L’allégorie fournit une image durable des limites de la perception immédiate et des difficultés liées à l’apprentissage et à la remise en question des croyances.",
+  "key_points": [
+    "L’allégorie apparaît dans le livre VII de La République.",
+    "Les prisonniers prennent des ombres pour la réalité parce qu’ils n’ont jamais vu autre chose.",
+    "La sortie de la caverne représente un parcours difficile d’éducation et de connaissance.",
+    "Le retour du prisonnier montre que la vérité peut être difficile à communiquer à ceux qui n’ont pas vécu la même transformation."
+  ],
+  "memory_hook": "Ombres → sortie → lumière → retour : connaître demande une transformation, et transmettre le savoir peut être difficile.",
+  "common_misconception": {
+    "claim": "L’allégorie de la caverne est un récit littéral censé décrire une expérience historique réelle.",
+    "correction": "C’est une allégorie philosophique utilisée par Platon pour réfléchir à l’opinion, à l’éducation et à la connaissance."
+  },
+  "sources": [
+    {
+      "title": "Plato’s Allegory of the Cave",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/plato/",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Plato",
+      "publisher": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/plato/",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Republic, Book VII",
+      "publisher": "Perseus Digital Library, Tufts University",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Plat.+Rep.+7",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Que représentent principalement les ombres dans l’allégorie de la caverne ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les apparences prises à tort pour la réalité"
+        },
+        {
+          "id": "b",
+          "text": "Une preuve scientifique de l’existence d’un monde souterrain"
+        },
+        {
+          "id": "c",
+          "text": "Les instruments de musique de la cité"
+        },
+        {
+          "id": "d",
+          "text": "Les lois écrites de l’Empire romain"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Les prisonniers prennent les ombres pour le réel, ce qui permet à Platon d’interroger les limites de l’opinion et de la perception.",
+      "slug": "allegorie-caverne-platon-qcm"
+    },
+    {
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Dans l’allégorie, le prisonnier libéré s’adapte immédiatement et sans difficulté à la lumière.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. Le passage vers la lumière est progressif et douloureux, ce qui symbolise la difficulté de l’apprentissage.",
+      "slug": "allegorie-caverne-platon-vf"
+    },
+    {
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel philosophe propose l’allégorie de la caverne dans La République ?",
+      "solution": {
+        "accepted_answers": [
+          "Platon"
+        ],
+        "answer_kind": "name"
+      },
+      "correction": "Réponse attendue : Platon. Dans le livre VII de La République, Platon imagine des personnes enchaînées depuis leur naissance dans une caverne. Elles ne voient que des ombres projetées sur un mur et les considèrent comme la réalité. L'un des prisonniers est libéré : son adaptation à la lumière est douloureuse, puis il découvre progressivement des objets et enfin le monde extérieur. Le retour dans la caverne est également difficile, car les autres prisonniers peuvent rejeter son témoignage. Le récit est une allégorie, pas une expérience scientifique. Il s'inscrit dans la réflexion de Platon sur l'éducation, l'opinion, la connaissance et la difficulté de transformer sa manière de voir. L'interprétation précise de chaque élément peut varier selon les lectures philosophiques.",
+      "slug": "allegorie-caverne-platon-reponse-courte"
+    }
+  ],
+  "schema_version": "2.0",
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

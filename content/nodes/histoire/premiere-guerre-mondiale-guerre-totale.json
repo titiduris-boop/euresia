@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.0",
+  "slug": "premiere-guerre-mondiale-guerre-totale",
+  "title": "La Première Guerre mondiale comme guerre totale",
+  "domain": "Histoire",
+  "theme": "Histoire générale",
+  "chapter": "Repères et transformations historiques",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "La Première Guerre mondiale mobilise massivement soldats, économies, populations civiles et industries dans un conflit prolongé de 1914 à 1918.",
+  "explanation": "La guerre de tranchées sur le front occidental coexiste avec d’autres fronts et formes de combat. Les États organisent production, propagande et emprunts ; les civils subissent occupations, pénuries et violences. Les empires multinationaux sont profondément déstabilisés.",
+  "context": "La notion de guerre totale souligne l’implication de l’ensemble des sociétés dans le conflit.",
+  "why_it_matters": "La notion de guerre totale souligne l’implication de l’ensemble des sociétés dans le conflit.",
+  "key_points": [
+    "La guerre de tranchées sur le front occidental coexiste avec d’autres fronts et formes de combat.",
+    "Les États organisent production, propagande et emprunts ; les civils subissent occupations, pénuries et violences.",
+    "Les empires multinationaux sont profondément déstabilisés."
+  ],
+  "sources": [
+    {
+      "title": "History",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/history",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Heilbrunn Timeline of Art History",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/toah/",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "World history resources",
+      "publisher": "World History Encyclopedia",
+      "url": "https://www.worldhistory.org/",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "premiere-guerre-mondiale-guerre-totale-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel terme qualifie une guerre mobilisant largement l’économie et les populations civiles en plus des armées ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Guerre limitée"
+        },
+        {
+          "id": "b",
+          "text": "Guerre uniquement navale"
+        },
+        {
+          "id": "c",
+          "text": "Guerre totale"
+        },
+        {
+          "id": "d",
+          "text": "Guerre exclusivement professionnelle"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "c"
+      },
+      "correction": "Réponse attendue : Guerre totale. La guerre de tranchées sur le front occidental coexiste avec d’autres fronts et formes de combat. Les États organisent production, propagande et emprunts ; les civils subissent occupations, pénuries et violences. Les empires multinationaux sont profondément déstabilisés."
+    },
+    {
+      "slug": "premiere-guerre-mondiale-guerre-totale-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : La Première Guerre mondiale mobilise massivement soldats, économies, populations civiles et industries dans un conflit prolongé de 1914 à 1918.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. La guerre de tranchées sur le front occidental coexiste avec d’autres fronts et formes de combat. Les États organisent production, propagande et emprunts ; les civils subissent occupations, pénuries et violences. Les empires multinationaux sont profondément déstabilisés."
+    },
+    {
+      "slug": "premiere-guerre-mondiale-guerre-totale-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel terme qualifie une guerre mobilisant largement l’économie et les populations civiles en plus des armées ?",
+      "solution": {
+        "accepted_answers": [
+          "Guerre totale"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Guerre totale. La guerre de tranchées sur le front occidental coexiste avec d’autres fronts et formes de combat. Les États organisent production, propagande et emprunts ; les civils subissent occupations, pénuries et violences. Les empires multinationaux sont profondément déstabilisés."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

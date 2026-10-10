@@ -1,0 +1,104 @@
+{
+  "slug": "tragedie-grecque-conventions",
+  "title": "La tragédie grecque : origines et conventions",
+  "domain": "Arts & Culture",
+  "theme": "Théâtre",
+  "chapter": "Théâtre de la Grèce antique",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "La tragédie grecque classique est une forme de théâtre née et développée dans les fêtes civiques et religieuses d’Athènes, où des mythes et parfois des événements historiques servent à interroger les conflits humains et politiques.",
+  "explanation": "La tragédie atteint une forme majeure à Athènes au Ve siècle av. J.-C. dans le cadre des fêtes liées à Dionysos. Les pièces conservées d'Eschyle, Sophocle et Euripide mettent souvent en scène des personnages confrontés à des conflits de devoir, de pouvoir, de famille, de justice ou de destin. Le chœur chante et commente l'action, tandis que les acteurs interprètent les personnages. Les pièces suivent souvent une organisation comprenant prologue, entrée du chœur, épisodes, chants choraux et dénouement, mais cette structure n'est pas identique dans toutes les œuvres. Les intrigues s'appuient fréquemment sur les mythes, sans être de simples récits religieux : elles donnent lieu à des interprétations politiques et morales.",
+  "context": "Les représentations théâtrales sont des événements publics liés à la cité. Les concours dramatiques et les théâtres font partie de la vie civique athénienne, même si les conditions précises de représentation ont évolué au fil du temps.",
+  "why_it_matters": "La tragédie grecque a profondément influencé les traditions théâtrales ultérieures et offre un exemple ancien de débat public par le récit dramatique.",
+  "key_points": [
+    "La tragédie classique se développe à Athènes au Ve siècle av. J.-C.",
+    "Eschyle, Sophocle et Euripide sont les trois grands auteurs dont des pièces sont conservées.",
+    "Le chœur participe à la représentation en chantant et en commentant l’action.",
+    "Les structures dramatiques sont des conventions fréquentes, non des règles identiques pour toutes les pièces."
+  ],
+  "memory_hook": "Dans la tragédie grecque, le chœur n’est pas un simple décor : il contribue à l’interprétation de l’action.",
+  "common_misconception": {
+    "claim": "Toutes les tragédies grecques suivent exactement le même plan et racontent uniquement des événements historiques.",
+    "correction": "Les structures varient selon les pièces, et les intrigues s’appuient le plus souvent sur des récits mythiques, même si certaines abordent l’histoire."
+  },
+  "sources": [
+    {
+      "title": "Greek tragedy",
+      "publisher": "Encyclopaedia Britannica — Ancient Greece",
+      "url": "https://www.britannica.com/place/ancient-Greece/Greek-tragedy",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Ancient Greek Theatres",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/tentativelists/5869",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Greek Drama",
+      "publisher": "Encyclopaedia Britannica, 1911 edition (Wikisource)",
+      "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Drama/7",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Quel rôle le chœur joue-t-il fréquemment dans la tragédie grecque ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il chante et commente l’action dramatique"
+        },
+        {
+          "id": "b",
+          "text": "Il remplace systématiquement tous les acteurs"
+        },
+        {
+          "id": "c",
+          "text": "Il sert uniquement à changer les décors"
+        },
+        {
+          "id": "d",
+          "text": "Il lit les dialogues depuis les gradins"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Le chœur intervient par des chants qui réagissent à l’action et proposent souvent un commentaire sur les événements.",
+      "slug": "tragedie-grecque-conventions-qcm"
+    },
+    {
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Les tragédies grecques classiques sont souvent fondées sur des récits mythiques.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Les mythes fournissent une grande partie des personnages et des intrigues, même si les auteurs les réinterprètent.",
+      "slug": "tragedie-grecque-conventions-vf"
+    },
+    {
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Dans quelle cité les fêtes civiques et religieuses accueillent-elles la tragédie grecque classique ?",
+      "solution": {
+        "accepted_answers": [
+          "Athènes"
+        ],
+        "answer_kind": "name"
+      },
+      "correction": "Réponse attendue : Athènes. La tragédie atteint une forme majeure à Athènes au Ve siècle av. J.-C. dans le cadre des fêtes liées à Dionysos. Les pièces conservées d'Eschyle, Sophocle et Euripide mettent souvent en scène des personnages confrontés à des conflits de devoir, de pouvoir, de famille, de justice ou de destin. Le chœur chante et commente l'action, tandis que les acteurs interprètent les personnages. Les pièces suivent souvent une organisation comprenant prologue, entrée du chœur, épisodes, chants choraux et dénouement, mais cette structure n'est pas identique dans toutes les œuvres. Les intrigues s'appuient fréquemment sur les mythes, sans être de simples récits religieux : elles donnent lieu à des interprétations politiques et morales.",
+      "slug": "tragedie-grecque-conventions-reponse-courte"
+    }
+  ],
+  "schema_version": "2.0",
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

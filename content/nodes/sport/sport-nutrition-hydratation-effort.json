@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.0",
+  "slug": "sport-nutrition-hydratation-effort",
+  "title": "Nutrition et hydratation pendant l’effort",
+  "domain": "Sport",
+  "theme": "Culture sportive",
+  "chapter": "Règles, histoire et performance",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Les besoins en énergie et en liquides dépendent de la durée, de l’intensité, de l’environnement et des caractéristiques individuelles.",
+  "explanation": "Les glucides contribuent à alimenter les efforts prolongés, tandis que l’hydratation vise à limiter les effets d’une déshydratation excessive. Les recommandations doivent être individualisées et éviter aussi les apports excessifs, notamment en eau ou en sodium.",
+  "context": "La stratégie nutritionnelle doit être adaptée à la discipline et testée en conditions d’entraînement.",
+  "why_it_matters": "La stratégie nutritionnelle doit être adaptée à la discipline et testée en conditions d’entraînement.",
+  "key_points": [
+    "Les glucides contribuent à alimenter les efforts prolongés, tandis que l’hydratation vise à limiter les effets d’une déshydratation excessive.",
+    "Les recommandations doivent être individualisées et éviter aussi les apports excessifs, notamment en eau ou en sodium.",
+    "La stratégie nutritionnelle doit être adaptée à la discipline et testée en conditions d’entraînement."
+  ],
+  "sources": [
+    {
+      "title": "Olympic resources",
+      "publisher": "International Olympic Committee",
+      "url": "https://olympics.com/ioc",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Sports",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/sports",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Sport and physical activity",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/health-topics/physical-activity",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "sport-nutrition-hydratation-effort-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel groupe de nutriments contribue notamment à alimenter les efforts prolongés ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Glucides"
+        },
+        {
+          "id": "b",
+          "text": "Vitamines seules"
+        },
+        {
+          "id": "c",
+          "text": "Minéraux seuls"
+        },
+        {
+          "id": "d",
+          "text": "Eau seule"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Réponse attendue : Glucides. Les glucides contribuent à alimenter les efforts prolongés, tandis que l’hydratation vise à limiter les effets d’une déshydratation excessive. Les recommandations doivent être individualisées et éviter aussi les apports excessifs, notamment en eau ou en sodium."
+    },
+    {
+      "slug": "sport-nutrition-hydratation-effort-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Les besoins en énergie et en liquides dépendent de la durée, de l’intensité, de l’environnement et des caractéristiques individuelles.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Les glucides contribuent à alimenter les efforts prolongés, tandis que l’hydratation vise à limiter les effets d’une déshydratation excessive. Les recommandations doivent être individualisées et éviter aussi les apports excessifs, notamment en eau ou en sodium."
+    },
+    {
+      "slug": "sport-nutrition-hydratation-effort-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel groupe de nutriments contribue notamment à alimenter les efforts prolongés ?",
+      "solution": {
+        "accepted_answers": [
+          "Glucides"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Glucides. Les glucides contribuent à alimenter les efforts prolongés, tandis que l’hydratation vise à limiter les effets d’une déshydratation excessive. Les recommandations doivent être individualisées et éviter aussi les apports excessifs, notamment en eau ou en sodium."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

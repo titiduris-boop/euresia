@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.0",
+  "slug": "cycle-economique-recession",
+  "title": "Le cycle économique et la récession",
+  "domain": "Économie",
+  "theme": "Économie générale",
+  "chapter": "Comprendre les mécanismes économiques",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Le cycle économique désigne les fluctuations de l’activité, avec des phases d’expansion et de ralentissement ou contraction.",
+  "explanation": "La production, l’emploi, l’investissement et la consommation n’évoluent pas toujours ensemble. Une récession est définie différemment selon les organismes et pays ; deux trimestres de baisse du PIB réel constituent une règle pratique, mais pas universelle.",
+  "context": "Le cycle aide à interpréter les indicateurs conjoncturels et les politiques de stabilisation.",
+  "why_it_matters": "Le cycle aide à interpréter les indicateurs conjoncturels et les politiques de stabilisation.",
+  "key_points": [
+    "La production, l’emploi, l’investissement et la consommation n’évoluent pas toujours ensemble.",
+    "Une récession est définie différemment selon les organismes et pays ; deux trimestres de baisse du PIB réel constituent une règle pratique, mais pas universelle.",
+    "Le cycle aide à interpréter les indicateurs conjoncturels et les politiques de stabilisation."
+  ],
+  "sources": [
+    {
+      "title": "Economics and finance topics",
+      "publisher": "International Monetary Fund",
+      "url": "https://www.imf.org/en/Topics",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Economy",
+      "publisher": "World Bank",
+      "url": "https://www.worldbank.org/en/topic",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Economy and finance",
+      "publisher": "OECD",
+      "url": "https://www.oecd.org/en/topics/economy.html",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "cycle-economique-recession-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Comment appelle-t-on la phase du cycle où l’activité économique augmente ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Contraction"
+        },
+        {
+          "id": "b",
+          "text": "Expansion"
+        },
+        {
+          "id": "c",
+          "text": "Récession"
+        },
+        {
+          "id": "d",
+          "text": "Dépression"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "b"
+      },
+      "correction": "Réponse attendue : Expansion. La production, l’emploi, l’investissement et la consommation n’évoluent pas toujours ensemble. Une récession est définie différemment selon les organismes et pays ; deux trimestres de baisse du PIB réel constituent une règle pratique, mais pas universelle."
+    },
+    {
+      "slug": "cycle-economique-recession-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Le cycle économique désigne les fluctuations de l’activité, avec des phases d’expansion et de ralentissement ou contraction.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. La production, l’emploi, l’investissement et la consommation n’évoluent pas toujours ensemble. Une récession est définie différemment selon les organismes et pays ; deux trimestres de baisse du PIB réel constituent une règle pratique, mais pas universelle."
+    },
+    {
+      "slug": "cycle-economique-recession-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Comment appelle-t-on la phase du cycle où l’activité économique augmente ?",
+      "solution": {
+        "accepted_answers": [
+          "Expansion"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Expansion. La production, l’emploi, l’investissement et la consommation n’évoluent pas toujours ensemble. Une récession est définie différemment selon les organismes et pays ; deux trimestres de baisse du PIB réel constituent une règle pratique, mais pas universelle."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "schema_version": "2.0",
+  "slug": "fleuves-transfrontaliers-enjeux",
+  "title": "Les fleuves transfrontaliers et leurs enjeux",
+  "domain": "Géographie",
+  "theme": "Hydrologie",
+  "chapter": "Ressources et tensions",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Un fleuve transfrontalier traverse ou borde plusieurs États, rendant sa gestion dépendante de la coopération sur l’eau, les barrages et les écosystèmes.",
+  "explanation": "Les États en amont peuvent influencer le débit et la qualité de l’eau en aval par des barrages, prélèvements ou rejets. Ces effets peuvent créer des tensions, mais aussi encourager des accords, des commissions et le partage de données. Le droit international met notamment en avant l’utilisation équitable et raisonnable des cours d’eau internationaux et la prévention des dommages significatifs.",
+  "context": "L’eau illustre les interdépendances territoriales : les décisions en amont affectent les populations en aval.",
+  "why_it_matters": "L’eau illustre les interdépendances territoriales : les décisions en amont affectent les populations en aval.",
+  "key_points": [
+    "Les aménagements en amont modifient quantité et qualité de l’eau en aval.",
+    "Les bassins partagés suscitent tensions et coopération.",
+    "Le droit international pose des principes de gestion équitable.",
+    "La gestion durable doit prendre en compte les populations et les écosystèmes."
+  ],
+  "sources": [
+    {
+      "title": "Convention on International Watercourses",
+      "publisher": "United Nations",
+      "url": "https://legal.un.org/ilc/texts/instruments/english/conventions/8_3_1997.pdf",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Transboundary waters",
+      "publisher": "UNECE",
+      "url": "https://unece.org/environment-policy/water",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Transboundary waters",
+      "publisher": "UN-Water",
+      "url": "https://www.unwater.org/water-facts/transboundary-waters",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "fleuves-transfrontaliers-enjeux-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel adjectif qualifie un fleuve qui traverse ou borde plusieurs États ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Endoréique"
+        },
+        {
+          "id": "b",
+          "text": "Souterrain"
+        },
+        {
+          "id": "c",
+          "text": "Transfrontalier"
+        },
+        {
+          "id": "d",
+          "text": "Intermittent"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "c"
+      },
+      "correction": "Réponse attendue : Transfrontalier. Les États en amont peuvent influencer le débit et la qualité de l’eau en aval par des barrages, prélèvements ou rejets. Ces effets peuvent créer des tensions, mais aussi encourager des accords, des commissions et le partage de données. Le droit international met notamment en avant l’utilisation équitable et raisonnable des cours d’eau internationaux et la prévention des dommages significatifs."
+    },
+    {
+      "slug": "fleuves-transfrontaliers-enjeux-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Les aménagements en amont modifient quantité et qualité de l’eau en aval.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Les États en amont peuvent influencer le débit et la qualité de l’eau en aval par des barrages, prélèvements ou rejets. Ces effets peuvent créer des tensions, mais aussi encourager des accords, des commissions et le partage de données. Le droit international met notamment en avant l’utilisation équitable et raisonnable des cours d’eau internationaux et la prévention des dommages significatifs."
+    },
+    {
+      "slug": "fleuves-transfrontaliers-enjeux-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel adjectif qualifie un fleuve qui traverse ou borde plusieurs États ?",
+      "solution": {
+        "accepted_answers": [
+          "Transfrontalier"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Transfrontalier. Les États en amont peuvent influencer le débit et la qualité de l’eau en aval par des barrages, prélèvements ou rejets. Ces effets peuvent créer des tensions, mais aussi encourager des accords, des commissions et le partage de données. Le droit international met notamment en avant l’utilisation équitable et raisonnable des cours d’eau internationaux et la prévention des dommages significatifs."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

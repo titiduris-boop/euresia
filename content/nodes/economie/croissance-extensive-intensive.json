@@ -1,0 +1,104 @@
+{
+  "slug": "croissance-extensive-intensive",
+  "title": "Croissance extensive et croissance intensive",
+  "domain": "Économie",
+  "theme": "Production et croissance",
+  "chapter": "Sources de la croissance",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "La croissance extensive augmente la production en mobilisant davantage de facteurs de production, tandis que la croissance intensive l’augmente grâce à une meilleure efficacité de leur utilisation.",
+  "explanation": "Une économie peut produire davantage en augmentant le nombre d’heures travaillées, l’emploi ou le stock de capital : c’est une croissance extensive. Elle peut aussi améliorer la production obtenue pour une quantité donnée de travail et de capital grâce au progrès technique, à l’organisation, à la formation ou à une meilleure allocation des ressources : c’est une croissance intensive, souvent liée aux gains de productivité. Dans la réalité, les deux mécanismes peuvent se combiner. La distinction est analytique et ne signifie pas que toute hausse de productivité vient d’une seule cause identifiable.",
+  "context": "La distinction aide les économistes à analyser les sources de la croissance du produit intérieur brut sur longue période.",
+  "why_it_matters": "Elle permet de comprendre pourquoi une économie ne peut pas compter indéfiniment sur l’augmentation des quantités de travail ou de capital.",
+  "key_points": [
+    "La croissance extensive repose sur une hausse des quantités de facteurs mobilisés.",
+    "La croissance intensive repose sur une hausse de l’efficacité productive.",
+    "Le progrès technique et l’organisation peuvent soutenir les gains de productivité.",
+    "Les deux formes de croissance coexistent souvent dans une économie réelle."
+  ],
+  "memory_hook": "Extensive = davantage de moyens ; intensive = mieux utiliser les moyens.",
+  "common_misconception": {
+    "claim": "La croissance intensive vient uniquement des machines et de la technologie.",
+    "correction": "Elle peut aussi dépendre des compétences, de l’organisation, de l’apprentissage et de l’efficacité de l’allocation des ressources."
+  },
+  "sources": [
+    {
+      "title": "Economic Growth",
+      "publisher": "OpenStax, Principles of Economics",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/7-introduction-to-economic-growth",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Productivity and long-term growth",
+      "publisher": "OECD",
+      "url": "https://www.oecd.org/en/topics/productivity.html",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Productivity",
+      "publisher": "Our World in Data",
+      "url": "https://ourworldindata.org/economic-growth",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "croissance-extensive-intensive-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel type de croissance repose sur une meilleure efficacité d’utilisation des facteurs de production ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Croissance intensive"
+        },
+        {
+          "id": "b",
+          "text": "Croissance extensive"
+        },
+        {
+          "id": "c",
+          "text": "Croissance démographique"
+        },
+        {
+          "id": "d",
+          "text": "Croissance nominale"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Réponse attendue : Croissance intensive. Une économie peut produire davantage en augmentant le nombre d’heures travaillées, l’emploi ou le stock de capital : c’est une croissance extensive. Elle peut aussi améliorer la production obtenue pour une quantité donnée de travail et de capital grâce au progrès technique, à l’organisation, à la formation ou à une meilleure allocation des ressources : c’est une croissance intensive, souvent liée aux gains de productivité. Dans la réalité, les deux mécanismes peuvent se combiner. La distinction est analytique et ne signifie pas que toute hausse de productivité vient d’une seule cause identifiable."
+    },
+    {
+      "slug": "croissance-extensive-intensive-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : La croissance extensive repose sur une hausse des quantités de facteurs mobilisés.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Cette affirmation correspond à l’un des points essentiels de la fiche."
+    },
+    {
+      "slug": "croissance-extensive-intensive-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel type de croissance repose sur une meilleure efficacité d’utilisation des facteurs de production ?",
+      "solution": {
+        "accepted_answers": [
+          "Croissance intensive"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Croissance intensive. Une économie peut produire davantage en augmentant le nombre d’heures travaillées, l’emploi ou le stock de capital : c’est une croissance extensive. Elle peut aussi améliorer la production obtenue pour une quantité donnée de travail et de capital grâce au progrès technique, à l’organisation, à la formation ou à une meilleure allocation des ressources : c’est une croissance intensive, souvent liée aux gains de productivité. Dans la réalité, les deux mécanismes peuvent se combiner. La distinction est analytique et ne signifie pas que toute hausse de productivité vient d’une seule cause identifiable."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  },
+  "schema_version": "2.0"
+}

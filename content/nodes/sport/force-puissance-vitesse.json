@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.0",
+  "slug": "force-puissance-vitesse",
+  "title": "Force, puissance et vitesse en sport",
+  "domain": "Sport",
+  "theme": "Culture sportive",
+  "chapter": "Règles, histoire et performance",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "La force décrit la capacité à produire une action mécanique, tandis que la puissance correspond au travail effectué par unité de temps ; la vitesse décrit le déplacement dans le temps.",
+  "explanation": "Un athlète peut être très fort sans produire sa force rapidement. La puissance dépend notamment de la force et de la vitesse du mouvement. Les exigences diffèrent selon le sport, la technique et la durée de l’effort.",
+  "context": "Les qualités physiques sont distinctes et demandent des méthodes d’entraînement adaptées.",
+  "why_it_matters": "Les qualités physiques sont distinctes et demandent des méthodes d’entraînement adaptées.",
+  "key_points": [
+    "Un athlète peut être très fort sans produire sa force rapidement.",
+    "La puissance dépend notamment de la force et de la vitesse du mouvement.",
+    "Les exigences diffèrent selon le sport, la technique et la durée de l’effort."
+  ],
+  "sources": [
+    {
+      "title": "Olympic resources",
+      "publisher": "International Olympic Committee",
+      "url": "https://olympics.com/ioc",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Sports",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/sports",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Sport and physical activity",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/health-topics/physical-activity",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "force-puissance-vitesse-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quelle grandeur mécanique correspond au travail effectué par unité de temps ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Force"
+        },
+        {
+          "id": "b",
+          "text": "Vitesse"
+        },
+        {
+          "id": "c",
+          "text": "Puissance"
+        },
+        {
+          "id": "d",
+          "text": "Énergie"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "c"
+      },
+      "correction": "Réponse attendue : Puissance. Un athlète peut être très fort sans produire sa force rapidement. La puissance dépend notamment de la force et de la vitesse du mouvement. Les exigences diffèrent selon le sport, la technique et la durée de l’effort."
+    },
+    {
+      "slug": "force-puissance-vitesse-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : La force décrit la capacité à produire une action mécanique, tandis que la puissance correspond au travail effectué par unité de temps ; la vitesse décrit le déplacement dans le temps.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Un athlète peut être très fort sans produire sa force rapidement. La puissance dépend notamment de la force et de la vitesse du mouvement. Les exigences diffèrent selon le sport, la technique et la durée de l’effort."
+    },
+    {
+      "slug": "force-puissance-vitesse-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quelle grandeur mécanique correspond au travail effectué par unité de temps ?",
+      "solution": {
+        "accepted_answers": [
+          "Puissance"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Puissance. Un athlète peut être très fort sans produire sa force rapidement. La puissance dépend notamment de la force et de la vitesse du mouvement. Les exigences diffèrent selon le sport, la technique et la durée de l’effort."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "slug": "progres-technique-productivite",
+  "title": "Le progrès technique et la productivité",
+  "domain": "Économie",
+  "theme": "Production et croissance",
+  "chapter": "Productivité et innovation",
+  "knowledge_type": "RELATION",
+  "difficulty": 3,
+  "importance": 5,
+  "core_idea": "Le progrès technique peut augmenter la productivité en permettant de produire davantage avec une quantité donnée de travail et de capital, ou de produire autrement avec moins de ressources.",
+  "explanation": "Le progrès technique comprend les innovations de procédés, les nouveaux produits, les améliorations organisationnelles et les connaissances qui modifient la production. Lorsqu’il permet d’obtenir plus de production pour une même quantité de facteurs, la productivité augmente. Cela peut réduire certains coûts, soutenir les revenus et contribuer à la croissance, mais les effets dépendent de la diffusion des innovations, des compétences, de la concurrence et des institutions. Les gains ne sont pas nécessairement répartis uniformément entre entreprises, travailleurs et consommateurs ; certaines tâches ou activités peuvent être transformées ou supprimées.",
+  "context": "Depuis la révolution industrielle, les innovations techniques et organisationnelles sont considérées comme une source majeure des gains de productivité à long terme.",
+  "why_it_matters": "La relation aide à analyser les moteurs de la croissance, l’évolution des emplois et les débats sur l’automatisation.",
+  "key_points": [
+    "La productivité rapporte la production à une quantité de facteurs utilisés.",
+    "Le progrès technique peut améliorer les procédés, les produits et l’organisation.",
+    "Les gains de productivité peuvent soutenir la croissance mais leurs effets distributifs varient.",
+    "L’adoption et la diffusion des innovations comptent autant que leur invention."
+  ],
+  "memory_hook": "Productivité = résultat obtenu par unité de ressource.",
+  "common_misconception": {
+    "claim": "Toute innovation augmente immédiatement la productivité de toutes les entreprises.",
+    "correction": "Les gains dépendent de l’adoption, de l’organisation, des compétences et du temps nécessaire à l’ajustement."
+  },
+  "sources": [
+    {
+      "title": "Productivity and growth",
+      "publisher": "OECD",
+      "url": "https://www.oecd.org/en/topics/productivity.html",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "The Solow Growth Model",
+      "publisher": "Federal Reserve Bank of St. Louis, Econ Lowdown",
+      "url": "https://www.econlowdown.org/",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Economic growth",
+      "publisher": "Our World in Data",
+      "url": "https://ourworldindata.org/economic-growth",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "progres-technique-productivite-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel indicateur peut augmenter si l’on produit davantage avec une même quantité de facteurs ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Productivité"
+        },
+        {
+          "id": "b",
+          "text": "Inflation"
+        },
+        {
+          "id": "c",
+          "text": "Chômage"
+        },
+        {
+          "id": "d",
+          "text": "Déficit public"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Réponse attendue : Productivité. Le progrès technique comprend les innovations de procédés, les nouveaux produits, les améliorations organisationnelles et les connaissances qui modifient la production. Lorsqu’il permet d’obtenir plus de production pour une même quantité de facteurs, la productivité augmente. Cela peut réduire certains coûts, soutenir les revenus et contribuer à la croissance, mais les effets dépendent de la diffusion des innovations, des compétences, de la concurrence et des institutions. Les gains ne sont pas nécessairement répartis uniformément entre entreprises, travailleurs et consommateurs ; certaines tâches ou activités peuvent être transformées ou supprimées."
+    },
+    {
+      "slug": "progres-technique-productivite-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : La productivité rapporte la production à une quantité de facteurs utilisés.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Cette affirmation correspond à l’un des points essentiels de la fiche."
+    },
+    {
+      "slug": "progres-technique-productivite-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel indicateur peut augmenter si l’on produit davantage avec une même quantité de facteurs ?",
+      "solution": {
+        "accepted_answers": [
+          "Productivité"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Productivité. Le progrès technique comprend les innovations de procédés, les nouveaux produits, les améliorations organisationnelles et les connaissances qui modifient la production. Lorsqu’il permet d’obtenir plus de production pour une même quantité de facteurs, la productivité augmente. Cela peut réduire certains coûts, soutenir les revenus et contribuer à la croissance, mais les effets dépendent de la diffusion des innovations, des compétences, de la concurrence et des institutions. Les gains ne sont pas nécessairement répartis uniformément entre entreprises, travailleurs et consommateurs ; certaines tâches ou activités peuvent être transformées ou supprimées."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  },
+  "schema_version": "2.0"
+}

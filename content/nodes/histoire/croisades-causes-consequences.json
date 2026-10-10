@@ -1,0 +1,100 @@
+{
+  "schema_version": "2.0",
+  "slug": "croisades-causes-consequences",
+  "title": "Les croisades : causes et conséquences",
+  "domain": "Histoire",
+  "theme": "Moyen Âge",
+  "chapter": "Religions et conflits",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Les croisades sont des expéditions militaires médiévales proclamées au nom de la foi chrétienne, motivées par des facteurs religieux, politiques, sociaux et économiques.",
+  "explanation": "La première croisade suit l’appel du pape Urbain II en 1095 et aboutit à la prise de Jérusalem en 1099. Les motivations des participants sont diverses. Les croisades ne se limitent pas à la Terre sainte : la quatrième aboutit notamment au sac de Constantinople en 1204. Elles entraînent des violences contre des populations musulmanes, juives et chrétiennes, ainsi que des transformations politiques durables.",
+  "context": "Elles éclairent les liens entre religion, pouvoir, guerre et mémoire historique.",
+  "why_it_matters": "Elles éclairent les liens entre religion, pouvoir, guerre et mémoire historique.",
+  "key_points": [
+    "L’appel d’Urbain II date de 1095 et Jérusalem est prise en 1099.",
+    "Les motivations des participants sont multiples.",
+    "Les croisades ont plusieurs théâtres et peuvent viser des chrétiens.",
+    "Elles provoquent violences et transformations politiques."
+  ],
+  "sources": [
+    {
+      "title": "The Crusades",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/event/Crusades",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "The Crusades",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/essays/the-crusades",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "The Crusades",
+      "publisher": "World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Crusades/",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "croisades-causes-consequences-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel pape lance en 1095 l’appel qui précède la première croisade ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Urbain II"
+        },
+        {
+          "id": "b",
+          "text": "Innocent III"
+        },
+        {
+          "id": "c",
+          "text": "Grégoire VII"
+        },
+        {
+          "id": "d",
+          "text": "Boniface VIII"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Réponse attendue : Urbain II. La première croisade suit l’appel du pape Urbain II en 1095 et aboutit à la prise de Jérusalem en 1099. Les motivations des participants sont diverses. Les croisades ne se limitent pas à la Terre sainte : la quatrième aboutit notamment au sac de Constantinople en 1204. Elles entraînent des violences contre des populations musulmanes, juives et chrétiennes, ainsi que des transformations politiques durables."
+    },
+    {
+      "slug": "croisades-causes-consequences-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : L’appel d’Urbain II date de 1095 et Jérusalem est prise en 1099.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. La première croisade suit l’appel du pape Urbain II en 1095 et aboutit à la prise de Jérusalem en 1099. Les motivations des participants sont diverses. Les croisades ne se limitent pas à la Terre sainte : la quatrième aboutit notamment au sac de Constantinople en 1204. Elles entraînent des violences contre des populations musulmanes, juives et chrétiennes, ainsi que des transformations politiques durables."
+    },
+    {
+      "slug": "croisades-causes-consequences-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel pape lance en 1095 l’appel qui précède la première croisade ?",
+      "solution": {
+        "accepted_answers": [
+          "Urbain II",
+          "Pape Urbain II"
+        ],
+        "answer_kind": "name"
+      },
+      "correction": "Réponse attendue : Urbain II. La première croisade suit l’appel du pape Urbain II en 1095 et aboutit à la prise de Jérusalem en 1099. Les motivations des participants sont diverses. Les croisades ne se limitent pas à la Terre sainte : la quatrième aboutit notamment au sac de Constantinople en 1204. Elles entraînent des violences contre des populations musulmanes, juives et chrétiennes, ainsi que des transformations politiques durables."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

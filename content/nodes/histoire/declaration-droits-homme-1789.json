@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.0",
+  "slug": "declaration-droits-homme-1789",
+  "title": "La Déclaration des droits de l’homme et du citoyen",
+  "domain": "Histoire",
+  "theme": "Histoire générale",
+  "chapter": "Repères et transformations historiques",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Adoptée en août 1789, la Déclaration affirme des principes de liberté, d’égalité juridique, de souveraineté nationale et de garanties contre l’arbitraire.",
+  "explanation": "Le texte proclame des droits universels dans son langage, mais leur application historique a été limitée et contestée, notamment pour les femmes et les personnes esclavisées. Il devient une référence majeure du constitutionnalisme français.",
+  "context": "Il faut distinguer les principes proclamés de leur mise en œuvre historique.",
+  "why_it_matters": "Il faut distinguer les principes proclamés de leur mise en œuvre historique.",
+  "key_points": [
+    "Le texte proclame des droits universels dans son langage, mais leur application historique a été limitée et contestée, notamment pour les femmes et les personnes esclavisées.",
+    "Il devient une référence majeure du constitutionnalisme français.",
+    "Il faut distinguer les principes proclamés de leur mise en œuvre historique."
+  ],
+  "sources": [
+    {
+      "title": "History",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/history",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Heilbrunn Timeline of Art History",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/toah/",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "World history resources",
+      "publisher": "World History Encyclopedia",
+      "url": "https://www.worldhistory.org/",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "declaration-droits-homme-1789-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. En quelle année est adoptée la Déclaration des droits de l’homme et du citoyen française ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1793"
+        },
+        {
+          "id": "b",
+          "text": "1789"
+        },
+        {
+          "id": "c",
+          "text": "1848"
+        },
+        {
+          "id": "d",
+          "text": "1948"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "b"
+      },
+      "correction": "Réponse attendue : 1789. Le texte proclame des droits universels dans son langage, mais leur application historique a été limitée et contestée, notamment pour les femmes et les personnes esclavisées. Il devient une référence majeure du constitutionnalisme français."
+    },
+    {
+      "slug": "declaration-droits-homme-1789-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Adoptée en août 1789, la Déclaration affirme des principes de liberté, d’égalité juridique, de souveraineté nationale et de garanties contre l’arbitraire.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Le texte proclame des droits universels dans son langage, mais leur application historique a été limitée et contestée, notamment pour les femmes et les personnes esclavisées. Il devient une référence majeure du constitutionnalisme français."
+    },
+    {
+      "slug": "declaration-droits-homme-1789-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "En quelle année est adoptée la Déclaration des droits de l’homme et du citoyen française ?",
+      "solution": {
+        "accepted_answers": [
+          "1789"
+        ],
+        "answer_kind": "date"
+      },
+      "correction": "Réponse attendue : 1789. Le texte proclame des droits universels dans son langage, mais leur application historique a été limitée et contestée, notamment pour les femmes et les personnes esclavisées. Il devient une référence majeure du constitutionnalisme français."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

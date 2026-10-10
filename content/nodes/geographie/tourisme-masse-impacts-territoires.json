@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.0",
+  "slug": "tourisme-masse-impacts-territoires",
+  "title": "Le tourisme de masse et ses effets territoriaux",
+  "domain": "Géographie",
+  "theme": "Géographie générale",
+  "chapter": "Territoires, milieux et sociétés",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Le tourisme de masse concentre un grand nombre de visiteurs dans certains lieux et périodes, avec des effets économiques, sociaux et environnementaux ambivalents.",
+  "explanation": "Le tourisme peut soutenir les emplois et financer des services, mais aussi exercer une pression sur l’eau, les logements, les transports et les écosystèmes. Les effets dépendent de la saisonnalité, de la gouvernance locale et de la répartition des revenus.",
+  "context": "Les politiques touristiques cherchent à équilibrer retombées économiques et capacité d’accueil.",
+  "why_it_matters": "Les politiques touristiques cherchent à équilibrer retombées économiques et capacité d’accueil.",
+  "key_points": [
+    "Le tourisme peut soutenir les emplois et financer des services, mais aussi exercer une pression sur l’eau, les logements, les transports et les écosystèmes.",
+    "Les effets dépendent de la saisonnalité, de la gouvernance locale et de la répartition des revenus.",
+    "Les politiques touristiques cherchent à équilibrer retombées économiques et capacité d’accueil."
+  ],
+  "sources": [
+    {
+      "title": "Physical geography",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/science/physical-geography",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Earth science",
+      "publisher": "US Geological Survey",
+      "url": "https://www.usgs.gov/science",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Education resources",
+      "publisher": "National Geographic Education",
+      "url": "https://education.nationalgeographic.org/",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "tourisme-masse-impacts-territoires-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel type de tourisme concentre un grand nombre de visiteurs dans certains lieux et périodes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tourisme confidentiel"
+        },
+        {
+          "id": "b",
+          "text": "Tourisme individuel isolé"
+        },
+        {
+          "id": "c",
+          "text": "Tourisme sans déplacement"
+        },
+        {
+          "id": "d",
+          "text": "Tourisme de masse"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "d"
+      },
+      "correction": "Réponse attendue : Tourisme de masse. Le tourisme peut soutenir les emplois et financer des services, mais aussi exercer une pression sur l’eau, les logements, les transports et les écosystèmes. Les effets dépendent de la saisonnalité, de la gouvernance locale et de la répartition des revenus."
+    },
+    {
+      "slug": "tourisme-masse-impacts-territoires-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Le tourisme de masse concentre un grand nombre de visiteurs dans certains lieux et périodes, avec des effets économiques, sociaux et environnementaux ambivalents.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Le tourisme peut soutenir les emplois et financer des services, mais aussi exercer une pression sur l’eau, les logements, les transports et les écosystèmes. Les effets dépendent de la saisonnalité, de la gouvernance locale et de la répartition des revenus."
+    },
+    {
+      "slug": "tourisme-masse-impacts-territoires-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel type de tourisme concentre un grand nombre de visiteurs dans certains lieux et périodes ?",
+      "solution": {
+        "accepted_answers": [
+          "Tourisme de masse"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Tourisme de masse. Le tourisme peut soutenir les emplois et financer des services, mais aussi exercer une pression sur l’eau, les logements, les transports et les écosystèmes. Les effets dépendent de la saisonnalité, de la gouvernance locale et de la répartition des revenus."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

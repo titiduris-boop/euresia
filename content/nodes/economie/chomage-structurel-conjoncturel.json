@@ -1,0 +1,104 @@
+{
+  "slug": "chomage-structurel-conjoncturel",
+  "title": "Le chômage structurel et le chômage conjoncturel",
+  "domain": "Économie",
+  "theme": "Travail et revenus",
+  "chapter": "Comprendre le chômage",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 5,
+  "core_idea": "Le chômage conjoncturel est lié aux fluctuations de l’activité économique, tandis que le chômage structurel tient à des caractéristiques durables du fonctionnement du marché du travail et de l’économie.",
+  "explanation": "Lorsque la demande globale ralentit et que les entreprises réduisent leur production, elles peuvent diminuer leurs recrutements ou leurs effectifs : le chômage augmente alors de manière conjoncturelle. Le chômage structurel peut découler d’un décalage entre compétences demandées et disponibles, de la localisation des emplois, de transformations sectorielles, d’institutions ou de frictions d’appariement. Dans les faits, les deux composantes s’entremêlent et leur mesure est incertaine ; un choc temporaire peut aussi laisser des effets durables. Les politiques adaptées ne sont donc pas identiques : soutien à l’activité dans certains cas, formation, mobilité ou amélioration de l’appariement dans d’autres.",
+  "context": "Cette distinction est fréquente dans les analyses macroéconomiques, même si les catégories exactes et les méthodes d’estimation varient.",
+  "why_it_matters": "Elle permet de réfléchir à des réponses différentes selon que le chômage vient surtout d’un ralentissement ou de déséquilibres plus persistants.",
+  "key_points": [
+    "Le chômage conjoncturel suit les fluctuations de l’activité économique.",
+    "Le chômage structurel est lié à des déséquilibres ou frictions plus durables.",
+    "Les deux formes peuvent coexister et sont difficiles à isoler parfaitement.",
+    "Les réponses publiques dépendent du diagnostic et du contexte."
+  ],
+  "memory_hook": "Conjoncturel = cycle économique ; structurel = organisation durable de l’économie.",
+  "common_misconception": {
+    "claim": "Chaque chômeur peut être classé sans ambiguïté dans une seule catégorie.",
+    "correction": "Les causes se combinent souvent et la séparation entre composantes conjoncturelle et structurelle est une estimation."
+  },
+  "sources": [
+    {
+      "title": "Unemployment",
+      "publisher": "International Labour Organization",
+      "url": "https://www.ilo.org/topics/unemployment",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Structural unemployment",
+      "publisher": "European Central Bank",
+      "url": "https://www.ecb.europa.eu/",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Unemployment",
+      "publisher": "OECD Data",
+      "url": "https://www.oecd.org/en/data/indicators/unemployment-rate.html",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "chomage-structurel-conjoncturel-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel type de chômage est principalement lié aux fluctuations de l’activité économique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Chômage conjoncturel"
+        },
+        {
+          "id": "b",
+          "text": "Chômage structurel"
+        },
+        {
+          "id": "c",
+          "text": "Chômage frictionnel"
+        },
+        {
+          "id": "d",
+          "text": "Chômage saisonnier"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Réponse attendue : Chômage conjoncturel. Lorsque la demande globale ralentit et que les entreprises réduisent leur production, elles peuvent diminuer leurs recrutements ou leurs effectifs : le chômage augmente alors de manière conjoncturelle. Le chômage structurel peut découler d’un décalage entre compétences demandées et disponibles, de la localisation des emplois, de transformations sectorielles, d’institutions ou de frictions d’appariement. Dans les faits, les deux composantes s’entremêlent et leur mesure est incertaine ; un choc temporaire peut aussi laisser des effets durables. Les politiques adaptées ne sont donc pas identiques : soutien à l’activité dans certains cas, formation, mobilité ou amélioration de l’appariement dans d’autres."
+    },
+    {
+      "slug": "chomage-structurel-conjoncturel-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Le chômage conjoncturel suit les fluctuations de l’activité économique.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Cette affirmation correspond à l’un des points essentiels de la fiche."
+    },
+    {
+      "slug": "chomage-structurel-conjoncturel-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel type de chômage est principalement lié aux fluctuations de l’activité économique ?",
+      "solution": {
+        "accepted_answers": [
+          "Chômage conjoncturel"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Chômage conjoncturel. Lorsque la demande globale ralentit et que les entreprises réduisent leur production, elles peuvent diminuer leurs recrutements ou leurs effectifs : le chômage augmente alors de manière conjoncturelle. Le chômage structurel peut découler d’un décalage entre compétences demandées et disponibles, de la localisation des emplois, de transformations sectorielles, d’institutions ou de frictions d’appariement. Dans les faits, les deux composantes s’entremêlent et leur mesure est incertaine ; un choc temporaire peut aussi laisser des effets durables. Les politiques adaptées ne sont donc pas identiques : soutien à l’activité dans certains cas, formation, mobilité ou amélioration de l’appariement dans d’autres."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  },
+  "schema_version": "2.0"
+}

@@ -1,0 +1,99 @@
+{
+  "schema_version": "2.0",
+  "slug": "plaques-tectoniques-frontieres",
+  "title": "Les plaques tectoniques et leurs frontières",
+  "domain": "Géographie",
+  "theme": "Géodynamique",
+  "chapter": "Structure et dynamique de la Terre",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "La lithosphère est divisée en plaques qui se déplacent lentement et interagissent à leurs frontières, où se concentrent de nombreux séismes et volcans.",
+  "explanation": "Les plaques comprennent la croûte et la partie supérieure rigide du manteau. Aux frontières divergentes, elles s’écartent ; aux frontières convergentes, elles se rapprochent, avec subduction ou collision ; aux frontières transformantes, elles coulissent. Ces mouvements expliquent une grande partie des séismes, dorsales et chaînes de montagnes, même si des phénomènes géologiques existent aussi à l’intérieur des plaques.",
+  "context": "La tectonique des plaques est le cadre central pour expliquer la dynamique de la surface terrestre.",
+  "why_it_matters": "La tectonique des plaques est le cadre central pour expliquer la dynamique de la surface terrestre.",
+  "key_points": [
+    "Les plaques sont des portions rigides de la lithosphère.",
+    "Les frontières peuvent être divergentes, convergentes ou transformantes.",
+    "La subduction et la collision sont deux formes de convergence.",
+    "Séismes et volcans se concentrent souvent aux limites, sans s’y limiter."
+  ],
+  "sources": [
+    {
+      "title": "Plate tectonics",
+      "publisher": "US Geological Survey",
+      "url": "https://www.usgs.gov/programs/earthquake-hazards/plate-tectonics",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Plate tectonics",
+      "publisher": "National Geographic Education",
+      "url": "https://education.nationalgeographic.org/resource/plate-tectonics/",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Plate tectonics",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/science/plate-tectonics",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "plaques-tectoniques-frontieres-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quelle enveloppe terrestre rigide est divisée en plaques tectoniques ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Lithosphère"
+        },
+        {
+          "id": "b",
+          "text": "Atmosphère"
+        },
+        {
+          "id": "c",
+          "text": "Hydrosphère"
+        },
+        {
+          "id": "d",
+          "text": "Noyau externe"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Réponse attendue : Lithosphère. Les plaques comprennent la croûte et la partie supérieure rigide du manteau. Aux frontières divergentes, elles s’écartent ; aux frontières convergentes, elles se rapprochent, avec subduction ou collision ; aux frontières transformantes, elles coulissent. Ces mouvements expliquent une grande partie des séismes, dorsales et chaînes de montagnes, même si des phénomènes géologiques existent aussi à l’intérieur des plaques."
+    },
+    {
+      "slug": "plaques-tectoniques-frontieres-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Les plaques sont des portions rigides de la lithosphère.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Les plaques comprennent la croûte et la partie supérieure rigide du manteau. Aux frontières divergentes, elles s’écartent ; aux frontières convergentes, elles se rapprochent, avec subduction ou collision ; aux frontières transformantes, elles coulissent. Ces mouvements expliquent une grande partie des séismes, dorsales et chaînes de montagnes, même si des phénomènes géologiques existent aussi à l’intérieur des plaques."
+    },
+    {
+      "slug": "plaques-tectoniques-frontieres-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quelle enveloppe terrestre rigide est divisée en plaques tectoniques ?",
+      "solution": {
+        "accepted_answers": [
+          "Lithosphère"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Lithosphère. Les plaques comprennent la croûte et la partie supérieure rigide du manteau. Aux frontières divergentes, elles s’écartent ; aux frontières convergentes, elles se rapprochent, avec subduction ou collision ; aux frontières transformantes, elles coulissent. Ces mouvements expliquent une grande partie des séismes, dorsales et chaînes de montagnes, même si des phénomènes géologiques existent aussi à l’intérieur des plaques."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

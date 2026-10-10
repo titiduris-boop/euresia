@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.0",
+  "slug": "athletisme-distances-pistes",
+  "title": "Les distances et épreuves en athlétisme",
+  "domain": "Sport",
+  "theme": "Culture sportive",
+  "chapter": "Règles, histoire et performance",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "L’athlétisme regroupe des courses, sauts, lancers et épreuves combinées, avec des distances et règles standardisées par les fédérations.",
+  "explanation": "Sur piste extérieure, le tour standard mesure 400 mètres. Les courses comprennent notamment sprint, demi-fond, fond, haies et relais. Les épreuves combinées associent plusieurs disciplines et évaluent un ensemble de qualités physiques.",
+  "context": "L’athlétisme permet de comparer des performances dans des conditions réglementées.",
+  "why_it_matters": "L’athlétisme permet de comparer des performances dans des conditions réglementées.",
+  "key_points": [
+    "Sur piste extérieure, le tour standard mesure 400 mètres.",
+    "Les courses comprennent notamment sprint, demi-fond, fond, haies et relais.",
+    "Les épreuves combinées associent plusieurs disciplines et évaluent un ensemble de qualités physiques."
+  ],
+  "sources": [
+    {
+      "title": "Olympic resources",
+      "publisher": "International Olympic Committee",
+      "url": "https://olympics.com/ioc",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Sports",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/sports",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Sport and physical activity",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/health-topics/physical-activity",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "athletisme-distances-pistes-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Combien de mètres mesure une piste d’athlétisme extérieure standard ? Réponds par un nombre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "100"
+        },
+        {
+          "id": "b",
+          "text": "200"
+        },
+        {
+          "id": "c",
+          "text": "800"
+        },
+        {
+          "id": "d",
+          "text": "400"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "d"
+      },
+      "correction": "Réponse attendue : 400. Sur piste extérieure, le tour standard mesure 400 mètres. Les courses comprennent notamment sprint, demi-fond, fond, haies et relais. Les épreuves combinées associent plusieurs disciplines et évaluent un ensemble de qualités physiques."
+    },
+    {
+      "slug": "athletisme-distances-pistes-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : L’athlétisme regroupe des courses, sauts, lancers et épreuves combinées, avec des distances et règles standardisées par les fédérations.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Sur piste extérieure, le tour standard mesure 400 mètres. Les courses comprennent notamment sprint, demi-fond, fond, haies et relais. Les épreuves combinées associent plusieurs disciplines et évaluent un ensemble de qualités physiques."
+    },
+    {
+      "slug": "athletisme-distances-pistes-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Combien de mètres mesure une piste d’athlétisme extérieure standard ? Réponds par un nombre.",
+      "solution": {
+        "accepted_answers": [
+          "400"
+        ],
+        "answer_kind": "number"
+      },
+      "correction": "Réponse attendue : 400. Sur piste extérieure, le tour standard mesure 400 mètres. Les courses comprennent notamment sprint, demi-fond, fond, haies et relais. Les épreuves combinées associent plusieurs disciplines et évaluent un ensemble de qualités physiques."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

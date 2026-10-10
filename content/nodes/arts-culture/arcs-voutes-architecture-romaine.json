@@ -1,0 +1,104 @@
+{
+  "slug": "arcs-voutes-architecture-romaine",
+  "title": "Le rôle des arcs et des voûtes dans l’architecture romaine",
+  "domain": "Arts & Culture",
+  "theme": "Architecture",
+  "chapter": "Architecture romaine",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 2,
+  "importance": 4,
+  "core_idea": "Les Romains ont largement systématisé l’emploi de l’arc, de la voûte et de la coupole, ce qui leur a permis de couvrir de grands espaces et de construire des ouvrages durables.",
+  "explanation": "L’arc répartit les charges vers ses appuis grâce à la forme de ses voussoirs. La répétition d’arcs peut former une voûte en berceau ; l’intersection de deux berceaux produit une voûte d’arêtes ; une coupole couvre un espace centré. Les Romains n’ont pas inventé toutes ces formes, mais ils les ont employées à grande échelle avec la maçonnerie et le béton romain. Aqueducs, ponts, thermes, amphithéâtres et bâtiments monumentaux illustrent ces techniques. Leur réussite dépend aussi des contreforts, des murs, des matériaux et de la maîtrise du chantier : l’arc ne rend pas à lui seul toute structure indestructible.",
+  "context": "L’architecture romaine combine des héritages méditerranéens et des innovations techniques, notamment l’usage massif du béton et la multiplication des structures voûtées.",
+  "why_it_matters": "Comprendre ces formes aide à lire les monuments romains et à reconnaître des principes qui resteront essentiels dans l’architecture européenne.",
+  "key_points": [
+    "Un arc est composé de pièces disposées en courbe qui transmettent les charges vers les appuis.",
+    "La voûte en berceau prolonge un arc dans la profondeur ; la coupole couvre un espace central.",
+    "Les Romains ont développé ces techniques à grande échelle, sans avoir inventé toutes leurs formes.",
+    "La stabilité dépend de l’ensemble de la structure, des appuis et des matériaux."
+  ],
+  "memory_hook": "Arc = ouverture ; voûte = couverture prolongée ; coupole = couverture centrée.",
+  "common_misconception": {
+    "claim": "Les Romains ont inventé l’arc et la voûte.",
+    "correction": "Des formes arquées existaient auparavant ; les Romains les ont particulièrement développées et diffusées dans leurs constructions."
+  },
+  "sources": [
+    {
+      "title": "Roman architecture",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/art/Roman-architecture",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Roman Engineering",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/essays/roman-engineering",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Roman concrete and engineering",
+      "publisher": "National Geographic Education",
+      "url": "https://education.nationalgeographic.org/resource/roman-architecture/",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "arcs-voutes-architecture-romaine-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quelle couverture architecturale résulte de l’intersection de deux voûtes en berceau ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Voûte en berceau"
+        },
+        {
+          "id": "b",
+          "text": "Coupole"
+        },
+        {
+          "id": "c",
+          "text": "Voûte d’arêtes"
+        },
+        {
+          "id": "d",
+          "text": "Plafond plat"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "c"
+      },
+      "correction": "Réponse attendue : Voûte d’arêtes. L’arc répartit les charges vers ses appuis grâce à la forme de ses voussoirs. La répétition d’arcs peut former une voûte en berceau ; l’intersection de deux berceaux produit une voûte d’arêtes ; une coupole couvre un espace centré. Les Romains n’ont pas inventé toutes ces formes, mais ils les ont employées à grande échelle avec la maçonnerie et le béton romain. Aqueducs, ponts, thermes, amphithéâtres et bâtiments monumentaux illustrent ces techniques. Leur réussite dépend aussi des contreforts, des murs, des matériaux et de la maîtrise du chantier : l’arc ne rend pas à lui seul toute structure indestructible."
+    },
+    {
+      "slug": "arcs-voutes-architecture-romaine-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Un arc est composé de pièces disposées en courbe qui transmettent les charges vers les appuis.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Cette affirmation correspond à l’un des points essentiels de la fiche."
+    },
+    {
+      "slug": "arcs-voutes-architecture-romaine-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quelle couverture architecturale résulte de l’intersection de deux voûtes en berceau ?",
+      "solution": {
+        "accepted_answers": [
+          "Voûte d’arêtes"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Voûte d’arêtes. L’arc répartit les charges vers ses appuis grâce à la forme de ses voussoirs. La répétition d’arcs peut former une voûte en berceau ; l’intersection de deux berceaux produit une voûte d’arêtes ; une coupole couvre un espace centré. Les Romains n’ont pas inventé toutes ces formes, mais ils les ont employées à grande échelle avec la maçonnerie et le béton romain. Aqueducs, ponts, thermes, amphithéâtres et bâtiments monumentaux illustrent ces techniques. Leur réussite dépend aussi des contreforts, des murs, des matériaux et de la maîtrise du chantier : l’arc ne rend pas à lui seul toute structure indestructible."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  },
+  "schema_version": "2.0"
+}

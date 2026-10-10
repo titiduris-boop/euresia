@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.0",
+  "slug": "chomage-taux-activite-emploi",
+  "title": "Le taux de chômage et le taux d’activité",
+  "domain": "Économie",
+  "theme": "Économie générale",
+  "chapter": "Comprendre les mécanismes économiques",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Le taux de chômage rapporte les chômeurs à la population active, tandis que le taux d’activité rapporte les actifs à la population en âge de travailler définie par la statistique.",
+  "explanation": "La population active regroupe les personnes en emploi et les chômeurs au sens retenu. Une personne sans emploi n’est pas nécessairement comptée comme chômeuse si elle ne satisfait pas les critères de recherche et de disponibilité. Les définitions statistiques doivent être précisées.",
+  "context": "Ces indicateurs décrivent des dimensions différentes du marché du travail.",
+  "why_it_matters": "Ces indicateurs décrivent des dimensions différentes du marché du travail.",
+  "key_points": [
+    "La population active regroupe les personnes en emploi et les chômeurs au sens retenu.",
+    "Une personne sans emploi n’est pas nécessairement comptée comme chômeuse si elle ne satisfait pas les critères de recherche et de disponibilité.",
+    "Les définitions statistiques doivent être précisées."
+  ],
+  "sources": [
+    {
+      "title": "Economics and finance topics",
+      "publisher": "International Monetary Fund",
+      "url": "https://www.imf.org/en/Topics",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Economy",
+      "publisher": "World Bank",
+      "url": "https://www.worldbank.org/en/topic",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Economy and finance",
+      "publisher": "OECD",
+      "url": "https://www.oecd.org/en/topics/economy.html",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "chomage-taux-activite-emploi-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel est le dénominateur du taux de chômage : la population totale ou la population active ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Population totale"
+        },
+        {
+          "id": "b",
+          "text": "Population active"
+        },
+        {
+          "id": "c",
+          "text": "Population retraitée"
+        },
+        {
+          "id": "d",
+          "text": "Population scolaire"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "b"
+      },
+      "correction": "Réponse attendue : Population active. La population active regroupe les personnes en emploi et les chômeurs au sens retenu. Une personne sans emploi n’est pas nécessairement comptée comme chômeuse si elle ne satisfait pas les critères de recherche et de disponibilité. Les définitions statistiques doivent être précisées."
+    },
+    {
+      "slug": "chomage-taux-activite-emploi-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Le taux de chômage rapporte les chômeurs à la population active, tandis que le taux d’activité rapporte les actifs à la population en âge de travailler définie par la statistique.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. La population active regroupe les personnes en emploi et les chômeurs au sens retenu. Une personne sans emploi n’est pas nécessairement comptée comme chômeuse si elle ne satisfait pas les critères de recherche et de disponibilité. Les définitions statistiques doivent être précisées."
+    },
+    {
+      "slug": "chomage-taux-activite-emploi-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel est le dénominateur du taux de chômage : la population totale ou la population active ?",
+      "solution": {
+        "accepted_answers": [
+          "Population active"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Population active. La population active regroupe les personnes en emploi et les chômeurs au sens retenu. Une personne sans emploi n’est pas nécessairement comptée comme chômeuse si elle ne satisfait pas les critères de recherche et de disponibilité. Les définitions statistiques doivent être précisées."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

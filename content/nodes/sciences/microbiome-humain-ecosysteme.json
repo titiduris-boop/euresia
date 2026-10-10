@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.0",
+  "slug": "microbiome-humain-ecosysteme",
+  "title": "Le microbiome humain",
+  "domain": "Sciences",
+  "theme": "Sciences fondamentales",
+  "chapter": "Principes et méthodes scientifiques",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Le microbiome désigne les communautés de micro-organismes associées à un environnement, notamment au corps humain, et leurs fonctions dans cet écosystème.",
+  "explanation": "Les communautés microbiennes varient selon les sites du corps, l’alimentation, l’âge et d’autres facteurs. Certaines participent à la digestion ou interagissent avec le système immunitaire. Les associations observées ne prouvent pas toujours une causalité et les effets dépendent du contexte.",
+  "context": "Le microbiome est un domaine de recherche actif qui exige de distinguer corrélation et causalité.",
+  "why_it_matters": "Le microbiome est un domaine de recherche actif qui exige de distinguer corrélation et causalité.",
+  "key_points": [
+    "Les communautés microbiennes varient selon les sites du corps, l’alimentation, l’âge et d’autres facteurs.",
+    "Certaines participent à la digestion ou interagissent avec le système immunitaire.",
+    "Les associations observées ne prouvent pas toujours une causalité et les effets dépendent du contexte."
+  ],
+  "sources": [
+    {
+      "title": "Science topics",
+      "publisher": "NASA Science",
+      "url": "https://science.nasa.gov/",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Science",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/science",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Health and genetics information",
+      "publisher": "National Institutes of Health",
+      "url": "https://www.nih.gov/health-information",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "microbiome-humain-ecosysteme-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel terme désigne les communautés de micro-organismes associées à un environnement et leurs fonctions ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Génome humain seul"
+        },
+        {
+          "id": "b",
+          "text": "Organe isolé"
+        },
+        {
+          "id": "c",
+          "text": "Microbiome"
+        },
+        {
+          "id": "d",
+          "text": "Chromosome"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "c"
+      },
+      "correction": "Réponse attendue : Microbiome. Les communautés microbiennes varient selon les sites du corps, l’alimentation, l’âge et d’autres facteurs. Certaines participent à la digestion ou interagissent avec le système immunitaire. Les associations observées ne prouvent pas toujours une causalité et les effets dépendent du contexte."
+    },
+    {
+      "slug": "microbiome-humain-ecosysteme-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Le microbiome désigne les communautés de micro-organismes associées à un environnement, notamment au corps humain, et leurs fonctions dans cet écosystème.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Les communautés microbiennes varient selon les sites du corps, l’alimentation, l’âge et d’autres facteurs. Certaines participent à la digestion ou interagissent avec le système immunitaire. Les associations observées ne prouvent pas toujours une causalité et les effets dépendent du contexte."
+    },
+    {
+      "slug": "microbiome-humain-ecosysteme-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel terme désigne les communautés de micro-organismes associées à un environnement et leurs fonctions ?",
+      "solution": {
+        "accepted_answers": [
+          "Microbiome"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Microbiome. Les communautés microbiennes varient selon les sites du corps, l’alimentation, l’âge et d’autres facteurs. Certaines participent à la digestion ou interagissent avec le système immunitaire. Les associations observées ne prouvent pas toujours une causalité et les effets dépendent du contexte."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

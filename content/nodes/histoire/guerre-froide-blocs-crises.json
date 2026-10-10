@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.0",
+  "slug": "guerre-froide-blocs-crises",
+  "title": "La guerre froide et les deux blocs",
+  "domain": "Histoire",
+  "theme": "Histoire générale",
+  "chapter": "Repères et transformations historiques",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "La guerre froide est une rivalité géopolitique, idéologique et stratégique entre les États-Unis et l’Union soviétique, particulièrement structurante de 1947 à 1991.",
+  "explanation": "Les deux superpuissances évitent généralement une guerre directe totale, mais soutiennent des alliances, une course aux armements et des conflits indirects. Les pays du monde ne sont pas de simples pions : certains cherchent à préserver une autonomie, notamment au sein du mouvement des non-alignés.",
+  "context": "La guerre froide combine dissuasion, compétition mondiale et conflits régionaux.",
+  "why_it_matters": "La guerre froide combine dissuasion, compétition mondiale et conflits régionaux.",
+  "key_points": [
+    "Les deux superpuissances évitent généralement une guerre directe totale, mais soutiennent des alliances, une course aux armements et des conflits indirects.",
+    "Les pays du monde ne sont pas de simples pions : certains cherchent à préserver une autonomie, notamment au sein du mouvement des non-alignés.",
+    "La guerre froide combine dissuasion, compétition mondiale et conflits régionaux."
+  ],
+  "sources": [
+    {
+      "title": "History",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/history",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Heilbrunn Timeline of Art History",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/toah/",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "World history resources",
+      "publisher": "World History Encyclopedia",
+      "url": "https://www.worldhistory.org/",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "guerre-froide-blocs-crises-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel mouvement regroupe des pays cherchant à préserver leur autonomie face aux deux blocs de la guerre froide ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pacte de Varsovie"
+        },
+        {
+          "id": "b",
+          "text": "OTAN"
+        },
+        {
+          "id": "c",
+          "text": "Mouvement des non-alignés"
+        },
+        {
+          "id": "d",
+          "text": "Société des Nations"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "c"
+      },
+      "correction": "Réponse attendue : Mouvement des non-alignés. Les deux superpuissances évitent généralement une guerre directe totale, mais soutiennent des alliances, une course aux armements et des conflits indirects. Les pays du monde ne sont pas de simples pions : certains cherchent à préserver une autonomie, notamment au sein du mouvement des non-alignés."
+    },
+    {
+      "slug": "guerre-froide-blocs-crises-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : La guerre froide est une rivalité géopolitique, idéologique et stratégique entre les États-Unis et l’Union soviétique, particulièrement structurante de 1947 à 1991.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Les deux superpuissances évitent généralement une guerre directe totale, mais soutiennent des alliances, une course aux armements et des conflits indirects. Les pays du monde ne sont pas de simples pions : certains cherchent à préserver une autonomie, notamment au sein du mouvement des non-alignés."
+    },
+    {
+      "slug": "guerre-froide-blocs-crises-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel mouvement regroupe des pays cherchant à préserver leur autonomie face aux deux blocs de la guerre froide ?",
+      "solution": {
+        "accepted_answers": [
+          "Mouvement des non-alignés"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Mouvement des non-alignés. Les deux superpuissances évitent généralement une guerre directe totale, mais soutiennent des alliances, une course aux armements et des conflits indirects. Les pays du monde ne sont pas de simples pions : certains cherchent à préserver une autonomie, notamment au sein du mouvement des non-alignés."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

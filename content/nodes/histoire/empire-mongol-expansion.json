@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.0",
+  "slug": "empire-mongol-expansion",
+  "title": "L’Empire mongol et son expansion",
+  "domain": "Histoire",
+  "theme": "Histoire générale",
+  "chapter": "Repères et transformations historiques",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Au XIIIe siècle, les conquêtes mongoles créent le plus vaste empire terrestre contigu de l’histoire, reliant de vastes régions d’Eurasie.",
+  "explanation": "Sous Gengis Khan et ses successeurs, les armées mongoles conquièrent des territoires en Asie et en Europe orientale. Les échanges, les circulations et les communications sont facilités dans certaines zones, mais les conquêtes s’accompagnent de destructions et de violences majeures.",
+  "context": "L’Empire mongol transforme les connexions eurasiatiques sans produire une paix uniforme.",
+  "why_it_matters": "L’Empire mongol transforme les connexions eurasiatiques sans produire une paix uniforme.",
+  "key_points": [
+    "Sous Gengis Khan et ses successeurs, les armées mongoles conquièrent des territoires en Asie et en Europe orientale.",
+    "Les échanges, les circulations et les communications sont facilités dans certaines zones, mais les conquêtes s’accompagnent de destructions et de violences majeures.",
+    "L’Empire mongol transforme les connexions eurasiatiques sans produire une paix uniforme."
+  ],
+  "sources": [
+    {
+      "title": "History",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/history",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Heilbrunn Timeline of Art History",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/toah/",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "World history resources",
+      "publisher": "World History Encyclopedia",
+      "url": "https://www.worldhistory.org/",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "empire-mongol-expansion-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel chef est à l’origine des grandes conquêtes de l’Empire mongol au XIIIe siècle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Alexandre le Grand"
+        },
+        {
+          "id": "b",
+          "text": "Gengis Khan"
+        },
+        {
+          "id": "c",
+          "text": "Charlemagne"
+        },
+        {
+          "id": "d",
+          "text": "Soliman"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "b"
+      },
+      "correction": "Réponse attendue : Gengis Khan. Sous Gengis Khan et ses successeurs, les armées mongoles conquièrent des territoires en Asie et en Europe orientale. Les échanges, les circulations et les communications sont facilités dans certaines zones, mais les conquêtes s’accompagnent de destructions et de violences majeures."
+    },
+    {
+      "slug": "empire-mongol-expansion-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Au XIIIe siècle, les conquêtes mongoles créent le plus vaste empire terrestre contigu de l’histoire, reliant de vastes régions d’Eurasie.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Sous Gengis Khan et ses successeurs, les armées mongoles conquièrent des territoires en Asie et en Europe orientale. Les échanges, les circulations et les communications sont facilités dans certaines zones, mais les conquêtes s’accompagnent de destructions et de violences majeures."
+    },
+    {
+      "slug": "empire-mongol-expansion-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel chef est à l’origine des grandes conquêtes de l’Empire mongol au XIIIe siècle ?",
+      "solution": {
+        "accepted_answers": [
+          "Gengis Khan"
+        ],
+        "answer_kind": "name"
+      },
+      "correction": "Réponse attendue : Gengis Khan. Sous Gengis Khan et ses successeurs, les armées mongoles conquièrent des territoires en Asie et en Europe orientale. Les échanges, les circulations et les communications sont facilités dans certaines zones, mais les conquêtes s’accompagnent de destructions et de violences majeures."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

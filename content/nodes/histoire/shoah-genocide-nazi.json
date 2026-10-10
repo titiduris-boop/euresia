@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.0",
+  "slug": "shoah-genocide-nazi",
+  "title": "La Shoah : le génocide des Juifs d’Europe",
+  "domain": "Histoire",
+  "theme": "Histoire générale",
+  "chapter": "Repères et transformations historiques",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "La Shoah est le génocide des Juifs d’Europe perpétré par l’Allemagne nazie et ses collaborateurs pendant la Seconde Guerre mondiale.",
+  "explanation": "La persécution évolue de l’exclusion et de la dépossession aux fusillades de masse et aux centres de mise à mort. Environ six millions de Juifs sont assassinés. D’autres groupes sont aussi persécutés et tués par le régime nazi, selon des politiques distinctes.",
+  "context": "La mémoire et l’étude de la Shoah reposent sur les preuves historiques, les témoignages et la lutte contre le négationnisme.",
+  "why_it_matters": "La mémoire et l’étude de la Shoah reposent sur les preuves historiques, les témoignages et la lutte contre le négationnisme.",
+  "key_points": [
+    "La persécution évolue de l’exclusion et de la dépossession aux fusillades de masse et aux centres de mise à mort.",
+    "Environ six millions de Juifs sont assassinés.",
+    "D’autres groupes sont aussi persécutés et tués par le régime nazi, selon des politiques distinctes."
+  ],
+  "sources": [
+    {
+      "title": "History",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/history",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Heilbrunn Timeline of Art History",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/toah/",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "World history resources",
+      "publisher": "World History Encyclopedia",
+      "url": "https://www.worldhistory.org/",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "shoah-genocide-nazi-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel terme désigne le génocide des Juifs d’Europe perpétré par le régime nazi et ses collaborateurs ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Apartheid"
+        },
+        {
+          "id": "b",
+          "text": "Guerre froide"
+        },
+        {
+          "id": "c",
+          "text": "Shoah"
+        },
+        {
+          "id": "d",
+          "text": "Décolonisation"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "c"
+      },
+      "correction": "Réponse attendue : Shoah. La persécution évolue de l’exclusion et de la dépossession aux fusillades de masse et aux centres de mise à mort. Environ six millions de Juifs sont assassinés. D’autres groupes sont aussi persécutés et tués par le régime nazi, selon des politiques distinctes."
+    },
+    {
+      "slug": "shoah-genocide-nazi-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : La Shoah est le génocide des Juifs d’Europe perpétré par l’Allemagne nazie et ses collaborateurs pendant la Seconde Guerre mondiale.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. La persécution évolue de l’exclusion et de la dépossession aux fusillades de masse et aux centres de mise à mort. Environ six millions de Juifs sont assassinés. D’autres groupes sont aussi persécutés et tués par le régime nazi, selon des politiques distinctes."
+    },
+    {
+      "slug": "shoah-genocide-nazi-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel terme désigne le génocide des Juifs d’Europe perpétré par le régime nazi et ses collaborateurs ?",
+      "solution": {
+        "accepted_answers": [
+          "Shoah"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Shoah. La persécution évolue de l’exclusion et de la dépossession aux fusillades de masse et aux centres de mise à mort. Environ six millions de Juifs sont assassinés. D’autres groupes sont aussi persécutés et tués par le régime nazi, selon des politiques distinctes."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

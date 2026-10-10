@@ -1,0 +1,99 @@
+{
+  "schema_version": "2.0",
+  "slug": "adn-genes-chromosomes",
+  "title": "ADN, gènes et chromosomes",
+  "domain": "Sciences",
+  "theme": "Biologie",
+  "chapter": "Information génétique",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "L’ADN porte l’information génétique ; un gène est une région d’ADN fonctionnelle et un chromosome est une structure organisée qui contient de l’ADN associé à des protéines.",
+  "explanation": "Chez les organismes cellulaires, l’ADN est organisé avec des protéines. Un gène est une région dont l’expression contribue à produire un ARN fonctionnel ou souvent une protéine. Un chromosome contient une longue molécule d’ADN et de nombreuses régions fonctionnelles. Tous les segments d’ADN ne codent pas des protéines, et les caractéristiques observables dépendent aussi de la régulation, de l’environnement et des interactions génétiques.",
+  "context": "Ces notions sont fondamentales pour comprendre hérédité, maladies génétiques et biotechnologies.",
+  "why_it_matters": "Ces notions sont fondamentales pour comprendre hérédité, maladies génétiques et biotechnologies.",
+  "key_points": [
+    "L’ADN porte l’information sous forme de séquence.",
+    "Un gène est une région fonctionnelle de l’ADN.",
+    "Les chromosomes organisent l’ADN avec des protéines.",
+    "Les caractéristiques dépendent aussi de la régulation et de l’environnement."
+  ],
+  "sources": [
+    {
+      "title": "Chromosomes fact sheet",
+      "publisher": "National Human Genome Research Institute",
+      "url": "https://www.genome.gov/about-genomics/fact-sheets/Chromosomes-Fact-Sheet",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "DNA",
+      "publisher": "MedlinePlus Genetics",
+      "url": "https://medlineplus.gov/genetics/understanding/basics/dna/",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "DNA structure",
+      "publisher": "Nature Education",
+      "url": "https://www.nature.com/scitable/topicpage/dna-is-a-structure-that-encodes-biological-1174/",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "adn-genes-chromosomes-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quelle molécule porte l’information génétique dans les cellules ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ATP"
+        },
+        {
+          "id": "b",
+          "text": "ADN"
+        },
+        {
+          "id": "c",
+          "text": "Glucose"
+        },
+        {
+          "id": "d",
+          "text": "Chlorophylle"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "b"
+      },
+      "correction": "Réponse attendue : ADN. Chez les organismes cellulaires, l’ADN est organisé avec des protéines. Un gène est une région dont l’expression contribue à produire un ARN fonctionnel ou souvent une protéine. Un chromosome contient une longue molécule d’ADN et de nombreuses régions fonctionnelles. Tous les segments d’ADN ne codent pas des protéines, et les caractéristiques observables dépendent aussi de la régulation, de l’environnement et des interactions génétiques."
+    },
+    {
+      "slug": "adn-genes-chromosomes-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : L’ADN porte l’information sous forme de séquence.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Chez les organismes cellulaires, l’ADN est organisé avec des protéines. Un gène est une région dont l’expression contribue à produire un ARN fonctionnel ou souvent une protéine. Un chromosome contient une longue molécule d’ADN et de nombreuses régions fonctionnelles. Tous les segments d’ADN ne codent pas des protéines, et les caractéristiques observables dépendent aussi de la régulation, de l’environnement et des interactions génétiques."
+    },
+    {
+      "slug": "adn-genes-chromosomes-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quelle molécule porte l’information génétique dans les cellules ?",
+      "solution": {
+        "accepted_answers": [
+          "ADN"
+        ],
+        "answer_kind": "acronym"
+      },
+      "correction": "Réponse attendue : ADN. Chez les organismes cellulaires, l’ADN est organisé avec des protéines. Un gène est une région dont l’expression contribue à produire un ARN fonctionnel ou souvent une protéine. Un chromosome contient une longue molécule d’ADN et de nombreuses régions fonctionnelles. Tous les segments d’ADN ne codent pas des protéines, et les caractéristiques observables dépendent aussi de la régulation, de l’environnement et des interactions génétiques."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

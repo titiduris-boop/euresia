@@ -1,0 +1,99 @@
+{
+  "schema_version": "2.0",
+  "slug": "separation-pouvoirs-montesquieu",
+  "title": "La séparation des pouvoirs chez Montesquieu",
+  "domain": "Politique & Institutions",
+  "theme": "Institutions politiques",
+  "chapter": "Limiter le pouvoir",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "La séparation des pouvoirs vise à limiter la concentration de l’autorité en distinguant les fonctions législative, exécutive et judiciaire et en organisant leur contrôle mutuel.",
+  "explanation": "Dans De l’esprit des lois (1748), Montesquieu soutient que le pouvoir doit pouvoir arrêter le pouvoir. Distinguer faire la loi, exécuter les décisions et juger sert à limiter l’arbitraire. Les régimes réels combinent ces fonctions différemment et prévoient souvent coopération et contrôle réciproque ; la séparation n’implique pas toujours une étanchéité absolue.",
+  "context": "Le principe aide à comprendre les contre-pouvoirs et l’indépendance de la justice.",
+  "why_it_matters": "Le principe aide à comprendre les contre-pouvoirs et l’indépendance de la justice.",
+  "key_points": [
+    "Montesquieu développe sa réflexion en 1748.",
+    "Les fonctions législative, exécutive et judiciaire sont distinguées.",
+    "Le but est de limiter l’arbitraire.",
+    "Les systèmes politiques appliquent le principe de façons différentes."
+  ],
+  "sources": [
+    {
+      "title": "Montesquieu",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Montesquieu",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Montesquieu",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/montesquieu/",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Separation of powers",
+      "publisher": "Constitutional Rights Foundation",
+      "url": "https://www.crf-usa.org/america-responds-to-terrorism/separation-of-powers",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "separation-pouvoirs-montesquieu-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel auteur publie De l’esprit des lois en 1748 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Montesquieu"
+        },
+        {
+          "id": "b",
+          "text": "Rousseau"
+        },
+        {
+          "id": "c",
+          "text": "Voltaire"
+        },
+        {
+          "id": "d",
+          "text": "Diderot"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Réponse attendue : Montesquieu. Dans De l’esprit des lois (1748), Montesquieu soutient que le pouvoir doit pouvoir arrêter le pouvoir. Distinguer faire la loi, exécuter les décisions et juger sert à limiter l’arbitraire. Les régimes réels combinent ces fonctions différemment et prévoient souvent coopération et contrôle réciproque ; la séparation n’implique pas toujours une étanchéité absolue."
+    },
+    {
+      "slug": "separation-pouvoirs-montesquieu-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Montesquieu développe sa réflexion en 1748.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Dans De l’esprit des lois (1748), Montesquieu soutient que le pouvoir doit pouvoir arrêter le pouvoir. Distinguer faire la loi, exécuter les décisions et juger sert à limiter l’arbitraire. Les régimes réels combinent ces fonctions différemment et prévoient souvent coopération et contrôle réciproque ; la séparation n’implique pas toujours une étanchéité absolue."
+    },
+    {
+      "slug": "separation-pouvoirs-montesquieu-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel auteur publie De l’esprit des lois en 1748 ?",
+      "solution": {
+        "accepted_answers": [
+          "Montesquieu"
+        ],
+        "answer_kind": "name"
+      },
+      "correction": "Réponse attendue : Montesquieu. Dans De l’esprit des lois (1748), Montesquieu soutient que le pouvoir doit pouvoir arrêter le pouvoir. Distinguer faire la loi, exécuter les décisions et juger sert à limiter l’arbitraire. Les régimes réels combinent ces fonctions différemment et prévoient souvent coopération et contrôle réciproque ; la séparation n’implique pas toujours une étanchéité absolue."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

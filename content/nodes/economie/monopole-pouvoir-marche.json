@@ -1,0 +1,104 @@
+{
+  "slug": "monopole-pouvoir-marche",
+  "title": "Le monopole et le pouvoir de marché",
+  "domain": "Économie",
+  "theme": "Microéconomie",
+  "chapter": "Structures de marché",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 2,
+  "importance": 4,
+  "core_idea": "Un monopole existe lorsqu’un seul vendeur offre un produit ou service sans substitut proche sur un marché défini ; il peut alors disposer d’un pouvoir de marché important.",
+  "explanation": "Le monopole se distingue de la concurrence parce que l'entreprise fait face à peu ou pas de concurrence directe. Cela ne signifie pas qu'elle peut fixer n'importe quel prix : la demande des consommateurs, les produits substituables, la réglementation et la possibilité d'une entrée future limitent son pouvoir. Certains monopoles sont liés à des droits exclusifs, comme un brevet pour une durée déterminée ; d'autres résultent de coûts fixes très élevés et d'économies d'échelle, situation parfois qualifiée de monopole naturel. Le pouvoir de marché peut réduire la quantité produite ou augmenter les prix par rapport à un marché concurrentiel, mais les effets dépendent des circonstances et de la régulation.",
+  "context": "Les autorités de concurrence étudient la définition du marché pertinent, les barrières à l’entrée, les substituts et le comportement de l’entreprise avant de conclure qu’une entreprise détient un pouvoir de marché significatif.",
+  "why_it_matters": "Le concept aide à comprendre pourquoi la politique de concurrence examine certaines fusions, pratiques d’éviction, prix ou conditions d’accès aux infrastructures.",
+  "key_points": [
+    "Un monopole est défini sur un marché pertinent précis, pas simplement par le fait d’être une grande entreprise.",
+    "Le pouvoir de marché dépend des substituts, des barrières à l’entrée et de la demande.",
+    "Un monopole naturel peut apparaître lorsque les coûts favorisent fortement un seul fournisseur.",
+    "Le pouvoir de marché peut affecter prix, quantités, qualité et innovation ; les effets ne sont pas identiques dans tous les cas."
+  ],
+  "memory_hook": "Pour identifier un monopole, il faut d’abord définir le marché et chercher les substituts proches.",
+  "common_misconception": {
+    "claim": "Un monopole peut fixer n’importe quel prix sans aucune contrainte.",
+    "correction": "La demande, les substituts, la réglementation et l’entrée potentielle limitent son pouvoir, même s’il peut être substantiel."
+  },
+  "sources": [
+    {
+      "title": "Monopoly",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/money/monopoly-economics",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Monopoly and Antitrust Policy",
+      "publisher": "OpenStax, Principles of Economics",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/9-introduction-to-monopoly",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Market definition",
+      "publisher": "European Commission, Competition Policy",
+      "url": "https://competition-policy.ec.europa.eu/antitrust-and-cartels/legislation/market-definition-notice_en",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Quel élément est essentiel pour déterminer si une entreprise est en situation de monopole ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Définir le marché pertinent et examiner les substituts proches"
+        },
+        {
+          "id": "b",
+          "text": "Vérifier uniquement si son logo est connu"
+        },
+        {
+          "id": "c",
+          "text": "Compter tous les produits qu’elle fabrique dans le monde sans distinguer les marchés"
+        },
+        {
+          "id": "d",
+          "text": "S’assurer qu’elle ne réalise aucun bénéfice"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "L’analyse dépend du marché pertinent, des produits substituables et des contraintes concurrentielles.",
+      "slug": "monopole-pouvoir-marche-qcm"
+    },
+    {
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Même un monopole reste soumis à certaines contraintes, par exemple la demande et les substituts possibles.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Un monopole peut avoir un pouvoir de marché important, mais il ne peut pas ignorer la réaction des consommateurs ou les alternatives.",
+      "slug": "monopole-pouvoir-marche-vf"
+    },
+    {
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quelle structure de marché comporte un seul vendeur sans substitut proche pour le produit considéré ?",
+      "solution": {
+        "accepted_answers": [
+          "Monopole"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Monopole. Le monopole se distingue de la concurrence parce que l'entreprise fait face à peu ou pas de concurrence directe. Cela ne signifie pas qu'elle peut fixer n'importe quel prix : la demande des consommateurs, les produits substituables, la réglementation et la possibilité d'une entrée future limitent son pouvoir. Certains monopoles sont liés à des droits exclusifs, comme un brevet pour une durée déterminée ; d'autres résultent de coûts fixes très élevés et d'économies d'échelle, situation parfois qualifiée de monopole naturel. Le pouvoir de marché peut réduire la quantité produite ou augmenter les prix par rapport à un marché concurrentiel, mais les effets dépendent des circonstances et de la régulation.",
+      "slug": "monopole-pouvoir-marche-reponse-courte"
+    }
+  ],
+  "schema_version": "2.0",
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

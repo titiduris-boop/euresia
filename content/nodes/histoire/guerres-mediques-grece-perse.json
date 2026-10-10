@@ -1,0 +1,99 @@
+{
+  "schema_version": "2.0",
+  "slug": "guerres-mediques-grece-perse",
+  "title": "Les guerres médiques entre Grecs et Perses",
+  "domain": "Histoire",
+  "theme": "Antiquité",
+  "chapter": "Monde grec et empires",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Les guerres médiques sont une série de conflits au début du Ve siècle av. n. è. entre l’Empire perse achéménide et plusieurs cités grecques.",
+  "explanation": "Après la révolte des cités ioniennes, les campagnes de 490 et de 480-479 av. n. è. marquent des moments décisifs. Marathon, Salamine et Platées sont des victoires grecques importantes, mais les cités ne forment pas toujours un camp uni. Le prestige d’Athènes augmente et contribue à la formation de la ligue de Délos, qui devient ensuite un instrument de puissance athénienne.",
+  "context": "Les guerres éclairent l’essor d’Athènes et les rapports de force dans le monde égéen.",
+  "why_it_matters": "Les guerres éclairent l’essor d’Athènes et les rapports de force dans le monde égéen.",
+  "key_points": [
+    "Les principales campagnes ont lieu au début du Ve siècle av. n. è.",
+    "Marathon, Salamine et Platées sont des victoires grecques.",
+    "Les cités grecques ne sont pas toujours unies.",
+    "Le prestige d’Athènes augmente après les guerres."
+  ],
+  "sources": [
+    {
+      "title": "Greco-Persian Wars",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/event/Greco-Persian-Wars",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Persian Wars",
+      "publisher": "World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Persian_Wars/",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Ancient Greece",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/toah/hd/grlg/hd_grlg.htm",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "guerres-mediques-grece-perse-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quelle bataille navale de 480 avant notre ère constitue une victoire grecque contre les Perses ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Marathon"
+        },
+        {
+          "id": "b",
+          "text": "Platées"
+        },
+        {
+          "id": "c",
+          "text": "Thermopyles"
+        },
+        {
+          "id": "d",
+          "text": "Salamine"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "d"
+      },
+      "correction": "Réponse attendue : Salamine. Après la révolte des cités ioniennes, les campagnes de 490 et de 480-479 av. n. è. marquent des moments décisifs. Marathon, Salamine et Platées sont des victoires grecques importantes, mais les cités ne forment pas toujours un camp uni. Le prestige d’Athènes augmente et contribue à la formation de la ligue de Délos, qui devient ensuite un instrument de puissance athénienne."
+    },
+    {
+      "slug": "guerres-mediques-grece-perse-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Les principales campagnes ont lieu au début du Ve siècle av. n. è.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Après la révolte des cités ioniennes, les campagnes de 490 et de 480-479 av. n. è. marquent des moments décisifs. Marathon, Salamine et Platées sont des victoires grecques importantes, mais les cités ne forment pas toujours un camp uni. Le prestige d’Athènes augmente et contribue à la formation de la ligue de Délos, qui devient ensuite un instrument de puissance athénienne."
+    },
+    {
+      "slug": "guerres-mediques-grece-perse-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quelle bataille navale de 480 avant notre ère constitue une victoire grecque contre les Perses ?",
+      "solution": {
+        "accepted_answers": [
+          "Salamine"
+        ],
+        "answer_kind": "name"
+      },
+      "correction": "Réponse attendue : Salamine. Après la révolte des cités ioniennes, les campagnes de 490 et de 480-479 av. n. è. marquent des moments décisifs. Marathon, Salamine et Platées sont des victoires grecques importantes, mais les cités ne forment pas toujours un camp uni. Le prestige d’Athènes augmente et contribue à la formation de la ligue de Délos, qui devient ensuite un instrument de puissance athénienne."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "schema_version": "2.0",
+  "slug": "courants-marins-thermohaline",
+  "title": "Les courants marins et la circulation thermohaline",
+  "domain": "Géographie",
+  "theme": "Océans",
+  "chapter": "Circulation océanique",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Les courants océaniques sont entraînés par les vents, la rotation terrestre et les différences de densité ; la circulation thermohaline dépend notamment de la température et de la salinité.",
+  "explanation": "Les courants de surface sont largement entraînés par les vents et déviés par la rotation de la Terre. Les différences de densité contribuent aux mouvements en profondeur : l’eau froide et salée est généralement plus dense et peut plonger dans certaines régions. La circulation océanique redistribue chaleur, sel, nutriments et carbone ; elle est complexe et ne fonctionne pas comme un tapis roulant uniforme.",
+  "context": "La circulation océanique joue un rôle majeur dans le système climatique.",
+  "why_it_matters": "La circulation océanique joue un rôle majeur dans le système climatique.",
+  "key_points": [
+    "Les vents entraînent une grande partie des courants de surface.",
+    "La rotation terrestre influence leur direction.",
+    "Température et salinité modifient la densité de l’eau.",
+    "La circulation redistribue chaleur et matière à l’échelle mondiale."
+  ],
+  "sources": [
+    {
+      "title": "Ocean circulation",
+      "publisher": "NOAA Ocean Service",
+      "url": "https://oceanservice.noaa.gov/education/tutorial_currents/",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "The global conveyor belt",
+      "publisher": "NOAA Ocean Service",
+      "url": "https://oceanservice.noaa.gov/facts/conveyor.html",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Ocean circulation",
+      "publisher": "NASA Earth Observatory",
+      "url": "https://earthobservatory.nasa.gov/features/OceanCirculation",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "courants-marins-thermohaline-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Outre la température, quelle propriété de l’eau intervient dans la circulation thermohaline ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Longitude"
+        },
+        {
+          "id": "b",
+          "text": "Altitude"
+        },
+        {
+          "id": "c",
+          "text": "Salinité"
+        },
+        {
+          "id": "d",
+          "text": "Luminosité"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "c"
+      },
+      "correction": "Réponse attendue : Salinité. Les courants de surface sont largement entraînés par les vents et déviés par la rotation de la Terre. Les différences de densité contribuent aux mouvements en profondeur : l’eau froide et salée est généralement plus dense et peut plonger dans certaines régions. La circulation océanique redistribue chaleur, sel, nutriments et carbone ; elle est complexe et ne fonctionne pas comme un tapis roulant uniforme."
+    },
+    {
+      "slug": "courants-marins-thermohaline-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Les vents entraînent une grande partie des courants de surface.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Les courants de surface sont largement entraînés par les vents et déviés par la rotation de la Terre. Les différences de densité contribuent aux mouvements en profondeur : l’eau froide et salée est généralement plus dense et peut plonger dans certaines régions. La circulation océanique redistribue chaleur, sel, nutriments et carbone ; elle est complexe et ne fonctionne pas comme un tapis roulant uniforme."
+    },
+    {
+      "slug": "courants-marins-thermohaline-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Outre la température, quelle propriété de l’eau intervient dans la circulation thermohaline ?",
+      "solution": {
+        "accepted_answers": [
+          "Salinité"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Salinité. Les courants de surface sont largement entraînés par les vents et déviés par la rotation de la Terre. Les différences de densité contribuent aux mouvements en profondeur : l’eau froide et salée est généralement plus dense et peut plonger dans certaines régions. La circulation océanique redistribue chaleur, sel, nutriments et carbone ; elle est complexe et ne fonctionne pas comme un tapis roulant uniforme."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

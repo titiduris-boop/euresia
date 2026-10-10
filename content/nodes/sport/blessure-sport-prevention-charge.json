@@ -1,0 +1,99 @@
+{
+  "schema_version": "2.0",
+  "slug": "blessure-sport-prevention-charge",
+  "title": "Prévention des blessures et gestion de la charge",
+  "domain": "Sport",
+  "theme": "Culture sportive",
+  "chapter": "Règles, histoire et performance",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "La prévention des blessures combine préparation physique, progression de la charge, technique, récupération et prise en compte des facteurs individuels.",
+  "explanation": "Aucune stratégie n’élimine tous les risques. Les antécédents, la fatigue, le matériel, le terrain et les changements rapides d’entraînement peuvent jouer un rôle. Les douleurs persistantes ou importantes nécessitent une évaluation adaptée.",
+  "context": "La prévention vise à réduire les risques sans promettre une protection absolue.",
+  "why_it_matters": "La prévention vise à réduire les risques sans promettre une protection absolue.",
+  "key_points": [
+    "Aucune stratégie n’élimine tous les risques.",
+    "Les antécédents, la fatigue, le matériel, le terrain et les changements rapides d’entraînement peuvent jouer un rôle.",
+    "Les douleurs persistantes ou importantes nécessitent une évaluation adaptée."
+  ],
+  "sources": [
+    {
+      "title": "Olympic resources",
+      "publisher": "International Olympic Committee",
+      "url": "https://olympics.com/ioc",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Sports",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/sports",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Sport and physical activity",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/health-topics/physical-activity",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "blessure-sport-prevention-charge-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel aspect de l’entraînement doit progresser graduellement pour limiter les risques liés à une hausse trop rapide ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Score du match"
+        },
+        {
+          "id": "b",
+          "text": "Nombre de spectateurs"
+        },
+        {
+          "id": "c",
+          "text": "Charge d’entraînement"
+        },
+        {
+          "id": "d",
+          "text": "Capacité du stade"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "c"
+      },
+      "correction": "Réponse attendue : Charge d’entraînement. Aucune stratégie n’élimine tous les risques. Les antécédents, la fatigue, le matériel, le terrain et les changements rapides d’entraînement peuvent jouer un rôle. Les douleurs persistantes ou importantes nécessitent une évaluation adaptée."
+    },
+    {
+      "slug": "blessure-sport-prevention-charge-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : La prévention des blessures combine préparation physique, progression de la charge, technique, récupération et prise en compte des facteurs individuels.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Aucune stratégie n’élimine tous les risques. Les antécédents, la fatigue, le matériel, le terrain et les changements rapides d’entraînement peuvent jouer un rôle. Les douleurs persistantes ou importantes nécessitent une évaluation adaptée."
+    },
+    {
+      "slug": "blessure-sport-prevention-charge-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel aspect de l’entraînement doit progresser graduellement pour limiter les risques liés à une hausse trop rapide ?",
+      "solution": {
+        "accepted_answers": [
+          "Charge d’entraînement",
+          "Charge"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Charge d’entraînement. Aucune stratégie n’élimine tous les risques. Les antécédents, la fatigue, le matériel, le terrain et les changements rapides d’entraînement peuvent jouer un rôle. Les douleurs persistantes ou importantes nécessitent une évaluation adaptée."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.0",
+  "slug": "droits-fondamentaux-conventions",
+  "title": "Les droits fondamentaux et les conventions internationales",
+  "domain": "Politique & Institutions",
+  "theme": "Institutions et vie publique",
+  "chapter": "Comprendre les pouvoirs et les règles collectives",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Les droits fondamentaux protègent des libertés et garanties reconnues par les constitutions et instruments internationaux, avec des mécanismes de contrôle variables.",
+  "explanation": "La Déclaration universelle de 1948 est une référence majeure, tandis que des traités comme la Convention européenne des droits de l’homme créent des obligations juridiques pour leurs États parties. L’effectivité dépend des recours, des institutions et de l’exécution des décisions.",
+  "context": "Il faut distinguer une déclaration de principes d’un traité juridiquement contraignant.",
+  "why_it_matters": "Il faut distinguer une déclaration de principes d’un traité juridiquement contraignant.",
+  "key_points": [
+    "La Déclaration universelle de 1948 est une référence majeure, tandis que des traités comme la Convention européenne des droits de l’homme créent des obligations juridiques pour leurs États parties.",
+    "L’effectivité dépend des recours, des institutions et de l’exécution des décisions.",
+    "Il faut distinguer une déclaration de principes d’un traité juridiquement contraignant."
+  ],
+  "sources": [
+    {
+      "title": "Political systems and institutions",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/political-system",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Vie publique — institutions",
+      "publisher": "Vie-publique.fr",
+      "url": "https://www.vie-publique.fr/",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Democracy and rule of law",
+      "publisher": "Council of Europe",
+      "url": "https://www.coe.int/en/web/portal/home",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "droits-fondamentaux-conventions-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. En quelle année la Déclaration universelle des droits de l’homme est-elle adoptée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1789"
+        },
+        {
+          "id": "b",
+          "text": "1919"
+        },
+        {
+          "id": "c",
+          "text": "1948"
+        },
+        {
+          "id": "d",
+          "text": "1958"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "c"
+      },
+      "correction": "Réponse attendue : 1948. La Déclaration universelle de 1948 est une référence majeure, tandis que des traités comme la Convention européenne des droits de l’homme créent des obligations juridiques pour leurs États parties. L’effectivité dépend des recours, des institutions et de l’exécution des décisions."
+    },
+    {
+      "slug": "droits-fondamentaux-conventions-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Les droits fondamentaux protègent des libertés et garanties reconnues par les constitutions et instruments internationaux, avec des mécanismes de contrôle variables.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. La Déclaration universelle de 1948 est une référence majeure, tandis que des traités comme la Convention européenne des droits de l’homme créent des obligations juridiques pour leurs États parties. L’effectivité dépend des recours, des institutions et de l’exécution des décisions."
+    },
+    {
+      "slug": "droits-fondamentaux-conventions-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "En quelle année la Déclaration universelle des droits de l’homme est-elle adoptée ?",
+      "solution": {
+        "accepted_answers": [
+          "1948"
+        ],
+        "answer_kind": "date"
+      },
+      "correction": "Réponse attendue : 1948. La Déclaration universelle de 1948 est une référence majeure, tandis que des traités comme la Convention européenne des droits de l’homme créent des obligations juridiques pour leurs États parties. L’effectivité dépend des recours, des institutions et de l’exécution des décisions."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

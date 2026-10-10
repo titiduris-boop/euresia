@@ -1,0 +1,104 @@
+{
+  "slug": "ordres-architecturaux-grecs",
+  "title": "Les ordres architecturaux grecs",
+  "domain": "Arts & Culture",
+  "theme": "Architecture",
+  "chapter": "Architecture antique",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 2,
+  "importance": 4,
+  "core_idea": "Les ordres dorique, ionique et corinthien sont des systèmes de proportions et d'ornementation qui organisent notamment les colonnes et l'entablement des temples grecs.",
+  "explanation": "Un ordre architectural n'est pas seulement une forme de chapiteau : il articule plusieurs éléments (base, fût, chapiteau, architrave et frise) selon des conventions reconnaissables. Le dorique se distingue généralement par son chapiteau sobre et l'absence de base dans sa forme grecque classique ; l'ionique par ses volutes et sa base ; le corinthien par son chapiteau orné de feuilles d'acanthe. Ces catégories se sont développées dans des régions et à des périodes différentes, puis ont été reprises et transformées par les Romains et par les architectes néoclassiques.",
+  "context": "Les ordres se stabilisent dans l'architecture monumentale grecque à partir de l'époque archaïque. Le Parthénon, construit à Athènes au Ve siècle av. J.-C., est un exemple majeur du dorique, tout en intégrant aussi des éléments ioniques.",
+  "why_it_matters": "Savoir reconnaître les ordres aide à décrire les bâtiments sans se limiter à leur apparence générale et à comprendre comment l'Antiquité a durablement influencé l'architecture européenne.",
+  "key_points": [
+    "Dorique : chapiteau relativement simple et, dans la forme grecque classique, colonne sans base.",
+    "Ionique : volutes caractéristiques au chapiteau et colonne reposant sur une base.",
+    "Corinthien : chapiteau richement décoré de feuilles d'acanthe ; ordre particulièrement apprécié des Romains.",
+    "Les ordres sont des conventions historiques : leurs usages ont varié selon les époques et les régions."
+  ],
+  "memory_hook": "Dorique = sobre ; ionique = volutes ; corinthien = feuilles d'acanthe.",
+  "common_misconception": {
+    "claim": "Les ordres grecs ne diffèrent que par le décor du chapiteau.",
+    "correction": "Ils comprennent des conventions portant sur plusieurs parties de la colonne et de l'entablement, ainsi que sur leurs proportions."
+  },
+  "sources": [
+    {
+      "title": "Greek architectural orders",
+      "publisher": "Smarthistory",
+      "url": "https://smarthistory.org/greek-architectural-orders/",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Greek Art: From Prehistoric to Classical — Greek Orders of Architecture",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://resources.metmuseum.org/resources/metpublications/pdf/Greek_Art_From_Prehistoric_to_Classical.pdf",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Ancient Greek architecture, an introduction",
+      "publisher": "Smarthistory",
+      "url": "https://smarthistory.org/introduction-to-greek-architecture/",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Quel élément permet le plus facilement de reconnaître l'ordre ionique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les volutes du chapiteau"
+        },
+        {
+          "id": "b",
+          "text": "Les feuilles d'acanthe du chapiteau"
+        },
+        {
+          "id": "c",
+          "text": "L'absence systématique de toute frise"
+        },
+        {
+          "id": "d",
+          "text": "Un arc brisé au-dessus de la colonne"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Les volutes, en forme de spirales, sont le trait distinctif le plus connu du chapiteau ionique.",
+      "slug": "ordres-architecturaux-grecs-qcm"
+    },
+    {
+      "type": "TRUE_FALSE",
+      "difficulty": 1,
+      "prompt": "L'ordre corinthien se caractérise notamment par un chapiteau orné de feuilles d'acanthe.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Les feuilles d'acanthe stylisées sont un signe distinctif du chapiteau corinthien.",
+      "slug": "ordres-architecturaux-grecs-vf"
+    },
+    {
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": "Quel ordre architectural grec se distingue par un chapiteau à volutes ?",
+      "solution": {
+        "accepted_answers": [
+          "Ionique"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Ionique. Un ordre architectural n'est pas seulement une forme de chapiteau : il articule plusieurs éléments (base, fût, chapiteau, architrave et frise) selon des conventions reconnaissables. Le dorique se distingue généralement par son chapiteau sobre et l'absence de base dans sa forme grecque classique ; l'ionique par ses volutes et sa base ; le corinthien par son chapiteau orné de feuilles d'acanthe. Ces catégories se sont développées dans des régions et à des périodes différentes, puis ont été reprises et transformées par les Romains et par les architectes néoclassiques.",
+      "slug": "ordres-architecturaux-grecs-reponse-courte"
+    }
+  ],
+  "schema_version": "2.0",
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.0",
+  "slug": "administration-prefet-maire",
+  "title": "Le préfet et le maire : rôles distincts",
+  "domain": "Politique & Institutions",
+  "theme": "Institutions et vie publique",
+  "chapter": "Comprendre les pouvoirs et les règles collectives",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Le préfet représente l’État dans le territoire départemental ou régional, tandis que le maire dirige l’administration communale et exerce aussi certaines fonctions au nom de l’État.",
+  "explanation": "Le préfet veille notamment à la mise en œuvre des politiques de l’État et au contrôle de légalité prévu par la loi. Le maire exécute les décisions du conseil municipal, gère les services communaux et exerce des pouvoirs de police administrative dans les limites légales.",
+  "context": "La distinction illustre la coexistence entre administration de l’État et autonomie locale.",
+  "why_it_matters": "La distinction illustre la coexistence entre administration de l’État et autonomie locale.",
+  "key_points": [
+    "Le préfet veille notamment à la mise en œuvre des politiques de l’État et au contrôle de légalité prévu par la loi.",
+    "Le maire exécute les décisions du conseil municipal, gère les services communaux et exerce des pouvoirs de police administrative dans les limites légales.",
+    "La distinction illustre la coexistence entre administration de l’État et autonomie locale."
+  ],
+  "sources": [
+    {
+      "title": "Political systems and institutions",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/political-system",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Vie publique — institutions",
+      "publisher": "Vie-publique.fr",
+      "url": "https://www.vie-publique.fr/",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Democracy and rule of law",
+      "publisher": "Council of Europe",
+      "url": "https://www.coe.int/en/web/portal/home",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "administration-prefet-maire-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. En France, quel représentant de l’État assure notamment le contrôle de légalité des actes locaux ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Préfet"
+        },
+        {
+          "id": "b",
+          "text": "Maire"
+        },
+        {
+          "id": "c",
+          "text": "Député"
+        },
+        {
+          "id": "d",
+          "text": "Sénateur"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Réponse attendue : Préfet. Le préfet veille notamment à la mise en œuvre des politiques de l’État et au contrôle de légalité prévu par la loi. Le maire exécute les décisions du conseil municipal, gère les services communaux et exerce des pouvoirs de police administrative dans les limites légales."
+    },
+    {
+      "slug": "administration-prefet-maire-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Le préfet représente l’État dans le territoire départemental ou régional, tandis que le maire dirige l’administration communale et exerce aussi certaines fonctions au nom de l’État.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Le préfet veille notamment à la mise en œuvre des politiques de l’État et au contrôle de légalité prévu par la loi. Le maire exécute les décisions du conseil municipal, gère les services communaux et exerce des pouvoirs de police administrative dans les limites légales."
+    },
+    {
+      "slug": "administration-prefet-maire-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "En France, quel représentant de l’État assure notamment le contrôle de légalité des actes locaux ?",
+      "solution": {
+        "accepted_answers": [
+          "Préfet"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Préfet. Le préfet veille notamment à la mise en œuvre des politiques de l’État et au contrôle de légalité prévu par la loi. Le maire exécute les décisions du conseil municipal, gère les services communaux et exerce des pouvoirs de police administrative dans les limites légales."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

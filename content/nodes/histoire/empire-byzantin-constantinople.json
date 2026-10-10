@@ -1,0 +1,99 @@
+{
+  "schema_version": "2.0",
+  "slug": "empire-byzantin-constantinople",
+  "title": "L’Empire byzantin et Constantinople",
+  "domain": "Histoire",
+  "theme": "Moyen Âge",
+  "chapter": "L’Empire romain d’Orient",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "L’Empire byzantin est la continuation de l’Empire romain d’Orient, dont Constantinople est la capitale pendant une grande partie du Moyen Âge.",
+  "explanation": "Constantinople est inaugurée comme capitale impériale en 330 par Constantin. Après la fin du pouvoir impérial en Occident, l’empire oriental continue à se considérer comme romain. Le terme « byzantin » est une désignation historiographique postérieure. L’empire préserve et transforme des traditions romaines, grecques et chrétiennes ; sa fin conventionnelle est la prise de Constantinople par les Ottomans en 1453.",
+  "context": "Cette histoire rappelle que l’Empire romain ne s’arrête pas simplement en 476.",
+  "why_it_matters": "Cette histoire rappelle que l’Empire romain ne s’arrête pas simplement en 476.",
+  "key_points": [
+    "Constantinople devient une capitale impériale en 330.",
+    "Les habitants de l’empire se considèrent comme Romains.",
+    "La culture impériale combine héritages romains, grecs et chrétiens.",
+    "1453 marque conventionnellement la fin de l’empire."
+  ],
+  "sources": [
+    {
+      "title": "Byzantine Empire",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/place/Byzantine-Empire",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Byzantine Empire",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/toah/hd/byza/hd_byza.htm",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Constantinople",
+      "publisher": "World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Constantinople/",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "empire-byzantin-constantinople-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quelle ville devient capitale impériale en 330 sous Constantin ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Constantinople"
+        },
+        {
+          "id": "b",
+          "text": "Rome"
+        },
+        {
+          "id": "c",
+          "text": "Athènes"
+        },
+        {
+          "id": "d",
+          "text": "Alexandrie"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Réponse attendue : Constantinople. Constantinople est inaugurée comme capitale impériale en 330 par Constantin. Après la fin du pouvoir impérial en Occident, l’empire oriental continue à se considérer comme romain. Le terme « byzantin » est une désignation historiographique postérieure. L’empire préserve et transforme des traditions romaines, grecques et chrétiennes ; sa fin conventionnelle est la prise de Constantinople par les Ottomans en 1453."
+    },
+    {
+      "slug": "empire-byzantin-constantinople-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Constantinople devient une capitale impériale en 330.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Constantinople est inaugurée comme capitale impériale en 330 par Constantin. Après la fin du pouvoir impérial en Occident, l’empire oriental continue à se considérer comme romain. Le terme « byzantin » est une désignation historiographique postérieure. L’empire préserve et transforme des traditions romaines, grecques et chrétiennes ; sa fin conventionnelle est la prise de Constantinople par les Ottomans en 1453."
+    },
+    {
+      "slug": "empire-byzantin-constantinople-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quelle ville devient capitale impériale en 330 sous Constantin ?",
+      "solution": {
+        "accepted_answers": [
+          "Constantinople"
+        ],
+        "answer_kind": "name"
+      },
+      "correction": "Réponse attendue : Constantinople. Constantinople est inaugurée comme capitale impériale en 330 par Constantin. Après la fin du pouvoir impérial en Occident, l’empire oriental continue à se considérer comme romain. Le terme « byzantin » est une désignation historiographique postérieure. L’empire préserve et transforme des traditions romaines, grecques et chrétiennes ; sa fin conventionnelle est la prise de Constantinople par les Ottomans en 1453."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

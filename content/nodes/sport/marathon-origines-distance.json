@@ -1,0 +1,99 @@
+{
+  "schema_version": "2.0",
+  "slug": "marathon-origines-distance",
+  "title": "L’origine et la distance du marathon",
+  "domain": "Sport",
+  "theme": "Culture sportive",
+  "chapter": "Règles, histoire et performance",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "La distance officielle moderne du marathon est de 42,195 km, standardisée au début du XXe siècle après les Jeux olympiques de Londres de 1908.",
+  "explanation": "La course moderne s’inspire d’un récit antique associé à Marathon, mais la distance actuelle n’est pas la reproduction exacte d’un trajet historique antique. La standardisation est liée à l’évolution des compétitions olympiques.",
+  "context": "Le marathon combine un héritage symbolique et une histoire sportive moderne.",
+  "why_it_matters": "Le marathon combine un héritage symbolique et une histoire sportive moderne.",
+  "key_points": [
+    "La course moderne s’inspire d’un récit antique associé à Marathon, mais la distance actuelle n’est pas la reproduction exacte d’un trajet historique antique.",
+    "La standardisation est liée à l’évolution des compétitions olympiques.",
+    "Le marathon combine un héritage symbolique et une histoire sportive moderne."
+  ],
+  "sources": [
+    {
+      "title": "Olympic resources",
+      "publisher": "International Olympic Committee",
+      "url": "https://olympics.com/ioc",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Sports",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/sports",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Sport and physical activity",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/health-topics/physical-activity",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "marathon-origines-distance-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quelle est la distance officielle du marathon en kilomètres ? Indique le nombre avec trois décimales.",
+      "options": [
+        {
+          "id": "a",
+          "text": "40,000"
+        },
+        {
+          "id": "b",
+          "text": "21,097"
+        },
+        {
+          "id": "c",
+          "text": "50,000"
+        },
+        {
+          "id": "d",
+          "text": "42,195"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "d"
+      },
+      "correction": "Réponse attendue : 42,195. La course moderne s’inspire d’un récit antique associé à Marathon, mais la distance actuelle n’est pas la reproduction exacte d’un trajet historique antique. La standardisation est liée à l’évolution des compétitions olympiques."
+    },
+    {
+      "slug": "marathon-origines-distance-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : La distance officielle moderne du marathon est de 42,195 km, standardisée au début du XXe siècle après les Jeux olympiques de Londres de 1908.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. La course moderne s’inspire d’un récit antique associé à Marathon, mais la distance actuelle n’est pas la reproduction exacte d’un trajet historique antique. La standardisation est liée à l’évolution des compétitions olympiques."
+    },
+    {
+      "slug": "marathon-origines-distance-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quelle est la distance officielle du marathon en kilomètres ? Indique le nombre avec trois décimales.",
+      "solution": {
+        "accepted_answers": [
+          "42,195",
+          "42.195"
+        ],
+        "answer_kind": "number"
+      },
+      "correction": "Réponse attendue : 42,195. La course moderne s’inspire d’un récit antique associé à Marathon, mais la distance actuelle n’est pas la reproduction exacte d’un trajet historique antique. La standardisation est liée à l’évolution des compétitions olympiques."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

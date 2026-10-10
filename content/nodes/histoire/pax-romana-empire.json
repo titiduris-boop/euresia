@@ -1,0 +1,99 @@
+{
+  "schema_version": "2.0",
+  "slug": "pax-romana-empire",
+  "title": "La Pax Romana : stabilité et limites",
+  "domain": "Histoire",
+  "theme": "Antiquité",
+  "chapter": "Empire romain",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "La Pax Romana désigne une longue période de stabilité relative dans l’Empire romain, surtout associée aux deux premiers siècles de notre ère, sans signifier l’absence de guerres ou de coercition.",
+  "explanation": "L’autorité impériale, les infrastructures et les échanges favorisent une certaine stabilité intérieure. Les frontières connaissent toutefois des campagnes militaires, tandis que révoltes, répression, esclavage et inégalités persistent. La paix romaine doit donc être comprise comme une stabilité relative maintenue par un pouvoir militaire et administratif, non comme une paix universelle.",
+  "context": "La notion aide à distinguer stabilité politique et absence de violence.",
+  "why_it_matters": "La notion aide à distinguer stabilité politique et absence de violence.",
+  "key_points": [
+    "La Pax Romana est associée aux deux premiers siècles de notre ère.",
+    "Elle décrit une stabilité relative dans l’empire.",
+    "Guerres frontalières, révoltes et coercition persistent.",
+    "L’intégration impériale favorise les échanges de manière inégale."
+  ],
+  "sources": [
+    {
+      "title": "Pax Romana",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/event/Pax-Romana",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Roman Empire",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/toah/hd/romr/hd_romr.htm",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Roman Empire",
+      "publisher": "World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Roman_Empire/",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "pax-romana-empire-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. La Pax Romana désigne-t-elle une stabilité relative ou une absence totale de violence ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Absence totale de violence"
+        },
+        {
+          "id": "b",
+          "text": "Stabilité relative"
+        },
+        {
+          "id": "c",
+          "text": "Absence d’armée"
+        },
+        {
+          "id": "d",
+          "text": "Disparition des frontières"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "b"
+      },
+      "correction": "Réponse attendue : Stabilité relative. L’autorité impériale, les infrastructures et les échanges favorisent une certaine stabilité intérieure. Les frontières connaissent toutefois des campagnes militaires, tandis que révoltes, répression, esclavage et inégalités persistent. La paix romaine doit donc être comprise comme une stabilité relative maintenue par un pouvoir militaire et administratif, non comme une paix universelle."
+    },
+    {
+      "slug": "pax-romana-empire-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : La Pax Romana est associée aux deux premiers siècles de notre ère.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. L’autorité impériale, les infrastructures et les échanges favorisent une certaine stabilité intérieure. Les frontières connaissent toutefois des campagnes militaires, tandis que révoltes, répression, esclavage et inégalités persistent. La paix romaine doit donc être comprise comme une stabilité relative maintenue par un pouvoir militaire et administratif, non comme une paix universelle."
+    },
+    {
+      "slug": "pax-romana-empire-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "La Pax Romana désigne-t-elle une stabilité relative ou une absence totale de violence ?",
+      "solution": {
+        "accepted_answers": [
+          "Stabilité relative"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Stabilité relative. L’autorité impériale, les infrastructures et les échanges favorisent une certaine stabilité intérieure. Les frontières connaissent toutefois des campagnes militaires, tandis que révoltes, répression, esclavage et inégalités persistent. La paix romaine doit donc être comprise comme une stabilité relative maintenue par un pouvoir militaire et administratif, non comme une paix universelle."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

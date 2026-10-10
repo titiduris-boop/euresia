@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.0",
+  "slug": "droit-international-traite-coutume",
+  "title": "Traités et coutume en droit international",
+  "domain": "Politique & Institutions",
+  "theme": "Institutions et vie publique",
+  "chapter": "Comprendre les pouvoirs et les règles collectives",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Les traités sont des accords écrits régis par le droit international, tandis que la coutume repose sur une pratique générale acceptée comme étant le droit.",
+  "explanation": "La force obligatoire d’un traité dépend notamment du consentement et des règles applicables à son entrée en vigueur. La coutume nécessite une pratique générale et l’opinio juris. Les sources du droit international et leur articulation demandent une analyse juridique contextualisée.",
+  "context": "La distinction aide à comprendre comment se forment les obligations entre États.",
+  "why_it_matters": "La distinction aide à comprendre comment se forment les obligations entre États.",
+  "key_points": [
+    "La force obligatoire d’un traité dépend notamment du consentement et des règles applicables à son entrée en vigueur.",
+    "La coutume nécessite une pratique générale et l’opinio juris.",
+    "Les sources du droit international et leur articulation demandent une analyse juridique contextualisée."
+  ],
+  "sources": [
+    {
+      "title": "Political systems and institutions",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/political-system",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Vie publique — institutions",
+      "publisher": "Vie-publique.fr",
+      "url": "https://www.vie-publique.fr/",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Democracy and rule of law",
+      "publisher": "Council of Europe",
+      "url": "https://www.coe.int/en/web/portal/home",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "droit-international-traite-coutume-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quelle source du droit international repose sur une pratique générale acceptée comme étant le droit ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Traité"
+        },
+        {
+          "id": "b",
+          "text": "Coutume"
+        },
+        {
+          "id": "c",
+          "text": "Décret national"
+        },
+        {
+          "id": "d",
+          "text": "Circulaire administrative"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "b"
+      },
+      "correction": "Réponse attendue : Coutume. La force obligatoire d’un traité dépend notamment du consentement et des règles applicables à son entrée en vigueur. La coutume nécessite une pratique générale et l’opinio juris. Les sources du droit international et leur articulation demandent une analyse juridique contextualisée."
+    },
+    {
+      "slug": "droit-international-traite-coutume-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Les traités sont des accords écrits régis par le droit international, tandis que la coutume repose sur une pratique générale acceptée comme étant le droit.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. La force obligatoire d’un traité dépend notamment du consentement et des règles applicables à son entrée en vigueur. La coutume nécessite une pratique générale et l’opinio juris. Les sources du droit international et leur articulation demandent une analyse juridique contextualisée."
+    },
+    {
+      "slug": "droit-international-traite-coutume-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quelle source du droit international repose sur une pratique générale acceptée comme étant le droit ?",
+      "solution": {
+        "accepted_answers": [
+          "Coutume"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Coutume. La force obligatoire d’un traité dépend notamment du consentement et des règles applicables à son entrée en vigueur. La coutume nécessite une pratique générale et l’opinio juris. Les sources du droit international et leur articulation demandent une analyse juridique contextualisée."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "slug": "pret-taux-fixe-fonctionnement",
+  "title": "Comment fonctionne un prêt à taux fixe",
+  "domain": "Économie",
+  "theme": "Monnaie et finance",
+  "chapter": "Crédit et emprunt",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 2,
+  "importance": 4,
+  "core_idea": "Un prêt à taux fixe conserve le même taux d’intérêt nominal pendant la période définie au contrat, ce qui rend le coût des intérêts plus prévisible.",
+  "explanation": "Dans un prêt amortissable à taux fixe, l’emprunteur rembourse généralement des échéances composées d’intérêts et d’une part de capital. Si les échéances et les conditions contractuelles restent inchangées, leur montant est prévisible ; au fil du remboursement, la part d’intérêts diminue habituellement et la part de capital augmente. Le taux fixe protège contre une hausse du taux contractuel, mais l’emprunteur ne bénéficie pas automatiquement d’une baisse des taux du marché. Le coût total dépend aussi de la durée, des frais, de l’assurance éventuelle et des conditions de remboursement anticipé.",
+  "context": "Les prêts immobiliers et certains crédits à la consommation peuvent être proposés à taux fixe ou variable, selon le pays et le produit.",
+  "why_it_matters": "Comprendre la différence entre taux fixe et taux variable aide à comparer les offres de crédit et à évaluer le risque budgétaire.",
+  "key_points": [
+    "Le taux contractuel ne varie pas pendant la période à taux fixe.",
+    "Les échéances sont généralement plus prévisibles qu’avec un taux variable.",
+    "La part d’intérêts dans une échéance amortissable baisse habituellement avec le temps.",
+    "Le coût total comprend potentiellement frais, assurance et indemnités prévues au contrat."
+  ],
+  "memory_hook": "Taux fixe : stabilité du taux, pas gratuité du crédit.",
+  "common_misconception": {
+    "claim": "Un taux fixe garantit que le coût total du crédit ne comporte aucun autre frais.",
+    "correction": "Le taux d’intérêt est fixe, mais les frais annexes et les conditions contractuelles influencent aussi le coût total."
+  },
+  "sources": [
+    {
+      "title": "Consumer credits and loans",
+      "publisher": "European Commission",
+      "url": "https://commission.europa.eu/consumer-finance-and-payments/consumer-finance-and-payments/consumer-credit_en",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Mortgage loans",
+      "publisher": "Banque de France",
+      "url": "https://www.banque-france.fr/fr/a-votre-service/particuliers",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Fixed-rate loan",
+      "publisher": "Corporate Finance Institute",
+      "url": "https://corporatefinanceinstitute.com/resources/commercial-lending/fixed-rate-loan/",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "pret-taux-fixe-fonctionnement-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel type de taux nominal reste inchangé pendant la période définie au contrat d’un prêt ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Taux variable"
+        },
+        {
+          "id": "b",
+          "text": "Taux révisable"
+        },
+        {
+          "id": "c",
+          "text": "Taux fixe"
+        },
+        {
+          "id": "d",
+          "text": "Taux indexé"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "c"
+      },
+      "correction": "Réponse attendue : Taux fixe. Dans un prêt amortissable à taux fixe, l’emprunteur rembourse généralement des échéances composées d’intérêts et d’une part de capital. Si les échéances et les conditions contractuelles restent inchangées, leur montant est prévisible ; au fil du remboursement, la part d’intérêts diminue habituellement et la part de capital augmente. Le taux fixe protège contre une hausse du taux contractuel, mais l’emprunteur ne bénéficie pas automatiquement d’une baisse des taux du marché. Le coût total dépend aussi de la durée, des frais, de l’assurance éventuelle et des conditions de remboursement anticipé."
+    },
+    {
+      "slug": "pret-taux-fixe-fonctionnement-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Le taux contractuel ne varie pas pendant la période à taux fixe.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Cette affirmation correspond à l’un des points essentiels de la fiche."
+    },
+    {
+      "slug": "pret-taux-fixe-fonctionnement-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel type de taux nominal reste inchangé pendant la période définie au contrat d’un prêt ?",
+      "solution": {
+        "accepted_answers": [
+          "Taux fixe"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Taux fixe. Dans un prêt amortissable à taux fixe, l’emprunteur rembourse généralement des échéances composées d’intérêts et d’une part de capital. Si les échéances et les conditions contractuelles restent inchangées, leur montant est prévisible ; au fil du remboursement, la part d’intérêts diminue habituellement et la part de capital augmente. Le taux fixe protège contre une hausse du taux contractuel, mais l’emprunteur ne bénéficie pas automatiquement d’une baisse des taux du marché. Le coût total dépend aussi de la durée, des frais, de l’assurance éventuelle et des conditions de remboursement anticipé."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  },
+  "schema_version": "2.0"
+}

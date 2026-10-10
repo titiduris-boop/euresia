@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.0",
+  "slug": "chef-etat-chef-gouvernement",
+  "title": "Chef de l’État et chef du gouvernement",
+  "domain": "Politique & Institutions",
+  "theme": "Institutions et vie publique",
+  "chapter": "Comprendre les pouvoirs et les règles collectives",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Le chef de l’État représente la continuité institutionnelle et possède des pouvoirs définis par la Constitution, tandis que le chef du gouvernement dirige généralement l’action gouvernementale.",
+  "explanation": "Dans certaines monarchies parlementaires ou républiques, les fonctions sont séparées ; dans d’autres systèmes présidentiels, le président dirige aussi l’exécutif. Le titre ne suffit donc pas : il faut examiner les compétences juridiques et les pratiques politiques.",
+  "context": "Cette distinction aide à comparer les systèmes politiques.",
+  "why_it_matters": "Cette distinction aide à comparer les systèmes politiques.",
+  "key_points": [
+    "Dans certaines monarchies parlementaires ou républiques, les fonctions sont séparées ; dans d’autres systèmes présidentiels, le président dirige aussi l’exécutif.",
+    "Le titre ne suffit donc pas : il faut examiner les compétences juridiques et les pratiques politiques.",
+    "Cette distinction aide à comparer les systèmes politiques."
+  ],
+  "sources": [
+    {
+      "title": "Political systems and institutions",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/political-system",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Vie publique — institutions",
+      "publisher": "Vie-publique.fr",
+      "url": "https://www.vie-publique.fr/",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Democracy and rule of law",
+      "publisher": "Council of Europe",
+      "url": "https://www.coe.int/en/web/portal/home",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "chef-etat-chef-gouvernement-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Comment nomme-t-on la fonction qui dirige généralement l’action gouvernementale dans les systèmes où elle est distincte du chef de l’État ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Chef de l’État"
+        },
+        {
+          "id": "b",
+          "text": "Chef du gouvernement"
+        },
+        {
+          "id": "c",
+          "text": "Président du Parlement"
+        },
+        {
+          "id": "d",
+          "text": "Président de la cour constitutionnelle"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "b"
+      },
+      "correction": "Réponse attendue : Chef du gouvernement. Dans certaines monarchies parlementaires ou républiques, les fonctions sont séparées ; dans d’autres systèmes présidentiels, le président dirige aussi l’exécutif. Le titre ne suffit donc pas : il faut examiner les compétences juridiques et les pratiques politiques."
+    },
+    {
+      "slug": "chef-etat-chef-gouvernement-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Le chef de l’État représente la continuité institutionnelle et possède des pouvoirs définis par la Constitution, tandis que le chef du gouvernement dirige généralement l’action gouvernementale.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Dans certaines monarchies parlementaires ou républiques, les fonctions sont séparées ; dans d’autres systèmes présidentiels, le président dirige aussi l’exécutif. Le titre ne suffit donc pas : il faut examiner les compétences juridiques et les pratiques politiques."
+    },
+    {
+      "slug": "chef-etat-chef-gouvernement-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Comment nomme-t-on la fonction qui dirige généralement l’action gouvernementale dans les systèmes où elle est distincte du chef de l’État ?",
+      "solution": {
+        "accepted_answers": [
+          "Chef du gouvernement"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Chef du gouvernement. Dans certaines monarchies parlementaires ou républiques, les fonctions sont séparées ; dans d’autres systèmes présidentiels, le président dirige aussi l’exécutif. Le titre ne suffit donc pas : il faut examiner les compétences juridiques et les pratiques politiques."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

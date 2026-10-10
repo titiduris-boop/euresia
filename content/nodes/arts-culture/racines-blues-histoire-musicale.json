@@ -1,0 +1,104 @@
+{
+  "slug": "racines-blues-histoire-musicale",
+  "title": "Les racines du blues",
+  "domain": "Arts & Culture",
+  "theme": "Musique",
+  "chapter": "Musique afro-américaine",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Le blues s’est développé dans les communautés afro-américaines du Sud des États-Unis à partir de traditions musicales diverses et a profondément influencé le jazz, le rhythm and blues et le rock.",
+  "explanation": "Le blues se forme à la fin du XIXe siècle et au début du XXe siècle dans un contexte marqué par l'esclavage, la ségrégation, le travail rural et les migrations. Il puise dans des traditions vocales et instrumentales afro-américaines, dont les work songs, les spirituals et les formes de chant responsorial, sans se réduire à une source unique. Le blues utilise souvent des inflexions vocales expressives, des notes altérées dites « blue notes » et des structures répétitives, fréquemment en douze mesures, même si de nombreuses variantes existent. L'enregistrement commercial au début du XXe siècle a contribué à la diffusion de plusieurs styles régionaux, tandis que la Grande Migration a déplacé musiciens et publics vers des villes comme Chicago.",
+  "context": "Le blues s’est transformé avec les instruments, les lieux de performance, l’industrie du disque et les déplacements de populations. Les traditions du Delta du Mississippi, du Texas, de Chicago et d’autres régions présentent des différences notables.",
+  "why_it_matters": "Étudier les racines du blues aide à comprendre l’importance des traditions afro-américaines dans la musique populaire moderne et à replacer les genres musicaux dans leur histoire sociale.",
+  "key_points": [
+    "Le blues se développe dans les communautés afro-américaines du Sud des États-Unis autour de la fin du XIXe et du début du XXe siècle.",
+    "Il combine diverses traditions musicales ; aucune origine unique ne suffit à l’expliquer.",
+    "Les blue notes, l’expressivité vocale et la forme en douze mesures sont fréquentes, mais pas universelles.",
+    "Le blues a influencé de nombreux genres ultérieurs et a évolué avec les migrations et l’industrie musicale."
+  ],
+  "memory_hook": "Le blues est une tradition en évolution, pas une formule fixe en douze mesures.",
+  "common_misconception": {
+    "claim": "Toutes les chansons de blues suivent exactement une structure de douze mesures.",
+    "correction": "La structure en douze mesures est très répandue, mais il existe des formes et des arrangements variés."
+  },
+  "sources": [
+    {
+      "title": "The Blues",
+      "publisher": "National Museum of African American History and Culture, Smithsonian",
+      "url": "https://nmaahc.si.edu/explore/stories/blues",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Blues",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/art/blues-music",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "The Blues: A Very Short Introduction",
+      "publisher": "Oxford University Press",
+      "url": "https://global.oup.com/academic/product/the-blues-a-very-short-introduction-9780199730255",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Dans quel contexte le blues s’est-il développé ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dans les communautés afro-américaines du Sud des États-Unis, autour de la fin du XIXe et du début du XXe siècle"
+        },
+        {
+          "id": "b",
+          "text": "Dans les cours royales de la France médiévale uniquement"
+        },
+        {
+          "id": "c",
+          "text": "Après l’invention d’Internet"
+        },
+        {
+          "id": "d",
+          "text": "Dans les opéras italiens du XVIIe siècle uniquement"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Le blues se développe dans le Sud des États-Unis au sein des communautés afro-américaines, dans un contexte historique marqué par l’esclavage et la ségrégation.",
+      "slug": "racines-blues-histoire-musicale-qcm"
+    },
+    {
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Toutes les chansons de blues suivent obligatoirement une structure de douze mesures.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. La forme en douze mesures est fréquente, mais d’autres structures et variantes existent.",
+      "slug": "racines-blues-histoire-musicale-vf"
+    },
+    {
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Dans quel pays le blues s’est-il développé au sein de communautés afro-américaines du Sud ?",
+      "solution": {
+        "accepted_answers": [
+          "États-Unis"
+        ],
+        "answer_kind": "name"
+      },
+      "correction": "Réponse attendue : États-Unis. Le blues se forme à la fin du XIXe siècle et au début du XXe siècle dans un contexte marqué par l'esclavage, la ségrégation, le travail rural et les migrations. Il puise dans des traditions vocales et instrumentales afro-américaines, dont les work songs, les spirituals et les formes de chant responsorial, sans se réduire à une source unique. Le blues utilise souvent des inflexions vocales expressives, des notes altérées dites « blue notes » et des structures répétitives, fréquemment en douze mesures, même si de nombreuses variantes existent. L'enregistrement commercial au début du XXe siècle a contribué à la diffusion de plusieurs styles régionaux, tandis que la Grande Migration a déplacé musiciens et publics vers des villes comme Chicago.",
+      "slug": "racines-blues-histoire-musicale-reponse-courte"
+    }
+  ],
+  "schema_version": "2.0",
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

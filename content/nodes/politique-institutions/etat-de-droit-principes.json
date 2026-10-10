@@ -1,0 +1,99 @@
+{
+  "schema_version": "2.0",
+  "slug": "etat-de-droit-principes",
+  "title": "L’État de droit et ses principes",
+  "domain": "Politique & Institutions",
+  "theme": "Droit et justice",
+  "chapter": "Garanties démocratiques",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "L’État de droit est un système où les pouvoirs publics sont soumis au droit, les règles sont prévisibles et des garanties protègent les droits fondamentaux.",
+  "explanation": "Les autorités doivent agir selon des normes accessibles et relativement prévisibles, et leurs décisions peuvent être contestées devant des juridictions indépendantes. L’égalité devant la loi, l’accès à la justice et la protection des libertés sont essentiels. La seule existence de lois ne suffit pas : un régime peut adopter des textes sans garantir des recours effectifs ni limiter réellement le pouvoir.",
+  "context": "La notion distingue le gouvernement par des textes de la soumission effective du pouvoir au droit.",
+  "why_it_matters": "La notion distingue le gouvernement par des textes de la soumission effective du pouvoir au droit.",
+  "key_points": [
+    "Les autorités publiques sont soumises au droit.",
+    "Les règles doivent être accessibles et prévisibles.",
+    "L’indépendance judiciaire et l’accès à la justice sont essentiels.",
+    "La présence de lois ne suffit pas sans garanties effectives."
+  ],
+  "sources": [
+    {
+      "title": "Rule of law",
+      "publisher": "Council of Europe",
+      "url": "https://www.coe.int/en/web/portal/rule-of-law",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Rule of law checklist",
+      "publisher": "Venice Commission",
+      "url": "https://www.venice.coe.int/webforms/documents/?pdf=CDL-AD(2016)007-e",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Upholding the rule of law",
+      "publisher": "European Commission",
+      "url": "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/upholding-rule-law_en",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "etat-de-droit-principes-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel principe exige que les pouvoirs publics soient eux-mêmes soumis au droit ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pouvoir absolu"
+        },
+        {
+          "id": "b",
+          "text": "Raison du plus fort"
+        },
+        {
+          "id": "c",
+          "text": "Immunité générale du gouvernement"
+        },
+        {
+          "id": "d",
+          "text": "État de droit"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "d"
+      },
+      "correction": "Réponse attendue : État de droit. Les autorités doivent agir selon des normes accessibles et relativement prévisibles, et leurs décisions peuvent être contestées devant des juridictions indépendantes. L’égalité devant la loi, l’accès à la justice et la protection des libertés sont essentiels. La seule existence de lois ne suffit pas : un régime peut adopter des textes sans garantir des recours effectifs ni limiter réellement le pouvoir."
+    },
+    {
+      "slug": "etat-de-droit-principes-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Les autorités publiques sont soumises au droit.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Les autorités doivent agir selon des normes accessibles et relativement prévisibles, et leurs décisions peuvent être contestées devant des juridictions indépendantes. L’égalité devant la loi, l’accès à la justice et la protection des libertés sont essentiels. La seule existence de lois ne suffit pas : un régime peut adopter des textes sans garantir des recours effectifs ni limiter réellement le pouvoir."
+    },
+    {
+      "slug": "etat-de-droit-principes-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel principe exige que les pouvoirs publics soient eux-mêmes soumis au droit ?",
+      "solution": {
+        "accepted_answers": [
+          "État de droit"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : État de droit. Les autorités doivent agir selon des normes accessibles et relativement prévisibles, et leurs décisions peuvent être contestées devant des juridictions indépendantes. L’égalité devant la loi, l’accès à la justice et la protection des libertés sont essentiels. La seule existence de lois ne suffit pas : un régime peut adopter des textes sans garantir des recours effectifs ni limiter réellement le pouvoir."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

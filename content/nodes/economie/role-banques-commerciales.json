@@ -1,0 +1,104 @@
+{
+  "slug": "role-banques-commerciales",
+  "title": "Le rôle des banques commerciales",
+  "domain": "Économie",
+  "theme": "Monnaie et finance",
+  "chapter": "Banques et création monétaire",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 5,
+  "core_idea": "Les banques commerciales fournissent des services de paiement et de dépôt, accordent des crédits et participent à la création monétaire lorsque leurs prêts créent des dépôts.",
+  "explanation": "Une banque commerciale tient des comptes, permet les paiements, collecte des dépôts et accorde des prêts aux ménages, aux entreprises ou aux administrations selon son statut et les règles applicables. Lorsqu'une banque accorde un crédit, elle inscrit généralement simultanément une créance à son actif et un dépôt au passif : ce dépôt constitue de la monnaie scripturale. La capacité de prêter n'est pas illimitée. Elle dépend notamment de la solvabilité des emprunteurs, des fonds propres réglementaires, de la liquidité, du coût du financement, du risque et de la politique monétaire. Les banques règlent aussi leurs paiements entre elles en utilisant des réserves et des infrastructures de règlement. Les dépôts bancaires ne sont donc pas simplement un stock fixe de billets que la banque prête ensuite intégralement.",
+  "context": "Dans les systèmes monétaires contemporains, la monnaie comprend les billets et pièces ainsi que les dépôts bancaires. Les banques centrales influencent les conditions de financement et assurent des fonctions monétaires, mais elles ne décident pas directement de chaque prêt accordé par une banque commerciale.",
+  "why_it_matters": "Comprendre le rôle des banques permet d’expliquer le crédit, la monnaie scripturale, les paiements et la transmission de la politique monétaire à l’économie.",
+  "key_points": [
+    "Les banques commerciales fournissent des comptes, des paiements et des crédits.",
+    "Lorsqu’un crédit est accordé, un dépôt est généralement créé en parallèle, ce qui augmente la monnaie scripturale.",
+    "Les prêts sont limités par le risque, la demande de crédit, la liquidité, le capital et la réglementation.",
+    "La banque centrale influence les conditions monétaires, mais ne choisit pas individuellement tous les crédits."
+  ],
+  "memory_hook": "Un prêt bancaire crée généralement un dépôt, mais il crée aussi une dette que l’emprunteur doit rembourser.",
+  "common_misconception": {
+    "claim": "Les banques ne prêtent que l’argent préalablement déposé par d’autres clients, comme si chaque prêt transférait simplement un dépôt existant.",
+    "correction": "L’octroi d’un prêt crée généralement un dépôt bancaire ; le financement, la liquidité, le capital, le risque et la réglementation limitent néanmoins les prêts."
+  },
+  "sources": [
+    {
+      "title": "How is money created?",
+      "publisher": "Bank of England",
+      "url": "https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "The role of banks",
+      "publisher": "European Central Bank",
+      "url": "https://www.ecb.europa.eu/ecb/educational/explainers/tell-me/html/what-is-a-bank.en.html",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Money and Banking",
+      "publisher": "Federal Reserve Education",
+      "url": "https://www.federalreserveeducation.org/teaching-resources/money-and-banking",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "type": "QCM",
+      "difficulty": 3,
+      "prompt": "Que se passe-t-il généralement lorsqu’une banque commerciale accorde un nouveau prêt ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle inscrit un prêt à son actif et crée simultanément un dépôt au passif"
+        },
+        {
+          "id": "b",
+          "text": "Elle crée uniquement des billets imprimés par elle-même"
+        },
+        {
+          "id": "c",
+          "text": "Elle transfère obligatoirement la totalité d’un dépôt existant sans autre écriture"
+        },
+        {
+          "id": "d",
+          "text": "Elle supprime la dette de l’emprunteur"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "L’octroi du crédit se traduit généralement par une créance à l’actif de la banque et un dépôt au passif, qui constitue de la monnaie scripturale.",
+      "slug": "role-banques-commerciales-qcm"
+    },
+    {
+      "type": "TRUE_FALSE",
+      "difficulty": 3,
+      "prompt": "La capacité d’une banque à accorder des crédits est illimitée dès lors qu’elle peut créer des dépôts.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. Le risque de crédit, les fonds propres, la liquidité, le financement, la demande et la réglementation limitent les prêts.",
+      "slug": "role-banques-commerciales-vf"
+    },
+    {
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Lorsqu’un prêt bancaire crée un dépôt, quel mécanisme monétaire est à l’œuvre ?",
+      "solution": {
+        "accepted_answers": [
+          "Création monétaire"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Création monétaire. Une banque commerciale tient des comptes, permet les paiements, collecte des dépôts et accorde des prêts aux ménages, aux entreprises ou aux administrations selon son statut et les règles applicables. Lorsqu'une banque accorde un crédit, elle inscrit généralement simultanément une créance à son actif et un dépôt au passif : ce dépôt constitue de la monnaie scripturale. La capacité de prêter n'est pas illimitée. Elle dépend notamment de la solvabilité des emprunteurs, des fonds propres réglementaires, de la liquidité, du coût du financement, du risque et de la politique monétaire. Les banques règlent aussi leurs paiements entre elles en utilisant des réserves et des infrastructures de règlement. Les dépôts bancaires ne sont donc pas simplement un stock fixe de billets que la banque prête ensuite intégralement.",
+      "slug": "role-banques-commerciales-reponse-courte"
+    }
+  ],
+  "schema_version": "2.0",
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

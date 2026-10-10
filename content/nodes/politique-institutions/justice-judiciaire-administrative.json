@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.0",
+  "slug": "justice-judiciaire-administrative",
+  "title": "Justice judiciaire et justice administrative en France",
+  "domain": "Politique & Institutions",
+  "theme": "Institutions et vie publique",
+  "chapter": "Comprendre les pouvoirs et les règles collectives",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "La justice judiciaire traite notamment les litiges entre personnes privées et les infractions, tandis que la justice administrative juge en principe les litiges impliquant l’administration dans l’exercice de ses prérogatives.",
+  "explanation": "L’ordre judiciaire comprend notamment les juridictions civiles et pénales ; l’ordre administratif comprend tribunaux administratifs, cours administratives d’appel et Conseil d’État. La répartition des compétences comporte des exceptions et des mécanismes de règlement des conflits.",
+  "context": "La distinction permet d’identifier la juridiction compétente selon la nature du litige.",
+  "why_it_matters": "La distinction permet d’identifier la juridiction compétente selon la nature du litige.",
+  "key_points": [
+    "L’ordre judiciaire comprend notamment les juridictions civiles et pénales ; l’ordre administratif comprend tribunaux administratifs, cours administratives d’appel et Conseil d’État.",
+    "La répartition des compétences comporte des exceptions et des mécanismes de règlement des conflits.",
+    "La distinction permet d’identifier la juridiction compétente selon la nature du litige."
+  ],
+  "sources": [
+    {
+      "title": "Political systems and institutions",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/political-system",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Vie publique — institutions",
+      "publisher": "Vie-publique.fr",
+      "url": "https://www.vie-publique.fr/",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Democracy and rule of law",
+      "publisher": "Council of Europe",
+      "url": "https://www.coe.int/en/web/portal/home",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "justice-judiciaire-administrative-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. En France, quel ordre de juridiction juge en principe les litiges liés à l’exercice des prérogatives de l’administration ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ordre judiciaire"
+        },
+        {
+          "id": "b",
+          "text": "Justice militaire exclusivement"
+        },
+        {
+          "id": "c",
+          "text": "Ordre administratif"
+        },
+        {
+          "id": "d",
+          "text": "Arbitrage privé exclusivement"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "c"
+      },
+      "correction": "Réponse attendue : Ordre administratif. L’ordre judiciaire comprend notamment les juridictions civiles et pénales ; l’ordre administratif comprend tribunaux administratifs, cours administratives d’appel et Conseil d’État. La répartition des compétences comporte des exceptions et des mécanismes de règlement des conflits."
+    },
+    {
+      "slug": "justice-judiciaire-administrative-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : La justice judiciaire traite notamment les litiges entre personnes privées et les infractions, tandis que la justice administrative juge en principe les litiges impliquant l’administration dans l’exercice de ses prérogatives.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. L’ordre judiciaire comprend notamment les juridictions civiles et pénales ; l’ordre administratif comprend tribunaux administratifs, cours administratives d’appel et Conseil d’État. La répartition des compétences comporte des exceptions et des mécanismes de règlement des conflits."
+    },
+    {
+      "slug": "justice-judiciaire-administrative-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "En France, quel ordre de juridiction juge en principe les litiges liés à l’exercice des prérogatives de l’administration ?",
+      "solution": {
+        "accepted_answers": [
+          "Ordre administratif"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Ordre administratif. L’ordre judiciaire comprend notamment les juridictions civiles et pénales ; l’ordre administratif comprend tribunaux administratifs, cours administratives d’appel et Conseil d’État. La répartition des compétences comporte des exceptions et des mécanismes de règlement des conflits."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

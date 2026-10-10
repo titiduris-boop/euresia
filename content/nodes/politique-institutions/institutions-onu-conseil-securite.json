@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.0",
+  "slug": "institutions-onu-conseil-securite",
+  "title": "L’ONU et le Conseil de sécurité",
+  "domain": "Politique & Institutions",
+  "theme": "Institutions et vie publique",
+  "chapter": "Comprendre les pouvoirs et les règles collectives",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "L’Organisation des Nations unies vise notamment à maintenir la paix et la sécurité internationales ; son Conseil de sécurité dispose de responsabilités particulières dans ce domaine.",
+  "explanation": "Le Conseil compte quinze membres, dont cinq permanents dotés d’un droit de veto sur les décisions de fond. L’Assemblée générale réunit tous les États membres mais ses résolutions ont généralement une portée différente. Les résultats dépendent des rapports de force et des mandats accordés.",
+  "context": "Les organes de l’ONU n’ont ni les mêmes compositions ni les mêmes pouvoirs.",
+  "why_it_matters": "Les organes de l’ONU n’ont ni les mêmes compositions ni les mêmes pouvoirs.",
+  "key_points": [
+    "Le Conseil compte quinze membres, dont cinq permanents dotés d’un droit de veto sur les décisions de fond.",
+    "L’Assemblée générale réunit tous les États membres mais ses résolutions ont généralement une portée différente.",
+    "Les résultats dépendent des rapports de force et des mandats accordés."
+  ],
+  "sources": [
+    {
+      "title": "Political systems and institutions",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/political-system",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Vie publique — institutions",
+      "publisher": "Vie-publique.fr",
+      "url": "https://www.vie-publique.fr/",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Democracy and rule of law",
+      "publisher": "Council of Europe",
+      "url": "https://www.coe.int/en/web/portal/home",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "institutions-onu-conseil-securite-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Combien de membres permanents le Conseil de sécurité de l’ONU compte-t-il ? Réponds par un nombre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "10"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "15"
+        },
+        {
+          "id": "d",
+          "text": "20"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "b"
+      },
+      "correction": "Réponse attendue : 5. Le Conseil compte quinze membres, dont cinq permanents dotés d’un droit de veto sur les décisions de fond. L’Assemblée générale réunit tous les États membres mais ses résolutions ont généralement une portée différente. Les résultats dépendent des rapports de force et des mandats accordés."
+    },
+    {
+      "slug": "institutions-onu-conseil-securite-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : L’Organisation des Nations unies vise notamment à maintenir la paix et la sécurité internationales ; son Conseil de sécurité dispose de responsabilités particulières dans ce domaine.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Le Conseil compte quinze membres, dont cinq permanents dotés d’un droit de veto sur les décisions de fond. L’Assemblée générale réunit tous les États membres mais ses résolutions ont généralement une portée différente. Les résultats dépendent des rapports de force et des mandats accordés."
+    },
+    {
+      "slug": "institutions-onu-conseil-securite-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Combien de membres permanents le Conseil de sécurité de l’ONU compte-t-il ? Réponds par un nombre.",
+      "solution": {
+        "accepted_answers": [
+          "5"
+        ],
+        "answer_kind": "number"
+      },
+      "correction": "Réponse attendue : 5. Le Conseil compte quinze membres, dont cinq permanents dotés d’un droit de veto sur les décisions de fond. L’Assemblée générale réunit tous les États membres mais ses résolutions ont généralement une portée différente. Les résultats dépendent des rapports de force et des mandats accordés."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

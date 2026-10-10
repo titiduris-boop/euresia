@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.0",
+  "slug": "construction-europeenne-etapes",
+  "title": "Les grandes étapes de la construction européenne",
+  "domain": "Histoire",
+  "theme": "Histoire générale",
+  "chapter": "Repères et transformations historiques",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "La construction européenne se développe après 1945 par des institutions de coopération économique et politique, qui aboutissent à l’Union européenne actuelle.",
+  "explanation": "La CECA est créée en 1951, les traités de Rome instituent la CEE en 1957, et le traité de Maastricht crée l’Union européenne en 1993. Les compétences, les membres et les formes d’intégration évoluent par traités successifs.",
+  "context": "L’intégration européenne est un processus historique graduel, non un événement unique.",
+  "why_it_matters": "L’intégration européenne est un processus historique graduel, non un événement unique.",
+  "key_points": [
+    "La CECA est créée en 1951, les traités de Rome instituent la CEE en 1957, et le traité de Maastricht crée l’Union européenne en 1993.",
+    "Les compétences, les membres et les formes d’intégration évoluent par traités successifs.",
+    "L’intégration européenne est un processus historique graduel, non un événement unique."
+  ],
+  "sources": [
+    {
+      "title": "History",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/history",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Heilbrunn Timeline of Art History",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/toah/",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "World history resources",
+      "publisher": "World History Encyclopedia",
+      "url": "https://www.worldhistory.org/",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "construction-europeenne-etapes-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel traité, entré en vigueur en 1993, crée l’Union européenne ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Traité de Versailles"
+        },
+        {
+          "id": "b",
+          "text": "Traité de Lisbonne"
+        },
+        {
+          "id": "c",
+          "text": "Traité de Nice"
+        },
+        {
+          "id": "d",
+          "text": "Traité de Maastricht"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "d"
+      },
+      "correction": "Réponse attendue : Traité de Maastricht. La CECA est créée en 1951, les traités de Rome instituent la CEE en 1957, et le traité de Maastricht crée l’Union européenne en 1993. Les compétences, les membres et les formes d’intégration évoluent par traités successifs."
+    },
+    {
+      "slug": "construction-europeenne-etapes-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : La construction européenne se développe après 1945 par des institutions de coopération économique et politique, qui aboutissent à l’Union européenne actuelle.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. La CECA est créée en 1951, les traités de Rome instituent la CEE en 1957, et le traité de Maastricht crée l’Union européenne en 1993. Les compétences, les membres et les formes d’intégration évoluent par traités successifs."
+    },
+    {
+      "slug": "construction-europeenne-etapes-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel traité, entré en vigueur en 1993, crée l’Union européenne ?",
+      "solution": {
+        "accepted_answers": [
+          "Traité de Maastricht"
+        ],
+        "answer_kind": "name"
+      },
+      "correction": "Réponse attendue : Traité de Maastricht. La CECA est créée en 1951, les traités de Rome instituent la CEE en 1957, et le traité de Maastricht crée l’Union européenne en 1993. Les compétences, les membres et les formes d’intégration évoluent par traités successifs."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

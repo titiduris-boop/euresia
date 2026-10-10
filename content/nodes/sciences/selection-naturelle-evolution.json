@@ -1,0 +1,99 @@
+{
+  "schema_version": "2.0",
+  "slug": "selection-naturelle-evolution",
+  "title": "La sélection naturelle et l’évolution",
+  "domain": "Sciences",
+  "theme": "Biologie",
+  "chapter": "Évolution du vivant",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "La sélection naturelle peut faire évoluer une population lorsque des variations héréditaires influencent la survie ou la reproduction dans un environnement donné.",
+  "explanation": "Les individus d’une population présentent des variations, dont certaines sont héréditaires. Si une variation influence le succès reproducteur, les variantes associées peuvent devenir plus ou moins fréquentes au fil des générations. La sélection naturelle est un mécanisme parmi d’autres de l’évolution, avec la dérive génétique, les mutations et les migrations. Elle ne suppose ni intention ni progression vers une forme supérieure.",
+  "context": "Elle explique l’adaptation des populations sans confondre évolution et progrès intentionnel.",
+  "why_it_matters": "Elle explique l’adaptation des populations sans confondre évolution et progrès intentionnel.",
+  "key_points": [
+    "La sélection agit sur des variations influençant le succès reproducteur.",
+    "L’hérédité transmet certaines variations.",
+    "La sélection est un mécanisme parmi plusieurs de l’évolution.",
+    "Un avantage dépend de l’environnement."
+  ],
+  "sources": [
+    {
+      "title": "Natural selection",
+      "publisher": "UC Berkeley Museum of Paleontology",
+      "url": "https://evolution.berkeley.edu/evolution-101/mechanisms-the-processes-of-evolution/natural-selection/",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Evolution",
+      "publisher": "National Academy of Sciences",
+      "url": "https://www.nationalacademies.org/evolution",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Natural selection",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/science/natural-selection",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "selection-naturelle-evolution-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel mécanisme favorise la transmission de variations héréditaires influençant la survie ou la reproduction ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sélection naturelle"
+        },
+        {
+          "id": "b",
+          "text": "Dérive des continents"
+        },
+        {
+          "id": "c",
+          "text": "Érosion"
+        },
+        {
+          "id": "d",
+          "text": "Photosynthèse"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Réponse attendue : Sélection naturelle. Les individus d’une population présentent des variations, dont certaines sont héréditaires. Si une variation influence le succès reproducteur, les variantes associées peuvent devenir plus ou moins fréquentes au fil des générations. La sélection naturelle est un mécanisme parmi d’autres de l’évolution, avec la dérive génétique, les mutations et les migrations. Elle ne suppose ni intention ni progression vers une forme supérieure."
+    },
+    {
+      "slug": "selection-naturelle-evolution-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : La sélection agit sur des variations influençant le succès reproducteur.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Les individus d’une population présentent des variations, dont certaines sont héréditaires. Si une variation influence le succès reproducteur, les variantes associées peuvent devenir plus ou moins fréquentes au fil des générations. La sélection naturelle est un mécanisme parmi d’autres de l’évolution, avec la dérive génétique, les mutations et les migrations. Elle ne suppose ni intention ni progression vers une forme supérieure."
+    },
+    {
+      "slug": "selection-naturelle-evolution-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel mécanisme favorise la transmission de variations héréditaires influençant la survie ou la reproduction ?",
+      "solution": {
+        "accepted_answers": [
+          "Sélection naturelle"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Sélection naturelle. Les individus d’une population présentent des variations, dont certaines sont héréditaires. Si une variation influence le succès reproducteur, les variantes associées peuvent devenir plus ou moins fréquentes au fil des générations. La sélection naturelle est un mécanisme parmi d’autres de l’évolution, avec la dérive génétique, les mutations et les migrations. Elle ne suppose ni intention ni progression vers une forme supérieure."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

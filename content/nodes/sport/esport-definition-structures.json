@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.0",
+  "slug": "esport-definition-structures",
+  "title": "L’esport : compétition et structures professionnelles",
+  "domain": "Sport",
+  "theme": "Culture sportive",
+  "chapter": "Règles, histoire et performance",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "L’esport désigne la pratique compétitive organisée de jeux vidéo, depuis les tournois amateurs jusqu’aux ligues professionnelles.",
+  "explanation": "Les compétitions peuvent être organisées par éditeurs, ligues, équipes ou organisateurs indépendants. Les revenus proviennent notamment de sponsors, droits médias, billetterie et partenariats, avec des modèles variables selon les jeux. Les règles et la propriété intellectuelle dépendent fortement des éditeurs.",
+  "context": "L’esport combine performance, spectacle, économie numérique et régulation privée.",
+  "why_it_matters": "L’esport combine performance, spectacle, économie numérique et régulation privée.",
+  "key_points": [
+    "Les compétitions peuvent être organisées par éditeurs, ligues, équipes ou organisateurs indépendants.",
+    "Les revenus proviennent notamment de sponsors, droits médias, billetterie et partenariats, avec des modèles variables selon les jeux.",
+    "Les règles et la propriété intellectuelle dépendent fortement des éditeurs."
+  ],
+  "sources": [
+    {
+      "title": "Olympic resources",
+      "publisher": "International Olympic Committee",
+      "url": "https://olympics.com/ioc",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Sports",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/sports",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Sport and physical activity",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/health-topics/physical-activity",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "esport-definition-structures-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel terme désigne la pratique compétitive organisée de jeux vidéo ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Esport"
+        },
+        {
+          "id": "b",
+          "text": "Jeu libre solitaire"
+        },
+        {
+          "id": "c",
+          "text": "Cinéma interactif"
+        },
+        {
+          "id": "d",
+          "text": "Streaming sans compétition"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Réponse attendue : Esport. Les compétitions peuvent être organisées par éditeurs, ligues, équipes ou organisateurs indépendants. Les revenus proviennent notamment de sponsors, droits médias, billetterie et partenariats, avec des modèles variables selon les jeux. Les règles et la propriété intellectuelle dépendent fortement des éditeurs."
+    },
+    {
+      "slug": "esport-definition-structures-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : L’esport désigne la pratique compétitive organisée de jeux vidéo, depuis les tournois amateurs jusqu’aux ligues professionnelles.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Les compétitions peuvent être organisées par éditeurs, ligues, équipes ou organisateurs indépendants. Les revenus proviennent notamment de sponsors, droits médias, billetterie et partenariats, avec des modèles variables selon les jeux. Les règles et la propriété intellectuelle dépendent fortement des éditeurs."
+    },
+    {
+      "slug": "esport-definition-structures-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel terme désigne la pratique compétitive organisée de jeux vidéo ?",
+      "solution": {
+        "accepted_answers": [
+          "Esport"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Esport. Les compétitions peuvent être organisées par éditeurs, ligues, équipes ou organisateurs indépendants. Les revenus proviennent notamment de sponsors, droits médias, billetterie et partenariats, avec des modèles variables selon les jeux. Les règles et la propriété intellectuelle dépendent fortement des éditeurs."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

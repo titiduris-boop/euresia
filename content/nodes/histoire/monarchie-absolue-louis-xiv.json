@@ -1,0 +1,100 @@
+{
+  "schema_version": "2.0",
+  "slug": "monarchie-absolue-louis-xiv",
+  "title": "La monarchie absolue sous Louis XIV",
+  "domain": "Histoire",
+  "theme": "Histoire générale",
+  "chapter": "Repères et transformations historiques",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Le règne de Louis XIV renforce la centralisation monarchique et la mise en scène du pouvoir royal, sans supprimer tous les contre-pouvoirs locaux et institutionnels.",
+  "explanation": "Le roi s’appuie sur les intendants, la cour et l’administration, tandis que Versailles devient un centre politique et symbolique. Les guerres, les impôts et les résistances montrent les limites pratiques du pouvoir.",
+  "context": "L’absolutisme est un idéal politique et une pratique de gouvernement, pas un pouvoir sans contraintes.",
+  "why_it_matters": "L’absolutisme est un idéal politique et une pratique de gouvernement, pas un pouvoir sans contraintes.",
+  "key_points": [
+    "Le roi s’appuie sur les intendants, la cour et l’administration, tandis que Versailles devient un centre politique et symbolique.",
+    "Les guerres, les impôts et les résistances montrent les limites pratiques du pouvoir.",
+    "L’absolutisme est un idéal politique et une pratique de gouvernement, pas un pouvoir sans contraintes."
+  ],
+  "sources": [
+    {
+      "title": "History",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/history",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Heilbrunn Timeline of Art History",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/toah/",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "World history resources",
+      "publisher": "World History Encyclopedia",
+      "url": "https://www.worldhistory.org/",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "monarchie-absolue-louis-xiv-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel palais devient un centre politique et symbolique du pouvoir de Louis XIV ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Chambord"
+        },
+        {
+          "id": "b",
+          "text": "Fontainebleau"
+        },
+        {
+          "id": "c",
+          "text": "L’Élysée"
+        },
+        {
+          "id": "d",
+          "text": "Versailles"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "d"
+      },
+      "correction": "Réponse attendue : Versailles. Le roi s’appuie sur les intendants, la cour et l’administration, tandis que Versailles devient un centre politique et symbolique. Les guerres, les impôts et les résistances montrent les limites pratiques du pouvoir."
+    },
+    {
+      "slug": "monarchie-absolue-louis-xiv-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Le règne de Louis XIV renforce la centralisation monarchique et la mise en scène du pouvoir royal, sans supprimer tous les contre-pouvoirs locaux et institutionnels.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Le roi s’appuie sur les intendants, la cour et l’administration, tandis que Versailles devient un centre politique et symbolique. Les guerres, les impôts et les résistances montrent les limites pratiques du pouvoir."
+    },
+    {
+      "slug": "monarchie-absolue-louis-xiv-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel palais devient un centre politique et symbolique du pouvoir de Louis XIV ?",
+      "solution": {
+        "accepted_answers": [
+          "Versailles",
+          "Palais de Versailles",
+          "Château de Versailles"
+        ],
+        "answer_kind": "name"
+      },
+      "correction": "Réponse attendue : Versailles. Le roi s’appuie sur les intendants, la cour et l’administration, tandis que Versailles devient un centre politique et symbolique. Les guerres, les impôts et les résistances montrent les limites pratiques du pouvoir."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

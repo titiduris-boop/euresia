@@ -1,0 +1,104 @@
+{
+  "slug": "clair-obscur-peinture-baroque",
+  "title": "Le clair-obscur dans la peinture baroque",
+  "domain": "Arts & Culture",
+  "theme": "Arts visuels",
+  "chapter": "Peinture baroque",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Le clair-obscur organise les contrastes de lumière et d’ombre pour donner du volume aux figures, guider le regard et renforcer l’intensité dramatique.",
+  "explanation": "Le clair-obscur désigne le modelé des formes par des transitions entre zones éclairées et zones sombres. Dans la peinture baroque, certains artistes accentuent fortement ce contraste : des personnages émergent d’un fond sombre, les gestes et les visages sont mis en relief, et la lumière semble sélectionner l’action essentielle. Le terme « ténébrisme » est souvent utilisé pour des effets particulièrement marqués, associés notamment à Caravage et à ses héritiers. Ces procédés ne sont toutefois ni propres au Baroque ni identiques chez tous les peintres : le clair-obscur a une histoire plus longue et peut servir des objectifs très différents.",
+  "context": "À la fin du XVIe siècle et au XVIIe siècle, de nombreux peintres européens cherchent à rendre les scènes plus présentes, sensibles et dramatiques.",
+  "why_it_matters": "Observer la lumière permet de comprendre comment une peinture dirige l’attention et produit une émotion sans recourir aux mots.",
+  "key_points": [
+    "Le clair-obscur modèle les volumes grâce aux transitions entre lumière et ombre.",
+    "Le contraste fort peut hiérarchiser la scène et accentuer son effet dramatique.",
+    "Le ténébrisme désigne un contraste particulièrement appuyé entre figures éclairées et fonds sombres.",
+    "Ces procédés existaient avant le Baroque et ne caractérisent pas tous les peintres de la période."
+  ],
+  "memory_hook": "Regarde d’abord d’où vient la lumière : elle indique souvent ce que le peintre veut faire regarder.",
+  "common_misconception": {
+    "claim": "Le clair-obscur est une invention exclusive de Caravage.",
+    "correction": "Caravage a fortement marqué le ténébrisme, mais le clair-obscur était pratiqué auparavant et par de nombreux artistes."
+  },
+  "sources": [
+    {
+      "title": "Baroque art and architecture",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/essays/baroque-art-and-architecture",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Caravaggio",
+      "publisher": "National Gallery, London",
+      "url": "https://www.nationalgallery.org.uk/artists/michelangelo-merisi-da-caravaggio",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Chiaroscuro",
+      "publisher": "Tate",
+      "url": "https://www.tate.org.uk/art/art-terms/c/chiaroscuro",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "clair-obscur-peinture-baroque-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel terme désigne le modelé des formes par des contrastes de lumière et d’ombre en peinture ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Clair-obscur"
+        },
+        {
+          "id": "b",
+          "text": "Perspective linéaire"
+        },
+        {
+          "id": "c",
+          "text": "Pointillisme"
+        },
+        {
+          "id": "d",
+          "text": "Collage"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Réponse attendue : Clair-obscur. Le clair-obscur désigne le modelé des formes par des transitions entre zones éclairées et zones sombres. Dans la peinture baroque, certains artistes accentuent fortement ce contraste : des personnages émergent d’un fond sombre, les gestes et les visages sont mis en relief, et la lumière semble sélectionner l’action essentielle. Le terme « ténébrisme » est souvent utilisé pour des effets particulièrement marqués, associés notamment à Caravage et à ses héritiers. Ces procédés ne sont toutefois ni propres au Baroque ni identiques chez tous les peintres : le clair-obscur a une histoire plus longue et peut servir des objectifs très différents."
+    },
+    {
+      "slug": "clair-obscur-peinture-baroque-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Le clair-obscur modèle les volumes grâce aux transitions entre lumière et ombre.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Cette affirmation correspond à l’un des points essentiels de la fiche."
+    },
+    {
+      "slug": "clair-obscur-peinture-baroque-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel terme désigne le modelé des formes par des contrastes de lumière et d’ombre en peinture ?",
+      "solution": {
+        "accepted_answers": [
+          "Clair-obscur"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Clair-obscur. Le clair-obscur désigne le modelé des formes par des transitions entre zones éclairées et zones sombres. Dans la peinture baroque, certains artistes accentuent fortement ce contraste : des personnages émergent d’un fond sombre, les gestes et les visages sont mis en relief, et la lumière semble sélectionner l’action essentielle. Le terme « ténébrisme » est souvent utilisé pour des effets particulièrement marqués, associés notamment à Caravage et à ses héritiers. Ces procédés ne sont toutefois ni propres au Baroque ni identiques chez tous les peintres : le clair-obscur a une histoire plus longue et peut servir des objectifs très différents."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  },
+  "schema_version": "2.0"
+}

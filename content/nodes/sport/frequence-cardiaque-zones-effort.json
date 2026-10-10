@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.0",
+  "slug": "frequence-cardiaque-zones-effort",
+  "title": "Fréquence cardiaque et zones d’effort",
+  "domain": "Sport",
+  "theme": "Culture sportive",
+  "chapter": "Règles, histoire et performance",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "La fréquence cardiaque est un indicateur de l’effort cardiovasculaire, mais elle varie avec la chaleur, le stress, la fatigue, l’hydratation et les caractéristiques individuelles.",
+  "explanation": "Les zones d’entraînement peuvent être définies à partir de seuils, de pourcentages de fréquence cardiaque maximale ou d’autres mesures. Les méthodes ne sont pas interchangeables et les estimations génériques peuvent être imprécises.",
+  "context": "La fréquence cardiaque est utile lorsqu’elle est interprétée avec le ressenti et le contexte.",
+  "why_it_matters": "La fréquence cardiaque est utile lorsqu’elle est interprétée avec le ressenti et le contexte.",
+  "key_points": [
+    "Les zones d’entraînement peuvent être définies à partir de seuils, de pourcentages de fréquence cardiaque maximale ou d’autres mesures.",
+    "Les méthodes ne sont pas interchangeables et les estimations génériques peuvent être imprécises.",
+    "La fréquence cardiaque est utile lorsqu’elle est interprétée avec le ressenti et le contexte."
+  ],
+  "sources": [
+    {
+      "title": "Olympic resources",
+      "publisher": "International Olympic Committee",
+      "url": "https://olympics.com/ioc",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Sports",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/sports",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Sport and physical activity",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/health-topics/physical-activity",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "frequence-cardiaque-zones-effort-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel indicateur compte les battements du cœur par unité de temps pendant l’effort ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pression atmosphérique"
+        },
+        {
+          "id": "b",
+          "text": "Vitesse de déplacement"
+        },
+        {
+          "id": "c",
+          "text": "Masse corporelle"
+        },
+        {
+          "id": "d",
+          "text": "Fréquence cardiaque"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "d"
+      },
+      "correction": "Réponse attendue : Fréquence cardiaque. Les zones d’entraînement peuvent être définies à partir de seuils, de pourcentages de fréquence cardiaque maximale ou d’autres mesures. Les méthodes ne sont pas interchangeables et les estimations génériques peuvent être imprécises."
+    },
+    {
+      "slug": "frequence-cardiaque-zones-effort-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : La fréquence cardiaque est un indicateur de l’effort cardiovasculaire, mais elle varie avec la chaleur, le stress, la fatigue, l’hydratation et les caractéristiques individuelles.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Les zones d’entraînement peuvent être définies à partir de seuils, de pourcentages de fréquence cardiaque maximale ou d’autres mesures. Les méthodes ne sont pas interchangeables et les estimations génériques peuvent être imprécises."
+    },
+    {
+      "slug": "frequence-cardiaque-zones-effort-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel indicateur compte les battements du cœur par unité de temps pendant l’effort ?",
+      "solution": {
+        "accepted_answers": [
+          "Fréquence cardiaque"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Fréquence cardiaque. Les zones d’entraînement peuvent être définies à partir de seuils, de pourcentages de fréquence cardiaque maximale ou d’autres mesures. Les méthodes ne sont pas interchangeables et les estimations génériques peuvent être imprécises."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

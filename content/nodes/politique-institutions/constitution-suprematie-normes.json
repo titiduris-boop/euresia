@@ -1,0 +1,99 @@
+{
+  "schema_version": "2.0",
+  "slug": "constitution-suprematie-normes",
+  "title": "La Constitution et la hiérarchie des normes",
+  "domain": "Politique & Institutions",
+  "theme": "Droit et justice",
+  "chapter": "Organisation juridique de l’État",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "La Constitution organise les pouvoirs publics et occupe généralement le sommet de la hiérarchie des normes internes, selon les règles propres à chaque ordre juridique.",
+  "explanation": "Une Constitution définit les institutions, leurs compétences et souvent les droits fondamentaux. Les normes inférieures doivent respecter les normes supérieures selon les mécanismes prévus. En France, le contrôle de constitutionnalité peut intervenir avant promulgation ou via une question prioritaire de constitutionnalité. Les rapports entre Constitution, traités et droit européen demandent des nuances juridiques propres au système concerné.",
+  "context": "Cette notion explique comment les institutions sont encadrées et comment une loi peut être contestée.",
+  "why_it_matters": "Cette notion explique comment les institutions sont encadrées et comment une loi peut être contestée.",
+  "key_points": [
+    "La Constitution définit les institutions et peut garantir des droits.",
+    "Les normes inférieures doivent respecter les normes supérieures.",
+    "Le Conseil constitutionnel contrôle la constitutionnalité des lois en France.",
+    "Les rapports entre Constitution et droit européen sont complexes."
+  ],
+  "sources": [
+    {
+      "title": "La Constitution",
+      "publisher": "Conseil constitutionnel",
+      "url": "https://www.conseil-constitutionnel.fr/la-constitution",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Contrôle de constitutionnalité des lois",
+      "publisher": "Vie-publique.fr",
+      "url": "https://www.vie-publique.fr/fiches/19562-le-controle-de-constitutionnalite-des-lois",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Constitution",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/constitution-politics-and-law",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "constitution-suprematie-normes-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel texte organise les pouvoirs publics au sommet de la hiérarchie des normes internes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Constitution"
+        },
+        {
+          "id": "b",
+          "text": "Décret"
+        },
+        {
+          "id": "c",
+          "text": "Arrêté municipal"
+        },
+        {
+          "id": "d",
+          "text": "Circulaire"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Réponse attendue : Constitution. Une Constitution définit les institutions, leurs compétences et souvent les droits fondamentaux. Les normes inférieures doivent respecter les normes supérieures selon les mécanismes prévus. En France, le contrôle de constitutionnalité peut intervenir avant promulgation ou via une question prioritaire de constitutionnalité. Les rapports entre Constitution, traités et droit européen demandent des nuances juridiques propres au système concerné."
+    },
+    {
+      "slug": "constitution-suprematie-normes-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : La Constitution définit les institutions et peut garantir des droits.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Une Constitution définit les institutions, leurs compétences et souvent les droits fondamentaux. Les normes inférieures doivent respecter les normes supérieures selon les mécanismes prévus. En France, le contrôle de constitutionnalité peut intervenir avant promulgation ou via une question prioritaire de constitutionnalité. Les rapports entre Constitution, traités et droit européen demandent des nuances juridiques propres au système concerné."
+    },
+    {
+      "slug": "constitution-suprematie-normes-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel texte organise les pouvoirs publics au sommet de la hiérarchie des normes internes ?",
+      "solution": {
+        "accepted_answers": [
+          "Constitution"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Constitution. Une Constitution définit les institutions, leurs compétences et souvent les droits fondamentaux. Les normes inférieures doivent respecter les normes supérieures selon les mécanismes prévus. En France, le contrôle de constitutionnalité peut intervenir avant promulgation ou via une question prioritaire de constitutionnalité. Les rapports entre Constitution, traités et droit européen demandent des nuances juridiques propres au système concerné."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

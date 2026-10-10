@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.0",
+  "slug": "football-hors-jeu-regle",
+  "title": "La règle du hors-jeu au football",
+  "domain": "Sport",
+  "theme": "Culture sportive",
+  "chapter": "Règles, histoire et performance",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Un joueur est en position de hors-jeu si, au moment où le ballon est joué par un coéquipier, il se trouve dans la moitié adverse et plus près de la ligne de but adverse que le ballon et l’avant-dernier adversaire, sous réserve des exceptions réglementaires.",
+  "explanation": "La position seule n’est pas une infraction : le joueur doit participer activement au jeu selon les critères des Lois du jeu. Il n’y a pas de hors-jeu directement sur une rentrée de touche, un corner ou un coup de pied de but. Les interprétations dépendent de la situation exacte.",
+  "context": "Le hors-jeu vise à encadrer les positions d’attaque et évolue dans son application technique.",
+  "why_it_matters": "Le hors-jeu vise à encadrer les positions d’attaque et évolue dans son application technique.",
+  "key_points": [
+    "La position seule n’est pas une infraction : le joueur doit participer activement au jeu selon les critères des Lois du jeu.",
+    "Il n’y a pas de hors-jeu directement sur une rentrée de touche, un corner ou un coup de pied de but.",
+    "Les interprétations dépendent de la situation exacte."
+  ],
+  "sources": [
+    {
+      "title": "Olympic resources",
+      "publisher": "International Olympic Committee",
+      "url": "https://olympics.com/ioc",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Sports",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/sports",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Sport and physical activity",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/health-topics/physical-activity",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "football-hors-jeu-regle-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Sur laquelle de ces remises en jeu n’y a-t-il pas de hors-jeu directement : rentrée de touche ou coup franc ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Coup franc direct"
+        },
+        {
+          "id": "b",
+          "text": "Rentrée de touche"
+        },
+        {
+          "id": "c",
+          "text": "Coup franc indirect"
+        },
+        {
+          "id": "d",
+          "text": "Passe d’un coéquipier en jeu"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "b"
+      },
+      "correction": "Réponse attendue : Rentrée de touche. La position seule n’est pas une infraction : le joueur doit participer activement au jeu selon les critères des Lois du jeu. Il n’y a pas de hors-jeu directement sur une rentrée de touche, un corner ou un coup de pied de but. Les interprétations dépendent de la situation exacte."
+    },
+    {
+      "slug": "football-hors-jeu-regle-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Un joueur est en position de hors-jeu si, au moment où le ballon est joué par un coéquipier, il se trouve dans la moitié adverse et plus près de la ligne de but adverse que le ballon et l’avant-dernier adversaire, sous réserve des exceptions réglementaires.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. La position seule n’est pas une infraction : le joueur doit participer activement au jeu selon les critères des Lois du jeu. Il n’y a pas de hors-jeu directement sur une rentrée de touche, un corner ou un coup de pied de but. Les interprétations dépendent de la situation exacte."
+    },
+    {
+      "slug": "football-hors-jeu-regle-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Sur laquelle de ces remises en jeu n’y a-t-il pas de hors-jeu directement : rentrée de touche ou coup franc ?",
+      "solution": {
+        "accepted_answers": [
+          "Rentrée de touche"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Rentrée de touche. La position seule n’est pas une infraction : le joueur doit participer activement au jeu selon les critères des Lois du jeu. Il n’y a pas de hors-jeu directement sur une rentrée de touche, un corner ou un coup de pied de but. Les interprétations dépendent de la situation exacte."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

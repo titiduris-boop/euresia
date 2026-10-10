@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.0",
+  "slug": "empreinte-carbone-cycle-vie",
+  "title": "L’empreinte carbone et l’analyse du cycle de vie",
+  "domain": "Sciences",
+  "theme": "Sciences fondamentales",
+  "chapter": "Principes et méthodes scientifiques",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "L’empreinte carbone estime les émissions de gaz à effet de serre associées à une activité, un produit ou une personne selon un périmètre défini.",
+  "explanation": "Les évaluations peuvent inclure émissions directes et indirectes, fabrication, transport, usage et fin de vie. Les résultats dépendent des frontières du calcul et des données disponibles. Les comparaisons sont pertinentes seulement si les méthodes sont compatibles.",
+  "context": "Le périmètre et les hypothèses comptent autant que le chiffre final.",
+  "why_it_matters": "Le périmètre et les hypothèses comptent autant que le chiffre final.",
+  "key_points": [
+    "Les évaluations peuvent inclure émissions directes et indirectes, fabrication, transport, usage et fin de vie.",
+    "Les résultats dépendent des frontières du calcul et des données disponibles.",
+    "Les comparaisons sont pertinentes seulement si les méthodes sont compatibles."
+  ],
+  "sources": [
+    {
+      "title": "Science topics",
+      "publisher": "NASA Science",
+      "url": "https://science.nasa.gov/",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Science",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/science",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Health and genetics information",
+      "publisher": "National Institutes of Health",
+      "url": "https://www.nih.gov/health-information",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "empreinte-carbone-cycle-vie-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel indicateur estime les émissions de gaz à effet de serre associées à une activité sur un périmètre défini ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Empreinte carbone"
+        },
+        {
+          "id": "b",
+          "text": "Empreinte au sol"
+        },
+        {
+          "id": "c",
+          "text": "Densité de population"
+        },
+        {
+          "id": "d",
+          "text": "Indice de réfraction"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Réponse attendue : Empreinte carbone. Les évaluations peuvent inclure émissions directes et indirectes, fabrication, transport, usage et fin de vie. Les résultats dépendent des frontières du calcul et des données disponibles. Les comparaisons sont pertinentes seulement si les méthodes sont compatibles."
+    },
+    {
+      "slug": "empreinte-carbone-cycle-vie-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : L’empreinte carbone estime les émissions de gaz à effet de serre associées à une activité, un produit ou une personne selon un périmètre défini.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Les évaluations peuvent inclure émissions directes et indirectes, fabrication, transport, usage et fin de vie. Les résultats dépendent des frontières du calcul et des données disponibles. Les comparaisons sont pertinentes seulement si les méthodes sont compatibles."
+    },
+    {
+      "slug": "empreinte-carbone-cycle-vie-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel indicateur estime les émissions de gaz à effet de serre associées à une activité sur un périmètre défini ?",
+      "solution": {
+        "accepted_answers": [
+          "Empreinte carbone"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Empreinte carbone. Les évaluations peuvent inclure émissions directes et indirectes, fabrication, transport, usage et fin de vie. Les résultats dépendent des frontières du calcul et des données disponibles. Les comparaisons sont pertinentes seulement si les méthodes sont compatibles."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

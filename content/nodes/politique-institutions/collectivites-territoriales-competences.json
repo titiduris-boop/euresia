@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.0",
+  "slug": "collectivites-territoriales-competences",
+  "title": "Les collectivités territoriales françaises",
+  "domain": "Politique & Institutions",
+  "theme": "Institutions et vie publique",
+  "chapter": "Comprendre les pouvoirs et les règles collectives",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Les collectivités territoriales françaises — communes, départements, régions et certaines collectivités à statut particulier — disposent d’organes élus et de compétences définies par la loi.",
+  "explanation": "La commune gère notamment des services de proximité, les départements exercent des compétences sociales importantes et les régions interviennent notamment en développement économique, formation et transports régionaux. Les compétences évoluent selon les réformes et peuvent être partagées.",
+  "context": "Le partage des compétences permet de comprendre qui organise un service public local.",
+  "why_it_matters": "Le partage des compétences permet de comprendre qui organise un service public local.",
+  "key_points": [
+    "La commune gère notamment des services de proximité, les départements exercent des compétences sociales importantes et les régions interviennent notamment en développement économique, formation et transports régionaux.",
+    "Les compétences évoluent selon les réformes et peuvent être partagées.",
+    "Le partage des compétences permet de comprendre qui organise un service public local."
+  ],
+  "sources": [
+    {
+      "title": "Political systems and institutions",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/political-system",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Vie publique — institutions",
+      "publisher": "Vie-publique.fr",
+      "url": "https://www.vie-publique.fr/",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Democracy and rule of law",
+      "publisher": "Council of Europe",
+      "url": "https://www.coe.int/en/web/portal/home",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "collectivites-territoriales-competences-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. En France, quel niveau de collectivité exerce notamment des compétences importantes en matière d’action sociale ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Commune"
+        },
+        {
+          "id": "b",
+          "text": "Région"
+        },
+        {
+          "id": "c",
+          "text": "État fédéré"
+        },
+        {
+          "id": "d",
+          "text": "Département"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "d"
+      },
+      "correction": "Réponse attendue : Département. La commune gère notamment des services de proximité, les départements exercent des compétences sociales importantes et les régions interviennent notamment en développement économique, formation et transports régionaux. Les compétences évoluent selon les réformes et peuvent être partagées."
+    },
+    {
+      "slug": "collectivites-territoriales-competences-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Les collectivités territoriales françaises — communes, départements, régions et certaines collectivités à statut particulier — disposent d’organes élus et de compétences définies par la loi.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. La commune gère notamment des services de proximité, les départements exercent des compétences sociales importantes et les régions interviennent notamment en développement économique, formation et transports régionaux. Les compétences évoluent selon les réformes et peuvent être partagées."
+    },
+    {
+      "slug": "collectivites-territoriales-competences-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "En France, quel niveau de collectivité exerce notamment des compétences importantes en matière d’action sociale ?",
+      "solution": {
+        "accepted_answers": [
+          "Département"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Département. La commune gère notamment des services de proximité, les départements exercent des compétences sociales importantes et les régions interviennent notamment en développement économique, formation et transports régionaux. Les compétences évoluent selon les réformes et peuvent être partagées."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

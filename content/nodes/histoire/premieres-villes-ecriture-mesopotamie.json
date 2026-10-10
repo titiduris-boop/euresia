@@ -1,0 +1,104 @@
+{
+  "slug": "premieres-villes-ecriture-mesopotamie",
+  "title": "Les premières villes et l’écriture en Mésopotamie",
+  "domain": "Histoire",
+  "theme": "Premières civilisations",
+  "chapter": "Mésopotamie",
+  "knowledge_type": "SEQUENCE",
+  "difficulty": 2,
+  "importance": 5,
+  "core_idea": "En Mésopotamie, le développement de villes complexes et l’apparition de l’écriture sont liés à la croissance des échanges, de l’administration et des institutions, mais ils résultent d’une évolution progressive plutôt que d’un événement unique.",
+  "explanation": "La Mésopotamie désigne une région située entre le Tigre et l’Euphrate, principalement dans l'actuel Irak et des territoires voisins. À partir du IVe millénaire av. J.-C., des centres urbains comme Uruk prennent une importance majeure. L'écriture cunéiforme apparaît dans un contexte où les institutions doivent gérer des biens, des échanges et des obligations ; ses premiers usages connus sont largement administratifs, avant une diversification vers la littérature, les listes savantes, les inscriptions royales et d'autres genres. Il faut éviter de parler d'une civilisation mésopotamienne unique et immuable : la région a connu de nombreux peuples, langues, cités et empires.",
+  "context": "L'irrigation, la production agricole, la spécialisation du travail, les réseaux d'échange et les institutions urbaines ont contribué à transformer certaines communautés en centres politiques et économiques denses.",
+  "why_it_matters": "Ce sujet montre comment l'urbanisation et les systèmes d'écriture peuvent accompagner l'organisation sociale, tout en rappelant que les évolutions historiques sont multiples et non linéaires.",
+  "key_points": [
+    "La Mésopotamie est une région, pas un État ou un peuple unique.",
+    "Uruk est l’un des grands centres urbains précoces de la région.",
+    "L’écriture cunéiforme apparaît vers la fin du IVe millénaire av. J.-C. dans un contexte notamment administratif.",
+    "L’écriture est ensuite utilisée pour des textes de genres variés, et les sociétés mésopotamiennes changent au fil des siècles."
+  ],
+  "memory_hook": "Ville, administration, écriture : des évolutions liées, pas une invention isolée.",
+  "common_misconception": {
+    "claim": "L’écriture a été inventée dès le départ pour écrire des histoires et des poèmes.",
+    "correction": "Les premiers documents cunéiformes connus sont largement liés à la comptabilité et à l’administration ; les usages littéraires se développent aussi."
+  },
+  "sources": [
+    {
+      "title": "Mesopotamia",
+      "publisher": "The British Museum",
+      "url": "https://www.britishmuseum.org/collection/galleries/mesopotamia",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Mesopotamia: The Beginning of Beginnings",
+      "publisher": "World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Mesopotamia/",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "The Ancient City",
+      "publisher": "World History Encyclopedia",
+      "url": "https://www.worldhistory.org/city/",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Quel usage est associé aux premiers documents cunéiformes connus ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La gestion administrative et comptable de biens et d’échanges"
+        },
+        {
+          "id": "b",
+          "text": "L’impression de journaux de masse"
+        },
+        {
+          "id": "c",
+          "text": "La rédaction de romans imprimés"
+        },
+        {
+          "id": "d",
+          "text": "La diffusion de messages électroniques"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Les premières traces cunéiformes sont largement liées à des activités administratives et comptables.",
+      "slug": "premieres-villes-ecriture-mesopotamie-qcm"
+    },
+    {
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "La Mésopotamie correspond à une seule civilisation homogène qui n’a pas changé au cours du temps.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. La région a connu de nombreuses cités, langues, cultures et puissances politiques au fil des siècles.",
+      "slug": "premieres-villes-ecriture-mesopotamie-vf"
+    },
+    {
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": "Quel fleuve, avec l’Euphrate, encadre la région mésopotamienne ?",
+      "solution": {
+        "accepted_answers": [
+          "Tigre"
+        ],
+        "answer_kind": "name"
+      },
+      "correction": "Réponse attendue : Tigre. La Mésopotamie désigne une région située entre le Tigre et l’Euphrate, principalement dans l'actuel Irak et des territoires voisins. À partir du IVe millénaire av. J.-C., des centres urbains comme Uruk prennent une importance majeure. L'écriture cunéiforme apparaît dans un contexte où les institutions doivent gérer des biens, des échanges et des obligations ; ses premiers usages connus sont largement administratifs, avant une diversification vers la littérature, les listes savantes, les inscriptions royales et d'autres genres. Il faut éviter de parler d'une civilisation mésopotamienne unique et immuable : la région a connu de nombreux peuples, langues, cités et empires.",
+      "slug": "premieres-villes-ecriture-mesopotamie-reponse-courte"
+    }
+  ],
+  "schema_version": "2.0",
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

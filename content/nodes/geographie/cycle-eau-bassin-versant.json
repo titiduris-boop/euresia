@@ -1,0 +1,99 @@
+{
+  "schema_version": "2.0",
+  "slug": "cycle-eau-bassin-versant",
+  "title": "Le cycle de l’eau et le bassin versant",
+  "domain": "Géographie",
+  "theme": "Hydrologie",
+  "chapter": "Eaux continentales",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Le cycle de l’eau décrit ses circulations entre atmosphère, continents, océans et sous-sol ; un bassin versant rassemble les eaux qui s’écoulent vers un même exutoire.",
+  "explanation": "L’eau s’évapore, se condense, retombe sous forme de précipitations, ruisselle ou s’infiltre. Elle peut être stockée dans les sols, les nappes, les lacs ou les glaces. Un bassin versant est délimité par les lignes de partage des eaux ; les précipitations qui y tombent s’écoulent vers un exutoire commun, selon le relief et les conditions du sol.",
+  "context": "Ces notions éclairent les crues, les sécheresses, la recharge des nappes et la gestion de l’eau.",
+  "why_it_matters": "Ces notions éclairent les crues, les sécheresses, la recharge des nappes et la gestion de l’eau.",
+  "key_points": [
+    "Le cycle comprend évaporation, condensation et précipitations.",
+    "L’eau peut ruisseler ou s’infiltrer.",
+    "Un bassin versant dirige l’eau vers un exutoire commun.",
+    "Le relief et les usages des sols modifient les écoulements."
+  ],
+  "sources": [
+    {
+      "title": "The water cycle",
+      "publisher": "US Geological Survey",
+      "url": "https://www.usgs.gov/special-topics/water-science-school/science/water-cycle",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Watersheds",
+      "publisher": "US Environmental Protection Agency",
+      "url": "https://www.epa.gov/hwp/what-watershed",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "The water cycle",
+      "publisher": "NASA Earth Observatory",
+      "url": "https://earthobservatory.nasa.gov/features/Water",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "cycle-eau-bassin-versant-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Comment appelle-t-on le territoire dont les eaux s’écoulent vers un même exutoire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Delta"
+        },
+        {
+          "id": "b",
+          "text": "Détroit"
+        },
+        {
+          "id": "c",
+          "text": "Archipel"
+        },
+        {
+          "id": "d",
+          "text": "Bassin versant"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "d"
+      },
+      "correction": "Réponse attendue : Bassin versant. L’eau s’évapore, se condense, retombe sous forme de précipitations, ruisselle ou s’infiltre. Elle peut être stockée dans les sols, les nappes, les lacs ou les glaces. Un bassin versant est délimité par les lignes de partage des eaux ; les précipitations qui y tombent s’écoulent vers un exutoire commun, selon le relief et les conditions du sol."
+    },
+    {
+      "slug": "cycle-eau-bassin-versant-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Le cycle comprend évaporation, condensation et précipitations.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. L’eau s’évapore, se condense, retombe sous forme de précipitations, ruisselle ou s’infiltre. Elle peut être stockée dans les sols, les nappes, les lacs ou les glaces. Un bassin versant est délimité par les lignes de partage des eaux ; les précipitations qui y tombent s’écoulent vers un exutoire commun, selon le relief et les conditions du sol."
+    },
+    {
+      "slug": "cycle-eau-bassin-versant-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Comment appelle-t-on le territoire dont les eaux s’écoulent vers un même exutoire ?",
+      "solution": {
+        "accepted_answers": [
+          "Bassin versant"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Bassin versant. L’eau s’évapore, se condense, retombe sous forme de précipitations, ruisselle ou s’infiltre. Elle peut être stockée dans les sols, les nappes, les lacs ou les glaces. Un bassin versant est délimité par les lignes de partage des eaux ; les précipitations qui y tombent s’écoulent vers un exutoire commun, selon le relief et les conditions du sol."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

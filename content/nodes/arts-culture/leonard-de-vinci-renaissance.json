@@ -1,0 +1,104 @@
+{
+  "slug": "leonard-de-vinci-renaissance",
+  "title": "Léonard de Vinci, artiste de la Renaissance",
+  "domain": "Arts & Culture",
+  "theme": "Peinture",
+  "chapter": "Renaissance italienne",
+  "knowledge_type": "ENTITY",
+  "difficulty": 2,
+  "importance": 5,
+  "core_idea": "Léonard de Vinci associe une pratique artistique exigeante à l’observation de la nature, à l’expérimentation et à l’étude du corps, de la lumière et des phénomènes naturels.",
+  "explanation": "Né en 1452 et mort en 1519, Léonard travaille notamment à Florence, Milan, Rome et en France. Il est peintre, dessinateur et ingénieur, mais le nombre de peintures achevées qui lui sont attribuées est limité. Ses carnets et dessins témoignent d'une curiosité transversale : anatomie, mécanique, eau, botanique et optique. En peinture, il utilise notamment des transitions subtiles entre ombre et lumière, ainsi que le sfumato, qui adoucit les contours et les passages tonals. Il ne faut pas le présenter comme un scientifique moderne avant l'heure : ses méthodes et ses conclusions appartiennent à leur contexte historique.",
+  "context": "La Renaissance italienne valorise les savoirs antiques, l'observation, les mathématiques, les ateliers et le mécénat. Léonard évolue dans ce milieu tout en conservant une démarche singulière d'enquête par le dessin.",
+  "why_it_matters": "Léonard illustre les liens entre art, observation et savoir à la Renaissance, ainsi que la manière dont les carnets de travail peuvent documenter un processus créatif.",
+  "key_points": [
+    "Léonard vit de 1452 à 1519 et travaille dans plusieurs centres italiens avant de finir sa vie en France.",
+    "Ses carnets et dessins documentent ses recherches sur la nature, l'anatomie et la mécanique.",
+    "Le sfumato adoucit les contours et les transitions de lumière ; il contribue à l'effet de modelé dans certaines peintures.",
+    "Peu de peintures achevées lui sont attribuées : l'étude des œuvres et de leur attribution reste un domaine de recherche spécialisé."
+  ],
+  "memory_hook": "Chez Léonard, le dessin sert à la fois à concevoir une œuvre et à observer le monde.",
+  "common_misconception": {
+    "claim": "Léonard a laissé des centaines de peintures achevées.",
+    "correction": "Il a laissé un vaste ensemble de dessins et de notes, mais relativement peu de peintures achevées lui sont attribuées."
+  },
+  "sources": [
+    {
+      "title": "Leonardo da Vinci (1452–1519)",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/fr/essays/leonardo-da-vinci-1452-1519",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Léonard de Vinci — exposition et ressources",
+      "publisher": "Musée du Louvre",
+      "url": "https://www.louvre.fr/expositions-et-evenements/expositions/leonard-de-vinci",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Leonardo da Vinci",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Leonardo-da-Vinci",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Quel énoncé décrit le mieux la démarche de Léonard de Vinci ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il associe création artistique, observation et recherches sur la nature"
+        },
+        {
+          "id": "b",
+          "text": "Il se limite à la copie de modèles antiques sans expérimentation"
+        },
+        {
+          "id": "c",
+          "text": "Il est surtout connu pour avoir fondé l’impressionnisme"
+        },
+        {
+          "id": "d",
+          "text": "Il a laissé plusieurs centaines de peintures achevées"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Ses œuvres, dessins et carnets montrent une curiosité qui relie pratique artistique et observation.",
+      "slug": "leonard-de-vinci-renaissance-qcm"
+    },
+    {
+      "type": "TRUE_FALSE",
+      "difficulty": 1,
+      "prompt": "Les carnets et dessins de Léonard sont une source majeure pour comprendre ses recherches et sa manière de travailler.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Ses dessins et notes documentent de nombreuses enquêtes sur l’anatomie, la mécanique et les phénomènes naturels.",
+      "slug": "leonard-de-vinci-renaissance-vf"
+    },
+    {
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": "Quel terme désigne les transitions picturales qui adoucissent les contours, utilisées notamment par Léonard de Vinci ?",
+      "solution": {
+        "accepted_answers": [
+          "Sfumato"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Sfumato. Né en 1452 et mort en 1519, Léonard travaille notamment à Florence, Milan, Rome et en France. Il est peintre, dessinateur et ingénieur, mais le nombre de peintures achevées qui lui sont attribuées est limité. Ses carnets et dessins témoignent d'une curiosité transversale : anatomie, mécanique, eau, botanique et optique. En peinture, il utilise notamment des transitions subtiles entre ombre et lumière, ainsi que le sfumato, qui adoucit les contours et les passages tonals. Il ne faut pas le présenter comme un scientifique moderne avant l'heure : ses méthodes et ses conclusions appartiennent à leur contexte historique.",
+      "slug": "leonard-de-vinci-renaissance-reponse-courte"
+    }
+  ],
+  "schema_version": "2.0",
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

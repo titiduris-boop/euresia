@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.0",
+  "slug": "service-public-principes",
+  "title": "Les principes du service public",
+  "domain": "Politique & Institutions",
+  "theme": "Institutions et vie publique",
+  "chapter": "Comprendre les pouvoirs et les règles collectives",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Le service public est généralement associé à la continuité, à l’égalité d’accès et à l’adaptabilité, principes dont l’application dépend du cadre juridique.",
+  "explanation": "Ces principes guident l’organisation des services et la relation aux usagers. L’égalité n’exige pas toujours un traitement identique si des différences objectives justifient une adaptation. La continuité peut être conciliée avec d’autres droits selon les règles applicables.",
+  "context": "Ces principes aident à comprendre les obligations spécifiques des services publics.",
+  "why_it_matters": "Ces principes aident à comprendre les obligations spécifiques des services publics.",
+  "key_points": [
+    "Ces principes guident l’organisation des services et la relation aux usagers.",
+    "L’égalité n’exige pas toujours un traitement identique si des différences objectives justifient une adaptation.",
+    "La continuité peut être conciliée avec d’autres droits selon les règles applicables."
+  ],
+  "sources": [
+    {
+      "title": "Political systems and institutions",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/political-system",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Vie publique — institutions",
+      "publisher": "Vie-publique.fr",
+      "url": "https://www.vie-publique.fr/",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Democracy and rule of law",
+      "publisher": "Council of Europe",
+      "url": "https://www.coe.int/en/web/portal/home",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "service-public-principes-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel principe du service public vise à assurer son fonctionnement régulier dans le temps ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Adaptabilité"
+        },
+        {
+          "id": "b",
+          "text": "Égalité"
+        },
+        {
+          "id": "c",
+          "text": "Continuité"
+        },
+        {
+          "id": "d",
+          "text": "Privatisation"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "c"
+      },
+      "correction": "Réponse attendue : Continuité. Ces principes guident l’organisation des services et la relation aux usagers. L’égalité n’exige pas toujours un traitement identique si des différences objectives justifient une adaptation. La continuité peut être conciliée avec d’autres droits selon les règles applicables."
+    },
+    {
+      "slug": "service-public-principes-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Le service public est généralement associé à la continuité, à l’égalité d’accès et à l’adaptabilité, principes dont l’application dépend du cadre juridique.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Ces principes guident l’organisation des services et la relation aux usagers. L’égalité n’exige pas toujours un traitement identique si des différences objectives justifient une adaptation. La continuité peut être conciliée avec d’autres droits selon les règles applicables."
+    },
+    {
+      "slug": "service-public-principes-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel principe du service public vise à assurer son fonctionnement régulier dans le temps ?",
+      "solution": {
+        "accepted_answers": [
+          "Continuité"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Continuité. Ces principes guident l’organisation des services et la relation aux usagers. L’égalité n’exige pas toujours un traitement identique si des différences objectives justifient une adaptation. La continuité peut être conciliée avec d’autres droits selon les règles applicables."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

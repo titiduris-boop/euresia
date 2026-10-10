@@ -1,0 +1,99 @@
+{
+  "schema_version": "2.0",
+  "slug": "neolithique-sedentarisation-agriculture",
+  "title": "Le Néolithique : agriculture et sédentarisation",
+  "domain": "Histoire",
+  "theme": "Préhistoire",
+  "chapter": "La révolution néolithique",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Le Néolithique correspond, selon les régions et à des rythmes différents, à la diffusion de l’agriculture, de l’élevage et de modes de vie plus sédentaires.",
+  "explanation": "À partir d’environ 10 000 avant notre ère dans certaines régions du Proche-Orient, des communautés domestiquent des plantes et des animaux et développent des villages plus permanents. Ces transformations apparaissent indépendamment dans plusieurs régions du monde. Elles facilitent le stockage et de nouvelles organisations sociales, mais peuvent aussi accroître certaines maladies et inégalités. Le Néolithique est une transition plurielle, pas un événement unique.",
+  "context": "Cette transition transforme les relations entre humains, plantes, animaux et territoires.",
+  "why_it_matters": "Cette transition transforme les relations entre humains, plantes, animaux et territoires.",
+  "key_points": [
+    "Agriculture et élevage se développent progressivement.",
+    "La chronologie varie selon les régions.",
+    "La sédentarité favorise le stockage et de nouvelles organisations.",
+    "La transition n’est pas un progrès uniforme partout."
+  ],
+  "sources": [
+    {
+      "title": "Neolithic",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/event/Neolithic",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "The Neolithic Revolution",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/essays/the-neolithic-revolution",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Agriculture",
+      "publisher": "National Geographic Education",
+      "url": "https://education.nationalgeographic.org/resource/agriculture/",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "neolithique-sedentarisation-agriculture-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Comment appelle-t-on le processus par lequel des communautés contrôlent la reproduction de plantes ou d’animaux ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Domestication"
+        },
+        {
+          "id": "b",
+          "text": "Industrialisation"
+        },
+        {
+          "id": "c",
+          "text": "Colonisation"
+        },
+        {
+          "id": "d",
+          "text": "Urbanisation"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Réponse attendue : Domestication. À partir d’environ 10 000 avant notre ère dans certaines régions du Proche-Orient, des communautés domestiquent des plantes et des animaux et développent des villages plus permanents. Ces transformations apparaissent indépendamment dans plusieurs régions du monde. Elles facilitent le stockage et de nouvelles organisations sociales, mais peuvent aussi accroître certaines maladies et inégalités. Le Néolithique est une transition plurielle, pas un événement unique."
+    },
+    {
+      "slug": "neolithique-sedentarisation-agriculture-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Agriculture et élevage se développent progressivement.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. À partir d’environ 10 000 avant notre ère dans certaines régions du Proche-Orient, des communautés domestiquent des plantes et des animaux et développent des villages plus permanents. Ces transformations apparaissent indépendamment dans plusieurs régions du monde. Elles facilitent le stockage et de nouvelles organisations sociales, mais peuvent aussi accroître certaines maladies et inégalités. Le Néolithique est une transition plurielle, pas un événement unique."
+    },
+    {
+      "slug": "neolithique-sedentarisation-agriculture-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Comment appelle-t-on le processus par lequel des communautés contrôlent la reproduction de plantes ou d’animaux ?",
+      "solution": {
+        "accepted_answers": [
+          "Domestication"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Domestication. À partir d’environ 10 000 avant notre ère dans certaines régions du Proche-Orient, des communautés domestiquent des plantes et des animaux et développent des villages plus permanents. Ces transformations apparaissent indépendamment dans plusieurs régions du monde. Elles facilitent le stockage et de nouvelles organisations sociales, mais peuvent aussi accroître certaines maladies et inégalités. Le Néolithique est une transition plurielle, pas un événement unique."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

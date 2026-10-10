@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.0",
+  "slug": "energie-renouvelable-mix-energetique",
+  "title": "Le mix énergétique et la transition énergétique",
+  "domain": "Géographie",
+  "theme": "Géographie générale",
+  "chapter": "Territoires, milieux et sociétés",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Le mix énergétique décrit la répartition des sources utilisées pour satisfaire les besoins en énergie d’un territoire.",
+  "explanation": "Il peut inclure combustibles fossiles, nucléaire, hydraulique, éolien, solaire et biomasse. La transition énergétique modifie la production, les réseaux, les usages et les besoins en stockage. Les émissions dépendent de l’ensemble du système, pas uniquement d’une source isolée.",
+  "context": "Le mix énergétique aide à comprendre les choix de sécurité d’approvisionnement et de décarbonation.",
+  "why_it_matters": "Le mix énergétique aide à comprendre les choix de sécurité d’approvisionnement et de décarbonation.",
+  "key_points": [
+    "Il peut inclure combustibles fossiles, nucléaire, hydraulique, éolien, solaire et biomasse.",
+    "La transition énergétique modifie la production, les réseaux, les usages et les besoins en stockage.",
+    "Les émissions dépendent de l’ensemble du système, pas uniquement d’une source isolée."
+  ],
+  "sources": [
+    {
+      "title": "Physical geography",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/science/physical-geography",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Earth science",
+      "publisher": "US Geological Survey",
+      "url": "https://www.usgs.gov/science",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Education resources",
+      "publisher": "National Geographic Education",
+      "url": "https://education.nationalgeographic.org/",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "energie-renouvelable-mix-energetique-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Comment appelle-t-on la répartition des sources utilisées pour couvrir les besoins énergétiques d’un territoire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bilan migratoire"
+        },
+        {
+          "id": "b",
+          "text": "Mix énergétique"
+        },
+        {
+          "id": "c",
+          "text": "Solde commercial"
+        },
+        {
+          "id": "d",
+          "text": "Densité urbaine"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "b"
+      },
+      "correction": "Réponse attendue : Mix énergétique. Il peut inclure combustibles fossiles, nucléaire, hydraulique, éolien, solaire et biomasse. La transition énergétique modifie la production, les réseaux, les usages et les besoins en stockage. Les émissions dépendent de l’ensemble du système, pas uniquement d’une source isolée."
+    },
+    {
+      "slug": "energie-renouvelable-mix-energetique-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Le mix énergétique décrit la répartition des sources utilisées pour satisfaire les besoins en énergie d’un territoire.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Il peut inclure combustibles fossiles, nucléaire, hydraulique, éolien, solaire et biomasse. La transition énergétique modifie la production, les réseaux, les usages et les besoins en stockage. Les émissions dépendent de l’ensemble du système, pas uniquement d’une source isolée."
+    },
+    {
+      "slug": "energie-renouvelable-mix-energetique-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Comment appelle-t-on la répartition des sources utilisées pour couvrir les besoins énergétiques d’un territoire ?",
+      "solution": {
+        "accepted_answers": [
+          "Mix énergétique"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Mix énergétique. Il peut inclure combustibles fossiles, nucléaire, hydraulique, éolien, solaire et biomasse. La transition énergétique modifie la production, les réseaux, les usages et les besoins en stockage. Les émissions dépendent de l’ensemble du système, pas uniquement d’une source isolée."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

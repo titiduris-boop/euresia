@@ -1,0 +1,104 @@
+{
+  "slug": "periodes-musique-classique",
+  "title": "Les grandes périodes de la musique dite classique",
+  "domain": "Arts & Culture",
+  "theme": "Musique",
+  "chapter": "Repères d’histoire de la musique occidentale",
+  "knowledge_type": "SEQUENCE",
+  "difficulty": 2,
+  "importance": 4,
+  "core_idea": "L’histoire de la musique occidentale dite classique est souvent présentée en grandes périodes, mais leurs frontières sont conventionnelles et les styles se chevauchent.",
+  "explanation": "Les repères courants comprennent le Moyen Âge, la Renaissance, le baroque, le classicisme, le romantisme et les musiques des XXe et XXIe siècles. Le baroque est souvent situé approximativement entre 1600 et 1750, tandis que le classicisme musical se développe surtout au XVIIIe siècle, avec Haydn, Mozart et une partie de l’œuvre de Beethoven. Le romantisme du XIXe siècle met fréquemment l’accent sur l’expression individuelle, les couleurs orchestrales et les formes élargies. Ces étiquettes sont utiles pour se repérer, mais elles ne décrivent pas toutes les traditions musicales du monde et ne signifient pas que tous les compositeurs d’une période écrivent de la même manière.",
+  "context": "Les périodes reflètent des évolutions de style, de théorie, de pratiques de concert, de mécénat, d’instruments et de publics. Elles ont été organisées rétrospectivement par les historiens et les musicologues.",
+  "why_it_matters": "Ces repères aident à situer les œuvres dans le temps, à comparer des styles et à éviter de confondre une chronologie pédagogique avec des frontières historiques strictes.",
+  "key_points": [
+    "Les grandes étiquettes usuelles comprennent Moyen Âge, Renaissance, baroque, classicisme, romantisme et périodes modernes/contemporaines.",
+    "Le baroque est souvent daté approximativement de 1600 à 1750.",
+    "Haydn et Mozart sont des repères du classicisme ; le XIXe siècle est largement associé au romantisme.",
+    "Les périodes se chevauchent et ne couvrent pas à elles seules toutes les musiques du monde."
+  ],
+  "memory_hook": "Les périodes musicales sont des repères pratiques, pas des cases étanches.",
+  "common_misconception": {
+    "claim": "Chaque période musicale commence et se termine à une date universellement admise.",
+    "correction": "Les dates sont approximatives et varient selon les régions, les genres et les critères retenus."
+  },
+  "sources": [
+    {
+      "title": "Baroque music",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/art/Baroque-music",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Classical period (music)",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/art/Classical-period",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Romanticism in music",
+      "publisher": "The Metropolitan Museum of Art — Heilbrunn Timeline of Art History",
+      "url": "https://www.metmuseum.org/essays/romanticism-in-music",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Quel ensemble associe correctement deux compositeurs au classicisme musical ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Haydn et Mozart"
+        },
+        {
+          "id": "b",
+          "text": "Hildegarde de Bingen et Pérotin uniquement"
+        },
+        {
+          "id": "c",
+          "text": "John Cage et Karlheinz Stockhausen"
+        },
+        {
+          "id": "d",
+          "text": "Bessie Smith et Robert Johnson"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Haydn et Mozart sont deux repères majeurs du classicisme musical du XVIIIe siècle.",
+      "slug": "periodes-musique-classique-qcm"
+    },
+    {
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Les dates des périodes de l’histoire de la musique sont des repères approximatifs plutôt que des frontières absolues.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Les styles se chevauchent et les dates varient selon les régions, les genres et les critères musicologiques.",
+      "slug": "periodes-musique-classique-vf"
+    },
+    {
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": "Les frontières entre les grandes périodes de la musique classique occidentale sont-elles strictes ou conventionnelles ?",
+      "solution": {
+        "accepted_answers": [
+          "Conventionnelles"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Conventionnelles. Les repères courants comprennent le Moyen Âge, la Renaissance, le baroque, le classicisme, le romantisme et les musiques des XXe et XXIe siècles. Le baroque est souvent situé approximativement entre 1600 et 1750, tandis que le classicisme musical se développe surtout au XVIIIe siècle, avec Haydn, Mozart et une partie de l’œuvre de Beethoven. Le romantisme du XIXe siècle met fréquemment l’accent sur l’expression individuelle, les couleurs orchestrales et les formes élargies. Ces étiquettes sont utiles pour se repérer, mais elles ne décrivent pas toutes les traditions musicales du monde et ne signifient pas que tous les compositeurs d’une période écrivent de la même manière.",
+      "slug": "periodes-musique-classique-reponse-courte"
+    }
+  ],
+  "schema_version": "2.0",
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

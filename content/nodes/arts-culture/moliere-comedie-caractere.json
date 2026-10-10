@@ -1,0 +1,104 @@
+{
+  "slug": "moliere-comedie-caractere",
+  "title": "Molière et la comédie de caractère",
+  "domain": "Arts & Culture",
+  "theme": "Théâtre",
+  "chapter": "Théâtre français du XVIIe siècle",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 2,
+  "importance": 4,
+  "core_idea": "La comédie de caractère met au centre un défaut, une passion ou une obsession qui structure le comportement d’un personnage et provoque des conflits comiques.",
+  "explanation": "Dans le théâtre de Molière, certains personnages sont dominés par une tendance poussée à l'excès : l'avarice d'Harpagon dans L'Avare, l'hypocondrie d'Argan dans Le Malade imaginaire ou la crédulité et la vanité de personnages divers. Le rire naît de la répétition, de la disproportion entre l'obsession et la situation, et du décalage entre ce que le personnage croit être et ce que le public observe. Les pièces de Molière mêlent souvent plusieurs procédés — satire sociale, comédie d'intrigue, farce et comédie de caractère — : il ne faut donc pas enfermer chaque pièce dans une seule catégorie rigide.",
+  "context": "Molière (Jean-Baptiste Poquelin, 1622–1673) travaille dans le théâtre français du XVIIe siècle et bénéficie, à différentes périodes, de la protection de puissants mécènes, dont Louis XIV. Ses pièces divertissent tout en critiquant certaines hypocrisies et conventions sociales.",
+  "why_it_matters": "La comédie de caractère aide à reconnaître comment un trait psychologique devient un moteur dramatique et un moyen de satire.",
+  "key_points": [
+    "La comédie de caractère construit le comique autour d’un trait dominant poussé à l’excès.",
+    "Harpagon, dans L’Avare, incarne l’avarice ; Argan, dans Le Malade imaginaire, est obsédé par sa santé.",
+    "Le rire repose notamment sur la répétition, l’exagération et les contradictions du personnage.",
+    "Les pièces de Molière combinent souvent plusieurs formes de comique."
+  ],
+  "memory_hook": "Un défaut dominant, poussé jusqu’à l’absurde, devient le moteur de la comédie de caractère.",
+  "common_misconception": {
+    "claim": "Chaque pièce de Molière appartient à une seule catégorie comique sans mélange de procédés.",
+    "correction": "Les œuvres combinent souvent comédie de caractère, intrigue, farce et satire sociale."
+  },
+  "sources": [
+    {
+      "title": "Molière",
+      "publisher": "Comédie-Française",
+      "url": "https://www.comedie-francaise.fr/fr/artiste/moliere",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Molière",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Moliere-French-dramatist",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "La comédie de caractère",
+      "publisher": "Larousse — Encyclopédie",
+      "url": "https://www.larousse.fr/encyclopedie/divers/com%C3%A9die/36541",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Quel personnage de Molière est traditionnellement associé à l’avarice ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Harpagon dans L’Avare"
+        },
+        {
+          "id": "b",
+          "text": "Cyrano dans Cyrano de Bergerac"
+        },
+        {
+          "id": "c",
+          "text": "Figaro dans Le Mariage de Figaro"
+        },
+        {
+          "id": "d",
+          "text": "Phèdre dans Phèdre"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Harpagon est le personnage central de L’Avare, dont l’avarice organise de nombreux conflits comiques.",
+      "slug": "moliere-comedie-caractere-qcm"
+    },
+    {
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Dans la comédie de caractère, un trait dominant peut être exagéré jusqu’à devenir la source principale du comique.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. L’exagération d’un défaut ou d’une obsession rend les comportements du personnage comiques et conflictuels.",
+      "slug": "moliere-comedie-caractere-vf"
+    },
+    {
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": "Quel défaut domine le personnage d’Harpagon dans L’Avare ?",
+      "solution": {
+        "accepted_answers": [
+          "Avarice"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Avarice. Dans le théâtre de Molière, certains personnages sont dominés par une tendance poussée à l'excès : l'avarice d'Harpagon dans L'Avare, l'hypocondrie d'Argan dans Le Malade imaginaire ou la crédulité et la vanité de personnages divers. Le rire naît de la répétition, de la disproportion entre l'obsession et la situation, et du décalage entre ce que le personnage croit être et ce que le public observe. Les pièces de Molière mêlent souvent plusieurs procédés — satire sociale, comédie d'intrigue, farce et comédie de caractère — : il ne faut donc pas enfermer chaque pièce dans une seule catégorie rigide.",
+      "slug": "moliere-comedie-caractere-reponse-courte"
+    }
+  ],
+  "schema_version": "2.0",
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

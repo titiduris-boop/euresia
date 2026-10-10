@@ -1,0 +1,99 @@
+{
+  "schema_version": "2.0",
+  "slug": "parlement-bicamerisme",
+  "title": "Le bicamérisme : deux chambres parlementaires",
+  "domain": "Politique & Institutions",
+  "theme": "Institutions politiques",
+  "chapter": "Le pouvoir législatif",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Le bicamérisme est un système parlementaire à deux chambres, souvent conçu pour représenter différemment les citoyens, les territoires ou les composantes d’un État.",
+  "explanation": "Les deux chambres participent à la procédure législative selon les règles constitutionnelles. Dans certains États fédéraux, l’une représente la population et l’autre les entités fédérées ; ailleurs, elles se distinguent par leur mode d’élection ou leurs fonctions. Leurs pouvoirs peuvent être égaux ou asymétriques. Le bicamérisme peut favoriser la délibération, mais aussi ralentir les décisions ou créer des blocages.",
+  "context": "Cette notion aide à comprendre pourquoi un texte peut être examiné plusieurs fois.",
+  "why_it_matters": "Cette notion aide à comprendre pourquoi un texte peut être examiné plusieurs fois.",
+  "key_points": [
+    "Un parlement bicaméral comprend deux chambres.",
+    "Les chambres peuvent représenter des intérêts différents.",
+    "Leurs pouvoirs peuvent être égaux ou asymétriques.",
+    "Le système peut renforcer la délibération ou créer des blocages."
+  ],
+  "sources": [
+    {
+      "title": "Parliament",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/parliament",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "The French Parliament",
+      "publisher": "Assemblée nationale",
+      "url": "https://www.assemblee-nationale.fr/dyn/les-institutions/le-parlement",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "National parliaments",
+      "publisher": "Inter-Parliamentary Union",
+      "url": "https://www.ipu.org/",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "parlement-bicamerisme-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Comment appelle-t-on un système parlementaire à deux chambres ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Monocamérisme"
+        },
+        {
+          "id": "b",
+          "text": "Unicamérisme"
+        },
+        {
+          "id": "c",
+          "text": "Bicamérisme"
+        },
+        {
+          "id": "d",
+          "text": "Présidentialisme"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "c"
+      },
+      "correction": "Réponse attendue : Bicamérisme. Les deux chambres participent à la procédure législative selon les règles constitutionnelles. Dans certains États fédéraux, l’une représente la population et l’autre les entités fédérées ; ailleurs, elles se distinguent par leur mode d’élection ou leurs fonctions. Leurs pouvoirs peuvent être égaux ou asymétriques. Le bicamérisme peut favoriser la délibération, mais aussi ralentir les décisions ou créer des blocages."
+    },
+    {
+      "slug": "parlement-bicamerisme-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Un parlement bicaméral comprend deux chambres.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Les deux chambres participent à la procédure législative selon les règles constitutionnelles. Dans certains États fédéraux, l’une représente la population et l’autre les entités fédérées ; ailleurs, elles se distinguent par leur mode d’élection ou leurs fonctions. Leurs pouvoirs peuvent être égaux ou asymétriques. Le bicamérisme peut favoriser la délibération, mais aussi ralentir les décisions ou créer des blocages."
+    },
+    {
+      "slug": "parlement-bicamerisme-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Comment appelle-t-on un système parlementaire à deux chambres ?",
+      "solution": {
+        "accepted_answers": [
+          "Bicamérisme"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Bicamérisme. Les deux chambres participent à la procédure législative selon les règles constitutionnelles. Dans certains États fédéraux, l’une représente la population et l’autre les entités fédérées ; ailleurs, elles se distinguent par leur mode d’élection ou leurs fonctions. Leurs pouvoirs peuvent être égaux ou asymétriques. Le bicamérisme peut favoriser la délibération, mais aussi ralentir les décisions ou créer des blocages."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

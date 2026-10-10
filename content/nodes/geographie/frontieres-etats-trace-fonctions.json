@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.0",
+  "slug": "frontieres-etats-trace-fonctions",
+  "title": "Les frontières : tracé et fonctions",
+  "domain": "Géographie",
+  "theme": "Géographie générale",
+  "chapter": "Territoires, milieux et sociétés",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Une frontière délimite des juridictions politiques, mais ses fonctions varient entre contrôle, échange, protection et coopération.",
+  "explanation": "Les frontières peuvent suivre des éléments physiques ou résulter d’accords historiques. Elles filtrent différemment les personnes, marchandises et capitaux selon les règles en vigueur. Certaines sont fortement contrôlées ; d’autres sont ouvertes ou gérées conjointement.",
+  "context": "La frontière est à la fois une ligne juridique et un espace de relations.",
+  "why_it_matters": "La frontière est à la fois une ligne juridique et un espace de relations.",
+  "key_points": [
+    "Les frontières peuvent suivre des éléments physiques ou résulter d’accords historiques.",
+    "Elles filtrent différemment les personnes, marchandises et capitaux selon les règles en vigueur.",
+    "Certaines sont fortement contrôlées ; d’autres sont ouvertes ou gérées conjointement."
+  ],
+  "sources": [
+    {
+      "title": "Physical geography",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/science/physical-geography",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Earth science",
+      "publisher": "US Geological Survey",
+      "url": "https://www.usgs.gov/science",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Education resources",
+      "publisher": "National Geographic Education",
+      "url": "https://education.nationalgeographic.org/",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "frontieres-etats-trace-fonctions-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel terme désigne une limite entre des juridictions politiques ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Frontière"
+        },
+        {
+          "id": "b",
+          "text": "Équateur"
+        },
+        {
+          "id": "c",
+          "text": "Isobare"
+        },
+        {
+          "id": "d",
+          "text": "Méridien"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Réponse attendue : Frontière. Les frontières peuvent suivre des éléments physiques ou résulter d’accords historiques. Elles filtrent différemment les personnes, marchandises et capitaux selon les règles en vigueur. Certaines sont fortement contrôlées ; d’autres sont ouvertes ou gérées conjointement."
+    },
+    {
+      "slug": "frontieres-etats-trace-fonctions-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Une frontière délimite des juridictions politiques, mais ses fonctions varient entre contrôle, échange, protection et coopération.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Les frontières peuvent suivre des éléments physiques ou résulter d’accords historiques. Elles filtrent différemment les personnes, marchandises et capitaux selon les règles en vigueur. Certaines sont fortement contrôlées ; d’autres sont ouvertes ou gérées conjointement."
+    },
+    {
+      "slug": "frontieres-etats-trace-fonctions-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel terme désigne une limite entre des juridictions politiques ?",
+      "solution": {
+        "accepted_answers": [
+          "Frontière"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Frontière. Les frontières peuvent suivre des éléments physiques ou résulter d’accords historiques. Elles filtrent différemment les personnes, marchandises et capitaux selon les règles en vigueur. Certaines sont fortement contrôlées ; d’autres sont ouvertes ou gérées conjointement."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

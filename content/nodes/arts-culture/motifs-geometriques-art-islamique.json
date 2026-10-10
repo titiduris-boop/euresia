@@ -1,0 +1,104 @@
+{
+  "slug": "motifs-geometriques-art-islamique",
+  "title": "Les motifs géométriques dans l’art islamique",
+  "domain": "Arts & Culture",
+  "theme": "Arts du monde",
+  "chapter": "Arts de l’Islam",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 2,
+  "importance": 4,
+  "core_idea": "Les motifs géométriques de l’art islamique combinent des formes simples, des répétitions, des symétries et des entrelacs pour créer des compositions complexes.",
+  "explanation": "Cercles, carrés, étoiles et polygones peuvent être répétés, imbriqués ou transformés en réseaux continus. Ces motifs décorent l'architecture, les carreaux, les manuscrits, les objets métalliques et les textiles. Ils côtoient souvent la calligraphie et les motifs végétaux. Leur présence est importante dans de nombreuses traditions artistiques des sociétés musulmanes, mais l'art islamique n'est pas exclusivement géométrique : les images figuratives existent aussi dans plusieurs contextes, notamment dans les manuscrits et les arts de cour. Les styles varient selon les régions, les périodes et les usages.",
+  "context": "Ces traditions se développent dans des sociétés très diverses, de l’Espagne et du Maghreb à l’Iran, l’Asie centrale et l’Asie du Sud. Les échanges de savoirs mathématiques, de techniques artisanales et de formes artistiques ont contribué à leur évolution.",
+  "why_it_matters": "Ces motifs montrent comment les mathématiques, les savoir-faire artisanaux, les choix esthétiques et les usages religieux ou politiques peuvent se rencontrer dans les arts.",
+  "key_points": [
+    "Les compositions reposent souvent sur la répétition, la symétrie, l'entrelacement et la transformation de formes simples.",
+    "Les motifs géométriques peuvent coexister avec la calligraphie et les formes végétales.",
+    "Les traditions artistiques islamiques sont régionales et historiques, et ne se limitent pas à une règle unique sur la représentation figurative.",
+    "Les mathématiques et la géométrie ont contribué à la conception de nombreux motifs, sans expliquer à elles seules toute leur signification."
+  ],
+  "memory_hook": "Trois familles décoratives fréquemment associées : géométrie, végétal, calligraphie.",
+  "common_misconception": {
+    "claim": "L’art islamique interdit toujours toute représentation de personnes ou d’animaux.",
+    "correction": "Les pratiques diffèrent selon les contextes ; si certaines traditions religieuses privilégient des décors non figuratifs dans les mosquées, l’art figuratif existe aussi dans plusieurs sociétés musulmanes."
+  },
+  "sources": [
+    {
+      "title": "Geometric Patterns in Islamic Art",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/fr/essays/geometric-patterns-in-islamic-art",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Design and make your own Islamic tile and printed pattern",
+      "publisher": "Victoria and Albert Museum",
+      "url": "https://www.vam.ac.uk/articles/design-and-make-your-own-islamic-tile-and-printed-pattern",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Islamic arts",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Islamic-arts",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Quelles sont trois grandes familles de décoration fréquemment rencontrées dans l’art islamique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Motifs géométriques, végétaux et calligraphie"
+        },
+        {
+          "id": "b",
+          "text": "Uniquement portraits réalistes, paysages et natures mortes"
+        },
+        {
+          "id": "c",
+          "text": "Uniquement mosaïques romaines, fresques et vitraux"
+        },
+        {
+          "id": "d",
+          "text": "Seulement des motifs géométriques sans autre décor"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "a"
+      },
+      "correction": "Les motifs géométriques, les formes végétales et la calligraphie peuvent apparaître séparément ou ensemble.",
+      "slug": "motifs-geometriques-art-islamique-qcm"
+    },
+    {
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "L’art des sociétés musulmanes a toujours exclu toute représentation figurative dans tous les contextes.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. Les usages varient selon les contextes ; des images figuratives sont présentes notamment dans certains manuscrits et arts de cour.",
+      "slug": "motifs-geometriques-art-islamique-vf"
+    },
+    {
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": "Quel art des lettres accompagne souvent les motifs géométriques dans l’art islamique ?",
+      "solution": {
+        "accepted_answers": [
+          "Calligraphie"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Calligraphie. Cercles, carrés, étoiles et polygones peuvent être répétés, imbriqués ou transformés en réseaux continus. Ces motifs décorent l'architecture, les carreaux, les manuscrits, les objets métalliques et les textiles. Ils côtoient souvent la calligraphie et les motifs végétaux. Leur présence est importante dans de nombreuses traditions artistiques des sociétés musulmanes, mais l'art islamique n'est pas exclusivement géométrique : les images figuratives existent aussi dans plusieurs contextes, notamment dans les manuscrits et les arts de cour. Les styles varient selon les régions, les périodes et les usages.",
+      "slug": "motifs-geometriques-art-islamique-reponse-courte"
+    }
+  ],
+  "schema_version": "2.0",
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

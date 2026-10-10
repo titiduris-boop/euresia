@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.0",
+  "slug": "externalites-couts-sociaux",
+  "title": "Les externalités et les coûts sociaux",
+  "domain": "Économie",
+  "theme": "Économie générale",
+  "chapter": "Comprendre les mécanismes économiques",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Une externalité existe lorsqu’une activité affecte des tiers sans que cet effet soit entièrement reflété dans le prix de marché.",
+  "explanation": "La pollution peut imposer des coûts à des personnes non impliquées dans la transaction ; la vaccination ou l’éducation peuvent produire des bénéfices pour autrui. Taxes, normes, subventions ou droits échangeables sont des réponses possibles, selon le contexte.",
+  "context": "La notion explique pourquoi un marché peut produire une quantité différente de celle qui serait socialement souhaitable.",
+  "why_it_matters": "La notion explique pourquoi un marché peut produire une quantité différente de celle qui serait socialement souhaitable.",
+  "key_points": [
+    "La pollution peut imposer des coûts à des personnes non impliquées dans la transaction ; la vaccination ou l’éducation peuvent produire des bénéfices pour autrui.",
+    "Taxes, normes, subventions ou droits échangeables sont des réponses possibles, selon le contexte.",
+    "La notion explique pourquoi un marché peut produire une quantité différente de celle qui serait socialement souhaitable."
+  ],
+  "sources": [
+    {
+      "title": "Economics and finance topics",
+      "publisher": "International Monetary Fund",
+      "url": "https://www.imf.org/en/Topics",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Economy",
+      "publisher": "World Bank",
+      "url": "https://www.worldbank.org/en/topic",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Economy and finance",
+      "publisher": "OECD",
+      "url": "https://www.oecd.org/en/topics/economy.html",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "externalites-couts-sociaux-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel terme désigne l’effet d’une activité sur des tiers qui n’est pas entièrement reflété dans son prix ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Inflation"
+        },
+        {
+          "id": "b",
+          "text": "Productivité"
+        },
+        {
+          "id": "c",
+          "text": "Amortissement"
+        },
+        {
+          "id": "d",
+          "text": "Externalité"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "d"
+      },
+      "correction": "Réponse attendue : Externalité. La pollution peut imposer des coûts à des personnes non impliquées dans la transaction ; la vaccination ou l’éducation peuvent produire des bénéfices pour autrui. Taxes, normes, subventions ou droits échangeables sont des réponses possibles, selon le contexte."
+    },
+    {
+      "slug": "externalites-couts-sociaux-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Une externalité existe lorsqu’une activité affecte des tiers sans que cet effet soit entièrement reflété dans le prix de marché.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. La pollution peut imposer des coûts à des personnes non impliquées dans la transaction ; la vaccination ou l’éducation peuvent produire des bénéfices pour autrui. Taxes, normes, subventions ou droits échangeables sont des réponses possibles, selon le contexte."
+    },
+    {
+      "slug": "externalites-couts-sociaux-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel terme désigne l’effet d’une activité sur des tiers qui n’est pas entièrement reflété dans son prix ?",
+      "solution": {
+        "accepted_answers": [
+          "Externalité"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Externalité. La pollution peut imposer des coûts à des personnes non impliquées dans la transaction ; la vaccination ou l’éducation peuvent produire des bénéfices pour autrui. Taxes, normes, subventions ou droits échangeables sont des réponses possibles, selon le contexte."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.0",
+  "slug": "balance-commerciale-balance-paiements",
+  "title": "Balance commerciale et balance des paiements",
+  "domain": "Économie",
+  "theme": "Économie générale",
+  "chapter": "Comprendre les mécanismes économiques",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "La balance commerciale compare les exportations et importations de biens, tandis que la balance des paiements enregistre plus largement les transactions entre résidents et non-résidents.",
+  "explanation": "La balance des paiements comprend notamment les comptes courant, de capital et financier. Les services, revenus et transferts comptent aussi dans les échanges extérieurs. Les conventions comptables imposent une cohérence globale des comptes.",
+  "context": "Cette distinction évite de réduire les relations économiques extérieures aux seules marchandises.",
+  "why_it_matters": "Cette distinction évite de réduire les relations économiques extérieures aux seules marchandises.",
+  "key_points": [
+    "La balance des paiements comprend notamment les comptes courant, de capital et financier.",
+    "Les services, revenus et transferts comptent aussi dans les échanges extérieurs.",
+    "Les conventions comptables imposent une cohérence globale des comptes."
+  ],
+  "sources": [
+    {
+      "title": "Economics and finance topics",
+      "publisher": "International Monetary Fund",
+      "url": "https://www.imf.org/en/Topics",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Economy",
+      "publisher": "World Bank",
+      "url": "https://www.worldbank.org/en/topic",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Economy and finance",
+      "publisher": "OECD",
+      "url": "https://www.oecd.org/en/topics/economy.html",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "balance-commerciale-balance-paiements-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quelle balance compare les exportations et les importations de biens ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Balance des paiements"
+        },
+        {
+          "id": "b",
+          "text": "Balance commerciale"
+        },
+        {
+          "id": "c",
+          "text": "Budget public"
+        },
+        {
+          "id": "d",
+          "text": "Bilan bancaire"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "b"
+      },
+      "correction": "Réponse attendue : Balance commerciale. La balance des paiements comprend notamment les comptes courant, de capital et financier. Les services, revenus et transferts comptent aussi dans les échanges extérieurs. Les conventions comptables imposent une cohérence globale des comptes."
+    },
+    {
+      "slug": "balance-commerciale-balance-paiements-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : La balance commerciale compare les exportations et importations de biens, tandis que la balance des paiements enregistre plus largement les transactions entre résidents et non-résidents.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. La balance des paiements comprend notamment les comptes courant, de capital et financier. Les services, revenus et transferts comptent aussi dans les échanges extérieurs. Les conventions comptables imposent une cohérence globale des comptes."
+    },
+    {
+      "slug": "balance-commerciale-balance-paiements-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quelle balance compare les exportations et les importations de biens ?",
+      "solution": {
+        "accepted_answers": [
+          "Balance commerciale"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Balance commerciale. La balance des paiements comprend notamment les comptes courant, de capital et financier. Les services, revenus et transferts comptent aussi dans les échanges extérieurs. Les conventions comptables imposent une cohérence globale des comptes."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

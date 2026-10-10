@@ -1,0 +1,99 @@
+{
+  "schema_version": "2.0",
+  "slug": "urbanisation-etalement-urbain",
+  "title": "Urbanisation et étalement urbain",
+  "domain": "Géographie",
+  "theme": "Géographie urbaine",
+  "chapter": "Transformations des villes",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "L’urbanisation correspond à la croissance de la population urbaine et du rôle des villes, tandis que l’étalement urbain désigne l’extension spatiale des zones bâties.",
+  "explanation": "L’urbanisation peut résulter de la croissance naturelle, des migrations et du reclassement de localités. L’étalement urbain décrit une extension des constructions vers les périphéries, parfois plus rapide que la croissance de la population. Il peut accroître les distances et la consommation de terres, mais ses effets dépendent des politiques de logement, de transport et d’aménagement.",
+  "context": "La distinction est utile pour analyser les mobilités, l’usage des sols et la planification urbaine.",
+  "why_it_matters": "La distinction est utile pour analyser les mobilités, l’usage des sols et la planification urbaine.",
+  "key_points": [
+    "L’urbanisation décrit une évolution démographique et fonctionnelle.",
+    "L’étalement concerne l’extension spatiale du bâti.",
+    "L’étalement peut augmenter les distances et la consommation d’espace.",
+    "Densification et étalement sont des formes différentes de développement urbain."
+  ],
+  "sources": [
+    {
+      "title": "Urbanization",
+      "publisher": "UN DESA",
+      "url": "https://www.un.org/development/desa/pd/content/urbanization-0",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Urban sprawl",
+      "publisher": "European Environment Agency",
+      "url": "https://www.eea.europa.eu/en/analysis/indicators/urban-sprawl",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Urban planning and design",
+      "publisher": "UN-Habitat",
+      "url": "https://unhabitat.org/topic/urban-planning-and-design",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "urbanisation-etalement-urbain-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel terme désigne l’extension spatiale des zones bâties ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Solde migratoire"
+        },
+        {
+          "id": "b",
+          "text": "Étalement urbain"
+        },
+        {
+          "id": "c",
+          "text": "Densification"
+        },
+        {
+          "id": "d",
+          "text": "Désertification"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "b"
+      },
+      "correction": "Réponse attendue : Étalement urbain. L’urbanisation peut résulter de la croissance naturelle, des migrations et du reclassement de localités. L’étalement urbain décrit une extension des constructions vers les périphéries, parfois plus rapide que la croissance de la population. Il peut accroître les distances et la consommation de terres, mais ses effets dépendent des politiques de logement, de transport et d’aménagement."
+    },
+    {
+      "slug": "urbanisation-etalement-urbain-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : L’urbanisation décrit une évolution démographique et fonctionnelle.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. L’urbanisation peut résulter de la croissance naturelle, des migrations et du reclassement de localités. L’étalement urbain décrit une extension des constructions vers les périphéries, parfois plus rapide que la croissance de la population. Il peut accroître les distances et la consommation de terres, mais ses effets dépendent des politiques de logement, de transport et d’aménagement."
+    },
+    {
+      "slug": "urbanisation-etalement-urbain-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel terme désigne l’extension spatiale des zones bâties ?",
+      "solution": {
+        "accepted_answers": [
+          "Étalement urbain"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Étalement urbain. L’urbanisation peut résulter de la croissance naturelle, des migrations et du reclassement de localités. L’étalement urbain décrit une extension des constructions vers les périphéries, parfois plus rapide que la croissance de la population. Il peut accroître les distances et la consommation de terres, mais ses effets dépendent des politiques de logement, de transport et d’aménagement."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

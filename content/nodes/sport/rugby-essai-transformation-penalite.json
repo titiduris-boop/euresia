@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.0",
+  "slug": "rugby-essai-transformation-penalite",
+  "title": "Les principales façons de marquer au rugby",
+  "domain": "Sport",
+  "theme": "Culture sportive",
+  "chapter": "Règles, histoire et performance",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Au rugby à XV, un essai vaut cinq points, sa transformation deux points, et une pénalité ou un drop trois points.",
+  "explanation": "Un essai est marqué en aplatissant le ballon dans l’en-but adverse selon les règles. Après l’essai, l’équipe peut tenter une transformation. Les règles et valeurs diffèrent selon les variantes du rugby et les évolutions réglementaires.",
+  "context": "Connaître le barème permet de suivre le score et les choix tactiques.",
+  "why_it_matters": "Connaître le barème permet de suivre le score et les choix tactiques.",
+  "key_points": [
+    "Un essai est marqué en aplatissant le ballon dans l’en-but adverse selon les règles.",
+    "Après l’essai, l’équipe peut tenter une transformation.",
+    "Les règles et valeurs diffèrent selon les variantes du rugby et les évolutions réglementaires."
+  ],
+  "sources": [
+    {
+      "title": "Olympic resources",
+      "publisher": "International Olympic Committee",
+      "url": "https://olympics.com/ioc",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Sports",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/sports",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Sport and physical activity",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/health-topics/physical-activity",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "rugby-essai-transformation-penalite-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Au rugby à XV, combien de points vaut un essai ? Réponds par un nombre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "b"
+      },
+      "correction": "Réponse attendue : 5. Un essai est marqué en aplatissant le ballon dans l’en-but adverse selon les règles. Après l’essai, l’équipe peut tenter une transformation. Les règles et valeurs diffèrent selon les variantes du rugby et les évolutions réglementaires."
+    },
+    {
+      "slug": "rugby-essai-transformation-penalite-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Au rugby à XV, un essai vaut cinq points, sa transformation deux points, et une pénalité ou un drop trois points.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Un essai est marqué en aplatissant le ballon dans l’en-but adverse selon les règles. Après l’essai, l’équipe peut tenter une transformation. Les règles et valeurs diffèrent selon les variantes du rugby et les évolutions réglementaires."
+    },
+    {
+      "slug": "rugby-essai-transformation-penalite-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Au rugby à XV, combien de points vaut un essai ? Réponds par un nombre.",
+      "solution": {
+        "accepted_answers": [
+          "5"
+        ],
+        "answer_kind": "number"
+      },
+      "correction": "Réponse attendue : 5. Un essai est marqué en aplatissant le ballon dans l’en-but adverse selon les règles. Après l’essai, l’équipe peut tenter une transformation. Les règles et valeurs diffèrent selon les variantes du rugby et les évolutions réglementaires."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

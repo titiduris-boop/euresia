@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.0",
+  "slug": "basketball-regle-24-secondes",
+  "title": "La règle des 24 secondes au basketball",
+  "domain": "Sport",
+  "theme": "Culture sportive",
+  "chapter": "Règles, histoire et performance",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "En basketball, une équipe en possession doit tenter un tir dans le délai de 24 secondes, selon les critères de la règle et les éventuelles remises à zéro.",
+  "explanation": "Le chronomètre de tir limite les possessions trop longues et encourage le jeu offensif. Il peut être réinitialisé à 14 ou 24 secondes dans certaines situations, selon la compétition et les règles FIBA ou NBA.",
+  "context": "La règle influence le rythme des attaques et la gestion des possessions.",
+  "why_it_matters": "La règle influence le rythme des attaques et la gestion des possessions.",
+  "key_points": [
+    "Le chronomètre de tir limite les possessions trop longues et encourage le jeu offensif.",
+    "Il peut être réinitialisé à 14 ou 24 secondes dans certaines situations, selon la compétition et les règles FIBA ou NBA.",
+    "La règle influence le rythme des attaques et la gestion des possessions."
+  ],
+  "sources": [
+    {
+      "title": "Olympic resources",
+      "publisher": "International Olympic Committee",
+      "url": "https://olympics.com/ioc",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Sports",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/sports",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Sport and physical activity",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/health-topics/physical-activity",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "basketball-regle-24-secondes-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Combien de secondes dure normalement le délai de tir initial en basketball à cinq ? Réponds par un nombre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "14"
+        },
+        {
+          "id": "b",
+          "text": "24"
+        },
+        {
+          "id": "c",
+          "text": "30"
+        },
+        {
+          "id": "d",
+          "text": "60"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "b"
+      },
+      "correction": "Réponse attendue : 24. Le chronomètre de tir limite les possessions trop longues et encourage le jeu offensif. Il peut être réinitialisé à 14 ou 24 secondes dans certaines situations, selon la compétition et les règles FIBA ou NBA."
+    },
+    {
+      "slug": "basketball-regle-24-secondes-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : En basketball, une équipe en possession doit tenter un tir dans le délai de 24 secondes, selon les critères de la règle et les éventuelles remises à zéro.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Le chronomètre de tir limite les possessions trop longues et encourage le jeu offensif. Il peut être réinitialisé à 14 ou 24 secondes dans certaines situations, selon la compétition et les règles FIBA ou NBA."
+    },
+    {
+      "slug": "basketball-regle-24-secondes-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Combien de secondes dure normalement le délai de tir initial en basketball à cinq ? Réponds par un nombre.",
+      "solution": {
+        "accepted_answers": [
+          "24"
+        ],
+        "answer_kind": "number"
+      },
+      "correction": "Réponse attendue : 24. Le chronomètre de tir limite les possessions trop longues et encourage le jeu offensif. Il peut être réinitialisé à 14 ou 24 secondes dans certaines situations, selon la compétition et les règles FIBA ou NBA."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

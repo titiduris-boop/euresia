@@ -1,0 +1,99 @@
+{
+  "schema_version": "2.0",
+  "slug": "chute-empire-romain-occident",
+  "title": "La chute de l’Empire romain d’Occident",
+  "domain": "Histoire",
+  "theme": "Antiquité tardive",
+  "chapter": "Transformations du monde romain",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "La déposition de Romulus Augustule en 476 est une date conventionnelle pour la fin de l’Empire romain d’Occident, mais sa transformation est un processus long.",
+  "explanation": "Au Ve siècle, l’Occident romain connaît des difficultés politiques, militaires et fiscales, tandis que des royaumes germaniques gagnent en importance. En 476, Odoacre dépose Romulus Augustule. L’Empire romain d’Orient continue toutefois d’exister jusqu’en 1453, et de nombreuses pratiques romaines persistent dans les royaumes post-romains. La date est donc un repère politique, non une disparition instantanée de la culture romaine.",
+  "context": "La chute d’un empire s’analyse comme une transformation historique complexe plutôt que comme un instant unique.",
+  "why_it_matters": "La chute d’un empire s’analyse comme une transformation historique complexe plutôt que comme un instant unique.",
+  "key_points": [
+    "476 est une date conventionnelle liée à Romulus Augustule.",
+    "Les facteurs de crise sont politiques, militaires et fiscaux.",
+    "L’Empire romain d’Orient continue après 476.",
+    "Des institutions et pratiques romaines persistent dans les royaumes post-romains."
+  ],
+  "sources": [
+    {
+      "title": "Fall of the Western Roman Empire",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/event/Fall-of-the-Roman-Empire",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Roman Empire collections",
+      "publisher": "British Museum",
+      "url": "https://www.britishmuseum.org/collection/galleries/roman-empire",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Fall of the Western Roman Empire",
+      "publisher": "World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Fall_of_the_Western_Roman_Empire/",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "chute-empire-romain-occident-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Quel dirigeant dépose Romulus Augustule en 476 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Constantin"
+        },
+        {
+          "id": "b",
+          "text": "Charlemagne"
+        },
+        {
+          "id": "c",
+          "text": "Odoacre"
+        },
+        {
+          "id": "d",
+          "text": "Alexandre"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "c"
+      },
+      "correction": "Réponse attendue : Odoacre. Au Ve siècle, l’Occident romain connaît des difficultés politiques, militaires et fiscales, tandis que des royaumes germaniques gagnent en importance. En 476, Odoacre dépose Romulus Augustule. L’Empire romain d’Orient continue toutefois d’exister jusqu’en 1453, et de nombreuses pratiques romaines persistent dans les royaumes post-romains. La date est donc un repère politique, non une disparition instantanée de la culture romaine."
+    },
+    {
+      "slug": "chute-empire-romain-occident-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : 476 est une date conventionnelle liée à Romulus Augustule.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Au Ve siècle, l’Occident romain connaît des difficultés politiques, militaires et fiscales, tandis que des royaumes germaniques gagnent en importance. En 476, Odoacre dépose Romulus Augustule. L’Empire romain d’Orient continue toutefois d’exister jusqu’en 1453, et de nombreuses pratiques romaines persistent dans les royaumes post-romains. La date est donc un repère politique, non une disparition instantanée de la culture romaine."
+    },
+    {
+      "slug": "chute-empire-romain-occident-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel dirigeant dépose Romulus Augustule en 476 ?",
+      "solution": {
+        "accepted_answers": [
+          "Odoacre"
+        ],
+        "answer_kind": "name"
+      },
+      "correction": "Réponse attendue : Odoacre. Au Ve siècle, l’Occident romain connaît des difficultés politiques, militaires et fiscales, tandis que des royaumes germaniques gagnent en importance. En 476, Odoacre dépose Romulus Augustule. L’Empire romain d’Orient continue toutefois d’exister jusqu’en 1453, et de nombreuses pratiques romaines persistent dans les royaumes post-romains. La date est donc un repère politique, non une disparition instantanée de la culture romaine."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

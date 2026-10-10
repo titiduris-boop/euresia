@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.0",
+  "slug": "biens-publics-rivalite-exclusion",
+  "title": "Les biens publics et leurs caractéristiques",
+  "domain": "Économie",
+  "theme": "Économie générale",
+  "chapter": "Comprendre les mécanismes économiques",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Un bien public pur est non rival et non excluable : la consommation par une personne ne réduit pas celle des autres et l’accès est difficile à réserver aux seuls payeurs.",
+  "explanation": "L’éclairage public est un exemple courant. De nombreux biens sont plutôt des biens de club, communs ou privés selon leur rivalité et leur possibilité d’exclusion. Le financement collectif peut être justifié par les difficultés de paiement volontaire.",
+  "context": "Cette classification éclaire les débats sur les services collectifs et les ressources partagées.",
+  "why_it_matters": "Cette classification éclaire les débats sur les services collectifs et les ressources partagées.",
+  "key_points": [
+    "L’éclairage public est un exemple courant.",
+    "De nombreux biens sont plutôt des biens de club, communs ou privés selon leur rivalité et leur possibilité d’exclusion.",
+    "Le financement collectif peut être justifié par les difficultés de paiement volontaire."
+  ],
+  "sources": [
+    {
+      "title": "Economics and finance topics",
+      "publisher": "International Monetary Fund",
+      "url": "https://www.imf.org/en/Topics",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Economy",
+      "publisher": "World Bank",
+      "url": "https://www.worldbank.org/en/topic",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Economy and finance",
+      "publisher": "OECD",
+      "url": "https://www.oecd.org/en/topics/economy.html",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "biens-publics-rivalite-exclusion-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Comment qualifie-t-on un bien dont la consommation par une personne ne réduit pas celle des autres ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rival"
+        },
+        {
+          "id": "b",
+          "text": "Excluable"
+        },
+        {
+          "id": "c",
+          "text": "Privatif"
+        },
+        {
+          "id": "d",
+          "text": "Non rival"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "d"
+      },
+      "correction": "Réponse attendue : Non rival. L’éclairage public est un exemple courant. De nombreux biens sont plutôt des biens de club, communs ou privés selon leur rivalité et leur possibilité d’exclusion. Le financement collectif peut être justifié par les difficultés de paiement volontaire."
+    },
+    {
+      "slug": "biens-publics-rivalite-exclusion-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Un bien public pur est non rival et non excluable : la consommation par une personne ne réduit pas celle des autres et l’accès est difficile à réserver aux seuls payeurs.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. L’éclairage public est un exemple courant. De nombreux biens sont plutôt des biens de club, communs ou privés selon leur rivalité et leur possibilité d’exclusion. Le financement collectif peut être justifié par les difficultés de paiement volontaire."
+    },
+    {
+      "slug": "biens-publics-rivalite-exclusion-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Comment qualifie-t-on un bien dont la consommation par une personne ne réduit pas celle des autres ?",
+      "solution": {
+        "accepted_answers": [
+          "Non rival"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Non rival. L’éclairage public est un exemple courant. De nombreux biens sont plutôt des biens de club, communs ou privés selon leur rivalité et leur possibilité d’exclusion. Le financement collectif peut être justifié par les difficultés de paiement volontaire."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

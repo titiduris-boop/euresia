@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.0",
+  "slug": "jeux-olympiques-histoire-symboles",
+  "title": "Les Jeux olympiques modernes",
+  "domain": "Sport",
+  "theme": "Culture sportive",
+  "chapter": "Règles, histoire et performance",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Les Jeux olympiques modernes sont relancés en 1896 à Athènes sous l’impulsion de Pierre de Coubertin et sont organisés aujourd’hui sous l’autorité du Comité international olympique.",
+  "explanation": "Le mouvement olympique associe Jeux d’été et d’hiver, symboles et règles de participation. Son histoire comprend une expansion du nombre de sports et de participants, mais aussi des enjeux de politique, de financement, de dopage et d’inclusion.",
+  "context": "Les Jeux sont un événement sportif mondial et une institution politique et culturelle.",
+  "why_it_matters": "Les Jeux sont un événement sportif mondial et une institution politique et culturelle.",
+  "key_points": [
+    "Le mouvement olympique associe Jeux d’été et d’hiver, symboles et règles de participation.",
+    "Son histoire comprend une expansion du nombre de sports et de participants, mais aussi des enjeux de politique, de financement, de dopage et d’inclusion.",
+    "Les Jeux sont un événement sportif mondial et une institution politique et culturelle."
+  ],
+  "sources": [
+    {
+      "title": "Olympic resources",
+      "publisher": "International Olympic Committee",
+      "url": "https://olympics.com/ioc",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Sports",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/sports",
+      "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Sport and physical activity",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/health-topics/physical-activity",
+      "accessed_at": "2026-10-09"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "jeux-olympiques-histoire-symboles-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Choisis la bonne réponse. Dans quelle ville les premiers Jeux olympiques modernes se tiennent-ils en 1896 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Paris"
+        },
+        {
+          "id": "b",
+          "text": "Londres"
+        },
+        {
+          "id": "c",
+          "text": "Athènes"
+        },
+        {
+          "id": "d",
+          "text": "Rome"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "c"
+      },
+      "correction": "Réponse attendue : Athènes. Le mouvement olympique associe Jeux d’été et d’hiver, symboles et règles de participation. Son histoire comprend une expansion du nombre de sports et de participants, mais aussi des enjeux de politique, de financement, de dopage et d’inclusion."
+    },
+    {
+      "slug": "jeux-olympiques-histoire-symboles-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Les Jeux olympiques modernes sont relancés en 1896 à Athènes sous l’impulsion de Pierre de Coubertin et sont organisés aujourd’hui sous l’autorité du Comité international olympique.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Le mouvement olympique associe Jeux d’été et d’hiver, symboles et règles de participation. Son histoire comprend une expansion du nombre de sports et de participants, mais aussi des enjeux de politique, de financement, de dopage et d’inclusion."
+    },
+    {
+      "slug": "jeux-olympiques-histoire-symboles-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Dans quelle ville les premiers Jeux olympiques modernes se tiennent-ils en 1896 ?",
+      "solution": {
+        "accepted_answers": [
+          "Athènes"
+        ],
+        "answer_kind": "name"
+      },
+      "correction": "Réponse attendue : Athènes. Le mouvement olympique associe Jeux d’été et d’hiver, symboles et règles de participation. Son histoire comprend une expansion du nombre de sports et de participants, mais aussi des enjeux de politique, de financement, de dopage et d’inclusion."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}
