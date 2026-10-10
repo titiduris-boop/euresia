@@ -15,6 +15,17 @@ const entries = loadContentCatalog();
 const fresh = entries.filter(e => !historic.has(path.relative(process.cwd(), e.file).replaceAll('\\', '/')));
 assert.equal(historic.size, 105);
 assert.equal(fresh.length, 195);
+// Preparation is a one-time bootstrap. After editorial corrections, replaying
+// the old question bank would silently revert reviewed QCMs and source work.
+// The default command is now a read-only readiness check.
+if (!process.argv.includes('--bootstrap-new-content')) {
+  const failures = fresh.flatMap(({ content }) => validateContent(content));
+  assert.equal(failures.length, 0, 'Manual correction required; bootstrap will not overwrite reviewed fiches');
+  assert.deepEqual(catalogErrors(entries.map(e => e.content)), []);
+  assert.deepEqual(auditQuality(entries.map(e => e.content)).issues.filter(i => i.severity === 'ERROR'), []);
+  console.log(`Prepared ${fresh.length} pending nodes already validate: no content writes. Explicit --bootstrap-new-content required to rebuild editorial data.`);
+  process.exit(0);
+}
 const slugify = value => normalizeText(value).replaceAll(' ', '-');
 const questions = new Map(questionRows.map(row => [row[0], row]));
 assert.ok(questions.size >= fresh.length, 'Question bank must cover retained new nodes');
