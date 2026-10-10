@@ -1,41 +1,28 @@
 {
   "schema_version": "2.0",
   "slug": "routes-soie-echanges",
-  "title": "Les routes de la soie : échanges et connexions",
+  "title": "Les caravansérails des routes de la soie",
   "domain": "Histoire",
   "theme": "Moyen Âge",
   "chapter": "Réseaux eurasiatiques",
   "knowledge_type": "CONCEPT",
   "difficulty": 3,
   "importance": 4,
-  "core_idea": "Les routes de la soie sont un ensemble changeant de réseaux terrestres et maritimes reliant l’Asie, le Moyen-Orient, l’Afrique et l’Europe, et non une route unique.",
-  "explanation": "Les réseaux transportent soie, épices, métaux, techniques, religions et maladies. Les itinéraires changent selon les périodes, les pouvoirs politiques et les conditions de sécurité. Les marchands et intermédiaires relient les marchés sans nécessairement parcourir tout le trajet. Il s’agit de réseaux à géométrie variable, pas d’une route permanente contrôlée par un seul empire.",
-  "context": "Ils montrent que les sociétés pré-modernes étaient déjà reliées par des échanges à longue distance.",
-  "why_it_matters": "Ils montrent que les sociétés pré-modernes étaient déjà reliées par des échanges à longue distance.",
+  "core_idea": "Sur les routes terrestres de la soie, les caravansérails offraient des haltes où les marchands pouvaient se reposer, ravitailler leurs caravanes et échanger des marchandises.",
+  "explanation": "Le commerce à grande distance reposait souvent sur plusieurs intermédiaires qui parcouraient des tronçons différents. Les caravansérails fournissaient aux voyageurs des lieux d’hébergement, de repos et de ravitaillement. Les marchandises y changeaient de mains et les échanges culturels s’y développaient aussi. Ces relais facilitaient les circulations sans supposer qu’un commerçant parcourait l’ensemble du réseau.",
+  "context": "Les infrastructures d’étape éclairent le fonctionnement quotidien des réseaux commerciaux terrestres.",
+  "why_it_matters": "Cette connaissance montre comment le commerce eurasiatique fonctionnait concrètement, au-delà de la simple carte des itinéraires.",
   "key_points": [
-    "Il existe plusieurs routes terrestres et maritimes.",
-    "Les marchandises, techniques et idées circulent ensemble.",
-    "Les itinéraires dépendent des conditions politiques et géographiques.",
-    "Les échanges reposent souvent sur des intermédiaires."
+    "Les caravansérails servaient de relais aux caravanes.",
+    "Les commerçants empruntaient souvent seulement une partie des itinéraires.",
+    "Les haltes favorisaient aussi la rencontre entre voyageurs."
   ],
   "sources": [
     {
-      "title": "The Silk Road",
+      "title": "About the Silk Roads — Travelling the Silk Roads",
       "publisher": "UNESCO",
-      "url": "https://en.unesco.org/silkroad/about-silk-road",
-      "accessed_at": "2026-10-09"
-    },
-    {
-      "title": "Silk Road",
-      "publisher": "Encyclopaedia Britannica",
-      "url": "https://www.britannica.com/topic/Silk-Road-trade-route",
-      "accessed_at": "2026-10-09"
-    },
-    {
-      "title": "The Silk Road",
-      "publisher": "The Metropolitan Museum of Art",
-      "url": "https://www.metmuseum.org/toah/hd/silk/hd_silk.htm",
-      "accessed_at": "2026-10-09"
+      "url": "https://www.unesco.org/en/silk-roads/about-silk-roads",
+      "accessed_at": "2026-10-10"
     }
   ],
   "interactions": [
@@ -43,52 +30,55 @@
       "slug": "routes-soie-echanges-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quelle matière textile donne son nom aux réseaux commerciaux reliant notamment l’Asie et l’Europe ?",
+      "prompt": "Comment appelait-on les relais offrant repos et ravitaillement aux caravanes sur les routes terrestres de la soie ?",
       "options": [
         {
           "id": "a",
-          "text": "Coton"
+          "text": "Aqueducs"
         },
         {
           "id": "b",
-          "text": "Soie"
+          "text": "Caravansérails"
         },
         {
           "id": "c",
-          "text": "Lin"
+          "text": "Amphithéâtres"
         },
         {
           "id": "d",
-          "text": "Laine"
+          "text": "Phares"
         }
       ],
       "solution": {
         "correct_option_id": "b"
       },
-      "correction": "Réponse attendue : Soie. Les réseaux transportent soie, épices, métaux, techniques, religions et maladies. Les itinéraires changent selon les périodes, les pouvoirs politiques et les conditions de sécurité. Les marchands et intermédiaires relient les marchés sans nécessairement parcourir tout le trajet. Il s’agit de réseaux à géométrie variable, pas d’une route permanente contrôlée par un seul empire."
+      "correction": "Les caravansérails accueillaient les marchands et leurs caravanes durant les trajets."
     },
     {
       "slug": "routes-soie-echanges-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Il existe plusieurs routes terrestres et maritimes.",
+      "prompt": "Un marchand des routes de la soie devait nécessairement parcourir seul tout le réseau, de la Chine à la Méditerranée.",
       "solution": {
-        "correct": true
+        "correct": false
       },
-      "correction": "Vrai. Les réseaux transportent soie, épices, métaux, techniques, religions et maladies. Les itinéraires changent selon les périodes, les pouvoirs politiques et les conditions de sécurité. Les marchands et intermédiaires relient les marchés sans nécessairement parcourir tout le trajet. Il s’agit de réseaux à géométrie variable, pas d’une route permanente contrôlée par un seul empire."
+      "correction": "Faux. Les marchands et leurs marchandises transitaient fréquemment par des relais et plusieurs intermédiaires."
     },
     {
       "slug": "routes-soie-echanges-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quelle matière textile donne son nom aux réseaux commerciaux reliant notamment l’Asie et l’Europe ?",
+      "prompt": "Quel nom donnait-on aux établissements servant de halte et de ravitaillement aux caravanes sur les routes de la soie ?",
       "solution": {
         "accepted_answers": [
-          "Soie"
+          "caravansérail",
+          "un caravansérail",
+          "caravanserail",
+          "caravansérails"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Soie. Les réseaux transportent soie, épices, métaux, techniques, religions et maladies. Les itinéraires changent selon les périodes, les pouvoirs politiques et les conditions de sécurité. Les marchands et intermédiaires relient les marchés sans nécessairement parcourir tout le trajet. Il s’agit de réseaux à géométrie variable, pas d’une route permanente contrôlée par un seul empire."
+      "correction": "Un caravansérail était un relais de repos, de commerce et de ravitaillement."
     }
   ],
   "editorial_review": {
