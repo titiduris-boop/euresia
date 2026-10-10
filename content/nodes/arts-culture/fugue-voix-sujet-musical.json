@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.0",
+  "slug": "fugue-voix-sujet-musical",
+  "title": "Fugue musicale",
+  "domain": "Arts & Culture",
+  "theme": "Arts & Culture",
+  "chapter": "Notions fondamentales",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "La fugue est une composition contrapuntique reposant notamment sur la présentation successive d'un sujet musical par plusieurs voix.",
+  "explanation": "Le sujet peut être repris et développé; plusieurs lignes mélodiques se combinent plutôt que d'avancer systématiquement à l'unisson.",
+  "context": "Cette notion aide à interpréter des phénomènes et des situations concrètes.",
+  "why_it_matters": "Une distinction précise évite les confusions dans l'apprentissage.",
+  "key_points": [
+    "Le sujet peut être repris et développé.",
+    "La fugue est une composition contrapuntique reposant notamment sur la présentation successive d'un sujet musical par plusieurs voix dans un cadre bien défini.",
+    "La question de contrôle porte sur un fait clairement identifiable."
+  ],
+  "sources": [
+    {
+      "title": "Référence documentaire à vérifier avant approbation",
+      "publisher": "www.britannica.com",
+      "url": "https://www.britannica.com/art/fugue",
+      "accessed_at": "2026-10-10"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "fugue-voix-sujet-musical-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Comment nomme-t-on le thème principal présenté successivement par différentes voix d'une fugue ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Refrain"
+        },
+        {
+          "id": "b",
+          "text": "Coda"
+        },
+        {
+          "id": "c",
+          "text": "Sujet"
+        },
+        {
+          "id": "d",
+          "text": "Cadence"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "c"
+      },
+      "correction": "Réponse attendue : Sujet. Le sujet peut être repris et développé; plusieurs lignes mélodiques se combinent plutôt que d'avancer systématiquement à l'unisson."
+    },
+    {
+      "slug": "fugue-voix-sujet-musical-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Une fugue peut faire entendre le sujet successivement dans plusieurs voix.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Le sujet peut être repris et développé; plusieurs lignes mélodiques se combinent plutôt que d'avancer systématiquement à l'unisson."
+    },
+    {
+      "slug": "fugue-voix-sujet-musical-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Comment nomme-t-on le thème principal présenté successivement par différentes voix d'une fugue ?",
+      "solution": {
+        "accepted_answers": [
+          "Sujet"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Sujet. Le sujet peut être repris et développé; plusieurs lignes mélodiques se combinent plutôt que d'avancer systématiquement à l'unisson."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

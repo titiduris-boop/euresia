@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.0",
+  "slug": "mitose-repartition-chromosomes",
+  "title": "Mitose",
+  "domain": "Sciences",
+  "theme": "Sciences",
+  "chapter": "Notions fondamentales",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "La mitose est un processus de division nucléaire répartissant les chromosomes dupliqués entre deux noyaux fils.",
+  "explanation": "Dans les cellules eucaryotes, la mitose intervient notamment dans la croissance et le renouvellement, contrairement à la méiose qui réduit le nombre de jeux chromosomiques.",
+  "context": "Cette notion aide à interpréter des phénomènes et des situations concrètes.",
+  "why_it_matters": "Une distinction précise évite les confusions dans l'apprentissage.",
+  "key_points": [
+    "Dans les cellules eucaryotes, la mitose intervient notamment dans la croissance et le renouvellement, contrairement à la méiose qui réduit le nombre de jeux chromosomiques.",
+    "La mitose est un processus de division nucléaire répartissant les chromosomes dupliqués entre deux noyaux fils dans un cadre bien défini.",
+    "La question de contrôle porte sur un fait clairement identifiable."
+  ],
+  "sources": [
+    {
+      "title": "Référence documentaire à vérifier avant approbation",
+      "publisher": "www.britannica.com",
+      "url": "https://www.britannica.com/science/mitosis",
+      "accessed_at": "2026-10-10"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "mitose-repartition-chromosomes-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Quel processus répartit les chromosomes dupliqués entre deux noyaux fils ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Osmose"
+        },
+        {
+          "id": "b",
+          "text": "Mitose"
+        },
+        {
+          "id": "c",
+          "text": "Fécondation"
+        },
+        {
+          "id": "d",
+          "text": "Méiose"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "b"
+      },
+      "correction": "Réponse attendue : Mitose. Dans les cellules eucaryotes, la mitose intervient notamment dans la croissance et le renouvellement, contrairement à la méiose qui réduit le nombre de jeux chromosomiques."
+    },
+    {
+      "slug": "mitose-repartition-chromosomes-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : La mitose et la méiose sont exactement le même processus.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. Dans les cellules eucaryotes, la mitose intervient notamment dans la croissance et le renouvellement, contrairement à la méiose qui réduit le nombre de jeux chromosomiques."
+    },
+    {
+      "slug": "mitose-repartition-chromosomes-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel processus répartit les chromosomes dupliqués entre deux noyaux fils ?",
+      "solution": {
+        "accepted_answers": [
+          "Mitose"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Mitose. Dans les cellules eucaryotes, la mitose intervient notamment dans la croissance et le renouvellement, contrairement à la méiose qui réduit le nombre de jeux chromosomiques."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

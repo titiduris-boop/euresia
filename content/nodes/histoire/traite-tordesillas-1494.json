@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.0",
+  "slug": "traite-tordesillas-1494",
+  "title": "Traité de Tordesillas",
+  "domain": "Histoire",
+  "theme": "Histoire",
+  "chapter": "Notions fondamentales",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Le traité de Tordesillas est signé en 1494 entre la Castille et le Portugal pour partager leurs prétentions territoriales outre-mer.",
+  "explanation": "Ce partage diplomatique reflète la compétition des puissances ibériques et ne représente pas un consentement des populations concernées.",
+  "context": "Cette notion aide à interpréter des phénomènes et des situations concrètes.",
+  "why_it_matters": "Une distinction précise évite les confusions dans l'apprentissage.",
+  "key_points": [
+    "Ce partage diplomatique reflète la compétition des puissances ibériques et ne représente pas un consentement des populations concernées.",
+    "Le traité de Tordesillas est signé en 1494 entre la Castille et le Portugal pour partager leurs prétentions territoriales outre-mer dans un cadre bien défini.",
+    "La question de contrôle porte sur un fait clairement identifiable."
+  ],
+  "sources": [
+    {
+      "title": "Référence documentaire à vérifier avant approbation",
+      "publisher": "www.britannica.com",
+      "url": "https://www.britannica.com/event/Treaty-of-Tordesillas",
+      "accessed_at": "2026-10-10"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "traite-tordesillas-1494-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Quel traité de 1494 fixe une ligne de partage entre les prétentions de la Castille et du Portugal ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Traité de Versailles"
+        },
+        {
+          "id": "b",
+          "text": "Traité de Tordesillas"
+        },
+        {
+          "id": "c",
+          "text": "Traité de Rome"
+        },
+        {
+          "id": "d",
+          "text": "Traité d'Utrecht"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "b"
+      },
+      "correction": "Réponse attendue : Traité de Tordesillas. Ce partage diplomatique reflète la compétition des puissances ibériques et ne représente pas un consentement des populations concernées."
+    },
+    {
+      "slug": "traite-tordesillas-1494-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : Le traité de Tordesillas a été conclu au XXe siècle.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. Ce partage diplomatique reflète la compétition des puissances ibériques et ne représente pas un consentement des populations concernées."
+    },
+    {
+      "slug": "traite-tordesillas-1494-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel traité de 1494 fixe une ligne de partage entre les prétentions de la Castille et du Portugal ?",
+      "solution": {
+        "accepted_answers": [
+          "Traité de Tordesillas"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Traité de Tordesillas. Ce partage diplomatique reflète la compétition des puissances ibériques et ne représente pas un consentement des populations concernées."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

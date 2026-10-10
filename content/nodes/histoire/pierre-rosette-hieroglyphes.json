@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.0",
+  "slug": "pierre-rosette-hieroglyphes",
+  "title": "Pierre de Rosette",
+  "domain": "Histoire",
+  "theme": "Histoire",
+  "chapter": "Notions fondamentales",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "La pierre de Rosette a contribué au déchiffrement des hiéroglyphes grâce à un texte inscrit en plusieurs écritures.",
+  "explanation": "Elle présente notamment des inscriptions hiéroglyphiques, démotiques et grecques, utiles aux travaux de Champollion.",
+  "context": "Cette notion aide à interpréter des phénomènes et des situations concrètes.",
+  "why_it_matters": "Une distinction précise évite les confusions dans l'apprentissage.",
+  "key_points": [
+    "Elle présente notamment des inscriptions hiéroglyphiques, démotiques et grecques, utiles aux travaux de Champollion.",
+    "La pierre de Rosette a contribué au déchiffrement des hiéroglyphes grâce à un texte inscrit en plusieurs écritures dans un cadre bien défini.",
+    "La question de contrôle porte sur un fait clairement identifiable."
+  ],
+  "sources": [
+    {
+      "title": "Référence documentaire à vérifier avant approbation",
+      "publisher": "www.britishmuseum.org",
+      "url": "https://www.britishmuseum.org/collection/object/Y_EA24",
+      "accessed_at": "2026-10-10"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "pierre-rosette-hieroglyphes-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Quel objet découvert en 1799 a aidé à déchiffrer les hiéroglyphes égyptiens ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Code Hammurabi"
+        },
+        {
+          "id": "b",
+          "text": "Table de Peutinger"
+        },
+        {
+          "id": "c",
+          "text": "Pierre de Rosette"
+        },
+        {
+          "id": "d",
+          "text": "Papyrus Rhind"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "c"
+      },
+      "correction": "Réponse attendue : Pierre de Rosette. Elle présente notamment des inscriptions hiéroglyphiques, démotiques et grecques, utiles aux travaux de Champollion."
+    },
+    {
+      "slug": "pierre-rosette-hieroglyphes-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : La pierre de Rosette comporte également une inscription en grec.",
+      "solution": {
+        "correct": true
+      },
+      "correction": "Vrai. Elle présente notamment des inscriptions hiéroglyphiques, démotiques et grecques, utiles aux travaux de Champollion."
+    },
+    {
+      "slug": "pierre-rosette-hieroglyphes-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel objet découvert en 1799 a aidé à déchiffrer les hiéroglyphes égyptiens ?",
+      "solution": {
+        "accepted_answers": [
+          "Pierre de Rosette"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Pierre de Rosette. Elle présente notamment des inscriptions hiéroglyphiques, démotiques et grecques, utiles aux travaux de Champollion."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

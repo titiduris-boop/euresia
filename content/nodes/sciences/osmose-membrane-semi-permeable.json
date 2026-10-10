@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.0",
+  "slug": "osmose-membrane-semi-permeable",
+  "title": "Osmose",
+  "domain": "Sciences",
+  "theme": "Sciences",
+  "chapter": "Notions fondamentales",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "L'osmose est le mouvement net d'eau à travers une membrane sélectivement perméable, sous l'effet d'une différence de potentiel chimique de l'eau.",
+  "explanation": "L'eau traverse une membrane selon le gradient de potentiel chimique; la membrane n'a pas besoin de laisser passer les solutés.",
+  "context": "Cette notion aide à interpréter des phénomènes et des situations concrètes.",
+  "why_it_matters": "Une distinction précise évite les confusions dans l'apprentissage.",
+  "key_points": [
+    "L'eau traverse une membrane selon le gradient de potentiel chimique.",
+    "L'osmose est le mouvement net d'eau à travers une membrane sélectivement perméable, sous l'effet d'une différence de potentiel chimique de l'eau dans un cadre bien défini.",
+    "La question de contrôle porte sur un fait clairement identifiable."
+  ],
+  "sources": [
+    {
+      "title": "Référence documentaire à vérifier avant approbation",
+      "publisher": "www.britannica.com",
+      "url": "https://www.britannica.com/science/osmosis",
+      "accessed_at": "2026-10-10"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "osmose-membrane-semi-permeable-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "Quel phénomène décrit le passage net d'eau à travers une membrane sélective ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Diffusion"
+        },
+        {
+          "id": "b",
+          "text": "Osmose"
+        },
+        {
+          "id": "c",
+          "text": "Conduction"
+        },
+        {
+          "id": "d",
+          "text": "Photosynthèse"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "b"
+      },
+      "correction": "Réponse attendue : Osmose. L'eau traverse une membrane selon le gradient de potentiel chimique; la membrane n'a pas besoin de laisser passer les solutés."
+    },
+    {
+      "slug": "osmose-membrane-semi-permeable-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : L'osmose exige que tous les solutés traversent la membrane.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. L'eau traverse une membrane selon le gradient de potentiel chimique; la membrane n'a pas besoin de laisser passer les solutés."
+    },
+    {
+      "slug": "osmose-membrane-semi-permeable-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "Quel phénomène décrit le passage net d'eau à travers une membrane sélective ?",
+      "solution": {
+        "accepted_answers": [
+          "Osmose"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Osmose. L'eau traverse une membrane selon le gradient de potentiel chimique; la membrane n'a pas besoin de laisser passer les solutés."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}

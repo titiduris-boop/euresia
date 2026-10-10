@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.0",
+  "slug": "effet-coriolis-hemispheres",
+  "title": "Effet de Coriolis",
+  "domain": "Géographie",
+  "theme": "Géographie",
+  "chapter": "Notions fondamentales",
+  "knowledge_type": "CONCEPT",
+  "difficulty": 3,
+  "importance": 4,
+  "core_idea": "Dans le référentiel terrestre en rotation, les déplacements à grande échelle sont déviés vers la droite dans l'hémisphère Nord et vers la gauche dans l'hémisphère Sud.",
+  "explanation": "L'effet de Coriolis intervient dans les mouvements atmosphériques et océaniques, sans déterminer seul la direction des vents.",
+  "context": "Cette notion aide à interpréter des phénomènes et des situations concrètes.",
+  "why_it_matters": "Une distinction précise évite les confusions dans l'apprentissage.",
+  "key_points": [
+    "L'effet de Coriolis intervient dans les mouvements atmosphériques et océaniques, sans déterminer seul la direction des vents.",
+    "Dans le référentiel terrestre en rotation, les déplacements à grande échelle sont déviés vers la droite dans l'hémisphère Nord et vers la gauche dans l'hémisphère Sud dans un cadre bien défini.",
+    "La question de contrôle porte sur un fait clairement identifiable."
+  ],
+  "sources": [
+    {
+      "title": "Référence documentaire à vérifier avant approbation",
+      "publisher": "www.britannica.com",
+      "url": "https://www.britannica.com/science/Coriolis-force",
+      "accessed_at": "2026-10-10"
+    }
+  ],
+  "interactions": [
+    {
+      "slug": "effet-coriolis-hemispheres-qcm",
+      "type": "QCM",
+      "difficulty": 2,
+      "prompt": "De quel côté sont déviés les déplacements par l'effet de Coriolis dans l'hémisphère Nord ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Gauche"
+        },
+        {
+          "id": "b",
+          "text": "Droite"
+        },
+        {
+          "id": "c",
+          "text": "Vers le sol"
+        },
+        {
+          "id": "d",
+          "text": "Toujours vers l'est"
+        }
+      ],
+      "solution": {
+        "correct_option_id": "b"
+      },
+      "correction": "Réponse attendue : Droite. L'effet de Coriolis intervient dans les mouvements atmosphériques et océaniques, sans déterminer seul la direction des vents."
+    },
+    {
+      "slug": "effet-coriolis-hemispheres-vrai-faux",
+      "type": "TRUE_FALSE",
+      "difficulty": 2,
+      "prompt": "Vrai ou faux : La déviation de Coriolis s'exerce du même côté dans les deux hémisphères.",
+      "solution": {
+        "correct": false
+      },
+      "correction": "Faux. L'effet de Coriolis intervient dans les mouvements atmosphériques et océaniques, sans déterminer seul la direction des vents."
+    },
+    {
+      "slug": "effet-coriolis-hemispheres-reponse-courte",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": "De quel côté sont déviés les déplacements par l'effet de Coriolis dans l'hémisphère Nord ?",
+      "solution": {
+        "accepted_answers": [
+          "Droite"
+        ],
+        "answer_kind": "term"
+      },
+      "correction": "Réponse attendue : Droite. L'effet de Coriolis intervient dans les mouvements atmosphériques et océaniques, sans déterminer seul la direction des vents."
+    }
+  ],
+  "editorial_review": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_at": null
+  }
+}
