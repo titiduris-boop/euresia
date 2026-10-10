@@ -4,11 +4,11 @@
 
 Statuts : **CONSERVER** = objectifs évalués distincts dans les questions libres ; **REVOIR** = fort recouvrement conceptuel ou autre ambiguïté, différencier et vérifier toutes les interactions ; **DOUBLON** = question ou fait évalué identique/quasi identique, ne pas approuver la nouvelle fiche telle quelle.
 
-**Synthèse : 33 CONSERVER, 9 REVOIR, 9 DOUBLON ; 52/52 examinés.** Il s'agit d'une première décision sur la duplication des *faits évalués*, **pas d'une validation éditoriale générale ou d'une vérification des sources**. Les fiches en `pending` le restent.
+**Synthèse : 33 CONSERVER, 10 REVOIR (dont 1 initialement « différencier »), 9 DOUBLON ; 52/52 examinés.** Il s'agit d'une première décision sur la duplication des *faits évalués*, **pas d'une validation éditoriale générale ou d'une vérification des sources**. Les fiches en `pending` le restent.
 
 | # | Couple de fiches | Décision | Justification |
 |---:|---|---|---|
-| 1 | `avantage-comparatif-specialisation` / `avantage-comparatif` | **DIFFERENCIER** | Coût d'opportunité et Ricardo : questions différentes, même notion |
+| 1 | `avantage-comparatif-specialisation` / `avantage-comparatif` | **REVOIR** | Coût d'opportunité et Ricardo : questions différentes, même notion |
 | 2 | `banque-centrale-politique-monetaire` / `taux-directeurs-banque-centrale` | **CONSERVER** | Taux directeurs versus BCE |
 | 3 | `bien-public-non-rival-non-excluable` / `biens-publics-rivalite-exclusion` | **REVOIR** | Même définition d'un bien public pur, propriétés différentes |
 | 4 | `chomage-taux-activite-emploi` / `taux-chomage-population-active` | **DOUBLON** | Dénominateur population active évalué deux fois |
