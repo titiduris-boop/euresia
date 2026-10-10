@@ -23,6 +23,24 @@
       "title": "Infographie — Les fonctions du préfet",
       "url": "https://www.vie-publique.fr/infographie/293368-infographie-quelles-sont-les-fonctions-du-prefet",
       "accessed_at": "2026-10-10"
+    },
+    {
+      "title": "Contrôle de légalité - procédure préfectorale",
+      "publisher": "DGCL",
+      "url": "https://www.collectivites-locales.gouv.fr/connaitre-les-acteurs-et-les-institutions/controle-de-legalite/procedure-prefectorale",
+      "accessed_at": "2026-10-10"
+    },
+    {
+      "title": "Le maire, chef de l'administration municipale",
+      "publisher": "DGCL",
+      "url": "https://www.collectivites-locales.gouv.fr/connaitre-les-acteurs-et-les-institutions/elus-locaux/le-maire/le-maire-chef-de-ladministration-municipale",
+      "accessed_at": "2026-10-10"
+    },
+    {
+      "title": "Le maire, agent de l'État",
+      "publisher": "DGCL",
+      "url": "https://www.collectivites-locales.gouv.fr/connaitre-les-acteurs-et-les-institutions/elus-locaux/le-maire/le-maire-agent-de-letat",
+      "accessed_at": "2026-10-10"
     }
   ],
   "interactions": [
@@ -58,24 +76,25 @@
       "slug": "administration-prefet-maire-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Le préfet représente l’État dans le territoire départemental ou régional, tandis que le maire dirige l’administration communale et exerce aussi certaines fonctions au nom de l’État.",
+      "prompt": "Le maire exerce des fonctions au nom de sa commune, mais aussi certaines attributions en tant qu'agent de l'État.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Le préfet veille notamment à la mise en œuvre des politiques de l’État et au contrôle de légalité prévu par la loi. Le maire exécute les décisions du conseil municipal, gère les services communaux et exerce des pouvoirs de police administrative dans les limites légales."
+      "correction": "Vrai. Outre la gestion communale, le maire exerce des attributions au nom de l'État, notamment comme officier de l'état civil."
     },
     {
       "slug": "administration-prefet-maire-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "En France, quel représentant de l’État assure notamment le contrôle de légalité des actes locaux ?",
+      "prompt": "Qui est chargé de l'administration municipale en France ?",
       "solution": {
         "accepted_answers": [
-          "Préfet"
+          "maire",
+          "le maire"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Préfet. Le préfet veille notamment à la mise en œuvre des politiques de l’État et au contrôle de légalité prévu par la loi. Le maire exécute les décisions du conseil municipal, gère les services communaux et exerce des pouvoirs de police administrative dans les limites légales."
+      "correction": "Le maire est chargé de l'administration municipale, dans le respect des compétences et contrôles prévus par la loi."
     }
   ],
   "editorial_review": {
