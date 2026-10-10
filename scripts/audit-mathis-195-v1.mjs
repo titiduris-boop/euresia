@@ -13,7 +13,8 @@ const baseline = 'origin/main';
 const reportPath = 'scripts/audits/mathis-195-v1.json';
 const rel = file => path.relative(process.cwd(), file).replaceAll('\\', '/');
 const git = args => execFileSync('git', args, { encoding: 'utf8' });
-assert.equal(git(['branch', '--show-current']).trim(), 'content/mathis-195-knowledge-v1');
+const checkoutBranch = git(['branch', '--show-current']).trim();
+assert.ok(checkoutBranch === 'content/mathis-195-knowledge-v1' || (process.env.GITHUB_ACTIONS === 'true' && process.env.GITHUB_HEAD_REF === 'content/mathis-195-knowledge-v1'), 'Expected Mathis branch or its PR CI checkout');
 const historicalPaths = git(['ls-tree', '-r', '--name-only', baseline, 'content/nodes']).trim().split('\n');
 assert.equal(historicalPaths.length, 105, 'Expected the 105 historical nodes on origin/main');
 for (const file of historicalPaths) {
