@@ -24,3 +24,21 @@ Pour chaque nouvelle fiche, conserver **au moins une source directement pertinen
 - **Aucune nouvelle fiche n'est encore suffisamment traçable pour être globalement déclarée approuvée** sur la seule base du rapport existant.
 
 La mise en production généralisée demeure bloquée par cette vérification éditoriale ; ne pas déplacer arbitrairement toutes les fiches vers `approved`.
+
+## Vérification spécifique des 9 remplacements (10 octobre 2026)
+
+Les neuf fiches de remplacement possèdent désormais une référence précise et consultable, contre leurs anciennes URL génériques/non accessibles :
+
+| Fiche | Référence éditoriale |
+|---|---|
+| Osmose | OpenStax Biology 2e, 5.2 Passive Transport |
+| Effet Doppler | NASA JPL, Exploring the Doppler Effect With NASA |
+| Mitose | NIH NHGRI, Talking Glossary of Genetic Terms |
+| Traité de Tordesillas | UNESCO Memory of the World, Treaty of Tordesillas |
+| Pierre de Rosette | British Museum, Everything you ever wanted to know about the Rosetta Stone |
+| Effet de Coriolis | NOAA, The Coriolis Effect |
+| Fugue musicale | Open Music Theory, High Baroque Fugal Exposition |
+| Habeas corpus | Cornell Law School, Legal Information Institute |
+| Coût marginal | OpenStax Principles of Microeconomics 2e, 7.3 Costs in the Short Run |
+
+Ces neuf pages ont été retrouvées via la recherche documentaire et leur contenu descriptif confronte les affirmations centrales. **Les 186 fiches Mathis conservées ne sont pas automatiquement couvertes par cette vérification.**
