@@ -1,0 +1,37 @@
+name: Eurésia stability 300 catalog / bounded Supabase reads
+on:
+  pull_request:
+    paths:
+      - 'lib/learning/session-candidates-v1.ts'
+      - 'lib/learning/supabase-batched-ids-v1.ts'
+      - 'content/trainable-knowledge-catalog-v1.json'
+      - 'scripts/test-session-candidates-batching-v1.mts'
+      - 'scripts/test-trainable-knowledge-v1.mjs'
+      - 'scripts/test-knowledge-v1.mts'
+      - '.github/workflows/stability-catalog-300-v1.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci
+      - run: |
+          node scripts/test-session-candidates-batching-v1.mts
+          node scripts/audit-trainable-knowledge-v1.mjs
+          node scripts/test-trainable-knowledge-v1.mjs
+          node scripts/test-session-lifecycle-v1.mts
+          node scripts/test-review-session-v1.mts
+          node scripts/test-knowledge-v1.mts
+          node scripts/test-home-v1.mts
+          node scripts/test-brain-v1.mts
+          node scripts/test-player-progression-v1.mts
+          node scripts/test-social-ui-v2.mts
+          node scripts/test-daily-challenge-v1.mts
+      - run: npm run lint
