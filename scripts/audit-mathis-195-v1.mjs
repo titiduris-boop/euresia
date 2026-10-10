@@ -102,7 +102,15 @@ let previous = fs.existsSync(reportPath) ? JSON.parse(fs.readFileSync(reportPath
 const initial = previous?.initial ?? summary;
 if (!process.argv.includes('--initial')) {
   for (const { content: n } of fresh) {
-    assert.deepEqual(n.editorial_review, { status: 'pending', reviewed_by: null, reviewed_at: null });
+    const review = n.editorial_review;
+    if (review.status === 'pending') {
+      assert.deepEqual(review, { status: 'pending', reviewed_by: null, reviewed_at: null });
+    } else {
+      assert.equal(review.status, 'approved', n.slug + ': invalid editorial status');
+      assert.ok(typeof review.reviewed_by === 'string' && review.reviewed_by.trim().length >= 3,
+        n.slug + ': approved review needs identifiable reviewer');
+      assert.match(review.reviewed_at, /^\d{4}-\d{2}-\d{2}$/, n.slug + ': approved review needs ISO date');
+    }
     assert.deepEqual(n.interactions.map(i => i.type).sort(), ['QCM', 'SHORT_ANSWER', 'TRUE_FALSE']);
     for (const i of n.interactions.filter(i => i.type === 'SHORT_ANSWER')) {
       for (const answer of i.solution.accepted_answers ?? []) assert.equal(gradeShortAnswer(answer, i.solution).isCorrect, true, `${i.slug}: rejected approved variant`);
@@ -117,8 +125,9 @@ if (!process.argv.includes('--initial')) {
   for (const { file } of fresh) assert.equal(/[\t ]+$/m.test(fs.readFileSync(file, 'utf8')), false, `Trailing whitespace: ${rel(file)}`);
   assert.equal(errors.length, 0, 'Content still has validation errors');
 }
+const approvedNew = fresh.filter(e => e.content.editorial_review.status === 'approved').length;
 const report = { version: '1.0', baseline, baselineCommit: git(['rev-parse', baseline]).trim(),
-  editorialApproval: false, initial, initialFiles: previous?.initialFiles ?? previous?.files ?? files,
+  editorialApproval: approvedNew === fresh.length, approvedNew, pendingNew: fresh.length - approvedNew, initial, initialFiles: previous?.initialFiles ?? previous?.files ?? files,
   initialSources: previous?.initialSources ?? previous?.sourcesToVerify ?? sourceInventory,
   current: summary, historicalFilesUnchanged: true, answerVariants, editorialCautions,
   exactDuplicates: overlaps.filter(o => o.kind === 'exact-core-idea'), semanticCandidates: overlaps,
@@ -127,7 +136,7 @@ fs.mkdirSync(path.dirname(reportPath), { recursive: true });
 fs.writeFileSync(reportPath, JSON.stringify(report, null, 2) + '\n');
 const markdown = [
   '# Mathis — lot initial de 195 fiches : préparation éditoriale V1', '',
-  `**Aucune approbation éditoriale. Les ${fresh.length} fiches restantes restent pending.**`, '',
+  `**État éditorial courant : ${approvedNew} approuvées, ${fresh.length - approvedNew} en attente sur ${fresh.length} nouvelles fiches.**`, '',
   `Référence locale : ${baseline} (${report.baselineCommit}). Les 105 fichiers historiques sont inchangés (comparaison Git tenant compte des fins de ligne Windows).`, '',
   `Erreurs initiales : ${initial.validationErrors}. Erreurs actuelles : ${summary.validationErrors}. Fiches techniquement conformes : ${summary.technicallyConformant}/${entries.length}.`, '',
   '## Erreurs initiales par catégorie', '',
@@ -142,7 +151,7 @@ const markdown = [
   'La référence INSEE c1350, qui décrit les impôts en capital, a été remplacée dans la seule nouvelle fiche concernée par https://www.insee.fr/fr/information/2549709 (consultée le 2026-10-10).', '',
   'Les variantes explicites sont documentées dans answerVariants. Aucune tolérance de faute n’est activée automatiquement pour des fiches non revues. Les nombres, dates et noms conservent leurs protections V1.6.', '',
   `## Liste des ${fresh.length} fiches à relire / fichiers préparés`, '',
-  ...files.map(f => `- ${f.file} — pending`), '',
+  ...files.map(f => `- ${f.file} — ${fresh.find(e => rel(e.file) === f.file)?.content.editorial_review.status ?? 'unknown'}`), '',
 ].join('\n');
 fs.writeFileSync('scripts/audits/mathis-195-v1.md', markdown);
 console.log(JSON.stringify({ ...summary, semanticCandidates: overlaps.length, suppliedSourcesToVerify: sourceInventory.length, report: reportPath }, null, 2));
