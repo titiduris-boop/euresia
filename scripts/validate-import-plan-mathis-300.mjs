@@ -28,14 +28,20 @@ const plans = [];
 for (const node of nodes) {
   const interactions = node.interactions ?? [];
   assert.equal(interactions.length, 3, `${node.slug}: expected 3 interactions`);
-  assert.deepEqual(interactions.map(i => i.type).sort(),
-    ['QCM', 'SHORT_ANSWER', 'TRUE_FALSE'], `${node.slug}: wrong interaction kinds`);
-  const qcm = interactions.find(i => i.type === 'QCM');
-  assert.equal(qcm.options.filter(i => i.id === qcm.solution.correct_option_id).length, 1,
-    `${node.slug}: invalid QCM solution mapping`);
-  const short = interactions.find(i => i.type === 'SHORT_ANSWER');
-  assert.ok(short.solution.accepted_answers.length >= 1,
-    `${node.slug}: short-answer accepted answers missing`);
+  if (node.editorial_review?.status === 'pending') {
+    // New Mathis nodes must provide each of the three interaction types.
+    // Historical approved nodes may legitimately use multiple QCM, e.g. sxsw-festival.
+    assert.deepEqual(interactions.map(i => i.type).sort(),
+      ['QCM', 'SHORT_ANSWER', 'TRUE_FALSE'], `${node.slug}: wrong pending interaction kinds`);
+  }
+  for (const qcm of interactions.filter(i => i.type === 'QCM')) {
+    assert.equal(qcm.options.filter(i => i.id === qcm.solution.correct_option_id).length, 1,
+      `${node.slug}: invalid QCM solution mapping`);
+  }
+  for (const short of interactions.filter(i => i.type === 'SHORT_ANSWER')) {
+    assert.ok(short.solution.accepted_answers.length >= 1,
+      `${node.slug}: short-answer accepted answers missing`);
+  }
   assert.ok(node.sources?.length >= 1, `${node.slug}: missing sources`);
   const state = node.editorial_review?.status;
   assert.ok(state === 'pending' || state === 'approved',
