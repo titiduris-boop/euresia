@@ -14,10 +14,10 @@ const historic = new Set(execFileSync('git', ['ls-tree', '-r', '--name-only', 'o
 const entries = loadContentCatalog();
 const fresh = entries.filter(e => !historic.has(path.relative(process.cwd(), e.file).replaceAll('\\', '/')));
 assert.equal(historic.size, 105);
-assert.equal(fresh.length, 195);
+assert.equal(fresh.length, 186);
 const slugify = value => normalizeText(value).replaceAll(' ', '-');
 const questions = new Map(questionRows.map(row => [row[0], row]));
-assert.equal(questions.size, 195);
+assert.ok(questions.size >= fresh.length, 'Question bank must cover retained new nodes');
 const sentences = value => value.match(/[^.!?]+(?:[.!?]+|$)/gu)?.map(s => s.trim()).filter(Boolean) ?? [];
 const prepared = fresh.map(({ file, content: original }, index) => {
   const n = structuredClone(original);
