@@ -2,6 +2,7 @@ import "server-only";
 import { trustedDomainRatingV1 } from "@/lib/learning/domain-rating-trust-v1";
 import type { MissionCandidateV1 } from "@/lib/learning/session-planner-v1";
 import { createAdminClient } from "@/lib/supabase/admin";
+import { selectInBatchesV1 } from "./supabase-batched-ids-v1";
 
 type AdminClient = ReturnType<typeof createAdminClient>;
 const RECENT_MISSION_DAYS = 7;
@@ -21,238 +22,54 @@ export async function loadEditorialMissionCandidates({
   now: Date;
 }) {
   // ==========================================================
-  // 1. Validated Missions
+  // 1–4. Validated catalog (bounded PostgREST URLs + explicit pagination)
   // ==========================================================
 
-  const {
-    data: missions,
-    error: missionsError,
-  } =
-    await admin
-      .from(
-        "missions",
-      )
-      .select(
-        `
-          id,
-          slug,
-          chapter_id,
-          estimated_duration_seconds
-        `,
-      )
-      .eq(
-        "validation_status",
-        "validated",
-      );
-
-  if (
-    missionsError ||
-    !missions
-  ) {
-    throw (
-      missionsError ??
-      new Error(
-        "Unable to load Missions",
-      )
-    );
+  // PostgREST exposes at most 1,000 rows per request by default.
+  // Pagination is independent of the number of approved missions.
+  const missions: Array<{ id: string; slug: string; chapter_id: string; estimated_duration_seconds: number | null }> = [];
+  const missionPageSize = 500;
+  for (let from = 0; ; from += missionPageSize) {
+    const { data, error } = await admin.from("missions")
+      .select("id,slug,chapter_id,estimated_duration_seconds")
+      .eq("validation_status", "validated")
+      .order("id", { ascending: true })
+      .range(from, from + missionPageSize - 1);
+    if (error || !data) throw error ?? new Error("Unable to load Missions");
+    missions.push(...data);
+    if (data.length < missionPageSize) break;
   }
+  if (!missions.length) return [];
 
-  if (
-    missions.length === 0
-  ) {
-    return [];
-  }
+  const missionIds = missions.map(mission => mission.id);
+  // 301 validated missions currently require 903 interaction lookups.
+  // A single .in() for all 903 identifiers produces >35 KB URLs and HTTP 400.
+  // Each batch is independently bounded and fails closed on any error.
+  const steps = await selectInBatchesV1(missionIds, batch => admin
+    .from("mission_steps")
+    .select("mission_id,position,role,interaction_id")
+    .in("mission_id", batch)
+    .not("interaction_id", "is", null)
+    .order("position", { ascending: true }));
 
-  const missionIds =
-    missions.map(
-      (mission) =>
-        mission.id,
-    );
+  const interactionIds = unique(steps.map(step => step.interaction_id)
+    .filter((value): value is string => typeof value === "string"));
+  if (!interactionIds.length) return [];
 
-  // ==========================================================
-  // 2. Interactive Mission steps
-  // ==========================================================
+  const interactions = await selectInBatchesV1(interactionIds, batch => admin
+    .from("interactions")
+    .select("id,knowledge_node_id,validation_status")
+    .in("id", batch)
+    .eq("validation_status", "validated"));
+  const interactionMap = new Map(interactions.map(interaction => [interaction.id, interaction]));
 
-  const {
-    data: steps,
-    error: stepsError,
-  } =
-    await admin
-      .from(
-        "mission_steps",
-      )
-      .select(
-        `
-          mission_id,
-          position,
-          role,
-          interaction_id
-        `,
-      )
-      .in(
-        "mission_id",
-        missionIds,
-      )
-      .not(
-        "interaction_id",
-        "is",
-        null,
-      )
-      .order(
-        "position",
-        {
-          ascending: true,
-        },
-      );
-
-  if (
-    stepsError ||
-    !steps
-  ) {
-    throw (
-      stepsError ??
-      new Error(
-        "Unable to load Mission steps",
-      )
-    );
-  }
-
-  const interactionIds =
-    unique(
-      steps
-        .map(
-          (step) =>
-            step
-              .interaction_id,
-        )
-        .filter(
-          (
-            value,
-          ): value is string =>
-            typeof value ===
-            "string",
-        ),
-    );
-
-  if (
-    interactionIds.length ===
-    0
-  ) {
-    return [];
-  }
-
-  // ==========================================================
-  // 3. Validated interactions
-  // ==========================================================
-
-  const {
-    data: interactions,
-    error:
-      interactionsError,
-  } =
-    await admin
-      .from(
-        "interactions",
-      )
-      .select(
-        `
-          id,
-          knowledge_node_id,
-          validation_status
-        `,
-      )
-      .in(
-        "id",
-        interactionIds,
-      )
-      .eq(
-        "validation_status",
-        "validated",
-      );
-
-  if (
-    interactionsError ||
-    !interactions
-  ) {
-    throw (
-      interactionsError ??
-      new Error(
-        "Unable to load interactions",
-      )
-    );
-  }
-
-  const interactionMap =
-    new Map(
-      interactions.map(
-        (interaction) => [
-          interaction.id,
-          interaction,
-        ],
-      ),
-    );
-
-  const nodeIds =
-    unique(
-      interactions.map(
-        (interaction) =>
-          interaction
-            .knowledge_node_id,
-      ),
-    );
-
-  // ==========================================================
-  // 4. Validated Knowledge Nodes
-  // ==========================================================
-
-  const {
-    data: nodes,
-    error: nodesError,
-  } =
-    await admin
-      .from(
-        "knowledge_nodes",
-      )
-      .select(
-        `
-          id,
-          slug,
-          chapter_id,
-          base_difficulty,
-          importance,
-          validation_status
-        `,
-      )
-      .in(
-        "id",
-        nodeIds,
-      )
-      .eq(
-        "validation_status",
-        "validated",
-      );
-
-  if (
-    nodesError ||
-    !nodes
-  ) {
-    throw (
-      nodesError ??
-      new Error(
-        "Unable to load Knowledge Nodes",
-      )
-    );
-  }
-
-  const nodeMap =
-    new Map(
-      nodes.map(
-        (node) => [
-          node.id,
-          node,
-        ],
-      ),
-    );
+  const nodeIds = unique(interactions.map(interaction => interaction.knowledge_node_id));
+  const nodes = await selectInBatchesV1(nodeIds, batch => admin
+    .from("knowledge_nodes")
+    .select("id,slug,chapter_id,base_difficulty,importance,validation_status")
+    .in("id", batch)
+    .eq("validation_status", "validated"));
+  const nodeMap = new Map(nodes.map(node => [node.id, node]));
 
   // ==========================================================
   // 5. Keep only canonical editorial Missions
@@ -372,50 +189,21 @@ export async function loadEditorialMissionCandidates({
     );
 
   const [
-    { data: chapters, error: chaptersError },
-    { data: states, error: statesError },
+    chapters,
+    states,
     { data: preferences, error: preferencesError },
     { data: domainRatings, error: domainRatingsError },
     recentHistory,
   ] = await Promise.all([
-    admin
-      .from(
-        "chapters",
-      )
-      .select(
-        `
-          id,
-          theme_id
-        `,
-      )
-      .in(
-        "id",
-        chapterIds,
-      ),
-    admin
-      .from(
-        "user_knowledge_states",
-      )
-      .select(
-        `
-          knowledge_node_id,
-          mastery,
-          confidence,
-          current_state,
-          next_review_at,
-          last_seen_at,
-          successful_reviews,
-          failed_reviews
-        `,
-      )
-      .eq(
-        "user_id",
-        userId,
-      )
-      .in(
-        "knowledge_node_id",
-        editorialNodeIds,
-      ),
+    selectInBatchesV1(chapterIds, batch => admin
+      .from("chapters")
+      .select("id,theme_id")
+      .in("id", batch)),
+    selectInBatchesV1(editorialNodeIds, batch => admin
+      .from("user_knowledge_states")
+      .select("knowledge_node_id,mastery,confidence,current_state,next_review_at,last_seen_at,successful_reviews,failed_reviews")
+      .eq("user_id", userId)
+      .in("knowledge_node_id", batch)),
     admin
       .from(
         "user_domain_preferences",
@@ -484,18 +272,6 @@ export async function loadEditorialMissionCandidates({
     })(),
   ]);
 
-  if (
-    chaptersError ||
-    !chapters
-  ) {
-    throw (
-      chaptersError ??
-      new Error(
-        "Unable to load Chapters",
-      )
-    );
-  }
-
   const chapterMap =
     new Map(
       chapters.map(
@@ -514,36 +290,10 @@ export async function loadEditorialMissionCandidates({
       ),
     );
 
-  const {
-    data: themes,
-    error: themesError,
-  } =
-    await admin
-      .from(
-        "themes",
-      )
-      .select(
-        `
-          id,
-          domain_id
-        `,
-      )
-      .in(
-        "id",
-        themeIds,
-      );
-
-  if (
-    themesError ||
-    !themes
-  ) {
-    throw (
-      themesError ??
-      new Error(
-        "Unable to load Themes",
-      )
-    );
-  }
+  const themes = await selectInBatchesV1(themeIds, batch => admin
+    .from("themes")
+    .select("id,domain_id")
+    .in("id", batch));
 
   const themeMap =
     new Map(
@@ -558,12 +308,6 @@ export async function loadEditorialMissionCandidates({
   // ==========================================================
   // 7. Player Knowledge States
   // ==========================================================
-
-  if (
-    statesError
-  ) {
-    throw statesError;
-  }
 
   const stateMap =
     new Map(
