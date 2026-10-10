@@ -58,11 +58,11 @@
       "slug": "osmose-membrane-semi-permeable-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : L'osmose exige que tous les solutés traversent la membrane.",
+      "prompt": "Vrai ou faux : À pression égale, l'eau tend à traverser une membrane sélective vers le compartiment le plus concentré en solutés non diffusibles.",
       "solution": {
-        "correct": false
+        "correct": true
       },
-      "correction": "Faux. L'eau traverse une membrane selon le gradient de potentiel chimique; la membrane n'a pas besoin de laisser passer les solutés."
+      "correction": "Vrai. L'eau tend à passer vers le milieu le plus concentré en solutés qui ne traversent pas la membrane, à pression égale."
     },
     {
       "slug": "osmose-membrane-semi-permeable-reponse-courte",
