@@ -34,4 +34,6 @@ jobs:
           node scripts/test-player-progression-v1.mts
           node scripts/test-social-ui-v2.mts
           node scripts/test-daily-challenge-v1.mts
-      - run: npm run lint
+      - run: |
+          npm run lint
+          npx tsc --noEmit
