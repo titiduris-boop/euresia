@@ -14,7 +14,7 @@ const historic = new Set(execFileSync('git', ['ls-tree', '-r', '--name-only', 'o
 const entries = loadContentCatalog();
 const fresh = entries.filter(e => !historic.has(path.relative(process.cwd(), e.file).replaceAll('\\', '/')));
 assert.equal(historic.size, 105);
-assert.equal(fresh.length, 186);
+assert.equal(fresh.length, 195);
 const slugify = value => normalizeText(value).replaceAll(' ', '-');
 const questions = new Map(questionRows.map(row => [row[0], row]));
 assert.ok(questions.size >= fresh.length, 'Question bank must cover retained new nodes');
@@ -25,7 +25,7 @@ const prepared = fresh.map(({ file, content: original }, index) => {
   n.slug = slugify(n.slug);
   n.interactions.forEach(i => { i.slug = slugify(i.slug); });
   const row = questions.get(n.slug);
-  assert.ok(row, `Missing explicit question: ${n.slug}`);
+  if (!row) { assert.ok(n.interactions.some(i => i.type === 'SHORT_ANSWER' && i.solution?.accepted_answers?.length), `Missing explicit question: ${n.slug}`); return { file, originalFile: file, content: n }; }
   const [, prompt, canonical, ...rest] = row;
   const distractors = rest.slice(0, 3), kind = rest[3] ?? 'term';
   const short = n.interactions.find(i => i.type === 'SHORT_ANSWER');
