@@ -497,11 +497,11 @@ const item =
               .length > 0
           : false;
 
-  async function submitAnswer() {
+  async function submitAnswer(unknownAnswer = false) {
     if (
       submitting || submitPending.current ||
       feedback ||
-      !hasAnswer
+      (!hasAnswer && !unknownAnswer)
     ) {
       return;
     }
@@ -534,7 +534,7 @@ const item =
     ) {
       answerPayload = {
         value:
-          shortAnswer,
+          unknownAnswer ? 'Je ne sais pas encore' : shortAnswer,
       };
     } else {
       setError(
@@ -683,7 +683,7 @@ const item =
           </div>
         </div>
 
-        <p className="text-sm text-muted-foreground">{kind === 'deep' ? '30 nouvelles questions pour affiner ton estimation, en complément de ton analyse initiale.' : 'Une première estimation dans les sept domaines, pas une mesure exhaustive de tes connaissances.'}</p>
+        <p className="text-sm text-muted-foreground">{kind === 'deep' ? '30 nouvelles questions pour affiner ton estimation, en complément de ton analyse initiale.' : 'On commence en douceur : 10 questions faciles pour découvrir tes connaissances. Ce n’est pas un examen !'}</p>
         <Button asChild variant="ghost" className="min-h-11"><Link href={kind === 'deep' ? '/protected/profile' : '/diagnostic/pause'}>Reprendre plus tard</Link></Button>
 
         {/* Question */}
@@ -874,6 +874,13 @@ const item =
               />
             )}
 
+            {kind === 'initial' && interactionType === 'short_answer' && !feedback && (
+              <Button type="button" variant="ghost" className="min-h-11 w-full"
+                disabled={submitting} onClick={() => void submitAnswer(true)}>
+                Je ne sais pas encore — découvrir la réponse
+              </Button>
+            )}
+
             {/* Feedback */}
 
             {feedback && (
@@ -882,7 +889,7 @@ const item =
                   {feedback.isCorrect ? <Check aria-hidden="true" className="size-5" /> : <X aria-hidden="true" className="size-5" />}
                   {feedback.isCorrect
                     ? "Bonne réponse"
-                    : "Pas tout à fait"}
+                    : kind === "initial" ? "Une notion à découvrir !" : "Pas tout à fait"}
                 </p>
 
                 {feedback.explanation && (

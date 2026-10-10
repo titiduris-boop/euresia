@@ -61,6 +61,7 @@ const concurrent=await Promise.all([startKind(),startKind()]);
 assert.equal(concurrent[0].item.id,concurrent[1].item.id);assert.equal(tables.diagnostic_runs.length,1);assert.equal(tables.diagnostic_items.length,10);
 assert.equal(new Set(tables.diagnostic_items.map(i=>i.domain_id)).size,7);
 assert.ok(new Set(tables.diagnostic_items.map(i=>i.target_difficulty)).size>1,'Initial difficulty is varied');
+assert.ok(tables.diagnostic_items.every(i=>Number(i.target_difficulty)<=2),'All new initial questions are beginner friendly');
 assert.doesNotMatch(JSON.stringify(concurrent),/accepted_answers|typo_tolerant_answers|mitochondrie|solution_payload/);
 const savedPlan=structuredClone(tables.diagnostic_items);
 assert.equal((await submit(request(bodyFor(concurrent[0],'   ')))).status,400);assert.equal(tables.attempts.length,0);
@@ -112,4 +113,16 @@ const migration=readFileSync('supabase/migrations/20261009160000_diagnostic_two_
 for(const g of groups)for(const member of g.members){assert.ok(migration.includes(member.slug));assert.ok(migration.includes(member.knownNodeIds[0]));}
 assert.match(migration,/security definer set search_path=''/i);assert.match(migration,/pg_advisory_xact_lock/);assert.match(migration,/revoke all on function[\s\S]+authenticated/);
 assert.match(migration,/Previously reserved knowledge/);assert.match(migration,/completed.*result_snapshot|result_snapshot.*completed/s);
+seed();
+const firstAccount=await startKind();
+const firstAccountQuestions=tables.diagnostic_items.map(i=>i.interaction_id);
+const repeatAccount=await startKind();
+assert.equal(repeatAccount.item.id,firstAccount.item.id,'Unanswered plan stays stable for same account');
+seed();
+state.user={id:'new-player-002'};
+const secondAccount=await startKind();
+const secondAccountQuestions=tables.diagnostic_items.map(i=>i.interaction_id);
+assert.equal(secondAccount.targetQuestionCount,10);
+assert.notDeepEqual(firstAccountQuestions,secondAccountQuestions,'Different accounts get different onboarding questions');
+assert.ok(tables.diagnostic_items.every(i=>Number(i.target_difficulty)<=2));
 console.log('PASS V1.6 two-stage HTTP: 10+30 SHORT_ANSWER, 7 domains, varied difficulty, persisted resume, concurrent starts/submits, blank rejection, first verdict, immutable results, ownership, legacy onboarding, insufficient content and registry parity');

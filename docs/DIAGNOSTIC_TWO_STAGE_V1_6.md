@@ -107,3 +107,28 @@ sont inchangés dans ce chantier. Le test de rendu V1.6 vérifie séparément la
 conservation des dix badges, des XP, de la série et du rating.
 Le test Missions normalise désormais CRLF avant son découpage de source,
 en conservant toutes les assertions existantes.
+
+
+## Ajustement du 10 octobre 2026 — accueil accessible (V1.7)
+
+Pour les **nouvelles analyses initiales uniquement**, les dix questions de
+réponse courte utilisent dorénavant uniquement des interactions validées de
+difficulté **1 ou 2 sur 5**. La couverture des sept domaines et l'interdiction
+de réutiliser une connaissance réservée restent obligatoires. Un catalogue
+insuffisant bloque proprement la génération au lieu d'imposer des questions
+de niveau 3–5.
+
+Le départage n'est plus l'identifiant fixe de la question : un mélange
+déterministe dérivé de l'identifiant du joueur varie les questions et, à
+préférence égale, l'ordre des domaines entre nouveaux comptes. Le plan
+complet reste enregistré atomiquement et ne change jamais en cas de reprise,
+double clic ou requêtes concurrentes. Aucune donnée joueur n'est recalculée.
+
+L'interface précise que ce n'est pas un examen et propose « Je ne sais pas
+encore » pour dévoiler la correction pédagogique sans bloquer l'avancée.
+La réponse est enregistrée comme inconnue (incorrecte), avec la logique
+existante du diagnostic, sans passe-droit de score.
+
+Les analyses approfondies (30 questions), les diagnostics antérieurs, les
+plans déjà créés, les réponses, ratings et historiques existants ne changent
+pas. Aucune migration ni import Supabase n'est nécessaire.
