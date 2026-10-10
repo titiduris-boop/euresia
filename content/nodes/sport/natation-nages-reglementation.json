@@ -8,7 +8,7 @@
   "knowledge_type": "CONCEPT",
   "difficulty": 3,
   "importance": 4,
-  "core_idea": "Les quatre nages de compétition sont le crawl en nage libre, le dos, la brasse et le papillon, avec des règles techniques propres à chacune.",
+  "core_idea": "En compétition, la nage libre est une catégorie d’épreuve où le crawl est généralement utilisé ; elle ne signifie pas que le crawl est obligatoire dans toutes les courses.",
   "explanation": "En nage libre, le nageur peut choisir sa nage, sauf dans certaines épreuves de quatre nages où le crawl est la nage restante. Les départs, virages et arrivées obéissent à des règles spécifiques, particulièrement strictes en brasse et en papillon.",
   "context": "Les règles techniques distinguent les styles et conditionnent la validité d’une performance.",
   "why_it_matters": "Les règles techniques distinguent les styles et conditionnent la validité d’une performance.",
@@ -70,11 +70,11 @@
       "slug": "natation-nages-reglementation-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Les quatre nages de compétition sont le crawl en nage libre, le dos, la brasse et le papillon, avec des règles techniques propres à chacune.",
+      "prompt": "Vrai ou faux : En nage libre, tous les nageurs ont l’obligation d’utiliser le crawl.",
       "solution": {
-        "correct": true
+        "correct": false
       },
-      "correction": "Vrai. En nage libre, le nageur peut choisir sa nage, sauf dans certaines épreuves de quatre nages où le crawl est la nage restante. Les départs, virages et arrivées obéissent à des règles spécifiques, particulièrement strictes en brasse et en papillon."
+      "correction": "Faux. La nage libre permet généralement de choisir sa nage. Le crawl est le plus performant et le plus employé, mais il n’est pas systématiquement imposé ; les épreuves individuelles de quatre nages et relais quatre nages prévoient des règles spécifiques."
     },
     {
       "slug": "natation-nages-reglementation-reponse-courte",
