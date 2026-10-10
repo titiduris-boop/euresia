@@ -8,7 +8,7 @@
   "knowledge_type": "CONCEPT",
   "difficulty": 3,
   "importance": 4,
-  "core_idea": "Un atome comprend un noyau composé de protons et de neutrons, entouré d’électrons ; son numéro atomique correspond au nombre de protons.",
+  "core_idea": "Un atome possède un noyau contenant des protons et, selon l’isotope, des neutrons, entouré d’électrons ; son numéro atomique est le nombre de protons.",
   "explanation": "Les atomes neutres ont autant d’électrons que de protons. Les isotopes d’un même élément possèdent le même nombre de protons mais un nombre de neutrons différent. Les électrons occupent des états quantifiés plutôt que des orbites planétaires classiques.",
   "context": "La structure atomique explique les éléments chimiques et de nombreuses propriétés de la matière.",
   "why_it_matters": "La structure atomique explique les éléments chimiques et de nombreuses propriétés de la matière.",
@@ -70,11 +70,11 @@
       "slug": "atome-noyau-electrons-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Un atome comprend un noyau composé de protons et de neutrons, entouré d’électrons ; son numéro atomique correspond au nombre de protons.",
+      "prompt": "Vrai ou faux : Le numéro atomique d’un élément correspond au nombre de protons dans son noyau.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Les atomes neutres ont autant d’électrons que de protons. Les isotopes d’un même élément possèdent le même nombre de protons mais un nombre de neutrons différent. Les électrons occupent des états quantifiés plutôt que des orbites planétaires classiques."
+      "correction": "Vrai. Le numéro atomique correspond au nombre de protons. Le noyau de l’hydrogène-1 ne contient aucun neutron, contrairement à la plupart des autres noyaux."
     },
     {
       "slug": "atome-noyau-electrons-reponse-courte",
