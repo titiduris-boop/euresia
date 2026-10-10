@@ -30,3 +30,13 @@ L'environnement GitHub accessible depuis l'assistant ne dispose pas d'un exécut
 
 ## Point de vigilance
 L'objectif `300` porte sur le nombre de fiches dans le Git, pas sur un nombre de fiches éditorialement approuvées ou jouables en production. Les scripts de préparation/audit ont été adaptés au total 300 et au lot nouveau 195 ; régénérer les artefacts d'audit après les tests et revoir les dix recouvrements restants.
+
+## Contrôles complémentaires du 10 octobre 2026
+
+- Neuf fiches de remplacement révisées : QCM et réponse libre portent désormais sur des faits différents, `key_points` sont spécifiques au sujet.
+- Contrôle statique des neuf nouvelles fiches par lecture du JSON : les neuf `explanation` contiennent au moins 100 caractères, chacune dispose de trois interactions et d'une source URL.
+- La fiche de la pierre de Rosette renvoie au British Museum, objet EA24 : **page source consultée et pertinente**, inscriptions hiéroglyphiques, démotiques et grecques. https://www.britishmuseum.org/collection/object/Y_EA24
+- Les huit liens Britannica des autres fiches n'ont **pas pu être ouverts avec l'outil de consultation** ; ne pas considérer ces sources comme vérifiées.
+- Ajout de `.github/workflows/content-mathis-300.yml` pour validation automatisée sur PR : contrôle des JSON, qualité, correcteur et scripts du lot.
+- Aucun run GitHub Actions constaté après création du workflow. **Les tests restent à confirmer**. Si GitHub n'exécute pas les workflows nouveaux non présents sur la branche par défaut, exécuter les commandes de validation localement avant fusion.
+- Aucune approbation de masse et aucune modification Supabase.
