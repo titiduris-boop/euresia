@@ -8,14 +8,14 @@
   "knowledge_type": "CONCEPT",
   "difficulty": 3,
   "importance": 4,
-  "core_idea": "Le microbiome désigne les communautés de micro-organismes associées à un environnement, notamment au corps humain, et leurs fonctions dans cet écosystème.",
-  "explanation": "Les communautés microbiennes varient selon les sites du corps, l’alimentation, l’âge et d’autres facteurs. Certaines participent à la digestion ou interagissent avec le système immunitaire. Les associations observées ne prouvent pas toujours une causalité et les effets dépendent du contexte.",
+  "core_idea": "Le microbiote est l’ensemble des micro-organismes d’un milieu ; le microbiome désigne, selon les définitions scientifiques, cet ensemble avec ses gènes, ses fonctions et/ou son environnement.",
+  "explanation": "Sur le corps humain, différents microbiotes vivent notamment dans l’intestin et sur la peau. Leurs micro-organismes peuvent contribuer à la digestion et interagir avec le système immunitaire. Le terme « microbiome » possède plusieurs définitions dans la littérature : il ne faut pas l’employer comme un synonyme strict et universel de « microbiote ».",
   "context": "Le microbiome est un domaine de recherche actif qui exige de distinguer corrélation et causalité.",
   "why_it_matters": "Le microbiome est un domaine de recherche actif qui exige de distinguer corrélation et causalité.",
   "key_points": [
-    "Les communautés microbiennes varient selon les sites du corps, l’alimentation, l’âge et d’autres facteurs.",
-    "Certaines participent à la digestion ou interagissent avec le système immunitaire.",
-    "Les associations observées ne prouvent pas toujours une causalité et les effets dépendent du contexte."
+    "Le microbiote désigne les micro-organismes d’un milieu.",
+    "Le microbiome peut inclure les gènes, fonctions et caractéristiques de leur milieu selon la définition retenue.",
+    "Une association entre microbiote et santé ne prouve pas nécessairement un lien de causalité."
   ],
   "sources": [
     {
@@ -42,52 +42,52 @@
       "slug": "microbiome-humain-ecosysteme-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel terme désigne les communautés de micro-organismes associées à un environnement et leurs fonctions ?",
+      "prompt": "Choisis la bonne réponse. Quel terme désigne l’ensemble des micro-organismes présents dans un milieu donné ?",
       "options": [
         {
           "id": "a",
-          "text": "Génome humain seul"
+          "text": "Chromosome"
         },
         {
           "id": "b",
-          "text": "Organe isolé"
-        },
-        {
-          "id": "c",
           "text": "Microbiome"
         },
         {
+          "id": "c",
+          "text": "Microbiote"
+        },
+        {
           "id": "d",
-          "text": "Chromosome"
+          "text": "Métabolisme"
         }
       ],
       "solution": {
         "correct_option_id": "c"
       },
-      "correction": "Réponse attendue : Microbiome. Les communautés microbiennes varient selon les sites du corps, l’alimentation, l’âge et d’autres facteurs. Certaines participent à la digestion ou interagissent avec le système immunitaire. Les associations observées ne prouvent pas toujours une causalité et les effets dépendent du contexte."
+      "correction": "Le microbiote correspond à l’ensemble des micro-organismes d’un milieu. Le microbiome peut aussi englober leurs gènes, leurs fonctions et/ou leur environnement selon les définitions retenues."
     },
     {
       "slug": "microbiome-humain-ecosysteme-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Le microbiome désigne les communautés de micro-organismes associées à un environnement, notamment au corps humain, et leurs fonctions dans cet écosystème.",
+      "prompt": "Vrai ou faux : Les termes microbiote et microbiome possèdent toujours exactement la même définition scientifique.",
       "solution": {
-        "correct": true
+        "correct": false
       },
-      "correction": "Vrai. Les communautés microbiennes varient selon les sites du corps, l’alimentation, l’âge et d’autres facteurs. Certaines participent à la digestion ou interagissent avec le système immunitaire. Les associations observées ne prouvent pas toujours une causalité et les effets dépendent du contexte."
+      "correction": "Le microbiote correspond à l’ensemble des micro-organismes d’un milieu. Le microbiome peut aussi englober leurs gènes, leurs fonctions et/ou leur environnement selon les définitions retenues."
     },
     {
       "slug": "microbiome-humain-ecosysteme-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel terme désigne les communautés de micro-organismes associées à un environnement et leurs fonctions ?",
+      "prompt": "Comment nomme-t-on l’ensemble des micro-organismes vivant dans un milieu donné ?",
       "solution": {
         "accepted_answers": [
-          "Microbiome"
+          "Microbiote"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Microbiome. Les communautés microbiennes varient selon les sites du corps, l’alimentation, l’âge et d’autres facteurs. Certaines participent à la digestion ou interagissent avec le système immunitaire. Les associations observées ne prouvent pas toujours une causalité et les effets dépendent du contexte."
+      "correction": "Le microbiote correspond à l’ensemble des micro-organismes d’un milieu. Le microbiome peut aussi englober leurs gènes, leurs fonctions et/ou leur environnement selon les définitions retenues."
     }
   ],
   "editorial_review": {
