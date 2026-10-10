@@ -80,14 +80,15 @@
       "slug": "biens-publics-rivalite-exclusion-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment qualifie-t-on un bien dont la consommation par une personne ne réduit pas celle des autres ?",
+      "prompt": "Comment appelle-t-on un bien dont l’usage réduit la quantité disponible pour les autres ?",
       "solution": {
         "accepted_answers": [
-          "Non rival"
+          "bien rival",
+          "un bien rival"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Non rival. L’éclairage public est un exemple courant. De nombreux biens sont plutôt des biens de club, communs ou privés selon leur rivalité et leur possibilité d’exclusion. Le financement collectif peut être justifié par les difficultés de paiement volontaire."
+      "correction": "Un bien rival : son utilisation réduit ce qui reste aux autres."
     }
   ],
   "editorial_review": {
