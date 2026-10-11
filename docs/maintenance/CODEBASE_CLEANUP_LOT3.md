@@ -50,6 +50,47 @@ La PR est laissée en **Draft**. L'analyse d'imports est un outil de triage, **p
 - [x] Branche `chore/codebase-audit-v1` créée à partir de `main` après PR #60.
 - [x] Audit en lecture seule et commande npm ajoutés.
 - [x] Workflow CI de contrôle de l'auditeur créé (pas de mutation Supabase).
-- [ ] Examiner les résultats du workflow pour sélectionner des candidats concrets.
-- [ ] Isoler les corrections de dépendances et les suppressions dans des changements révisables.
+- [x] Premier audit GitHub Actions réussi ; 3 modules sans import statique identifiés, mais tous ont des références textuelles dans les tests de composants.
+- [x] Trois dépendances auparavant déclarées `latest` ont été fixées aux versions déjà résolues dans le lockfile, sans mettre à jour leurs versions installées.
+- [ ] Contrôler les CI et la preview sur le **dernier commit** après les changements de l'auditeur et du lockfile.
+- [ ] Choisir une éventuelle suppression de composant avec migration explicite des tests concernés ; ne pas faire de suppressions automatiques.
+- [ ] Mettre en conformité `eslint-config-next` 15 / Next 16 dans une PR spécifique avec son propre lockfile et ses tests.
 - [ ] Exécuter une recette applicative avant fusion.
+
+## Résultats du premier audit exécuté sur GitHub Actions
+
+Le premier run du workflow « Eurésia code reachability audit » a terminé en succès (`npm ci`, analyse, lint et vérification TypeScript) sur le commit initial de la PR #61. Il a comptabilisé :
+
+| Indicateur | Premier résultat |
+| --- | ---: |
+| Fichiers source analysés | 338 |
+| Points d'entrée Next.js identifiés | 69 |
+| Scripts CLI autonomes recensés | 114 |
+| Modules atteignables depuis l'application (statique) | 210 |
+| Modules atteignables en intégrant les scripts | 332 |
+| Modules sans import statique ni accès par les racines analysées | 3 |
+| Scripts CLI non listés par npm ou workflows | 43 |
+| Imports relatifs ou `@/` non résolus | 0 |
+| Imports dynamiques non littéraux | 1, dans le test de synchronisation ciblée |
+
+**Important :** la première version ne reconnaissait pas `app/twitter-image.tsx` comme fichier de convention Next.js ; le correctif l'intègre désormais aux points d'entrée et une nouvelle CI est en cours.
+
+### Trois composants à réexaminer, pas à supprimer automatiquement
+
+1. `components/brain/brain-domain-modules.tsx` — **aucun import TS/TSX statique**, mais lu par `scripts/test-brain-v1.mts`, `scripts/test-brain-design-v1.mts` et `scripts/test-product-design-v1.mts`.
+2. `components/brain/brain-visual-v1.tsx` — ancien adaptateur de rendu V1 sans import statique ; référencé explicitement par `scripts/test-brain-design-v1.mts` et `scripts/test-product-design-v1.mts`.
+3. `components/home/knowledge-rating-card.tsx` — ancienne carte d'accueil sans import statique ; lue par `scripts/test-home-design-v1.mts`.
+
+**Décision : aucun de ces composants n'est supprimé dans cette PR.** Leur retrait nécessitera une revue du code et une adaptation des tests vers les vrais composants utilisés, sans retirer des vérifications utiles.
+
+### Dépendances stabilisées sans changement de version installé
+
+| Dépendance | Avant (`package.json`) | Après | Version du lockfile existant |
+| --- | --- | --- | --- |
+| `next` | `latest` | `16.3.6` | `16.3.6` |
+| `@supabase/ssr` | `latest` | `0.12.7` | `0.12.7` |
+| `@supabase/supabase-js` | `latest` | `2.117.2` | `2.117.2` |
+
+Le fichier `package-lock.json` ne change que ses spécifications de dépendances à la racine. **ESLint Config Next demeure en 15.3.1** : le passage à 16 nécessite une intervention distincte et ne doit pas être effectué en aveugle.
+
+Les 43 scripts non déclarés directement dans npm/CI ne sont **pas** des scripts inutiles identifiés : des procédures de synchronisation et des tests déclenchés indirectement en font partie. Les migrations, le catalogue de 300 connaissances et la production restent hors périmètre.
