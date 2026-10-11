@@ -21,7 +21,7 @@ for (const host of ["evil.example", `${codespacesHost}.evil.example`, `evil@${co
 for (const protocol of [undefined, "http", "https,http", "https, https", "HTTPS"]) {
   assert.equal(publicRequestOriginV1(originRequest(codespacesHost, protocol), true), "http://localhost:3000");
 }
-for (const destination of ["/diagnostic", "/protected"]) {
+for (const destination of ["/diagnostic", "/jeu"]) {
   assert.equal(new URL(destination, publicRequestOriginV1(originRequest(codespacesHost, "https"), true)).href, `https://${codespacesHost}${destination}`);
 }
 console.log("PASS public redirect origin: localhost, development Codespaces HTTPS, production and untrusted header rejection");
@@ -32,30 +32,30 @@ for (const name of ["ab", "a".repeat(21), "mon pseudo", "test@email.com", "pseud
 assert.equal(normalizeUsername(" \tTitouan\r\n"), "Titouan");
 for (const name of RESERVED_USERNAMES_V1) assert.equal(validateUsername(name.toUpperCase()), "reserved");
 assert.ok(validatePassword("1234567", "1234567")); assert.ok(validatePassword("abcdefgh", "abcdefgi")); assert.equal(validatePassword("abcdefgh", "abcdefgh"), null);
-for (const next of ["https://evil.com", "//evil.com", "javascript:alert(1)", "/\\evil.com", "/%2f%2fevil.com", "/protected/../auth/login", "/auth/login", "/protected?email=private"]) assert.equal(safeInternalDestination(next), "/protected");
-assert.equal(safeInternalDestination("/protected/league"), "/protected/league");
+for (const next of ["https://evil.com", "//evil.com", "javascript:alert(1)", "/\\evil.com", "/%2f%2fevil.com", "/jeu/../auth/login", "/auth/login", "/jeu?email=private"]) assert.equal(safeInternalDestination(next), "/jeu");
+assert.equal(safeInternalDestination("/jeu/ligue"), "/jeu/ligue");
 const base = { authenticated: true, username: "Titouan", onboarding: true, diagnostic: true };
 assert.equal(destinationForEntryV1({ ...base, authenticated: false }), "/auth/login");
 assert.equal(destinationForEntryV1({ ...base, username: null }), "/auth/username");
 assert.equal(destinationForEntryV1({ ...base, onboarding: false }), "/onboarding");
 assert.equal(destinationForEntryV1({ ...base, diagnostic: false }), "/diagnostic");
-assert.equal(destinationForEntryV1(base), "/protected");
-assert.equal(destinationForEntryV1(base, "/protected/league"), "/protected/league");
-assert.equal(destinationForEntryV1({ ...base, username: null }, "/protected/league"), "/auth/username?next=%2Fprotected%2Fleague");
+assert.equal(destinationForEntryV1(base), "/jeu");
+assert.equal(destinationForEntryV1(base, "/jeu/ligue"), "/jeu/ligue");
+assert.equal(destinationForEntryV1({ ...base, username: null }, "/jeu/ligue"), "/auth/username?next=%2Fjeu%2Fligue");
 const { getPlayerEntryV1 } = await import("../lib/auth/player-entry-v1.ts");
 const { requirePlayerEntryV1 } = await import("../lib/progression/require-player-entry-v1.ts");
 state.username = null;
 assert.equal((await getPlayerEntryV1()).destination, "/auth/username");
 await assert.rejects(requirePlayerEntryV1(), /redirect:\/auth\/username/);
 state.username = "Player_21";
-assert.equal((await getPlayerEntryV1("/protected/league")).destination, "/protected/league");
+assert.equal((await getPlayerEntryV1("/jeu/ligue")).destination, "/jeu/ligue");
 await requirePlayerEntryV1();
 const calls: { name: string; payload?: unknown }[] = [];
 let error: { code: string } | null = null, session: object | null = {}, user: object | null = { id: "internal" };
 const auth = Object.fromEntries(["signUp", "signInWithPassword", "resetPasswordForEmail", "updateUser", "signInWithOAuth", "exchangeCodeForSession", "verifyOtp", "getUser"].map(name => [name, async (payload: unknown, options: unknown) => {
   calls.push({ name, payload: name === "resetPasswordForEmail" ? { email: payload, options } : payload }); return { data: { session, user }, error };
 }])) as unknown as Parameters<typeof submitAuthV1>[0];
-const input = { email: "test@example.com", password: "abcdefgh", confirmation: "abcdefgh", origin: "https://dynamic-codespace.app.github.dev", next: "/protected/league" };
+const input = { email: "test@example.com", password: "abcdefgh", confirmation: "abcdefgh", origin: "https://dynamic-codespace.app.github.dev", next: "/jeu/ligue" };
 for (const bad of [{ password: "short", confirmation: "short" }, { confirmation: "mismatch" }, { email: "invalid" }]) {
   const before = calls.length; assert.ok((await submitAuthV1(auth, "signup", { ...input, ...bad })).error); assert.equal(calls.length, before);
 }

@@ -19,6 +19,10 @@ on:
       - 'lib/progression/require-player-entry-v1.ts'
       - 'next.config.ts'
       - 'scripts/test-player-url-routing-v1.mts'
+      - 'scripts/test-auth-routes-v1.mts'
+      - 'scripts/test-auth-public-identity-v1.mts'
+      - 'scripts/test-diagnostic-profile-v1-6.mts'
+      - 'scripts/test-daily-challenge-leaderboard-v1-3.mts'
       - 'scripts/test-public-path-policy-v1.mts'
       - '.github/workflows/public-site-v1.yml'
   workflow_dispatch:
@@ -41,4 +45,8 @@ jobs:
       - run: npx tsc --noEmit
       - run: node scripts/test-public-path-policy-v1.mts
       - run: node scripts/test-player-url-routing-v1.mts
+      - run: node scripts/test-auth-public-identity-v1.mts
+      - run: node scripts/test-auth-routes-v1.mts
+      - run: node scripts/test-diagnostic-profile-v1-6.mts
+      - run: node scripts/test-daily-challenge-leaderboard-v1-3.mts
       - run: git diff --check

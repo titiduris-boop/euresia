@@ -8,9 +8,9 @@ const {buildProfileOverviewV1}=await import('../lib/profile/profile-presentation
 const profile=buildProfileOverviewV1({username:'ExplorateurTest',cultureScore:520,currentStreak:2,xp:{level:6,totalXp:1840,currentLevelXp:1500,nextLevelXp:2100,progress:340/600},totalKnown:37,leagueRank:4,friends:3,facts:{completedExpressSessions:8,bestGlobalRating:417,completedDuels:12,wonDuels:2,longestStreak:4}});
 const original=structuredClone(profile);
 for(const [status,label,cta,path] of [
- ['not_started','À réaliser','Lancer','/protected/profile/analysis'],
- ['in_progress','En cours','Reprendre','/protected/profile/analysis'],
- ['completed','Terminée','Voir les résultats','/protected/profile/analysis/result'],
+ ['not_started','À réaliser','Lancer','/jeu/profil/analyse'],
+ ['in_progress','En cours','Reprendre','/jeu/profil/analyse'],
+ ['completed','Terminée','Voir les résultats','/jeu/profil/analyse/resultat'],
  ['unavailable','Indisponible',null,null],
 ] as const){
  const card=React.createElement(DeepAnalysisCardV1_6,{status});
