@@ -4,6 +4,7 @@ on:
     paths:
       - 'scripts/audit-code-reachability.mjs'
       - 'package.json'
+      - 'package-lock.json'
       - '.github/workflows/codebase-audit.yml'
       - 'docs/maintenance/CODEBASE_CLEANUP_LOT3.md'
   workflow_dispatch:
