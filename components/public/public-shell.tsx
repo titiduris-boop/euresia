@@ -1,6 +1,49 @@
-import type { ReactNode } from "react";
+import { Suspense, type ReactNode } from "react";
 import Link from "next/link";
+import { ArrowUpRight } from "lucide-react";
 import { EuresiaBrand } from "@/components/brand/euresia-brand";
+import { getCurrentPublicIdentityV1 } from "@/lib/auth/public-identity-v1";
+
+type PublicHeaderActionsProps = { premium: boolean };
+
+function PublicHeaderGuestActions({ premium }: PublicHeaderActionsProps) {
+  return (
+        <div className="flex items-center gap-1.5 sm:gap-3">
+          <Link href="/auth/continue" className={premium
+            ? "inline-flex min-h-11 items-center rounded-xl px-3 text-sm font-semibold text-slate-200 transition hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-violet-400"
+            : "inline-flex min-h-11 items-center rounded-xl px-3 text-sm font-semibold hover:bg-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"}>Connexion</Link>
+          <Link href="/auth/sign-up" className={premium
+            ? "inline-flex min-h-11 items-center justify-center rounded-xl bg-white px-4 text-sm font-bold text-[#11163d] transition hover:bg-violet-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white sm:px-5"
+            : "inline-flex min-h-11 items-center justify-center rounded-xl bg-primary px-4 text-sm font-bold text-primary-foreground transition hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:px-5"}>Commencer</Link>
+        </div>
+  );
+}
+
+async function PublicHeaderSessionActions({ premium }: PublicHeaderActionsProps) {
+  // Read the validated current player identity for this request, never shared across visitors.
+  const identity = await getCurrentPublicIdentityV1().catch(() => null);
+  if (!identity) return <PublicHeaderGuestActions premium={premium} />;
+
+  const username = identity.username?.trim() || "Profil à compléter";
+  return (
+    <Link
+      href="/jeu"
+      aria-label={identity.username ? `Connecté en tant que ${username}. Accéder au jeu.` : "Connecté. Terminer mon profil."}
+      className={premium
+        ? "group inline-flex min-h-11 max-w-[260px] items-center gap-2 rounded-xl border border-emerald-300/25 bg-white/[0.07] px-3 py-2 text-slate-100 transition hover:border-emerald-300/50 hover:bg-white/[0.12] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-300 sm:max-w-[370px] sm:gap-2.5 sm:px-4"
+        : "group inline-flex min-h-11 max-w-[260px] items-center gap-2 rounded-xl border border-border bg-card px-3 py-2 text-foreground transition hover:bg-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:max-w-[370px] sm:gap-2.5 sm:px-4"}
+    >
+      <span aria-hidden="true" className="size-2 shrink-0 rounded-full bg-emerald-400 shadow-[0_0_12px_rgba(52,211,153,0.55)]" />
+      <span className={premium
+        ? "hidden text-xs font-bold text-emerald-200 sm:inline"
+        : "hidden text-xs font-bold text-emerald-700 dark:text-emerald-400 sm:inline"}>Connecté</span>
+      <span className="max-w-[82px] truncate text-xs font-extrabold sm:max-w-[150px] sm:text-sm">{username}</span>
+      <span aria-hidden="true" className="hidden h-5 w-px bg-current opacity-20 lg:block" />
+      <span className="hidden whitespace-nowrap text-xs font-bold lg:inline">Mon espace</span>
+      <ArrowUpRight aria-hidden="true" className="hidden size-4 shrink-0 opacity-80 lg:block" />
+    </Link>
+  );
+}
 
 export function PublicSiteHeader({ premium = false }: { premium?: boolean }) {
   return (
@@ -16,14 +59,9 @@ export function PublicSiteHeader({ premium = false }: { premium?: boolean }) {
           <Link href="/#univers" className="rounded-sm py-2 transition hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-violet-400">Les domaines</Link>
           <Link href="/#defis" className="rounded-sm py-2 transition hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-violet-400">Les défis</Link>
         </div> : null}
-        <div className="flex items-center gap-1.5 sm:gap-3">
-          <Link href="/auth/continue" className={premium
-            ? "inline-flex min-h-11 items-center rounded-xl px-3 text-sm font-semibold text-slate-200 transition hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-violet-400"
-            : "inline-flex min-h-11 items-center rounded-xl px-3 text-sm font-semibold hover:bg-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"}>Connexion</Link>
-          <Link href="/auth/sign-up" className={premium
-            ? "inline-flex min-h-11 items-center justify-center rounded-xl bg-white px-4 text-sm font-bold text-[#11163d] transition hover:bg-violet-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white sm:px-5"
-            : "inline-flex min-h-11 items-center justify-center rounded-xl bg-primary px-4 text-sm font-bold text-primary-foreground transition hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:px-5"}>Commencer</Link>
-        </div>
+        <Suspense fallback={<PublicHeaderGuestActions premium={premium} />}>
+          <PublicHeaderSessionActions premium={premium} />
+        </Suspense>
       </nav>
     </header>
   );
