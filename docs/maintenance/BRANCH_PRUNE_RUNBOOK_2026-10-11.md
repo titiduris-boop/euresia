@@ -25,6 +25,7 @@ test -f "$manifest" || { echo 'Manifest introuvable.' >&2; exit 1; }
 gh auth status >/dev/null || { echo 'Connexion GitHub CLI requise.' >&2; exit 1; }
 
 while IFS=$'\t' read -r branch pr_number expected_sha; do
+  expected_sha="${expected_sha%$'\r'}"  # Windows: strip CR if TSV has CRLF
   [[ "$branch" == 'branch' || "$branch" == 'main' || "$branch" == 'chore/repository-cleanup-v1' || -z "$branch" || "$branch" == \#* ]] && continue
   [[ "$pr_number" =~ ^[0-9]+$ && "$expected_sha" =~ ^[a-f0-9]{40}$ ]] || { echo "Format suspect : $branch" >&2; exit 1; }
 
