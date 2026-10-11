@@ -31,6 +31,7 @@ const inbound = new Map(files.map(file => [file, new Set()]));
 const outbound = new Map(files.map(file => [file, new Set()]));
 const dynamicExpressions = [];
 const unresolved = [];
+const sources = new Map();
 
 function findLocalImport(owner, spec) {
   if (!(spec.startsWith("@/") || spec.startsWith("./") || spec.startsWith("../"))) return null;
@@ -45,6 +46,7 @@ function findLocalImport(owner, spec) {
 }
 for (const owner of files) {
   const body = fs.readFileSync(path.join(root, owner), "utf8");
+  sources.set(owner, body);
   const scriptKind = owner.endsWith(".tsx") || owner.endsWith(".jsx") ? ts.ScriptKind.TSX : ts.ScriptKind.TS;
   const ast = ts.createSourceFile(owner, body, ts.ScriptTarget.Latest, true, scriptKind);
   const specs = new Set();
@@ -79,7 +81,7 @@ for (const owner of files) {
     }
   }
 }
-const nextEntries = /(^|\/)(page|layout|route|loading|error|global-error|not-found|default|template|sitemap|robots|manifest|opengraph-image)\.(tsx?|jsx?)$/;
+const nextEntries = /(^|\/)(page|layout|route|loading|error|global-error|not-found|default|template|sitemap|robots|manifest|opengraph-image|twitter-image|icon|apple-icon)\.(tsx?|jsx?)$/;
 const appEntrypoints = files.filter(file =>
   (file.startsWith("app/") && nextEntries.test(file)) ||
   ["proxy.ts", "middleware.ts", "next.config.ts"].includes(file));
@@ -101,6 +103,12 @@ const fromApp = reachable(appEntrypoints);
 const fromAny = reachable([...appEntrypoints, ...scriptEntrypoints]);
 const candidateFiles = files.filter(file =>
   (file.startsWith("components/") || file.startsWith("lib/")) && !fromAny.has(file));
+function stringReferences(target) {
+  const base = path.basename(target).replace(/\.(tsx?|jsx?|mjs|mts)$/, "");
+  return [...sources].filter(([file, body]) =>
+    file.startsWith("scripts/") && (body.includes(target) || body.includes(base)))
+    .map(([file]) => file);
+}
 const appOnlyMissing = files.filter(file => file.startsWith("app/") && !fromApp.has(file));
 const pkg = JSON.parse(fs.readFileSync(path.join(root, "package.json"), "utf8"));
 const workflows = fs.existsSync(".github/workflows")
@@ -110,13 +118,13 @@ const declared = JSON.stringify(pkg.scripts ?? {}) + "\n" + workflows;
 const scriptsNotDeclared = scriptEntrypoints.filter(file =>
   !declared.includes(file) && inbound.get(file).size === 0);
 const report = {
-  note: "Read-only static analysis. Candidates are NOT safe-to-delete findings; test fixtures, code generation, runtime conventions and dynamic lookups may be missed.",
+  note: "Read-only static analysis. Candidates are NOT safe-to-delete findings. Script string references may be fixtures or assertions. Runtime conventions, generated paths and dynamic lookups can still be missed.",
   sourceFiles: files.length,
   appEntrypoints: appEntrypoints.length,
   scriptEntrypoints: scriptEntrypoints.length,
   reachableFromApp: fromApp.size,
   reachableIncludingScripts: fromAny.size,
-  candidateFiles: candidateFiles.map(file => ({ file, inboundReferences: inbound.get(file).size })),
+  candidateFiles: candidateFiles.map(file => ({ file, inboundReferences: inbound.get(file).size, referencedByScriptsAsText: stringReferences(file) })),
   appFilesNotStaticallyReachable: appOnlyMissing,
   scriptsNotReferencedByNpmOrWorkflow: scriptsNotDeclared,
   unresolvedRelativeOrAliasImports: unresolved,
