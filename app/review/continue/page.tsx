@@ -6,17 +6,17 @@ import { Suspense } from "react";
 async function ReviewContinueContent({ searchParams }: { searchParams: Promise<{ sessionId?: string }> }): Promise<import("react").ReactNode> {
   await requirePlayerEntryV1();
   const { sessionId } = await searchParams;
-  if (!sessionId) redirect("/protected/review");
+  if (!sessionId) redirect("/jeu/revisions");
   const { data: { user } } = await getRequestUserV1();
   if (!user) redirect("/auth/login");
   const admin = createAdminClient();
   const { data: session } = await admin.from("learning_sessions").select("id,status").eq("id", sessionId).eq("user_id", user.id).eq("session_type", "review").maybeSingle();
-  if (!session || session.status === "abandoned") redirect("/protected/review");
+  if (!session || session.status === "abandoned") redirect("/jeu/revisions");
   const { data: slots } = await admin.from("session_slots").select("position,mission_id,status").eq("learning_session_id", session.id).order("position");
-  if (!slots?.length) redirect("/protected/review");
+  if (!slots?.length) redirect("/jeu/revisions");
   const next = slots.find(slot => slot.status !== "completed" && slot.status !== "skipped");
   if (!next) redirect(`/review/result?sessionId=${encodeURIComponent(session.id)}`);
-  if (slots.some(slot => slot.position < next.position && slot.status !== "completed" && slot.status !== "skipped")) redirect("/protected/review");
+  if (slots.some(slot => slot.position < next.position && slot.status !== "completed" && slot.status !== "skipped")) redirect("/jeu/revisions");
   redirect(`/missions/${encodeURIComponent(next.mission_id)}?sessionId=${encodeURIComponent(session.id)}`);
 }
 export default function ReviewContinuePage(props: { searchParams: Promise<{ sessionId?: string }> }) {

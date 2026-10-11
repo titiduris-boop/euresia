@@ -12,7 +12,7 @@ function ProgressionLoading() {
 }
 
 async function ProgressionContent() {
-  await requirePlayerEntryV1("/protected/progression");
+  await requirePlayerEntryV1("/jeu/progression");
   const progression = await getPlayerProgressionV1();
   return <ProgressionOverview progression={progression} />;
 }

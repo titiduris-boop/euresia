@@ -8,7 +8,7 @@ import { planReviewSessionV1 } from "@/lib/learning/review-session-planner-v1";
 import { Suspense } from "react";
 
 async function ReviewContent() {
-  await requirePlayerEntryV1("/protected/review");
+  await requirePlayerEntryV1("/jeu/revisions");
   const { data: { user } } = await getRequestUserV1();
   if (!user) return null;
   const admin = createAdminClient();
@@ -17,7 +17,7 @@ async function ReviewContent() {
   const candidates = await loadEditorialMissionCandidates({ admin: createAdminClient(), userId: user.id, now: new Date() });
   const eligibleCount = planReviewSessionV1({ candidates, now: new Date().toISOString(), globalRating: 300 }).eligibleCount;
   return <main className="mx-auto w-full max-w-2xl space-y-5 px-4 py-8 sm:px-6"><p className="euresia-eyebrow">RÉVISION CIBLÉE</p><h1 className="foundation-h1">{active ? "Révision en cours" : eligibleCount ? "Révision ciblée" : "Tu es à jour"}</h1>
-    {active ? <><p className="text-muted-foreground">Reprends ta session là où tu t’es arrêté.</p><p className="font-medium">{remainingSlots ?? 0} notions à terminer</p><ReviewSessionLauncher eligibleCount={remainingSlots ?? 0} resume /></> : eligibleCount ? <><p className="text-muted-foreground">On va renforcer en priorité les notions qui en ont le plus besoin.</p><p className="font-medium">{eligibleCount} notions prioritaires</p><ReviewSessionLauncher eligibleCount={eligibleCount} /></> : <><p className="text-muted-foreground">Tu n’as aucune notion prioritaire à réviser pour le moment.</p><Link className="progression-link" href="/protected">Retour à l’accueil</Link><span> · </span><Link className="progression-link" href="/protected/knowledge">Voir mes connaissances</Link></>}
+    {active ? <><p className="text-muted-foreground">Reprends ta session là où tu t’es arrêté.</p><p className="font-medium">{remainingSlots ?? 0} notions à terminer</p><ReviewSessionLauncher eligibleCount={remainingSlots ?? 0} resume /></> : eligibleCount ? <><p className="text-muted-foreground">On va renforcer en priorité les notions qui en ont le plus besoin.</p><p className="font-medium">{eligibleCount} notions prioritaires</p><ReviewSessionLauncher eligibleCount={eligibleCount} /></> : <><p className="text-muted-foreground">Tu n’as aucune notion prioritaire à réviser pour le moment.</p><Link className="progression-link" href="/jeu">Retour à l’accueil</Link><span> · </span><Link className="progression-link" href="/jeu/savoirs">Voir mes connaissances</Link></>}
   </main>;
 }
 

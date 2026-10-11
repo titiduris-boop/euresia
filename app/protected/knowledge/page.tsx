@@ -10,7 +10,7 @@ import { planReviewSessionV1 } from "@/lib/learning/review-session-planner-v1";
 
 type Props = { searchParams: Promise<{ filter?: string | string[] }> };
 async function KnowledgeContent({ searchParams }: Props) {
-  await requirePlayerEntryV1("/protected/knowledge");
+  await requirePlayerEntryV1("/jeu/savoirs");
   const query = await searchParams;
   const [{ data: { user } }, knowledge] = await Promise.all([getRequestUserV1(), getPlayerKnowledgeV1()]);
   const candidates = user ? await loadEditorialMissionCandidates({ admin: createAdminClient(), userId: user.id, now: new Date() }) : [];

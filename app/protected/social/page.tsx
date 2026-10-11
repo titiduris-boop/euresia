@@ -5,7 +5,7 @@ import { getDuelsOverviewV1 } from "@/lib/social/duels-v1";
 import { FriendsOverview } from "@/components/friends/friends-overview";
 
 async function SocialContent() {
-  await requirePlayerEntryV1("/protected/social");
+  await requirePlayerEntryV1("/jeu/communaute");
   const [friends, duels] = await Promise.allSettled([getFriendsOverviewV1(), getDuelsOverviewV1()]);
   return <FriendsOverview initialOverview={friends.status === "fulfilled" ? friends.value : null} duelsOverview={duels.status === "fulfilled" ? duels.value : null} />;
 }

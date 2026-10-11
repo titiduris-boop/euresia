@@ -7,7 +7,7 @@ import { getDeepAnalysisStateV1_6 } from '@/lib/learning/diagnostic-two-stage-v1
 import { DeepAnalysisCardV1_6 } from '@/components/profile/deep-analysis-card-v1-6';
 
 async function ProfileContent() {
-  await requirePlayerEntryV1("/protected/profile");
+  await requirePlayerEntryV1("/jeu/profil");
   const [profile, analysis] = await Promise.all([getProfileV1(), getDeepAnalysisStateV1_6()]);
   return <><RewardCelebrationHostV1 /><ProfileOverviewV1 profile={profile} analysis={<DeepAnalysisCardV1_6 status={analysis.status} />} /></>;
 }
