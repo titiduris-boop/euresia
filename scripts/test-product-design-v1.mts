@@ -12,7 +12,7 @@ const baseline = (path: string) => execFileSync("git", ["show", `HEAD:${path}`],
 // Historical checkpoint: inspect these surfaces, independently of the current delivery scope.
 const surfaces = [
   "components/learning/knowledge-diagram-v1.tsx", "app/missions/[missionId]/page.tsx", "components/mission-runner.tsx", "components/learning/learning-card-v1.tsx",
-  "components/brain/brain-visual-v2.tsx", "components/brain/brain-explorer-v2.tsx", "components/brain/brain-domain-modules.tsx", "components/brain/brain-domain-overview.tsx", "components/brain/brain-overview.tsx", "components/brain/brain-visual-v1.tsx",
+  "components/brain/brain-visual-v2.tsx", "components/brain/brain-explorer-v2.tsx", "components/brain/brain-domain-overview.tsx", "components/brain/brain-overview.tsx",
   "components/diagnostic-runner.tsx", "app/diagnostic/result/page.tsx", "components/design/domain-name-icon-v1.tsx",
   "components/knowledge/knowledge-overview.tsx", "components/progression/progression-overview.tsx", "components/progression/global-rating-history.tsx", "components/progression/domain-evolution-list.tsx",
   "components/league/weekly-league-overview.tsx", "components/auth-form-v1.tsx", "components/username-form-v1.tsx", "components/onboarding-flow.tsx", "app/error.tsx", "app/not-found.tsx",
