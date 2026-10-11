@@ -121,4 +121,17 @@ Le comptage de commits en avance n'établit pas, à lui seul, que les modificati
 - La suppression d'un fichier versionné ne nettoie pas l'historique des blobs : ne pas lancer `git filter-repo` / `git push --force` sans procédure séparée.
 - Toute suppression de code, d'asset ou de script passe par une PR dédiée et une validation avec comparatif de tests avant/après.
 
-**Décision attendue :** valider le périmètre des lots 1 et 2 avant suppression. Le présent document ne certifie ni l'absence de secrets dans tous les blobs historiques, ni l'absence de dépendances cachées dans tous les scripts.
+**Décision reçue :** les lots 1 et 2 ont été approuvés le 11 octobre 2026. Le présent document ne certifie ni l'absence de secrets dans tous les blobs historiques, ni l'absence de dépendances cachées dans tous les scripts.
+
+## 8. Exécution du lot 1 et du rangement documentaire (PR #60)
+
+- [x] Références Git vérifiées et manifest des **59 branches de PR fusionnées** créé dans `docs/maintenance/branch-prune-2026-10-11.tsv`, avec SHA et numéro de PR.
+- [x] Procédure de purge à deux phases (simulation puis suppression contrôlée) documentée dans `docs/maintenance/BRANCH_PRUNE_RUNBOOK_2026-10-11.md`.
+- [ ] **Suppression effective des branches non réalisée** : le connecteur GitHub autorisé ne fournit pas l'opération de suppression des références. Exécution à faire depuis un poste GitHub CLI authentifié avec les permissions adéquates.
+- [ ] Paramètre GitHub `delete_branch_on_merge` à activer via Settings (il reste `false` dans l'état examiné).
+- [x] Les cinq branches ayant du travail non intégré ont été exclues du manifest, tout comme `main`, la branche de nettoyage et `fix/knowledge-show-all-trainable-v1` (validation distincte).
+- [x] Les deux ZIP historiques de la racine et deux instantanés de rapport/plan devenus obsolètes ont été déplacés dans `docs/archive/2026-10/` en conservant strictement leurs blobs Git ; aucune donnée source n'est effacée.
+- [x] README révisé pour refléter le produit en production, ses nouvelles URLs, les tests et les précautions Supabase.
+- [x] Liens connus vers les archives mis à jour et checkpoints éditoriaux explicitement identifiés comme historiques.
+- [ ] Tests et recette de prévisualisation requis avant toute fusion. Aucune PR de maintenance n'est fusionnée automatiquement.
+

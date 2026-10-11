@@ -1,5 +1,7 @@
 # Lot Mathis — état de préparation de 300 fiches (10 octobre 2026)
 
+> **Checkpoint historique prépublication.** Les statuts `pending` et les blocages indiqués ci-dessous correspondent à cette étape du 10 octobre, **pas à l'état publié actuel**. Consulter `MATHIS_300_EDITORIAL_RELEASE_V1.md` et `docs/STABILITY_CATALOG_300_2026_10_10.md` pour les validations ultérieures.
+
 ## Contenu GitHub
 - 105 fichiers historiques approuvés, inchangés.
 - 186 nouvelles fiches du lot Mathis conservées en `pending`.
