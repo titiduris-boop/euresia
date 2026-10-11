@@ -93,7 +93,7 @@ export function PublicLegalShell({ title, description, children }: { title: stri
         <h1 className="mt-3 text-4xl font-extrabold tracking-tight sm:text-5xl">{title}</h1>
         <p className="mt-4 text-base leading-7 text-muted-foreground">{description}</p>
         <div role="note" className="mt-8 rounded-2xl border border-amber-500/40 bg-amber-500/10 p-5 text-sm leading-6">
-          <strong>Version de préparation — à valider avant publication.</strong> Les coéditeurs et le contact public sont renseignés. Il reste à confirmer les formalités d’identification auprès de l’hébergeur, la direction légale de publication, les modalités d’accueil des mineurs et la mise en œuvre des engagements relatifs aux données.
+          <strong>Version de préparation — à valider avant publication.</strong> Les coéditeurs et le contact public sont renseignés. Il reste à confirmer les formalités d’identification auprès de l’hébergeur, les modalités d’accueil des mineurs et la mise en œuvre des engagements relatifs aux données.
         </div>
         <article className="mt-10 space-y-9 text-sm leading-7 sm:text-base">{children}</article>
       </main>
