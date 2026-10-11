@@ -7,7 +7,7 @@ export const PUBLICATION_DRAFT = {
   publicationDirector: "Direction de publication à confirmer par les deux coéditeurs",
   dataController: "Titouan Petit et Mathis Cordero (organisation des responsabilités à formaliser)",
   dataContact: "euresia_projet@gmail.com",
-  retentionPolicy: "Un an, à compter d’un événement et selon une procédure de suppression encore à définir",
+  retentionPolicy: "12 mois après la dernière activité du joueur (connexion ou action de jeu authentifiée)",
   hostingPhone: "Numéro de contact hébergeur à confirmer",
   readyForPublicLaunch: false,
 } as const;

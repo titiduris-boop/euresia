@@ -36,7 +36,7 @@ export default function PrivacyPolicyPage() {
     </section>
     <section aria-labelledby="duree" className="space-y-3">
       <h2 id="duree" className={heading}>5. Conservation et suppression</h2>
-      <p>Les informations de compte et de jeu sont conservées pour permettre le suivi de ton parcours. Les coéditeurs ont choisi une <strong>durée cible de conservation de 1 an</strong> pour les données personnelles de compte et de jeu. Le point de départ de cette année et le mécanisme de suppression sont encore à préciser. <strong>{PUBLICATION_DRAFT.retentionPolicy}</strong>. Aucun effacement automatique n&apos;est actuellement confirmé.</p>
+      <p>Les coéditeurs ont fixé la règle suivante pour les données personnelles liées au compte et au jeu : <strong>{PUBLICATION_DRAFT.retentionPolicy}</strong>. Une connexion ou une action volontaire dans le jeu avec un compte authentifié est une activité ; un simple renouvellement automatique de session ne l&apos;est pas. <strong>La suppression automatique n&apos;est pas encore opérationnelle</strong> : son suivi fiable et son dispositif d&apos;effacement restent à développer et à vérifier. Les délais propres aux sauvegardes et aux journaux techniques doivent également être précisés.</p>
       <p>Tu peux demander l&apos;effacement des informations te concernant dans les conditions prévues par la réglementation. Cette version de préparation ne prétend pas qu&apos;un effacement automatique est déjà disponible.</p>
     </section>
     <section aria-labelledby="traceurs" className="space-y-3">

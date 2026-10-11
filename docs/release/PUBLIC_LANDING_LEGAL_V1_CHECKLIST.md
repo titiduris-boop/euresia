@@ -5,7 +5,7 @@ Statut : PRÉPARATION / DRAFT. Ne pas fusionner avant validation factuelle et ju
 ## Confirmé par les coéditeurs (11/10/2026)
 - [x] Titouan Petit et Mathis Cordero éditent Eurésia à titre personnel.
 - [x] Email fourni pour les contacts et demandes RGPD : euresia_projet@gmail.com.
-- [x] Durée de conservation souhaitée : 1 an (point de départ non précisé).
+- [x] Politique confirmée : 12 mois après la dernière activité du joueur, pas après la création du compte.
 - [x] Base du projet Supabase en eu-west-1 (Irlande) ; application hébergée par Vercel.
 - [x] Pages /confidentialite et /mentions-legales ajoutées.
 - [x] Routes publiques exactes sorties de la redirection vers /auth/login, avec tests de non-régression.
@@ -17,7 +17,9 @@ Statut : PRÉPARATION / DRAFT. Ne pas fusionner avant validation factuelle et ju
 - [ ] Vérifier que la boîte email de contact est fonctionnelle et consultée.
 - [ ] Vérifier numéro de contact de l'hébergeur Vercel et autres coordonnées obligatoires.
 - [ ] Formaliser la répartition de la responsabilité des traitements entre les deux personnes (article 26 du RGPD si coresponsabilité effective).
-- [ ] Préciser le point de départ de 1 an, par exemple la dernière activité — NE PAS présumer de ce choix.
+- [x] Point de départ : dernière connexion ou action volontaire dans le jeu avec un compte authentifié, sans compter les renouvellements automatiques de session.
+- [ ] Mesurer de façon fiable l'activité dans Supabase (aucun champ last_activity_at disponible actuellement).
+- [ ] Implémenter et tester la purge à 12 mois sans altérer les duels et classements des autres joueurs.
 - [ ] Concevoir et tester la purge effective des données et du compte Supabase Auth, avec gestion sécurisée des clés étrangères, snapshots historiques, sauvegardes, journaux et procédure de reprise.
 - [ ] Définir le traitement des demandes d'accès, de rectification et d'effacement (aucune interface de suppression automatique vérifiée).
 - [ ] Fixer les conditions d'âge et de consentement parental si applicable.
