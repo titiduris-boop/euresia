@@ -73,7 +73,7 @@ Le premier run du workflow « Eurésia code reachability audit » a terminé en 
 | Imports relatifs ou `@/` non résolus | 0 |
 | Imports dynamiques non littéraux | 1, dans le test de synchronisation ciblée |
 
-**Important :** la première version ne reconnaissait pas `app/twitter-image.tsx` comme fichier de convention Next.js ; le correctif l'intègre désormais aux points d'entrée et une nouvelle CI est en cours.
+**Correction vérifiée lors du deuxième audit :** `app/twitter-image.tsx` est maintenant reconnu comme point d'entrée par convention Next.js. Le décompte passe à **70 points d'entrée**, **211 modules atteignables depuis l'application**, **333 avec les scripts**, et **0 fichier dans `app/` non atteignable statiquement**. Les trois candidats composants sont tous référencés sous forme de texte par les tests listés ci-dessous. Le deuxième workflow GitHub a exécuté avec succès `npm ci`, l'audit, ESLint et TypeScript après fixation des dépendances.
 
 ### Trois composants à réexaminer, pas à supprimer automatiquement
 
