@@ -10,7 +10,8 @@ export default function PrivacyPolicyPage() {
   return <PublicLegalShell title="Confidentialité" description="Le fonctionnement des comptes, de la progression et des fonctionnalités sociales d'Eurésia.">
     <section aria-labelledby="responsable" className="space-y-3">
       <h2 id="responsable" className={heading}>1. Responsable et contact</h2>
-      <p>Responsable du traitement : <strong>{PUBLICATION_DRAFT.dataController}</strong>.</p>
+      <p>Responsables conjoints du traitement : <strong>{PUBLICATION_DRAFT.dataController}</strong>. Les deux coéditeurs déterminent ensemble les finalités et les moyens des traitements liés au service.</p>
+      <p>Une répartition écrite de leurs obligations respectives (information des joueurs, sécurité, demandes de droits et incidents) doit encore être formalisée conformément à l&apos;article 26 du RGPD, puis ses grandes lignes mises à disposition des joueurs. Tu peux exercer tes droits auprès de chacun des responsables conjoints.</p>
       <p>Contact pour exercer tes droits : <a href={"mailto:" + PUBLICATION_DRAFT.dataContact} className="font-semibold text-brand-link underline underline-offset-4">{PUBLICATION_DRAFT.dataContact}</a>. Les coéditeurs peuvent être contactés à cette adresse.</p>
     </section>
     <section aria-labelledby="collecte" className="space-y-3">
@@ -36,7 +37,7 @@ export default function PrivacyPolicyPage() {
     </section>
     <section aria-labelledby="duree" className="space-y-3">
       <h2 id="duree" className={heading}>5. Conservation et suppression</h2>
-      <p>Les coéditeurs ont fixé la règle suivante pour les données personnelles liées au compte et au jeu : <strong>{PUBLICATION_DRAFT.retentionPolicy}</strong>. Une connexion ou une action volontaire dans le jeu avec un compte authentifié est une activité ; un simple renouvellement automatique de session ne l&apos;est pas. <strong>La suppression automatique n&apos;est pas encore opérationnelle</strong> : son suivi fiable et son dispositif d&apos;effacement restent à développer et à vérifier. Les délais propres aux sauvegardes et aux journaux techniques doivent également être précisés.</p>
+      <p>Les coéditeurs ont retenu comme <strong>objectif de conservation</strong> des données personnelles du compte et du jeu : <strong>{PUBLICATION_DRAFT.retentionPolicy}</strong>. Une connexion ou une action volontaire avec un compte authentifié compte comme une activité ; un renouvellement automatique de session ne compte pas. <strong>Cette politique n&apos;est pas encore appliquée par une suppression automatique</strong> : le suivi fiable de l&apos;activité et le dispositif d&apos;effacement restent à développer et à vérifier. Les durées propres aux sauvegardes et aux journaux techniques doivent aussi être précisées.</p>
       <p>Tu peux demander l&apos;effacement des informations te concernant dans les conditions prévues par la réglementation. Cette version de préparation ne prétend pas qu&apos;un effacement automatique est déjà disponible.</p>
     </section>
     <section aria-labelledby="traceurs" className="space-y-3">
@@ -51,7 +52,7 @@ export default function PrivacyPolicyPage() {
     </section>
     <section aria-labelledby="mineurs" className="space-y-3">
       <h2 id="mineurs" className={heading}>8. Mineurs</h2>
-      <p>Les conditions d&apos;accès des mineurs et les modalités de consentement parental qui pourraient être nécessaires doivent être définies avant une ouverture générale. Aucun contrôle d&apos;âge n&apos;est déclaré comme actif à ce stade.</p>
+      <p>Eurésia a vocation à être accessible à tous les âges. À ce stade, aucun contrôle d&apos;âge ni mécanisme vérifié de recueil de l&apos;accord parental n&apos;est mis en œuvre. En France, lorsque le traitement de données d&apos;un enfant de moins de 15 ans dans le cadre d&apos;un service en ligne est fondé sur son consentement, l&apos;accord conjoint de l&apos;enfant et d&apos;un titulaire de l&apos;autorité parentale est en principe requis. Les modalités d&apos;inscription, les éventuels traitements reposant sur le consentement et la protection des fonctionnalités sociales doivent être clarifiés avant une ouverture générale à ce public.</p>
     </section>
     <p className="border-t border-border pt-5 text-xs text-muted-foreground">Document préparatoire — 11 octobre 2026. À compléter et approuver avant publication.</p>
   </PublicLegalShell>;
