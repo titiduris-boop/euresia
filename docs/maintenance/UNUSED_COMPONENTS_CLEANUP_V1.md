@@ -15,10 +15,19 @@ L'audit statique de la PR #61 a identifié trois composants sans import depuis l
 ## Modifications proposées
 
 - Suppression **dans cette branche uniquement** des trois anciens composants.
-- Mise à jour des tests `test-brain-v1`, `test-brain-design-v1`, `test-home-design-v1` et `test-product-design-v1` pour contrôler les vrais composants toujours affichés.
-- Maintien des assertions d'accessibilité, de tokens CSS et de sécurité ; aucun changement d'écran, de logique serveur, de routing ou d'identité joueur.
-- Workflow GitHub ciblé pour `npm ci`, lint, types, analyse d'imports et quatre tests métier.
+- Retrait des références aux fichiers supprimés dans les anciens tests `test-brain-v1`, `test-brain-design-v1`, `test-home-design-v1` et `test-product-design-v1`. Ces suites historiques ne sont **pas** toutes compatibles avec les évolutions de l'application et leur modernisation complète est un chantier distinct.
+- Nouvelle suite de régression `test:active-ui-cleanup-v1` : rendu serveur de l'accueil et du cerveau actuels, sept domaines, URLs `/jeu/...`, contrôles d'accessibilité et absence de références aux anciens composants.
+- Contrôles d'accessibilité, de structure, de navigation et de sécurité appliqués aux composants actuels ; aucun changement d'écran, de logique serveur, de routing ou d'identité joueur.
+- Workflow GitHub ciblé pour `npm ci`, lint, TypeScript, analyse d'imports, `test:active-ui-cleanup-v1` et `test:brain-intensity-v3`.
 - L'historique Git des composants reste disponible dans les anciens commits.
+
+## Dette de tests historiques détectée
+
+Le premier workflow de cette PR (commit `dbb462cc`) a terminé en échec sur une assertion de `test-brain-v1` qui attendait `href="/protected/brain"` alors que le composant livré utilise depuis la refonte `href="/jeu/cerveau"`. Cette attente existait déjà dans `main` avant les suppressions.
+
+De même, `test-home-v1`, `test-home-design-v1` et d'autres suites utilisent encore des URLs `/protected/...` et des détails visuels historiques. Elles restent dans le dépôt, mais **ne doivent pas être présentées comme vertes ni servir seules de contrôle de non-régression** tant que leurs assertions n'ont pas été mises à jour.
+
+La nouvelle suite cible l'UI actuelle. La modernisation complète des anciens tests, en conservant les contrôles utiles, doit faire l'objet d'une PR distincte avant d'élargir la matrice de tests obligatoires.
 
 ## Conditions avant fusion
 
