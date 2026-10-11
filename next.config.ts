@@ -1,5 +1,5 @@
 import type { NextConfig } from "next";
-import { PLAYER_ROUTE_ALIASES_V1 } from "./lib/routes/player-urls-v1";
+import { PLAYER_ROUTE_ALIASES_V1 } from "./lib/routes/player-urls-v1.ts";
 
 const isDevelopment = process.env.NODE_ENV === "development";
 

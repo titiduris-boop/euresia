@@ -1,4 +1,4 @@
-import { canonicalPlayerUrlV1, isPlayerUrlV1, PLAYER_HOME_URL_V1 } from "@/lib/routes/player-urls-v1";
+import { canonicalPlayerUrlV1, isPlayerUrlV1, PLAYER_HOME_URL_V1 } from "../routes/player-urls-v1.ts";
 /** Product return destinations only: no auth loops, external URL, encoded ambiguity or private query. */
 export function safeInternalDestination(value?: string | null): string {
   if (!value || /[\\%\s?#]/.test(value)) return PLAYER_HOME_URL_V1;
