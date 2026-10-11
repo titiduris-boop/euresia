@@ -5,6 +5,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint .",
+    "audit:code-reachability": "node scripts/audit-code-reachability.mjs",
     "test:learning-cards-v1": "node scripts/test-learning-cards-v1.mts",
     "test:session-engine": "node scripts/test-session-engine-v1.mjs",
     "test:review-session-v1": "node scripts/test-review-session-v1.mts",
