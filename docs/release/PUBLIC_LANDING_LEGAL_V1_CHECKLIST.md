@@ -8,7 +8,7 @@ Statut : PRÉPARATION / DRAFT — révision du 11 octobre 2026. Ne pas fusionner
 - [x] L'activité est actuellement non commerciale ; une monétisation pourra éventuellement être étudiée plus tard.
 - [x] L'adresse de contact et de demandes de données est **euresia.projet@gmail.com** ; son fonctionnement et son suivi ont été confirmés par le porteur du projet.
 - [x] Les éditeurs souhaitent protéger leurs adresses et numéros de téléphone privés.
-- [x] Les deux personnes souhaitent assurer ensemble la publication sur le plan éditorial ; la désignation juridique d'un directeur de la publication reste à formaliser.
+- [x] Mathis Cordero est désigné directeur de la publication par les coéditeurs ; Titouan Petit et Mathis Cordero restent tous deux coéditeurs.
 - [x] Les deux personnes déterminent conjointement les finalités et moyens des traitements. Un accord écrit au sens de l'article 26 du RGPD reste à finaliser.
 - [x] Eurésia est destiné à tous les âges, y compris aux mineurs. Le mécanisme technique d'inscription et de consentement parental n'est pas encore validé.
 - [x] Objectif de conservation : 12 mois après dernière connexion ou action volontaire dans le jeu, sans compter le rafraîchissement automatique de session.
@@ -19,7 +19,6 @@ Statut : PRÉPARATION / DRAFT — révision du 11 octobre 2026. Ne pas fusionner
 ## Points bloquants pour une publication définitive
 
 - [ ] **Protection des coordonnées :** confirmer l'application de l'article 1-1 II de la LCEN à cette édition non professionnelle. Fournir directement à l'hébergeur les éléments d'identification requis pour les deux personnes, sans jamais les inscrire dans le dépôt GitHub, et vérifier leur prise en compte.
-- [ ] **Direction de publication :** déterminer et consigner le directeur de publication au sens de l'article 93-2 de la loi du 29 juillet 1982. La direction éditoriale partagée ne remplace pas automatiquement cette désignation.
 - [ ] **Hébergement :** vérifier le numéro officiel de Vercel à mentionner et les éventuelles coordonnées requises pour le stockage chez Supabase ; ne pas utiliser de numéro trouvé sans confirmation.
 - [ ] **RGPD conjoint :** formaliser par écrit le partage des responsabilités (information, réponses aux droits, sécurité, incidents) et mettre ses grandes lignes à disposition des joueurs.
 - [ ] **Exercice des droits :** définir un processus pour recevoir, authentifier lorsque nécessaire, traiter et suivre les demandes de données, y compris l'effacement, sans casser les duels et classements des autres joueurs.
