@@ -9,6 +9,8 @@ on:
       - 'scripts/test-brain-design-v1.mts'
       - 'scripts/test-product-design-v1.mts'
       - 'scripts/test-home-design-v1.mts'
+      - 'scripts/test-active-ui-cleanup-v1.mts'
+      - 'package.json'
       - '.github/workflows/unused-component-cleanup.yml'
   workflow_dispatch:
 permissions:
@@ -29,10 +31,8 @@ jobs:
       - run: npm run lint
       - run: npx tsc --noEmit
       - run: npm run audit:code-reachability
-      - name: Check current Brain and Home rendering
+      - name: Test current Home and Brain without deleted components
         run: |
-          npm run test:brain
-          npm run test:brain-design-v1
-          npm run test:home-design-v1
-          npm run test:product-design-v1
+          npm run test:active-ui-cleanup-v1
+          npm run test:brain-intensity-v3
       - run: git diff --check
