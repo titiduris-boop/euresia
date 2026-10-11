@@ -262,7 +262,7 @@ export function ExpressSessionContinue({
           </section>
 
           <ExpressSessionSummary missions={completion.missions} />
-          <div className="grid gap-3 sm:grid-cols-2"><Button className="min-h-11" size="lg" onClick={() => router.push("/express")}>Nouvelle session</Button><Button className="min-h-11" variant="outline" size="lg" onClick={() => router.push("/protected")}>Retour à l&apos;accueil</Button></div>
+          <div className="grid gap-3 sm:grid-cols-2"><Button className="min-h-11" size="lg" onClick={() => router.push("/express")}>Nouvelle session</Button><Button className="min-h-11" variant="outline" size="lg" onClick={() => router.push("/jeu")}>Retour à l&apos;accueil</Button></div>
         </CardContent>
       </Card>
       </>
@@ -298,7 +298,7 @@ export function ExpressSessionContinue({
           >
             Réessayer
           </Button>
-          <Link className="progression-link" href="/protected">Retour à l’accueil</Link>
+          <Link className="progression-link" href="/jeu">Retour à l’accueil</Link>
         </CardContent>
       </Card>
     );

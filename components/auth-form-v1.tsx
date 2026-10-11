@@ -13,7 +13,7 @@ const titles = { login: "Connexion", signup: "Créer ton compte", forgot: "Mot d
 const actions = { login: "Se connecter", signup: "Créer mon compte", forgot: "Envoyer le lien", update: "Enregistrer le mot de passe" };
 export function AuthFormV1({ mode }: { mode: AuthModeV1 }) {
   const pending = useRef(false);
-  const [returnTo, setReturnTo] = useState("/protected");
+  const [returnTo, setReturnTo] = useState("/jeu");
   useEffect(() => { setReturnTo(safeInternalDestination(new URL(window.location.href).searchParams.get("next"))); }, []);
   const entryLink = (path: string) => `${path}?next=${encodeURIComponent(returnTo)}`;
   const [email, setEmail] = useState("");

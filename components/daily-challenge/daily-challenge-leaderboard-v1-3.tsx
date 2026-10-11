@@ -28,7 +28,7 @@ function YesterdayPodium({ rows, premium = false }: { rows: LeaderboardRowV13[];
 }
 
 function FullLeaderboardLink() {
-  return <Button asChild variant="outline" className="daily-challenge-cta w-full gap-2 sm:w-auto"><Link href="/protected/daily-challenge/leaderboard">Voir le classement complet<ArrowRight aria-hidden="true" className="h-4 w-4 shrink-0" /></Link></Button>;
+  return <Button asChild variant="outline" className="daily-challenge-cta w-full gap-2 sm:w-auto"><Link href="/jeu/defi-du-jour/classement">Voir le classement complet<ArrowRight aria-hidden="true" className="h-4 w-4 shrink-0" /></Link></Button>;
 }
 
 export function YesterdayLeaderboardViewV13({ board, compact = false, embedded = false }: { board: YesterdayLeaderboardV13; compact?: boolean; embedded?: boolean }) {
