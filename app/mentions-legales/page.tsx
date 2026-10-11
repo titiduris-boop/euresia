@@ -16,7 +16,7 @@ export default function LegalNoticesPage() {
         <dt className="font-semibold">Statut</dt><dd className="text-muted-foreground">{PUBLICATION_DRAFT.publisherStatus}</dd>
         <dt className="font-semibold">Coordonnées privées</dt><dd className="text-muted-foreground">{PUBLICATION_DRAFT.publisherAddress}</dd>
         <dt className="font-semibold">Contact</dt><dd><a href={"mailto:" + PUBLICATION_DRAFT.publisherContact} className="font-semibold text-brand-link underline underline-offset-4">{PUBLICATION_DRAFT.publisherContact}</a></dd>
-        <dt className="font-semibold">Publication</dt><dd className="text-muted-foreground">{PUBLICATION_DRAFT.publicationDirector}</dd>
+        <dt className="font-semibold">Directeur de la publication</dt><dd className="text-muted-foreground">{PUBLICATION_DRAFT.publicationDirector}</dd>
       </dl>
       <p className="text-sm text-muted-foreground">Les coéditeurs publient aujourd&apos;hui Eurésia à titre personnel, sans monétisation actuelle. Ils souhaitent préserver leurs adresses et numéros de téléphone privés. L&apos;article 1-1 II de la LCEN prévoit cette possibilité pour une édition à titre non professionnel <strong>sous réserve que les éléments d&apos;identification personnelle requis aient été communiqués à l&apos;hébergeur</strong>. Cette formalité reste à vérifier ; le régime de publication devra être réexaminé si le projet devient commercial.</p>
     </section>
