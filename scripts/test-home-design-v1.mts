@@ -50,7 +50,7 @@ for (const variant of ["wordmark", "emblem", "compact"] as const) {
   assert.match(html, /loading="lazy"/);
   assert.doesNotMatch(html, /loading="eager"|fetchPriority="high"|rel="preload"/);
 }
-const homePaths = ["components/home/home-overview.tsx", "components/home/domain-grid.tsx", "components/home/knowledge-rating-card.tsx", "components/home/knowledge-attention-card.tsx", "components/home/player-progress-card.tsx", "components/design/domain-icon-v1.tsx"];
+const homePaths = ["components/home/home-overview.tsx", "components/home/domain-grid.tsx", "components/home/knowledge-attention-card.tsx", "components/home/player-progress-card.tsx", "components/design/domain-icon-v1.tsx"];
 for (const path of homePaths) {
   const source = read(path);
   assert.doesNotMatch(source, /fetch\s*\(|use client|dangerouslySetInnerHTML|window\.innerWidth|https?:\/\/|<img|<canvas/);
@@ -75,7 +75,7 @@ assert.match(read("components/home/home-overview.tsx"), /text-\[30px\].*lg:text-
 assert.match(css, /min-height: 120px/);
 assert.match(css, /width: 18px/);
 assert.match(read("app/protected/layout.tsx"), /pb-\[calc\(64px\+env\(safe-area-inset-bottom\)\)\]/);
-assert.doesNotMatch(read("components/express-session-launcher.tsx") + read("components/home/knowledge-rating-card.tsx"), /mt-auto|justify-between/);
+assert.doesNotMatch(read("components/express-session-launcher.tsx") + read("components/home/home-overview.tsx"), /mt-auto|justify-between/);
 const launcher = read("components/express-session-launcher.tsx");
 assert.match(launcher, /h-11 min-h-11 w-full/);
 assert.match(launcher, /ProductIcon name="mission"/);

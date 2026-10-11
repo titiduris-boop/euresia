@@ -1,0 +1,38 @@
+name: Eurésia unused component cleanup
+on:
+  pull_request:
+    paths:
+      - 'components/brain/brain-domain-modules.tsx'
+      - 'components/brain/brain-visual-v1.tsx'
+      - 'components/home/knowledge-rating-card.tsx'
+      - 'scripts/test-brain-v1.mts'
+      - 'scripts/test-brain-design-v1.mts'
+      - 'scripts/test-product-design-v1.mts'
+      - 'scripts/test-home-design-v1.mts'
+      - '.github/workflows/unused-component-cleanup.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  regressions:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+      - run: npx tsc --noEmit
+      - run: npm run audit:code-reachability
+      - name: Check current Brain and Home rendering
+        run: |
+          npm run test:brain
+          npm run test:brain-design-v1
+          npm run test:home-design-v1
+          npm run test:product-design-v1
+      - run: git diff --check

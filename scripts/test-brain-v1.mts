@@ -68,7 +68,8 @@ assert.match(detailHtml, /Histoire de France/);
 assert.doesNotMatch(detailHtml, /technical-|mastery|confidence/i);
 assert.doesNotMatch(detailHtml.replace(/<[^>]*>/g, ""), /%/);
 assert.match(renderToStaticMarkup(React.createElement(BrainDomainOverview, {domain: domains[0], themes: []})), /encore exploré aucune notion/);
-const renderer = readFileSync(new URL("../components/brain/brain-domain-modules.tsx", import.meta.url), "utf8");
+// Validate the accessible domain controls used by the current Brain explorer.
+const renderer = readFileSync(new URL("../components/brain/brain-explorer-v2.tsx", import.meta.url), "utf8");
 assert.match(renderer, /DomainIconV1/);
 assert.doesNotMatch(renderer, /<img|<image|\.png|clipPath/i);
 assert.match(html, /brain-base.webp/);
