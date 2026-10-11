@@ -12,6 +12,13 @@ on:
       - 'lib/legal/**'
       - 'lib/supabase/proxy.ts'
       - 'lib/auth/public-path-policy-v1.ts'
+      - 'lib/auth/routing-v1.ts'
+      - 'lib/auth/player-entry-v1.ts'
+      - 'lib/auth/route-response-v1.ts'
+      - 'lib/routes/player-urls-v1.ts'
+      - 'lib/progression/require-player-entry-v1.ts'
+      - 'next.config.ts'
+      - 'scripts/test-player-url-routing-v1.mts'
       - 'scripts/test-public-path-policy-v1.mts'
       - '.github/workflows/public-site-v1.yml'
   workflow_dispatch:
@@ -33,4 +40,5 @@ jobs:
       - run: npm run lint
       - run: npx tsc --noEmit
       - run: node scripts/test-public-path-policy-v1.mts
+      - run: node scripts/test-player-url-routing-v1.mts
       - run: git diff --check

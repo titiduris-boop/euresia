@@ -30,6 +30,6 @@ export async function requireEntryStageV1(stage: "identity" | "onboarding" | "di
   const entry = await getPlayerEntryV1(next);
   const path = entry.destination.split("?")[0];
   const allowed = stage === "identity" ? ["/auth/username"] : stage === "onboarding" ? ["/onboarding"] : stage === "diagnostic" ? ["/diagnostic"] : [];
-  if (!path.startsWith("/protected") && !allowed.includes(path)) redirect(entry.destination);
+  if (!path.startsWith("/jeu") && !allowed.includes(path)) redirect(entry.destination);
   return entry;
 }
