@@ -127,11 +127,13 @@ Le comptage de commits en avance n'établit pas, à lui seul, que les modificati
 
 - [x] Références Git vérifiées et manifest des **59 branches de PR fusionnées** créé dans `docs/maintenance/branch-prune-2026-10-11.tsv`, avec SHA et numéro de PR.
 - [x] Procédure de purge à deux phases (simulation puis suppression contrôlée) documentée dans `docs/maintenance/BRANCH_PRUNE_RUNBOOK_2026-10-11.md`.
-- [ ] **Suppression effective des branches non réalisée** : le connecteur GitHub autorisé ne fournit pas l'opération de suppression des références. Exécution à faire depuis un poste GitHub CLI authentifié avec les permissions adéquates.
+- [x] **59 branches distantes supprimées** depuis Git Bash / GitHub CLI le 11 octobre 2026, après simulation réussie et validation des 59 références Git et PR fusionnées. GitHub a confirmé 8 branches restantes (sur 67 avant purge). Aucun force-push ni réécriture d'historique.
 - [ ] Paramètre GitHub `delete_branch_on_merge` à activer via Settings (il reste `false` dans l'état examiné).
 - [x] Les cinq branches ayant du travail non intégré ont été exclues du manifest, tout comme `main`, la branche de nettoyage et `fix/knowledge-show-all-trainable-v1` (validation distincte).
 - [x] Les deux ZIP historiques de la racine et deux instantanés de rapport/plan devenus obsolètes ont été déplacés dans `docs/archive/2026-10/` en conservant strictement leurs blobs Git ; aucune donnée source n'est effacée.
 - [x] README révisé pour refléter le produit en production, ses nouvelles URLs, les tests et les précautions Supabase.
 - [x] Liens connus vers les archives mis à jour et checkpoints éditoriaux explicitement identifiés comme historiques.
-- [ ] Tests et recette de prévisualisation requis avant toute fusion. Aucune PR de maintenance n'est fusionnée automatiquement.
+- [x] La prévisualisation Vercel du commit documentaire `af210503` a été validée `READY` ; nouvelles validations à contrôler sur la version finale de la PR #60. Aucune PR de maintenance n'est fusionnée automatiquement.
+- [x] Le script ponctuel `prune-branches.sh` a été utilisé puis retiré de la version à fusionner, afin de ne pas conserver un outil de purge obsolète à la racine. La procédure de travail et la liste des SHA restent dans `docs/maintenance/`.
+- [ ] Vérification finale de la PR et feu vert pour sa fusion dans `main`.
 
