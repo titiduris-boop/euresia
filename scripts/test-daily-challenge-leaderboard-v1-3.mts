@@ -167,7 +167,7 @@ assert.doesNotMatch(sql, /create or replace function|solution_snapshot|user_answ
 const home = readFileSync("components/home/home-overview.tsx", "utf8");
 assert.ok(home.indexOf("{yesterdayPodium}") > home.indexOf("<DailyChallengeCardV1"));
 const page = readFileSync("app/protected/daily-challenge/page.tsx", "utf8");
-assert.match(page, /daily-challenge\/leaderboard/);assert.doesNotMatch(page, /Visibility|masqu|checkbox/);assert.match(page, /pseudonyme public Eurésia/);
+assert.match(page, /defi-du-jour\/classement/);assert.doesNotMatch(page, /Visibility|masqu|checkbox/);assert.match(page, /pseudonyme public Eurésia/);
 assert.match(readFileSync("scripts/test-daily-challenge-postgres-v1.mjs", "utf8"), /test-daily-challenge-leaderboard-v1-3.sql/);
 const publicSql = readFileSync("supabase/migrations/20261009150000_daily_challenge_public_leaderboard_v1_4.sql", "utf8");
 assert.match(publicSql, /create or replace function public.get_daily_challenge_yesterday_leaderboard_v1_3/);
