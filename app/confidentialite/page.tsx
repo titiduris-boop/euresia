@@ -11,7 +11,7 @@ export default function PrivacyPolicyPage() {
     <section aria-labelledby="responsable" className="space-y-3">
       <h2 id="responsable" className={heading}>1. Responsable et contact</h2>
       <p>Responsable du traitement : <strong>{PUBLICATION_DRAFT.dataController}</strong>.</p>
-      <p>Contact pour exercer tes droits : <strong>{PUBLICATION_DRAFT.dataContact}</strong>. Ces informations doivent être confirmées avant l&apos;ouverture publique.</p>
+      <p>Contact pour exercer tes droits : <a href={"mailto:" + PUBLICATION_DRAFT.dataContact} className="font-semibold text-brand-link underline underline-offset-4">{PUBLICATION_DRAFT.dataContact}</a>. Les coéditeurs peuvent être contactés à cette adresse.</p>
     </section>
     <section aria-labelledby="collecte" className="space-y-3">
       <h2 id="collecte" className={heading}>2. Quelles données et pourquoi ?</h2>
@@ -36,7 +36,7 @@ export default function PrivacyPolicyPage() {
     </section>
     <section aria-labelledby="duree" className="space-y-3">
       <h2 id="duree" className={heading}>5. Conservation et suppression</h2>
-      <p>Les informations de compte et de jeu sont conservées pour permettre le suivi de ton parcours. Les durées exactes et la procédure de fermeture du compte restent à définir : <strong>{PUBLICATION_DRAFT.retentionPolicy}</strong>.</p>
+      <p>Les informations de compte et de jeu sont conservées pour permettre le suivi de ton parcours. Les coéditeurs ont choisi une <strong>durée cible de conservation de 1 an</strong> pour les données personnelles de compte et de jeu. Le point de départ de cette année et le mécanisme de suppression sont encore à préciser. <strong>{PUBLICATION_DRAFT.retentionPolicy}</strong>. Aucun effacement automatique n&apos;est actuellement confirmé.</p>
       <p>Tu peux demander l&apos;effacement des informations te concernant dans les conditions prévues par la réglementation. Cette version de préparation ne prétend pas qu&apos;un effacement automatique est déjà disponible.</p>
     </section>
     <section aria-labelledby="traceurs" className="space-y-3">
@@ -46,7 +46,7 @@ export default function PrivacyPolicyPage() {
     </section>
     <section aria-labelledby="droits" className="space-y-3">
       <h2 id="droits" className={heading}>7. Tes droits</h2>
-      <p>Tu peux, selon ta situation, demander l&apos;accès, la rectification, l&apos;effacement, la limitation, la portabilité et exercer ton droit d&apos;opposition lorsqu&apos;il est applicable. Les coordonnées pour ces demandes doivent être publiées avant l&apos;ouverture générale.</p>
+      <p>Tu peux, selon ta situation, demander l&apos;accès, la rectification, l&apos;effacement, la limitation, la portabilité et exercer ton droit d&apos;opposition lorsqu&apos;il est applicable. Ces demandes peuvent être adressées à l&apos;email de contact indiqué dans la première section.</p>
       <p>Tu peux également déposer une plainte auprès de la <Link href="https://www.cnil.fr/fr/plaintes" className="font-semibold text-brand-link underline underline-offset-4">CNIL</Link>.</p>
     </section>
     <section aria-labelledby="mineurs" className="space-y-3">

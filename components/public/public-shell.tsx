@@ -34,7 +34,7 @@ export function PublicLegalShell({ title, description, children }: { title: stri
       <h1 className="mt-3 text-4xl font-extrabold tracking-tight sm:text-5xl">{title}</h1>
       <p className="mt-4 text-base leading-7 text-muted-foreground">{description}</p>
       <div role="note" className="mt-8 rounded-2xl border border-amber-500/40 bg-amber-500/10 p-5 text-sm leading-6">
-        <strong>Brouillon — à valider avant publication.</strong> Certains éléments d&apos;identité, de contact et de conservation ne sont pas encore confirmés. Ces pages ne doivent pas être présentées comme des mentions légales définitives.
+        <strong>Brouillon — à valider avant publication.</strong> Les coéditeurs et leur contact sont identifiés. Les coordonnées légalement requises, la direction de publication et l&apos;application effective de la conservation d&apos;un an restent à valider avant diffusion définitive.
       </div>
       <article className="mt-10 space-y-9 text-sm leading-7 sm:text-base">{children}</article>
     </main>

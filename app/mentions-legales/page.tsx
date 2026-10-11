@@ -15,10 +15,10 @@ export default function LegalNoticesPage() {
         <dt className="font-semibold">Éditeur</dt><dd className="text-muted-foreground">{PUBLICATION_DRAFT.publisherIdentity}</dd>
         <dt className="font-semibold">Statut</dt><dd className="text-muted-foreground">{PUBLICATION_DRAFT.publisherStatus}</dd>
         <dt className="font-semibold">Coordonnées</dt><dd className="text-muted-foreground">{PUBLICATION_DRAFT.publisherAddress}</dd>
-        <dt className="font-semibold">Contact</dt><dd className="text-muted-foreground">{PUBLICATION_DRAFT.publisherContact}</dd>
+        <dt className="font-semibold">Contact</dt><dd><a href={"mailto:" + PUBLICATION_DRAFT.publisherContact} className="font-semibold text-brand-link underline underline-offset-4">{PUBLICATION_DRAFT.publisherContact}</a></dd>
         <dt className="font-semibold">Publication</dt><dd className="text-muted-foreground">{PUBLICATION_DRAFT.publicationDirector}</dd>
       </dl>
-      <p className="text-sm text-muted-foreground">L&apos;anonymat public de l&apos;éditeur non professionnel peut être autorisé sous certaines conditions de la LCEN, notamment la communication de ses coordonnées à l&apos;hébergeur. Ce statut n&apos;est pas encore confirmé pour Eurésia.</p>
+      <p className="text-sm text-muted-foreground">Le caractère non professionnel et les obligations de publication des coordonnées (domicile et téléphone, ou régime légal de dispense sous conditions) restent à valider au regard de l&apos;article 1-1 de la LCEN.</p>
     </section>
     <section aria-labelledby="hebergement" className="space-y-3">
       <h2 id="hebergement" className={heading}>2. Hébergement et données</h2>
@@ -27,7 +27,7 @@ export default function LegalNoticesPage() {
     </section>
     <section aria-labelledby="contenus" className="space-y-3">
       <h2 id="contenus" className={heading}>3. Contenus et droits</h2>
-      <p>L&apos;interface et les contenus d&apos;Eurésia peuvent être protégés par la propriété intellectuelle. Les éléments de tiers restent soumis aux droits de leurs titulaires. Un signalement pourra être adressé à l&apos;éditeur via les coordonnées de contact une fois confirmées.</p>
+      <p>L&apos;interface et les contenus d&apos;Eurésia peuvent être protégés par la propriété intellectuelle. Les éléments de tiers restent soumis aux droits de leurs titulaires. Un signalement peut être adressé aux coéditeurs à l&apos;adresse email indiquée ci-dessus.</p>
       <p>Les fiches et questions ont une finalité pédagogique. Malgré les vérifications effectuées, des erreurs peuvent subsister ; elles ne remplacent pas les conseils d&apos;un professionnel dans un domaine spécialisé.</p>
     </section>
     <section aria-labelledby="vie-privee" className="space-y-3">
