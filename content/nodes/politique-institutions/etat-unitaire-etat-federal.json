@@ -30,7 +30,7 @@
       "slug": "etat-unitaire-etat-federal-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel type d’État répartit constitutionnellement les compétences entre la fédération et des entités fédérées ?",
+      "prompt": "Dans quel type d’État la Constitution répartit-elle les compétences entre la fédération et les entités fédérées ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "etat-unitaire-etat-federal-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Un État unitaire possède un ordre constitutionnel central unique, tandis qu’un État fédéral répartit constitutionnellement les compétences entre fédération et entités fédérées.",
+      "prompt": "Dans un État fédéral, la Constitution répartit les compétences entre la fédération et les entités fédérées.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "etat-unitaire-etat-federal-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel type d’État répartit constitutionnellement les compétences entre la fédération et des entités fédérées ?",
+      "prompt": "Comment appelle-t-on un État où la Constitution partage les compétences entre la fédération et les entités fédérées ?",
       "solution": {
         "accepted_answers": [
           "État fédéral"

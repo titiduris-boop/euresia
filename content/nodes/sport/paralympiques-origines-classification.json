@@ -30,7 +30,7 @@
       "slug": "paralympiques-origines-classification-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Comment nomme-t-on le système qui regroupe les athlètes selon l’impact du handicap admissible dans un sport paralympique ?",
+      "prompt": "Aux Jeux paralympiques, quel système regroupe les athlètes selon les effets de leur handicap dans le sport pratiqué ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "paralympiques-origines-classification-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Les Jeux paralympiques sont une compétition internationale pour des athlètes en situation de handicap, avec des catégories visant à rendre la compétition équitable.",
+      "prompt": "Les catégories paralympiques visent à rendre la compétition équitable.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "paralympiques-origines-classification-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment nomme-t-on le système qui regroupe les athlètes selon l’impact du handicap admissible dans un sport paralympique ?",
+      "prompt": "Comment s’appelle le système qui répartit les athlètes paralympiques selon les effets de leur handicap dans leur sport ?",
       "solution": {
         "accepted_answers": [
           "Classification sportive"

@@ -42,7 +42,7 @@
       "slug": "basketball-24-secondes-possession-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quel délai normal les règles FIBA donnent-elles à une équipe prenant le contrôle du ballon sur le terrain pour tenter un tir ?",
+      "prompt": "Selon la FIBA, quel délai normal une équipe a-t-elle pour tenter un tir après avoir pris le contrôle du ballon ?",
       "options": [
         {
           "id": "a",
@@ -80,7 +80,7 @@
       "slug": "basketball-24-secondes-possession-short",
       "type": "SHORT_ANSWER",
       "difficulty": 2,
-      "prompt": "Après un tir qui touche l’anneau, la même équipe récupère le ballon. À combien de secondes le chronomètre des tirs est-il remis selon la FIBA ?",
+      "prompt": "Après un tir qui touche l’anneau, la même équipe reprend le ballon : à combien de secondes revient le chronomètre FIBA ?",
       "solution": {
         "accepted_answers": [
           "14",

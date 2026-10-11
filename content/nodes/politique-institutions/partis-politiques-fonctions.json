@@ -30,7 +30,7 @@
       "slug": "partis-politiques-fonctions-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quelle organisation politique élabore un programme et sélectionne des candidats aux élections ?",
+      "prompt": "Quelle organisation politique propose un programme et choisit des candidats aux élections ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "partis-politiques-fonctions-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Les partis politiques agrègent des préférences, sélectionnent des candidats, structurent les débats et organisent la compétition électorale.",
+      "prompt": "Les partis politiques choisissent des candidats aux élections.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "partis-politiques-fonctions-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quelle organisation politique élabore un programme et sélectionne des candidats aux élections ?",
+      "prompt": "Comment appelle-t-on une organisation politique qui propose un programme et choisit des candidats aux élections ?",
       "solution": {
         "accepted_answers": [
           "Parti politique"

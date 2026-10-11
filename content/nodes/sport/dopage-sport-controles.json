@@ -30,7 +30,7 @@
       "slug": "dopage-sport-controles-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quelle organisation met à jour la Liste des interdictions antidopage ?",
+      "prompt": "Quelle organisation met à jour la Liste des interdictions antidopage ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "dopage-sport-controles-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Le dopage désigne des pratiques interdites par les règles antidopage, notamment l’usage de certaines substances ou méthodes pour améliorer la performance.",
+      "prompt": "L’usage de certaines substances pour améliorer la performance est interdit par les règles antidopage.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "dopage-sport-controles-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quelle organisation met à jour la Liste des interdictions antidopage ?",
+      "prompt": "Comment s’appelle l’organisation qui met à jour la Liste des interdictions antidopage ?",
       "solution": {
         "accepted_answers": [
           "Agence mondiale antidopage"

@@ -59,7 +59,7 @@
       "slug": "transition-demographique-mortalite-vf",
       "type": "TRUE_FALSE",
       "difficulty": 4,
-      "prompt": "Dans le schéma classique de transition démographique, la baisse de la mortalité précède généralement la baisse de la fécondité.",
+      "prompt": "Dans le schéma classique de transition démographique, la mortalité baisse généralement avant la fécondité.",
       "solution": {
         "correct": true
       },
@@ -69,7 +69,7 @@
       "slug": "transition-demographique-regime-final-short",
       "type": "SHORT_ANSWER",
       "difficulty": 4,
-      "prompt": "À la fin d'une transition démographique classique, la mortalité et la fécondité sont plutôt élevées ou faibles ?",
+      "prompt": "À la fin d’une transition démographique classique, mortalité et fécondité sont-elles plutôt élevées ou faibles ?",
       "solution": {
         "accepted_answers": [
           "faibles",

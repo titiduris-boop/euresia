@@ -30,7 +30,7 @@
       "slug": "premiere-guerre-mondiale-guerre-totale-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel terme qualifie une guerre mobilisant largement l’économie et les populations civiles en plus des armées ?",
+      "prompt": "Comment qualifie-t-on une guerre qui mobilise largement les civils et l’économie, en plus des armées ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "premiere-guerre-mondiale-guerre-totale-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : La Première Guerre mondiale mobilise massivement soldats, économies, populations civiles et industries dans un conflit prolongé de 1914 à 1918.",
+      "prompt": "La Première Guerre mondiale mobilise aussi les populations civiles et les industries.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "premiere-guerre-mondiale-guerre-totale-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel terme qualifie une guerre mobilisant largement l’économie et les populations civiles en plus des armées ?",
+      "prompt": "Quel terme désigne une guerre qui mobilise largement les armées, les civils et l’économie ?",
       "solution": {
         "accepted_answers": [
           "Guerre totale"

@@ -43,7 +43,7 @@
       "slug": "empire-byzantin-constantinople-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quelle ville devient capitale impériale en 330 sous Constantin ?",
+      "prompt": "Quelle ville devient une capitale impériale sous Constantin en 330 ?",
       "options": [
         {
           "id": "a",
@@ -71,7 +71,7 @@
       "slug": "empire-byzantin-constantinople-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Constantinople devient une capitale impériale en 330.",
+      "prompt": "Constantinople devient une capitale impériale en 330.",
       "solution": {
         "correct": true
       },
@@ -81,7 +81,7 @@
       "slug": "empire-byzantin-constantinople-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quelle ville devient capitale impériale en 330 sous Constantin ?",
+      "prompt": "Sous Constantin, quelle ville devient une capitale impériale en 330 ?",
       "solution": {
         "accepted_answers": [
           "Constantinople"

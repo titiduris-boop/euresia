@@ -30,7 +30,7 @@
       "slug": "revolution-francaise-1789-causes-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. En quelle année la Révolution française débute-t-elle ?",
+      "prompt": "En quelle année la Révolution française débute-t-elle ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "revolution-francaise-1789-causes-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : La Révolution française résulte de la combinaison d’une crise financière et politique, de tensions sociales et de nouvelles idées sur la souveraineté.",
+      "prompt": "La Révolution française résulte de plusieurs crises et de tensions sociales, pas d’une cause unique.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "revolution-francaise-1789-causes-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "En quelle année la Révolution française débute-t-elle ?",
+      "prompt": "Quelle année marque le début de la Révolution française ?",
       "solution": {
         "accepted_answers": [
           "1789"

@@ -30,7 +30,7 @@
       "slug": "balance-commerciale-balance-paiements-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quelle balance compare les exportations et les importations de biens ?",
+      "prompt": "Quelle balance compare les exportations et les importations de biens ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "balance-commerciale-balance-paiements-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : La balance commerciale compare les exportations et importations de biens, tandis que la balance des paiements enregistre plus largement les transactions entre résidents et non-résidents.",
+      "prompt": "La balance des paiements enregistre les transactions entre résidents et non-résidents.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "balance-commerciale-balance-paiements-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quelle balance compare les exportations et les importations de biens ?",
+      "prompt": "Comment appelle-t-on la balance qui compare les ventes et les achats de biens avec l’étranger ?",
       "solution": {
         "accepted_answers": [
           "Balance commerciale"

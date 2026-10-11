@@ -43,7 +43,7 @@
       "slug": "pib-par-habitant-limites-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Par quelle grandeur divise-t-on le PIB d’un territoire pour calculer son PIB par habitant ?",
+      "prompt": "Par quoi divise-t-on le PIB d’un territoire pour obtenir le PIB par habitant ?",
       "options": [
         {
           "id": "a",
@@ -71,7 +71,7 @@
       "slug": "pib-par-habitant-limites-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Le PIB par habitant est une moyenne de production par personne.",
+      "prompt": "Le PIB par habitant est une moyenne de production par personne.",
       "solution": {
         "correct": true
       },
@@ -81,7 +81,7 @@
       "slug": "pib-par-habitant-limites-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Par quelle grandeur divise-t-on le PIB d’un territoire pour calculer son PIB par habitant ?",
+      "prompt": "Pour calculer le PIB par habitant, par quelle grandeur divise-t-on le PIB ?",
       "solution": {
         "accepted_answers": [
           "Population"

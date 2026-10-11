@@ -31,7 +31,7 @@
       "slug": "maillot-jaune-classement-qcm",
       "type": "QCM",
       "difficulty": 1,
-      "prompt": "Que représente principalement le maillot jaune sur le Tour de France ?",
+      "prompt": "Que représente le maillot jaune au Tour de France ?",
       "options": [
         {
           "id": "a",
@@ -59,7 +59,7 @@
       "slug": "maillot-jaune-1919-vf",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Le Tour de France fait remonter la première apparition du maillot jaune dans le peloton à 1919.",
+      "prompt": "Selon le Tour de France, le maillot jaune est apparu pour la première fois dans le peloton en 1919.",
       "solution": {
         "correct": true
       },
@@ -69,7 +69,7 @@
       "slug": "maillot-jaune-premier-porteur-short",
       "type": "SHORT_ANSWER",
       "difficulty": 2,
-      "prompt": "Quel coureur est présenté par le Tour de France comme le premier porteur du maillot jaune en 1919 ?",
+      "prompt": "Selon le Tour de France, quel coureur a porté le premier maillot jaune en 1919 ?",
       "solution": {
         "accepted_answers": [
           "eugène christophe",

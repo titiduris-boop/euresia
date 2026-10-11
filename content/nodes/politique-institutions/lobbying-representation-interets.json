@@ -43,7 +43,7 @@
       "slug": "lobbying-representation-interets-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel terme désigne l’activité visant à influencer les décisions publiques au nom d’intérêts organisés ?",
+      "prompt": "Comment s’appelle l’activité qui cherche à influencer les décisions publiques au nom de groupes d’intérêts ?",
       "options": [
         {
           "id": "a",
@@ -71,7 +71,7 @@
       "slug": "lobbying-representation-interets-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Le lobbying cherche à influencer une décision publique.",
+      "prompt": "Le lobbying cherche à influencer une décision publique.",
       "solution": {
         "correct": true
       },
@@ -81,7 +81,7 @@
       "slug": "lobbying-representation-interets-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel terme désigne l’activité visant à influencer les décisions publiques au nom d’intérêts organisés ?",
+      "prompt": "Quel terme désigne l’activité qui cherche à influencer les décisions publiques au nom de groupes d’intérêts ?",
       "solution": {
         "accepted_answers": [
           "Lobbying"

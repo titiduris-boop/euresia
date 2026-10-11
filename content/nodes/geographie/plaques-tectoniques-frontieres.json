@@ -31,7 +31,7 @@
       "slug": "plaques-tectoniques-frontieres-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quelle enveloppe terrestre rigide est divisée en plaques tectoniques ?",
+      "prompt": "Quelle enveloppe rigide de la Terre est divisée en plaques tectoniques ?",
       "options": [
         {
           "id": "a",
@@ -59,7 +59,7 @@
       "slug": "plaques-tectoniques-frontieres-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Les plaques sont des portions rigides de la lithosphère.",
+      "prompt": "Les plaques tectoniques sont des parties rigides de la lithosphère.",
       "solution": {
         "correct": true
       },
@@ -69,7 +69,7 @@
       "slug": "plaques-tectoniques-frontieres-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quelle enveloppe terrestre rigide est divisée en plaques tectoniques ?",
+      "prompt": "Comment appelle-t-on l’enveloppe rigide de la Terre divisée en plaques tectoniques ?",
       "solution": {
         "accepted_answers": [
           "Lithosphère"

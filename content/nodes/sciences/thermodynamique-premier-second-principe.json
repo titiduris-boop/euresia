@@ -30,7 +30,7 @@
       "slug": "thermodynamique-premier-second-principe-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Un système reçoit 100 J de chaleur et fournit 30 J de travail : quelle est la variation de son énergie interne ?",
+      "prompt": "Un système reçoit 100 J de chaleur et fournit 30 J de travail. De combien varie son énergie interne ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "thermodynamique-premier-second-principe-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Dans la convention ΔU = Q − W, le travail fourni par le système augmente son énergie interne à chaleur reçue constante.",
+      "prompt": "Selon ΔU = Q − W, avec W le travail fourni, ce travail augmente l’énergie interne à chaleur reçue constante.",
       "solution": {
         "correct": false
       },
@@ -68,7 +68,7 @@
       "slug": "thermodynamique-premier-second-principe-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quelle grandeur d'état varie selon le bilan de chaleur et de travail dans le premier principe de la thermodynamique ?",
+      "prompt": "Quelle énergie du système varie selon la chaleur reçue et le travail échangé, dans le premier principe de la thermodynamique ?",
       "solution": {
         "accepted_answers": [
           "Énergie interne",

@@ -43,7 +43,7 @@
       "slug": "zones-economiques-exclusives-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Jusqu’à combien de milles marins une ZEE peut-elle s’étendre depuis les lignes de base ? Réponds par un nombre.",
+      "prompt": "Depuis les lignes de base, jusqu’à combien de milles marins une ZEE peut-elle s’étendre ?",
       "options": [
         {
           "id": "a",
@@ -71,7 +71,7 @@
       "slug": "zones-economiques-exclusives-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : La limite générale maximale est de 200 milles marins.",
+      "prompt": "Une ZEE peut généralement s’étendre jusqu’à 200 milles marins depuis les lignes de base.",
       "solution": {
         "correct": true
       },
@@ -81,7 +81,7 @@
       "slug": "zones-economiques-exclusives-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Jusqu’à combien de milles marins une ZEE peut-elle s’étendre depuis les lignes de base ? Réponds par un nombre.",
+      "prompt": "Quelle est la limite générale maximale d’une ZEE, en milles marins depuis les lignes de base ? Donne seulement le nombre.",
       "solution": {
         "accepted_answers": [
           "200"

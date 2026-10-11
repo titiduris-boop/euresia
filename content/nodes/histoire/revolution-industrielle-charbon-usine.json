@@ -30,7 +30,7 @@
       "slug": "revolution-industrielle-charbon-usine-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quelle machine utilisant la vapeur est emblématique des transformations de la première industrialisation ?",
+      "prompt": "Quelle machine symbolise la première révolution industrielle ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "revolution-industrielle-charbon-usine-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : La première révolution industrielle transforme la production grâce à la mécanisation, à l’usage croissant du charbon et au développement des usines, d’abord notamment en Grande-Bretagne.",
+      "prompt": "La première révolution industrielle s’appuie notamment sur le charbon et les usines.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "revolution-industrielle-charbon-usine-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quelle machine utilisant la vapeur est emblématique des transformations de la première industrialisation ?",
+      "prompt": "Quelle machine emblématique de la première industrialisation fonctionne grâce à la vapeur ?",
       "solution": {
         "accepted_answers": [
           "Machine à vapeur"

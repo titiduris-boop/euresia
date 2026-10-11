@@ -36,7 +36,7 @@
       "slug": "routes-transsahariennes-echanges-qcm",
       "type": "QCM",
       "difficulty": 4,
-      "prompt": "Quel rôle historique ces réseaux de routes jouaient-ils ?",
+      "prompt": "Quel rôle historique les routes transsahariennes jouaient-elles ?",
       "options": [
         {
           "id": "a",
@@ -64,7 +64,7 @@
       "slug": "routes-transsahariennes-echanges-vf",
       "type": "TRUE_FALSE",
       "difficulty": 3,
-      "prompt": "Les routes transsahariennes formaient un réseau d’itinéraires plutôt qu’une seule route immuable.",
+      "prompt": "Les routes transsahariennes formaient un réseau de chemins, et non une seule route fixe.",
       "solution": {
         "correct": true
       },
@@ -74,7 +74,7 @@
       "slug": "routes-transsahariennes-echanges-short",
       "type": "SHORT_ANSWER",
       "difficulty": 4,
-      "prompt": "Citez une marchandise majeure échangée sur les routes transsahariennes.",
+      "prompt": "Quelle marchandise majeure était échangée sur les routes transsahariennes ? Donne un exemple.",
       "solution": {
         "accepted_answers": [
           "or",

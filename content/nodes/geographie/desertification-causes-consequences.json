@@ -43,7 +43,7 @@
       "slug": "desertification-causes-consequences-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel processus désigne la dégradation des terres dans les zones arides, semi-arides et subhumides sèches ?",
+      "prompt": "Comment appelle-t-on la dégradation des terres dans les zones arides, semi-arides et subhumides sèches ?",
       "options": [
         {
           "id": "a",
@@ -71,7 +71,7 @@
       "slug": "desertification-causes-consequences-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : La désertification concerne les terres des zones sèches.",
+      "prompt": "La désertification touche les terres des zones sèches.",
       "solution": {
         "correct": true
       },
@@ -81,7 +81,7 @@
       "slug": "desertification-causes-consequences-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel processus désigne la dégradation des terres dans les zones arides, semi-arides et subhumides sèches ?",
+      "prompt": "Quel nom désigne la dégradation des terres dans les zones arides, semi-arides et subhumides sèches ?",
       "solution": {
         "accepted_answers": [
           "Désertification"

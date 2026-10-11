@@ -30,7 +30,7 @@
       "slug": "performance-mesure-records-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Comment qualifie-t-on un record officiellement validé par l’organisme compétent ?",
+      "prompt": "Comment qualifie-t-on un record officiellement validé par l’organisme chargé de le vérifier ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "performance-mesure-records-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Un record sportif homologué doit satisfaire aux règles de la discipline, aux conditions de mesure et aux procédures de validation de l’organisme compétent.",
+      "prompt": "Un record homologué doit respecter les règles de validation de la discipline.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "performance-mesure-records-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment qualifie-t-on un record officiellement validé par l’organisme compétent ?",
+      "prompt": "Quel mot désigne un record officiellement validé par l’organisme chargé de le vérifier ?",
       "solution": {
         "accepted_answers": [
           "Homologué"

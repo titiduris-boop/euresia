@@ -30,7 +30,7 @@
       "slug": "methode-scientifique-hypothese-reproductibilite-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Comment nomme-t-on une proposition scientifique testable que l’on confronte aux observations ?",
+      "prompt": "Comment appelle-t-on une proposition scientifique testable que l’on compare aux observations ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "methode-scientifique-hypothese-reproductibilite-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : La recherche scientifique formule des hypothèses testables, confronte les prédictions aux observations et expose les méthodes afin que les résultats puissent être évalués et, si possible, reproduits.",
+      "prompt": "La recherche scientifique confronte les prédictions de ses hypothèses aux observations.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "methode-scientifique-hypothese-reproductibilite-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment nomme-t-on une proposition scientifique testable que l’on confronte aux observations ?",
+      "prompt": "Quel nom donne-t-on à une proposition scientifique testable que l’on confronte aux observations ?",
       "solution": {
         "accepted_answers": [
           "Hypothèse"

@@ -43,7 +43,7 @@
       "slug": "theorie-big-bang-expansion-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel modèle décrit l’évolution de l’Univers depuis un état primordial chaud et dense ?",
+      "prompt": "Quel modèle décrit l’évolution de l’Univers à partir d’un état très chaud et dense ?",
       "options": [
         {
           "id": "a",
@@ -71,7 +71,7 @@
       "slug": "theorie-big-bang-expansion-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : L’Univers était plus chaud et dense dans le passé.",
+      "prompt": "L’Univers était plus chaud et plus dense dans le passé.",
       "solution": {
         "correct": true
       },
@@ -81,7 +81,7 @@
       "slug": "theorie-big-bang-expansion-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel modèle décrit l’évolution de l’Univers depuis un état primordial chaud et dense ?",
+      "prompt": "Comment s’appelle le modèle qui décrit l’évolution de l’Univers depuis un état très chaud et dense ?",
       "solution": {
         "accepted_answers": [
           "Big Bang"

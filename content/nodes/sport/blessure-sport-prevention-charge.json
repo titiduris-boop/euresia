@@ -30,7 +30,7 @@
       "slug": "blessure-sport-prevention-charge-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel aspect de l’entraînement doit progresser graduellement pour limiter les risques liés à une hausse trop rapide ?",
+      "prompt": "Quel aspect de l’entraînement faut-il augmenter progressivement pour limiter les risques liés à une hausse trop rapide ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "blessure-sport-prevention-charge-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : La prévention des blessures combine préparation physique, progression de la charge, technique, récupération et prise en compte des facteurs individuels.",
+      "prompt": "Prévenir les blessures demande notamment une progression de la charge d’entraînement et une récupération adaptée.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "blessure-sport-prevention-charge-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel aspect de l’entraînement doit progresser graduellement pour limiter les risques liés à une hausse trop rapide ?",
+      "prompt": "Que faut-il augmenter progressivement à l’entraînement pour limiter les risques liés à une hausse trop rapide ?",
       "solution": {
         "accepted_answers": [
           "Charge d’entraînement",

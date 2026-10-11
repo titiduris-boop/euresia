@@ -30,7 +30,7 @@
       "slug": "impots-directs-indirects-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel type d’impôt est généralement collecté lors d’une transaction ou d’une consommation ?",
+      "prompt": "Quel type d’impôt est généralement collecté quand on achète un produit ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "impots-directs-indirects-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Les impôts directs sont acquittés directement par le contribuable identifié, tandis que les impôts indirects sont généralement collectés lors d’une transaction ou d’une consommation.",
+      "prompt": "Les impôts indirects sont généralement collectés lors d’un achat.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "impots-directs-indirects-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel type d’impôt est généralement collecté lors d’une transaction ou d’une consommation ?",
+      "prompt": "À quelle catégorie d’impôts appartient la TVA ?",
       "solution": {
         "accepted_answers": [
           "Impôt indirect"

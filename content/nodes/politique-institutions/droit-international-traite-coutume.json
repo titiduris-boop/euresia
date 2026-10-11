@@ -30,7 +30,7 @@
       "slug": "droit-international-traite-coutume-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quelle source du droit international repose sur une pratique générale acceptée comme étant le droit ?",
+      "prompt": "Quelle source du droit international repose sur une pratique générale reconnue comme une règle de droit ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "droit-international-traite-coutume-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Les traités sont des accords écrits régis par le droit international, tandis que la coutume repose sur une pratique générale acceptée comme étant le droit.",
+      "prompt": "Les traités sont des accords écrits régis par le droit international.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "droit-international-traite-coutume-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quelle source du droit international repose sur une pratique générale acceptée comme étant le droit ?",
+      "prompt": "Comment appelle-t-on une pratique générale acceptée comme une règle de droit international ?",
       "solution": {
         "accepted_answers": [
           "Coutume"

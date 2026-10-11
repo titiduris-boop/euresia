@@ -30,7 +30,7 @@
       "slug": "tableau-periodique-elements-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Selon quelle grandeur les éléments sont-ils ordonnés dans le tableau périodique moderne ?",
+      "prompt": "Selon quelle grandeur classe-t-on les éléments dans le tableau périodique moderne ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "tableau-periodique-elements-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Le tableau périodique organise les éléments selon leur numéro atomique et fait apparaître des régularités dans leurs propriétés chimiques.",
+      "prompt": "Le tableau périodique moderne classe les éléments selon leur numéro atomique.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "tableau-periodique-elements-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Selon quelle grandeur les éléments sont-ils ordonnés dans le tableau périodique moderne ?",
+      "prompt": "Quelle grandeur détermine l’ordre des éléments dans le tableau périodique moderne ?",
       "solution": {
         "accepted_answers": [
           "Numéro atomique"

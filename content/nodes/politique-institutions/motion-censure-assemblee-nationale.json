@@ -31,7 +31,7 @@
       "slug": "motion-censure-chambre-qcm",
       "type": "QCM",
       "difficulty": 3,
-      "prompt": "Quelle assemblée peut mettre en cause la responsabilité du Gouvernement par le vote d'une motion de censure prévue à l'article 49 ?",
+      "prompt": "En France, quelle assemblée peut mettre en cause la responsabilité du Gouvernement en votant une motion de censure ?",
       "options": [
         {
           "id": "a",
@@ -69,7 +69,7 @@
       "slug": "motion-censure-delai-short",
       "type": "SHORT_ANSWER",
       "difficulty": 4,
-      "prompt": "Combien d'heures au minimum doivent s'écouler entre le dépôt d'une motion de censure ordinaire et son vote ?",
+      "prompt": "Combien d’heures faut-il attendre au minimum entre le dépôt d’une motion de censure ordinaire et son vote ?",
       "solution": {
         "accepted_answers": [
           "48",

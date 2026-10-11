@@ -30,7 +30,7 @@
       "slug": "service-public-principes-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel principe du service public vise à assurer son fonctionnement régulier dans le temps ?",
+      "prompt": "Quel principe du service public vise à assurer son fonctionnement régulier dans le temps ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "service-public-principes-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Le service public est généralement associé à la continuité, à l’égalité d’accès et à l’adaptabilité, principes dont l’application dépend du cadre juridique.",
+      "prompt": "La continuité fait partie des principes du service public.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "service-public-principes-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel principe du service public vise à assurer son fonctionnement régulier dans le temps ?",
+      "prompt": "Comment s’appelle le principe qui vise à maintenir le fonctionnement régulier d’un service public dans le temps ?",
       "solution": {
         "accepted_answers": [
           "Continuité"

@@ -1,0 +1,356 @@
+{
+  "schemaVersion": 1,
+  "baseline": "8f5f5517a2a5cf9824e76284fcd8abfa9f62525f",
+  "changes": [
+    {
+      "file": "content/nodes/arts-culture/courant-de-conscience-litterature.json",
+      "knowledgeSlug": "courant-de-conscience-litterature",
+      "interactionSlug": "courant-conscience-definition-qcm",
+      "before": "Que cherche principalement à représenter la technique du courant de conscience ?",
+      "after": "En littérature, que cherche à représenter le courant de conscience ?"
+    },
+    {
+      "file": "content/nodes/arts-culture/courant-de-conscience-litterature.json",
+      "knowledgeSlug": "courant-de-conscience-litterature",
+      "interactionSlug": "courant-conscience-woolf-short",
+      "before": "Quelle romancière britannique, auteure de Mrs Dalloway, est souvent associée au courant de conscience ?",
+      "after": "Quelle romancière britannique, auteure de Mrs Dalloway, utilise souvent le courant de conscience ?"
+    },
+    {
+      "file": "content/nodes/arts-culture/cubisme-picasso-braque.json",
+      "knowledgeSlug": "cubisme-picasso-braque",
+      "interactionSlug": "cubisme-point-vue-vf",
+      "before": "Le cubisme remet notamment en cause l'idée de représenter systématiquement un sujet depuis un seul point de vue stable.",
+      "after": "Le cubisme peut montrer un même sujet sous plusieurs points de vue."
+    },
+    {
+      "file": "content/nodes/arts-culture/impressionnisme-lumiere-instant.json",
+      "knowledgeSlug": "impressionnisme-lumiere-instant",
+      "interactionSlug": "impressionnisme-caracteristique-qcm",
+      "before": "Laquelle de ces caractéristiques est particulièrement associée à l'impressionnisme ?",
+      "after": "Quelle caractéristique est particulièrement associée à l’impressionnisme ?"
+    },
+    {
+      "file": "content/nodes/arts-culture/impressionnisme-lumiere-instant.json",
+      "knowledgeSlug": "impressionnisme-lumiere-instant",
+      "interactionSlug": "impressionnisme-academique-vf",
+      "before": "Les impressionnistes cherchent généralement à respecter strictement les conventions de la peinture académique.",
+      "after": "Les impressionnistes cherchent généralement à suivre strictement les conventions de la peinture académique."
+    },
+    {
+      "file": "content/nodes/arts-culture/neuvieme-symphonie-beethoven.json",
+      "knowledgeSlug": "neuvieme-symphonie-beethoven",
+      "interactionSlug": "beethoven9-poete-short",
+      "before": "Quel poète allemand a écrit l'« Ode à la joie » utilisée dans le finale de la Neuvième ?",
+      "after": "Quel poète allemand a écrit l’Ode à la joie reprise dans le dernier mouvement de la Neuvième de Beethoven ?"
+    },
+    {
+      "file": "content/nodes/arts-culture/odyssee-homere.json",
+      "knowledgeSlug": "odyssee-homere",
+      "interactionSlug": "odyssee-auteur-short",
+      "before": "À quel poète grec L'Odyssée est-elle traditionnellement attribuée ?",
+      "after": "À quel poète grec attribue-t-on traditionnellement L’Odyssée ?"
+    },
+    {
+      "file": "content/nodes/arts-culture/origines-jazz-nouvelle-orleans.json",
+      "knowledgeSlug": "origines-jazz-nouvelle-orleans",
+      "interactionSlug": "jazz-siecle-short",
+      "before": "Autour du début de quel siècle le jazz se développe-t-il à La Nouvelle-Orléans ?",
+      "after": "Au début de quel siècle le jazz se développe-t-il à La Nouvelle-Orléans ?"
+    },
+    {
+      "file": "content/nodes/arts-culture/perspective-lineaire-renaissance.json",
+      "knowledgeSlug": "perspective-lineaire-renaissance",
+      "interactionSlug": "perspective-profondeur-vf",
+      "before": "La perspective linéaire est une méthode géométrique utilisée pour créer une illusion de profondeur sur une surface plane.",
+      "after": "La perspective linéaire utilise la géométrie pour donner une impression de profondeur sur une surface plane."
+    },
+    {
+      "file": "content/nodes/arts-culture/perspective-lineaire-renaissance.json",
+      "knowledgeSlug": "perspective-lineaire-renaissance",
+      "interactionSlug": "perspective-brunelleschi-short",
+      "before": "Quel architecte florentin est traditionnellement associé au développement précoce de la perspective linéaire au XVe siècle ?",
+      "after": "Quel architecte florentin est associé aux débuts de la perspective linéaire au XVe siècle ?"
+    },
+    {
+      "file": "content/nodes/arts-culture/premieres-projections-lumiere-1895.json",
+      "knowledgeSlug": "premieres-projections-lumiere-1895",
+      "interactionSlug": "lumiere-seuls-inventeurs-vf",
+      "before": "Les frères Lumière sont les seuls inventeurs au monde à avoir travaillé sur les images animées à la fin du XIXe siècle.",
+      "after": "À la fin du XIXe siècle, seuls les frères Lumière travaillent sur les images animées."
+    },
+    {
+      "file": "content/nodes/economie/avantage-comparatif.json",
+      "knowledgeSlug": "avantage-comparatif",
+      "interactionSlug": "avantage-comparatif-absolu-vf",
+      "before": "Un pays doit nécessairement avoir un avantage absolu dans un produit pour pouvoir bénéficier de l'échange selon la théorie de l'avantage comparatif.",
+      "after": "Selon l’avantage comparatif, un pays doit avoir un avantage absolu pour bénéficier de l’échange."
+    },
+    {
+      "file": "content/nodes/economie/avantage-comparatif.json",
+      "knowledgeSlug": "avantage-comparatif",
+      "interactionSlug": "avantage-comparatif-economiste-short",
+      "before": "Quel économiste classique est historiquement associé à la théorie de l'avantage comparatif ?",
+      "after": "Quel économiste classique est associé à la théorie de l’avantage comparatif ?"
+    },
+    {
+      "file": "content/nodes/economie/inflation-pouvoir-achat.json",
+      "knowledgeSlug": "inflation-pouvoir-achat",
+      "interactionSlug": "inflation-pouvoir-achat-qcm",
+      "before": "Si les prix augmentent plus vite que le revenu nominal d'une personne, que se passe-t-il généralement pour son pouvoir d'achat ?",
+      "after": "Si les prix augmentent plus vite que le revenu d’une personne, que devient généralement son pouvoir d’achat ?"
+    },
+    {
+      "file": "content/nodes/economie/inflation-pouvoir-achat.json",
+      "knowledgeSlug": "inflation-pouvoir-achat",
+      "interactionSlug": "inflation-tous-prix-vf",
+      "before": "L'inflation signifie que tous les prix de l'économie augmentent exactement du même pourcentage.",
+      "after": "Avec l’inflation, tous les prix augmentent exactement du même pourcentage."
+    },
+    {
+      "file": "content/nodes/economie/interets-composes.json",
+      "knowledgeSlug": "interets-composes",
+      "interactionSlug": "interets-composes-temps-vf",
+      "before": "À taux positif constant, l'effet des intérêts composés tend à devenir plus important lorsque la durée augmente.",
+      "after": "À taux positif constant, les intérêts composés ont un effet qui s’amplifie avec le temps."
+    },
+    {
+      "file": "content/nodes/economie/interets-composes.json",
+      "knowledgeSlug": "interets-composes",
+      "interactionSlug": "interets-composes-nom-short",
+      "before": "Comment appelle-t-on des intérêts calculés à la fois sur le capital initial et sur les intérêts déjà accumulés ?",
+      "after": "Comment appelle-t-on les intérêts calculés sur le capital de départ et sur les intérêts déjà accumulés ?"
+    },
+    {
+      "file": "content/nodes/economie/offre-demande-prix.json",
+      "knowledgeSlug": "offre-demande-prix",
+      "interactionSlug": "offre-demande-equilibre-qcm",
+      "before": "Dans le modèle simple d'offre et de demande, que représente un équilibre de marché ?",
+      "after": "Dans le modèle simple d’offre et de demande, que signifie un équilibre du marché ?"
+    },
+    {
+      "file": "content/nodes/economie/offre-demande-prix.json",
+      "knowledgeSlug": "offre-demande-prix",
+      "interactionSlug": "offre-demande-prix-vf",
+      "before": "Dans le modèle simple, une hausse du prix tend généralement à réduire la quantité demandée, toutes choses égales par ailleurs.",
+      "after": "Dans le modèle simple, si le reste ne change pas, une hausse du prix tend à réduire la quantité demandée."
+    },
+    {
+      "file": "content/nodes/economie/pib-mesure-production.json",
+      "knowledgeSlug": "pib-mesure-production",
+      "interactionSlug": "pib-bien-etre-vf",
+      "before": "Le PIB est à lui seul une mesure complète du bien-être social, de l'environnement et de la répartition des revenus.",
+      "after": "Le PIB mesure à lui seul tout le bien-être social, l’état de l’environnement et la répartition des revenus."
+    },
+    {
+      "file": "content/nodes/economie/taux-directeurs-banque-centrale.json",
+      "knowledgeSlug": "taux-directeurs-banque-centrale",
+      "interactionSlug": "taux-directeurs-effet-qcm",
+      "before": "Quel est l'un des principaux canaux par lesquels une hausse des taux directeurs agit sur l'économie ?",
+      "after": "Comment une hausse des taux directeurs peut-elle agir sur l’économie ?"
+    },
+    {
+      "file": "content/nodes/economie/taux-directeurs-banque-centrale.json",
+      "knowledgeSlug": "taux-directeurs-banque-centrale",
+      "interactionSlug": "taux-directeurs-directs-vf",
+      "before": "La banque centrale fixe directement le taux précis de chaque prêt bancaire accordé à chaque ménage.",
+      "after": "La banque centrale fixe directement le taux exact de chaque prêt accordé à chaque ménage."
+    },
+    {
+      "file": "content/nodes/geographie/equateur-hemispheres-terre.json",
+      "knowledgeSlug": "equateur-hemispheres-terre",
+      "interactionSlug": "equateur-hemispheres-qcm",
+      "before": "Quels deux grands ensembles l'équateur permet-il de distinguer ?",
+      "after": "Quels deux hémisphères l’équateur sépare-t-il ?"
+    },
+    {
+      "file": "content/nodes/geographie/formation-himalaya-collision-plaques.json",
+      "knowledgeSlug": "formation-himalaya-collision-plaques",
+      "interactionSlug": "himalaya-plaques-qcm",
+      "before": "La formation de l'Himalaya est principalement liée à la collision de quelles plaques ?",
+      "after": "Quelles plaques sont entrées en collision pour former principalement l’Himalaya ?"
+    },
+    {
+      "file": "content/nodes/geographie/formation-himalaya-collision-plaques.json",
+      "knowledgeSlug": "formation-himalaya-collision-plaques",
+      "interactionSlug": "himalaya-continent-short",
+      "before": "Quel sous-continent s'est déplacé vers le nord avant d'entrer en collision avec l'Eurasie et de contribuer à former l'Himalaya ?",
+      "after": "Quel sous-continent s’est déplacé vers le nord et a heurté l’Eurasie, contribuant à former l’Himalaya ?"
+    },
+    {
+      "file": "content/nodes/geographie/mousson-renversement-saisonnier-vents.json",
+      "knowledgeSlug": "mousson-renversement-saisonnier-vents",
+      "interactionSlug": "mousson-contraste-short",
+      "before": "Entre quels deux grands types de surfaces le contraste thermique saisonnier contribue-t-il au fonctionnement des moussons ?",
+      "after": "Entre quelles surfaces le contraste de température selon les saisons contribue-t-il aux moussons ?"
+    },
+    {
+      "file": "content/nodes/geographie/transition-demographique.json",
+      "knowledgeSlug": "transition-demographique",
+      "interactionSlug": "transition-demographique-mortalite-vf",
+      "before": "Dans le schéma classique de transition démographique, la baisse de la mortalité précède généralement la baisse de la fécondité.",
+      "after": "Dans le schéma classique de transition démographique, la mortalité baisse généralement avant la fécondité."
+    },
+    {
+      "file": "content/nodes/geographie/transition-demographique.json",
+      "knowledgeSlug": "transition-demographique",
+      "interactionSlug": "transition-demographique-regime-final-short",
+      "before": "À la fin d'une transition démographique classique, la mortalité et la fécondité sont plutôt élevées ou faibles ?",
+      "after": "À la fin d’une transition démographique classique, mortalité et fécondité sont-elles plutôt élevées ou faibles ?"
+    },
+    {
+      "file": "content/nodes/histoire/chute-mur-berlin-1989.json",
+      "knowledgeSlug": "chute-mur-berlin-1989",
+      "interactionSlug": "mur-berlin-reunification-vf",
+      "before": "L'ouverture du mur de Berlin le 9 novembre 1989 signifie que la réunification allemande est juridiquement accomplie le même soir.",
+      "after": "L’Allemagne est juridiquement réunifiée dès le soir de l’ouverture du mur de Berlin, le 9 novembre 1989."
+    },
+    {
+      "file": "content/nodes/politique-institutions/controle-constitutionnalite-article-61.json",
+      "knowledgeSlug": "controle-constitutionnalite-article-61",
+      "interactionSlug": "article61-moment-qcm",
+      "before": "À quel moment le contrôle prévu par l'article 61 intervient-il pour une loi déférée au Conseil constitutionnel ?",
+      "after": "Selon l’article 61 de la Constitution, à quel moment le Conseil constitutionnel examine-t-il une loi qui lui est soumise ?"
+    },
+    {
+      "file": "content/nodes/politique-institutions/controle-constitutionnalite-article-61.json",
+      "knowledgeSlug": "controle-constitutionnalite-article-61",
+      "interactionSlug": "article61-institution-short",
+      "before": "Quelle institution contrôle la conformité à la Constitution dans le cadre de l'article 61 ?",
+      "after": "Quelle institution vérifie qu’une loi respecte la Constitution dans le cadre de l’article 61 ?"
+    },
+    {
+      "file": "content/nodes/politique-institutions/gouvernement-politique-nation-article-20.json",
+      "knowledgeSlug": "gouvernement-politique-nation-article-20",
+      "interactionSlug": "article20-responsable-parlement-vf",
+      "before": "La Constitution prévoit que le Gouvernement est responsable devant le Parlement dans les conditions définies par les articles 49 et 50.",
+      "after": "Selon la Constitution française, le Gouvernement est responsable devant le Parlement dans les conditions des articles 49 et 50."
+    },
+    {
+      "file": "content/nodes/politique-institutions/motion-censure-assemblee-nationale.json",
+      "knowledgeSlug": "motion-censure-assemblee-nationale",
+      "interactionSlug": "motion-censure-chambre-qcm",
+      "before": "Quelle assemblée peut mettre en cause la responsabilité du Gouvernement par le vote d'une motion de censure prévue à l'article 49 ?",
+      "after": "En France, quelle assemblée peut mettre en cause la responsabilité du Gouvernement en votant une motion de censure ?"
+    },
+    {
+      "file": "content/nodes/politique-institutions/motion-censure-assemblee-nationale.json",
+      "knowledgeSlug": "motion-censure-assemblee-nationale",
+      "interactionSlug": "motion-censure-delai-short",
+      "before": "Combien d'heures au minimum doivent s'écouler entre le dépôt d'une motion de censure ordinaire et son vote ?",
+      "after": "Combien d’heures faut-il attendre au minimum entre le dépôt d’une motion de censure ordinaire et son vote ?"
+    },
+    {
+      "file": "content/nodes/politique-institutions/navette-parlementaire.json",
+      "knowledgeSlug": "navette-parlementaire",
+      "interactionSlug": "navette-texte-identique-vf",
+      "before": "La navette ordinaire prend fin lorsque les deux assemblées adoptent le texte dans les mêmes termes.",
+      "after": "La navette ordinaire prend fin quand les deux assemblées adoptent un texte identique."
+    },
+    {
+      "file": "content/nodes/politique-institutions/premier-ministre-dirige-action-gouvernement.json",
+      "knowledgeSlug": "premier-ministre-dirige-action-gouvernement",
+      "interactionSlug": "article21-numero-short",
+      "before": "Quel article de la Constitution décrit notamment le Premier ministre comme celui qui dirige l'action du Gouvernement ?",
+      "after": "Quel article de la Constitution française prévoit que le Premier ministre dirige l’action du Gouvernement ?"
+    },
+    {
+      "file": "content/nodes/politique-institutions/qpc-article-61-1.json",
+      "knowledgeSlug": "qpc-article-61-1",
+      "interactionSlug": "qpc-objet-qcm",
+      "before": "Que permet principalement de contester une QPC ?",
+      "after": "Que peut-on contester avec une question prioritaire de constitutionnalité (QPC) ?"
+    },
+    {
+      "file": "content/nodes/politique-institutions/qpc-article-61-1.json",
+      "knowledgeSlug": "qpc-article-61-1",
+      "interactionSlug": "qpc-proces-vf",
+      "before": "Une QPC peut être soulevée à l'occasion d'une instance en cours devant une juridiction.",
+      "after": "Une QPC peut être soulevée lors d’une procédure en cours devant une juridiction."
+    },
+    {
+      "file": "content/nodes/sciences/echelle-ph-logarithmique.json",
+      "knowledgeSlug": "echelle-ph-logarithmique",
+      "interactionSlug": "ph-echelle-lineaire-vf",
+      "before": "Un passage de pH 4 à pH 3 représente une différence linéaire comparable à un simple écart de 1 sur une règle graduée.",
+      "after": "Passer d’un pH de 4 à 3 multiplie par deux l’activité des ions hydrogène."
+    },
+    {
+      "file": "content/nodes/sciences/entropie-seconde-loi-thermodynamique.json",
+      "knowledgeSlug": "entropie-seconde-loi-thermodynamique",
+      "interactionSlug": "entropie-seconde-loi-qcm",
+      "before": "Que prévoit la deuxième loi pour l'entropie totale d'un système isolé lors d'un processus spontané ?",
+      "after": "Selon la deuxième loi de la thermodynamique, comment évolue l’entropie totale d’un système isolé lors d’un processus spontané ?"
+    },
+    {
+      "file": "content/nodes/sciences/photosynthese-energie-lumineuse.json",
+      "knowledgeSlug": "photosynthese-energie-lumineuse",
+      "interactionSlug": "photosynthese-reactifs-qcm",
+      "before": "Quels éléments sont notamment nécessaires à la photosynthèse des plantes ?",
+      "after": "De quoi les plantes ont-elles notamment besoin pour la photosynthèse ?"
+    },
+    {
+      "file": "content/nodes/sciences/photosynthese-energie-lumineuse.json",
+      "knowledgeSlug": "photosynthese-energie-lumineuse",
+      "interactionSlug": "photosynthese-organelle-short",
+      "before": "Dans quel organite des cellules végétales se déroule principalement la photosynthèse ?",
+      "after": "Dans quel organite d’une cellule végétale la photosynthèse a-t-elle principalement lieu ?"
+    },
+    {
+      "file": "content/nodes/sciences/selection-naturelle-variation-hereditaire.json",
+      "knowledgeSlug": "selection-naturelle-variation-hereditaire",
+      "interactionSlug": "selection-naturelle-generations-short",
+      "before": "La sélection naturelle modifie surtout les caractéristiques d'un individu au cours de sa vie ou la fréquence des traits dans une population au fil de quoi ?",
+      "after": "Au fil de quoi la sélection naturelle change-t-elle la fréquence des caractères dans une population ?"
+    },
+    {
+      "file": "content/nodes/sciences/spectre-electromagnetique-lumiere-visible.json",
+      "knowledgeSlug": "spectre-electromagnetique-lumiere-visible",
+      "interactionSlug": "spectre-visible-position-qcm",
+      "before": "La lumière visible représente quoi dans le spectre électromagnétique ?",
+      "after": "Quelle part du spectre électromagnétique correspond à la lumière visible ?"
+    },
+    {
+      "file": "content/nodes/sport/fosbury-flop-saut-hauteur.json",
+      "knowledgeSlug": "fosbury-flop-saut-hauteur",
+      "interactionSlug": "fosbury-jeux-qcm",
+      "before": "Lors de quels Jeux olympiques Dick Fosbury popularise-t-il sa technique en remportant l'or au saut en hauteur ?",
+      "after": "À quels Jeux olympiques Dick Fosbury a-t-il popularisé sa technique en remportant l’or au saut en hauteur ?"
+    },
+    {
+      "file": "content/nodes/sport/fosbury-flop-saut-hauteur.json",
+      "knowledgeSlug": "fosbury-flop-saut-hauteur",
+      "interactionSlug": "fosbury-dos-barre-vf",
+      "before": "Le Fosbury Flop consiste à franchir la barre avec le dos tourné vers celle-ci.",
+      "after": "Avec le Fosbury Flop, l’athlète franchit la barre en lui tournant le dos."
+    },
+    {
+      "file": "content/nodes/sport/maillot-jaune-tour-france.json",
+      "knowledgeSlug": "maillot-jaune-tour-france",
+      "interactionSlug": "maillot-jaune-classement-qcm",
+      "before": "Que représente principalement le maillot jaune sur le Tour de France ?",
+      "after": "Que représente le maillot jaune au Tour de France ?"
+    },
+    {
+      "file": "content/nodes/sport/maillot-jaune-tour-france.json",
+      "knowledgeSlug": "maillot-jaune-tour-france",
+      "interactionSlug": "maillot-jaune-1919-vf",
+      "before": "Le Tour de France fait remonter la première apparition du maillot jaune dans le peloton à 1919.",
+      "after": "Selon le Tour de France, le maillot jaune est apparu pour la première fois dans le peloton en 1919."
+    },
+    {
+      "file": "content/nodes/sport/maillot-jaune-tour-france.json",
+      "knowledgeSlug": "maillot-jaune-tour-france",
+      "interactionSlug": "maillot-jaune-premier-porteur-short",
+      "before": "Quel coureur est présenté par le Tour de France comme le premier porteur du maillot jaune en 1919 ?",
+      "after": "Selon le Tour de France, quel coureur a porté le premier maillot jaune en 1919 ?"
+    },
+    {
+      "file": "content/nodes/histoire/code-hammurabi-babylone.json",
+      "knowledgeSlug": "code-hammurabi-babylone",
+      "interactionSlug": "hammurabi-roi-short",
+      "before": "Quel roi de Babylone donne son nom à cette célèbre stèle juridique ?",
+      "after": "Vers 1750 avant notre ère, quel roi de Babylone est associé à une célèbre stèle de lois ?"
+    }
+  ]
+}

@@ -43,7 +43,7 @@
       "slug": "etat-de-droit-principes-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel principe exige que les pouvoirs publics soient eux-mêmes soumis au droit ?",
+      "prompt": "Quel principe impose aux pouvoirs publics de respecter eux-mêmes le droit ?",
       "options": [
         {
           "id": "a",
@@ -71,7 +71,7 @@
       "slug": "etat-de-droit-principes-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Les autorités publiques sont soumises au droit.",
+      "prompt": "Dans un État de droit, les autorités publiques doivent respecter le droit.",
       "solution": {
         "correct": true
       },
@@ -81,7 +81,7 @@
       "slug": "etat-de-droit-principes-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel principe exige que les pouvoirs publics soient eux-mêmes soumis au droit ?",
+      "prompt": "Comment appelle-t-on le principe qui soumet aussi les pouvoirs publics au droit ?",
       "solution": {
         "accepted_answers": [
           "État de droit"

@@ -30,7 +30,7 @@
       "slug": "empire-mongol-expansion-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel chef est à l’origine des grandes conquêtes de l’Empire mongol au XIIIe siècle ?",
+      "prompt": "Quel chef lance les grandes conquêtes mongoles au XIIIe siècle ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "empire-mongol-expansion-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Au XIIIe siècle, les conquêtes mongoles créent le plus vaste empire terrestre contigu de l’histoire, reliant de vastes régions d’Eurasie.",
+      "prompt": "Au XIIIe siècle, les conquêtes mongoles créent le plus vaste empire terrestre d’un seul tenant de l’histoire.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "empire-mongol-expansion-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel chef est à l’origine des grandes conquêtes de l’Empire mongol au XIIIe siècle ?",
+      "prompt": "Qui lance les grandes conquêtes de l’Empire mongol au XIIIe siècle ?",
       "solution": {
         "accepted_answers": [
           "Gengis Khan"

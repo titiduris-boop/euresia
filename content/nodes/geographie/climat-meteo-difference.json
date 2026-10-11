@@ -43,7 +43,7 @@
       "slug": "climat-meteo-difference-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quelle notion décrit l’état de l’atmosphère à court terme : la météo ou le climat ?",
+      "prompt": "Quelle notion décrit l’état de l’atmosphère à court terme : la météo ou le climat ?",
       "options": [
         {
           "id": "a",
@@ -71,7 +71,7 @@
       "slug": "climat-meteo-difference-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : La météo concerne les échéances courtes.",
+      "prompt": "La météo décrit l’état de l’atmosphère à court terme.",
       "solution": {
         "correct": true
       },
@@ -81,7 +81,7 @@
       "slug": "climat-meteo-difference-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quelle notion décrit l’état de l’atmosphère à court terme : la météo ou le climat ?",
+      "prompt": "Comment appelle-t-on l’état de l’atmosphère à court terme, par opposition au climat ?",
       "solution": {
         "accepted_answers": [
           "Météo"

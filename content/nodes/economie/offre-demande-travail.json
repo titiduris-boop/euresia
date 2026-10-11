@@ -35,7 +35,7 @@
       "slug": "offre-demande-travail-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Sur le marché du travail, qui constitue l’offre de travail : les travailleurs ou les employeurs ?",
+      "prompt": "Sur le marché du travail, qui représente l’offre : les travailleurs ou les employeurs ?",
       "options": [
         {
           "id": "a",
@@ -63,7 +63,7 @@
       "slug": "offre-demande-travail-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Les travailleurs constituent l’offre de travail ; les employeurs, la demande.",
+      "prompt": "Sur le marché du travail, les travailleurs représentent l’offre de travail.",
       "solution": {
         "correct": true
       },
@@ -73,7 +73,7 @@
       "slug": "offre-demande-travail-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Sur le marché du travail, qui constitue l’offre de travail : les travailleurs ou les employeurs ?",
+      "prompt": "Qui représente l’offre de travail : les travailleurs ou les employeurs ?",
       "solution": {
         "accepted_answers": [
           "Travailleurs"

@@ -30,7 +30,7 @@
       "slug": "empreinte-carbone-cycle-vie-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel indicateur estime les émissions de gaz à effet de serre associées à une activité sur un périmètre défini ?",
+      "prompt": "Quel indicateur estime les émissions de gaz à effet de serre liées à une activité donnée ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "empreinte-carbone-cycle-vie-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : L’empreinte carbone estime les émissions de gaz à effet de serre associées à une activité, un produit ou une personne selon un périmètre défini.",
+      "prompt": "L’empreinte carbone estime les émissions de gaz à effet de serre sur un périmètre défini.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "empreinte-carbone-cycle-vie-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel indicateur estime les émissions de gaz à effet de serre associées à une activité sur un périmètre défini ?",
+      "prompt": "Comment s’appelle l’indicateur qui estime les émissions de gaz à effet de serre d’une activité ?",
       "solution": {
         "accepted_answers": [
           "Empreinte carbone"

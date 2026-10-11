@@ -30,7 +30,7 @@
       "slug": "deficit-public-dette-publique-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. La dette publique est-elle un stock ou un flux ?",
+      "prompt": "La dette publique est-elle un stock ou un flux ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "deficit-public-dette-publique-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Le déficit public est un flux sur une période, tandis que la dette publique est un stock d’engagements accumulés.",
+      "prompt": "La dette publique est un stock d’engagements accumulés.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "deficit-public-dette-publique-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "La dette publique est-elle un stock ou un flux ?",
+      "prompt": "La dette publique représente-t-elle un stock ou un flux ?",
       "solution": {
         "accepted_answers": [
           "Stock"

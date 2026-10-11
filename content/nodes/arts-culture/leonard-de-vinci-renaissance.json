@@ -46,7 +46,7 @@
     {
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quel énoncé décrit le mieux la démarche de Léonard de Vinci ?",
+      "prompt": "Qu’est-ce qui caractérise le travail de Léonard de Vinci ?",
       "options": [
         {
           "id": "a",
@@ -74,7 +74,7 @@
     {
       "type": "TRUE_FALSE",
       "difficulty": 1,
-      "prompt": "Les carnets et dessins de Léonard sont une source majeure pour comprendre ses recherches et sa manière de travailler.",
+      "prompt": "Les carnets de Léonard de Vinci aident à comprendre ses recherches.",
       "solution": {
         "correct": true
       },
@@ -84,7 +84,7 @@
     {
       "type": "SHORT_ANSWER",
       "difficulty": 2,
-      "prompt": "Quel terme désigne les transitions picturales qui adoucissent les contours, utilisées notamment par Léonard de Vinci ?",
+      "prompt": "Comment s’appelle la technique qui adoucit les contours dans les peintures de Léonard de Vinci ?",
       "solution": {
         "accepted_answers": [
           "Sfumato"

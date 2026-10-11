@@ -30,7 +30,7 @@
       "slug": "rugby-essai-transformation-penalite-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Au rugby à XV, combien de points vaut un essai ? Réponds par un nombre.",
+      "prompt": "Au rugby à XV, combien de points vaut un essai ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "rugby-essai-transformation-penalite-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Au rugby à XV, un essai vaut cinq points, sa transformation deux points, et une pénalité ou un drop trois points.",
+      "prompt": "Au rugby à XV, un essai vaut cinq points.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "rugby-essai-transformation-penalite-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Au rugby à XV, combien de points vaut un essai ? Réponds par un nombre.",
+      "prompt": "Combien de points rapporte un essai au rugby à XV ? Donne seulement le nombre.",
       "solution": {
         "accepted_answers": [
           "5"

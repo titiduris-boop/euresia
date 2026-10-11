@@ -30,7 +30,7 @@
       "slug": "reactions-chimiques-conservation-masse-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Dans une réaction chimique ordinaire, que doit-on conserver pour chaque élément en équilibrant l’équation ?",
+      "prompt": "Pour chaque élément, que faut-il conserver quand on équilibre l’équation d’une réaction chimique ordinaire ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "reactions-chimiques-conservation-masse-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Dans une réaction chimique ordinaire, les atomes sont réarrangés ; le nombre de chaque type d’atome est conservé, ce qui impose d’équilibrer l’équation.",
+      "prompt": "Une réaction chimique ordinaire conserve le nombre d’atomes de chaque élément.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "reactions-chimiques-conservation-masse-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Dans une réaction chimique ordinaire, que doit-on conserver pour chaque élément en équilibrant l’équation ?",
+      "prompt": "Quand on équilibre une réaction chimique ordinaire, que faut-il conserver pour chaque élément ?",
       "solution": {
         "accepted_answers": [
           "Nombre d’atomes"

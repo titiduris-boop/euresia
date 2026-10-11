@@ -30,7 +30,7 @@
       "slug": "recuperation-sommeil-performance-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quelle période quotidienne de repos contribue à la récupération physique et à l’apprentissage moteur ?",
+      "prompt": "Quelle période quotidienne de repos aide à récupérer et à apprendre des gestes ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "recuperation-sommeil-performance-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Le sommeil contribue à la récupération physique et cognitive, à l’apprentissage moteur et à la régulation de nombreux processus physiologiques.",
+      "prompt": "Le sommeil aide à la récupération physique.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "recuperation-sommeil-performance-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quelle période quotidienne de repos contribue à la récupération physique et à l’apprentissage moteur ?",
+      "prompt": "Comment s’appelle la période quotidienne de repos qui aide à récupérer et à apprendre des gestes ?",
       "solution": {
         "accepted_answers": [
           "Sommeil"

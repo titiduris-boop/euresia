@@ -30,7 +30,7 @@
       "slug": "sport-handicap-inclusion-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel objectif vise à permettre une participation sportive équitable par des adaptations de l’environnement ou des règles ?",
+      "prompt": "Quel objectif cherche à rendre la participation sportive équitable en adaptant l’environnement ou les règles ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "sport-handicap-inclusion-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : L’inclusion sportive cherche à permettre une participation équitable en adaptant l’environnement, les règles ou les équipements lorsque c’est pertinent.",
+      "prompt": "L’inclusion sportive peut passer par des adaptations des règles, de l’environnement ou des équipements.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "sport-handicap-inclusion-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel objectif vise à permettre une participation sportive équitable par des adaptations de l’environnement ou des règles ?",
+      "prompt": "Comment appelle-t-on l’objectif de participation sportive équitable grâce à des adaptations de l’environnement ou des règles ?",
       "solution": {
         "accepted_answers": [
           "Inclusion"

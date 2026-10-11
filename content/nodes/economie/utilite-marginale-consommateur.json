@@ -74,7 +74,7 @@
     {
       "type": "TRUE_FALSE",
       "difficulty": 3,
-      "prompt": "L’utilité marginale décroissante signifie que chaque unité supplémentaire apporte nécessairement moins de satisfaction dans absolument toutes les situations.",
+      "prompt": "L’utilité marginale décroissante s’applique nécessairement à tous les biens, dans toutes les situations.",
       "solution": {
         "correct": false
       },
@@ -84,7 +84,7 @@
     {
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment nomme-t-on la variation de satisfaction procurée par une unité supplémentaire consommée ?",
+      "prompt": "Comment appelle-t-on le changement de satisfaction apporté par une unité consommée en plus ?",
       "solution": {
         "accepted_answers": [
           "Utilité marginale"

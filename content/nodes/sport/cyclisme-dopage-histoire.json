@@ -30,7 +30,7 @@
       "slug": "cyclisme-dopage-histoire-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quels contrôles visent à détecter les pratiques dopantes dans le cyclisme ?",
+      "prompt": "Quels contrôles cherchent à détecter le dopage dans le cyclisme ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "cyclisme-dopage-histoire-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Le cyclisme a connu plusieurs scandales de dopage, qui ont contribué à transformer les contrôles, les règles et la gouvernance du sport.",
+      "prompt": "Les scandales de dopage dans le cyclisme ont contribué à transformer les contrôles.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "cyclisme-dopage-histoire-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quels contrôles visent à détecter les pratiques dopantes dans le cyclisme ?",
+      "prompt": "Comment s’appellent les contrôles qui cherchent à détecter le dopage dans le cyclisme ?",
       "solution": {
         "accepted_answers": [
           "Contrôles antidopage"

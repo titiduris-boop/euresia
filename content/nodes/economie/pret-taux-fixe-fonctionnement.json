@@ -35,7 +35,7 @@
       "slug": "pret-taux-fixe-fonctionnement-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel type de taux nominal reste inchangé pendant la période définie au contrat d’un prêt ?",
+      "prompt": "Quel type de taux reste inchangé pendant la période prévue au contrat d’un prêt ?",
       "options": [
         {
           "id": "a",
@@ -63,7 +63,7 @@
       "slug": "pret-taux-fixe-fonctionnement-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Le taux contractuel ne varie pas pendant la période à taux fixe.",
+      "prompt": "Le taux contractuel ne varie pas pendant la période à taux fixe.",
       "solution": {
         "correct": true
       },
@@ -73,7 +73,7 @@
       "slug": "pret-taux-fixe-fonctionnement-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel type de taux nominal reste inchangé pendant la période définie au contrat d’un prêt ?",
+      "prompt": "Comment appelle-t-on un taux de prêt qui ne change pas pendant la période convenue ?",
       "solution": {
         "accepted_answers": [
           "Taux fixe"

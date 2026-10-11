@@ -30,7 +30,7 @@
       "slug": "renaissance-humanisme-imprimerie-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel courant de la Renaissance encourage l’étude critique des textes ?",
+      "prompt": "Quel courant de la Renaissance encourage l’étude critique des textes ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "renaissance-humanisme-imprimerie-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : La Renaissance est un ensemble de transformations artistiques, intellectuelles et scientifiques qui valorisent notamment les textes antiques et les capacités humaines.",
+      "prompt": "La Renaissance valorise notamment l’étude des textes antiques et les capacités humaines.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "renaissance-humanisme-imprimerie-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel courant de la Renaissance encourage l’étude critique des textes ?",
+      "prompt": "Comment s’appelle le courant de la Renaissance qui encourage l’étude critique des textes ?",
       "solution": {
         "accepted_answers": [
           "Humanisme"

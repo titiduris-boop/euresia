@@ -31,7 +31,7 @@
       "slug": "inflation-pouvoir-achat-qcm",
       "type": "QCM",
       "difficulty": 3,
-      "prompt": "Si les prix augmentent plus vite que le revenu nominal d'une personne, que se passe-t-il généralement pour son pouvoir d'achat ?",
+      "prompt": "Si les prix augmentent plus vite que le revenu d’une personne, que devient généralement son pouvoir d’achat ?",
       "options": [
         {
           "id": "a",
@@ -59,7 +59,7 @@
       "slug": "inflation-tous-prix-vf",
       "type": "TRUE_FALSE",
       "difficulty": 3,
-      "prompt": "L'inflation signifie que tous les prix de l'économie augmentent exactement du même pourcentage.",
+      "prompt": "Avec l’inflation, tous les prix augmentent exactement du même pourcentage.",
       "solution": {
         "correct": false
       },

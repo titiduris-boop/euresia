@@ -30,7 +30,7 @@
       "slug": "esport-definition-structures-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel terme désigne la pratique compétitive organisée de jeux vidéo ?",
+      "prompt": "Comment s’appelle la pratique organisée des jeux vidéo en compétition ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "esport-definition-structures-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : L’esport désigne la pratique compétitive organisée de jeux vidéo, depuis les tournois amateurs jusqu’aux ligues professionnelles.",
+      "prompt": "L’esport comprend des tournois amateurs et des ligues professionnelles.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "esport-definition-structures-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel terme désigne la pratique compétitive organisée de jeux vidéo ?",
+      "prompt": "Quel terme désigne les compétitions organisées de jeux vidéo ?",
       "solution": {
         "accepted_answers": [
           "Esport"

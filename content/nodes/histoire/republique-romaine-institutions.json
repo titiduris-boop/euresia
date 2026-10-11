@@ -43,7 +43,7 @@
       "slug": "republique-romaine-institutions-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Comment appelle-t-on les magistrats ordinaires les plus élevés de la République romaine ?",
+      "prompt": "Comment appelle-t-on les plus hauts magistrats ordinaires de la République romaine ?",
       "options": [
         {
           "id": "a",
@@ -71,7 +71,7 @@
       "slug": "republique-romaine-institutions-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Magistratures, Sénat et assemblées remplissent des fonctions distinctes.",
+      "prompt": "Dans la République romaine, magistrats, Sénat et assemblées remplissent des fonctions distinctes.",
       "solution": {
         "correct": true
       },
@@ -81,7 +81,7 @@
       "slug": "republique-romaine-institutions-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment appelle-t-on les magistrats ordinaires les plus élevés de la République romaine ?",
+      "prompt": "Quel nom portent les plus hauts magistrats ordinaires de la République romaine ?",
       "solution": {
         "accepted_answers": [
           "Consuls"

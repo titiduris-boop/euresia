@@ -30,7 +30,7 @@
       "slug": "inegalites-territoriales-acces-services-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Comment qualifie-t-on les inégalités d’accès aux soins ou aux transports qui dépendent du lieu de vie ?",
+      "prompt": "Comment qualifie-t-on les inégalités d’accès aux soins ou aux transports liées au lieu de vie ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "inegalites-territoriales-acces-services-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Les inégalités territoriales apparaissent lorsque les populations n’ont pas un accès comparable aux emplois, soins, transports, éducation ou services publics selon leur lieu de vie.",
+      "prompt": "Le lieu de vie peut créer des inégalités d’accès aux services publics.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "inegalites-territoriales-acces-services-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment qualifie-t-on les inégalités d’accès aux soins ou aux transports qui dépendent du lieu de vie ?",
+      "prompt": "Quel adjectif désigne les inégalités d’accès aux services liées au lieu de vie ?",
       "solution": {
         "accepted_answers": [
           "Territoriales"

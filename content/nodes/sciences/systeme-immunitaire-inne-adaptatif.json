@@ -30,7 +30,7 @@
       "slug": "systeme-immunitaire-inne-adaptatif-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quelle branche de l’immunité mobilise des lymphocytes spécifiques et peut produire une mémoire durable ?",
+      "prompt": "Quel type d’immunité utilise des lymphocytes spécifiques et peut garder une mémoire durable ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "systeme-immunitaire-inne-adaptatif-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : L’immunité innée réagit rapidement à des motifs généraux, tandis que l’immunité adaptative mobilise des lymphocytes spécifiques et peut produire une mémoire durable.",
+      "prompt": "L’immunité adaptative peut garder une mémoire durable.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "systeme-immunitaire-inne-adaptatif-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quelle branche de l’immunité mobilise des lymphocytes spécifiques et peut produire une mémoire durable ?",
+      "prompt": "Quel type d’immunité peut garder une mémoire durable grâce à des lymphocytes spécifiques ?",
       "solution": {
         "accepted_answers": [
           "Immunité adaptative"

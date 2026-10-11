@@ -30,7 +30,7 @@
       "slug": "abolition-esclavage-atlantique-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quelle révolution de Saint-Domingue est citée comme une résistance majeure à l’esclavage ?",
+      "prompt": "Quelle révolution de Saint-Domingue constitue une résistance majeure à l’esclavage ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "abolition-esclavage-atlantique-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : L’abolition de la traite et de l’esclavage s’effectue à des dates différentes selon les empires et États, sous l’effet de résistances des personnes esclavisées et de mobilisations politiques.",
+      "prompt": "L’esclavage n’a pas été aboli à la même date dans tous les empires et États.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "abolition-esclavage-atlantique-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quelle révolution de Saint-Domingue est citée comme une résistance majeure à l’esclavage ?",
+      "prompt": "Comment appelle-t-on la révolution de Saint-Domingue qui a combattu l’esclavage ?",
       "solution": {
         "accepted_answers": [
           "Révolution haïtienne"

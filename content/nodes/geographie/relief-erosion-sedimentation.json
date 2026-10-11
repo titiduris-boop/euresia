@@ -30,7 +30,7 @@
       "slug": "relief-erosion-sedimentation-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel processus correspond au dépôt des matériaux transportés ?",
+      "prompt": "Comment appelle-t-on le dépôt de matériaux transportés par l’eau, le vent ou la glace ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "relief-erosion-sedimentation-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : L’érosion arrache et transporte des matériaux, tandis que la sédimentation correspond à leur dépôt lorsque les conditions de transport changent.",
+      "prompt": "La sédimentation correspond au dépôt de matériaux après leur transport.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "relief-erosion-sedimentation-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel processus correspond au dépôt des matériaux transportés ?",
+      "prompt": "Quel processus désigne le dépôt de matériaux après leur transport ?",
       "solution": {
         "accepted_answers": [
           "Sédimentation"

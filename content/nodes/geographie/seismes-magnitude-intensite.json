@@ -30,7 +30,7 @@
       "slug": "seismes-magnitude-intensite-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quelle mesure décrit les effets d’un séisme observés en un lieu donné ?",
+      "prompt": "Quelle mesure décrit les effets d’un séisme à un endroit précis ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "seismes-magnitude-intensite-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : La magnitude estime la taille physique d’un séisme, tandis que l’intensité décrit les effets et secousses observés en un lieu donné.",
+      "prompt": "La magnitude estime la taille physique d’un séisme.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "seismes-magnitude-intensite-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quelle mesure décrit les effets d’un séisme observés en un lieu donné ?",
+      "prompt": "Comment appelle-t-on la mesure des effets locaux d’un séisme ?",
       "solution": {
         "accepted_answers": [
           "Intensité"

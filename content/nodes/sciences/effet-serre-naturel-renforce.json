@@ -43,7 +43,7 @@
       "slug": "effet-serre-naturel-renforce-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel phénomène naturel réchauffe la surface terrestre par l’action de certains gaz atmosphériques ?",
+      "prompt": "Quel phénomène naturel réchauffe la surface terrestre grâce à certains gaz de l’atmosphère ?",
       "options": [
         {
           "id": "a",
@@ -71,7 +71,7 @@
       "slug": "effet-serre-naturel-renforce-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : La Terre absorbe du rayonnement solaire et émet de l’infrarouge.",
+      "prompt": "La Terre émet du rayonnement infrarouge.",
       "solution": {
         "correct": true
       },
@@ -81,7 +81,7 @@
       "slug": "effet-serre-naturel-renforce-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel phénomène naturel réchauffe la surface terrestre par l’action de certains gaz atmosphériques ?",
+      "prompt": "Comment s’appelle le phénomène naturel par lequel certains gaz de l’atmosphère réchauffent la surface terrestre ?",
       "solution": {
         "accepted_answers": [
           "Effet de serre"

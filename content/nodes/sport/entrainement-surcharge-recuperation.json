@@ -30,7 +30,7 @@
       "slug": "entrainement-surcharge-recuperation-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quelle phase, complémentaire à la charge d’entraînement, permet à l’organisme de récupérer et de s’adapter ?",
+      "prompt": "Quelle phase complète la charge d’entraînement pour permettre au corps de se reposer et de s’adapter ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "entrainement-surcharge-recuperation-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : L’entraînement efficace combine une charge adaptée, une progression graduelle et une récupération suffisante pour permettre l’adaptation.",
+      "prompt": "Une récupération suffisante aide le corps à s’adapter à l’entraînement.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "entrainement-surcharge-recuperation-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quelle phase, complémentaire à la charge d’entraînement, permet à l’organisme de récupérer et de s’adapter ?",
+      "prompt": "Comment s’appelle la phase de repos qui complète la charge d’entraînement et permet au corps de s’adapter ?",
       "solution": {
         "accepted_answers": [
           "Récupération"

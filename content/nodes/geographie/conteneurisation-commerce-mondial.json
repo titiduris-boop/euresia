@@ -43,7 +43,7 @@
       "slug": "conteneurisation-commerce-mondial-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel procédé standardise les unités de chargement pour faciliter le transfert entre navire, train et camion ?",
+      "prompt": "Quel procédé utilise des unités de chargement standard pour transférer les marchandises entre navire, train et camion ?",
       "options": [
         {
           "id": "a",
@@ -71,7 +71,7 @@
       "slug": "conteneurisation-commerce-mondial-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Le conteneur facilite les transferts entre modes de transport.",
+      "prompt": "Un conteneur facilite le passage des marchandises d’un mode de transport à un autre.",
       "solution": {
         "correct": true
       },
@@ -81,7 +81,7 @@
       "slug": "conteneurisation-commerce-mondial-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel procédé standardise les unités de chargement pour faciliter le transfert entre navire, train et camion ?",
+      "prompt": "Comment appelle-t-on l’usage d’unités de chargement standard pour transférer les marchandises entre navire, train et camion ?",
       "solution": {
         "accepted_answers": [
           "Conteneurisation"

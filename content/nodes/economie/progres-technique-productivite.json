@@ -47,7 +47,7 @@
       "slug": "progres-technique-productivite-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel indicateur peut augmenter si l’on produit davantage avec une même quantité de facteurs ?",
+      "prompt": "Quel indicateur peut augmenter si l’on produit davantage avec autant de travail et de capital ?",
       "options": [
         {
           "id": "a",
@@ -75,7 +75,7 @@
       "slug": "progres-technique-productivite-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : La productivité rapporte la production à une quantité de facteurs utilisés.",
+      "prompt": "La productivité rapporte la production à la quantité de facteurs utilisés.",
       "solution": {
         "correct": true
       },
@@ -85,7 +85,7 @@
       "slug": "progres-technique-productivite-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel indicateur peut augmenter si l’on produit davantage avec une même quantité de facteurs ?",
+      "prompt": "Comment appelle-t-on l’indicateur qui rapporte la production aux facteurs utilisés ?",
       "solution": {
         "accepted_answers": [
           "Productivité"

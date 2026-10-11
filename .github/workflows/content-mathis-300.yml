@@ -38,10 +38,12 @@ jobs:
           npm run lint
           node scripts/validate-import-plan-mathis-300.mjs
       - name: Check Mathis batch against base
+        if: github.head_ref == 'content/mathis-195-knowledge-v1' || (github.event_name == 'workflow_dispatch' && github.ref_name == 'content/mathis-195-knowledge-v1')
         run: |
           git fetch origin main
           node scripts/audit-mathis-195-v1.mjs
       - name: Check Mathis public source accessibility (advisory)
+        if: github.head_ref == 'content/mathis-195-knowledge-v1' || (github.event_name == 'workflow_dispatch' && github.ref_name == 'content/mathis-195-knowledge-v1')
         run: node scripts/audit-mathis-source-links.mjs
       - name: Check status has no untracked catalog changes
         run: git diff --check

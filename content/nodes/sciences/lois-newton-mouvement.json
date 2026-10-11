@@ -30,7 +30,7 @@
       "slug": "lois-newton-mouvement-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel physicien a formulé les trois lois classiques du mouvement ?",
+      "prompt": "Quel physicien a formulé les trois lois classiques du mouvement ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "lois-newton-mouvement-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Les lois de Newton relient le mouvement d’un corps aux forces résultantes et décrivent l’inertie ainsi que les interactions mécaniques.",
+      "prompt": "Les lois de Newton relient le mouvement d’un corps aux forces qui s’exercent sur lui.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "lois-newton-mouvement-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel physicien a formulé les trois lois classiques du mouvement ?",
+      "prompt": "Qui a formulé les trois lois classiques du mouvement ?",
       "solution": {
         "accepted_answers": [
           "Isaac Newton",

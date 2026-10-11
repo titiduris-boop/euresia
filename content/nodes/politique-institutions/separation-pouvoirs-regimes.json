@@ -30,7 +30,7 @@
       "slug": "separation-pouvoirs-regimes-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel type de régime repose sur la responsabilité politique du gouvernement devant le Parlement ?",
+      "prompt": "Dans quel type de régime le gouvernement est-il politiquement responsable devant le Parlement ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "separation-pouvoirs-regimes-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Les régimes parlementaires reposent sur la responsabilité politique du gouvernement devant le Parlement, tandis que les régimes présidentiels distinguent davantage les mandats exécutif et législatif.",
+      "prompt": "Dans un régime parlementaire, le gouvernement est politiquement responsable devant le Parlement.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "separation-pouvoirs-regimes-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel type de régime repose sur la responsabilité politique du gouvernement devant le Parlement ?",
+      "prompt": "Comment appelle-t-on un régime où le gouvernement est politiquement responsable devant le Parlement ?",
       "solution": {
         "accepted_answers": [
           "Régime parlementaire"

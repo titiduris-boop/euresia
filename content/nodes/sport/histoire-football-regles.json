@@ -30,7 +30,7 @@
       "slug": "histoire-football-regles-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Dans quel espace géographique le football moderne se structure-t-il au XIXe siècle ?",
+      "prompt": "Dans quelle région du monde le football moderne s’est-il organisé au XIXe siècle ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "histoire-football-regles-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Le football moderne se structure au XIXe siècle en Grande-Bretagne, avec la codification progressive de règles communes et la création d’organisations sportives.",
+      "prompt": "Le football moderne s’est organisé au XIXe siècle en Grande-Bretagne.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "histoire-football-regles-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Dans quel espace géographique le football moderne se structure-t-il au XIXe siècle ?",
+      "prompt": "Sur quelle grande île européenne les règles du football moderne se sont-elles structurées au XIXe siècle ?",
       "solution": {
         "accepted_answers": [
           "Grande-Bretagne"

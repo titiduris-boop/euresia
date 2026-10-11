@@ -30,7 +30,7 @@
       "slug": "cyclisme-tour-etapes-maillot-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quelle grandeur cumulée détermine généralement le classement général d’une course cycliste par étapes ?",
+      "prompt": "En cyclisme, quelle grandeur cumulée détermine généralement le classement général d’une course par étapes ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "cyclisme-tour-etapes-maillot-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Une course cycliste par étapes additionne plusieurs journées de compétition ; le classement général dépend généralement du temps cumulé, avec des classements annexes.",
+      "prompt": "En cyclisme, le classement général d’une course par étapes dépend généralement du temps cumulé.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "cyclisme-tour-etapes-maillot-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quelle grandeur cumulée détermine généralement le classement général d’une course cycliste par étapes ?",
+      "prompt": "Quelle grandeur additionne-t-on généralement pour établir le classement général d’une course cycliste par étapes ?",
       "solution": {
         "accepted_answers": [
           "Temps"

@@ -30,7 +30,7 @@
       "slug": "athletisme-distances-pistes-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Combien de mètres mesure une piste d’athlétisme extérieure standard ? Réponds par un nombre.",
+      "prompt": "Combien de mètres mesure un tour de piste d’athlétisme extérieure standard ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "athletisme-distances-pistes-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : L’athlétisme regroupe des courses, sauts, lancers et épreuves combinées, avec des distances et règles standardisées par les fédérations.",
+      "prompt": "L’athlétisme comprend notamment des courses, des sauts et des lancers.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "athletisme-distances-pistes-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Combien de mètres mesure une piste d’athlétisme extérieure standard ? Réponds par un nombre.",
+      "prompt": "Quelle est la longueur d’un tour de piste d’athlétisme extérieure standard, en mètres ? Donne seulement le nombre.",
       "solution": {
         "accepted_answers": [
           "400"

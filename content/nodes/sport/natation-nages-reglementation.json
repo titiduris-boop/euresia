@@ -30,7 +30,7 @@
       "slug": "natation-nages-reglementation-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quelle nage est généralement utilisée en nage libre de compétition ?",
+      "prompt": "Quelle nage utilise-t-on généralement en compétition de nage libre ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "natation-nages-reglementation-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : En nage libre, tous les nageurs ont l’obligation d’utiliser le crawl.",
+      "prompt": "En nage libre, tous les nageurs ont l’obligation d’utiliser le crawl.",
       "solution": {
         "correct": false
       },
@@ -68,7 +68,7 @@
       "slug": "natation-nages-reglementation-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quelle nage est généralement utilisée en nage libre de compétition ?",
+      "prompt": "Comment s’appelle la nage généralement utilisée en compétition de nage libre ?",
       "solution": {
         "accepted_answers": [
           "Crawl"

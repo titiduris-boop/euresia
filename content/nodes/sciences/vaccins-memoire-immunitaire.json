@@ -43,7 +43,7 @@
       "slug": "vaccins-memoire-immunitaire-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel type de mémoire un vaccin cherche-t-il à favoriser pour accélérer la réponse à une exposition ultérieure ?",
+      "prompt": "Quel type de mémoire les vaccins cherchent-ils à favoriser pour réagir plus vite à une nouvelle exposition ?",
       "options": [
         {
           "id": "a",
@@ -71,7 +71,7 @@
       "slug": "vaccins-memoire-immunitaire-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Les vaccins exposent le système immunitaire à un antigène ou à ses instructions.",
+      "prompt": "Un vaccin peut présenter au système immunitaire un antigène ou les instructions pour le produire.",
       "solution": {
         "correct": true
       },
@@ -81,7 +81,7 @@
       "slug": "vaccins-memoire-immunitaire-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel type de mémoire un vaccin cherche-t-il à favoriser pour accélérer la réponse à une exposition ultérieure ?",
+      "prompt": "Comment s’appelle la mémoire que les vaccins cherchent à favoriser pour réagir plus vite à une nouvelle exposition ?",
       "solution": {
         "accepted_answers": [
           "Mémoire immunitaire"

@@ -30,7 +30,7 @@
       "slug": "grands-evenements-sport-impact-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Dans un bilan économique d’événement sportif, faut-il comparer les dépenses brutes ou les bénéfices nets pour tenir compte des coûts ?",
+      "prompt": "Que faut-il regarder pour évaluer les gains d’un événement sportif en tenant compte de ses coûts ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "grands-evenements-sport-impact-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Les grands événements sportifs peuvent générer des retombées économiques et symboliques, mais aussi des coûts publics, des impacts environnementaux et des risques de dépassement budgétaire.",
+      "prompt": "Les grands événements sportifs peuvent entraîner des dépassements de budget.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "grands-evenements-sport-impact-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Dans un bilan économique d’événement sportif, faut-il comparer les dépenses brutes ou les bénéfices nets pour tenir compte des coûts ?",
+      "prompt": "Pour tenir compte des coûts d’un événement sportif, examine-t-on les dépenses brutes ou les bénéfices nets ?",
       "solution": {
         "accepted_answers": [
           "Bénéfices nets"

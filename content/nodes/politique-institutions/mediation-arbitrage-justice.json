@@ -30,7 +30,7 @@
       "slug": "mediation-arbitrage-justice-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel mécanisme aide les parties à trouver elles-mêmes un accord avec l’aide d’un tiers ?",
+      "prompt": "Quelle démarche aide des personnes en conflit à trouver elles-mêmes un accord avec l’aide d’un tiers ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "mediation-arbitrage-justice-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : La médiation aide les parties à trouver elles-mêmes un accord avec l’aide d’un tiers, tandis que l’arbitrage confie à un arbitre le soin de trancher un différend selon une procédure convenue ou prévue par la loi.",
+      "prompt": "En médiation, les parties cherchent elles-mêmes un accord avec l’aide d’un tiers.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "mediation-arbitrage-justice-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel mécanisme aide les parties à trouver elles-mêmes un accord avec l’aide d’un tiers ?",
+      "prompt": "Comment appelle-t-on l’aide d’un tiers pour que des personnes en conflit trouvent elles-mêmes un accord ?",
       "solution": {
         "accepted_answers": [
           "Médiation"

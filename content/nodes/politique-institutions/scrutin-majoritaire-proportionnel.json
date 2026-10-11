@@ -43,7 +43,7 @@
       "slug": "scrutin-majoritaire-proportionnel-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel mode de scrutin vise à répartir les sièges en fonction des voix obtenues ?",
+      "prompt": "Quel mode de scrutin vise à répartir les sièges selon les voix obtenues ?",
       "options": [
         {
           "id": "a",
@@ -71,7 +71,7 @@
       "slug": "scrutin-majoritaire-proportionnel-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Le scrutin majoritaire privilégie les candidats arrivés en tête.",
+      "prompt": "Le scrutin majoritaire privilégie les candidats arrivés en tête.",
       "solution": {
         "correct": true
       },
@@ -81,7 +81,7 @@
       "slug": "scrutin-majoritaire-proportionnel-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel mode de scrutin vise à répartir les sièges en fonction des voix obtenues ?",
+      "prompt": "Comment appelle-t-on le mode de scrutin qui vise à répartir les sièges selon les voix obtenues ?",
       "solution": {
         "accepted_answers": [
           "Scrutin proportionnel"

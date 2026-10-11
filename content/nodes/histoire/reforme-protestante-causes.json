@@ -30,7 +30,7 @@
       "slug": "reforme-protestante-causes-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel réformateur est associé aux critiques religieuses de 1517 ?",
+      "prompt": "Quel réformateur est associé aux critiques religieuses de 1517 ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "reforme-protestante-causes-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : La Réforme du XVIe siècle conteste certains enseignements et pratiques de l’Église occidentale et conduit à la formation de plusieurs traditions protestantes.",
+      "prompt": "Au XVIe siècle, la Réforme conduit à la formation de plusieurs traditions protestantes.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "reforme-protestante-causes-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel réformateur est associé aux critiques religieuses de 1517 ?",
+      "prompt": "Qui est le réformateur associé aux critiques religieuses de 1517 ?",
       "solution": {
         "accepted_answers": [
           "Martin Luther"

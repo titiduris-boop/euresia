@@ -30,7 +30,7 @@
       "slug": "microbiome-humain-ecosysteme-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel terme désigne l’ensemble des micro-organismes présents dans un milieu donné ?",
+      "prompt": "Quel terme désigne l’ensemble des micro-organismes d’un milieu donné ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "microbiome-humain-ecosysteme-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Les termes microbiote et microbiome possèdent toujours exactement la même définition scientifique.",
+      "prompt": "Microbiote et microbiome ont toujours exactement la même définition scientifique.",
       "solution": {
         "correct": false
       },
@@ -68,7 +68,7 @@
       "slug": "microbiome-humain-ecosysteme-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment nomme-t-on l’ensemble des micro-organismes vivant dans un milieu donné ?",
+      "prompt": "Comment s’appelle l’ensemble des micro-organismes vivant dans un milieu donné ?",
       "solution": {
         "accepted_answers": [
           "Microbiote"

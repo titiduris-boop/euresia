@@ -34,7 +34,7 @@
     {
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quel personnage de Molière est traditionnellement associé à l’avarice ?",
+      "prompt": "Quel personnage de Molière est connu pour son avarice ?",
       "options": [
         {
           "id": "a",
@@ -62,7 +62,7 @@
     {
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Dans la comédie de caractère, un trait dominant peut être exagéré jusqu’à devenir la source principale du comique.",
+      "prompt": "Dans une comédie de caractère, un défaut exagéré peut devenir la principale source du comique.",
       "solution": {
         "correct": true
       },
@@ -72,7 +72,7 @@
     {
       "type": "SHORT_ANSWER",
       "difficulty": 2,
-      "prompt": "Quel défaut domine le personnage d’Harpagon dans L’Avare ?",
+      "prompt": "Dans L’Avare de Molière, quel défaut domine Harpagon ?",
       "solution": {
         "accepted_answers": [
           "Avarice"

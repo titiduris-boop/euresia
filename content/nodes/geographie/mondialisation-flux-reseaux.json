@@ -43,7 +43,7 @@
       "slug": "mondialisation-flux-reseaux-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel processus désigne l’intensification des relations et des flux à l’échelle mondiale ?",
+      "prompt": "Comment appelle-t-on l’intensification des échanges et des relations à l’échelle mondiale ?",
       "options": [
         {
           "id": "a",
@@ -71,7 +71,7 @@
       "slug": "mondialisation-flux-reseaux-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : La mondialisation intensifie plusieurs flux transfrontaliers.",
+      "prompt": "La mondialisation intensifie plusieurs types d’échanges au-delà des frontières.",
       "solution": {
         "correct": true
       },
@@ -81,7 +81,7 @@
       "slug": "mondialisation-flux-reseaux-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel processus désigne l’intensification des relations et des flux à l’échelle mondiale ?",
+      "prompt": "Quel processus intensifie les échanges et les relations à l’échelle mondiale ?",
       "solution": {
         "accepted_answers": [
           "Mondialisation"

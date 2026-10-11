@@ -30,7 +30,7 @@
       "slug": "liberte-presse-pluralisme-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel terme désigne la diversité des voix et des sources d’information accessibles ?",
+      "prompt": "Comment appelle-t-on la diversité des voix et des sources d’information accessibles ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "liberte-presse-pluralisme-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : La liberté de la presse protège la possibilité d’informer et de critiquer le pouvoir, tandis que le pluralisme désigne la diversité des voix et des sources accessibles.",
+      "prompt": "La liberté de la presse protège la possibilité d’informer et de critiquer le pouvoir.",
       "solution": {
         "correct": true
       },

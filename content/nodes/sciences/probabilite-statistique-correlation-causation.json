@@ -30,7 +30,7 @@
       "slug": "probabilite-statistique-correlation-causation-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel terme désigne le fait que deux variables varient ensemble sans prouver un lien causal ?",
+      "prompt": "Comment appelle-t-on le lien entre deux variables qui varient ensemble, sans que cela prouve que l’une cause l’autre ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "probabilite-statistique-correlation-causation-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Une corrélation indique que deux variables varient ensemble, mais ne suffit pas à démontrer que l’une cause l’autre.",
+      "prompt": "Une corrélation ne suffit pas à prouver qu’une variable en cause une autre.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "probabilite-statistique-correlation-causation-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel terme désigne le fait que deux variables varient ensemble sans prouver un lien causal ?",
+      "prompt": "Quel terme désigne le lien entre deux variables qui varient ensemble sans prouver une relation de cause à effet ?",
       "solution": {
         "accepted_answers": [
           "Corrélation"

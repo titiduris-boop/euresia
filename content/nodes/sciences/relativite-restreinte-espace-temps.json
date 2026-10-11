@@ -30,7 +30,7 @@
       "slug": "relativite-restreinte-espace-temps-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Dans la relativité restreinte, la vitesse de la lumière dans le vide est-elle constante ou variable entre référentiels inertiels ?",
+      "prompt": "Selon la relativité restreinte, la vitesse de la lumière dans le vide est-elle constante ou variable ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "relativite-restreinte-espace-temps-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : La relativité restreinte affirme que les lois physiques sont les mêmes dans les référentiels inertiels et que la vitesse de la lumière dans le vide y est constante.",
+      "prompt": "En relativité restreinte, les lois physiques sont les mêmes pour les observateurs sans accélération.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "relativite-restreinte-espace-temps-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Dans la relativité restreinte, la vitesse de la lumière dans le vide est-elle constante ou variable entre référentiels inertiels ?",
+      "prompt": "En relativité restreinte, la vitesse de la lumière dans le vide est-elle constante ou variable ?",
       "solution": {
         "accepted_answers": [
           "Constante"

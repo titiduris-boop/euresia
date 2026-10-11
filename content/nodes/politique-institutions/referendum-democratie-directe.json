@@ -43,7 +43,7 @@
       "slug": "referendum-democratie-directe-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel mécanisme permet aux électeurs de se prononcer directement sur une question ou un texte ?",
+      "prompt": "Quel vote permet aux électeurs de répondre directement à une question ou de se prononcer sur un texte ?",
       "options": [
         {
           "id": "a",
@@ -71,7 +71,7 @@
       "slug": "referendum-democratie-directe-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Un référendum soumet une question au vote populaire.",
+      "prompt": "Un référendum soumet une question au vote populaire.",
       "solution": {
         "correct": true
       },
@@ -81,7 +81,7 @@
       "slug": "referendum-democratie-directe-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel mécanisme permet aux électeurs de se prononcer directement sur une question ou un texte ?",
+      "prompt": "Comment s’appelle le vote où les électeurs se prononcent directement sur une question ou un texte ?",
       "solution": {
         "accepted_answers": [
           "Référendum"

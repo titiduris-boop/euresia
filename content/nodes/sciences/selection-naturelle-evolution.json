@@ -30,7 +30,7 @@
       "slug": "selection-naturelle-evolution-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quel mécanisme évolutif peut faire varier les fréquences alléliques au hasard, surtout dans une petite population ?",
+      "prompt": "Quel mécanisme peut changer au hasard la fréquence des allèles, surtout dans une petite population ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "selection-naturelle-evolution-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Toutes les modifications des fréquences alléliques sont obligatoirement dues à une sélection naturelle favorable.",
+      "prompt": "Tous les changements de fréquence des allèles sont forcément dus à une sélection naturelle favorable.",
       "solution": {
         "correct": false
       },
@@ -68,7 +68,7 @@
       "slug": "selection-naturelle-evolution-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel mécanisme évolutif provoque des fluctuations aléatoires des fréquences des allèles ?",
+      "prompt": "Comment s’appelle le mécanisme qui change au hasard la fréquence des allèles ?",
       "solution": {
         "accepted_answers": [
           "Dérive génétique",

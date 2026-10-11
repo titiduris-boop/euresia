@@ -30,7 +30,7 @@
       "slug": "basketball-origines-nba-fiba-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Qui invente le basketball en 1891 ?",
+      "prompt": "Qui a inventé le basketball en 1891 ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "basketball-origines-nba-fiba-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Le basketball est inventé en 1891 par James Naismith aux États-Unis ; ses règles et compétitions se diffusent ensuite à l’échelle mondiale.",
+      "prompt": "James Naismith a inventé le basketball en 1891 aux États-Unis.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "basketball-origines-nba-fiba-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Qui invente le basketball en 1891 ?",
+      "prompt": "Quel est le nom de l’inventeur du basketball en 1891 ?",
       "solution": {
         "accepted_answers": [
           "James Naismith"

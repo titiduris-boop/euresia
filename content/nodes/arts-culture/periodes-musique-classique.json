@@ -46,7 +46,7 @@
     {
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quel ensemble associe correctement deux compositeurs au classicisme musical ?",
+      "prompt": "Quels compositeurs sont associés à la période classique en musique ?",
       "options": [
         {
           "id": "a",
@@ -74,7 +74,7 @@
     {
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Les dates des périodes de l’histoire de la musique sont des repères approximatifs plutôt que des frontières absolues.",
+      "prompt": "Les dates qui séparent les grandes périodes musicales sont des repères approximatifs.",
       "solution": {
         "correct": true
       },
@@ -84,7 +84,7 @@
     {
       "type": "SHORT_ANSWER",
       "difficulty": 2,
-      "prompt": "Les frontières entre les grandes périodes de la musique classique occidentale sont-elles strictes ou conventionnelles ?",
+      "prompt": "Les dates qui séparent les périodes de la musique classique occidentale sont-elles strictes ou conventionnelles ?",
       "solution": {
         "accepted_answers": [
           "Conventionnelles"

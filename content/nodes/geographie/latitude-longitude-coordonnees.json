@@ -31,7 +31,7 @@
       "slug": "latitude-longitude-coordonnees-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quelle coordonnée situe un point au nord ou au sud de l’équateur ?",
+      "prompt": "Quelle coordonnée situe un point au nord ou au sud de l’équateur ?",
       "options": [
         {
           "id": "a",
@@ -59,7 +59,7 @@
       "slug": "latitude-longitude-coordonnees-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : La latitude est mesurée depuis l’équateur.",
+      "prompt": "La latitude est mesurée depuis l’équateur.",
       "solution": {
         "correct": true
       },
@@ -69,7 +69,7 @@
       "slug": "latitude-longitude-coordonnees-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quelle coordonnée situe un point au nord ou au sud de l’équateur ?",
+      "prompt": "Comment s’appelle la coordonnée qui situe un point au nord ou au sud de l’équateur ?",
       "solution": {
         "accepted_answers": [
           "Latitude"

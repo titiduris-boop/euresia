@@ -30,7 +30,7 @@
       "slug": "tennis-jeu-set-match-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Au tennis, quelle unité de score est composée de plusieurs jeux ?",
+      "prompt": "Au tennis, quelle unité de score regroupe plusieurs jeux ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "tennis-jeu-set-match-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Au tennis, les points composent un jeu, les jeux composent un set et les sets déterminent le vainqueur du match selon le format prévu.",
+      "prompt": "Au tennis, plusieurs jeux composent un set.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "tennis-jeu-set-match-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Au tennis, quelle unité de score est composée de plusieurs jeux ?",
+      "prompt": "Comment s’appelle l’unité de score qui regroupe plusieurs jeux au tennis ?",
       "solution": {
         "accepted_answers": [
           "Set"

@@ -30,7 +30,7 @@
       "slug": "force-puissance-vitesse-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quelle grandeur mécanique correspond au travail effectué par unité de temps ?",
+      "prompt": "Quelle grandeur correspond au travail effectué par unité de temps ?",
       "options": [
         {
           "id": "a",
@@ -58,7 +58,7 @@
       "slug": "force-puissance-vitesse-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : La force décrit la capacité à produire une action mécanique, tandis que la puissance correspond au travail effectué par unité de temps ; la vitesse décrit le déplacement dans le temps.",
+      "prompt": "La vitesse décrit le déplacement au cours du temps.",
       "solution": {
         "correct": true
       },
@@ -68,7 +68,7 @@
       "slug": "force-puissance-vitesse-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quelle grandeur mécanique correspond au travail effectué par unité de temps ?",
+      "prompt": "Comment appelle-t-on la grandeur qui mesure le travail effectué par unité de temps ?",
       "solution": {
         "accepted_answers": [
           "Puissance"

@@ -44,7 +44,7 @@
       "slug": "volleyball-trois-touches-hors-contre-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Au volleyball en salle, qui peut effectuer la première touche de l’équipe après un contact de contre ?",
+      "prompt": "Au volleyball en salle, qui peut toucher le ballon en premier dans son équipe après un contre ?",
       "options": [
         {
           "id": "a",
@@ -82,7 +82,7 @@
       "slug": "volleyball-trois-touches-hors-contre-short",
       "type": "SHORT_ANSWER",
       "difficulty": 2,
-      "prompt": "Quel contact est exclu du décompte des trois touches d’équipe au volleyball en salle ?",
+      "prompt": "Au volleyball en salle, quel contact ne compte pas parmi les trois touches autorisées à l’équipe ?",
       "solution": {
         "accepted_answers": [
           "contre",
