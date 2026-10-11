@@ -1,6 +1,6 @@
 # Lot Mathis — pré-audit des 195 connaissances (2026-10-10)
 
-Source : `Euresia_progression_195_connaissances.zip`, présent sur `main` et fourni séparément par l'utilisateur.
+Source historique : [`docs/archive/2026-10/sources/Euresia_progression_195_connaissances.zip`](../archive/2026-10/sources/Euresia_progression_195_connaissances.zip), initialement présent à la racine et fourni séparément par l'utilisateur. Cet instantané de pré-audit est conservé pour la traçabilité ; il ne décrit pas le statut actuel des 300 fiches.
 
 ## Contrôles techniques
 - 195 JSON dans `content/nodes/`, 195 slugs distincts, 195 noms de fichiers cohérents avec leur slug.

@@ -1,6 +1,6 @@
 # Eurésia — Publication publique et mentions légales
 
-Statut : PRÉPARATION / DRAFT — révision du 11 octobre 2026. Ne pas fusionner avant validation factuelle, juridique et technique.
+Statut au 11 octobre 2026 : **PR #59 fusionnée, vitrine et pages déployées en production**, mais plusieurs formalités juridiques et traitements techniques restent à finaliser. Les pages publiées affichent donc encore leur caractère préparatoire. Cette checklist continue de servir de suivi, sans constituer une validation juridique.
 
 ## Informations confirmées par le porteur du projet
 
@@ -36,7 +36,7 @@ Statut : PRÉPARATION / DRAFT — révision du 11 octobre 2026. Ne pas fusionner
 - [ ] Tester les anciennes routes `/protected/...`, leurs redirections vers `/jeu/...`, les parcours authentifiés et le blocage des API privées.
 - [ ] Recetter la page d'accueil sur mobile et desktop, les missions, les duels, le classement, le défi quotidien et le badge « Disponible ».
 - [ ] Vérifier lint, TypeScript, tests GitHub et le dernier build de prévisualisation Vercel sur le même commit.
-- [ ] Ne pas publier sur `main` sans feu vert explicite ; ne toucher ni aux comptes ni à la base Supabase.
+- [x] Publication de la PR #59 autorisée et déployée sur `main` le 11 octobre 2026 (commit `2908db8b`) ; aucune purge ou modification des comptes Supabase dans ce lot.
 
 ## Références utilisées pour la rédaction
 

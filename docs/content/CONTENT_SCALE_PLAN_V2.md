@@ -1,5 +1,7 @@
 # Step 24E — Plan de montée du catalogue
 
+> **Archive de planification — état au 2 octobre 2026.** Ce document décrit une étape intermédiaire (60 fiches) et ne doit pas servir de source de vérité sur le catalogue actuel de 300.
+
 Checkpoint du 2 octobre 2026 : **60 fiches = 50 approved + 10 pending**. Cible : **350**, soit 50 par domaine. Il reste **290 fiches à créer**, ou **300 à approuver** pour atteindre 350 fiches publiables. Les 10 pending ne sont pas trainables.
 
 Ce plan ne crée aucune fiche supplémentaire. Les thèmes à couvrir sont des orientations éditoriales ; aucun slug futur n’est utilisé comme connexion.
@@ -87,4 +89,4 @@ Sous-représentations observées : Sports aquatiques; Gymnastique; Sports collec
 
 Après chaque batch : `node scripts/validate-all-content.mjs`, audit qualité V2 et tests modèle/cartes/gates V2. Stop et correction sur hard error. Recalculer les comptes après chaque batch ; consigner tout `SOURCE VERIFICATION FAILED`. Approval uniquement après review humaine. Le dry-run Mission Factory est une simulation ; aucune écriture distante.
 
-Les comptes, distributions exactes des thèmes et orientations sont également disponibles dans `content/catalog-scale-plan-v2.json`.
+Les comptes, distributions exactes des thèmes et orientations sont également disponibles dans [`docs/archive/2026-10/plans/catalog-scale-plan-step24E-60-fiches.json`](../archive/2026-10/plans/catalog-scale-plan-step24E-60-fiches.json).
