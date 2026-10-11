@@ -18,7 +18,7 @@ export default function LegalNoticesPage() {
         <dt className="font-semibold">Contact</dt><dd className="text-muted-foreground">{PUBLICATION_DRAFT.publisherContact}</dd>
         <dt className="font-semibold">Publication</dt><dd className="text-muted-foreground">{PUBLICATION_DRAFT.publicationDirector}</dd>
       </dl>
-      <p className="text-sm text-muted-foreground">L'anonymat public de l'éditeur non professionnel peut être autorisé sous certaines conditions de la LCEN, notamment la communication de ses coordonnées à l'hébergeur. Ce statut n'est pas encore confirmé pour Eurésia.</p>
+      <p className="text-sm text-muted-foreground">L&apos;anonymat public de l&apos;éditeur non professionnel peut être autorisé sous certaines conditions de la LCEN, notamment la communication de ses coordonnées à l&apos;hébergeur. Ce statut n&apos;est pas encore confirmé pour Eurésia.</p>
     </section>
     <section aria-labelledby="hebergement" className="space-y-3">
       <h2 id="hebergement" className={heading}>2. Hébergement et données</h2>
@@ -27,13 +27,13 @@ export default function LegalNoticesPage() {
     </section>
     <section aria-labelledby="contenus" className="space-y-3">
       <h2 id="contenus" className={heading}>3. Contenus et droits</h2>
-      <p>L'interface et les contenus d'Eurésia peuvent être protégés par la propriété intellectuelle. Les éléments de tiers restent soumis aux droits de leurs titulaires. Un signalement pourra être adressé à l'éditeur via les coordonnées de contact une fois confirmées.</p>
-      <p>Les fiches et questions ont une finalité pédagogique. Malgré les vérifications effectuées, des erreurs peuvent subsister ; elles ne remplacent pas les conseils d'un professionnel dans un domaine spécialisé.</p>
+      <p>L&apos;interface et les contenus d&apos;Eurésia peuvent être protégés par la propriété intellectuelle. Les éléments de tiers restent soumis aux droits de leurs titulaires. Un signalement pourra être adressé à l&apos;éditeur via les coordonnées de contact une fois confirmées.</p>
+      <p>Les fiches et questions ont une finalité pédagogique. Malgré les vérifications effectuées, des erreurs peuvent subsister ; elles ne remplacent pas les conseils d&apos;un professionnel dans un domaine spécialisé.</p>
     </section>
     <section aria-labelledby="vie-privee" className="space-y-3">
       <h2 id="vie-privee" className={heading}>4. Données personnelles</h2>
       <p>Consulte la <Link href="/confidentialite" className="font-semibold text-brand-link underline underline-offset-4">politique de confidentialité</Link> pour comprendre quelles informations sont traitées et comment exercer tes droits.</p>
     </section>
-    <p className="border-t border-border pt-5 text-xs text-muted-foreground">Document préparatoire — 11 octobre 2026. À valider par l'éditeur avant diffusion publique.</p>
+    <p className="border-t border-border pt-5 text-xs text-muted-foreground">Document préparatoire — 11 octobre 2026. À valider par l&apos;éditeur avant diffusion publique.</p>
   </PublicLegalShell>;
 }

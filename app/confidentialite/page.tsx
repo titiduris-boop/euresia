@@ -11,47 +11,47 @@ export default function PrivacyPolicyPage() {
     <section aria-labelledby="responsable" className="space-y-3">
       <h2 id="responsable" className={heading}>1. Responsable et contact</h2>
       <p>Responsable du traitement : <strong>{PUBLICATION_DRAFT.dataController}</strong>.</p>
-      <p>Contact pour exercer tes droits : <strong>{PUBLICATION_DRAFT.dataContact}</strong>. Ces informations doivent être confirmées avant l'ouverture publique.</p>
+      <p>Contact pour exercer tes droits : <strong>{PUBLICATION_DRAFT.dataContact}</strong>. Ces informations doivent être confirmées avant l&apos;ouverture publique.</p>
     </section>
     <section aria-labelledby="collecte" className="space-y-3">
       <h2 id="collecte" className={heading}>2. Quelles données et pourquoi ?</h2>
       <div className="space-y-4">
-        <div className="rounded-2xl border border-border bg-card p-5"><h3 className="font-bold">Compte et connexion</h3><p className="mt-2">Adresse email, identifiant de compte et données techniques d'authentification. Supabase Auth gère les inscriptions, les connexions et la confirmation des emails.</p></div>
+        <div className="rounded-2xl border border-border bg-card p-5"><h3 className="font-bold">Compte et connexion</h3><p className="mt-2">Adresse email, identifiant de compte et données techniques d&apos;authentification. Supabase Auth gère les inscriptions, les connexions et la confirmation des emails.</p></div>
         <div className="rounded-2xl border border-border bg-card p-5"><h3 className="font-bold">Jeu et progression</h3><p className="mt-2">Pseudonyme, onboarding, réponses, missions, diagnostics, scores, niveaux de maîtrise et récompenses, pour enregistrer le parcours et retrouver ses progrès.</p></div>
-        <div className="rounded-2xl border border-border bg-card p-5"><h3 className="font-bold">Amis, duels et classements</h3><p className="mt-2">Relations entre joueurs, invitations, résultats, classements et badges. Le pseudonyme et certaines performances peuvent être visibles par d'autres joueurs selon les fonctionnalités et leurs réglages. L'email n'a pas vocation à apparaître dans les classements.</p></div>
-        <div className="rounded-2xl border border-border bg-card p-5"><h3 className="font-bold">Fonctionnement technique</h3><p className="mt-2">Sessions, identifiants techniques et journaux de requêtes pouvant contenir l'adresse IP et des données de navigateur pour assurer le fonctionnement et la sécurité.</p></div>
+        <div className="rounded-2xl border border-border bg-card p-5"><h3 className="font-bold">Amis, duels et classements</h3><p className="mt-2">Relations entre joueurs, invitations, résultats, classements et badges. Le pseudonyme et certaines performances peuvent être visibles par d&apos;autres joueurs selon les fonctionnalités et leurs réglages. L&apos;email n&apos;a pas vocation à apparaître dans les classements.</p></div>
+        <div className="rounded-2xl border border-border bg-card p-5"><h3 className="font-bold">Fonctionnement technique</h3><p className="mt-2">Sessions, identifiants techniques et journaux de requêtes pouvant contenir l&apos;adresse IP et des données de navigateur pour assurer le fonctionnement et la sécurité.</p></div>
       </div>
-      <p>L'email et les informations nécessaires à la création du compte sont obligatoires pour profiter du jeu avec une progression enregistrée. Les fonctionnalités sociales sont facultatives.</p>
+      <p>L&apos;email et les informations nécessaires à la création du compte sont obligatoires pour profiter du jeu avec une progression enregistrée. Les fonctionnalités sociales sont facultatives.</p>
     </section>
     <section aria-labelledby="fondement" className="space-y-3">
       <h2 id="fondement" className={heading}>3. Fondements du traitement</h2>
-      <p>La gestion du compte et de la progression est nécessaire pour fournir le service demandé (article 6.1.b du RGPD). Les opérations techniques de sécurisation et de prévention des abus peuvent reposer sur l'intérêt légitime du responsable (article 6.1.f), sous réserve de la validation définitive de cette analyse.</p>
-      <p>Aucun système de publicité ciblée n'a été identifié dans le code examiné.</p>
+      <p>La gestion du compte et de la progression est nécessaire pour fournir le service demandé (article 6.1.b du RGPD). Les opérations techniques de sécurisation et de prévention des abus peuvent reposer sur l&apos;intérêt légitime du responsable (article 6.1.f), sous réserve de la validation définitive de cette analyse.</p>
+      <p>Aucun système de publicité ciblée n&apos;a été identifié dans le code examiné.</p>
     </section>
     <section aria-labelledby="prestataires" className="space-y-3">
       <h2 id="prestataires" className={heading}>4. Prestataires et localisation</h2>
-      <p><strong>Supabase</strong> fournit l'authentification et la base de données. Le projet principal est configuré en région <strong>eu-west-1 (Irlande)</strong>.</p>
-      <p><strong>Vercel</strong> héberge le site et assure des fonctions de réseau et de diffusion. Des données techniques peuvent être traitées hors de l'Espace économique européen. Les garanties de transferts et accords de sous-traitance applicables doivent être vérifiés avant la publication définitive.</p>
+      <p><strong>Supabase</strong> fournit l&apos;authentification et la base de données. Le projet principal est configuré en région <strong>eu-west-1 (Irlande)</strong>.</p>
+      <p><strong>Vercel</strong> héberge le site et assure des fonctions de réseau et de diffusion. Des données techniques peuvent être traitées hors de l&apos;Espace économique européen. Les garanties de transferts et accords de sous-traitance applicables doivent être vérifiés avant la publication définitive.</p>
       <p className="text-sm text-muted-foreground">Informations officielles : <Link href="https://supabase.com/legal" className="underline underline-offset-4">Supabase</Link> et <Link href="https://vercel.com/legal" className="underline underline-offset-4">Vercel</Link>.</p>
     </section>
     <section aria-labelledby="duree" className="space-y-3">
       <h2 id="duree" className={heading}>5. Conservation et suppression</h2>
       <p>Les informations de compte et de jeu sont conservées pour permettre le suivi de ton parcours. Les durées exactes et la procédure de fermeture du compte restent à définir : <strong>{PUBLICATION_DRAFT.retentionPolicy}</strong>.</p>
-      <p>Tu peux demander l'effacement des informations te concernant dans les conditions prévues par la réglementation. Cette version de préparation ne prétend pas qu'un effacement automatique est déjà disponible.</p>
+      <p>Tu peux demander l&apos;effacement des informations te concernant dans les conditions prévues par la réglementation. Cette version de préparation ne prétend pas qu&apos;un effacement automatique est déjà disponible.</p>
     </section>
     <section aria-labelledby="traceurs" className="space-y-3">
       <h2 id="traceurs" className={heading}>6. Cookies et traceurs</h2>
-      <p>Des mécanismes de session nécessaires à la connexion et des préférences d'affichage (comme le thème) peuvent être conservés sur ton appareil. Aucun traceur publicitaire n'a été repéré dans le code inspecté.</p>
-      <p>Un contrôle final des services chargés en production est nécessaire pour confirmer l'inventaire des traceurs et, le cas échéant, recueillir le consentement pour ceux qui ne sont pas strictement nécessaires.</p>
+      <p>Des mécanismes de session nécessaires à la connexion et des préférences d&apos;affichage (comme le thème) peuvent être conservés sur ton appareil. Aucun traceur publicitaire n&apos;a été repéré dans le code inspecté.</p>
+      <p>Un contrôle final des services chargés en production est nécessaire pour confirmer l&apos;inventaire des traceurs et, le cas échéant, recueillir le consentement pour ceux qui ne sont pas strictement nécessaires.</p>
     </section>
     <section aria-labelledby="droits" className="space-y-3">
       <h2 id="droits" className={heading}>7. Tes droits</h2>
-      <p>Tu peux, selon ta situation, demander l'accès, la rectification, l'effacement, la limitation, la portabilité et exercer ton droit d'opposition lorsqu'il est applicable. Les coordonnées pour ces demandes doivent être publiées avant l'ouverture générale.</p>
+      <p>Tu peux, selon ta situation, demander l&apos;accès, la rectification, l&apos;effacement, la limitation, la portabilité et exercer ton droit d&apos;opposition lorsqu&apos;il est applicable. Les coordonnées pour ces demandes doivent être publiées avant l&apos;ouverture générale.</p>
       <p>Tu peux également déposer une plainte auprès de la <Link href="https://www.cnil.fr/fr/plaintes" className="font-semibold text-brand-link underline underline-offset-4">CNIL</Link>.</p>
     </section>
     <section aria-labelledby="mineurs" className="space-y-3">
       <h2 id="mineurs" className={heading}>8. Mineurs</h2>
-      <p>Les conditions d'accès des mineurs et les modalités de consentement parental qui pourraient être nécessaires doivent être définies avant une ouverture générale. Aucun contrôle d'âge n'est déclaré comme actif à ce stade.</p>
+      <p>Les conditions d&apos;accès des mineurs et les modalités de consentement parental qui pourraient être nécessaires doivent être définies avant une ouverture générale. Aucun contrôle d&apos;âge n&apos;est déclaré comme actif à ce stade.</p>
     </section>
     <p className="border-t border-border pt-5 text-xs text-muted-foreground">Document préparatoire — 11 octobre 2026. À compléter et approuver avant publication.</p>
   </PublicLegalShell>;
