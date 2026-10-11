@@ -2,7 +2,11 @@
 
 **Périmètre :** `titiduris-boop/euresia`. Liste verrouillée dans `docs/maintenance/branch-prune-2026-10-11.tsv` (59 refs / PR / SHA) issue de l'audit du 11/10/2026.
 
-**État :** l'API GitHub connectée dans cette conversation permet de lire et modifier les fichiers, mais ne fournit **pas de suppression de référence Git**. Les branches ne sont donc **pas encore supprimées**. La procédure ci-dessous doit être lancée avec un compte GitHub disposant des droits d'écriture, via Git Bash, WSL ou macOS/Linux.
+**État : exécution terminée le 11 octobre 2026.** Après une simulation réussie des 59 références, le script a supprimé les 59 branches via Git Bash / GitHub CLI. Vérification directe GitHub : **8 branches restantes**. Cette documentation conserve le mode opératoire à titre de traçabilité ; **ne pas relancer cette purge** car les branches ciblées n'existent plus. Le fichier temporaire `prune-branches.sh` a été retiré de la PR de rangement pour ne pas encombrer la racine de `main`.
+
+### Procédure historique — déjà exécutée
+
+Les étapes ci-dessous documentent la procédure utilisée lors de la purge. Elles ne sont plus à exécuter dans ce dépôt en l'état : le manifeste est périmé et le script temporaire a été retiré de la version à fusionner.
 
 ### Préparation
 
@@ -73,7 +77,7 @@ else
 fi
 ```
 
-**Sécurité :** le script accepte les fins de ligne LF ou CRLF, ignore les lignes vides/commentaires et vérifie **la totalité des 59 branches avant toute suppression**. Il refuse les SHA modifiés, les PR non fusionnées, les doublons et les branches protégées. Une interruption pendant l'application peut laisser un lot partiellement supprimé ; effectuer un nouvel inventaire avant de réessayer.
+**Sécurité (procédure historique) :** le script accepte les fins de ligne LF ou CRLF, ignore les lignes vides/commentaires et vérifie **la totalité des 59 branches avant toute suppression**. Il refuse les SHA modifiés, les PR non fusionnées, les doublons et les branches protégées. Une interruption pendant l'application peut laisser un lot partiellement supprimé ; effectuer un nouvel inventaire avant de réessayer.
 
 La branche `fix/knowledge-show-all-trainable-v1` n'est pas dans la liste : elle a zéro commit en avance mais doit être confirmée séparément. Les cinq branches contenant des travaux non intégrés restent également exclues.
 
