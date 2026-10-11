@@ -15,7 +15,7 @@ export function HomeOverview({ progression, hasActiveSession = false, dailyChall
   return (
     <main className="mx-auto w-full home-overview max-w-[1240px] space-y-3 px-4 pb-5 pt-3 sm:space-y-4 lg:space-y-6 lg:px-6 lg:pt-6">
       <header>
-        <EuresiaBrand variant="wordmark" eager sizes="(min-width: 1024px) 1px, 124px" className="home-brand w-[124px] lg:hidden" />
+        <Link href="/" aria-label="Eurésia — retourner à la page de présentation" className="inline-flex w-fit rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring lg:hidden"><EuresiaBrand variant="wordmark" eager sizes="124px" className="home-brand w-[124px]" /></Link>
         <h1 className="mt-2 max-w-xl text-[30px] font-extrabold leading-[1.12] tracking-tight lg:text-[36px]">Fais monter ton niveau.</h1>
         <p className="mt-2 hidden text-sm leading-snug text-muted-foreground sm:block lg:text-base">Un peu de curiosité, chaque jour.</p>
       </header>
@@ -32,7 +32,7 @@ export function HomeOverview({ progression, hasActiveSession = false, dailyChall
       <aside className="home-brain-teaser grid items-center gap-2 rounded-card border border-card-border px-4 py-2 lg:gap-3" aria-label="Ton cerveau">
         <div className="home-brain-thumbnail w-24 shrink-0 sm:w-32"><BrainVisualV2 activeSlug={null} sizes="128px" /></div>
         <div className="min-w-0 flex-1"><p className="text-base font-bold lg:text-xl">Mon cerveau</p><p className="mt-1 hidden text-xs leading-4 text-muted-foreground sm:block lg:text-sm">Visualise tes forces et les domaines à développer.</p></div>
-        <Link href="/protected/brain" className="progression-link shrink-0 gap-1">Voir mon cerveau <ArrowUpRight aria-hidden="true" className="size-4" /></Link>
+        <Link href="/jeu/cerveau" className="progression-link shrink-0 gap-1">Voir mon cerveau <ArrowUpRight aria-hidden="true" className="size-4" /></Link>
       </aside>
       <div>
         <KnowledgeAttentionCard knowledge={progression.knowledge} />

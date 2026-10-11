@@ -66,7 +66,7 @@ export function WeeklyLeagueOverview({ league }: { league: WeeklyLeagueV1 }) {
         <section className="space-y-4 rounded-card border border-card-border bg-card p-4">
           <h2 className="text-lg font-semibold">Entre dans la compétition</h2>
           <p className="leading-6">Termine une Session Express pour apparaître dans le classement.</p>
-          <Link href="/protected" className="progression-link">Commencer une mission</Link>
+          <Link href="/jeu" className="progression-link">Commencer une mission</Link>
         </section>
       )}
       <details className="euresia-card rounded-card border border-card-border px-4 text-sm leading-6 text-muted-foreground">
