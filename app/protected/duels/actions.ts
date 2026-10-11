@@ -2,7 +2,7 @@
 import { revalidatePath } from "next/cache";
 import { createDuelV1, acceptDuelV1, declineDuelV1, cancelDuelV1, submitDuelAnswerV1, getDuelPlayStateV1 } from "@/lib/social/duels-v1";
 const unavailable = "Ce défi n’est plus disponible ou un duel est déjà en cours. Actualise tes duels.";
-function refresh() { revalidatePath("/protected/social"); revalidatePath("/protected/duels"); revalidatePath("/protected/friends"); }
+function refresh() { revalidatePath("/jeu/communaute"); revalidatePath("/jeu/duels"); revalidatePath("/jeu/amis"); }
 export async function createDuelActionV1(username: string) {
   try { await createDuelV1(username); refresh(); return { ok: true, message: "Invitation envoyée !" }; }
   catch { return { ok: false, message: unavailable }; }

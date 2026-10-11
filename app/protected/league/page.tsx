@@ -4,7 +4,7 @@ import { getWeeklyLeagueV1 } from "@/lib/gamification/weekly-league-v1";
 import { requirePlayerEntryV1 } from "@/lib/progression/require-player-entry-v1";
 
 async function LeagueContent() {
-  await requirePlayerEntryV1("/protected/league");
+  await requirePlayerEntryV1("/jeu/ligue");
   return <WeeklyLeagueOverview league={await getWeeklyLeagueV1()} />;
 }
 

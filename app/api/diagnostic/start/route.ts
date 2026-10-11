@@ -713,7 +713,7 @@ export async function POST(request?: Request) {
     if (kind === 'initial' && active && (!active.analysis_kind || active.analysis_kind === 'legacy_initial')) return legacyPOST();
     const { data: run, error } = await admin.rpc('ensure_diagnostic_run_v1_6', { p_actor_id: user.id, p_kind: kind });
     if (error || !run) throw new DiagnosticUnavailableV1_6('Analyse indisponible');
-    if (run.status === 'completed') return NextResponse.json({ completed: true, resultPath: kind === 'deep' ? '/protected/profile/analysis/result' : '/diagnostic/result' });
+    if (run.status === 'completed') return NextResponse.json({ completed: true, resultPath: kind === 'deep' ? '/jeu/profil/analyse/resultat' : '/diagnostic/result' });
     if (run.status !== 'in_progress') throw new DiagnosticUnavailableV1_6('Analyse indisponible');
     return NextResponse.json(await prepareAnalysisV1_6(admin, user.id, run));
   } catch {

@@ -4,10 +4,10 @@ import { requirePlayerEntryV1 } from "@/lib/progression/require-player-entry-v1"
 import { YesterdayLeaderboardV13 } from "@/components/daily-challenge/daily-challenge-leaderboard-v1-3";
 
 async function Content() {
-  await requirePlayerEntryV1("/protected/daily-challenge/leaderboard");
+  await requirePlayerEntryV1("/jeu/defi-du-jour/classement");
   return <main className="mx-auto max-w-2xl space-y-4 px-4 pb-8 pt-16">
     <h1 className="text-2xl font-bold">Classement d’hier</h1>
-    <Link className="progression-link inline-flex min-h-11 items-center" href="/protected/daily-challenge">Retour au Défi du jour</Link>
+    <Link className="progression-link inline-flex min-h-11 items-center" href="/jeu/defi-du-jour">Retour au Défi du jour</Link>
     <Suspense fallback={<p role="status">Chargement du classement…</p>}><YesterdayLeaderboardV13 /></Suspense>
   </main>;
 }

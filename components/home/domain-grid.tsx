@@ -14,7 +14,7 @@ export function DomainGrid({ domains }: { domains: PlayerProgressionV1["domains"
           const appearance = getHomeDomainAppearance(domain);
           return (
             <li key={domain.domainId} className="min-w-0 flex">
-            <Link href={`/protected/brain/${domain.slug}`} className="home-domain-card min-h-11 w-full cursor-pointer focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring min-w-0 grid grid-cols-[44px_minmax(0,1fr)] gap-x-2 lg:grid rounded-card border border-card-border p-3 lg:p-3.5" data-strength={appearance.strength}
+            <Link href={`/jeu/cerveau/${domain.slug}`} className="home-domain-card min-h-11 w-full cursor-pointer focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring min-w-0 grid grid-cols-[44px_minmax(0,1fr)] gap-x-2 lg:grid rounded-card border border-card-border p-3 lg:p-3.5" data-strength={appearance.strength}
               style={{ "--domain-color": `var(${appearance.token})` } as CSSProperties}>
               <h3 className="col-span-2 min-w-0 break-words text-[13px] font-semibold leading-4 lg:text-sm">{domain.name}</h3>
               <div className="mt-1 flex items-center"><DomainIconV1 slug={domain.slug} /></div>

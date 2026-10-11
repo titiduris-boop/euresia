@@ -9,6 +9,6 @@ export function BrainOverview({ domains }: { domains: readonly BrainDomainPresen
       <p className="mt-2 text-muted-foreground">Une vue d’ensemble de ta culture générale.</p></header>
     <p className="text-sm text-muted-foreground">Chaque domaine évolue avec tes sessions. Plus tu pratiques, plus ton profil se précise.</p>
     <BrainExplorerV2 domains={domains} />
-    <Link href="/protected/knowledge" className="progression-link">Explorer mes connaissances</Link>
+    <Link href="/jeu/savoirs" className="progression-link">Explorer mes connaissances</Link>
   </main>;
 }

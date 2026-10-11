@@ -13,5 +13,5 @@ export function filterKnowledge(nodes: readonly PlayerKnowledgeNodeV1[], filter:
   return nodes.filter((n) => filter === "all" || (filter === "review" ? n.reviewDue : n.currentState === filter));
 }
 export function knowledgeTrainingPath(node: PlayerKnowledgeNodeV1) {
-  return `/protected/knowledge/train/${[node.domain.slug, node.theme.slug, node.chapter.slug, node.slug].map(encodeURIComponent).join("/")}`;
+  return `/jeu/savoirs/entrainement/${[node.domain.slug, node.theme.slug, node.chapter.slug, node.slug].map(encodeURIComponent).join("/")}`;
 }

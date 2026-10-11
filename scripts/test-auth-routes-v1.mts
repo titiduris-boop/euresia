@@ -56,17 +56,17 @@ state.exchangeError=false;
 assert.equal(location(await callback.GET(request("/auth/callback?code=good&next=https://evil.com"))),"/auth/username");
 assert.equal(state.profileIds.at(-1),state.user?.id);
 state.username="ChosenPlayer";
-assert.equal(location(await callback.GET(request("/auth/callback?code=good&next=//evil.com"))),"/protected");
-assert.equal(location(await callback.GET(request("/auth/callback?code=good&next=/protected/league"))),"/protected/league");
+assert.equal(location(await callback.GET(request("/auth/callback?code=good&next=//evil.com"))),"/jeu");
+assert.equal(location(await callback.GET(request("/auth/callback?code=good&next=/jeu/ligue"))),"/jeu/ligue");
 assert.equal(location(await callback.GET(request("/auth/callback?code=good&recovery=1"))),"/auth/update-password");
-assert.equal(location(await confirm.GET(request("/auth/confirm?token_hash=test&type=signup&next=javascript:alert(1)"))),"/protected");
+assert.equal(location(await confirm.GET(request("/auth/confirm?token_hash=test&type=signup&next=javascript:alert(1)"))),"/jeu");
 state.onboarding=false;
 assert.equal(location(await callback.GET(request("/auth/callback?code=good"))),"/onboarding");
 state.onboarding=true;state.diagnostic=false;
 assert.equal(location(await callback.GET(request("/auth/callback?code=good"))),"/diagnostic");
-state.diagnostic=true;state.returnTo="/protected/league";
+state.diagnostic=true;state.returnTo="/jeu/ligue";
 const completed=await continuation.GET(request("/auth/continue"));
-assert.equal(location(completed),"/protected/league");
+assert.equal(location(completed),"/jeu/ligue");
 assert.match(completed.headers.get("set-cookie")!,/cpg-auth-next=;/);
 const previousNodeEnv = process.env.NODE_ENV;
 try {
@@ -76,47 +76,47 @@ try {
   const internalRequest = (host = forwardedHost) => new NextRequest("http://localhost:3000/auth/continue?next=https://evil.example", {
     headers: { "x-forwarded-host": host, "x-forwarded-proto": "https" },
   });
-  for (const destination of ["/onboarding", "/diagnostic", "/protected"]) {
+  for (const destination of ["/onboarding", "/diagnostic", "/jeu"]) {
     state.onboarding = destination !== "/onboarding";
-    state.diagnostic = destination === "/protected";
+    state.diagnostic = destination === "/jeu";
     assert.equal((await continuation.GET(internalRequest())).headers.get("location"), `https://${forwardedHost}${destination}`);
   }
   for (const host of ["evil.example", `${forwardedHost}/path`, `${forwardedHost}, evil.example`]) {
-    assert.equal((await continuation.GET(internalRequest(host))).headers.get("location"), "http://localhost:3000/protected");
+    assert.equal((await continuation.GET(internalRequest(host))).headers.get("location"), "http://localhost:3000/jeu");
   }
-  assert.equal((await continuation.GET(new NextRequest("http://localhost:3000/auth/continue"))).headers.get("location"), "http://localhost:3000/protected");
+  assert.equal((await continuation.GET(new NextRequest("http://localhost:3000/auth/continue"))).headers.get("location"), "http://localhost:3000/jeu");
   process.env.NODE_ENV = "production";
-  assert.equal((await continuation.GET(internalRequest())).headers.get("location"), "http://localhost:3000/protected");
+  assert.equal((await continuation.GET(internalRequest())).headers.get("location"), "http://localhost:3000/jeu");
 } finally {
   if (previousNodeEnv === undefined) delete process.env.NODE_ENV;
   else process.env.NODE_ENV = previousNodeEnv;
-  state.onboarding = true; state.diagnostic = true; state.returnTo = "/protected/league";
+  state.onboarding = true; state.diagnostic = true; state.returnTo = "/jeu/ligue";
 }
 console.log("PASS real /auth/continue redirects: development Codespaces, safe fallback, production and external next rejection");
 state.user=null;
 assert.equal(location(await callback.GET(request("/auth/callback?code=good"))),"/auth/error");
 assert.equal(location(await continuation.GET(request("/auth/continue"))),"/auth/login");
 assert.equal((await updateSession(request("/start"))).status,200);
-let response=await updateSession(request("/protected/league"));
+let response=await updateSession(request("/jeu/ligue"));
 assert.equal(location(response),"/auth/login");
 assert.match(response.headers.get("set-cookie")!,/refreshed-session/);
 assert.equal((await updateSession(request("/api/attempts"))).status,401);
 state.user={id:"server-user"};state.username=null;
-response=await updateSession(request("/protected/league"));
+response=await updateSession(request("/jeu/ligue"));
 assert.equal(location(response),"/auth/username");
-assert.match(response.headers.get("set-cookie")!,/cpg-auth-next=%2Fprotected%2Fleague/);
+assert.match(response.headers.get("set-cookie")!,/cpg-auth-next=%2Fjeu%2Fligue/);
 response=await updateSession(request("/api/attempts"));
 assert.equal(response.status,403);assert.match(response.headers.get("set-cookie")!,/refreshed-session/);
-state.profileError=true;assert.equal((await updateSession(request("/protected"))).status,200);
+state.profileError=true;assert.equal((await updateSession(request("/jeu"))).status,200);
 assert.equal((await updateSession(request("/api/attempts"))).status,503);
 state.profileError=false;state.username="CompletePlayer";
 state.verificationError=true;assert.equal((await updateSession(request("/api/attempts"))).status,401);
 state.verificationError=false;
-assert.equal((await updateSession(request("/protected/league"))).status,200);
-response=await updateSession(request("/onboarding?next=/protected/league"));
-assert.match(response.headers.get("set-cookie")!,/cpg-auth-next=%2Fprotected%2Fleague/);
+assert.equal((await updateSession(request("/jeu/ligue"))).status,200);
+response=await updateSession(request("/onboarding?next=/jeu/ligue"));
+assert.match(response.headers.get("set-cookie")!,/cpg-auth-next=%2Fjeu%2Fligue/);
 response=await updateSession(request("/diagnostic?next=https://evil.com"));
-assert.match(response.headers.get("set-cookie")!,/cpg-auth-next=%2Fprotected;/);
+assert.match(response.headers.get("set-cookie")!,/cpg-auth-next=%2Fjeu;/);
 state.username=null;
 assert.equal((await updateSession(request("/auth/username"))).status,200);
 assert.equal((await updateSession(request("/auth/update-password"))).status,200);
@@ -136,20 +136,20 @@ try {
     state.user = { id: "server-user" }; state.username = null; state.returnTo = undefined;
     state.onboarding = true; state.diagnostic = true;
     publicLocation(await continuation.GET(req("/auth/continue")), "/auth/username");
-    publicLocation(await updateSession(req("/protected")), "/auth/username");
+    publicLocation(await updateSession(req("/jeu")), "/auth/username");
     state.username = "ChosenPlayer"; state.onboarding = false;
     publicLocation(await continuation.GET(req("/auth/continue")), "/onboarding");
     state.onboarding = true; state.diagnostic = false;
     publicLocation(await continuation.GET(req("/auth/continue")), "/diagnostic");
     state.diagnostic = true;
-    publicLocation(await continuation.GET(req("/auth/continue")), "/protected");
-    publicLocation(await callback.GET(req("/auth/callback?code=good")), "/protected");
+    publicLocation(await continuation.GET(req("/auth/continue")), "/jeu");
+    publicLocation(await callback.GET(req("/auth/callback?code=good")), "/jeu");
     publicLocation(await callback.GET(req("/auth/callback?code=good&recovery=1")), "/auth/update-password");
     publicLocation(await callback.GET(req("/auth/callback")), "/auth/error");
-    publicLocation(await confirm.GET(req("/auth/confirm?token_hash=valid&type=signup")), "/protected");
+    publicLocation(await confirm.GET(req("/auth/confirm?token_hash=valid&type=signup")), "/jeu");
     publicLocation(await confirm.GET(req("/auth/confirm")), "/auth/error");
     state.user = null;
-    publicLocation(await updateSession(req("/protected")), "/auth/login");
+    publicLocation(await updateSession(req("/jeu")), "/auth/login");
   }
 } finally {
   if (savedEnvironment === undefined) delete process.env.NODE_ENV; else process.env.NODE_ENV = savedEnvironment;

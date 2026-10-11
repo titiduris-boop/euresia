@@ -14,10 +14,10 @@ async function ReviewResultContent({ searchParams }: { searchParams: Promise<{ s
   await requirePlayerEntryV1();
   const { sessionId } = await searchParams;
   const { data: { user } } = await getRequestUserV1();
-  if (!sessionId || !user) redirect("/protected/review");
+  if (!sessionId || !user) redirect("/jeu/revisions");
   const admin = createAdminClient();
   const { data: session } = await admin.from("learning_sessions").select("id,status").eq("id", sessionId).eq("user_id", user.id).eq("session_type", "review").maybeSingle();
-  if (!session || session.status !== "completed") redirect("/protected/review");
+  if (!session || session.status !== "completed") redirect("/jeu/revisions");
   const [{ data: slots }, knowledge] = await Promise.all([
     admin.from("session_slots").select("id,position,mission_id").eq("learning_session_id", session.id).order("position"), getPlayerKnowledgeV1(),
   ]);
@@ -65,8 +65,8 @@ async function ReviewResultContent({ searchParams }: { searchParams: Promise<{ s
     </section>
 
     <nav aria-label="Actions après la révision" className="grid gap-3 sm:grid-cols-2">
-      <Link href="/protected" className="inline-flex min-h-12 items-center justify-center rounded-control bg-primary px-5 py-3 text-center font-semibold text-primary-foreground no-underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring">Retour à l&apos;accueil</Link>
-      <Link href="/protected/knowledge" className="inline-flex min-h-12 items-center justify-center rounded-control border border-card-border bg-card px-5 py-3 text-center font-semibold no-underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring">Voir mes connaissances</Link>
+      <Link href="/jeu" className="inline-flex min-h-12 items-center justify-center rounded-control bg-primary px-5 py-3 text-center font-semibold text-primary-foreground no-underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring">Retour à l&apos;accueil</Link>
+      <Link href="/jeu/savoirs" className="inline-flex min-h-12 items-center justify-center rounded-control border border-card-border bg-card px-5 py-3 text-center font-semibold no-underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring">Voir mes connaissances</Link>
     </nav>
   </main></>;
 }

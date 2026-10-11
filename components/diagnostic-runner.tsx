@@ -305,7 +305,7 @@ export function DiagnosticRunner({
         );
       }
 
-      if (result.completed) { router.replace(kind === 'deep' ? '/protected/profile/analysis/result' : '/diagnostic/result'); return; }
+      if (result.completed) { router.replace(kind === 'deep' ? '/jeu/profil/analyse/resultat' : '/diagnostic/result'); return; }
       setDiagnostic(
         result,
       );
@@ -412,7 +412,7 @@ export function DiagnosticRunner({
               size="lg"
               onClick={() => {
                 router.push(
-                  kind === 'deep' ? '/protected/profile/analysis/result' : '/diagnostic/result',
+                  kind === 'deep' ? '/jeu/profil/analyse/resultat' : '/diagnostic/result',
                 );
                 router.refresh();
               }}
@@ -684,7 +684,7 @@ const item =
         </div>
 
         <p className="text-sm text-muted-foreground">{kind === 'deep' ? '30 nouvelles questions pour affiner ton estimation, en complément de ton analyse initiale.' : 'On commence en douceur : 10 questions faciles pour découvrir tes connaissances. Ce n’est pas un examen !'}</p>
-        <Button asChild variant="ghost" className="min-h-11"><Link href={kind === 'deep' ? '/protected/profile' : '/diagnostic/pause'}>Reprendre plus tard</Link></Button>
+        <Button asChild variant="ghost" className="min-h-11"><Link href={kind === 'deep' ? '/jeu/profil' : '/diagnostic/pause'}>Reprendre plus tard</Link></Button>
 
         {/* Question */}
 

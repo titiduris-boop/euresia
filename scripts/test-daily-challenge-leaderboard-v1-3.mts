@@ -105,7 +105,7 @@ const compact = renderToStaticMarkup(React.createElement(YesterdayLeaderboardVie
 assert.equal((compact.match(/daily-leaderboard-finalist/g) ?? []).length, 3);
 assert.doesNotMatch(compact, /<table/);
 assert.match(compact, /Voir le classement complet/);
-assert.match(compact, /href="\/protected\/daily-challenge\/leaderboard"/);
+assert.match(compact, /href="\/jeu\/defi-du-jour\/classement"/);
 assert.match(compact, /Player0/);assert.match(compact, /Player1/);assert.match(compact, /Player2/);
 assert.match(compact, /Ex æquo/);
 const { DailyChallengeCardV1 } = await import("../components/daily-challenge/daily-challenge-card-v1.tsx");
@@ -114,7 +114,7 @@ assert.match(challengeHtml, /<section/);assert.doesNotMatch(challengeHtml, /eure
 for (const text of ["DÉFI DU JOUR", "7 questions, 7 domaines", "Terminé", "Voir le résultat", "850", "Médaille Or"]) assert.ok(challengeHtml.includes(text));
 for (const [status, cta] of [["available", "Jouer"], ["active", "Reprendre"], ["unavailable", "Réessayer"]]) {
  const rendered = renderToStaticMarkup(React.createElement(DailyChallengeCardV1, { status, embedded: true }));
- assert.ok(rendered.includes(cta));assert.match(rendered, /href="\/protected\/daily-challenge"/);
+ assert.ok(rendered.includes(cta));assert.match(rendered, /href="\/jeu\/defi-du-jour"/);
 }
 state.fail = true;
 const embeddedError = renderToStaticMarkup(await YesterdayLeaderboardV13({ compact: true, embedded: true }));
@@ -167,7 +167,7 @@ assert.doesNotMatch(sql, /create or replace function|solution_snapshot|user_answ
 const home = readFileSync("components/home/home-overview.tsx", "utf8");
 assert.ok(home.indexOf("{yesterdayPodium}") > home.indexOf("<DailyChallengeCardV1"));
 const page = readFileSync("app/protected/daily-challenge/page.tsx", "utf8");
-assert.match(page, /daily-challenge\/leaderboard/);assert.doesNotMatch(page, /Visibility|masqu|checkbox/);assert.match(page, /pseudonyme public Eurésia/);
+assert.match(page, /defi-du-jour\/classement/);assert.doesNotMatch(page, /Visibility|masqu|checkbox/);assert.match(page, /pseudonyme public Eurésia/);
 assert.match(readFileSync("scripts/test-daily-challenge-postgres-v1.mjs", "utf8"), /test-daily-challenge-leaderboard-v1-3.sql/);
 const publicSql = readFileSync("supabase/migrations/20261009150000_daily_challenge_public_leaderboard_v1_4.sql", "utf8");
 assert.match(publicSql, /create or replace function public.get_daily_challenge_yesterday_leaderboard_v1_3/);

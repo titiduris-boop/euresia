@@ -5,9 +5,9 @@ import { requirePlayerEntryV1 } from '@/lib/progression/require-player-entry-v1'
 import { getDeepAnalysisStateV1_6 } from '@/lib/learning/diagnostic-two-stage-v1-6';
 import { redirect } from 'next/navigation';
 async function AnalysisContent() {
-  await requirePlayerEntryV1('/protected/profile/analysis');
+  await requirePlayerEntryV1('/jeu/profil/analyse');
   const state = await getDeepAnalysisStateV1_6();
-  if (state.status === 'completed') redirect('/protected/profile/analysis/result');
+  if (state.status === 'completed') redirect('/jeu/profil/analyse/resultat');
   const client = await createClient();
   const { data, error } = await client.from('domains').select('id,name').eq('is_active', true).order('sort_order');
   if (error) return <main className="mx-auto max-w-3xl p-4"><p role="alert">Analyse temporairement indisponible. Ta progression reste enregistrée.</p></main>;

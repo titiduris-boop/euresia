@@ -11,7 +11,7 @@ export function BrainDomainOverview({ domain, themes }: {
 }) {
   return <main style={{ "--domain-color": `var(${domain.colorToken})` } as CSSProperties} className="brain-domain-page mx-auto w-full max-w-4xl space-y-5 px-4 py-5 text-sm sm:px-6">
     <nav aria-label="Retour" className="flex flex-wrap gap-x-6 gap-y-2">
-      <Link href="/protected/brain" className="progression-link"><ArrowLeft aria-hidden="true" className="mr-2 size-4" />Mon cerveau</Link>
+      <Link href="/jeu/cerveau" className="progression-link"><ArrowLeft aria-hidden="true" className="mr-2 size-4" />Mon cerveau</Link>
     </nav>
     <header className="euresia-domain-header"><DomainIconV1 slug={domain.slug} /><h1 className="break-words text-[28px] font-bold">{domain.name}</h1>
       <p className="mt-2 text-xs text-muted-foreground">Score de culture</p><p className="mt-1 text-2xl font-semibold">{domain.rating.value}</p>
@@ -30,6 +30,6 @@ export function BrainDomainOverview({ domain, themes }: {
           <KnowledgeSummary summary={theme.knowledge} showSeen />
         </li>)}</ul>}
     </section>
-    <Link href="/protected/knowledge" className="progression-link">Voir mes connaissances</Link>
+    <Link href="/jeu/savoirs" className="progression-link">Voir mes connaissances</Link>
   </main>;
 }

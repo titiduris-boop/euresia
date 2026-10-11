@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight, Check, Medal } from "lucide-react";
+import { ArrowRight, Check, Medal, Sparkles } from "lucide-react";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 
@@ -33,7 +33,7 @@ export function DailyChallengeCardV1({ status = "available", score, medal, embed
             <p className="mt-1 text-base font-bold sm:text-lg">7 questions, 7 domaines</p>
           </div>
           {normalizedStatus !== "completed" && (
-            <span className="daily-challenge-status-pill">{label}</span>
+            <span className="daily-challenge-status-pill" data-status={normalizedStatus}>{normalizedStatus === "available" ? <Sparkles className="daily-challenge-status-sparkle size-3.5" aria-hidden="true" strokeWidth={2.4} /> : null}{label}</span>
           )}
         </div>
 
@@ -68,7 +68,7 @@ export function DailyChallengeCardV1({ status = "available", score, medal, embed
           variant="secondary"
           className={`daily-challenge-cta min-h-11 w-full shrink-0 px-4 sm:w-auto ${normalizedStatus === "available" || normalizedStatus === "active" ? "daily-challenge-cta-accent" : ""}`}
         >
-          <Link href="/protected/daily-challenge">{cta}<ArrowRight className="ml-1 size-4" aria-hidden="true" /></Link>
+          <Link href="/jeu/defi-du-jour">{cta}<ArrowRight className="ml-1 size-4" aria-hidden="true" /></Link>
         </Button>
       </div>
     </Container>

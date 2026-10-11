@@ -637,18 +637,39 @@
 .daily-challenge-card-unavailable { background-image: linear-gradient(140deg, var(--glass-surface), var(--deep-surface)); box-shadow: var(--shadow-card); }
 .daily-challenge-status-pill {
   display: inline-flex;
-  min-height: 26px;
+  min-height: 30px;
   flex: 0 0 auto;
   align-items: center;
-  gap: 4px;
-  border: 1px solid var(--card-border);
+  justify-content: center;
+  gap: 7px;
+  border: 1px solid color-mix(in srgb, var(--cosmic-violet) 35%, var(--card-border));
   border-radius: 9999px;
-  background: color-mix(in srgb, var(--card) 82%, transparent);
-  padding: 3px 9px;
-  color: var(--muted-foreground);
-  font-size: 0.75rem;
-  font-weight: 650;
+  background: linear-gradient(135deg,
+    color-mix(in srgb, var(--cosmic-violet) 9%, var(--foundation-surface-elevated)),
+    color-mix(in srgb, var(--electric-blue) 7%, var(--foundation-surface)));
+  padding: 5px 12px;
+  color: var(--foreground);
+  font-size: 0.6875rem;
+  font-weight: 800;
+  letter-spacing: 0.055em;
   line-height: 1rem;
+  text-transform: uppercase;
+  white-space: nowrap;
+  box-shadow: inset 0 1px 0 color-mix(in srgb, var(--foreground) 7%, transparent),
+    0 6px 16px -11px color-mix(in srgb, var(--cosmic-violet) 35%, transparent);
+}
+.daily-challenge-status-pill[data-status="available"] {
+  border-color: color-mix(in srgb, var(--reward-gold) 48%, var(--border-glow));
+  background: linear-gradient(120deg,
+    color-mix(in srgb, var(--reward-gold) 17%, var(--foundation-surface-elevated)),
+    color-mix(in srgb, var(--cosmic-violet) 12%, var(--foundation-surface)));
+  box-shadow: inset 0 1px 0 color-mix(in srgb, var(--reward-gold) 17%, transparent),
+    0 0 17px -8px color-mix(in srgb, var(--reward-gold) 44%, transparent);
+}
+.daily-challenge-status-sparkle {
+  flex: 0 0 auto;
+  color: var(--reward-gold);
+  filter: drop-shadow(0 0 4px color-mix(in srgb, var(--reward-gold) 30%, transparent));
 }
 .daily-challenge-status-completed { display: inline-flex; min-height: 44px; flex: 0 0 auto; align-items: center; justify-content: center; gap: 7px; border: 1px solid color-mix(in srgb, var(--cosmic-violet) 38%, var(--card-border)); border-radius: var(--radius-control); background: color-mix(in srgb, var(--cosmic-violet) 13%, var(--foundation-surface-elevated)); padding: 0 14px; color: color-mix(in srgb, var(--cosmic-violet) 72%, var(--foreground)); font-size: 0.875rem; font-weight: 700; line-height: 1; }
 .daily-challenge-actions { display: flex; width: 100%; flex-direction: column; gap: 8px; }

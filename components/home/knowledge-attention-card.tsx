@@ -26,9 +26,9 @@ export function KnowledgeAttentionCard({ knowledge }: { knowledge: PlayerProgres
           {knowledge.reviewDueCount > 0 && (
             <p className="hidden min-w-0 flex-1 break-words text-xs leading-[15px] text-muted-foreground lg:block">Une notion peut être maîtrisée et mériter un rappel.</p>
           )}
-          <Link href="/protected/knowledge" aria-label="Voir mes connaissances" className="progression-link min-h-11 shrink-0"><span className="lg:hidden">Connaissances</span><span className="hidden lg:inline">Voir mes connaissances</span></Link>
+          <Link href="/jeu/savoirs" aria-label="Voir mes connaissances" className="progression-link min-h-11 shrink-0"><span className="lg:hidden">Connaissances</span><span className="hidden lg:inline">Voir mes connaissances</span></Link>
         </div>
-        {(knowledge.reviewDueCount > 0 || knowledge.fragileCount > 0 || knowledge.learningCount > 0) && <Link href="/protected/review" className="mt-3 inline-flex min-h-11 items-center rounded-control bg-primary px-4 font-semibold text-primary-foreground focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2">Réviser maintenant</Link>}
+        {(knowledge.reviewDueCount > 0 || knowledge.fragileCount > 0 || knowledge.learningCount > 0) && <Link href="/jeu/revisions" className="mt-3 inline-flex min-h-11 items-center rounded-control bg-primary px-4 font-semibold text-primary-foreground focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2">Réviser maintenant</Link>}
       </CardContent>
     </Card>
   );

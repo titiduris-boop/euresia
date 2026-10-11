@@ -13,10 +13,10 @@ export function KnowledgeOverview({ knowledge, filter, reviewEligibleCount = 0 }
   return <main className="knowledge-design mx-auto w-full max-w-[1200px] space-y-4 px-4 py-5 text-sm sm:px-6">
     <header><h1 className="foundation-h1"><ProductIcon name="explore" className="mr-2" />Mes connaissances</h1><p className="mt-2 text-muted-foreground">Retrouve les notions que tu as découvertes et vois où tu en es.</p></header>
     <KnowledgeSummary summary={knowledge.summary} widgets />
-    {reviewEligibleCount > 0 && <section className="flex flex-wrap items-center justify-between gap-3 rounded-card border border-card-border bg-card p-4"><p className="text-sm font-medium">{reviewEligibleCount} notions méritent ton attention</p><Link href="/protected/review" className="progression-link rounded-control border px-4 py-2 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2">Réviser mes priorités</Link></section>}
+    {reviewEligibleCount > 0 && <section className="flex flex-wrap items-center justify-between gap-3 rounded-card border border-card-border bg-card p-4"><p className="text-sm font-medium">{reviewEligibleCount} notions méritent ton attention</p><Link href="/jeu/revisions" className="progression-link rounded-control border px-4 py-2 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2">Réviser mes priorités</Link></section>}
     <p className="text-sm text-muted-foreground">À revoir signale une notion qu’il est utile de rafraîchir, quel que soit son niveau de maîtrise.</p>
     <nav aria-label="Filtrer les connaissances" className="knowledge-filters flex gap-2 overflow-x-auto pb-2">
-      {KNOWLEDGE_FILTERS.map((f) => <Link key={f.value} href={`/protected/knowledge?filter=${f.value}`} aria-current={f.value === filter ? "page" : undefined}
+      {KNOWLEDGE_FILTERS.map((f) => <Link key={f.value} href={`/jeu/savoirs?filter=${f.value}`} aria-current={f.value === filter ? "page" : undefined}
         className={`progression-link shrink-0 whitespace-nowrap rounded-full border px-4 no-underline ${f.value === filter ? "border-primary bg-primary/5 font-semibold" : "text-muted-foreground"}`}>{f.label}</Link>)}
     </nav>
     {nodes.length === 0 ? <p role="status" className="rounded-card border border-card-border bg-card p-3">{knowledge.nodes.length === 0 ? "Tes premières sessions feront apparaître ici les connaissances rencontrées." : "Aucune connaissance dans ce filtre pour le moment."}</p>

@@ -13,7 +13,7 @@ const titles = { login: "Connexion", signup: "Créer ton compte", forgot: "Mot d
 const actions = { login: "Se connecter", signup: "Créer mon compte", forgot: "Envoyer le lien", update: "Enregistrer le mot de passe" };
 export function AuthFormV1({ mode }: { mode: AuthModeV1 }) {
   const pending = useRef(false);
-  const [returnTo, setReturnTo] = useState("/protected");
+  const [returnTo, setReturnTo] = useState("/jeu");
   useEffect(() => { setReturnTo(safeInternalDestination(new URL(window.location.href).searchParams.get("next"))); }, []);
   const entryLink = (path: string) => `${path}?next=${encodeURIComponent(returnTo)}`;
   const [email, setEmail] = useState("");
@@ -49,6 +49,7 @@ export function AuthFormV1({ mode }: { mode: AuthModeV1 }) {
       {confirm && <div className="space-y-2"><Label htmlFor="confirmation">Confirmer le mot de passe</Label><Input className="min-h-11" id="confirmation" name="confirmation" type={showPassword ? "text" : "password"} autoComplete="new-password" minLength={8} required value={confirmation} onChange={e => setConfirmation(e.target.value)} aria-describedby={error ? "auth-error" : undefined} /></div>}
       {mode !== "forgot" && <Button className="min-h-11" type="button" variant="ghost" aria-pressed={showPassword} onClick={() => setShowPassword(!showPassword)}>{showPassword ? "Masquer" : "Afficher"} le mot de passe</Button>}
       <p id="auth-error" role="alert" aria-live="polite" className="text-sm font-medium text-foreground">{error}</p>
+      {mode === "signup" && <p className="text-xs leading-5 text-muted-foreground">Ton email sert à gérer ton compte et ta progression. Avant de t’inscrire, consulte notre <Link className="underline underline-offset-4" href="/confidentialite">politique de confidentialité</Link> et les <Link className="underline underline-offset-4" href="/mentions-legales">mentions légales</Link>.</p>}
       <Button className="w-full min-h-11 h-auto whitespace-normal" disabled={busy} type="submit">{busy ? "Un instant…" : actions[mode]}</Button>
     </form>}
     {google && <><p className="text-center text-sm text-muted-foreground">ou</p><Button className="w-full min-h-11 h-auto whitespace-normal" variant="outline" disabled={busy} onClick={googleLogin}>Continuer avec Google</Button></>}

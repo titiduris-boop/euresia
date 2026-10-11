@@ -906,7 +906,7 @@ export function MissionRunner({
                     ? `/express/continue?sessionId=${encodeURIComponent(
                         sessionId,
                       )}`
-                    : "/protected";
+                    : "/jeu";
               }}
             >
               {sessionId
@@ -1162,7 +1162,7 @@ export function MissionRunner({
 
   return (
     <div className="mission-design-v1 min-w-0 space-y-4 text-sm">
-      <Link href="/protected" className="mission-exit progression-link gap-2 rounded-control px-3"><ArrowLeft aria-hidden="true" className="size-4" />{missionRunId ? 'Reprendre plus tard' : 'Retour à l’accueil'}</Link>
+      <Link href="/jeu" className="mission-exit progression-link gap-2 rounded-control px-3"><ArrowLeft aria-hidden="true" className="size-4" />{missionRunId ? 'Reprendre plus tard' : 'Retour à l’accueil'}</Link>
 
       {/* Header */}
 

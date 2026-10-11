@@ -12,7 +12,7 @@ export function presentBrainDomains(progression: PlayerProgressionV1, knowledge:
     const appearance = getHomeDomainAppearance({...domain, knowledge: counts});
     return {
       slug: domain.slug, name: domain.name,
-      href: `/protected/brain/${encodeURIComponent(domain.slug)}`,
+      href: `/jeu/cerveau/${encodeURIComponent(domain.slug)}`,
       rating: presentHomeRating(domain), ratingValue: domain.rating, knowledge: counts,
       colorToken: appearance.token, intensity: appearance.strength,
       intensityLabel: appearance.strength === "unseen" ? "Aucune connaissance vue"

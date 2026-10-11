@@ -10,7 +10,7 @@ export async function productRedirectV1(request: Request) {
   const next = safeInternalDestination(url.searchParams.get("next") ?? (await cookies()).get("cpg-auth-next")?.value);
   const entry = await getPlayerEntryV1(next);
   const response = NextResponse.redirect(new URL(entry.destination, origin));
-  if (entry.destination.startsWith("/protected")) response.cookies.delete("cpg-auth-next");
+  if (entry.destination.startsWith("/jeu")) response.cookies.delete("cpg-auth-next");
   else response.cookies.set("cpg-auth-next", next, { httpOnly: true, sameSite: "lax", secure: origin.startsWith("https:"), path: "/", maxAge: 3600 });
   return response;
 }

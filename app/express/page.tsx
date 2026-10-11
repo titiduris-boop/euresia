@@ -53,7 +53,7 @@ export default function ExpressPage() {
   return (
     <main className="mx-auto flex min-h-screen max-w-xl items-center px-5 py-10">
       <div className="w-full space-y-4">
-        <Link href="/protected" className="progression-link">Retour à l’accueil</Link>
+        <Link href="/jeu" className="progression-link">Retour à l’accueil</Link>
         <Suspense
           fallback={
             <ExpressLoading />
