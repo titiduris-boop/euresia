@@ -2,6 +2,7 @@ import { publicRequestOriginV1 } from "@/lib/auth/public-request-origin-v1";
 import { createServerClient } from "@supabase/ssr";
 import { NextResponse, type NextRequest } from "next/server";
 import { safeInternalDestination } from "@/lib/auth/routing-v1";
+import { isPublicEntryPathV1 } from "@/lib/auth/public-path-policy-v1";
 
 export async function updateSession(request: NextRequest) {
   let supabaseResponse = NextResponse.next({
@@ -44,7 +45,8 @@ export async function updateSession(request: NextRequest) {
   const user = data?.claims;
 
   const path = request.nextUrl.pathname;
-  const product = path !== "/" && path !== "/start" && !path.startsWith("/auth/");
+  // Explicit public routes only; private nested paths still require a player session.
+  const product = !isPublicEntryPathV1(path);
   const jsonWithCookies = (error: string, status: number) => {
     const response = NextResponse.json({ error }, { status });
     supabaseResponse.cookies.getAll().forEach(cookie => response.cookies.set(cookie));
