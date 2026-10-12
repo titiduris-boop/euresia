@@ -30,6 +30,28 @@ for (const change of promptChanges) {
   uniqueChanges.add(key);
   assert.notEqual(change.before, change.after, 'A manifest entry must describe an actual change');
 }
+// V2 human-centered editorial amendments remain explicit, reviewable, and strictly scoped.
+const sportV2 = JSON.parse(readFileSync(new URL('../docs/editorial/CULTURE_G_V2_HISTORICAL_SPORT_ALLOWLIST.json', import.meta.url), 'utf8'));
+assert.equal(sportV2.schemaVersion, 2);
+assert.equal(sportV2.baseCommit, 'b5480c98f9df1241687cdd627b525c16a4602f2c');
+assert.equal(sportV2.revisions.length, 6, 'Six historical Sport cards are explicitly revised in this first pass');
+const sportV2ByFile = new Map<string, { file: string; knowledgeSlug: string; before: any[]; after: any[] }>();
+for (const revision of sportV2.revisions) {
+  assert.ok(initialFiles.includes(revision.file), 'V2 amendments apply only to historically protected files');
+  assert.ok(revision.file.startsWith('content/nodes/sport/'), 'This manifest is Sport-only');
+  assert.ok(!sportV2ByFile.has(revision.file), 'No duplicate V2 historical revisions');
+  assert.equal(revision.before.length, 3);
+  assert.equal(revision.after.length, 3);
+  sportV2ByFile.set(revision.file, revision);
+}
+const historicalSportInvariant = (source: any) => {
+  const copy = structuredClone(source);
+  delete copy.prompt;
+  delete copy.correction;
+  delete copy.options;
+  if (copy.solution) delete copy.solution.accepted_answers;
+  return copy;
+};
 const assertHistoricalFields = (actual: Record<string, unknown>, expected: Record<string, unknown>, file: string) => {
   for (const [field, value] of Object.entries(expected)) if (field !== 'schema_version') {
     assert.deepEqual(actual[field], value, `${file}: historical ${field} preserved except frozen answer deduplication and explicitly manifested prompts`);
@@ -60,6 +82,26 @@ for (const file of initialFiles) {
       if (seen.has(key)) return false;
       seen.add(key); return true;
     });
+  }
+  // Apply only explicitly manifested post-V1 Sport edits; all other historical
+  // content remains bit-for-bit equivalent to the protected baseline.
+  const sportRevision = sportV2ByFile.get(file);
+  if (sportRevision) {
+    assert.equal(sportRevision.knowledgeSlug, old.slug);
+    assert.deepEqual(sportRevision.before, expected.interactions,
+      `${file}: V2 before must equal the V1-approved, historically frozen state`);
+    for (let index = 0; index < expected.interactions.length; index++) {
+      const prior = sportRevision.before[index];
+      const next = sportRevision.after[index];
+      assert.deepEqual(historicalSportInvariant(next), historicalSportInvariant(prior),
+        `${file}: no type, slug, difficulty or grading truth change is authorized`);
+      assert.deepEqual(next.options?.map((o: { id: string }) => o.id),
+        prior.options?.map((o: { id: string }) => o.id),
+        `${file}: QCM option IDs must remain stable`);
+      assert.equal(next.slug, prior.slug);
+      assert.notDeepEqual(next, prior, `${file}: amendment must change something`);
+    }
+    expected.interactions = structuredClone(sportRevision.after);
   }
   assertHistoricalFields(node, expected, file);
   // Mutation probes exercise the same strict comparator, including listed and unlisted prompts.
