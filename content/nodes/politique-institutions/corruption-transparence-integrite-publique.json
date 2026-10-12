@@ -30,52 +30,52 @@
       "slug": "corruption-transparence-integrite-publique-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel terme désigne l’abus d’une fonction confiée pour obtenir un avantage indu ?",
+      "prompt": "Un responsable utilise le pouvoir qui lui a été confié pour obtenir un avantage privé indu. Quel problème cela illustre-t-il ?",
       "options": [
         {
           "id": "a",
-          "text": "Décentralisation"
+          "text": "La décentralisation"
         },
         {
           "id": "b",
-          "text": "Corruption"
+          "text": "La corruption"
         },
         {
           "id": "c",
-          "text": "Délibération"
+          "text": "La délibération"
         },
         {
           "id": "d",
-          "text": "Médiation"
+          "text": "La médiation"
         }
       ],
       "solution": {
         "correct_option_id": "b"
       },
-      "correction": "Réponse attendue : Corruption. Les formes comprennent pots-de-vin, détournements et conflits d’intérêts selon les cadres juridiques. Les politiques d’intégrité peuvent inclure déclarations d’intérêts, marchés transparents, protection des lanceurs d’alerte et institutions de contrôle."
+      "correction": "La corruption. Dans cette définition générale, l’abus du pouvoir confié procure un bénéfice privé ; la qualification juridique dépend des faits."
     },
     {
       "slug": "corruption-transparence-integrite-publique-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "La corruption peut impliquer des faveurs ou avantages non financiers, et pas seulement des versements d'argent.",
+      "prompt": "Une faveur non financière peut entrer dans une affaire de corruption, même sans enveloppe d’argent.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. L'abus d'un pouvoir confié à des fins privées peut prendre des formes monétaires ou non monétaires."
+      "correction": "Vrai. Un avantage indu peut prendre d’autres formes que de l’argent, par exemple un service accordé en échange d’une décision."
     },
     {
       "slug": "corruption-transparence-integrite-publique-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quelle ONG internationale publie l'Indice de perception de la corruption ?",
+      "prompt": "Quelle ONG est connue pour son Indice de perception de la corruption, publié à l’échelle internationale ?",
       "solution": {
         "accepted_answers": [
           "Transparency International"
         ],
         "answer_kind": "name"
       },
-      "correction": "Transparency International publie l'Indice de perception de la corruption et documente les risques liés à la corruption."
+      "correction": "Transparency International. Son indice porte sur la perception de la corruption du secteur public ; il ne compte pas directement tous les actes de corruption."
     }
   ],
   "editorial_review": {
