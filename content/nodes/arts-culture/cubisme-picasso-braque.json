@@ -31,7 +31,7 @@
       "slug": "cubisme-artistes-qcm",
       "type": "QCM",
       "difficulty": 4,
-      "prompt": "Quels artistes sont particulièrement associés au développement du cubisme ?",
+      "prompt": "Quels deux peintres ont joué un rôle majeur dans la naissance du cubisme ?",
       "options": [
         {
           "id": "a",
@@ -53,30 +53,30 @@
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Pablo Picasso et Georges Braque travaillent étroitement au développement du cubisme au début du XXe siècle."
+      "correction": "Pablo Picasso et Georges Braque. Ils ont expérimenté de nouvelles façons de représenter les objets au début du XXe siècle."
     },
     {
       "slug": "cubisme-point-vue-vf",
       "type": "TRUE_FALSE",
       "difficulty": 4,
-      "prompt": "Le cubisme peut montrer un même sujet sous plusieurs points de vue.",
+      "prompt": "Une peinture cubiste peut montrer plusieurs faces d’un objet dans une même image.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. La fragmentation et la combinaison de plusieurs aspects d'un sujet font partie des innovations majeures du cubisme."
+      "correction": "Vrai. Le cubisme fragmente les formes et réunit différents points de vue."
     },
     {
       "slug": "cubisme-braque-short",
       "type": "SHORT_ANSWER",
       "difficulty": 4,
-      "prompt": "Quel peintre français développe le cubisme en étroite collaboration avec Picasso ?",
+      "prompt": "Quel peintre français a développé le cubisme en travaillant étroitement avec Picasso ?",
       "solution": {
         "accepted_answers": [
           "Georges Braque",
           "Braque"
         ]
       },
-      "correction": "Georges Braque travaille en dialogue étroit avec Pablo Picasso pendant les premières années du cubisme."
+      "correction": "Georges Braque. Leurs recherches communes ont transformé la peinture moderne."
     }
   ],
   "key_points": [

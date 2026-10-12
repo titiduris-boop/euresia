@@ -31,7 +31,7 @@
       "slug": "jazz-ville-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quelle ville américaine est particulièrement associée aux origines du jazz ?",
+      "prompt": "Dans quelle ville du sud des États-Unis le jazz s’est-il particulièrement développé ?",
       "options": [
         {
           "id": "a",
@@ -53,33 +53,34 @@
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "La Nouvelle-Orléans est particulièrement associée au développement du jazz autour du début du XXe siècle, avant sa diffusion à travers les États-Unis."
+      "correction": "À La Nouvelle-Orléans, au croisement de différentes traditions musicales afro-américaines."
     },
     {
       "slug": "jazz-blues-ragtime-vf",
       "type": "TRUE_FALSE",
       "difficulty": 3,
-      "prompt": "Le blues et le ragtime comptent parmi les traditions qui ont contribué à l'émergence du jazz.",
+      "prompt": "Le blues et le ragtime ont contribué à l’émergence du jazz.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Le jazz s'est développé à partir d'une synthèse de plusieurs traditions, dont le blues et le ragtime, dans le contexte musical de La Nouvelle-Orléans."
+      "correction": "Vrai. Le jazz mêle plusieurs influences rythmiques, mélodiques et culturelles."
     },
     {
       "slug": "jazz-siecle-short",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Au début de quel siècle le jazz se développe-t-il à La Nouvelle-Orléans ?",
+      "prompt": "Au début de quel siècle le jazz commence-t-il à se développer à La Nouvelle-Orléans ?",
       "solution": {
         "accepted_answers": [
-          "xxe siècle",
+          "XXe siècle",
           "20e siècle",
-          "20eme siècle",
-          "xxe",
-          "20e"
+          "20ème siècle",
+          "vingtième siècle",
+          "20e",
+          "XXe"
         ]
       },
-      "correction": "Le jazz se développe à La Nouvelle-Orléans autour du début du XXe siècle, avant de devenir rapidement un phénomène musical international."
+      "correction": "Au début du XXe siècle, avant de se diffuser dans le reste des États-Unis et du monde."
     }
   ],
   "key_points": [
