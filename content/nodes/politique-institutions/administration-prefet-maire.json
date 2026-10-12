@@ -48,45 +48,45 @@
       "slug": "administration-prefet-maire-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. En France, quel représentant de l’État assure notamment le contrôle de légalité des actes locaux ?",
+      "prompt": "Une commune prend un arrêté. Quel représentant de l’État peut en contrôler la légalité ?",
       "options": [
         {
           "id": "a",
-          "text": "Préfet"
+          "text": "Le préfet"
         },
         {
           "id": "b",
-          "text": "Maire"
+          "text": "Le maire"
         },
         {
           "id": "c",
-          "text": "Député"
+          "text": "Le député"
         },
         {
           "id": "d",
-          "text": "Sénateur"
+          "text": "Le sénateur"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Réponse attendue : Préfet. Le préfet veille notamment à la mise en œuvre des politiques de l’État et au contrôle de légalité prévu par la loi. Le maire exécute les décisions du conseil municipal, gère les services communaux et exerce des pouvoirs de police administrative dans les limites légales."
+      "correction": "Le préfet. Il peut saisir le juge administratif lorsqu’il estime un acte local illégal ; il ne se substitue pas systématiquement au maire."
     },
     {
       "slug": "administration-prefet-maire-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Le maire exerce des fonctions au nom de sa commune, mais aussi certaines attributions en tant qu'agent de l'État.",
+      "prompt": "Lorsqu’il célèbre un mariage civil, le maire agit aussi en tant qu’agent de l’État.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Outre la gestion communale, le maire exerce des attributions au nom de l'État, notamment comme officier de l'état civil."
+      "correction": "Vrai. Le maire a une double fonction : exécutif communal et agent de l’État, notamment pour l’état civil."
     },
     {
       "slug": "administration-prefet-maire-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Qui est chargé de l'administration municipale en France ?",
+      "prompt": "Qui est chargé de l’administration municipale et de l’exécution des décisions du conseil municipal ?",
       "solution": {
         "accepted_answers": [
           "maire",
@@ -94,7 +94,7 @@
         ],
         "answer_kind": "term"
       },
-      "correction": "Le maire est chargé de l'administration municipale, dans le respect des compétences et contrôles prévus par la loi."
+      "correction": "Le maire. Il gère la commune sous les contrôles prévus par la loi."
     }
   ],
   "editorial_review": {

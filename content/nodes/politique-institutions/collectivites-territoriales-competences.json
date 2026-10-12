@@ -36,45 +36,45 @@
       "slug": "collectivites-territoriales-competences-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. En France, quel niveau de collectivité exerce notamment des compétences importantes en matière d’action sociale ?",
+      "prompt": "En France, quel niveau de collectivité joue un rôle central dans l’aide sociale, notamment l’aide aux personnes âgées et la protection de l’enfance ?",
       "options": [
         {
           "id": "a",
-          "text": "Commune"
+          "text": "La commune"
         },
         {
           "id": "b",
-          "text": "Région"
+          "text": "La région"
         },
         {
           "id": "c",
-          "text": "État fédéré"
+          "text": "Un État fédéré"
         },
         {
           "id": "d",
-          "text": "Département"
+          "text": "Le département"
         }
       ],
       "solution": {
         "correct_option_id": "d"
       },
-      "correction": "Réponse attendue : Département. La commune gère notamment des services de proximité, les départements exercent des compétences sociales importantes et les régions interviennent notamment en développement économique, formation et transports régionaux. Les compétences évoluent selon les réformes et peuvent être partagées."
+      "correction": "Le département. D’autres acteurs interviennent aussi : les compétences sociales ne lui appartiennent pas exclusivement."
     },
     {
       "slug": "collectivites-territoriales-competences-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Les communes n'ont aucune compétence en matière d'aide sociale puisque le département intervient dans ce domaine.",
+      "prompt": "Puisque le département intervient dans l’aide sociale, une commune n’a jamais le droit de proposer une aide aux habitants.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. Le département est compétent en matière d'aide sociale, mais les communes peuvent apporter une aide facultative, notamment au travers du CCAS."
+      "correction": "Faux. Les communes peuvent notamment proposer des aides facultatives, par exemple par leur centre communal d’action sociale."
     },
     {
       "slug": "collectivites-territoriales-competences-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel organisme communal peut proposer une aide sociale facultative aux habitants ?",
+      "prompt": "Quel organisme, souvent désigné par quatre lettres, peut proposer des aides sociales au niveau d’une commune ?",
       "solution": {
         "accepted_answers": [
           "CCAS",
@@ -84,7 +84,7 @@
         ],
         "answer_kind": "term"
       },
-      "correction": "Le centre communal d'action sociale (CCAS) peut mettre en place une aide sociale facultative au niveau communal."
+      "correction": "Le CCAS, centre communal d’action sociale. Il accompagne les habitants et peut proposer des aides facultatives."
     }
   ],
   "editorial_review": {

@@ -49,45 +49,45 @@
       "slug": "decentralisation-deconcentration-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel mécanisme transfère des compétences à des collectivités territoriales autonomes ?",
+      "prompt": "L’État confie une compétence à une collectivité territoriale dotée d’élus et d’une autonomie juridique. Comment appelle-t-on ce transfert ?",
       "options": [
         {
           "id": "a",
-          "text": "Déconcentration"
+          "text": "La déconcentration"
         },
         {
           "id": "b",
-          "text": "Centralisation"
+          "text": "La centralisation"
         },
         {
           "id": "c",
-          "text": "Nationalisation"
+          "text": "La nationalisation"
         },
         {
           "id": "d",
-          "text": "Décentralisation"
+          "text": "La décentralisation"
         }
       ],
       "solution": {
         "correct_option_id": "d"
       },
-      "correction": "Réponse attendue : Décentralisation. Les collectivités territoriales disposent d’organes élus et exercent les compétences que la loi leur attribue. La déconcentration permet à l’État d’agir localement par les préfets et services déconcentrés, qui restent dans sa hiérarchie. Les deux mécanismes peuvent coexister dans une même politique publique, et la répartition des compétences évolue avec les réformes."
+      "correction": "La décentralisation. La collectivité est distincte de l’État, contrairement à ses services déconcentrés."
     },
     {
       "slug": "decentralisation-deconcentration-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "La déconcentration rend les services territoriaux de l'État juridiquement autonomes et les soustrait à sa hiérarchie.",
+      "prompt": "Un service déconcentré de l’État devient une collectivité autonome, indépendante de la hiérarchie de l’État.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. La déconcentration distribue des compétences au sein des services de l'État, qui demeurent placés dans sa hiérarchie ; la décentralisation concerne des collectivités distinctes."
+      "correction": "Faux. La déconcentration répartit les décisions au sein de l’État ; ses services territoriaux restent dans sa hiérarchie."
     },
     {
       "slug": "decentralisation-deconcentration-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment appelle-t-on la répartition de pouvoirs de décision de l'État entre ses services territoriaux ?",
+      "prompt": "Pour décider plus près du terrain, l’État donne des pouvoirs à ses préfets et à ses services locaux. Quel mécanisme utilise-t-il ?",
       "solution": {
         "accepted_answers": [
           "déconcentration",
@@ -95,7 +95,7 @@
         ],
         "answer_kind": "term"
       },
-      "correction": "La déconcentration confie des pouvoirs à des services territoriaux de l'État sans transférer ceux-ci à une collectivité autonome."
+      "correction": "La déconcentration. Les décisions restent prises au nom de l’État, et non d’une collectivité autonome."
     }
   ],
   "editorial_review": {

@@ -36,7 +36,7 @@
       "slug": "chef-etat-chef-gouvernement-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Comment nomme-t-on la fonction qui dirige généralement l’action gouvernementale dans les systèmes où elle est distincte du chef de l’État ?",
+      "prompt": "Dans une monarchie parlementaire, le souverain est chef de l’État. Quelle fonction le Premier ministre occupe-t-il généralement ?",
       "options": [
         {
           "id": "a",
@@ -58,23 +58,23 @@
       "solution": {
         "correct_option_id": "b"
       },
-      "correction": "Réponse attendue : Chef du gouvernement. Dans certaines monarchies parlementaires ou républiques, les fonctions sont séparées ; dans d’autres systèmes présidentiels, le président dirige aussi l’exécutif. Le titre ne suffit donc pas : il faut examiner les compétences juridiques et les pratiques politiques."
+      "correction": "Chef du gouvernement. Dans ce type de système, les deux fonctions sont distinctes ; ce n’est pas le cas dans tous les régimes."
     },
     {
       "slug": "chef-etat-chef-gouvernement-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "En France, l'article 21 de la Constitution confie au Président de la République la direction de l'action du Gouvernement.",
+      "prompt": "Selon l’article 21, c’est le Président de la République qui dirige l’action du Gouvernement français.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. L'article 21 dispose que le Premier ministre dirige l'action du Gouvernement."
+      "correction": "Faux. Cette mission revient au Premier ministre. Il faut distinguer les compétences constitutionnelles des équilibres politiques en pratique."
     },
     {
       "slug": "chef-etat-chef-gouvernement-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel article de la Constitution de 1958 prévoit que le Premier ministre dirige l'action du Gouvernement ?",
+      "prompt": "En France, la direction de l’action du Gouvernement par le Premier ministre est inscrite à l’article 20 ou 21 de la Constitution ?",
       "solution": {
         "accepted_answers": [
           "21",
@@ -83,7 +83,7 @@
         ],
         "answer_kind": "number"
       },
-      "correction": "L'article 21 de la Constitution prévoit que le Premier ministre dirige l'action du Gouvernement."
+      "correction": "L’article 21. L’article 20 définit les missions du Gouvernement dans son ensemble."
     }
   ],
   "editorial_review": {
