@@ -30,52 +30,53 @@
       "slug": "osmose-membrane-semi-permeable-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Pour permettre l’osmose, une membrane doit-elle laisser passer tous les solutés ?",
+      "prompt": "Dans un dispositif d’osmose, comment une membrane peut-elle séparer l’eau de certaines substances dissoutes ?",
       "options": [
         {
           "id": "a",
-          "text": "Oui, tous les solutés"
+          "text": "Elle doit laisser passer toutes les substances dissoutes"
         },
         {
           "id": "b",
-          "text": "Non, l'eau peut passer sans les solutés"
+          "text": "Elle laisse passer l’eau tout en retenant certaines substances dissoutes"
         },
         {
           "id": "c",
-          "text": "Oui, uniquement les sels"
+          "text": "Elle laisse passer le sel tout en bloquant l’eau"
         },
         {
           "id": "d",
-          "text": "Aucune molécule ne passe"
+          "text": "Elle doit bloquer toute molécule"
         }
       ],
       "solution": {
         "correct_option_id": "b"
       },
-      "correction": "Réponse attendue : Non, l'eau peut passer sans les solutés. L'eau traverse une membrane selon le gradient de potentiel chimique; la membrane n'a pas besoin de laisser passer les solutés."
+      "correction": "Elle laisse passer l’eau tout en retenant ces substances. Sa perméabilité est sélective."
     },
     {
       "slug": "osmose-membrane-semi-permeable-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "À pression égale, l’eau tend à traverser une membrane sélective vers le côté le plus concentré en solutés qui ne peuvent pas passer.",
+      "prompt": "À pression égale, l’eau tend à traverser une membrane vers le côté le plus concentré en substances dissoutes que cette membrane retient.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. L'eau tend à passer vers le milieu le plus concentré en solutés qui ne traversent pas la membrane, à pression égale."
+      "correction": "Vrai. C’est le sens du transfert net dans ce cas ; une différence de pression peut modifier ce bilan."
     },
     {
       "slug": "osmose-membrane-semi-permeable-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel phénomène décrit le passage net d'eau à travers une membrane sélective ?",
+      "prompt": "Une membrane laisse passer l’eau mais retient le sucre. Quel phénomène explique le transfert net d’eau entre deux solutions de concentrations différentes, à pression égale ?",
       "solution": {
         "accepted_answers": [
-          "Osmose"
+          "Osmose",
+          "l’osmose"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Osmose. L'eau traverse une membrane selon le gradient de potentiel chimique; la membrane n'a pas besoin de laisser passer les solutés."
+      "correction": "L’osmose. L’eau tend à aller vers la solution la plus concentrée en sucre, jusqu’à ce que les contraintes du système équilibrent le transfert."
     }
   ],
   "editorial_review": {

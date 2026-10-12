@@ -30,52 +30,55 @@
       "slug": "biodiversite-especes-ecosystemes-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quelle diversité fait partie de la biodiversité, en plus des espèces et des écosystèmes ?",
+      "prompt": "Des individus d’une même espèce peuvent avoir des caractères héréditaires différents. Quelle dimension de la biodiversité cela illustre-t-il ?",
       "options": [
         {
           "id": "a",
-          "text": "Diversité monétaire"
+          "text": "La diversité des paysages urbains"
         },
         {
           "id": "b",
-          "text": "Diversité génétique"
+          "text": "La diversité génétique"
         },
         {
           "id": "c",
-          "text": "Diversité linguistique"
+          "text": "La diversité linguistique"
         },
         {
           "id": "d",
-          "text": "Diversité industrielle"
+          "text": "La diversité des activités économiques"
         }
       ],
       "solution": {
         "correct_option_id": "b"
       },
-      "correction": "Réponse attendue : Diversité génétique. Les interactions entre organismes et milieux contribuent au fonctionnement des écosystèmes. Les menaces comprennent la destruction d’habitats, la surexploitation, les espèces invasives, la pollution et le changement climatique. La richesse en espèces ne résume pas à elle seule toutes les dimensions de la biodiversité."
+      "correction": "La diversité génétique. La biodiversité inclut les différences au sein des espèces, entre espèces et entre écosystèmes."
     },
     {
       "slug": "biodiversite-especes-ecosystemes-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "La diversité génétique fait partie de la biodiversité.",
+      "prompt": "Préserver la biodiversité concerne aussi les milieux de vie, comme les forêts et les récifs.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Les interactions entre organismes et milieux contribuent au fonctionnement des écosystèmes. Les menaces comprennent la destruction d’habitats, la surexploitation, les espèces invasives, la pollution et le changement climatique. La richesse en espèces ne résume pas à elle seule toutes les dimensions de la biodiversité."
+      "correction": "Vrai. Les écosystèmes sont une dimension de la biodiversité, au même titre que les espèces et leur diversité génétique."
     },
     {
       "slug": "biodiversite-especes-ecosystemes-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "En plus des espèces et des écosystèmes, quel type de diversité fait partie de la biodiversité ?",
+      "prompt": "Quel nom donne-t-on à la variété des versions des gènes au sein d’une espèce ?",
       "solution": {
         "accepted_answers": [
-          "Diversité génétique"
+          "Diversité génétique",
+          "la diversité génétique",
+          "diversité des gènes",
+          "la diversité des gènes"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Diversité génétique. Les interactions entre organismes et milieux contribuent au fonctionnement des écosystèmes. Les menaces comprennent la destruction d’habitats, la surexploitation, les espèces invasives, la pollution et le changement climatique. La richesse en espèces ne résume pas à elle seule toutes les dimensions de la biodiversité."
+      "correction": "La diversité génétique. Elle contribue notamment aux différences héréditaires entre individus."
     }
   ],
   "editorial_review": {

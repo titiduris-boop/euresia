@@ -43,52 +43,55 @@
       "slug": "adn-genes-chromosomes-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quelle molécule porte l’information génétique dans les cellules ?",
+      "prompt": "Quelle molécule peut-on analyser dans un échantillon de salive pour étudier des liens de parenté ?",
       "options": [
         {
           "id": "a",
-          "text": "ATP"
+          "text": "L’ATP"
         },
         {
           "id": "b",
-          "text": "ADN"
+          "text": "L’ADN"
         },
         {
           "id": "c",
-          "text": "Glucose"
+          "text": "Le glucose"
         },
         {
           "id": "d",
-          "text": "Chlorophylle"
+          "text": "La chlorophylle"
         }
       ],
       "solution": {
         "correct_option_id": "b"
       },
-      "correction": "Réponse attendue : ADN. Chez les organismes cellulaires, l’ADN est organisé avec des protéines. Un gène est une région dont l’expression contribue à produire un ARN fonctionnel ou souvent une protéine. Un chromosome contient une longue molécule d’ADN et de nombreuses régions fonctionnelles. Tous les segments d’ADN ne codent pas des protéines, et les caractéristiques observables dépendent aussi de la régulation, de l’environnement et des interactions génétiques."
+      "correction": "L’ADN. Ses séquences portent des informations génétiques transmises entre générations."
     },
     {
       "slug": "adn-genes-chromosomes-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "L’information génétique de l’ADN dépend de l’ordre de ses bases.",
+      "prompt": "Dans l’ADN, l’ordre des bases compte pour l’information génétique.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Chez les organismes cellulaires, l’ADN est organisé avec des protéines. Un gène est une région dont l’expression contribue à produire un ARN fonctionnel ou souvent une protéine. Un chromosome contient une longue molécule d’ADN et de nombreuses régions fonctionnelles. Tous les segments d’ADN ne codent pas des protéines, et les caractéristiques observables dépendent aussi de la régulation, de l’environnement et des interactions génétiques."
+      "correction": "Vrai. Comme l’ordre des lettres d’un texte, la succession des bases porte une information."
     },
     {
       "slug": "adn-genes-chromosomes-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment s’appelle la molécule qui porte l’information génétique dans les cellules ?",
+      "prompt": "Quel sigle français désigne l’acide désoxyribonucléique, la molécule qui compose les gènes ?",
       "solution": {
         "accepted_answers": [
-          "ADN"
+          "ADN",
+          "DNA",
+          "acide désoxyribonucléique",
+          "l’ADN"
         ],
         "answer_kind": "acronym"
       },
-      "correction": "Réponse attendue : ADN. Chez les organismes cellulaires, l’ADN est organisé avec des protéines. Un gène est une région dont l’expression contribue à produire un ARN fonctionnel ou souvent une protéine. Un chromosome contient une longue molécule d’ADN et de nombreuses régions fonctionnelles. Tous les segments d’ADN ne codent pas des protéines, et les caractéristiques observables dépendent aussi de la régulation, de l’environnement et des interactions génétiques."
+      "correction": "ADN. Des portions de cette molécule constituent les gènes, et l’ADN est organisé en chromosomes."
     }
   ],
   "editorial_review": {

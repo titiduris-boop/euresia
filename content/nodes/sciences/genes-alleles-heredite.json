@@ -30,53 +30,57 @@
       "slug": "genes-alleles-heredite-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Comment appelle-t-on une version d’une séquence génétique ?",
+      "prompt": "Deux personnes possèdent le même gène, mais des versions différentes de ce gène. Quel mot désigne chacune de ces versions ?",
       "options": [
         {
           "id": "a",
-          "text": "Organite"
+          "text": "Un organite"
         },
         {
           "id": "b",
-          "text": "Tissu"
+          "text": "Un tissu"
         },
         {
           "id": "c",
-          "text": "Allèle"
+          "text": "Un allèle"
         },
         {
           "id": "d",
-          "text": "Espèce"
+          "text": "Une espèce"
         }
       ],
       "solution": {
         "correct_option_id": "c"
       },
-      "correction": "Réponse attendue : Allèle. Un individu peut porter différentes versions d’un gène à un locus. Les effets dépendent de la dominance, des interactions entre gènes et de l’environnement. Beaucoup de caractères sont polygéniques plutôt que déterminés par un seul gène."
+      "correction": "Un allèle. Deux allèles d’un même gène peuvent présenter des différences dans leur séquence d’ADN."
     },
     {
       "slug": "genes-alleles-heredite-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Un allèle est une version d’une séquence génétique.",
+      "prompt": "La taille d’une personne dépend de nombreux gènes et aussi de son environnement.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Un individu peut porter différentes versions d’un gène à un locus. Les effets dépendent de la dominance, des interactions entre gènes et de l’environnement. Beaucoup de caractères sont polygéniques plutôt que déterminés par un seul gène."
+      "correction": "Vrai. Beaucoup de caractères associent plusieurs influences génétiques à des facteurs comme la nutrition."
     },
     {
       "slug": "genes-alleles-heredite-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel terme désigne une version d’une séquence génétique ?",
+      "prompt": "Pour certains groupes sanguins, on parle des versions A, B et O d’un même gène. Quel terme scientifique désigne ces versions ?",
       "solution": {
         "accepted_answers": [
           "Allèle",
-          "Allèles"
+          "Allèles",
+          "un allèle",
+          "les allèles",
+          "des allèles",
+          "l’allèle"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Allèle. Un individu peut porter différentes versions d’un gène à un locus. Les effets dépendent de la dominance, des interactions entre gènes et de l’environnement. Beaucoup de caractères sont polygéniques plutôt que déterminés par un seul gène."
+      "correction": "Des allèles. Ils peuvent être transmis des parents aux enfants et contribuer à leurs caractères."
     }
   ],
   "editorial_review": {
