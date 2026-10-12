@@ -31,7 +31,7 @@
       "slug": "bandung-annee-qcm",
       "type": "QCM",
       "difficulty": 4,
-      "prompt": "En quelle année se tient la conférence afro-asiatique de Bandung ?",
+      "prompt": "En quelle année des pays d’Afrique et d’Asie se réunissent-ils à Bandung pour affirmer leur place dans le monde ?",
       "options": [
         {
           "id": "a",
@@ -53,32 +53,32 @@
       "solution": {
         "correct_option_id": "b"
       },
-      "correction": "La conférence de Bandung se tient en avril 1955 en Indonésie. Elle réunit 29 pays d'Asie et d'Afrique dans un contexte de décolonisation."
+      "correction": "1955. Cette rencontre en Indonésie est un moment marquant de l’affirmation des pays afro-asiatiques."
     },
     {
       "slug": "bandung-colonialisme-vf",
       "type": "TRUE_FALSE",
       "difficulty": 5,
-      "prompt": "La conférence de Bandung défend notamment la coopération entre pays asiatiques et africains et la liberté face au colonialisme.",
+      "prompt": "À Bandung, les participants défendent le droit des peuples à se libérer du colonialisme.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. La conférence met en avant la coopération, la paix et la volonté de s'affranchir du colonialisme et de l'impérialisme."
+      "correction": "Vrai. L’opposition au colonialisme et la coopération afro-asiatique sont au cœur de la conférence."
     },
     {
       "slug": "bandung-pays-short",
       "type": "SHORT_ANSWER",
       "difficulty": 5,
-      "prompt": "Combien de pays asiatiques et africains participent à la conférence de Bandung de 1955 ?",
+      "prompt": "Combien de pays sont représentés à la conférence afro-asiatique de Bandung ?",
       "solution": {
         "accepted_answers": [
           "29",
           "29 pays",
           "vingt-neuf",
-          "vingt neuf"
+          "vingt-neuf pays"
         ]
       },
-      "correction": "Vingt-neuf pays d'Asie et d'Afrique participent à la conférence de Bandung, première grande assemblée internationale de ce type."
+      "correction": "29 pays. Leurs délégations se réunissent en Indonésie du 18 au 24 avril 1955."
     }
   ],
   "key_points": [

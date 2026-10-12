@@ -31,52 +31,52 @@
       "slug": "luther-theses-qcm",
       "type": "QCM",
       "difficulty": 3,
-      "prompt": "À quel texte de 1517 associe-t-on particulièrement Martin Luther ?",
+      "prompt": "Quel texte de Martin Luther est devenu un symbole du début de la Réforme protestante ?",
       "options": [
         {
           "id": "a",
-          "text": "Les Quatre-vingt-quinze Thèses"
+          "text": "Les 95 Thèses"
         },
         {
           "id": "b",
-          "text": "La Magna Carta"
+          "text": "L’Institution de la religion chrétienne"
         },
         {
           "id": "c",
-          "text": "L'Édit de Nantes"
+          "text": "L’Éloge de la folie"
         },
         {
           "id": "d",
-          "text": "Le Code de Hammurabi"
+          "text": "L’Édit de Nantes"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Martin Luther est particulièrement associé aux Quatre-vingt-quinze Thèses de 1517, qui portent notamment sur la question des indulgences."
+      "correction": "Les 95 Thèses. Luther y critique notamment les pratiques liées aux indulgences."
     },
     {
       "slug": "luther-indulgences-vf",
       "type": "TRUE_FALSE",
       "difficulty": 4,
-      "prompt": "Les Quatre-vingt-quinze Thèses de Luther portent notamment sur les indulgences.",
+      "prompt": "Dans ses 95 Thèses, Luther critique notamment les pratiques liées aux indulgences.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Les indulgences sont au cœur de ce texte destiné au débat théologique, dont la diffusion devient un repère de la Réforme protestante."
+      "correction": "Vrai. Il conteste les promesses faites aux fidèles lors de leur vente."
     },
     {
       "slug": "luther-annee-short",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "En quelle année Luther diffuse-t-il ses Quatre-vingt-quinze Thèses ?",
+      "prompt": "En quelle année Luther diffuse-t-il ses célèbres thèses contre les indulgences ?",
       "solution": {
         "accepted_answers": [
           "1517",
           "en 1517"
         ]
       },
-      "correction": "Les Quatre-vingt-quinze Thèses sont datées de 1517, année devenue un repère majeur de l'histoire de la Réforme."
+      "correction": "1517. Cette date sert de repère au début de la Réforme, sans résumer à elle seule ses origines."
     }
   ],
   "key_points": [

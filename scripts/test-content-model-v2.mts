@@ -33,6 +33,17 @@ for (const change of promptChanges) {
 // V2 human-centered editorial amendments remain explicit, reviewable, and strictly scoped.
 const sportV2 = JSON.parse(readFileSync(new URL('../docs/editorial/CULTURE_G_V2_HISTORICAL_SPORT_ALLOWLIST.json', import.meta.url), 'utf8'));
 const economyV2 = JSON.parse(readFileSync(new URL('../docs/editorial/CULTURE_G_V2_HISTORICAL_ECONOMY_ALLOWLIST.json', import.meta.url), 'utf8'));
+const historyV2 = JSON.parse(readFileSync(new URL('../docs/editorial/CULTURE_G_V2_HISTORICAL_HISTORY_ALLOWLIST.json', import.meta.url), 'utf8'));
+assert.deepEqual(Object.keys(historyV2).sort(), ['baseCommit', 'purpose', 'reviewDate', 'revisions', 'schemaVersion']);
+assert.equal(historyV2.schemaVersion, 2);
+assert.equal(historyV2.baseCommit, '01189076ecbaff21e1a197c06ccd9f74395d4d6a');
+assert.equal(historyV2.revisions.length, 8, 'All eight protected History cards are explicitly revised');
+for (const revision of historyV2.revisions) {
+  assert.deepEqual(Object.keys(revision).sort(), ['after', 'before', 'file', 'knowledgeSlug']);
+  const prior = JSON.parse(execFileSync('git', ['show', `${historyV2.baseCommit}:${revision.file}`], {encoding:'utf8'}));
+  assert.equal(revision.knowledgeSlug, prior.slug);
+  assert.deepEqual(revision.before, prior.interactions, 'History before must match the exact pre-rewrite commit');
+}
 assert.equal(sportV2.schemaVersion, 2);
 assert.equal(economyV2.schemaVersion, 2);
 assert.equal(economyV2.baseCommit, 'b5480c98f9df1241687cdd627b525c16a4602f2c');
@@ -55,6 +66,7 @@ const historicalV2ByFile = new Map<string, HistoricalV2Amendment>();
 for (const [prefix, revisions] of [
   ['content/nodes/sport/', sportV2.revisions],
   ['content/nodes/economie/', economyV2.revisions],
+  ['content/nodes/histoire/', historyV2.revisions],
 ] as const) {
   for (const revision of revisions) {
     assert.ok(initialFiles.includes(revision.file), 'V2 amendments apply only to historically protected files');
@@ -109,7 +121,7 @@ for (const file of initialFiles) {
       seen.add(key); return true;
     });
   }
-  // Apply only explicitly manifested post-V1 Sport edits; all other historical
+  // Apply only explicitly manifested post-V1 editorial edits; all other historical
   // content remains bit-for-bit equivalent to the protected baseline.
   const sportRevision = historicalV2ByFile.get(file);
   if (sportRevision) {

@@ -1,0 +1,905 @@
+{
+  "schemaVersion": 2,
+  "baseCommit": "01189076ecbaff21e1a197c06ccd9f74395d4d6a",
+  "reviewDate": "2026-10-12",
+  "purpose": "Révision exacte des huit fiches Histoire protégées ; identités, niveaux, types et valeurs de vérité conservés.",
+  "revisions": [
+    {
+      "file": "content/nodes/histoire/chute-constantinople-1453.json",
+      "knowledgeSlug": "chute-constantinople-1453",
+      "before": [
+        {
+          "slug": "constantinople-date-qcm",
+          "type": "QCM",
+          "difficulty": 2,
+          "prompt": "En quelle année Constantinople est-elle conquise par les Ottomans ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "1204"
+            },
+            {
+              "id": "b",
+              "text": "1453"
+            },
+            {
+              "id": "c",
+              "text": "1492"
+            },
+            {
+              "id": "d",
+              "text": "1517"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "b"
+          },
+          "correction": "Constantinople est conquise par les Ottomans en 1453. Cette date constitue un repère majeur car elle correspond à la fin de l'Empire byzantin."
+        },
+        {
+          "slug": "constantinople-byzance-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "La conquête de Constantinople en 1453 met fin à l'Empire byzantin.",
+          "solution": {
+            "correct": true
+          },
+          "correction": "Vrai. La prise de Constantinople par les Ottomans en 1453 entraîne la disparition de l'Empire byzantin, héritier de l'Empire romain d'Orient."
+        },
+        {
+          "slug": "constantinople-mehmet-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 3,
+          "prompt": "Quel sultan ottoman conquiert Constantinople en 1453 ?",
+          "solution": {
+            "accepted_answers": [
+              "mehmet ii",
+              "mehmet 2",
+              "mehmed ii",
+              "mehmed 2"
+            ]
+          },
+          "correction": "La conquête est menée par Mehmet II, surnommé plus tard le Conquérant. Il règne sur l'Empire ottoman lors de la prise de Constantinople."
+        }
+      ],
+      "after": [
+        {
+          "slug": "constantinople-date-qcm",
+          "type": "QCM",
+          "difficulty": 2,
+          "prompt": "En quelle année les Ottomans s’emparent-ils de Constantinople ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "1204"
+            },
+            {
+              "id": "b",
+              "text": "1453"
+            },
+            {
+              "id": "c",
+              "text": "1492"
+            },
+            {
+              "id": "d",
+              "text": "1517"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "b"
+          },
+          "correction": "1453. La capitale byzantine tombe après un siège mené par les Ottomans."
+        },
+        {
+          "slug": "constantinople-byzance-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "La prise de Constantinople par les Ottomans marque la fin de l’Empire byzantin.",
+          "solution": {
+            "correct": true
+          },
+          "correction": "Vrai. La chute de sa capitale en 1453 est le repère habituel de la fin de cet empire."
+        },
+        {
+          "slug": "constantinople-mehmet-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 3,
+          "prompt": "Quel sultan mène la conquête de Constantinople au XVe siècle ?",
+          "solution": {
+            "accepted_answers": [
+              "Mehmed II",
+              "Mehmed 2",
+              "Mehmet II",
+              "Mehmet 2",
+              "Mehmed le Conquérant",
+              "Mehmet le Conquérant"
+            ]
+          },
+          "correction": "Mehmed II, aussi appelé Mehmet II. Cette conquête lui vaut le surnom de « Conquérant »."
+        }
+      ]
+    },
+    {
+      "file": "content/nodes/histoire/chute-mur-berlin-1989.json",
+      "knowledgeSlug": "chute-mur-berlin-1989",
+      "before": [
+        {
+          "slug": "mur-berlin-date-qcm",
+          "type": "QCM",
+          "difficulty": 1,
+          "prompt": "En quelle année le mur de Berlin s'ouvre-t-il ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "1989"
+            },
+            {
+              "id": "b",
+              "text": "1961"
+            },
+            {
+              "id": "c",
+              "text": "1975"
+            },
+            {
+              "id": "d",
+              "text": "1995"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "Le mur de Berlin s'ouvre le 9 novembre 1989, événement devenu emblématique de la fin de la guerre froide en Europe."
+        },
+        {
+          "slug": "mur-berlin-reunification-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "L’Allemagne est juridiquement réunifiée dès le soir de l’ouverture du mur de Berlin, le 9 novembre 1989.",
+          "solution": {
+            "correct": false
+          },
+          "correction": "Faux. L'ouverture du mur a lieu en novembre 1989, tandis que la réunification officielle de l'Allemagne intervient le 3 octobre 1990."
+        },
+        {
+          "slug": "mur-berlin-mois-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 2,
+          "prompt": "Au cours de quel mois de 1989 le mur de Berlin s'ouvre-t-il ?",
+          "solution": {
+            "accepted_answers": [
+              "novembre",
+              "en novembre",
+              "novembre 1989"
+            ]
+          },
+          "correction": "L'ouverture des points de passage intervient le 9 novembre 1989."
+        }
+      ],
+      "after": [
+        {
+          "slug": "mur-berlin-date-qcm",
+          "type": "QCM",
+          "difficulty": 1,
+          "prompt": "Que séparait le mur de Berlin au cœur de la ville ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Berlin-Est et Berlin-Ouest"
+            },
+            {
+              "id": "b",
+              "text": "L’Allemagne et la France"
+            },
+            {
+              "id": "c",
+              "text": "La Pologne et l’Union soviétique"
+            },
+            {
+              "id": "d",
+              "text": "Berlin et Munich"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "Berlin-Est et Berlin-Ouest. Le mur matérialisait la division de la ville pendant la guerre froide."
+        },
+        {
+          "slug": "mur-berlin-reunification-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "L’Allemagne est réunifiée dès le soir de l’ouverture du mur, le 9 novembre 1989.",
+          "solution": {
+            "correct": false
+          },
+          "correction": "Faux. L’ouverture du mur précède la réunification officielle, le 3 octobre 1990."
+        },
+        {
+          "slug": "mur-berlin-mois-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 2,
+          "prompt": "Durant quel mois de 1989 les Berlinois peuvent-ils enfin franchir librement le mur ?",
+          "solution": {
+            "accepted_answers": [
+              "novembre",
+              "en novembre",
+              "novembre 1989",
+              "en novembre 1989"
+            ]
+          },
+          "correction": "Novembre. Les points de passage s’ouvrent dans la soirée du 9 novembre 1989."
+        }
+      ]
+    },
+    {
+      "file": "content/nodes/histoire/code-hammurabi-babylone.json",
+      "knowledgeSlug": "code-hammurabi-babylone",
+      "before": [
+        {
+          "slug": "hammurabi-babylone-qcm",
+          "type": "QCM",
+          "difficulty": 2,
+          "prompt": "À quelle civilisation associe-t-on le Code de Hammurabi ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "La civilisation babylonienne"
+            },
+            {
+              "id": "b",
+              "text": "La civilisation romaine"
+            },
+            {
+              "id": "c",
+              "text": "La civilisation maya"
+            },
+            {
+              "id": "d",
+              "text": "La civilisation carolingienne"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "Le Code de Hammurabi est associé au royaume de Babylone en Mésopotamie. Hammurabi y règne au XVIIIe siècle avant notre ère."
+        },
+        {
+          "slug": "hammurabi-code-moderne-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Le Code de Hammurabi est organisé exactement comme un code juridique moderne.",
+          "solution": {
+            "correct": false
+          },
+          "correction": "Faux. Malgré son nom, le texte est surtout un vaste ensemble de décisions de justice et de cas, et non un code juridique au sens moderne."
+        },
+        {
+          "slug": "hammurabi-roi-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 3,
+          "prompt": "Vers 1750 avant notre ère, quel roi de Babylone est associé à une célèbre stèle de lois ?",
+          "solution": {
+            "accepted_answers": [
+              "hammurabi",
+              "le roi hammurabi"
+            ]
+          },
+          "correction": "Il s'agit d'Hammurabi, roi de Babylone. La stèle réalisée sous son règne est devenue l'un des monuments juridiques les plus célèbres de l'Antiquité."
+        }
+      ],
+      "after": [
+        {
+          "slug": "hammurabi-babylone-qcm",
+          "type": "QCM",
+          "difficulty": 2,
+          "prompt": "À quelle civilisation appartient la célèbre stèle du Code de Hammurabi ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "La civilisation babylonienne"
+            },
+            {
+              "id": "b",
+              "text": "La civilisation égyptienne"
+            },
+            {
+              "id": "c",
+              "text": "La civilisation grecque"
+            },
+            {
+              "id": "d",
+              "text": "La civilisation romaine"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "La civilisation babylonienne. Ce monument donne un aperçu de la justice dans la Mésopotamie antique."
+        },
+        {
+          "slug": "hammurabi-code-moderne-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Le Code de Hammurabi est un code de lois construit sur le même modèle que nos codes actuels.",
+          "solution": {
+            "correct": false
+          },
+          "correction": "Faux. Il présente des situations concrètes et les décisions ou peines qui leur correspondent."
+        },
+        {
+          "slug": "hammurabi-roi-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 3,
+          "prompt": "Quel roi de Babylone a donné son nom à une célèbre stèle de lois, gravée vers 1750 avant notre ère ?",
+          "solution": {
+            "accepted_answers": [
+              "Hammurabi",
+              "le roi Hammurabi"
+            ]
+          },
+          "correction": "Hammurabi. La stèle le représente devant Shamash, dieu associé à la justice."
+        }
+      ]
+    },
+    {
+      "file": "content/nodes/histoire/conference-bandung-1955.json",
+      "knowledgeSlug": "conference-bandung-1955",
+      "before": [
+        {
+          "slug": "bandung-annee-qcm",
+          "type": "QCM",
+          "difficulty": 4,
+          "prompt": "En quelle année se tient la conférence afro-asiatique de Bandung ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "1945"
+            },
+            {
+              "id": "b",
+              "text": "1955"
+            },
+            {
+              "id": "c",
+              "text": "1968"
+            },
+            {
+              "id": "d",
+              "text": "1989"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "b"
+          },
+          "correction": "La conférence de Bandung se tient en avril 1955 en Indonésie. Elle réunit 29 pays d'Asie et d'Afrique dans un contexte de décolonisation."
+        },
+        {
+          "slug": "bandung-colonialisme-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 5,
+          "prompt": "La conférence de Bandung défend notamment la coopération entre pays asiatiques et africains et la liberté face au colonialisme.",
+          "solution": {
+            "correct": true
+          },
+          "correction": "Vrai. La conférence met en avant la coopération, la paix et la volonté de s'affranchir du colonialisme et de l'impérialisme."
+        },
+        {
+          "slug": "bandung-pays-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 5,
+          "prompt": "Combien de pays asiatiques et africains participent à la conférence de Bandung de 1955 ?",
+          "solution": {
+            "accepted_answers": [
+              "29",
+              "29 pays",
+              "vingt-neuf",
+              "vingt neuf"
+            ]
+          },
+          "correction": "Vingt-neuf pays d'Asie et d'Afrique participent à la conférence de Bandung, première grande assemblée internationale de ce type."
+        }
+      ],
+      "after": [
+        {
+          "slug": "bandung-annee-qcm",
+          "type": "QCM",
+          "difficulty": 4,
+          "prompt": "En quelle année des pays d’Afrique et d’Asie se réunissent-ils à Bandung pour affirmer leur place dans le monde ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "1945"
+            },
+            {
+              "id": "b",
+              "text": "1955"
+            },
+            {
+              "id": "c",
+              "text": "1968"
+            },
+            {
+              "id": "d",
+              "text": "1989"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "b"
+          },
+          "correction": "1955. Cette rencontre en Indonésie est un moment marquant de l’affirmation des pays afro-asiatiques."
+        },
+        {
+          "slug": "bandung-colonialisme-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 5,
+          "prompt": "À Bandung, les participants défendent le droit des peuples à se libérer du colonialisme.",
+          "solution": {
+            "correct": true
+          },
+          "correction": "Vrai. L’opposition au colonialisme et la coopération afro-asiatique sont au cœur de la conférence."
+        },
+        {
+          "slug": "bandung-pays-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 5,
+          "prompt": "Combien de pays sont représentés à la conférence afro-asiatique de Bandung ?",
+          "solution": {
+            "accepted_answers": [
+              "29",
+              "29 pays",
+              "vingt-neuf",
+              "vingt-neuf pays"
+            ]
+          },
+          "correction": "29 pays. Leurs délégations se réunissent en Indonésie du 18 au 24 avril 1955."
+        }
+      ]
+    },
+    {
+      "file": "content/nodes/histoire/invention-imprimerie-gutenberg.json",
+      "knowledgeSlug": "invention-imprimerie-gutenberg",
+      "before": [
+        {
+          "slug": "gutenberg-innovation-qcm",
+          "type": "QCM",
+          "difficulty": 2,
+          "prompt": "Quelle innovation est particulièrement associée à Gutenberg en Europe au XVe siècle ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Un système d'impression combinant caractères métalliques mobiles et presse"
+            },
+            {
+              "id": "b",
+              "text": "L'invention du papier"
+            },
+            {
+              "id": "c",
+              "text": "La première écriture alphabétique"
+            },
+            {
+              "id": "d",
+              "text": "La photographie"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "Gutenberg est associé en Europe à un système d'impression combinant notamment caractères métalliques mobiles, encre et presse, ce qui permet de reproduire les textes beaucoup plus rapidement."
+        },
+        {
+          "slug": "gutenberg-premiere-imprimerie-monde-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Gutenberg est le premier humain de l'histoire à avoir utilisé une forme d'impression.",
+          "solution": {
+            "correct": false
+          },
+          "correction": "Faux. Des techniques d'impression existaient déjà en Asie. L'importance de Gutenberg tient à la mise au point d'un système européen très efficace de caractères métalliques mobiles associé à la presse."
+        },
+        {
+          "slug": "gutenberg-ville-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 2,
+          "prompt": "Dans quelle ville allemande Gutenberg développe-t-il son système d'impression au XVe siècle ?",
+          "solution": {
+            "accepted_answers": [
+              "Mayence",
+              "Mainz"
+            ]
+          },
+          "correction": "Gutenberg travaille à Mayence, appelée Mainz en allemand. La ville devient un repère majeur de l'histoire européenne de l'imprimerie."
+        }
+      ],
+      "after": [
+        {
+          "slug": "gutenberg-innovation-qcm",
+          "type": "QCM",
+          "difficulty": 2,
+          "prompt": "Quelle technique Gutenberg perfectionne-t-il en Europe au XVe siècle ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "L’impression avec des caractères métalliques mobiles et une presse"
+            },
+            {
+              "id": "b",
+              "text": "L’impression avec des planches de bois gravées pour chaque page"
+            },
+            {
+              "id": "c",
+              "text": "La copie des textes à la main sur du parchemin"
+            },
+            {
+              "id": "d",
+              "text": "La reproduction des textes par la photographie"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "L’impression avec des caractères métalliques mobiles et une presse. Les lettres peuvent être réutilisées pour composer d’autres pages."
+        },
+        {
+          "slug": "gutenberg-premiere-imprimerie-monde-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Avant Gutenberg, aucune forme d’impression n’avait été utilisée dans le monde.",
+          "solution": {
+            "correct": false
+          },
+          "correction": "Faux. Des techniques d’impression existaient déjà en Asie, notamment en Chine et en Corée."
+        },
+        {
+          "slug": "gutenberg-ville-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 2,
+          "prompt": "Dans quelle ville allemande Gutenberg met-il au point son système d’impression ?",
+          "solution": {
+            "accepted_answers": [
+              "Mayence",
+              "Mainz",
+              "à Mayence",
+              "à Mainz"
+            ]
+          },
+          "correction": "Mayence, appelée Mainz en allemand. Son atelier y produit notamment une célèbre Bible au milieu du XVe siècle."
+        }
+      ]
+    },
+    {
+      "file": "content/nodes/histoire/magna-carta-1215.json",
+      "knowledgeSlug": "magna-carta-1215",
+      "before": [
+        {
+          "slug": "magna-carta-roi-qcm",
+          "type": "QCM",
+          "difficulty": 3,
+          "prompt": "Quel roi d'Angleterre est associé à la Magna Carta de 1215 ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Jean"
+            },
+            {
+              "id": "b",
+              "text": "Henri VIII"
+            },
+            {
+              "id": "c",
+              "text": "Édouard VIII"
+            },
+            {
+              "id": "d",
+              "text": "Richard III"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "La Magna Carta est scellée en 1215 par le roi Jean d'Angleterre après une crise avec des barons rebelles."
+        },
+        {
+          "slug": "magna-carta-roi-loi-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "La Magna Carta est historiquement associée au principe selon lequel le roi n'est pas au-dessus de la loi.",
+          "solution": {
+            "correct": true
+          },
+          "correction": "Vrai. L'une de ses grandes significations historiques est d'avoir formulé par écrit l'idée que le roi et son gouvernement sont eux aussi soumis au droit."
+        },
+        {
+          "slug": "magna-carta-annee-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 2,
+          "prompt": "En quelle année la première Magna Carta est-elle scellée ?",
+          "solution": {
+            "accepted_answers": [
+              "1215",
+              "en 1215"
+            ]
+          },
+          "correction": "La première version de la Magna Carta est scellée en 1215 à Runnymede."
+        }
+      ],
+      "after": [
+        {
+          "slug": "magna-carta-roi-qcm",
+          "type": "QCM",
+          "difficulty": 3,
+          "prompt": "Quel roi anglais doit accepter la Magna Carta face à ses barons ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Jean sans Terre"
+            },
+            {
+              "id": "b",
+              "text": "Richard Cœur de Lion"
+            },
+            {
+              "id": "c",
+              "text": "Henri VIII"
+            },
+            {
+              "id": "d",
+              "text": "Édouard III"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "Jean, dit Jean sans Terre. Les barons lui imposent une charte qui limite certaines décisions royales."
+        },
+        {
+          "slug": "magna-carta-roi-loi-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "La Magna Carta contribue à affirmer que le roi lui-même doit respecter la loi.",
+          "solution": {
+            "correct": true
+          },
+          "correction": "Vrai. Elle limite l’arbitraire royal, sans être pour autant une déclaration de droits égaux pour toute la population."
+        },
+        {
+          "slug": "magna-carta-annee-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 2,
+          "prompt": "En quelle année la première Magna Carta est-elle scellée en Angleterre ?",
+          "solution": {
+            "accepted_answers": [
+              "1215",
+              "en 1215"
+            ]
+          },
+          "correction": "1215. La charte est scellée à Runnymede, à la suite d’un conflit entre le roi et ses barons."
+        }
+      ]
+    },
+    {
+      "file": "content/nodes/histoire/prise-bastille.json",
+      "knowledgeSlug": "prise-bastille-14-juillet-1789",
+      "before": [
+        {
+          "slug": "bastille-date-qcm",
+          "type": "QCM",
+          "difficulty": 1,
+          "prompt": "À quelle date la Bastille est-elle prise ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "14 juillet 1789"
+            },
+            {
+              "id": "b",
+              "text": "4 août 1789"
+            },
+            {
+              "id": "c",
+              "text": "21 janvier 1793"
+            },
+            {
+              "id": "d",
+              "text": "18 brumaire 1799"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "La Bastille est prise le 14 juillet 1789. Cet événement devient rapidement l'un des grands symboles du début de la Révolution française."
+        },
+        {
+          "slug": "bastille-symbol-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "La prise de la Bastille devient un symbole de la contestation de l'autorité royale.",
+          "solution": {
+            "correct": true
+          },
+          "correction": "Vrai. Au-delà de sa fonction militaire et carcérale, la Bastille représente symboliquement l'autorité royale et son arbitraire aux yeux de nombreux contemporains."
+        },
+        {
+          "slug": "bastille-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 2,
+          "prompt": "Quel bâtiment parisien est pris le 14 juillet 1789 ?",
+          "solution": {
+            "accepted_answers": [
+              "la bastille",
+              "bastille"
+            ]
+          },
+          "correction": "Il s'agit de la Bastille, forteresse parisienne dont la prise devient un symbole majeur de la Révolution française."
+        }
+      ],
+      "after": [
+        {
+          "slug": "bastille-date-qcm",
+          "type": "QCM",
+          "difficulty": 1,
+          "prompt": "Dans quelle ville une foule prend-elle une forteresse-prison au début de la Révolution française ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Paris"
+            },
+            {
+              "id": "b",
+              "text": "Lyon"
+            },
+            {
+              "id": "c",
+              "text": "Marseille"
+            },
+            {
+              "id": "d",
+              "text": "Bordeaux"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "Paris. La prise de cette forteresse devient l’un des épisodes emblématiques de la Révolution."
+        },
+        {
+          "slug": "bastille-symbol-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "La prise de la Bastille devient un symbole de la révolte contre l’arbitraire royal.",
+          "solution": {
+            "correct": true
+          },
+          "correction": "Vrai. Cette forteresse-prison incarnait l’autorité du roi et les emprisonnements décidés par son pouvoir."
+        },
+        {
+          "slug": "bastille-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 2,
+          "prompt": "Quelle forteresse-prison parisienne est prise par la foule le 14 juillet 1789 ?",
+          "solution": {
+            "accepted_answers": [
+              "la Bastille",
+              "Bastille",
+              "la prison de la Bastille",
+              "la forteresse de la Bastille"
+            ]
+          },
+          "correction": "La Bastille. Sa prise devient un symbole majeur de la Révolution française."
+        }
+      ]
+    },
+    {
+      "file": "content/nodes/histoire/reforme-protestante-1517-luther.json",
+      "knowledgeSlug": "reforme-protestante-1517-luther",
+      "before": [
+        {
+          "slug": "luther-theses-qcm",
+          "type": "QCM",
+          "difficulty": 3,
+          "prompt": "À quel texte de 1517 associe-t-on particulièrement Martin Luther ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Les Quatre-vingt-quinze Thèses"
+            },
+            {
+              "id": "b",
+              "text": "La Magna Carta"
+            },
+            {
+              "id": "c",
+              "text": "L'Édit de Nantes"
+            },
+            {
+              "id": "d",
+              "text": "Le Code de Hammurabi"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "Martin Luther est particulièrement associé aux Quatre-vingt-quinze Thèses de 1517, qui portent notamment sur la question des indulgences."
+        },
+        {
+          "slug": "luther-indulgences-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 4,
+          "prompt": "Les Quatre-vingt-quinze Thèses de Luther portent notamment sur les indulgences.",
+          "solution": {
+            "correct": true
+          },
+          "correction": "Vrai. Les indulgences sont au cœur de ce texte destiné au débat théologique, dont la diffusion devient un repère de la Réforme protestante."
+        },
+        {
+          "slug": "luther-annee-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 3,
+          "prompt": "En quelle année Luther diffuse-t-il ses Quatre-vingt-quinze Thèses ?",
+          "solution": {
+            "accepted_answers": [
+              "1517",
+              "en 1517"
+            ]
+          },
+          "correction": "Les Quatre-vingt-quinze Thèses sont datées de 1517, année devenue un repère majeur de l'histoire de la Réforme."
+        }
+      ],
+      "after": [
+        {
+          "slug": "luther-theses-qcm",
+          "type": "QCM",
+          "difficulty": 3,
+          "prompt": "Quel texte de Martin Luther est devenu un symbole du début de la Réforme protestante ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Les 95 Thèses"
+            },
+            {
+              "id": "b",
+              "text": "L’Institution de la religion chrétienne"
+            },
+            {
+              "id": "c",
+              "text": "L’Éloge de la folie"
+            },
+            {
+              "id": "d",
+              "text": "L’Édit de Nantes"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "Les 95 Thèses. Luther y critique notamment les pratiques liées aux indulgences."
+        },
+        {
+          "slug": "luther-indulgences-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 4,
+          "prompt": "Dans ses 95 Thèses, Luther critique notamment les pratiques liées aux indulgences.",
+          "solution": {
+            "correct": true
+          },
+          "correction": "Vrai. Il conteste les promesses faites aux fidèles lors de leur vente."
+        },
+        {
+          "slug": "luther-annee-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 3,
+          "prompt": "En quelle année Luther diffuse-t-il ses célèbres thèses contre les indulgences ?",
+          "solution": {
+            "accepted_answers": [
+              "1517",
+              "en 1517"
+            ]
+          },
+          "correction": "1517. Cette date sert de repère au début de la Réforme, sans résumer à elle seule ses origines."
+        }
+      ]
+    }
+  ]
+}
