@@ -35,7 +35,7 @@
       "slug": "wayang-theatre-ombres-indonesie-qcm",
       "type": "QCM",
       "difficulty": 3,
-      "prompt": "Que fait le dalang pendant un spectacle de wayang ?",
+      "prompt": "Dans un spectacle de wayang, que fait le dalang, placé derrière les marionnettes ?",
       "options": [
         {
           "id": "a",
@@ -57,29 +57,31 @@
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Le dalang anime les marionnettes et récite les récits de la représentation."
+      "correction": "Il manipule les personnages et raconte l’histoire, souvent accompagné de musique."
     },
     {
       "slug": "wayang-theatre-ombres-indonesie-vf",
       "type": "TRUE_FALSE",
       "difficulty": 3,
-      "prompt": "Toutes les marionnettes de wayang sont des silhouettes plates en cuir.",
+      "prompt": "Dans le wayang, toutes les marionnettes sont obligatoirement des silhouettes plates en cuir.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. Le wayang comprend aussi des marionnettes de bois en volume."
+      "correction": "Faux. Il existe aussi des marionnettes en bois et plusieurs formes de ce théâtre traditionnel."
     },
     {
       "slug": "wayang-theatre-ombres-indonesie-short",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel ensemble musical accompagne traditionnellement le théâtre wayang ?",
+      "prompt": "Dans quel pays d’Asie le théâtre de marionnettes wayang est-il particulièrement traditionnel ?",
       "solution": {
         "accepted_answers": [
-          "gamelan"
+          "Indonésie",
+          "l’Indonésie",
+          "en Indonésie"
         ]
       },
-      "correction": "Les musiciens jouent notamment du gamelan pendant la représentation."
+      "correction": "En Indonésie, notamment sur les îles de Java et de Bali."
     }
   ],
   "editorial_review": {

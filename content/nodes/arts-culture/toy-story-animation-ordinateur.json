@@ -35,7 +35,7 @@
       "slug": "toy-story-1995",
       "type": "QCM",
       "difficulty": 1,
-      "prompt": "Quel film de 1995 est le premier long métrage entièrement réalisé en animation par ordinateur ?",
+      "prompt": "Quel film Pixar sorti en 1995 est considéré comme le premier long métrage entièrement animé par ordinateur ?",
       "options": [
         {
           "id": "a",
@@ -57,32 +57,31 @@
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Toy Story, sorti en 1995, est le premier long métrage entièrement réalisé en animation par ordinateur."
+      "correction": "Toy Story. Ce film a marqué une étape décisive dans l’histoire du cinéma d’animation."
     },
     {
       "slug": "toy-story-pixar",
       "type": "TRUE_FALSE",
       "difficulty": 1,
-      "prompt": "Toy Story a été produit par Pixar.",
+      "prompt": "La sortie de Toy Story en 1995 a marqué une avancée majeure de l’animation numérique au cinéma.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Toy Story a été produit par Pixar et distribué par Disney."
+      "correction": "Vrai. Un long métrage entier était pour la première fois réalisé avec des images animées par ordinateur."
     },
     {
       "slug": "toy-story-animation-ordinateur",
       "type": "SHORT_ANSWER",
       "difficulty": 2,
-      "prompt": "Quel type d'animation a été utilisé pour réaliser entièrement Toy Story ?",
+      "prompt": "Quel studio d’animation américain a réalisé Toy Story ?",
       "solution": {
         "accepted_answers": [
-          "animation par ordinateur",
-          "animation informatique",
-          "animation 3D",
-          "animation par ordinateur 3D"
+          "Pixar",
+          "studio Pixar",
+          "les studios Pixar"
         ]
       },
-      "correction": "Toy Story est entièrement réalisé en animation par ordinateur."
+      "correction": "Pixar. Le studio a produit ce film avant de devenir l’un des grands noms du cinéma d’animation."
     }
   ],
   "editorial_review": {
