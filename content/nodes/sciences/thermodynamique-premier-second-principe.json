@@ -30,45 +30,45 @@
       "slug": "thermodynamique-premier-second-principe-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Un système reçoit 100 J de chaleur et fournit 30 J de travail. De combien varie son énergie interne ?",
+      "prompt": "Un gaz reçoit 100 joules de chaleur et utilise 30 joules pour pousser un piston. Sans autre échange, combien de joules gagne-t-il en énergie interne ?",
       "options": [
         {
           "id": "a",
-          "text": "+70 J"
+          "text": "70 joules gagnés"
         },
         {
           "id": "b",
-          "text": "+130 J"
+          "text": "130 joules gagnés"
         },
         {
           "id": "c",
-          "text": "70 J perdus"
+          "text": "70 joules perdus"
         },
         {
           "id": "d",
-          "text": "0 J"
+          "text": "Aucun changement"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Réponse attendue : +70 J. Avec la convention où W désigne le travail fourni par le système, le bilan s'écrit ΔU = Q − W. Ainsi, si un système reçoit 100 joules de chaleur et effectue 30 joules de travail, son énergie interne augmente de 70 joules."
+      "correction": "70 joules. Des 100 joules reçus, 30 sont transférés au piston sous forme de travail : il en reste 70 au gaz."
     },
     {
       "slug": "thermodynamique-premier-second-principe-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Selon ΔU = Q − W, avec W le travail fourni, ce travail augmente l’énergie interne à chaleur reçue constante.",
+      "prompt": "Un gaz qui pousse un piston reçoit forcément de l’énergie de ce piston.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. Avec la convention où W désigne le travail fourni par le système, le bilan s'écrit ΔU = Q − W. Ainsi, si un système reçoit 100 joules de chaleur et effectue 30 joules de travail, son énergie interne augmente de 70 joules."
+      "correction": "Faux. Quand le gaz fournit du travail au piston, il lui transfère de l’énergie ; ce transfert sort du gaz."
     },
     {
       "slug": "thermodynamique-premier-second-principe-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quelle énergie du système varie selon la chaleur reçue et le travail échangé, dans le premier principe de la thermodynamique ?",
+      "prompt": "Comment appelle-t-on l’énergie associée aux mouvements et aux interactions microscopiques des particules d’un gaz ?",
       "solution": {
         "accepted_answers": [
           "Énergie interne",
@@ -76,7 +76,7 @@
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Énergie interne. Avec la convention où W désigne le travail fourni par le système, le bilan s'écrit ΔU = Q − W. Ainsi, si un système reçoit 100 joules de chaleur et effectue 30 joules de travail, son énergie interne augmente de 70 joules."
+      "correction": "L’énergie interne. Elle peut changer lorsque le gaz échange de la chaleur ou du travail avec l’extérieur."
     }
   ],
   "editorial_review": {

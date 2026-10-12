@@ -43,52 +43,57 @@
       "slug": "ondes-electromagnetiques-spectre-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "À quel type d’ondes appartiennent les ondes radio et la lumière visible ?",
+      "prompt": "Les ondes radio d’un poste et la lumière d’une lampe appartiennent à quelle même famille ?",
       "options": [
         {
           "id": "a",
-          "text": "Ondes sonores"
+          "text": "Aux ondes sonores"
         },
         {
           "id": "b",
-          "text": "Ondes sismiques"
+          "text": "Aux ondes sismiques"
         },
         {
           "id": "c",
-          "text": "Vagues océaniques"
+          "text": "Aux ondes de surface de l’eau"
         },
         {
           "id": "d",
-          "text": "Ondes électromagnétiques"
+          "text": "Aux ondes électromagnétiques"
         }
       ],
       "solution": {
         "correct_option_id": "d"
       },
-      "correction": "Réponse attendue : Ondes électromagnétiques. Les ondes électromagnétiques sont des oscillations des champs électrique et magnétique et peuvent se propager dans le vide. Le spectre se classe selon la fréquence ou la longueur d’onde ; plus la fréquence est élevée, plus l’énergie d’un photon est grande. Le visible ne représente qu’une petite partie du spectre accessible aux instruments."
+      "correction": "Aux ondes électromagnétiques. Elles diffèrent notamment par leur fréquence et leur longueur d’onde."
     },
     {
       "slug": "ondes-electromagnetiques-spectre-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Les ondes électromagnétiques peuvent se propager dans le vide.",
+      "prompt": "La lumière du Soleil peut nous parvenir en traversant le vide spatial.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Les ondes électromagnétiques sont des oscillations des champs électrique et magnétique et peuvent se propager dans le vide. Le spectre se classe selon la fréquence ou la longueur d’onde ; plus la fréquence est élevée, plus l’énergie d’un photon est grande. Le visible ne représente qu’une petite partie du spectre accessible aux instruments."
+      "correction": "Vrai. Les ondes électromagnétiques n’ont pas besoin d’un milieu matériel pour se propager."
     },
     {
       "slug": "ondes-electromagnetiques-spectre-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment s’appellent les ondes dont font partie la lumière visible et les ondes radio ?",
+      "prompt": "Quel nom porte la famille d’ondes auxquelles appartiennent les rayons X utilisés en radiographie ?",
       "solution": {
         "accepted_answers": [
-          "Ondes électromagnétiques"
+          "Ondes électromagnétiques",
+          "les ondes électromagnétiques",
+          "onde électromagnétique",
+          "une onde électromagnétique",
+          "rayonnement électromagnétique",
+          "le rayonnement électromagnétique"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Ondes électromagnétiques. Les ondes électromagnétiques sont des oscillations des champs électrique et magnétique et peuvent se propager dans le vide. Le spectre se classe selon la fréquence ou la longueur d’onde ; plus la fréquence est élevée, plus l’énergie d’un photon est grande. Le visible ne représente qu’une petite partie du spectre accessible aux instruments."
+      "correction": "Les ondes électromagnétiques. Les rayons X ont des fréquences plus élevées que la lumière visible."
     }
   ],
   "editorial_review": {

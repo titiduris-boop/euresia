@@ -30,52 +30,56 @@
       "slug": "effet-doppler-frequence-onde-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Que devient généralement la fréquence sonore perçue lorsqu'une sirène se rapproche ?",
+      "prompt": "Une ambulance s’approche avec une sirène qui émet un son stable. Comment sa fréquence nous paraît-elle par rapport à la même sirène immobile ?",
       "options": [
         {
           "id": "a",
-          "text": "Elle diminue"
+          "text": "Plus basse"
         },
         {
           "id": "b",
-          "text": "Elle ne change jamais"
+          "text": "Identique"
         },
         {
           "id": "c",
-          "text": "Elle augmente"
+          "text": "Plus élevée"
         },
         {
           "id": "d",
-          "text": "Elle devient nulle"
+          "text": "Nulle"
         }
       ],
       "solution": {
         "correct_option_id": "c"
       },
-      "correction": "Réponse attendue : Elle augmente. La hauteur d'une sirène en mouvement peut sembler changer lors de son passage; le même principe concerne aussi les ondes lumineuses."
+      "correction": "Plus élevée : le son paraît plus aigu. Le mouvement rapproche les fronts d’onde qui nous parviennent."
     },
     {
       "slug": "effet-doppler-frequence-onde-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "L’effet Doppler exige que la source et l’observateur soient immobiles l’un par rapport à l’autre.",
+      "prompt": "Si une source sonore et un observateur restent immobiles dans l’air au repos, leur mouvement relatif produit un effet Doppler.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. La hauteur d'une sirène en mouvement peut sembler changer lors de son passage; le même principe concerne aussi les ondes lumineuses."
+      "correction": "Faux. Dans ce cas, il n’y a pas de mouvement relatif susceptible de produire ce décalage de fréquence."
     },
     {
       "slug": "effet-doppler-frequence-onde-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel effet explique le changement de hauteur du son quand une sirène passe près de nous ?",
+      "prompt": "Quel effet permet d’étudier le mouvement d’une étoile grâce au décalage de fréquence de sa lumière ?",
       "solution": {
         "accepted_answers": [
-          "Effet Doppler"
+          "Effet Doppler",
+          "l’effet Doppler",
+          "Doppler",
+          "effet Doppler-Fizeau",
+          "l’effet Doppler-Fizeau"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Effet Doppler. La hauteur d'une sirène en mouvement peut sembler changer lors de son passage; le même principe concerne aussi les ondes lumineuses."
+      "correction": "L’effet Doppler. Il concerne la lumière comme le son et permet de mesurer une composante du mouvement d’une source."
     }
   ],
   "editorial_review": {
