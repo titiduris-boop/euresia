@@ -31,7 +31,7 @@
       "slug": "projection-mercator-distortions-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quelle projection conserve localement les angles tout en agrandissant les surfaces près des pôles ?",
+      "prompt": "Sur certaines cartes du monde, le Groenland paraît immense. Quelle projection conserve les angles mais grossit les régions proches des pôles ?",
       "options": [
         {
           "id": "a",
@@ -53,23 +53,23 @@
       "solution": {
         "correct_option_id": "b"
       },
-      "correction": "Réponse attendue : Mercator. Toute carte plane déforme nécessairement certaines propriétés de la Terre. Mercator conserve les angles localement, ce qui est utile pour la navigation, mais l’échelle augmente avec la latitude. Le Groenland et l’Antarctique paraissent donc disproportionnés. Les pôles ne sont pas représentables dans la projection standard : son intérêt dépend de l’usage visé."
+      "correction": "Mercator. Très utile pour tracer des caps de navigation, elle déforme fortement les superficies aux hautes latitudes."
     },
     {
       "slug": "projection-mercator-distortions-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : la projection de Mercator conserve fidèlement les superficies du Groenland et des régions proches des pôles.",
+      "prompt": "Sur une carte de Mercator, comparer directement la taille dessinée du Groenland et celle de l’Afrique donne une comparaison fiable de leurs superficies.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. Mercator conserve localement les angles mais agrandit fortement les surfaces représentées aux hautes latitudes."
+      "correction": "Faux. Les régions proches des pôles sont agrandies davantage. Le Groenland paraît donc disproportionné par rapport à l’Afrique."
     },
     {
       "slug": "projection-mercator-distortions-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quelle propriété géométrique la projection de Mercator conserve-t-elle localement ?",
+      "prompt": "Pour la navigation, Mercator préserve localement une propriété géométrique essentielle. Laquelle : les angles, les distances ou les superficies ?",
       "solution": {
         "accepted_answers": [
           "les angles",
@@ -79,7 +79,7 @@
         ],
         "answer_kind": "name"
       },
-      "correction": "La projection de Mercator est conforme : elle préserve localement les angles, mais pas les superficies."
+      "correction": "Les angles. On dit que cette projection est conforme ; elle ne conserve ni toutes les distances ni les superficies."
     }
   ],
   "editorial_review": {

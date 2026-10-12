@@ -43,45 +43,45 @@
       "slug": "risques-naturels-vulnerabilite-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel terme désigne le phénomène potentiellement dangereux, par exemple un séisme, dans l’analyse du risque ?",
+      "prompt": "Un séisme menace une ville. Comment appelle-t-on le phénomène dangereux lui-même, avant de considérer les dégâts possibles ?",
       "options": [
         {
           "id": "a",
-          "text": "Exposition"
+          "text": "L’exposition"
         },
         {
           "id": "b",
-          "text": "Aléa"
+          "text": "L’aléa"
         },
         {
           "id": "c",
-          "text": "Vulnérabilité"
+          "text": "La vulnérabilité"
         },
         {
           "id": "d",
-          "text": "Résilience"
+          "text": "La résilience"
         }
       ],
       "solution": {
         "correct_option_id": "b"
       },
-      "correction": "Réponse attendue : Aléa. Un aléa est un phénomène potentiellement dommageable, comme un séisme ou une inondation. L’exposition indique qui ou quoi se trouve dans la zone concernée. La vulnérabilité décrit la propension à subir des dommages, selon la qualité des bâtiments, les ressources ou l’accès à l’information. La préparation et la réponse peuvent réduire les conséquences ; un même aléa produit donc des pertes différentes selon les sociétés."
+      "correction": "L’aléa. L’exposition situe les personnes et les biens concernés ; leur vulnérabilité et les moyens de prévention influencent les dommages."
     },
     {
       "slug": "risques-naturels-vulnerabilite-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : deux territoires exposés au même aléa subissent nécessairement des dommages identiques.",
+      "prompt": "Deux villes frappées par un séisme comparable subiront forcément les mêmes dégâts.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. Les conséquences dépendent notamment de l’exposition des personnes et des biens, de leur vulnérabilité et des capacités de prévention."
+      "correction": "Faux. La population exposée, la solidité des bâtiments et la préparation aux secours peuvent changer fortement les conséquences."
     },
     {
       "slug": "risques-naturels-vulnerabilite-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment appelle-t-on la présence de personnes, de biens ou d’infrastructures dans une zone susceptible d’être touchée par un aléa ?",
+      "prompt": "Des maisons sont construites dans une zone inondable. Quel terme désigne leur présence dans la zone menacée, indépendamment de leur solidité ?",
       "solution": {
         "accepted_answers": [
           "exposition",
@@ -89,7 +89,7 @@
         ],
         "answer_kind": "term"
       },
-      "correction": "Il s’agit de l’exposition : la présence de personnes, de biens ou d’infrastructures dans des zones soumises à des aléas."
+      "correction": "L’exposition. La vulnérabilité décrit, elle, leur propension à subir des dommages."
     }
   ],
   "editorial_review": {
