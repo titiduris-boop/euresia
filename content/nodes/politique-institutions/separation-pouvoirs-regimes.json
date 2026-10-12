@@ -30,52 +30,55 @@
       "slug": "separation-pouvoirs-regimes-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Dans quel type de régime le gouvernement est-il politiquement responsable devant le Parlement ?",
+      "prompt": "Un gouvernement doit conserver la confiance d’une assemblée pour rester en fonction. Quel type de régime cela caractérise-t-il ?",
       "options": [
         {
           "id": "a",
-          "text": "Régime présidentiel"
+          "text": "Un régime présidentiel"
         },
         {
           "id": "b",
-          "text": "Régime parlementaire"
+          "text": "Un régime parlementaire"
         },
         {
           "id": "c",
-          "text": "Monarchie absolue"
+          "text": "Une monarchie absolue"
         },
         {
           "id": "d",
-          "text": "Dictature militaire"
+          "text": "Une dictature militaire"
         }
       ],
       "solution": {
         "correct_option_id": "b"
       },
-      "correction": "Réponse attendue : Régime parlementaire. Les systèmes concrets varient : un régime parlementaire peut être dominé par le gouvernement, et un régime présidentiel peut connaître des conflits entre branches. Certains pays combinent des éléments des deux modèles."
+      "correction": "Un régime parlementaire. Le gouvernement y est politiquement responsable devant le Parlement."
     },
     {
       "slug": "separation-pouvoirs-regimes-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Dans un régime parlementaire, le gouvernement est politiquement responsable devant le Parlement.",
+      "prompt": "Dans un régime parlementaire, un vote prévu par la Constitution peut mettre en cause la responsabilité politique du gouvernement devant le Parlement.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Les systèmes concrets varient : un régime parlementaire peut être dominé par le gouvernement, et un régime présidentiel peut connaître des conflits entre branches. Certains pays combinent des éléments des deux modèles."
+      "correction": "Vrai. Cette responsabilité est un critère du régime parlementaire ; les procédures précises varient selon les pays."
     },
     {
       "slug": "separation-pouvoirs-regimes-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment appelle-t-on un régime où le gouvernement est politiquement responsable devant le Parlement ?",
+      "prompt": "Au Royaume-Uni, le gouvernement doit conserver la confiance de la Chambre des communes. Comment qualifie-t-on ce type de régime ?",
       "solution": {
         "accepted_answers": [
-          "Régime parlementaire"
+          "Régime parlementaire",
+          "un régime parlementaire",
+          "parlementaire",
+          "système parlementaire"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Régime parlementaire. Les systèmes concrets varient : un régime parlementaire peut être dominé par le gouvernement, et un régime présidentiel peut connaître des conflits entre branches. Certains pays combinent des éléments des deux modèles."
+      "correction": "Un régime parlementaire. Le chef de l’État peut être un monarque ou un président : son titre ne suffit pas à définir le régime."
     }
   ],
   "editorial_review": {
