@@ -35,6 +35,17 @@ for (const change of promptChanges) {
 const sportV2 = JSON.parse(readFileSync(new URL('../docs/editorial/CULTURE_G_V2_HISTORICAL_SPORT_ALLOWLIST.json', import.meta.url), 'utf8'));
 const economyV2 = JSON.parse(readFileSync(new URL('../docs/editorial/CULTURE_G_V2_HISTORICAL_ECONOMY_ALLOWLIST.json', import.meta.url), 'utf8'));
 const historyV2 = JSON.parse(readFileSync(new URL('../docs/editorial/CULTURE_G_V2_HISTORICAL_HISTORY_ALLOWLIST.json', import.meta.url), 'utf8'));
+const scienceV2 = JSON.parse(readFileSync(new URL('../docs/editorial/CULTURE_G_V2_HISTORICAL_SCIENCE_ALLOWLIST.json', import.meta.url), 'utf8'));
+assert.deepEqual(Object.keys(scienceV2).sort(), ['baseCommit', 'purpose', 'reviewDate', 'revisions', 'schemaVersion']);
+assert.equal(scienceV2.schemaVersion, 2);
+assert.equal(scienceV2.baseCommit, '02a4b8bae668368f8101467c788e4833dfacd710');
+assert.equal(scienceV2.revisions.length, 8, 'All eight protected Science cards are explicitly revised');
+for (const revision of scienceV2.revisions) {
+  assert.deepEqual(Object.keys(revision).sort(), ['after', 'before', 'file', 'knowledgeSlug']);
+  const prior = JSON.parse(execFileSync('git', ['show', `${scienceV2.baseCommit}:${revision.file}`], {encoding:'utf8'}));
+  assert.equal(revision.knowledgeSlug, prior.slug);
+  assert.deepEqual(revision.before, prior.interactions, 'Science before must match the exact pre-rewrite commit');
+}
 assert.deepEqual(Object.keys(historyV2).sort(), ['baseCommit', 'purpose', 'reviewDate', 'revisions', 'schemaVersion']);
 assert.equal(historyV2.schemaVersion, 2);
 assert.equal(historyV2.baseCommit, '01189076ecbaff21e1a197c06ccd9f74395d4d6a');
@@ -68,6 +79,7 @@ for (const [prefix, revisions] of [
   ['content/nodes/sport/', sportV2.revisions],
   ['content/nodes/economie/', economyV2.revisions],
   ['content/nodes/histoire/', historyV2.revisions],
+  ['content/nodes/sciences/', scienceV2.revisions],
 ] as const) {
   for (const revision of revisions) {
     assert.ok(initialFiles.includes(revision.file), 'V2 amendments apply only to historically protected files');

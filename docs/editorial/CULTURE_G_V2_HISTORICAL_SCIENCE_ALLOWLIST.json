@@ -1,0 +1,929 @@
+{
+  "schemaVersion": 2,
+  "baseCommit": "02a4b8bae668368f8101467c788e4833dfacd710",
+  "reviewDate": "2026-10-12",
+  "purpose": "Révision exacte des huit fiches Sciences protégées ; réponses canoniques, valeurs de vérité et identités conservées.",
+  "revisions": [
+    {
+      "file": "content/nodes/sciences/adn-structure-double-helice.json",
+      "knowledgeSlug": "adn-structure-double-helice",
+      "before": [
+        {
+          "slug": "adn-paires-bases-qcm",
+          "type": "QCM",
+          "difficulty": 3,
+          "prompt": "Dans l'ADN, avec quelle base l'adénine s'apparie-t-elle normalement ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Thymine"
+            },
+            {
+              "id": "b",
+              "text": "Guanine"
+            },
+            {
+              "id": "c",
+              "text": "Cytosine"
+            },
+            {
+              "id": "d",
+              "text": "Uracile"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "Dans l'ADN, l'adénine s'apparie avec la thymine, tandis que la cytosine s'apparie avec la guanine."
+        },
+        {
+          "slug": "adn-deux-brins-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "La double hélice d'ADN est constituée de deux brins associés.",
+          "solution": {
+            "correct": true
+          },
+          "correction": "Vrai. Les deux brins s'enroulent l'un autour de l'autre et sont stabilisés notamment par l'appariement complémentaire des bases."
+        },
+        {
+          "slug": "adn-forme-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 3,
+          "prompt": "Comment appelle-t-on la forme générale de la molécule d'ADN à deux brins ?",
+          "solution": {
+            "accepted_answers": [
+              "double hélice",
+              "la double hélice"
+            ]
+          },
+          "correction": "La structure caractéristique de l'ADN est appelée double hélice, souvent comparée à une échelle torsadée."
+        }
+      ],
+      "after": [
+        {
+          "slug": "adn-paires-bases-qcm",
+          "type": "QCM",
+          "difficulty": 3,
+          "prompt": "Les lettres A, T, C et G composent l’alphabet de l’ADN. Avec quelle lettre le A forme-t-il normalement une paire ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "T, la thymine"
+            },
+            {
+              "id": "b",
+              "text": "G, la guanine"
+            },
+            {
+              "id": "c",
+              "text": "C, la cytosine"
+            },
+            {
+              "id": "d",
+              "text": "U, l’uracile"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "Avec T, la thymine. Dans l’ADN, l’adénine s’apparie avec la thymine, et la cytosine avec la guanine."
+        },
+        {
+          "slug": "adn-deux-brins-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Une molécule d’ADN peut être décrite comme deux brins enroulés l’un autour de l’autre.",
+          "solution": {
+            "correct": true
+          },
+          "correction": "Vrai. C’est la structure habituelle de l’ADN dans nos chromosomes."
+        },
+        {
+          "slug": "adn-forme-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 3,
+          "prompt": "Quel nom donne-t-on à la forme de l’ADN, qui ressemble à une échelle torsadée à deux montants ?",
+          "solution": {
+            "accepted_answers": [
+              "double hélice",
+              "la double hélice",
+              "une double hélice",
+              "double hélice d’ADN"
+            ]
+          },
+          "correction": "La double hélice. Les deux brins en forment les montants et les paires de bases, les barreaux."
+        }
+      ]
+    },
+    {
+      "file": "content/nodes/sciences/echelle-ph-logarithmique.json",
+      "knowledgeSlug": "echelle-ph-logarithmique",
+      "before": [
+        {
+          "slug": "ph-logarithmique-qcm",
+          "type": "QCM",
+          "difficulty": 4,
+          "prompt": "Pourquoi dit-on que l'échelle de pH est logarithmique ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Parce que chaque unité correspond à un facteur dix dans la grandeur liée aux ions hydrogène"
+            },
+            {
+              "id": "b",
+              "text": "Parce que le pH augmente toujours de dix unités"
+            },
+            {
+              "id": "c",
+              "text": "Parce que le pH n'existe que pour dix substances"
+            },
+            {
+              "id": "d",
+              "text": "Parce que le pH est une simple proportion linéaire"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "Le pH repose sur un logarithme décimal. Un écart d'une unité correspond donc à un facteur dix pour l'activité des ions hydrogène."
+        },
+        {
+          "slug": "ph-echelle-lineaire-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 4,
+          "prompt": "Passer d’un pH de 4 à 3 multiplie par deux l’activité des ions hydrogène.",
+          "solution": {
+            "correct": false
+          },
+          "correction": "Faux. Le pH est logarithmique : un écart d'une unité correspond à un facteur dix pour l'activité des ions hydrogène, pas à une variation linéaire."
+        },
+        {
+          "slug": "ph-ion-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 4,
+          "prompt": "L'activité de quel ion intervient directement dans la définition du pH ?",
+          "solution": {
+            "accepted_answers": [
+              "ion hydrogène",
+              "ions hydrogène",
+              "h+",
+              "ion h+",
+              "hydrogène"
+            ]
+          },
+          "correction": "La définition du pH repose sur l'activité des ions hydrogène H+. C'est cette relation logarithmique qui donne au pH son échelle particulière."
+        }
+      ],
+      "after": [
+        {
+          "slug": "ph-logarithmique-qcm",
+          "type": "QCM",
+          "difficulty": 4,
+          "prompt": "Que signifie une différence d’une unité de pH pour l’activité des ions hydrogène ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Un facteur dix pour l’activité des ions hydrogène"
+            },
+            {
+              "id": "b",
+              "text": "Un facteur deux pour l’activité des ions hydrogène"
+            },
+            {
+              "id": "c",
+              "text": "Une différence fixe d’un gramme d’acide"
+            },
+            {
+              "id": "d",
+              "text": "Une différence fixe d’un degré de température"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "Un facteur dix. L’échelle est logarithmique : une baisse d’une unité multiplie cette activité par dix."
+        },
+        {
+          "slug": "ph-echelle-lineaire-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 4,
+          "prompt": "À température identique, une solution de pH 3 est moins acide qu’une solution de pH 4.",
+          "solution": {
+            "correct": false
+          },
+          "correction": "Faux. Un pH plus bas correspond à une activité plus élevée des ions hydrogène."
+        },
+        {
+          "slug": "ph-ion-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 4,
+          "prompt": "Quels ions positifs servent de référence dans la définition du pH ? Donnez leur nom ou leur symbole.",
+          "solution": {
+            "accepted_answers": [
+              "ion hydrogène",
+              "ions hydrogène",
+              "h+",
+              "ion h+",
+              "hydrogène",
+              "H+",
+              "ions H+",
+              "protons",
+              "les ions hydrogène"
+            ]
+          },
+          "correction": "Les ions hydrogène, notés H+. Le pH est défini à partir de leur activité, et pas simplement de la quantité d’acide ajoutée."
+        }
+      ]
+    },
+    {
+      "file": "content/nodes/sciences/entropie-seconde-loi-thermodynamique.json",
+      "knowledgeSlug": "entropie-seconde-loi-thermodynamique",
+      "before": [
+        {
+          "slug": "entropie-seconde-loi-qcm",
+          "type": "QCM",
+          "difficulty": 5,
+          "prompt": "Selon la deuxième loi de la thermodynamique, comment évolue l’entropie totale d’un système isolé lors d’un processus spontané ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Elle augmente ou reste constante"
+            },
+            {
+              "id": "b",
+              "text": "Elle diminue toujours"
+            },
+            {
+              "id": "c",
+              "text": "Elle devient nécessairement nulle"
+            },
+            {
+              "id": "d",
+              "text": "Elle dépend uniquement de la masse"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "Pour un système isolé, l'entropie totale ne diminue pas au cours d'un processus spontané ; elle augmente ou reste constante dans un cas réversible idéal."
+        },
+        {
+          "slug": "entropie-locale-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 5,
+          "prompt": "La deuxième loi interdit absolument toute diminution locale d'entropie dans une partie d'un système.",
+          "solution": {
+            "correct": false
+          },
+          "correction": "Faux. Une entropie locale peut diminuer si l'entropie totale du système et de son environnement évolue conformément à la deuxième loi."
+        },
+        {
+          "slug": "entropie-chaleur-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 4,
+          "prompt": "Spontanément, la chaleur se transfère d'un corps plus chaud vers un corps plus... ?",
+          "solution": {
+            "accepted_answers": [
+              "froid",
+              "plus froid",
+              "corps froid"
+            ]
+          },
+          "correction": "La chaleur se transfère spontanément d'un corps plus chaud vers un corps plus froid, jusqu'à l'équilibre thermique."
+        }
+      ],
+      "after": [
+        {
+          "slug": "entropie-seconde-loi-qcm",
+          "type": "QCM",
+          "difficulty": 5,
+          "prompt": "Un système est isolé : il n’échange ni matière ni énergie avec l’extérieur. Selon le deuxième principe, que peut faire son entropie totale ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Augmenter ou rester constante"
+            },
+            {
+              "id": "b",
+              "text": "Diminuer au cours de toute transformation"
+            },
+            {
+              "id": "c",
+              "text": "Revenir à zéro après chaque transformation"
+            },
+            {
+              "id": "d",
+              "text": "Suivre uniquement les variations de température"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "Augmenter ou rester constante. Elle augmente lors d’une transformation irréversible ; elle reste constante dans la limite réversible idéale."
+        },
+        {
+          "slug": "entropie-locale-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 5,
+          "prompt": "Le deuxième principe interdit à l’entropie de diminuer dans une partie du monde, même si elle augmente davantage ailleurs.",
+          "solution": {
+            "correct": false
+          },
+          "correction": "Faux. Il faut considérer le bilan total : une diminution locale peut être compensée par une augmentation plus grande dans l’environnement."
+        },
+        {
+          "slug": "entropie-chaleur-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 4,
+          "prompt": "Sans apport de travail, la chaleur passe spontanément d’un objet chaud vers un objet plus… ?",
+          "solution": {
+            "accepted_answers": [
+              "froid",
+              "plus froid",
+              "corps froid",
+              "un corps plus froid",
+              "un objet plus froid"
+            ]
+          },
+          "correction": "Froid. Une tasse chaude réchauffe son environnement ; un réfrigérateur doit recevoir du travail pour déplacer la chaleur dans l’autre sens."
+        }
+      ]
+    },
+    {
+      "file": "content/nodes/sciences/photosynthese-energie-lumineuse.json",
+      "knowledgeSlug": "photosynthese-energie-lumineuse",
+      "before": [
+        {
+          "slug": "photosynthese-reactifs-qcm",
+          "type": "QCM",
+          "difficulty": 2,
+          "prompt": "De quoi les plantes ont-elles notamment besoin pour la photosynthèse ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Lumière, dioxyde de carbone et eau"
+            },
+            {
+              "id": "b",
+              "text": "Azote pur et métal"
+            },
+            {
+              "id": "c",
+              "text": "Oxygène uniquement"
+            },
+            {
+              "id": "d",
+              "text": "Sel et méthane uniquement"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "La photosynthèse utilise l'énergie lumineuse ainsi que du dioxyde de carbone et de l'eau pour produire des molécules organiques et libérer de l'oxygène."
+        },
+        {
+          "slug": "photosynthese-oxygene-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "La photosynthèse oxygénique libère de l'oxygène.",
+          "solution": {
+            "correct": true
+          },
+          "correction": "Vrai. Chez les plantes, l'eau participe aux réactions dépendantes de la lumière et de l'oxygène est libéré comme produit de la photosynthèse."
+        },
+        {
+          "slug": "photosynthese-organelle-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 2,
+          "prompt": "Dans quel organite d’une cellule végétale la photosynthèse a-t-elle principalement lieu ?",
+          "solution": {
+            "accepted_answers": [
+              "chloroplaste",
+              "chloroplastes",
+              "le chloroplaste",
+              "les chloroplastes"
+            ]
+          },
+          "correction": "La photosynthèse se déroule principalement dans les chloroplastes, organites contenant notamment la chlorophylle."
+        }
+      ],
+      "after": [
+        {
+          "slug": "photosynthese-reactifs-qcm",
+          "type": "QCM",
+          "difficulty": 2,
+          "prompt": "De quoi une plante verte se sert-elle pour fabriquer des sucres grâce à la photosynthèse ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "De lumière, de dioxyde de carbone et d’eau"
+            },
+            {
+              "id": "b",
+              "text": "De lumière, d’oxygène et de sel"
+            },
+            {
+              "id": "c",
+              "text": "De chaleur, de dioxyde de carbone et de sable"
+            },
+            {
+              "id": "d",
+              "text": "D’eau, d’oxygène et de chaleur"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "De lumière, de dioxyde de carbone et d’eau. L’énergie lumineuse permet de produire de la matière organique."
+        },
+        {
+          "slug": "photosynthese-oxygene-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "En réalisant la photosynthèse, les plantes vertes libèrent du dioxygène.",
+          "solution": {
+            "correct": true
+          },
+          "correction": "Vrai. Ce dioxygène provient de l’eau utilisée dans les réactions de la photosynthèse."
+        },
+        {
+          "slug": "photosynthese-organelle-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 2,
+          "prompt": "Dans une cellule de feuille, quels petits compartiments contenant de la chlorophylle accueillent la photosynthèse ?",
+          "solution": {
+            "accepted_answers": [
+              "chloroplaste",
+              "chloroplastes",
+              "le chloroplaste",
+              "les chloroplastes",
+              "un chloroplaste",
+              "des chloroplastes"
+            ]
+          },
+          "correction": "Les chloroplastes. Ces organites captent l’énergie lumineuse grâce à leurs pigments."
+        }
+      ]
+    },
+    {
+      "file": "content/nodes/sciences/revolution-terre-autour-soleil.json",
+      "knowledgeSlug": "revolution-terre-autour-soleil",
+      "before": [
+        {
+          "slug": "revolution-terre-duree-qcm",
+          "type": "QCM",
+          "difficulty": 1,
+          "prompt": "Combien de temps environ la Terre met-elle pour effectuer un tour complet autour du Soleil ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "24 heures"
+            },
+            {
+              "id": "b",
+              "text": "30 jours"
+            },
+            {
+              "id": "c",
+              "text": "365,25 jours"
+            },
+            {
+              "id": "d",
+              "text": "10 ans"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "c"
+          },
+          "correction": "La Terre met environ 365,25 jours pour effectuer une révolution complète autour du Soleil. Cette durée constitue la base de notre année."
+        },
+        {
+          "slug": "revolution-terre-saisons-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Les saisons sont principalement dues au fait que la Terre est beaucoup plus proche du Soleil en été qu'en hiver.",
+          "solution": {
+            "correct": false
+          },
+          "correction": "Faux. Les saisons sont principalement dues à l'inclinaison de l'axe de la Terre pendant sa révolution autour du Soleil, et non à une simple variation de distance."
+        },
+        {
+          "slug": "revolution-terre-astre-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 1,
+          "prompt": "Autour de quel astre la Terre effectue-t-elle sa révolution annuelle ?",
+          "solution": {
+            "accepted_answers": [
+              "soleil",
+              "le soleil"
+            ]
+          },
+          "correction": "La Terre effectue sa révolution autour du Soleil. Un tour complet dure environ 365,25 jours, à distinguer de la rotation quotidienne sur elle-même."
+        }
+      ],
+      "after": [
+        {
+          "slug": "revolution-terre-duree-qcm",
+          "type": "QCM",
+          "difficulty": 1,
+          "prompt": "Quelle durée correspond à un tour de la Terre autour du Soleil ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Environ 24 heures"
+            },
+            {
+              "id": "b",
+              "text": "Environ 30 jours"
+            },
+            {
+              "id": "c",
+              "text": "Environ 365,25 jours"
+            },
+            {
+              "id": "d",
+              "text": "Environ 10 ans"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "c"
+          },
+          "correction": "Environ 365,25 jours, soit un an. Cette durée est distincte de la rotation quotidienne de la Terre sur elle-même."
+        },
+        {
+          "slug": "revolution-terre-saisons-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Quand c’est l’été en France, il fait plus chaud principalement parce que la Terre s’est rapprochée du Soleil.",
+          "solution": {
+            "correct": false
+          },
+          "correction": "Faux. Les saisons viennent surtout de l’inclinaison de l’axe terrestre, qui modifie la durée du jour et l’angle des rayons du Soleil."
+        },
+        {
+          "slug": "revolution-terre-astre-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 1,
+          "prompt": "Quelle étoile la Terre contourne-t-elle au cours de son voyage annuel ?",
+          "solution": {
+            "accepted_answers": [
+              "soleil",
+              "le soleil"
+            ]
+          },
+          "correction": "Le Soleil. La Terre tourne autour de lui tout en tournant sur elle-même."
+        }
+      ]
+    },
+    {
+      "file": "content/nodes/sciences/selection-naturelle-variation-hereditaire.json",
+      "knowledgeSlug": "selection-naturelle-variation-hereditaire",
+      "before": [
+        {
+          "slug": "selection-naturelle-condition-qcm",
+          "type": "QCM",
+          "difficulty": 4,
+          "prompt": "Quelle condition est nécessaire pour que la sélection naturelle puisse modifier une population ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Des variations héréditaires influençant la survie ou la reproduction"
+            },
+            {
+              "id": "b",
+              "text": "Tous les individus doivent être génétiquement identiques"
+            },
+            {
+              "id": "c",
+              "text": "Les organismes doivent choisir consciemment leurs mutations"
+            },
+            {
+              "id": "d",
+              "text": "L'environnement doit rester parfaitement constant"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "La sélection naturelle nécessite des variations héréditaires qui entraînent des différences de survie ou de reproduction entre individus."
+        },
+        {
+          "slug": "selection-naturelle-besoin-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 5,
+          "prompt": "La sélection naturelle crée directement un nouveau caractère chez un organisme parce qu'il en a besoin pour survivre.",
+          "solution": {
+            "correct": false
+          },
+          "correction": "Faux. La sélection naturelle trie des variations présentes dans une population ; elle ne produit pas volontairement un caractère en réponse à un besoin."
+        },
+        {
+          "slug": "selection-naturelle-generations-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 5,
+          "prompt": "Au fil de quoi la sélection naturelle change-t-elle la fréquence des caractères dans une population ?",
+          "solution": {
+            "accepted_answers": [
+              "générations",
+              "des générations",
+              "au fil des générations"
+            ]
+          },
+          "correction": "La sélection naturelle modifie la fréquence de caractères dans une population au fil des générations, via des différences de succès reproductif."
+        }
+      ],
+      "after": [
+        {
+          "slug": "selection-naturelle-condition-qcm",
+          "type": "QCM",
+          "difficulty": 4,
+          "prompt": "Pour que la sélection naturelle favorise certains caractères, que faut-il dans la population ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Des différences héréditaires influençant la survie ou la reproduction"
+            },
+            {
+              "id": "b",
+              "text": "Des différences acquises qui ne sont jamais transmises"
+            },
+            {
+              "id": "c",
+              "text": "Des mutations choisies par les individus"
+            },
+            {
+              "id": "d",
+              "text": "La même réussite reproductive pour tous les caractères"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "Des différences héréditaires qui influencent la survie ou la reproduction. Les individus portant certains caractères laissent alors, en moyenne, davantage de descendants."
+        },
+        {
+          "slug": "selection-naturelle-besoin-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 5,
+          "prompt": "Un animal développe par sélection naturelle une mutation précise parce qu’il en a besoin.",
+          "solution": {
+            "correct": false
+          },
+          "correction": "Faux. Les mutations n’apparaissent pas pour répondre à un besoin ; la sélection agit sur les variations déjà présentes."
+        },
+        {
+          "slug": "selection-naturelle-generations-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 5,
+          "prompt": "La sélection naturelle fait évoluer les populations : cela se joue au fil des jours d’un individu ou au fil des… ?",
+          "solution": {
+            "accepted_answers": [
+              "générations",
+              "des générations",
+              "au fil des générations",
+              "génération",
+              "les générations",
+              "plusieurs générations"
+            ]
+          },
+          "correction": "Générations. Ce sont les caractères de la population qui changent au fil des descendants, pas un individu qui se transforme à volonté."
+        }
+      ]
+    },
+    {
+      "file": "content/nodes/sciences/spectre-electromagnetique-lumiere-visible.json",
+      "knowledgeSlug": "spectre-electromagnetique-lumiere-visible",
+      "before": [
+        {
+          "slug": "spectre-visible-position-qcm",
+          "type": "QCM",
+          "difficulty": 3,
+          "prompt": "Quelle part du spectre électromagnétique correspond à la lumière visible ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Une petite bande de longueurs d'onde"
+            },
+            {
+              "id": "b",
+              "text": "La totalité du spectre"
+            },
+            {
+              "id": "c",
+              "text": "Uniquement les rayons gamma"
+            },
+            {
+              "id": "d",
+              "text": "Uniquement les ondes radio"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "La lumière visible n'est qu'une petite bande du spectre électromagnétique, détectable par l'œil humain."
+        },
+        {
+          "slug": "spectre-visible-oeil-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "L'œil humain peut normalement voir l'ensemble du spectre électromagnétique.",
+          "solution": {
+            "correct": false
+          },
+          "correction": "Faux. L'œil humain ne détecte qu'une petite région du spectre, appelée lumière visible."
+        },
+        {
+          "slug": "spectre-visible-couleur-courte-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 3,
+          "prompt": "Dans le visible, quelle couleur se situe vers les longueurs d'onde les plus courtes ?",
+          "solution": {
+            "accepted_answers": [
+              "violet",
+              "le violet"
+            ]
+          },
+          "correction": "Le violet se situe vers les longueurs d'onde visibles les plus courtes, alors que le rouge est vers les plus longues."
+        }
+      ],
+      "after": [
+        {
+          "slug": "spectre-visible-position-qcm",
+          "type": "QCM",
+          "difficulty": 3,
+          "prompt": "Entre les ondes radio et les rayons gamma, quelle place occupe la lumière que nos yeux perçoivent ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Une petite bande de longueurs d’onde"
+            },
+            {
+              "id": "b",
+              "text": "Tout le spectre sauf les ondes radio"
+            },
+            {
+              "id": "c",
+              "text": "La même bande que les rayons X"
+            },
+            {
+              "id": "d",
+              "text": "La même bande que les micro-ondes"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "Une petite bande de longueurs d’onde. Nos yeux ne détectent qu’une partie du spectre électromagnétique."
+        },
+        {
+          "slug": "spectre-visible-oeil-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Un œil humain peut voir directement les infrarouges émis par un objet tiède.",
+          "solution": {
+            "correct": false
+          },
+          "correction": "Faux. Il faut un capteur adapté, comme celui d’une caméra thermique, pour détecter ce rayonnement."
+        },
+        {
+          "slug": "spectre-visible-couleur-courte-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 3,
+          "prompt": "Parmi les couleurs de l’arc-en-ciel, laquelle correspond aux longueurs d’onde les plus courtes ?",
+          "solution": {
+            "accepted_answers": [
+              "violet",
+              "le violet",
+              "violette"
+            ]
+          },
+          "correction": "Le violet. Dans le visible, ses longueurs d’onde sont plus courtes que celles du rouge."
+        }
+      ]
+    },
+    {
+      "file": "content/nodes/sciences/troisieme-loi-newton-action-reaction.json",
+      "knowledgeSlug": "troisieme-loi-newton-action-reaction",
+      "before": [
+        {
+          "slug": "newton-troisieme-loi-qcm",
+          "type": "QCM",
+          "difficulty": 2,
+          "prompt": "Si un objet A exerce une force sur un objet B, que prévoit la troisième loi de Newton ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "B n'exerce aucune force sur A"
+            },
+            {
+              "id": "b",
+              "text": "B exerce sur A une force de même intensité et de direction opposée"
+            },
+            {
+              "id": "c",
+              "text": "B exerce toujours une force deux fois plus forte"
+            },
+            {
+              "id": "d",
+              "text": "Les deux objets cessent nécessairement de bouger"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "b"
+          },
+          "correction": "La troisième loi de Newton indique que B exerce sur A une force de même intensité et de direction opposée à celle exercée par A sur B."
+        },
+        {
+          "slug": "newton-forces-annulent-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Les deux forces d'une paire action-réaction s'annulent toujours puisqu'elles ont la même intensité et des directions opposées.",
+          "solution": {
+            "correct": false
+          },
+          "correction": "Faux. Les deux forces ont la même intensité et des directions opposées, mais elles s'exercent sur deux objets différents : elles ne s'annulent donc pas sur un même objet."
+        },
+        {
+          "slug": "newton-loi-numero-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 2,
+          "prompt": "Quelle loi de Newton est couramment associée au principe d'action-réaction ?",
+          "solution": {
+            "accepted_answers": [
+              "troisième loi",
+              "la troisième loi",
+              "troisième loi de newton",
+              "3e loi de newton",
+              "3ème loi de newton"
+            ]
+          },
+          "correction": "Il s'agit de la troisième loi de Newton. Elle décrit les forces réciproques exercées par deux objets qui interagissent."
+        }
+      ],
+      "after": [
+        {
+          "slug": "newton-troisieme-loi-qcm",
+          "type": "QCM",
+          "difficulty": 2,
+          "prompt": "Quand un nageur pousse l’eau vers l’arrière, comment l’eau agit-elle sur lui ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Elle ne lui transmet aucune force"
+            },
+            {
+              "id": "b",
+              "text": "Elle le pousse en sens opposé avec une force de même intensité"
+            },
+            {
+              "id": "c",
+              "text": "Elle le pousse dans le même sens que son geste"
+            },
+            {
+              "id": "d",
+              "text": "Elle lui transmet une force forcément deux fois plus grande"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "b"
+          },
+          "correction": "Elle exerce une force de même intensité dans le sens opposé. Les deux forces agissent sur des objets différents : l’eau et le nageur."
+        },
+        {
+          "slug": "newton-forces-annulent-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "La force du nageur sur l’eau et celle de l’eau sur le nageur s’annulent, car elles agissent sur le même objet.",
+          "solution": {
+            "correct": false
+          },
+          "correction": "Faux. Elles agissent sur deux objets différents et ne s’annulent donc pas dans le bilan des forces sur le nageur."
+        },
+        {
+          "slug": "newton-loi-numero-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 2,
+          "prompt": "Quel numéro porte la loi de Newton appelée « action-réaction » ?",
+          "solution": {
+            "accepted_answers": [
+              "troisième loi",
+              "la troisième loi",
+              "troisième loi de newton",
+              "3e loi de newton",
+              "3ème loi de newton",
+              "3",
+              "trois",
+              "3e",
+              "3ème",
+              "la 3e loi",
+              "troisième",
+              "la troisième loi de Newton"
+            ]
+          },
+          "correction": "La troisième loi, soit la loi numéro 3. À chaque force correspond une force réciproque sur l’autre objet."
+        }
+      ]
+    }
+  ]
+}

@@ -31,55 +31,59 @@
       "slug": "ph-logarithmique-qcm",
       "type": "QCM",
       "difficulty": 4,
-      "prompt": "Pourquoi dit-on que l'échelle de pH est logarithmique ?",
+      "prompt": "Que signifie une différence d’une unité de pH pour l’activité des ions hydrogène ?",
       "options": [
         {
           "id": "a",
-          "text": "Parce que chaque unité correspond à un facteur dix dans la grandeur liée aux ions hydrogène"
+          "text": "Un facteur dix pour l’activité des ions hydrogène"
         },
         {
           "id": "b",
-          "text": "Parce que le pH augmente toujours de dix unités"
+          "text": "Un facteur deux pour l’activité des ions hydrogène"
         },
         {
           "id": "c",
-          "text": "Parce que le pH n'existe que pour dix substances"
+          "text": "Une différence fixe d’un gramme d’acide"
         },
         {
           "id": "d",
-          "text": "Parce que le pH est une simple proportion linéaire"
+          "text": "Une différence fixe d’un degré de température"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Le pH repose sur un logarithme décimal. Un écart d'une unité correspond donc à un facteur dix pour l'activité des ions hydrogène."
+      "correction": "Un facteur dix. L’échelle est logarithmique : une baisse d’une unité multiplie cette activité par dix."
     },
     {
       "slug": "ph-echelle-lineaire-vf",
       "type": "TRUE_FALSE",
       "difficulty": 4,
-      "prompt": "Passer d’un pH de 4 à 3 multiplie par deux l’activité des ions hydrogène.",
+      "prompt": "À température identique, une solution de pH 3 est moins acide qu’une solution de pH 4.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. Le pH est logarithmique : un écart d'une unité correspond à un facteur dix pour l'activité des ions hydrogène, pas à une variation linéaire."
+      "correction": "Faux. Un pH plus bas correspond à une activité plus élevée des ions hydrogène."
     },
     {
       "slug": "ph-ion-short",
       "type": "SHORT_ANSWER",
       "difficulty": 4,
-      "prompt": "L'activité de quel ion intervient directement dans la définition du pH ?",
+      "prompt": "Quels ions positifs servent de référence dans la définition du pH ? Donnez leur nom ou leur symbole.",
       "solution": {
         "accepted_answers": [
           "ion hydrogène",
           "ions hydrogène",
           "h+",
           "ion h+",
-          "hydrogène"
+          "hydrogène",
+          "H+",
+          "ions H+",
+          "protons",
+          "les ions hydrogène"
         ]
       },
-      "correction": "La définition du pH repose sur l'activité des ions hydrogène H+. C'est cette relation logarithmique qui donne au pH son échelle particulière."
+      "correction": "Les ions hydrogène, notés H+. Le pH est défini à partir de leur activité, et pas simplement de la quantité d’acide ajoutée."
     }
   ],
   "key_points": [

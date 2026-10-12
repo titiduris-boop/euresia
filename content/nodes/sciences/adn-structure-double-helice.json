@@ -31,52 +31,54 @@
       "slug": "adn-paires-bases-qcm",
       "type": "QCM",
       "difficulty": 3,
-      "prompt": "Dans l'ADN, avec quelle base l'adénine s'apparie-t-elle normalement ?",
+      "prompt": "Les lettres A, T, C et G composent l’alphabet de l’ADN. Avec quelle lettre le A forme-t-il normalement une paire ?",
       "options": [
         {
           "id": "a",
-          "text": "Thymine"
+          "text": "T, la thymine"
         },
         {
           "id": "b",
-          "text": "Guanine"
+          "text": "G, la guanine"
         },
         {
           "id": "c",
-          "text": "Cytosine"
+          "text": "C, la cytosine"
         },
         {
           "id": "d",
-          "text": "Uracile"
+          "text": "U, l’uracile"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Dans l'ADN, l'adénine s'apparie avec la thymine, tandis que la cytosine s'apparie avec la guanine."
+      "correction": "Avec T, la thymine. Dans l’ADN, l’adénine s’apparie avec la thymine, et la cytosine avec la guanine."
     },
     {
       "slug": "adn-deux-brins-vf",
       "type": "TRUE_FALSE",
       "difficulty": 3,
-      "prompt": "La double hélice d'ADN est constituée de deux brins associés.",
+      "prompt": "Une molécule d’ADN peut être décrite comme deux brins enroulés l’un autour de l’autre.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Les deux brins s'enroulent l'un autour de l'autre et sont stabilisés notamment par l'appariement complémentaire des bases."
+      "correction": "Vrai. C’est la structure habituelle de l’ADN dans nos chromosomes."
     },
     {
       "slug": "adn-forme-short",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment appelle-t-on la forme générale de la molécule d'ADN à deux brins ?",
+      "prompt": "Quel nom donne-t-on à la forme de l’ADN, qui ressemble à une échelle torsadée à deux montants ?",
       "solution": {
         "accepted_answers": [
           "double hélice",
-          "la double hélice"
+          "la double hélice",
+          "une double hélice",
+          "double hélice d’ADN"
         ]
       },
-      "correction": "La structure caractéristique de l'ADN est appelée double hélice, souvent comparée à une échelle torsadée."
+      "correction": "La double hélice. Les deux brins en forment les montants et les paires de bases, les barreaux."
     }
   ],
   "key_points": [
