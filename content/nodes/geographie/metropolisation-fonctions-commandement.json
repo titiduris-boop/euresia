@@ -30,7 +30,7 @@
       "slug": "metropolisation-fonctions-commandement-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Comment appelle-t-on la concentration des activités stratégiques et des centres de décision dans les grandes villes ?",
+      "prompt": "Quand les sièges de grandes entreprises et les centres de décision se concentrent dans quelques grandes villes, de quel phénomène parle-t-on ?",
       "options": [
         {
           "id": "a",
@@ -38,44 +38,44 @@
         },
         {
           "id": "b",
-          "text": "Désertification"
+          "text": "Périurbanisation"
         },
         {
           "id": "c",
-          "text": "Déforestation"
+          "text": "Exode urbain"
         },
         {
           "id": "d",
-          "text": "Sédimentation"
+          "text": "Rurbanisation"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Réponse attendue : Métropolisation. Les métropoles regroupent souvent sièges sociaux, universités, services spécialisés et infrastructures de transport. Cette concentration peut stimuler innovation et emplois, mais aussi renforcer les prix immobiliers et les écarts avec des territoires moins connectés."
+      "correction": "De métropolisation. Certaines grandes villes concentrent les emplois de direction et exercent ainsi une influence bien au-delà de leur région."
     },
     {
       "slug": "metropolisation-fonctions-commandement-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "La métropolisation concentre les activités stratégiques et les centres de décision dans les grandes villes.",
+      "prompt": "Les grandes métropoles accueillent souvent des sièges d’entreprise et des services très spécialisés.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Les métropoles regroupent souvent sièges sociaux, universités, services spécialisés et infrastructures de transport. Cette concentration peut stimuler innovation et emplois, mais aussi renforcer les prix immobiliers et les écarts avec des territoires moins connectés."
+      "correction": "Vrai. Ces activités renforcent leur rôle de centres de décision, même si leur concentration peut accentuer les écarts entre territoires."
     },
     {
       "slug": "metropolisation-fonctions-commandement-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel phénomène concentre les centres de décision et les activités stratégiques dans les grandes villes ?",
+      "prompt": "Paris, Londres ou Tokyo attirent de plus en plus d’activités de direction : quel processus géographique cela illustre-t-il ?",
       "solution": {
         "accepted_answers": [
           "Métropolisation"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Métropolisation. Les métropoles regroupent souvent sièges sociaux, universités, services spécialisés et infrastructures de transport. Cette concentration peut stimuler innovation et emplois, mais aussi renforcer les prix immobiliers et les écarts avec des territoires moins connectés."
+      "correction": "La métropolisation. Elle renforce le poids économique et décisionnel des grandes villes dans les réseaux mondiaux."
     }
   ],
   "editorial_review": {

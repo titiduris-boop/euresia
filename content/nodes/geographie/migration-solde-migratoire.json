@@ -31,7 +31,7 @@
       "slug": "migration-solde-migratoire-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quel indicateur correspond aux entrées moins les sorties de population liées aux migrations ?",
+      "prompt": "Pour mesurer les migrations d’un pays, quel indicateur calcule-t-on en soustrayant les départs aux arrivées ?",
       "options": [
         {
           "id": "a",
@@ -53,30 +53,30 @@
       "solution": {
         "correct_option_id": "b"
       },
-      "correction": "Réponse attendue : Solde migratoire. L’immigration correspond aux entrées sur le territoire considéré et l’émigration aux sorties. Le solde migratoire est positif si les entrées dépassent les sorties et négatif dans le cas inverse. Il doit être distingué du solde naturel, qui correspond aux naissances moins les décès. Les statistiques dépendent aussi des définitions et seuils de durée retenus."
+      "correction": "Le solde migratoire. Il est positif lorsque les entrées de population sont plus nombreuses que les sorties."
     },
     {
       "slug": "migration-solde-migratoire-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "L’immigration correspond aux entrées de population sur un territoire.",
+      "prompt": "Un pays peut accueillir des migrants tout en ayant un solde migratoire négatif.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. L’immigration correspond aux entrées sur le territoire considéré et l’émigration aux sorties. Le solde migratoire est positif si les entrées dépassent les sorties et négatif dans le cas inverse. Il doit être distingué du solde naturel, qui correspond aux naissances moins les décès. Les statistiques dépendent aussi des définitions et seuils de durée retenus."
+      "correction": "Vrai. Il suffit que davantage de personnes quittent ce pays que de personnes n’y arrivent."
     },
     {
       "slug": "migration-solde-migratoire-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment appelle-t-on la différence entre les entrées et les sorties de population liées aux migrations ?",
+      "prompt": "On compare les personnes entrées et sorties d’un territoire au cours d’une année. Comment appelle-t-on la différence obtenue ?",
       "solution": {
         "accepted_answers": [
           "Solde migratoire"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Solde migratoire. L’immigration correspond aux entrées sur le territoire considéré et l’émigration aux sorties. Le solde migratoire est positif si les entrées dépassent les sorties et négatif dans le cas inverse. Il doit être distingué du solde naturel, qui correspond aux naissances moins les décès. Les statistiques dépendent aussi des définitions et seuils de durée retenus."
+      "correction": "Le solde migratoire. À ne pas confondre avec le solde naturel, qui compare les naissances et les décès."
     }
   ],
   "editorial_review": {

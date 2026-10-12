@@ -30,7 +30,7 @@
       "slug": "littoral-erosion-submersion-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Comment appelle-t-on l’inondation temporaire de terres côtières par la mer ?",
+      "prompt": "Lors d’une tempête, l’eau de mer recouvre temporairement la promenade d’une ville côtière. Quel phénomène se produit ?",
       "options": [
         {
           "id": "a",
@@ -38,11 +38,11 @@
         },
         {
           "id": "b",
-          "text": "Sédimentation"
+          "text": "Accrétion sédimentaire"
         },
         {
           "id": "c",
-          "text": "Dérive des continents"
+          "text": "Intrusion saline"
         },
         {
           "id": "d",
@@ -52,30 +52,30 @@
       "solution": {
         "correct_option_id": "d"
       },
-      "correction": "Réponse attendue : Submersion marine. Vagues, courants, tempêtes, montée du niveau marin et aménagements influencent les côtes. Les dunes, marais et récifs peuvent atténuer certains effets, mais leur protection dépend de leur état et des conditions locales."
+      "correction": "Une submersion marine. La mer envahit temporairement des terres normalement émergées, notamment lors de fortes tempêtes."
     },
     {
       "slug": "littoral-erosion-submersion-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "La submersion marine est une inondation temporaire de terres côtières par la mer.",
+      "prompt": "Des dunes en bon état peuvent contribuer à limiter les effets des tempêtes sur le littoral.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Vagues, courants, tempêtes, montée du niveau marin et aménagements influencent les côtes. Les dunes, marais et récifs peuvent atténuer certains effets, mais leur protection dépend de leur état et des conditions locales."
+      "correction": "Vrai. Les dunes forment une protection naturelle qui peut atténuer certaines vagues et submersions, sans supprimer tout risque."
     },
     {
       "slug": "littoral-erosion-submersion-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel phénomène se produit lorsque la mer inonde temporairement des terres côtières ?",
+      "prompt": "Après une forte tempête, l’eau de mer inonde un quartier côtier puis se retire. Comment nomme-t-on cette inondation venue de la mer ?",
       "solution": {
         "accepted_answers": [
           "Submersion marine"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Submersion marine. Vagues, courants, tempêtes, montée du niveau marin et aménagements influencent les côtes. Les dunes, marais et récifs peuvent atténuer certains effets, mais leur protection dépend de leur état et des conditions locales."
+      "correction": "C’est une submersion marine. Elle se distingue de l’érosion, qui modifie ou fait reculer le rivage."
     }
   ],
   "editorial_review": {
