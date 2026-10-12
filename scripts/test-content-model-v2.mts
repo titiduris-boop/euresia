@@ -70,7 +70,9 @@ for (const file of initialFiles) {
     assert.equal(change.before, interaction.prompt, `${file}: exact historical prompt, not normalized`);
     const current = node.interactions.find((interaction: { slug: string }) => interaction.slug === change.interactionSlug);
     assert.ok(current);
-    assert.equal(current.prompt, change.after, `${file}: exact manifested new prompt`);
+    const sportV2Interaction = sportV2ByFile.get(file)?.after.find((item: { slug: string }) => item.slug === change.interactionSlug);
+    assert.equal(current.prompt, sportV2Interaction?.prompt ?? change.after,
+      `${file}: latest explicitly manifested prompt`);
     interaction.prompt = change.after;
   }
   // 24F permits only removal of answers already equivalent under the frozen runtime.
