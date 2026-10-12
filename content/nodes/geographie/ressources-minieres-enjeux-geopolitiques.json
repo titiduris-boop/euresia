@@ -30,19 +30,19 @@
       "slug": "ressources-minieres-enjeux-geopolitiques-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quelle caractéristique de la répartition des minerais stratégiques peut créer des dépendances entre territoires ?",
+      "prompt": "Certains minerais stratégiques sont extraits surtout dans quelques régions du monde. Comment qualifier leur répartition entre les pays ?",
       "options": [
         {
           "id": "a",
-          "text": "Égale entre tous les États"
+          "text": "Équilibrée"
         },
         {
           "id": "b",
-          "text": "Sans lien avec la géologie"
+          "text": "Uniforme"
         },
         {
           "id": "c",
-          "text": "Recréée instantanément selon la demande"
+          "text": "Égalitaire"
         },
         {
           "id": "d",
@@ -52,30 +52,30 @@
       "solution": {
         "correct_option_id": "d"
       },
-      "correction": "Réponse attendue : Inégale. L’extraction dépend de la géologie, des investissements, des technologies et des règles environnementales. La concentration de certaines étapes de raffinage ou de transformation peut être aussi importante que la localisation des gisements."
+      "correction": "Elle est inégale. La concentration des gisements ou du raffinage peut créer des dépendances entre États."
     },
     {
       "slug": "ressources-minieres-enjeux-geopolitiques-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "La répartition inégale des minerais stratégiques peut créer des dépendances économiques et des rivalités d’approvisionnement.",
+      "prompt": "Un pays peut dépendre de l’étranger pour le raffinage d’un minerai, même s’il possède des gisements.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. L’extraction dépend de la géologie, des investissements, des technologies et des règles environnementales. La concentration de certaines étapes de raffinage ou de transformation peut être aussi importante que la localisation des gisements."
+      "correction": "Vrai. L’extraction et la transformation se font parfois dans des pays différents, ce qui crée plusieurs formes de dépendance."
     },
     {
       "slug": "ressources-minieres-enjeux-geopolitiques-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quelle caractéristique de la répartition des minerais stratégiques peut créer des dépendances d’approvisionnement ?",
+      "prompt": "Si les gisements de minerais sont concentrés dans quelques pays plutôt que répartis partout de la même façon, leur distribution est dite comment ?",
       "solution": {
         "accepted_answers": [
           "Inégale"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Inégale. L’extraction dépend de la géologie, des investissements, des technologies et des règles environnementales. La concentration de certaines étapes de raffinage ou de transformation peut être aussi importante que la localisation des gisements."
+      "correction": "Inégale. Cette concentration peut peser sur l’approvisionnement, les prix et les relations commerciales."
     }
   ],
   "editorial_review": {

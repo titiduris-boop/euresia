@@ -30,7 +30,7 @@
       "slug": "seismes-magnitude-intensite-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quelle mesure décrit les effets d’un séisme à un endroit précis ?",
+      "prompt": "Après un même séisme, les secousses sont ressenties différemment dans deux villes. Quelle mesure décrit leurs effets en chaque lieu ?",
       "options": [
         {
           "id": "a",
@@ -46,36 +46,36 @@
         },
         {
           "id": "d",
-          "text": "Vitesse des plaques"
+          "text": "Distance entre les plaques"
         }
       ],
       "solution": {
         "correct_option_id": "c"
       },
-      "correction": "Réponse attendue : Intensité. Un séisme possède une magnitude déterminée par des mesures instrumentales. L’intensité varie selon la distance à la source, la profondeur, les sols et la vulnérabilité des bâtiments. Un même séisme peut donc avoir des intensités différentes selon les lieux."
+      "correction": "L’intensité. Elle décrit les secousses ou dommages observés localement, contrairement à la magnitude qui caractérise le séisme lui-même."
     },
     {
       "slug": "seismes-magnitude-intensite-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "La magnitude estime la taille physique d’un séisme.",
+      "prompt": "Un séisme possède une magnitude, mais les intensités observées peuvent varier d’un lieu à l’autre.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Un séisme possède une magnitude déterminée par des mesures instrumentales. L’intensité varie selon la distance à la source, la profondeur, les sols et la vulnérabilité des bâtiments. Un même séisme peut donc avoir des intensités différentes selon les lieux."
+      "correction": "Vrai. La distance, le sous-sol et les caractéristiques des constructions modifient les effets ressentis."
     },
     {
       "slug": "seismes-magnitude-intensite-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment appelle-t-on la mesure des effets locaux d’un séisme ?",
+      "prompt": "Après un tremblement de terre, une carte indique des niveaux de secousses différents selon les communes. Quel indicateur est représenté ?",
       "solution": {
         "accepted_answers": [
           "Intensité"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Intensité. Un séisme possède une magnitude déterminée par des mesures instrumentales. L’intensité varie selon la distance à la source, la profondeur, les sols et la vulnérabilité des bâtiments. Un même séisme peut donc avoir des intensités différentes selon les lieux."
+      "correction": "L’intensité. Un même séisme peut produire des effets très différents selon les endroits."
     }
   ],
   "editorial_review": {

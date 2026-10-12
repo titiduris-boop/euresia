@@ -30,19 +30,19 @@
       "slug": "tourisme-masse-impacts-territoires-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quel type de tourisme rassemble beaucoup de visiteurs dans les mêmes lieux et aux mêmes périodes ?",
+      "prompt": "Chaque été, une station balnéaire accueille une foule de visiteurs concentrés dans les mêmes lieux. De quel type de tourisme parle-t-on ?",
       "options": [
         {
           "id": "a",
-          "text": "Tourisme confidentiel"
+          "text": "Tourisme d’affaires"
         },
         {
           "id": "b",
-          "text": "Tourisme individuel isolé"
+          "text": "Tourisme itinérant"
         },
         {
           "id": "c",
-          "text": "Tourisme sans déplacement"
+          "text": "Tourisme hors saison"
         },
         {
           "id": "d",
@@ -52,30 +52,30 @@
       "solution": {
         "correct_option_id": "d"
       },
-      "correction": "Réponse attendue : Tourisme de masse. Le tourisme peut soutenir les emplois et financer des services, mais aussi exercer une pression sur l’eau, les logements, les transports et les écosystèmes. Les effets dépendent de la saisonnalité, de la gouvernance locale et de la répartition des revenus."
+      "correction": "Du tourisme de masse. Une forte concentration de visiteurs peut soutenir l’activité locale, mais aussi saturer certains équipements."
     },
     {
       "slug": "tourisme-masse-impacts-territoires-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Le tourisme de masse rassemble beaucoup de visiteurs dans les mêmes lieux et aux mêmes périodes.",
+      "prompt": "Le tourisme de masse peut créer des emplois tout en accentuant la pression sur l’eau, les transports et les logements.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Le tourisme peut soutenir les emplois et financer des services, mais aussi exercer une pression sur l’eau, les logements, les transports et les écosystèmes. Les effets dépendent de la saisonnalité, de la gouvernance locale et de la répartition des revenus."
+      "correction": "Vrai. Ses effets dépendent notamment du nombre de visiteurs, de la saison et des choix d’aménagement."
     },
     {
       "slug": "tourisme-masse-impacts-territoires-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment appelle-t-on le tourisme qui rassemble beaucoup de visiteurs dans les mêmes lieux et aux mêmes périodes ?",
+      "prompt": "Quel nom donne-t-on à une fréquentation touristique très importante, rassemblée dans les mêmes lieux et aux mêmes périodes ?",
       "solution": {
         "accepted_answers": [
           "Tourisme de masse"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Tourisme de masse. Le tourisme peut soutenir les emplois et financer des services, mais aussi exercer une pression sur l’eau, les logements, les transports et les écosystèmes. Les effets dépendent de la saisonnalité, de la gouvernance locale et de la répartition des revenus."
+      "correction": "Le tourisme de masse. Les défis locaux portent souvent sur les logements, les ressources et la gestion des flux."
     }
   ],
   "editorial_review": {
