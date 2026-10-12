@@ -31,45 +31,45 @@
       "slug": "equateur-hemispheres-qcm",
       "type": "QCM",
       "difficulty": 1,
-      "prompt": "Quels deux hémisphères l’équateur sépare-t-il ?",
+      "prompt": "En traversant l’équateur, on passe entre quelles deux moitiés du globe ?",
       "options": [
         {
           "id": "a",
-          "text": "L'hémisphère Est et l'hémisphère Ouest"
+          "text": "Les hémisphères Est et Ouest"
         },
         {
           "id": "b",
-          "text": "L'hémisphère Nord et l'hémisphère Sud"
+          "text": "Les hémisphères Nord et Sud"
         },
         {
           "id": "c",
-          "text": "Les tropiques et les zones polaires"
+          "text": "Les zones tropicales et polaires"
         },
         {
           "id": "d",
-          "text": "L'Europe et l'Afrique"
+          "text": "Les faces éclairée et sombre"
         }
       ],
       "solution": {
         "correct_option_id": "b"
       },
-      "correction": "L'équateur divise conventionnellement la Terre entre l'hémisphère Nord et l'hémisphère Sud. Il correspond à la latitude 0°."
+      "correction": "Les hémisphères Nord et Sud. Cette ligne imaginaire fait le tour de la Terre à mi-chemin des pôles."
     },
     {
       "slug": "equateur-latitude-zero-vf",
       "type": "TRUE_FALSE",
       "difficulty": 1,
-      "prompt": "L'équateur correspond à la latitude 0°.",
+      "prompt": "Sur une carte, un lieu situé exactement sur l’équateur a une latitude de 0°.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. La latitude de l'équateur est fixée à 0°, et les autres latitudes sont mesurées vers le nord ou vers le sud à partir de cette référence."
+      "correction": "Vrai. La latitude mesure la position au nord ou au sud de cette ligne de référence."
     },
     {
       "slug": "equateur-nom-short",
       "type": "SHORT_ANSWER",
       "difficulty": 1,
-      "prompt": "Comment s'appelle la ligne imaginaire qui sépare la Terre en hémisphères Nord et Sud ?",
+      "prompt": "À Quito, en Équateur, on peut visiter un monument dédié à la latitude zéro. Quelle ligne imaginaire célèbre-t-il ?",
       "solution": {
         "accepted_answers": [
           "équateur",
@@ -77,7 +77,7 @@
           "l equateur"
         ]
       },
-      "correction": "Il s'agit de l'équateur. Cette ligne imaginaire constitue le parallèle de référence et correspond à une latitude de 0°."
+      "correction": "L’équateur. Le monument rappelle cette ligne, sans garantir que son emplacement coïncide exactement avec la latitude zéro."
     }
   ],
   "key_points": [

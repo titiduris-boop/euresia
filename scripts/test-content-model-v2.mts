@@ -38,6 +38,17 @@ const economyV2 = JSON.parse(readFileSync(new URL('../docs/editorial/CULTURE_G_V
 const historyV2 = JSON.parse(readFileSync(new URL('../docs/editorial/CULTURE_G_V2_HISTORICAL_HISTORY_ALLOWLIST.json', import.meta.url), 'utf8'));
 const scienceV2 = JSON.parse(readFileSync(new URL('../docs/editorial/CULTURE_G_V2_HISTORICAL_SCIENCE_ALLOWLIST.json', import.meta.url), 'utf8'));
 const artsV2 = JSON.parse(readFileSync(new URL('../docs/editorial/CULTURE_G_V2_HISTORICAL_ARTS_ALLOWLIST.json', import.meta.url), 'utf8'));
+const geographyV2 = JSON.parse(readFileSync(new URL('../docs/editorial/CULTURE_G_V2_HISTORICAL_GEOGRAPHY_ALLOWLIST.json', import.meta.url), 'utf8'));
+assert.deepEqual(Object.keys(geographyV2).sort(), ['baseCommit','purpose','reviewDate','revisions','schemaVersion']);
+assert.equal(geographyV2.schemaVersion, 2);
+assert.equal(geographyV2.baseCommit, 'bb73a44ba84e0a91b2dee4744ebfc5d4e241c992');
+assert.equal(geographyV2.revisions.length, 8);
+for (const revision of geographyV2.revisions) {
+  assert.deepEqual(Object.keys(revision).sort(), ['after','before','file','knowledgeSlug']);
+  const prior = JSON.parse(execFileSync('git', ['show', `${geographyV2.baseCommit}:${revision.file}`], {encoding:'utf8'}));
+  assert.equal(revision.knowledgeSlug, prior.slug);
+  assert.deepEqual(revision.before, prior.interactions);
+}
 assert.deepEqual(Object.keys(artsV2).sort(), ['baseCommit', 'purpose', 'reviewDate', 'revisions', 'schemaVersion']);
 assert.equal(artsV2.schemaVersion, 2);
 assert.equal(artsV2.baseCommit, 'f8b0511853d116111e49798ee729f83aa075cd1e');
@@ -93,6 +104,7 @@ for (const [prefix, revisions] of [
   ['content/nodes/histoire/', historyV2.revisions],
   ['content/nodes/sciences/', scienceV2.revisions],
   ['content/nodes/arts-culture/', artsV2.revisions],
+  ['content/nodes/geographie/', geographyV2.revisions],
 ] as const) {
   for (const revision of revisions) {
     assert.ok(initialFiles.includes(revision.file), 'V2 amendments apply only to historically protected files');

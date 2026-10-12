@@ -31,7 +31,7 @@
       "slug": "greenwich-longitude-qcm",
       "type": "QCM",
       "difficulty": 1,
-      "prompt": "À quelle longitude correspond le méridien de Greenwich ?",
+      "prompt": "Sur les cartes traditionnelles, quelle longitude sert de point de départ au méridien de Greenwich ?",
       "options": [
         {
           "id": "a",
@@ -39,11 +39,11 @@
         },
         {
           "id": "b",
-          "text": "45° E"
+          "text": "45° est"
         },
         {
           "id": "c",
-          "text": "90° W"
+          "text": "90° ouest"
         },
         {
           "id": "d",
@@ -53,29 +53,29 @@
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Le méridien historique de Greenwich correspond à la longitude 0° et sert de référence aux longitudes est et ouest."
+      "correction": "0°. Greenwich est la référence historique des longitudes ; les systèmes géodésiques modernes utilisent un méridien légèrement décalé."
     },
     {
       "slug": "greenwich-est-ouest-vf",
       "type": "TRUE_FALSE",
       "difficulty": 1,
-      "prompt": "Le méridien de Greenwich sert de référence pour distinguer les longitudes est et ouest.",
+      "prompt": "Une longitude indiquée « est » ou « ouest » se repère par rapport au méridien origine, historiquement celui de Greenwich.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Les longitudes sont mesurées vers l'est ou vers l'ouest à partir du méridien origine historiquement fixé à Greenwich."
+      "correction": "Vrai. La longitude situe un lieu à l’est ou à l’ouest de cette référence, tandis que la latitude le situe au nord ou au sud de l’équateur."
     },
     {
       "slug": "greenwich-ville-short",
       "type": "SHORT_ANSWER",
       "difficulty": 1,
-      "prompt": "Dans quel quartier de Londres se trouve le méridien origine historique ?",
+      "prompt": "Quel quartier de Londres abrite l’Observatoire royal célèbre pour son méridien historique ?",
       "solution": {
         "accepted_answers": [
           "Greenwich"
         ]
       },
-      "correction": "Le méridien origine historique passe par l'Observatoire royal de Greenwich, à Londres."
+      "correction": "Greenwich. Le méridien y a été retenu comme référence internationale en 1884."
     }
   ],
   "key_points": [

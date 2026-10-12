@@ -31,45 +31,45 @@
       "slug": "himalaya-plaques-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quelles plaques sont entrées en collision pour former principalement l’Himalaya ?",
+      "prompt": "Quelle rencontre de plaques a fait naître l’Himalaya, la chaîne où se trouve l’Everest ?",
       "options": [
         {
           "id": "a",
-          "text": "Plaque indienne et plaque eurasienne"
+          "text": "Les plaques indienne et eurasienne"
         },
         {
           "id": "b",
-          "text": "Plaque pacifique et plaque africaine"
+          "text": "Les plaques pacifique et africaine"
         },
         {
           "id": "c",
-          "text": "Plaque antarctique et plaque arabique"
+          "text": "Les plaques antarctique et arabique"
         },
         {
           "id": "d",
-          "text": "Plaque sud-américaine et plaque nord-américaine"
+          "text": "Les plaques sud-américaine et nord-américaine"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "L'Himalaya résulte principalement de la collision entre la plaque indienne et la plaque eurasienne, commencée il y a des dizaines de millions d'années."
+      "correction": "La collision des plaques indienne et eurasienne. Leur rapprochement a comprimé et épaissi la croûte terrestre."
     },
     {
       "slug": "himalaya-tectonique-vf",
       "type": "TRUE_FALSE",
       "difficulty": 3,
-      "prompt": "La formation de l'Himalaya est un exemple de relief créé par la tectonique des plaques.",
+      "prompt": "L’Himalaya continue d’être déformé par le rapprochement des plaques : sa formation n’est pas une histoire complètement terminée.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. La convergence puis la collision entre l'Inde et l'Eurasie ont comprimé et soulevé la croûte, donnant naissance à l'Himalaya."
+      "correction": "Vrai. La collision se poursuit ; les reliefs évoluent aussi sous l’effet de l’érosion."
     },
     {
       "slug": "himalaya-continent-short",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel sous-continent s’est déplacé vers le nord et a heurté l’Eurasie, contribuant à former l’Himalaya ?",
+      "prompt": "Avant de rencontrer l’Eurasie, quel sous-continent a voyagé vers le nord jusqu’à former l’Himalaya ?",
       "solution": {
         "accepted_answers": [
           "inde",
@@ -79,7 +79,7 @@
           "sous continent indien"
         ]
       },
-      "correction": "Il s'agit de l'Inde. Son déplacement vers le nord puis sa collision avec l'Eurasie sont à l'origine de la formation de l'Himalaya."
+      "correction": "L’Inde. Ce déplacement a commencé bien avant la collision, sur des dizaines de millions d’années."
     }
   ],
   "key_points": [

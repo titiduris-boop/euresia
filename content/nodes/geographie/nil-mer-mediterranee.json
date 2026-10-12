@@ -31,7 +31,7 @@
       "slug": "nil-mer-qcm",
       "type": "QCM",
       "difficulty": 1,
-      "prompt": "Dans quelle mer le Nil se jette-t-il ?",
+      "prompt": "Après avoir traversé l’Égypte, dans quelle mer les eaux du Nil arrivent-elles ?",
       "options": [
         {
           "id": "a",
@@ -47,29 +47,29 @@
         },
         {
           "id": "d",
-          "text": "La mer d'Arabie"
+          "text": "La mer d’Arabie"
         }
       ],
       "solution": {
         "correct_option_id": "b"
       },
-      "correction": "Le Nil se jette dans la mer Méditerranée sur la côte égyptienne. Avant son embouchure, il se divise pour former le vaste delta du Nil."
+      "correction": "La Méditerranée. Le fleuve se partage en plusieurs bras dans son delta avant de rejoindre la mer."
     },
     {
       "slug": "nil-direction-vf",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Le Nil s'écoule globalement du sud vers le nord.",
+      "prompt": "Sur une carte d’Afrique, suivre le Nil du Soudan vers l’Égypte revient globalement à aller vers le nord.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Le Nil s'écoule globalement vers le nord à travers le nord-est de l'Afrique avant d'atteindre la Méditerranée en Égypte."
+      "correction": "Vrai. Un fleuve suit la pente du terrain ; il n’est pas obligé de couler vers le sud."
     },
     {
       "slug": "nil-pays-embouchure-short",
       "type": "SHORT_ANSWER",
       "difficulty": 2,
-      "prompt": "Dans quel pays se situe l'embouchure du Nil dans la Méditerranée ?",
+      "prompt": "Dans quel pays se trouve le grand delta du Nil, visible comme un éventail vert sur les images satellites ?",
       "solution": {
         "accepted_answers": [
           "égypte",
@@ -77,7 +77,7 @@
           "l egypte"
         ]
       },
-      "correction": "L'embouchure du Nil se situe en Égypte. Le fleuve y forme un vaste delta avant que ses eaux ne rejoignent la mer Méditerranée."
+      "correction": "L’Égypte. Les terres irriguées du delta contrastent avec les régions désertiques qui l’entourent."
     }
   ],
   "key_points": [

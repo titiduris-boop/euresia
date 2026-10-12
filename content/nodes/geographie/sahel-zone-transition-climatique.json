@@ -31,52 +31,52 @@
       "slug": "sahel-position-qcm",
       "type": "QCM",
       "difficulty": 3,
-      "prompt": "Où se situe principalement le Sahel ?",
+      "prompt": "Entre le Sahara et les savanes plus humides, où trouve-t-on la bande semi-aride appelée Sahel ?",
       "options": [
         {
           "id": "a",
-          "text": "Au sud du Sahara, en zone de transition semi-aride"
+          "text": "Au sud du Sahara"
         },
         {
           "id": "b",
-          "text": "Au cœur de l'Antarctique"
+          "text": "Au nord du Sahara, sur la côte méditerranéenne"
         },
         {
           "id": "c",
-          "text": "Uniquement sur les côtes méditerranéennes"
+          "text": "Au sud du bassin du Congo"
         },
         {
           "id": "d",
-          "text": "Dans l'archipel japonais"
+          "text": "Sur les hauts plateaux d’Afrique australe"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Le Sahel s'étend au sud du Sahara et forme une grande zone de transition semi-aride vers des régions plus humides situées plus au sud."
+      "correction": "Au sud du Sahara. Cette vaste région africaine connaît une longue saison sèche et des pluies saisonnières variables."
     },
     {
       "slug": "sahel-pays-vf",
       "type": "TRUE_FALSE",
       "difficulty": 4,
-      "prompt": "Le Sahel est un pays possédant des frontières politiques précises.",
+      "prompt": "Le Sahel possède une capitale et des frontières fixes, comme un pays.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. Le Sahel est une vaste région bioclimatique qui traverse plusieurs États africains ; ses limites varient selon les critères géographiques utilisés."
+      "correction": "Faux. C’est une région qui traverse plusieurs États. Ses limites dépendent notamment du climat et de la végétation."
     },
     {
       "slug": "sahel-desert-short",
       "type": "SHORT_ANSWER",
       "difficulty": 4,
-      "prompt": "Quel grand désert borde le Sahel au nord ?",
+      "prompt": "Quel désert longe le Sahel sur son bord nord, de l’Afrique de l’Ouest vers l’est du continent ?",
       "solution": {
         "accepted_answers": [
           "Sahara",
           "le Sahara"
         ]
       },
-      "correction": "Le Sahara se situe au nord du Sahel, qui constitue une transition vers des milieux plus humides au sud."
+      "correction": "Le Sahara. Le Sahel assure la transition entre ce désert et des milieux plus humides vers le sud."
     }
   ],
   "key_points": [
