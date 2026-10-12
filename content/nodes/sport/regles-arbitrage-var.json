@@ -30,52 +30,54 @@
       "slug": "regles-arbitrage-var-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Au football, quel sigle désigne l’assistance vidéo à l’arbitrage ?",
+      "prompt": "Au football, dans quel cas l’assistance vidéo à l’arbitrage (VAR) peut-elle intervenir ?",
       "options": [
         {
           "id": "a",
-          "text": "VAR"
+          "text": "Pour vérifier certaines décisions importantes, comme un penalty"
         },
         {
           "id": "b",
-          "text": "GPS"
+          "text": "Pour revoir automatiquement chaque touche"
         },
         {
           "id": "c",
-          "text": "ATP"
+          "text": "Pour remplacer l’arbitre durant tout le match"
         },
         {
           "id": "d",
-          "text": "FIBA"
+          "text": "Pour choisir les joueurs remplaçants"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Réponse attendue : VAR. Au football, l’assistance vidéo à l’arbitrage intervient dans des catégories de décisions définies par le protocole. Elle ne revoit pas automatiquement toute action et la décision finale suit les procédures officielles. D’autres sports utilisent des technologies différentes."
+      "correction": "La VAR peut aider à vérifier certaines décisions importantes, comme un but, un penalty ou un carton rouge direct."
     },
     {
       "slug": "regles-arbitrage-var-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "L’assistance vidéo à l’arbitrage ne permet de revoir que certaines situations de jeu, selon le protocole du sport.",
+      "prompt": "Au football, la VAR intervient seulement dans des situations prévues par le règlement.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Au football, l’assistance vidéo à l’arbitrage intervient dans des catégories de décisions définies par le protocole. Elle ne revoit pas automatiquement toute action et la décision finale suit les procédures officielles. D’autres sports utilisent des technologies différentes."
+      "correction": "Vrai. L’assistance vidéo ne vérifie pas chaque action : elle intervient dans des catégories précises de décisions."
     },
     {
       "slug": "regles-arbitrage-var-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment s’appelle, en trois lettres, l’assistance vidéo à l’arbitrage au football ?",
+      "prompt": "Au football, quel sigle de trois lettres désigne l’assistance vidéo à l’arbitrage ?",
       "solution": {
         "accepted_answers": [
-          "VAR"
+          "VAR",
+          "var",
+          "V.A.R."
         ],
         "answer_kind": "acronym"
       },
-      "correction": "Réponse attendue : VAR. Au football, l’assistance vidéo à l’arbitrage intervient dans des catégories de décisions définies par le protocole. Elle ne revoit pas automatiquement toute action et la décision finale suit les procédures officielles. D’autres sports utilisent des technologies différentes."
+      "correction": "C’est la VAR, pour « Video Assistant Referee », utilisée pour vérifier certaines décisions importantes."
     }
   ],
   "editorial_review": {

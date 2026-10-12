@@ -30,52 +30,55 @@
       "slug": "sport-handicap-inclusion-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quel objectif cherche à rendre la participation sportive équitable en adaptant l’environnement ou les règles ?",
+      "prompt": "Un club accueille ensemble des sportifs avec et sans handicap en adaptant ses activités. Quel objectif poursuit-il ?",
       "options": [
         {
           "id": "a",
-          "text": "Exclusion"
+          "text": "La séparation systématique des pratiquants"
         },
         {
           "id": "b",
-          "text": "Uniformisation sans adaptation"
+          "text": "Le classement uniquement selon le handicap"
         },
         {
           "id": "c",
-          "text": "Ségrégation systématique"
+          "text": "L’exclusion des débutants"
         },
         {
           "id": "d",
-          "text": "Inclusion"
+          "text": "L’inclusion"
         }
       ],
       "solution": {
         "correct_option_id": "d"
       },
-      "correction": "Réponse attendue : Inclusion. Les obstacles peuvent être matériels, économiques, sociaux ou liés à l’information. Les aménagements varient selon l’activité et les besoins des pratiquants ; l’accessibilité des installations et la formation des encadrants sont importantes."
+      "correction": "Il cherche l’inclusion : permettre à chacun de pratiquer une activité sportive dans de bonnes conditions."
     },
     {
       "slug": "sport-handicap-inclusion-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "L’inclusion sportive peut passer par des adaptations des règles, de l’environnement ou des équipements.",
+      "prompt": "En sport, adapter les équipements ou les règles peut aider davantage de personnes à participer.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Les obstacles peuvent être matériels, économiques, sociaux ou liés à l’information. Les aménagements varient selon l’activité et les besoins des pratiquants ; l’accessibilité des installations et la formation des encadrants sont importantes."
+      "correction": "Vrai. Une activité inclusive peut nécessiter du matériel, des aménagements ou un accompagnement adapté."
     },
     {
       "slug": "sport-handicap-inclusion-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment appelle-t-on l’objectif de participation sportive équitable grâce à des adaptations de l’environnement ou des règles ?",
+      "prompt": "Quel mot désigne le fait de rendre une pratique sportive ouverte à tous, avec des adaptations si nécessaire ?",
       "solution": {
         "accepted_answers": [
-          "Inclusion"
+          "Inclusion",
+          "l’inclusion",
+          "inclusion sportive",
+          "l’inclusion sportive"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Inclusion. Les obstacles peuvent être matériels, économiques, sociaux ou liés à l’information. Les aménagements varient selon l’activité et les besoins des pratiquants ; l’accessibilité des installations et la formation des encadrants sont importantes."
+      "correction": "L’inclusion vise à permettre à chacun de participer, quels que soient ses besoins ou son handicap."
     }
   ],
   "editorial_review": {

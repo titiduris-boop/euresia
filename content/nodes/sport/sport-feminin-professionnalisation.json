@@ -30,52 +30,55 @@
       "slug": "sport-feminin-professionnalisation-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Comment appelle-t-on le passage à une pratique sportive rémunérée et organisée comme un métier ?",
+      "prompt": "Lorsqu’un sport permet à ses athlètes d’en faire leur métier, comment appelle-t-on cette évolution ?",
       "options": [
         {
           "id": "a",
-          "text": "Amateurisme"
+          "text": "L’amateurisme"
         },
         {
           "id": "b",
-          "text": "Bénévolat"
+          "text": "Le bénévolat"
         },
         {
           "id": "c",
-          "text": "Professionnalisation"
+          "text": "La professionnalisation"
         },
         {
           "id": "d",
-          "text": "Loisir occasionnel"
+          "text": "Le loisir occasionnel"
         }
       ],
       "solution": {
         "correct_option_id": "c"
       },
-      "correction": "Réponse attendue : Professionnalisation. Les salaires, infrastructures, temps d’antenne et conditions de travail peuvent différer fortement du sport masculin. Les progrès dépendent de la gouvernance, des investissements, des publics et des droits des athlètes. Il faut éviter de généraliser à partir d’une seule discipline."
+      "correction": "C’est la professionnalisation, qui s’accompagne notamment d’emplois rémunérés et d’un cadre de compétition structuré."
     },
     {
       "slug": "sport-feminin-professionnalisation-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Le sport féminin se professionnalise à des rythmes différents selon les disciplines et les pays.",
+      "prompt": "La professionnalisation du sport féminin progresse à des rythmes différents selon les pays et les disciplines.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Les salaires, infrastructures, temps d’antenne et conditions de travail peuvent différer fortement du sport masculin. Les progrès dépendent de la gouvernance, des investissements, des publics et des droits des athlètes. Il faut éviter de généraliser à partir d’une seule discipline."
+      "correction": "Vrai. Les moyens, les revenus et les structures varient beaucoup selon les sports et les pays."
     },
     {
       "slug": "sport-feminin-professionnalisation-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel terme désigne le passage à une pratique sportive rémunérée et organisée comme un métier ?",
+      "prompt": "Comment appelle-t-on le passage d’une pratique sportive amateur à un métier rémunéré ?",
       "solution": {
         "accepted_answers": [
-          "Professionnalisation"
+          "Professionnalisation",
+          "la professionnalisation",
+          "passage au professionnalisme",
+          "professionnalisme"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Professionnalisation. Les salaires, infrastructures, temps d’antenne et conditions de travail peuvent différer fortement du sport masculin. Les progrès dépendent de la gouvernance, des investissements, des publics et des droits des athlètes. Il faut éviter de généraliser à partir d’une seule discipline."
+      "correction": "La professionnalisation permet à des athlètes de vivre de leur pratique, même si les conditions diffèrent selon les disciplines."
     }
   ],
   "editorial_review": {
