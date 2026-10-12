@@ -40,7 +40,7 @@
     {
       "type": "QCM",
       "difficulty": 3,
-      "prompt": "Que désigne principalement le terme « gamelan » ?",
+      "prompt": "En Indonésie, que désigne le mot « gamelan » ?",
       "options": [
         {
           "id": "a",
@@ -62,30 +62,32 @@
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Le gamelan désigne des ensembles et des traditions musicales, notamment à Java et Bali.",
+      "correction": "Un ensemble instrumental, souvent formé de gongs, de métallophones et de tambours, ainsi que sa tradition musicale.",
       "slug": "gamelan-indonesien-rythmes-instruments-qcm"
     },
     {
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Tous les ensembles de gamelan utilisent nécessairement les mêmes instruments et le même accordage.",
+      "prompt": "À Java et à Bali, tous les ensembles de gamelan jouent exactement avec les mêmes instruments.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. Les instruments, les systèmes d’accordage et les pratiques varient selon les régions et les traditions.",
+      "correction": "Faux. Les formations et les styles musicaux varient selon les îles et les traditions.",
       "slug": "gamelan-indonesien-rythmes-instruments-vf"
     },
     {
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "À quel pays les traditions du gamelan de Java et Bali sont-elles associées ?",
+      "prompt": "Dans quel pays peut-on entendre les traditions de gamelan de Java et de Bali ?",
       "solution": {
         "accepted_answers": [
-          "Indonésie"
+          "Indonésie",
+          "l’Indonésie",
+          "en Indonésie"
         ],
         "answer_kind": "name"
       },
-      "correction": "Réponse attendue : Indonésie. Les traditions de gamelan sont particulièrement associées à Java et Bali, mais les ensembles et leurs répertoires diffèrent selon les régions et les communautés. On y trouve fréquemment des gongs, des métallophones, des tambours et parfois des instruments à cordes ou à vent. Les parties peuvent se répondre ou se superposer selon des cycles, avec des instruments qui marquent des repères temporels et d'autres qui développent des motifs plus rapides. Il existe plusieurs systèmes d'accordage et d'organisation mélodique, notamment le sléndro et le pélog dans certaines traditions javanaises et balinaises. Il n'existe donc pas un seul « son du gamelan » uniforme.",
+      "correction": "En Indonésie. Ces ensembles musicaux accompagnent notamment des danses et des spectacles de théâtre.",
       "slug": "gamelan-indonesien-rythmes-instruments-reponse-courte"
     }
   ],

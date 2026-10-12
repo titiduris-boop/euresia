@@ -40,7 +40,7 @@
     {
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Que désigne principalement le terme Bollywood ?",
+      "prompt": "Quand on parle de Bollywood, de quelle industrie du cinéma s’agit-il ?",
       "options": [
         {
           "id": "a",
@@ -62,31 +62,33 @@
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Bollywood désigne principalement l’industrie du cinéma hindi basée à Mumbai.",
+      "correction": "Principalement du cinéma en hindi produit autour de Mumbai. L’Inde possède aussi de nombreuses autres industries du film.",
       "slug": "cinema-bollywood-industrie-codes-qcm"
     },
     {
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Bollywood représente à lui seul toutes les industries cinématographiques de l’Inde.",
+      "prompt": "Tous les films réalisés en Inde appartiennent à Bollywood.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. Le cinéma indien comprend de nombreuses industries linguistiques, comme les cinémas tamoul, télougou, bengali ou malayalam.",
+      "correction": "Faux. Le cinéma indien se décline dans de nombreuses langues et régions, notamment en tamoul et en télougou.",
       "slug": "cinema-bollywood-industrie-codes-vf"
     },
     {
       "type": "SHORT_ANSWER",
       "difficulty": 2,
-      "prompt": "Dans quelle ville l’industrie du cinéma hindi appelée Bollywood est-elle principalement basée ?",
+      "prompt": "Dans quelle ville indienne se trouve le principal centre de l’industrie de Bollywood ?",
       "solution": {
         "accepted_answers": [
           "Mumbai",
-          "Bombay"
+          "Bombay",
+          "à Mumbai",
+          "à Bombay"
         ],
         "answer_kind": "name"
       },
-      "correction": "Réponse attendue : Mumbai. Le mot Bollywood combine Bombay, ancien nom anglais de Mumbai, et Hollywood. Les films commerciaux associés à Bollywood mêlent souvent plusieurs registres — romance, comédie, action, mélodrame — et peuvent intégrer des séquences musicales chorégraphiées. Ces conventions ont évolué : tous les films hindi ne suivent pas la même formule et l’industrie produit aussi des œuvres réalistes, expérimentales ou politiquement engagées. L’Inde possède de nombreuses industries cinématographiques en d’autres langues, notamment tamoule, télougoue, bengalie et malayalam, avec leurs propres histoires et publics. Bollywood est donc une partie importante, mais non exhaustive, du cinéma indien.",
+      "correction": "À Mumbai, anciennement Bombay. Le nom Bollywood combine Bombay et Hollywood.",
       "slug": "cinema-bollywood-industrie-codes-reponse-courte"
     }
   ],

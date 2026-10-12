@@ -46,7 +46,7 @@
     {
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quelle est une fonction fréquente du récitatif dans l’opéra ?",
+      "prompt": "À l’opéra, à quoi sert souvent un récitatif, chanté sur un rythme proche de la parole ?",
       "options": [
         {
           "id": "a",
@@ -68,30 +68,34 @@
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Le récitatif transmet souvent les dialogues et les informations nécessaires à l’évolution de l’action.",
+      "correction": "À faire avancer l’histoire en transmettant dialogues et informations entre les moments musicaux.",
       "slug": "composantes-opera-qcm"
     },
     {
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "L’opéra combine généralement plusieurs arts, notamment la musique, le chant et le théâtre.",
+      "prompt": "Un opéra mêle le chant à des éléments de théâtre et de mise en scène.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. La mise en scène, les décors, les costumes et l’orchestre peuvent aussi contribuer à l’expérience dramatique.",
+      "correction": "Vrai. Musique, interprétation, décors et costumes contribuent ensemble au spectacle.",
       "slug": "composantes-opera-vf"
     },
     {
       "type": "SHORT_ANSWER",
       "difficulty": 2,
-      "prompt": "À l’opéra, quelle forme vocale fait souvent avancer l’action par un chant proche de la parole ?",
+      "prompt": "À l’opéra, comment appelle-t-on le morceau où un personnage chante généralement seul pour exprimer une émotion ?",
       "solution": {
         "accepted_answers": [
-          "Récitatif"
+          "air",
+          "un air",
+          "aria",
+          "une aria",
+          "air d’opéra"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Récitatif. L'opéra associe une histoire jouée sur scène à une partition musicale. Les chanteurs interprètent des rôles, l'orchestre accompagne ou commente l'action, et la mise en scène, les décors, les costumes et les lumières contribuent au spectacle. Parmi les formes vocales, l'air met souvent en valeur un personnage ou une émotion, le récitatif fait avancer l'action par un chant proche de la parole, et les ensembles réunissent plusieurs voix. Les conventions varient selon les périodes et les traditions : l'opéra baroque, l'opéra-comique, le bel canto et le drame musical wagnérien n'organisent pas tous leurs composantes de la même façon.",
+      "correction": "Un air, ou une aria. À la différence du récitatif, il met souvent l’expression musicale au premier plan.",
       "slug": "composantes-opera-reponse-courte"
     }
   ],

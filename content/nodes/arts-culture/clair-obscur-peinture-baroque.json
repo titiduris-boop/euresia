@@ -47,7 +47,7 @@
       "slug": "clair-obscur-peinture-baroque-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel terme désigne le modelé des formes par des contrastes de lumière et d’ombre en peinture ?",
+      "prompt": "En peinture, comment appelle-t-on le jeu de lumière et d’ombre qui donne du relief aux personnages ?",
       "options": [
         {
           "id": "a",
@@ -69,23 +69,23 @@
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Réponse attendue : Clair-obscur. Le clair-obscur désigne le modelé des formes par des transitions entre zones éclairées et zones sombres. Dans la peinture baroque, certains artistes accentuent fortement ce contraste : des personnages émergent d’un fond sombre, les gestes et les visages sont mis en relief, et la lumière semble sélectionner l’action essentielle. Le terme « ténébrisme » est souvent utilisé pour des effets particulièrement marqués, associés notamment à Caravage et à ses héritiers. Ces procédés ne sont toutefois ni propres au Baroque ni identiques chez tous les peintres : le clair-obscur a une histoire plus longue et peut servir des objectifs très différents."
+      "correction": "Le clair-obscur. Les peintres l’utilisent pour faire ressortir les volumes et parfois accentuer le drame."
     },
     {
       "slug": "clair-obscur-peinture-baroque-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Le clair-obscur modèle les volumes grâce aux transitions entre lumière et ombre.",
+      "prompt": "Le clair-obscur utilise les zones éclairées et sombres pour donner une impression de volume.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Les gradations entre zones éclairées et sombres permettent de modeler les volumes et peuvent renforcer l'effet dramatique d'une scène."
+      "correction": "Vrai. Les contrastes et les passages progressifs entre lumière et ombre aident à modeler les formes."
     },
     {
       "slug": "clair-obscur-peinture-baroque-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel peintre italien du Baroque est célèbre pour ses éclairages dramatiques et ses forts contrastes d'ombre et de lumière ?",
+      "prompt": "Quel peintre italien du Baroque est célèbre pour ses scènes dramatiquement éclairées ?",
       "solution": {
         "accepted_answers": [
           "Caravage",
@@ -96,7 +96,7 @@
         ],
         "answer_kind": "name"
       },
-      "correction": "Caravage est connu pour ses éclairages dramatiques et presque théâtraux ; la National Gallery souligne ce trait de ses peintures. Le clair-obscur n'est toutefois pas propre à cet artiste ni au Baroque."
+      "correction": "Le Caravage. Ses personnages surgissent souvent de l’obscurité sous une lumière très contrastée."
     }
   ],
   "editorial_review": {
