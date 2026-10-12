@@ -41,7 +41,7 @@
       "slug": "declaration-universelle-droits-homme-qcm",
       "type": "QCM",
       "difficulty": 3,
-      "prompt": "En quelle année l’Assemblée générale des Nations unies a-t-elle adopté la Déclaration universelle des droits de l’homme ?",
+      "prompt": "Après la Seconde Guerre mondiale, l’ONU adopte la Déclaration universelle des droits de l’homme. En quelle année ?",
       "options": [
         {
           "id": "a",
@@ -63,31 +63,35 @@
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "La Déclaration universelle a été adoptée en 1948."
+      "correction": "1948. Adoptée le 10 décembre à Paris, elle proclame un ensemble de droits pour tous les êtres humains."
     },
     {
       "slug": "declaration-universelle-droits-homme-vf",
       "type": "TRUE_FALSE",
       "difficulty": 3,
-      "prompt": "La Déclaration universelle des droits de l’homme a inspiré des traités qui imposent des obligations aux États qui les ont ratifiés.",
+      "prompt": "La Déclaration universelle a servi de référence à des traités qui, eux, imposent des obligations juridiques aux États qui les ratifient.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. L’ONU indique qu’elle a inspiré un ensemble de traités juridiquement contraignants."
+      "correction": "Vrai. La Déclaration n’est pas elle-même un traité ; elle a notamment inspiré les deux pactes internationaux adoptés en 1966."
     },
     {
       "slug": "declaration-universelle-droits-homme-short",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quelle organisation a adopté la Déclaration universelle des droits de l’homme ?",
+      "prompt": "Sous l’égide de quelle organisation internationale la Déclaration universelle a-t-elle été adoptée à Paris en 1948 ?",
       "solution": {
         "accepted_answers": [
           "l’Assemblée générale des Nations unies",
           "Assemblée générale de l’ONU",
-          "les Nations unies"
+          "les Nations unies",
+          "ONU",
+          "l’ONU",
+          "Nations unies",
+          "Organisation des Nations unies"
         ]
       },
-      "correction": "Elle a été adoptée par l’Assemblée générale des Nations unies."
+      "correction": "Les Nations unies. C’est leur Assemblée générale qui l’a adoptée."
     }
   ],
   "editorial_review": {

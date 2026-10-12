@@ -36,7 +36,7 @@
       "slug": "commission-europeenne-propose-lois-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quelle institution de l’UE prépare et propose généralement un nouveau texte législatif ?",
+      "prompt": "L’Union européenne veut préparer une nouvelle législation. Quelle institution présente généralement la proposition de départ ?",
       "options": [
         {
           "id": "a",
@@ -44,45 +44,48 @@
         },
         {
           "id": "b",
-          "text": "La Cour européenne des droits de l’homme"
+          "text": "Le Conseil européen"
         },
         {
           "id": "c",
-          "text": "La Banque centrale européenne pour toutes les politiques"
+          "text": "La Banque centrale européenne"
         },
         {
           "id": "d",
-          "text": "Le Comité international olympique"
+          "text": "La Cour de justice de l’Union européenne"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "La Commission a généralement le droit d’initiative : elle prépare et présente les propositions de loi."
+      "correction": "La Commission européenne. Elle dispose en général du droit d’initiative ; proposer le texte ne signifie pas l’adopter seule."
     },
     {
       "slug": "commission-europeenne-propose-lois-vf",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Dans la procédure législative ordinaire, la Commission adopte seule sa proposition comme loi de l’UE.",
+      "prompt": "Dans la procédure législative ordinaire, une proposition de la Commission devient une loi européenne dès que la Commission l’approuve.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. Le Parlement européen et le Conseil de l’Union européenne examinent la proposition et doivent généralement convenir du texte."
+      "correction": "Faux. Le Parlement européen et le Conseil de l’Union européenne doivent adopter le texte ; ils peuvent aussi le modifier."
     },
     {
       "slug": "commission-europeenne-propose-lois-short",
       "type": "SHORT_ANSWER",
       "difficulty": 2,
-      "prompt": "Quelles deux institutions adoptent généralement ensemble les lois proposées par la Commission ?",
+      "prompt": "Dans la procédure ordinaire de l’Union, quels deux acteurs doivent s’accorder pour adopter un texte proposé par la Commission ?",
       "solution": {
         "accepted_answers": [
           "le Parlement européen et le Conseil de l’Union européenne",
           "Parlement européen et Conseil de l’Union européenne",
-          "le Parlement et le Conseil de l’Union européenne"
+          "le Parlement et le Conseil de l’Union européenne",
+          "Parlement européen et Conseil de l’UE",
+          "Conseil de l’Union européenne et Parlement européen",
+          "le Conseil de l’Union européenne et le Parlement européen"
         ]
       },
-      "correction": "Dans la procédure ordinaire, le Parlement européen et le Conseil de l’Union européenne adoptent ensemble le texte."
+      "correction": "Le Parlement européen et le Conseil de l’Union européenne. Le Conseil réunit les ministres des États membres, et non leurs chefs d’État ou de gouvernement."
     }
   ],
   "editorial_review": {

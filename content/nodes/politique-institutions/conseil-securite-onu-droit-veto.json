@@ -36,45 +36,45 @@
       "slug": "conseil-securite-onu-droit-veto-qcm",
       "type": "QCM",
       "difficulty": 4,
-      "prompt": "Que peut provoquer le vote négatif d’un membre permanent sur une résolution de fond ?",
+      "prompt": "Au Conseil de sécurité de l’ONU, une résolution de fond reçoit assez de voix favorables, mais un membre permanent vote contre. Quel effet son veto peut-il avoir ?",
       "options": [
         {
           "id": "a",
-          "text": "Il peut empêcher l’adoption de la résolution"
+          "text": "Empêcher l’adoption de la résolution"
         },
         {
           "id": "b",
-          "text": "Il transforme automatiquement la résolution en recommandation"
+          "text": "Déclencher automatiquement un vote de l’Assemblée générale"
         },
         {
           "id": "c",
-          "text": "Il retire son siège au membre permanent"
+          "text": "Imposer un second vote sans droit de veto"
         },
         {
           "id": "d",
-          "text": "Il annule les votes de tous les autres organes de l’ONU"
+          "text": "Suspendre seulement l’application pendant un mois"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Le vote négatif d’un permanent bloque une décision non procédurale du Conseil de sécurité."
+      "correction": "Empêcher l’adoption de la résolution. Le veto porte sur les décisions de fond, pas sur les questions procédurales."
     },
     {
       "slug": "conseil-securite-onu-droit-veto-vf",
       "type": "TRUE_FALSE",
       "difficulty": 4,
-      "prompt": "L’abstention d’un membre permanent bloque à elle seule une résolution non procédurale.",
+      "prompt": "Pour une résolution de fond, l’abstention d’un membre permanent équivaut à un veto.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. L’abstention n’est pas un veto ; l’adoption reste possible si les voix favorables requises sont réunies."
+      "correction": "Faux. Une abstention ne bloque pas à elle seule l’adoption, contrairement à un vote négatif ; les autres conditions de vote doivent être remplies."
     },
     {
       "slug": "conseil-securite-onu-droit-veto-short",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Combien de membres permanents siègent au Conseil de sécurité de l’ONU ?",
+      "prompt": "Le Conseil de sécurité compte quinze membres. Combien ont un siège permanent ?",
       "solution": {
         "accepted_answers": [
           "cinq",
@@ -82,7 +82,7 @@
           "cinq membres"
         ]
       },
-      "correction": "Le Conseil de sécurité comprend cinq membres permanents et dix membres élus."
+      "correction": "Cinq. Les dix autres sont élus pour deux ans."
     }
   ],
   "editorial_review": {

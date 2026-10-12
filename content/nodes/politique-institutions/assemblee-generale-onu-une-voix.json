@@ -50,45 +50,45 @@
       "slug": "assemblee-generale-onu-une-voix-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "À l’Assemblée générale de l’ONU, combien de voix possède chaque pays membre ?",
+      "prompt": "À l’Assemblée générale de l’ONU, quel poids a le vote d’un petit pays par rapport à celui d’un grand pays ?",
       "options": [
         {
           "id": "a",
-          "text": "Selon la population de chaque membre"
+          "text": "Il dépend de sa population"
         },
         {
           "id": "b",
-          "text": "Selon le produit intérieur brut de chaque membre"
+          "text": "Il dépend de son PIB"
         },
         {
           "id": "c",
-          "text": "Selon la contribution financière de chaque membre"
+          "text": "Il dépend de sa contribution financière"
         },
         {
           "id": "d",
-          "text": "Une voix par membre"
+          "text": "Une voix, comme chaque autre membre"
         }
       ],
       "solution": {
         "correct_option_id": "d"
       },
-      "correction": "L’article 18 attribue une voix à chaque membre. La population, le PIB et la contribution financière ne servent pas à pondérer ces voix."
+      "correction": "Chaque membre a une voix. Ni sa population ni sa contribution financière ne donnent de voix supplémentaires."
     },
     {
       "slug": "assemblee-generale-onu-une-voix-vf",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "À l’Assemblée générale de l’ONU, les décisions sur les questions importantes requièrent les deux tiers des membres présents et votants.",
+      "prompt": "Pour les questions importantes, l’Assemblée générale de l’ONU doit réunir les deux tiers des membres présents et votants.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. L’article 18 fixe ce seuil pour les questions importantes. Il concerne les membres présents et votants, pas automatiquement tous les membres de l’ONU."
+      "correction": "Vrai. C’est notamment le cas pour certaines décisions concernant la paix, le budget ou l’admission de membres ; les abstentions ne comptent pas comme votes exprimés."
     },
     {
       "slug": "assemblee-generale-onu-une-voix-short",
       "type": "SHORT_ANSWER",
       "difficulty": 2,
-      "prompt": "Hors questions importantes, quelle majorité faut-il parmi les membres présents et votants pour décider à l’Assemblée générale de l’ONU ?",
+      "prompt": "Pour une décision ordinaire à l’Assemblée générale de l’ONU, hors questions importantes, quelle majorité des présents et votants suffit ?",
       "solution": {
         "accepted_answers": [
           "majorité",
@@ -101,7 +101,7 @@
           "la majorité des présents et votants"
         ]
       },
-      "correction": "Pour les autres questions, la majorité des membres présents et votants suffit. Le seuil des deux tiers est réservé aux questions importantes."
+      "correction": "La majorité simple. Les voix favorables doivent dépasser la moitié des votes exprimés."
     }
   ],
   "editorial_review": {

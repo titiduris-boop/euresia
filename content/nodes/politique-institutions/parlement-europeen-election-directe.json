@@ -40,7 +40,7 @@
       "slug": "parlement-europeen-election-directe-qcm",
       "type": "QCM",
       "difficulty": 1,
-      "prompt": "Quelle institution de l’Union européenne est élue directement par les électeurs ?",
+      "prompt": "Lors des élections européennes, quelle institution les citoyens de l’Union élisent-ils directement ?",
       "options": [
         {
           "id": "a",
@@ -56,29 +56,29 @@
         },
         {
           "id": "d",
-          "text": "Le Conseil de l’Union européenne"
+          "text": "La Cour de justice de l’Union européenne"
         }
       ],
       "solution": {
         "correct_option_id": "c"
       },
-      "correction": "Les électeurs élisent directement les députés du Parlement européen. Il s’agit de leur représentation parlementaire à l’échelle de l’Union."
+      "correction": "Le Parlement européen. Les députés européens représentent les citoyens ; les gouvernements siègent au Conseil de l’Union européenne."
     },
     {
       "slug": "parlement-europeen-election-directe-vf",
       "type": "TRUE_FALSE",
       "difficulty": 1,
-      "prompt": "Les premières élections directes du Parlement européen ont eu lieu en 1979.",
+      "prompt": "Les premières élections du Parlement européen au suffrage universel direct remontent à 1979.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Le Parlement européen est élu directement depuis les élections de 1979."
+      "correction": "Vrai. Avant cette date, ses membres étaient désignés par les parlements nationaux."
     },
     {
       "slug": "parlement-europeen-election-directe-short",
       "type": "SHORT_ANSWER",
       "difficulty": 1,
-      "prompt": "Combien d’années séparent deux élections européennes ordinaires ?",
+      "prompt": "Sauf situation exceptionnelle, les électeurs retrouvent les urnes pour les élections européennes tous les combien d’années ?",
       "solution": {
         "accepted_answers": [
           "5",
@@ -91,7 +91,7 @@
           "tous les 5 ans"
         ]
       },
-      "correction": "Les élections ont lieu tous les cinq ans : cette durée est le rythme ordinaire du renouvellement parlementaire."
+      "correction": "Tous les cinq ans. C’est la durée du mandat ordinaire des députés européens."
     }
   ],
   "editorial_review": {
