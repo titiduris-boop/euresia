@@ -30,52 +30,54 @@
       "slug": "renaissance-humanisme-imprimerie-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quel courant de la Renaissance encourage l’étude critique des textes ?",
+      "prompt": "Quelle démarche est au cœur de l’humanisme de la Renaissance ?",
       "options": [
         {
           "id": "a",
-          "text": "Romantisme"
+          "text": "Rejeter l’étude des langues anciennes"
         },
         {
           "id": "b",
-          "text": "Humanisme"
+          "text": "Relire les textes antiques pour enrichir le savoir et la réflexion"
         },
         {
           "id": "c",
-          "text": "Positivisme"
+          "text": "Limiter le savoir aux techniques militaires"
         },
         {
           "id": "d",
-          "text": "Surréalisme"
+          "text": "Remplacer les livres par la seule tradition orale"
         }
       ],
       "solution": {
         "correct_option_id": "b"
       },
-      "correction": "Réponse attendue : Humanisme. Le mouvement se développe d’abord dans plusieurs cités italiennes avant de se diffuser diversement en Europe. L’humanisme philologique encourage l’étude critique des textes. L’imprimerie, les mécènes et les échanges contribuent à la circulation des idées."
+      "correction": "Relire les textes antiques pour enrichir le savoir et la réflexion. Les humanistes comparent les textes et cherchent à mieux les comprendre."
     },
     {
       "slug": "renaissance-humanisme-imprimerie-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "La Renaissance valorise notamment l’étude des textes antiques et les capacités humaines.",
+      "prompt": "L’imprimerie aide les idées de la Renaissance à circuler en Europe.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Le mouvement se développe d’abord dans plusieurs cités italiennes avant de se diffuser diversement en Europe. L’humanisme philologique encourage l’étude critique des textes. L’imprimerie, les mécènes et les échanges contribuent à la circulation des idées."
+      "correction": "Vrai. La multiplication des livres facilite la diffusion des textes et les échanges intellectuels."
     },
     {
       "slug": "renaissance-humanisme-imprimerie-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment s’appelle le courant de la Renaissance qui encourage l’étude critique des textes ?",
+      "prompt": "Dans quel pays actuel se trouvent Florence et les autres grands foyers des débuts de la Renaissance européenne ?",
       "solution": {
         "accepted_answers": [
-          "Humanisme"
+          "Italie",
+          "l’Italie",
+          "en Italie"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Humanisme. Le mouvement se développe d’abord dans plusieurs cités italiennes avant de se diffuser diversement en Europe. L’humanisme philologique encourage l’étude critique des textes. L’imprimerie, les mécènes et les échanges contribuent à la circulation des idées."
+      "correction": "L’Italie. Plusieurs cités italiennes jouent un rôle majeur avant la diffusion de la Renaissance ailleurs en Europe."
     }
   ],
   "editorial_review": {

@@ -30,52 +30,53 @@
       "slug": "reforme-protestante-causes-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quel réformateur est associé aux critiques religieuses de 1517 ?",
+      "prompt": "Quelle pratique Luther critique-t-il dans ses thèses de 1517 ?",
       "options": [
         {
           "id": "a",
-          "text": "Martin Luther"
+          "text": "La vente des indulgences"
         },
         {
           "id": "b",
-          "text": "Jean Calvin"
+          "text": "La construction des cathédrales gothiques"
         },
         {
           "id": "c",
-          "text": "Érasme"
+          "text": "Le baptême des nouveau-nés"
         },
         {
           "id": "d",
-          "text": "Thomas More"
+          "text": "L’usage de l’orgue dans les églises"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Réponse attendue : Martin Luther. Les critiques de Martin Luther à partir de 1517 s’inscrivent dans des débats théologiques plus anciens, dans le contexte de l’imprimerie et des pouvoirs politiques. D’autres réformateurs développent des doctrines distinctes. La rupture religieuse entraîne conflits, réorganisations institutionnelles et transformations culturelles."
+      "correction": "La vente des indulgences. Il conteste les promesses faites aux fidèles à propos des peines liées à leurs péchés."
     },
     {
       "slug": "reforme-protestante-causes-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Au XVIe siècle, la Réforme conduit à la formation de plusieurs traditions protestantes.",
+      "prompt": "La Réforme du XVIe siècle donne naissance à plusieurs courants protestants.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Les critiques de Martin Luther à partir de 1517 s’inscrivent dans des débats théologiques plus anciens, dans le contexte de l’imprimerie et des pouvoirs politiques. D’autres réformateurs développent des doctrines distinctes. La rupture religieuse entraîne conflits, réorganisations institutionnelles et transformations culturelles."
+      "correction": "Vrai. Luther et d’autres réformateurs développent des traditions distinctes, avec des différences de doctrine."
     },
     {
       "slug": "reforme-protestante-causes-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Qui est le réformateur associé aux critiques religieuses de 1517 ?",
+      "prompt": "Quel moine allemand devient une figure majeure de la Réforme après ses critiques de 1517 ?",
       "solution": {
         "accepted_answers": [
-          "Martin Luther"
+          "Martin Luther",
+          "Luther"
         ],
         "answer_kind": "name"
       },
-      "correction": "Réponse attendue : Martin Luther. Les critiques de Martin Luther à partir de 1517 s’inscrivent dans des débats théologiques plus anciens, dans le contexte de l’imprimerie et des pouvoirs politiques. D’autres réformateurs développent des doctrines distinctes. La rupture religieuse entraîne conflits, réorganisations institutionnelles et transformations culturelles."
+      "correction": "Martin Luther. Ses écrits alimentent une rupture durable au sein du christianisme occidental."
     }
   ],
   "editorial_review": {
