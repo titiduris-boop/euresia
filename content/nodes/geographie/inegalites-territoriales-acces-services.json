@@ -30,7 +30,7 @@
       "slug": "inegalites-territoriales-acces-services-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Comment qualifie-t-on les inégalités d’accès aux soins ou aux transports liées au lieu de vie ?",
+      "prompt": "Comment qualifie-t-on les inégalités qui dépendent du lieu où l’on habite, par exemple pour l’accès aux soins ?",
       "options": [
         {
           "id": "a",
@@ -52,30 +52,34 @@
       "solution": {
         "correct_option_id": "b"
       },
-      "correction": "Réponse attendue : Territoriales. La distance, les revenus, les infrastructures, la densité et les politiques publiques influencent l’accès réel. Un service proche géographiquement peut rester difficile d’accès sans transport adapté ou pour les personnes à mobilité réduite."
+      "correction": "Des inégalités territoriales. La distance et les équipements disponibles varient d’une région à l’autre."
     },
     {
       "slug": "inegalites-territoriales-acces-services-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Le lieu de vie peut créer des inégalités d’accès aux services publics.",
+      "prompt": "Vivre loin des transports et des hôpitaux peut réduire l’accès de certains habitants aux services.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. La distance, les revenus, les infrastructures, la densité et les politiques publiques influencent l’accès réel. Un service proche géographiquement peut rester difficile d’accès sans transport adapté ou pour les personnes à mobilité réduite."
+      "correction": "Vrai. Le lieu de résidence joue souvent sur les possibilités de déplacement et de soins."
     },
     {
       "slug": "inegalites-territoriales-acces-services-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel adjectif désigne les inégalités d’accès aux services liées au lieu de vie ?",
+      "prompt": "Comment appelle-t-on couramment une zone où il est particulièrement difficile de trouver un médecin ?",
       "solution": {
         "accepted_answers": [
-          "Territoriales"
+          "désert médical",
+          "un désert médical",
+          "desert medical",
+          "zone sous-dotée en médecins",
+          "zone sous dotée en médecins"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Territoriales. La distance, les revenus, les infrastructures, la densité et les politiques publiques influencent l’accès réel. Un service proche géographiquement peut rester difficile d’accès sans transport adapté ou pour les personnes à mobilité réduite."
+      "correction": "Un désert médical. L’expression désigne les territoires insuffisamment pourvus en professionnels de santé."
     }
   ],
   "editorial_review": {

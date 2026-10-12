@@ -43,7 +43,7 @@
       "slug": "fleuves-transfrontaliers-enjeux-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quel principe encadre l’usage d’un cours d’eau partagé entre plusieurs États, selon la Convention de l’ONU de 1997 ?",
+      "prompt": "Deux pays utilisent le même fleuve. Quel principe doit guider le partage de son eau ?",
       "options": [
         {
           "id": "a",
@@ -65,30 +65,34 @@
       "solution": {
         "correct_option_id": "c"
       },
-      "correction": "L’article 5 de la Convention de 1997 pose l’utilisation équitable et raisonnable des cours d’eau internationaux."
+      "correction": "Une utilisation équitable et raisonnable : il faut considérer les besoins et les conséquences pour les pays concernés."
     },
     {
       "slug": "fleuves-transfrontaliers-enjeux-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : un État situé en amont peut utiliser un cours d’eau partagé sans prendre en compte les risques de dommages significatifs en aval.",
+      "prompt": "Un pays situé à la source d’un fleuve peut toujours l’utiliser sans tenir compte des pays en aval.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. Les articles 5 et 7 de la Convention de 1997 prévoient notamment l’utilisation équitable et raisonnable et la prévention des dommages significatifs."
+      "correction": "Faux. La coopération internationale prévoit notamment de prévenir les dommages importants aux autres États."
     },
     {
       "slug": "fleuves-transfrontaliers-enjeux-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel adjectif qualifie un fleuve qui traverse ou borde plusieurs États ?",
+      "prompt": "Comment appelle-t-on un fleuve qui traverse ou longe plusieurs pays ?",
       "solution": {
         "accepted_answers": [
-          "Transfrontalier"
+          "transfrontalier",
+          "fleuve transfrontalier",
+          "un fleuve transfrontalier",
+          "international",
+          "fleuve international"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Transfrontalier. Les États en amont peuvent influencer le débit et la qualité de l’eau en aval par des barrages, prélèvements ou rejets. Ces effets peuvent créer des tensions, mais aussi encourager des accords, des commissions et le partage de données. Le droit international met notamment en avant l’utilisation équitable et raisonnable des cours d’eau internationaux et la prévention des dommages significatifs."
+      "correction": "Un fleuve transfrontalier. L’usage de ses eaux peut nécessiter des accords entre États."
     }
   ],
   "editorial_review": {

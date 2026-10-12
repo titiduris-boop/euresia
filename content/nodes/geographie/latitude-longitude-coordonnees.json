@@ -31,7 +31,7 @@
       "slug": "latitude-longitude-coordonnees-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quelle coordonnée situe un point au nord ou au sud de l’équateur ?",
+      "prompt": "Sur un globe terrestre, quelle coordonnée indique si vous êtes au nord ou au sud de l’équateur ?",
       "options": [
         {
           "id": "a",
@@ -53,32 +53,33 @@
       "solution": {
         "correct_option_id": "c"
       },
-      "correction": "Réponse attendue : Latitude. La latitude est un angle mesuré depuis l’équateur, de 0° à 90° vers le nord ou le sud. La longitude est mesurée depuis le méridien de Greenwich, vers l’est ou l’ouest jusqu’à 180°. Ensemble, elles localisent un point sur le globe. Pour une localisation précise, il faut aussi connaître le format des coordonnées et le système de référence employé."
+      "correction": "La latitude. Elle se mesure en degrés vers le nord ou le sud."
     },
     {
       "slug": "latitude-longitude-coordonnees-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : le méridien de Greenwich sert de référence à la latitude zéro.",
+      "prompt": "Le méridien de Greenwich correspond à zéro degré de latitude.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. L’équateur est le parallèle de latitude zéro ; le méridien de Greenwich sert de référence traditionnelle à la longitude zéro."
+      "correction": "Faux. Il correspond à zéro degré de longitude ; la latitude zéro est celle de l’équateur."
     },
     {
       "slug": "latitude-longitude-coordonnees-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel méridien est traditionnellement la référence internationale de la longitude zéro ?",
+      "prompt": "Quel méridien sert de référence internationale pour mesurer la longitude ?",
       "solution": {
         "accepted_answers": [
           "Greenwich",
           "méridien de Greenwich",
-          "le méridien de Greenwich"
+          "le méridien de Greenwich",
+          "prime méridien"
         ],
         "answer_kind": "term"
       },
-      "correction": "Le méridien de Greenwich sert traditionnellement de référence à la longitude 0° ; l’équateur correspond à la latitude 0°."
+      "correction": "Le méridien de Greenwich, qui correspond à 0° de longitude."
     }
   ],
   "editorial_review": {
