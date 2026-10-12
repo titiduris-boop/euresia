@@ -44,45 +44,45 @@
       "slug": "quatre-nages-individuel-ordre-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Dans quel ordre nage-t-on les quatre nages en individuel ?",
+      "prompt": "En natation, par quelle nage commence une épreuve individuelle de quatre nages ?",
       "options": [
         {
           "id": "a",
-          "text": "Dos → brasse → papillon → nage libre"
+          "text": "Le dos"
         },
         {
           "id": "b",
-          "text": "Papillon → dos → brasse → nage libre"
+          "text": "Le papillon"
         },
         {
           "id": "c",
-          "text": "Papillon → brasse → dos → nage libre"
+          "text": "La brasse"
         },
         {
           "id": "d",
-          "text": "Brasse → dos → papillon → nage libre"
+          "text": "La nage libre"
         }
       ],
       "solution": {
         "correct_option_id": "b"
       },
-      "correction": "Le papillon ouvre l’épreuve individuelle, suivi du dos, de la brasse et de la nage libre. L’ordre dos, brasse, papillon, nage libre appartient au relais."
+      "correction": "Par le papillon. En individuel, on enchaîne papillon, dos, brasse et nage libre."
     },
     {
       "slug": "quatre-nages-individuel-ordre-vf",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Le quatre nages individuel et le relais quatre nages commencent tous deux par le dos.",
+      "prompt": "Au quatre nages individuel, la première nage est le dos, comme dans le relais quatre nages.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. L’individuel commence par le papillon, tandis que le relais commence par le dos."
+      "correction": "Faux. L’individuel commence par le papillon ; c’est le relais quatre nages qui commence par le dos."
     },
     {
       "slug": "quatre-nages-individuel-ordre-short",
       "type": "SHORT_ANSWER",
       "difficulty": 2,
-      "prompt": "En quatre nages individuel, quelle fraction de la distance totale parcourt-on dans chaque nage ?",
+      "prompt": "Dans une course individuelle de quatre nages, quelle part de la distance représente chaque nage ?",
       "solution": {
         "accepted_answers": [
           "un quart",
@@ -95,7 +95,7 @@
           "vingt-cinq pour cent"
         ]
       },
-      "correction": "Chaque nage couvre un quart de la distance : les quatre parties sont de longueur égale."
+      "correction": "Chaque nage occupe un quart de la distance totale. Les quatre portions ont la même longueur."
     }
   ],
   "editorial_review": {

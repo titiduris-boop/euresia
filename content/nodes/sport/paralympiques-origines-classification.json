@@ -30,52 +30,55 @@
       "slug": "paralympiques-origines-classification-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Aux Jeux paralympiques, quel système regroupe les athlètes selon les effets de leur handicap dans le sport pratiqué ?",
+      "prompt": "Aux Jeux paralympiques, comment organise-t-on les catégories pour rendre la compétition plus équitable ?",
       "options": [
         {
           "id": "a",
-          "text": "Classement général"
+          "text": "Selon l’ordre d’inscription des athlètes"
         },
         {
           "id": "b",
-          "text": "Classification sportive"
+          "text": "Grâce à une classification propre à chaque sport"
         },
         {
           "id": "c",
-          "text": "Tirage au sort"
+          "text": "Par un tirage au sort indépendant du sport"
         },
         {
           "id": "d",
-          "text": "Sélection par nationalité"
+          "text": "Uniquement selon la nationalité"
         }
       ],
       "solution": {
         "correct_option_id": "b"
       },
-      "correction": "Réponse attendue : Classification sportive. La classification sportive vise à limiter l’impact des types et degrés de handicap admissibles sur le résultat, selon des critères propres à chaque sport. Elle ne classe pas les athlètes selon leur valeur humaine et reste un système technique susceptible d’évoluer."
+      "correction": "La classification sportive prend en compte l’incidence du handicap dans chaque discipline, afin de rapprocher les conditions de compétition."
     },
     {
       "slug": "paralympiques-origines-classification-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Les catégories paralympiques visent à rendre la compétition équitable.",
+      "prompt": "Aux Jeux paralympiques, les catégories cherchent à réduire l’influence du handicap sur le résultat sportif.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. La classification sportive vise à limiter l’impact des types et degrés de handicap admissibles sur le résultat, selon des critères propres à chaque sport. Elle ne classe pas les athlètes selon leur valeur humaine et reste un système technique susceptible d’évoluer."
+      "correction": "Vrai. La classification suit des critères spécifiques à chaque discipline pour favoriser une compétition équitable."
     },
     {
       "slug": "paralympiques-origines-classification-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment s’appelle le système qui répartit les athlètes paralympiques selon les effets de leur handicap dans leur sport ?",
+      "prompt": "Comment appelle-t-on le système qui répartit les athlètes en catégories aux Jeux paralympiques ?",
       "solution": {
         "accepted_answers": [
-          "Classification sportive"
+          "Classification sportive",
+          "la classification sportive",
+          "classification",
+          "le système de classification sportive"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Classification sportive. La classification sportive vise à limiter l’impact des types et degrés de handicap admissibles sur le résultat, selon des critères propres à chaque sport. Elle ne classe pas les athlètes selon leur valeur humaine et reste un système technique susceptible d’évoluer."
+      "correction": "C’est la classification sportive. Elle repose sur les conséquences du handicap dans le sport pratiqué."
     }
   ],
   "editorial_review": {

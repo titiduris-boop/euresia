@@ -30,52 +30,53 @@
       "slug": "recuperation-sommeil-performance-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quelle période quotidienne de repos aide à récupérer et à apprendre des gestes ?",
+      "prompt": "Qu’est-ce qui aide le corps à récupérer et le cerveau à retenir les gestes appris pendant le sport ?",
       "options": [
         {
           "id": "a",
-          "text": "Veille prolongée"
+          "text": "Rester éveillé plus longtemps"
         },
         {
           "id": "b",
-          "text": "Compétition"
+          "text": "Enchaîner les compétitions"
         },
         {
           "id": "c",
-          "text": "Surcharge"
+          "text": "Supprimer les jours de repos"
         },
         {
           "id": "d",
-          "text": "Sommeil"
+          "text": "Dormir suffisamment"
         }
       ],
       "solution": {
         "correct_option_id": "d"
       },
-      "correction": "Réponse attendue : Sommeil. Les besoins varient selon l’âge, la charge d’entraînement et les individus. Le sommeil insuffisant peut altérer attention, humeur et capacité de récupération. Les stratégies doivent considérer régularité, environnement et contraintes de vie plutôt que rechercher une seule durée universelle."
+      "correction": "Le sommeil participe à la récupération physique et à la consolidation des apprentissages moteurs."
     },
     {
       "slug": "recuperation-sommeil-performance-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Le sommeil aide à la récupération physique.",
+      "prompt": "Bien dormir aide aussi les sportifs à récupérer après l’effort.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Les besoins varient selon l’âge, la charge d’entraînement et les individus. Le sommeil insuffisant peut altérer attention, humeur et capacité de récupération. Les stratégies doivent considérer régularité, environnement et contraintes de vie plutôt que rechercher une seule durée universelle."
+      "correction": "Vrai. Le sommeil contribue notamment à la récupération et à la vigilance."
     },
     {
       "slug": "recuperation-sommeil-performance-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment s’appelle la période quotidienne de repos qui aide à récupérer et à apprendre des gestes ?",
+      "prompt": "Comment appelle-t-on la période de repos nocturne indispensable à la récupération ?",
       "solution": {
         "accepted_answers": [
-          "Sommeil"
+          "Sommeil",
+          "le sommeil"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Sommeil. Les besoins varient selon l’âge, la charge d’entraînement et les individus. Le sommeil insuffisant peut altérer attention, humeur et capacité de récupération. Les stratégies doivent considérer régularité, environnement et contraintes de vie plutôt que rechercher une seule durée universelle."
+      "correction": "Le sommeil joue un rôle essentiel dans la récupération et la mémorisation des gestes."
     }
   ],
   "editorial_review": {
