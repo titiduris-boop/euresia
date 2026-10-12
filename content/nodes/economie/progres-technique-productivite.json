@@ -47,52 +47,57 @@
       "slug": "progres-technique-productivite-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quel indicateur peut augmenter si l’on produit davantage avec autant de travail et de capital ?",
+      "prompt": "Une usine fabrique davantage d’objets grâce à une machine plus efficace, sans augmenter les heures travaillées. Qu’est-ce qui progresse ?",
       "options": [
         {
           "id": "a",
-          "text": "Productivité"
+          "text": "Sa productivité"
         },
         {
           "id": "b",
-          "text": "Inflation"
+          "text": "Forcément l’inflation"
         },
         {
           "id": "c",
-          "text": "Chômage"
+          "text": "Automatiquement le chômage"
         },
         {
           "id": "d",
-          "text": "Déficit public"
+          "text": "Le déficit public"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Réponse attendue : Productivité. Le progrès technique comprend les innovations de procédés, les nouveaux produits, les améliorations organisationnelles et les connaissances qui modifient la production. Lorsqu’il permet d’obtenir plus de production pour une même quantité de facteurs, la productivité augmente. Cela peut réduire certains coûts, soutenir les revenus et contribuer à la croissance, mais les effets dépendent de la diffusion des innovations, des compétences, de la concurrence et des institutions. Les gains ne sont pas nécessairement répartis uniformément entre entreprises, travailleurs et consommateurs ; certaines tâches ou activités peuvent être transformées ou supprimées."
+      "correction": "Sa productivité : elle obtient davantage de production avec les mêmes moyens."
     },
     {
       "slug": "progres-technique-productivite-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "La productivité rapporte la production à la quantité de facteurs utilisés.",
+      "prompt": "Une meilleure organisation du travail peut aider une entreprise à produire davantage sans allonger les journées.",
       "solution": {
         "correct": true
       },
-      "correction": "Cette affirmation correspond à l’un des points essentiels de la fiche."
+      "correction": "Vrai. Les nouvelles méthodes et technologies peuvent augmenter la productivité."
     },
     {
       "slug": "progres-technique-productivite-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment appelle-t-on l’indicateur qui rapporte la production aux facteurs utilisés ?",
+      "prompt": "Comment appelle-t-on l’arrivée d’une nouvelle méthode ou d’une nouvelle technologie qui améliore la production ?",
       "solution": {
         "accepted_answers": [
-          "Productivité"
+          "innovation",
+          "une innovation",
+          "innovation technique",
+          "innovation technologique",
+          "progrès technique",
+          "le progrès technique"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Productivité. Le progrès technique comprend les innovations de procédés, les nouveaux produits, les améliorations organisationnelles et les connaissances qui modifient la production. Lorsqu’il permet d’obtenir plus de production pour une même quantité de facteurs, la productivité augmente. Cela peut réduire certains coûts, soutenir les revenus et contribuer à la croissance, mais les effets dépendent de la diffusion des innovations, des compétences, de la concurrence et des institutions. Les gains ne sont pas nécessairement répartis uniformément entre entreprises, travailleurs et consommateurs ; certaines tâches ou activités peuvent être transformées ou supprimées."
+      "correction": "C’est une innovation. Une nouvelle machine, un procédé ou une meilleure organisation peuvent transformer la production."
     }
   ],
   "editorial_review": {

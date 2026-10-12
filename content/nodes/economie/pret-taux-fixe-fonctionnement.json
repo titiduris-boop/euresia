@@ -35,52 +35,56 @@
       "slug": "pret-taux-fixe-fonctionnement-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quel type de taux reste inchangé pendant la période prévue au contrat d’un prêt ?",
+      "prompt": "Vous empruntez pour acheter un logement et voulez connaître à l’avance le taux prévu au contrat. Quel prêt choisissez-vous ?",
       "options": [
         {
           "id": "a",
-          "text": "Taux variable"
+          "text": "Un prêt à taux variable"
         },
         {
           "id": "b",
-          "text": "Taux révisable"
+          "text": "Un prêt à taux révisable"
         },
         {
           "id": "c",
-          "text": "Taux fixe"
+          "text": "Un prêt à taux fixe"
         },
         {
           "id": "d",
-          "text": "Taux indexé"
+          "text": "Un prêt dont le taux suit automatiquement un indice"
         }
       ],
       "solution": {
         "correct_option_id": "c"
       },
-      "correction": "Réponse attendue : Taux fixe. Dans un prêt amortissable à taux fixe, l’emprunteur rembourse généralement des échéances composées d’intérêts et d’une part de capital. Si les échéances et les conditions contractuelles restent inchangées, leur montant est prévisible ; au fil du remboursement, la part d’intérêts diminue habituellement et la part de capital augmente. Le taux fixe protège contre une hausse du taux contractuel, mais l’emprunteur ne bénéficie pas automatiquement d’une baisse des taux du marché. Le coût total dépend aussi de la durée, des frais, de l’assurance éventuelle et des conditions de remboursement anticipé."
+      "correction": "Un prêt à taux fixe : le taux d’intérêt prévu reste inchangé pendant la période convenue."
     },
     {
       "slug": "pret-taux-fixe-fonctionnement-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Le taux contractuel ne varie pas pendant la période à taux fixe.",
+      "prompt": "Si les taux du marché baissent, le taux fixé dans votre contrat de prêt reste inchangé sans modification du contrat.",
       "solution": {
         "correct": true
       },
-      "correction": "Cette affirmation correspond à l’un des points essentiels de la fiche."
+      "correction": "Vrai. Un taux fixe ne suit pas automatiquement les variations du marché ; une renégociation est une démarche distincte."
     },
     {
       "slug": "pret-taux-fixe-fonctionnement-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment appelle-t-on un taux de prêt qui ne change pas pendant la période convenue ?",
+      "prompt": "Comment appelle-t-on la somme versée chaque mois pour rembourser un prêt ?",
       "solution": {
         "accepted_answers": [
-          "Taux fixe"
+          "mensualité",
+          "une mensualité",
+          "la mensualité",
+          "échéance mensuelle",
+          "une échéance mensuelle"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Taux fixe. Dans un prêt amortissable à taux fixe, l’emprunteur rembourse généralement des échéances composées d’intérêts et d’une part de capital. Si les échéances et les conditions contractuelles restent inchangées, leur montant est prévisible ; au fil du remboursement, la part d’intérêts diminue habituellement et la part de capital augmente. Le taux fixe protège contre une hausse du taux contractuel, mais l’emprunteur ne bénéficie pas automatiquement d’une baisse des taux du marché. Le coût total dépend aussi de la durée, des frais, de l’assurance éventuelle et des conditions de remboursement anticipé."
+      "correction": "C’est une mensualité. Elle comprend généralement une part de capital et des intérêts dans un prêt amortissable."
     }
   ],
   "editorial_review": {
