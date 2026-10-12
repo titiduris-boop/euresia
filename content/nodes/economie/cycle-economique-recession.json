@@ -30,52 +30,54 @@
       "slug": "cycle-economique-recession-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Comment appelle-t-on la phase du cycle où l’activité économique augmente ?",
+      "prompt": "Après une période difficile, les entreprises vendent et embauchent davantage. Dans quelle phase économique entre-t-on ?",
       "options": [
         {
           "id": "a",
-          "text": "Contraction"
+          "text": "Une contraction"
         },
         {
           "id": "b",
-          "text": "Expansion"
+          "text": "Une expansion"
         },
         {
           "id": "c",
-          "text": "Récession"
+          "text": "Une récession"
         },
         {
           "id": "d",
-          "text": "Dépression"
+          "text": "Une dépression économique"
         }
       ],
       "solution": {
         "correct_option_id": "b"
       },
-      "correction": "Réponse attendue : Expansion. La production, l’emploi, l’investissement et la consommation n’évoluent pas toujours ensemble. Une récession est définie différemment selon les organismes et pays ; deux trimestres de baisse du PIB réel constituent une règle pratique, mais pas universelle."
+      "correction": "On parle d’expansion lorsque l’activité économique augmente ; elle peut suivre une période de ralentissement."
     },
     {
       "slug": "cycle-economique-recession-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Un cycle économique comprend des phases de hausse et de ralentissement ou de baisse de l’activité.",
+      "prompt": "Une récession correspond à une période où l’activité économique se contracte.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. La production, l’emploi, l’investissement et la consommation n’évoluent pas toujours ensemble. Une récession est définie différemment selon les organismes et pays ; deux trimestres de baisse du PIB réel constituent une règle pratique, mais pas universelle."
+      "correction": "Vrai. Les critères précis varient selon les pays, mais la récession correspond à un recul de l’activité."
     },
     {
       "slug": "cycle-economique-recession-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel nom donne-t-on à la phase d’augmentation de l’activité dans un cycle économique ?",
+      "prompt": "Comment appelle-t-on une période où l’activité économique recule de manière marquée ?",
       "solution": {
         "accepted_answers": [
-          "Expansion"
+          "récession",
+          "une récession",
+          "phase de récession"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Expansion. La production, l’emploi, l’investissement et la consommation n’évoluent pas toujours ensemble. Une récession est définie différemment selon les organismes et pays ; deux trimestres de baisse du PIB réel constituent une règle pratique, mais pas universelle."
+      "correction": "Une récession. Elle peut s’accompagner d’une baisse de la production, de l’emploi ou de l’investissement."
     }
   ],
   "editorial_review": {

@@ -32,52 +32,54 @@
       "slug": "cout-opportunite-meilleure-alternative-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Que représente le coût d’opportunité ?",
+      "prompt": "Vous travaillez le samedi au lieu de passer la journée avec vos amis. À quoi renoncez-vous en faisant ce choix ?",
       "options": [
         {
           "id": "a",
-          "text": "La valeur de la meilleure option abandonnée"
+          "text": "Au temps que vous auriez pu passer avec eux"
         },
         {
           "id": "b",
-          "text": "La somme de toutes les options possibles"
+          "text": "À toutes les possibilités imaginables à la fois"
         },
         {
           "id": "c",
-          "text": "Le prix affiché uniquement"
+          "text": "Uniquement au prix d’un billet"
         },
         {
           "id": "d",
-          "text": "Une dépense déjà effectuée"
+          "text": "À une somme que vous avez déjà dépensée"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Il s’agit de la valeur de la meilleure alternative à laquelle on renonce."
+      "correction": "Vous renoncez notamment au temps que vous auriez passé avec eux : un choix peut avoir un coût même sans dépense d’argent."
     },
     {
       "slug": "cout-opportunite-meilleure-alternative-vf",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Un choix peut avoir un coût d’opportunité même s’il ne demande aucun paiement direct.",
+      "prompt": "Choisir une activité gratuite peut quand même avoir un coût, puisqu’on renonce à faire autre chose.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Le temps ou une activité à laquelle on renonce peuvent représenter une alternative abandonnée."
+      "correction": "Vrai. Le temps et les occasions manquées comptent, même lorsqu’aucun paiement n’est nécessaire."
     },
     {
       "slug": "cout-opportunite-meilleure-alternative-short",
       "type": "SHORT_ANSWER",
       "difficulty": 2,
-      "prompt": "Dans le calcul du coût d’opportunité, quelle alternative faut-il considérer ?",
+      "prompt": "Comment appelle-t-on la valeur de la meilleure option à laquelle on renonce en faisant un choix ?",
       "solution": {
         "accepted_answers": [
-          "la meilleure alternative abandonnée",
-          "la meilleure option abandonnée"
+          "coût d’opportunité",
+          "le coût d’opportunité",
+          "cout d opportunite",
+          "coût d'opportunité"
         ]
       },
-      "correction": "On considère la meilleure alternative abandonnée, et non toutes les possibilités écartées."
+      "correction": "C’est le coût d’opportunité : choisir une possibilité revient aussi à abandonner la meilleure autre possibilité."
     }
   ],
   "editorial_review": {

@@ -47,52 +47,56 @@
       "slug": "croissance-developpement-difference-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quel indicateur mesure généralement la croissance de la production en corrigeant l’évolution des prix ?",
+      "prompt": "Un pays produit davantage, mais ses habitants ne vivent pas forcément mieux. Quelle distinction cela illustre-t-il ?",
       "options": [
         {
           "id": "a",
-          "text": "PIB nominal"
+          "text": "Le PIB mesure directement le bonheur des habitants"
         },
         {
           "id": "b",
-          "text": "Taux de chômage"
+          "text": "La croissance garantit toujours un meilleur accès aux soins"
         },
         {
           "id": "c",
-          "text": "Indice des prix"
+          "text": "Le développement ne concerne que les prix"
         },
         {
           "id": "d",
-          "text": "PIB réel"
+          "text": "Croissance économique et développement ne sont pas synonymes"
         }
       ],
       "solution": {
         "correct_option_id": "d"
       },
-      "correction": "Réponse attendue : PIB réel. La croissance mesure une évolution quantitative de l’activité économique ; pour comparer les volumes produits dans le temps, on utilise le PIB en volume, corrigé de l’évolution des prix. Le développement est plus large : il inclut notamment la santé, l’éducation, les conditions de vie, les possibilités offertes aux personnes et certaines dimensions institutionnelles ou environnementales. Une croissance soutenue peut financer des services publics et améliorer le niveau de vie, mais ces résultats ne sont pas automatiques : ils dépendent de la répartition des revenus, des politiques publiques et des coûts sociaux ou écologiques. L’indice de développement humain combine trois dimensions principales : santé, éducation et niveau de vie."
+      "correction": "La croissance mesure la hausse de la production ; le développement tient aussi compte de la santé, de l’éducation et des conditions de vie."
     },
     {
       "slug": "croissance-developpement-difference-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "La croissance correspond à une hausse de la production réelle sur une période.",
+      "prompt": "En économie, la croissance décrit l’augmentation de la production réelle sur une période.",
       "solution": {
         "correct": true
       },
-      "correction": "Cette affirmation correspond à l’un des points essentiels de la fiche."
+      "correction": "Vrai. On la mesure généralement en suivant l’évolution du PIB corrigé des variations de prix."
     },
     {
       "slug": "croissance-developpement-difference-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel indicateur de production, corrigé de l’évolution des prix, sert généralement à mesurer la croissance ?",
+      "prompt": "Quel indicateur, corrigé de l’effet des prix, sert couramment à mesurer la croissance économique ?",
       "solution": {
         "accepted_answers": [
-          "PIB réel"
+          "PIB réel",
+          "le PIB réel",
+          "PIB en volume",
+          "le PIB en volume",
+          "produit intérieur brut réel"
         ],
         "answer_kind": "acronym"
       },
-      "correction": "Réponse attendue : PIB réel. La croissance mesure une évolution quantitative de l’activité économique ; pour comparer les volumes produits dans le temps, on utilise le PIB en volume, corrigé de l’évolution des prix. Le développement est plus large : il inclut notamment la santé, l’éducation, les conditions de vie, les possibilités offertes aux personnes et certaines dimensions institutionnelles ou environnementales. Une croissance soutenue peut financer des services publics et améliorer le niveau de vie, mais ces résultats ne sont pas automatiques : ils dépendent de la répartition des revenus, des politiques publiques et des coûts sociaux ou écologiques. L’indice de développement humain combine trois dimensions principales : santé, éducation et niveau de vie."
+      "correction": "Le PIB réel, ou PIB en volume, permet de comparer la production sans confondre hausse de quantité et inflation."
     }
   ],
   "editorial_review": {

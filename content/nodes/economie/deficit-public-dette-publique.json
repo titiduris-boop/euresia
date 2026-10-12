@@ -30,52 +30,54 @@
       "slug": "deficit-public-dette-publique-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "La dette publique est-elle un stock ou un flux ?",
+      "prompt": "Si les administrations publiques dépensent plus qu’elles ne reçoivent pendant une année, comment appelle-t-on cet écart ?",
       "options": [
         {
           "id": "a",
-          "text": "Flux"
+          "text": "Une baisse automatique de la dette"
         },
         {
           "id": "b",
-          "text": "Taux"
+          "text": "Un excédent budgétaire"
         },
         {
           "id": "c",
-          "text": "Stock"
+          "text": "Un déficit public"
         },
         {
           "id": "d",
-          "text": "Prix"
+          "text": "Une hausse garantie des recettes"
         }
       ],
       "solution": {
         "correct_option_id": "c"
       },
-      "correction": "Réponse attendue : Stock. Un déficit apparaît lorsque les dépenses publiques dépassent les recettes sur une période. Il peut accroître la dette, mais la variation de dette dépend aussi d’autres opérations. Le ratio dette/PIB compare l’encours à la taille de l’économie et ne suffit pas seul à juger la soutenabilité."
+      "correction": "C’est un déficit public, mesuré sur une période. La dette correspond, elle, aux emprunts accumulés."
     },
     {
       "slug": "deficit-public-dette-publique-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "La dette publique est un stock d’engagements accumulés.",
+      "prompt": "Des déficits publics répétés peuvent contribuer à accroître la dette publique.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Un déficit apparaît lorsque les dépenses publiques dépassent les recettes sur une période. Il peut accroître la dette, mais la variation de dette dépend aussi d’autres opérations. Le ratio dette/PIB compare l’encours à la taille de l’économie et ne suffit pas seul à juger la soutenabilité."
+      "correction": "Vrai. Les déficits peuvent nécessiter des emprunts, même si la dette évolue aussi pour d’autres raisons."
     },
     {
       "slug": "deficit-public-dette-publique-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "La dette publique représente-t-elle un stock ou un flux ?",
+      "prompt": "Comment appelle-t-on l’ensemble des sommes empruntées par les administrations publiques et qui restent à rembourser ?",
       "solution": {
         "accepted_answers": [
-          "Stock"
+          "dette publique",
+          "la dette publique",
+          "endettement public"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Stock. Un déficit apparaît lorsque les dépenses publiques dépassent les recettes sur une période. Il peut accroître la dette, mais la variation de dette dépend aussi d’autres opérations. Le ratio dette/PIB compare l’encours à la taille de l’économie et ne suffit pas seul à juger la soutenabilité."
+      "correction": "C’est la dette publique : contrairement au déficit annuel, elle correspond à un encours accumulé."
     }
   ],
   "editorial_review": {

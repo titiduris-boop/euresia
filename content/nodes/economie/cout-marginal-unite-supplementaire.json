@@ -30,52 +30,56 @@
       "slug": "cout-marginal-unite-supplementaire-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quel coût obtient-on en divisant le coût total par la quantité produite ?",
+      "prompt": "Une pâtisserie dépense 100 € pour fabriquer 20 gâteaux. Quel est son coût moyen par gâteau ?",
       "options": [
         {
           "id": "a",
-          "text": "Coût fixe"
+          "text": "2 €"
         },
         {
           "id": "b",
-          "text": "Coût moyen"
+          "text": "5 €"
         },
         {
           "id": "c",
-          "text": "Coût marginal"
+          "text": "10 €"
         },
         {
           "id": "d",
-          "text": "Coût irrécupérable"
+          "text": "100 €"
         }
       ],
       "solution": {
         "correct_option_id": "b"
       },
-      "correction": "Réponse attendue : Coût moyen. À la différence du coût moyen qui répartit le coût total sur toutes les unités, le coût marginal mesure une variation de coût."
+      "correction": "Le coût moyen est de 5 € : on divise 100 € par 20. Ce n’est pas nécessairement le coût du gâteau suivant."
     },
     {
       "slug": "cout-marginal-unite-supplementaire-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Produire une unité de plus fait passer le coût total de 150 € à 165 € : son coût marginal vaut 15 €.",
+      "prompt": "Si produire un gâteau de plus fait passer la dépense totale de 150 à 165 €, le coût supplémentaire est de 15 €.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Le coût marginal correspond à la variation du coût total, soit ici 165 − 150 = 15 €."
+      "correction": "Vrai. Le coût marginal correspond à la dépense supplémentaire pour cette unité, ici 165 − 150 = 15 €."
     },
     {
       "slug": "cout-marginal-unite-supplementaire-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment appelle-t-on le coût ajouté par la production d’une unité de plus ?",
+      "prompt": "Comment appelle-t-on le coût de fabrication d’une unité supplémentaire ?",
       "solution": {
         "accepted_answers": [
-          "Coût marginal"
+          "coût marginal",
+          "le coût marginal",
+          "cout marginal",
+          "coût supplémentaire",
+          "coût de l’unité supplémentaire"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Coût marginal. À la différence du coût moyen qui répartit le coût total sur toutes les unités, le coût marginal mesure une variation de coût."
+      "correction": "C’est le coût marginal : le supplément de dépense pour produire une unité de plus."
     }
   ],
   "editorial_review": {
