@@ -46,52 +46,54 @@
     {
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Que mesure l’utilité marginale ?",
+      "prompt": "La première part de gâteau vous plaît beaucoup ; la cinquième vous apporte moins de plaisir. Quelle idée cela illustre-t-il ?",
       "options": [
         {
           "id": "a",
-          "text": "La variation d’utilité associée à une unité supplémentaire consommée"
+          "text": "Le plaisir apporté par chaque part supplémentaire peut diminuer"
         },
         {
           "id": "b",
-          "text": "Le prix total de tous les biens d’un pays"
+          "text": "Chaque part doit coûter exactement le même prix"
         },
         {
           "id": "c",
-          "text": "Le nombre de producteurs sur un marché"
+          "text": "Le plaisir augmente toujours autant"
         },
         {
           "id": "d",
-          "text": "Le revenu fiscal de l’État"
+          "text": "Le gâteau devient automatiquement gratuit"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "L’utilité marginale porte sur le changement d’utilité provoqué par une unité de consommation supplémentaire.",
+      "correction": "Le plaisir supplémentaire peut diminuer à mesure qu’on consomme davantage d’un même produit.",
       "slug": "utilite-marginale-consommateur-qcm"
     },
     {
       "type": "TRUE_FALSE",
       "difficulty": 3,
-      "prompt": "L’utilité marginale décroissante s’applique nécessairement à tous les biens, dans toutes les situations.",
+      "prompt": "La satisfaction apportée par chaque portion supplémentaire diminue forcément, pour tout produit et dans toute situation.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. C’est une régularité ou hypothèse fréquente dans certains modèles, mais elle ne doit pas être présentée comme une loi universelle sans exception.",
+      "correction": "Faux. C’est une idée fréquente en économie, mais ce n’est pas une loi absolue valable partout.",
       "slug": "utilite-marginale-consommateur-vf"
     },
     {
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment appelle-t-on le changement de satisfaction apporté par une unité consommée en plus ?",
+      "prompt": "Comment appelle-t-on le supplément de satisfaction apporté par une portion consommée en plus ?",
       "solution": {
         "accepted_answers": [
-          "Utilité marginale"
+          "utilité marginale",
+          "l’utilité marginale",
+          "utilite marginale"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Utilité marginale. En microéconomie, l'utilité est une représentation théorique des préférences. L'utilité marginale mesure le changement d'utilité quand la quantité consommée augmente d'une unité, toutes choses égales par ailleurs. La loi de l'utilité marginale décroissante décrit une situation fréquente : les premières unités d'un bien peuvent apporter beaucoup de satisfaction, puis les unités supplémentaires moins, dans un contexte donné. Ce n'est pas une loi psychologique universelle applicable mécaniquement à tous les biens et toutes les situations. Les choix du consommateur dépendent aussi des prix, du revenu, des préférences et des possibilités de substitution. Les modèles modernes n'exigent pas nécessairement de mesurer la satisfaction sur une échelle absolue.",
+      "correction": "C’est l’utilité marginale : le changement de satisfaction lié à une unité supplémentaire.",
       "slug": "utilite-marginale-consommateur-reponse-courte"
     }
   ],

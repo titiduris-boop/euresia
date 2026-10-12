@@ -30,52 +30,57 @@
       "slug": "taux-interet-nominal-reel-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quel taux soustrait-on au taux d’intérêt affiché pour estimer le taux réel attendu ?",
+      "prompt": "Votre épargne rapporte 3 % sur un an, mais les prix augmentent d’environ 2 %. De combien votre pouvoir d’achat a-t-il approximativement progressé ?",
       "options": [
         {
           "id": "a",
-          "text": "Taux d’inflation attendu"
+          "text": "D’environ 1 %"
         },
         {
           "id": "b",
-          "text": "Taux de chômage"
+          "text": "D’environ 5 %"
         },
         {
           "id": "c",
-          "text": "Taux de natalité"
+          "text": "De 3 % exactement en pouvoir d’achat"
         },
         {
           "id": "d",
-          "text": "Taux de croissance démographique"
+          "text": "De 0 % quelle que soit la hausse des prix"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Réponse attendue : Taux d’inflation attendu. Le taux nominal est celui affiché sur un prêt ou un placement. Le taux réel mesure l’évolution du pouvoir d’achat associé au rendement ou au coût. La formule exacte dépend des taux et de l’inflation considérés, notamment attendue ou observée."
+      "correction": "D’environ 1 % : on retire approximativement l’inflation du rendement affiché."
     },
     {
       "slug": "taux-interet-nominal-reel-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Le taux d’intérêt réel attendu est environ égal au taux affiché moins le taux d’inflation attendu.",
+      "prompt": "Un placement peut afficher un taux d’intérêt positif tout en faisant perdre du pouvoir d’achat si l’inflation est plus élevée.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Le taux nominal est celui affiché sur un prêt ou un placement. Le taux réel mesure l’évolution du pouvoir d’achat associé au rendement ou au coût. La formule exacte dépend des taux et de l’inflation considérés, notamment attendue ou observée."
+      "correction": "Vrai. Le rendement réel dépend aussi de l’évolution des prix, pas seulement du taux annoncé."
     },
     {
       "slug": "taux-interet-nominal-reel-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel taux prévu faut-il retrancher au taux affiché pour estimer le taux d’intérêt réel attendu ?",
+      "prompt": "Pour estimer ce que rapporte réellement une épargne, quel taux faut-il retrancher du taux d’intérêt affiché ?",
       "solution": {
         "accepted_answers": [
-          "Taux d’inflation attendu"
+          "taux d’inflation attendu",
+          "le taux d’inflation attendu",
+          "taux d’inflation",
+          "inflation",
+          "l’inflation",
+          "taux d inflation"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Taux d’inflation attendu. Le taux nominal est celui affiché sur un prêt ou un placement. Le taux réel mesure l’évolution du pouvoir d’achat associé au rendement ou au coût. La formule exacte dépend des taux et de l’inflation considérés, notamment attendue ou observée."
+      "correction": "Il faut tenir compte du taux d’inflation. Le taux réel est approximativement le taux nominal moins l’inflation."
     }
   ],
   "editorial_review": {
