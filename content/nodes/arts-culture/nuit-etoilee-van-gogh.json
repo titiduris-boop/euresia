@@ -35,7 +35,7 @@
       "slug": "nuit-etoilee-artiste",
       "type": "QCM",
       "difficulty": 1,
-      "prompt": "Qui a peint La Nuit étoilée ?",
+      "prompt": "Quel peintre néerlandais a réalisé La Nuit étoilée, avec son ciel plein de tourbillons ?",
       "options": [
         {
           "id": "a",
@@ -57,7 +57,7 @@
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "La Nuit étoilée a été peinte par Vincent van Gogh."
+      "correction": "Vincent van Gogh. Il a peint cette œuvre en 1889 pendant son séjour à Saint-Rémy-de-Provence."
     },
     {
       "slug": "nuit-etoilee-1889",
@@ -66,10 +66,11 @@
       "prompt": "En quelle année Van Gogh a-t-il peint La Nuit étoilée ?",
       "solution": {
         "accepted_answers": [
-          "1889"
+          "1889",
+          "en 1889"
         ]
       },
-      "correction": "Van Gogh a peint La Nuit étoilée en juin 1889."
+      "correction": "En 1889. Cette toile est devenue l’une des images les plus célèbres de son œuvre."
     },
     {
       "slug": "nuit-etoilee-saint-remy",
@@ -79,7 +80,7 @@
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Il a réalisé la toile en juin 1889 alors qu'il séjournait à Saint-Rémy-de-Provence."
+      "correction": "Vrai. Il se trouvait alors dans un établissement de soins du sud de la France."
     }
   ],
   "editorial_review": {

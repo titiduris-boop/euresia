@@ -40,7 +40,7 @@
       "slug": "renaissance-humanisme-redecouverte-antiquite-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quelle démarche illustre le mieux l’humanisme de la Renaissance ?",
+      "prompt": "Pendant la Renaissance, pourquoi les humanistes se passionnent-ils pour les textes grecs et romains ?",
       "options": [
         {
           "id": "a",
@@ -62,32 +62,34 @@
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "L’humanisme accorde une place importante aux textes et aux langues antiques, qui nourrissent la pensée et l’éducation."
+      "correction": "Ils cherchent à mieux comprendre l’être humain et le monde en relisant, traduisant et discutant les auteurs anciens."
     },
     {
       "slug": "renaissance-humanisme-redecouverte-antiquite-vf",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "L’humanisme suffit à définir tous les phénomènes artistiques de la Renaissance.",
+      "prompt": "L’humanisme suffit à résumer à lui seul tous les changements artistiques et scientifiques de la Renaissance.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. C’est un courant intellectuel : son travail sur les textes ne résume pas l’ensemble des arts et des transformations de la Renaissance."
+      "correction": "Faux. C’est un courant intellectuel important, mais la Renaissance comprend bien d’autres innovations."
     },
     {
       "slug": "renaissance-humanisme-redecouverte-antiquite-short",
       "type": "SHORT_ANSWER",
       "difficulty": 2,
-      "prompt": "Quel domaine lié à l’apprentissage les humanistes cherchent-ils notamment à renouveler ?",
+      "prompt": "Quel domaine les humanistes souhaitaient-ils faire évoluer en développant l’étude des langues et des auteurs anciens ?",
       "solution": {
         "accepted_answers": [
           "éducation",
           "l’éducation",
           "enseignement",
-          "l’enseignement"
+          "l’enseignement",
+          "la formation",
+          "formation"
         ]
       },
-      "correction": "L’éducation fait partie de leurs préoccupations. Le travail sur les textes anciens nourrit aussi une réflexion sur la formation des personnes."
+      "correction": "L’éducation. Ils voulaient enrichir la formation des personnes par la lecture et l’esprit critique."
     }
   ]
 }

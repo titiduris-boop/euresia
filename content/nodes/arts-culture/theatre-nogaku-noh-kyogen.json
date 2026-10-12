@@ -36,7 +36,7 @@
       "slug": "theatre-nogaku-noh-kyogen-qcm",
       "type": "QCM",
       "difficulty": 3,
-      "prompt": "Quelles formes théâtrales composent le nôgaku ?",
+      "prompt": "Quelles deux formes de théâtre japonais composent traditionnellement le nôgaku ?",
       "options": [
         {
           "id": "a",
@@ -58,29 +58,31 @@
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "L’UNESCO décrit le nôgaku comme comprenant le Nô et le Kyôgen."
+      "correction": "Le Nô, théâtre stylisé et souvent chanté, et le Kyôgen, plutôt dialogué et comique."
     },
     {
       "slug": "theatre-nogaku-noh-kyogen-vf",
       "type": "TRUE_FALSE",
       "difficulty": 3,
-      "prompt": "Le Kyôgen est généralement plus comique et dialogué que le Nô.",
+      "prompt": "Dans le nôgaku, le Kyôgen fait plus souvent appel au dialogue et à l’humour que le Nô.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Le Kyôgen se distingue par le dialogue comique, tandis que le Nô est plus stylisé et dansé."
+      "correction": "Vrai. Le Nô est davantage stylisé et musical, tandis que le Kyôgen met souvent en scène des situations comiques."
     },
     {
       "slug": "theatre-nogaku-noh-kyogen-short",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel nom désigne la forme comique et dialoguée associée au Nô dans le nôgaku ?",
+      "prompt": "Dans quel pays sont nés les arts du Nô et du Kyôgen ?",
       "solution": {
         "accepted_answers": [
-          "Kyôgen"
+          "Japon",
+          "le Japon",
+          "au Japon"
         ]
       },
-      "correction": "Le Kyôgen est la forme comique et dialoguée du nôgaku."
+      "correction": "Au Japon. Ces traditions théâtrales y sont transmises depuis plusieurs siècles."
     }
   ],
   "editorial_review": {

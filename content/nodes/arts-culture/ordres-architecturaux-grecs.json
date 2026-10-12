@@ -46,7 +46,7 @@
     {
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quel élément permet de reconnaître facilement une colonne de l’ordre ionique ?",
+      "prompt": "Quel détail reconnaît-on sur les chapiteaux des colonnes ioniques de la Grèce antique ?",
       "options": [
         {
           "id": "a",
@@ -68,30 +68,33 @@
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Les volutes, en forme de spirales, sont le trait distinctif le plus connu du chapiteau ionique.",
+      "correction": "Les volutes, deux formes en spirale qui ornent la partie supérieure de la colonne.",
       "slug": "ordres-architecturaux-grecs-qcm"
     },
     {
       "type": "TRUE_FALSE",
       "difficulty": 1,
-      "prompt": "L'ordre corinthien se caractérise notamment par un chapiteau orné de feuilles d'acanthe.",
+      "prompt": "Les chapiteaux corinthiens sont souvent décorés de feuilles d’acanthe.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Les feuilles d'acanthe stylisées sont un signe distinctif du chapiteau corinthien.",
+      "correction": "Vrai. Ces ornements végétaux donnent à l’ordre corinthien un aspect très élaboré.",
       "slug": "ordres-architecturaux-grecs-vf"
     },
     {
       "type": "SHORT_ANSWER",
       "difficulty": 2,
-      "prompt": "Quel ordre architectural grec possède un chapiteau à volutes ?",
+      "prompt": "Comment appelle-t-on l’ordre architectural grec au chapiteau généralement le plus sobre ?",
       "solution": {
         "accepted_answers": [
-          "Ionique"
+          "dorique",
+          "ordre dorique",
+          "l’ordre dorique",
+          "le dorique"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Ionique. Un ordre architectural n'est pas seulement une forme de chapiteau : il articule plusieurs éléments (base, fût, chapiteau, architrave et frise) selon des conventions reconnaissables. Le dorique se distingue généralement par son chapiteau sobre et l'absence de base dans sa forme grecque classique ; l'ionique par ses volutes et sa base ; le corinthien par son chapiteau orné de feuilles d'acanthe. Ces catégories se sont développées dans des régions et à des périodes différentes, puis ont été reprises et transformées par les Romains et par les architectes néoclassiques.",
+      "correction": "L’ordre dorique. Il est plus simple dans sa décoration que les ordres ionique et corinthien.",
       "slug": "ordres-architecturaux-grecs-reponse-courte"
     }
   ],

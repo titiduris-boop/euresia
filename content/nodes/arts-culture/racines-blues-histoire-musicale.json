@@ -46,7 +46,7 @@
     {
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Dans quel contexte le blues s’est-il développé ?",
+      "prompt": "Dans quelles communautés et quelle région des États-Unis le blues s’est-il développé ?",
       "options": [
         {
           "id": "a",
@@ -68,30 +68,31 @@
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Le blues se développe dans le Sud des États-Unis au sein des communautés afro-américaines, dans un contexte historique marqué par l’esclavage et la ségrégation.",
+      "correction": "Dans les communautés afro-américaines du Sud, à la fin du XIXe siècle et au début du XXe siècle.",
       "slug": "racines-blues-histoire-musicale-qcm"
     },
     {
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Toutes les chansons de blues suivent obligatoirement une structure de douze mesures.",
+      "prompt": "Les morceaux de blues comptent tous exactement douze mesures.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. La forme en douze mesures est fréquente, mais d’autres structures et variantes existent.",
+      "correction": "Faux. La grille de douze mesures est très connue, mais il existe aussi d’autres formes de blues.",
       "slug": "racines-blues-histoire-musicale-vf"
     },
     {
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Dans quel pays le blues s’est-il développé au sein de communautés afro-américaines du Sud ?",
+      "prompt": "Quel genre musical né notamment à La Nouvelle-Orléans a été fortement nourri par le blues ?",
       "solution": {
         "accepted_answers": [
-          "États-Unis"
+          "jazz",
+          "le jazz"
         ],
         "answer_kind": "name"
       },
-      "correction": "Réponse attendue : États-Unis. Le blues se forme à la fin du XIXe siècle et au début du XXe siècle dans un contexte marqué par l'esclavage, la ségrégation, le travail rural et les migrations. Il puise dans des traditions vocales et instrumentales afro-américaines, dont les work songs, les spirituals et les formes de chant responsorial, sans se réduire à une source unique. Le blues utilise souvent des inflexions vocales expressives, des notes altérées dites « blue notes » et des structures répétitives, fréquemment en douze mesures, même si de nombreuses variantes existent. L'enregistrement commercial au début du XXe siècle a contribué à la diffusion de plusieurs styles régionaux, tandis que la Grande Migration a déplacé musiciens et publics vers des villes comme Chicago.",
+      "correction": "Le jazz. Il partage certaines racines et pratiques musicales avec le blues, même s’il a aussi d’autres influences.",
       "slug": "racines-blues-histoire-musicale-reponse-courte"
     }
   ],

@@ -46,7 +46,7 @@
     {
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quelle publication d’André Breton lance les idées du surréalisme en 1924 ?",
+      "prompt": "Quel texte publié par André Breton en 1924 a donné un élan au surréalisme ?",
       "options": [
         {
           "id": "a",
@@ -68,30 +68,34 @@
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "André Breton publie le Manifeste du surréalisme en 1924, texte de référence du mouvement.",
+      "correction": "Le Manifeste du surréalisme. Il défend une création ouverte aux rêves et à l’imagination.",
       "slug": "surrealisme-inconscient-qcm"
     },
     {
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Les artistes surréalistes ont tous utilisé exactement la même méthode de création.",
+      "prompt": "Tous les peintres surréalistes ont créé leurs œuvres par une seule et même méthode.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. Le mouvement comprend plusieurs pratiques, de l’automatisme aux compositions minutieusement préparées.",
+      "correction": "Faux. Certains ont expérimenté l’automatisme, d’autres ont peint des scènes de rêve avec beaucoup de précision.",
       "slug": "surrealisme-inconscient-vf"
     },
     {
       "type": "SHORT_ANSWER",
       "difficulty": 2,
-      "prompt": "Quel mouvement artistique explore notamment les rêves et l’automatisme ?",
+      "prompt": "Quel procédé surréaliste consiste à écrire ou dessiner spontanément, sans plan préparé ?",
       "solution": {
         "accepted_answers": [
-          "Surréalisme"
+          "automatisme",
+          "l’automatisme",
+          "écriture automatique",
+          "l’écriture automatique",
+          "dessin automatique"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Surréalisme. Le mouvement est organisé autour d'André Breton, dont le Manifeste du surréalisme paraît en 1924. Influencés notamment par les théories psychanalytiques de Freud, les surréalistes expérimentent l'écriture automatique, les associations inattendues, les jeux collectifs comme le cadavre exquis et les images qui rapprochent des éléments normalement sans rapport. Les artistes ne pratiquent pas tous la même méthode : certaines œuvres semblent spontanées, d'autres sont peintes avec une précision minutieuse. Le surréalisme est donc un ensemble de pratiques, de débats et de réseaux plutôt qu'un style visuel unique.",
+      "correction": "L’automatisme, notamment l’écriture automatique, qui cherche à laisser surgir les associations d’idées.",
       "slug": "surrealisme-inconscient-reponse-courte"
     }
   ],
