@@ -31,52 +31,53 @@
       "slug": "maillot-jaune-classement-qcm",
       "type": "QCM",
       "difficulty": 1,
-      "prompt": "Que représente le maillot jaune au Tour de France ?",
+      "prompt": "Au Tour de France, que signifie le maillot jaune porté par un coureur ?",
       "options": [
         {
           "id": "a",
-          "text": "Le leader du classement général"
+          "text": "Il mène le classement général"
         },
         {
           "id": "b",
-          "text": "Le meilleur sprinteur uniquement"
+          "text": "Il a gagné le plus de sprints"
         },
         {
           "id": "c",
-          "text": "Le plus jeune coureur du peloton"
+          "text": "Il est le plus jeune du peloton"
         },
         {
           "id": "d",
-          "text": "Le vainqueur de la dernière étape seulement"
+          "text": "Il a gagné l’étape de la veille"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Le maillot jaune est porté par le leader du classement général du Tour de France, c'est-à-dire le coureur en tête au temps selon les règles de la course."
+      "correction": "Le maillot jaune désigne le leader du classement général, établi principalement au temps cumulé."
     },
     {
       "slug": "maillot-jaune-1919-vf",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Selon le Tour de France, le maillot jaune est apparu pour la première fois dans le peloton en 1919.",
+      "prompt": "Le maillot jaune a fait son apparition sur le Tour de France en 1919.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Le maillot jaune apparaît dans le peloton le 19 juillet 1919 sur les épaules d'Eugène Christophe, alors leader du classement général."
+      "correction": "Vrai. Eugène Christophe a porté le premier maillot jaune en juillet 1919."
     },
     {
       "slug": "maillot-jaune-premier-porteur-short",
       "type": "SHORT_ANSWER",
       "difficulty": 2,
-      "prompt": "Selon le Tour de France, quel coureur a porté le premier maillot jaune en 1919 ?",
+      "prompt": "Quel coureur a porté le tout premier maillot jaune du Tour de France en 1919 ?",
       "solution": {
         "accepted_answers": [
           "eugène christophe",
-          "christophe"
+          "christophe",
+          "eugene christophe"
         ]
       },
-      "correction": "Eugène Christophe porte le maillot jaune le 19 juillet 1919 et est présenté comme le premier porteur de ce symbole du classement général."
+      "correction": "C’était Eugène Christophe, premier porteur de ce maillot en juillet 1919."
     }
   ],
   "key_points": [

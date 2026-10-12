@@ -31,54 +31,55 @@
       "slug": "marathon-distance-qcm",
       "type": "QCM",
       "difficulty": 1,
-      "prompt": "Quelle est la distance officielle d'un marathon ?",
+      "prompt": "Quelle distance officielle un marathonien doit-il parcourir ?",
       "options": [
         {
           "id": "a",
-          "text": "42,195 km"
+          "text": "42,195 kilomètres"
         },
         {
           "id": "b",
-          "text": "10 km"
+          "text": "10 kilomètres"
         },
         {
           "id": "c",
-          "text": "21,0975 km"
+          "text": "21,0975 kilomètres"
         },
         {
           "id": "d",
-          "text": "100 km exactement"
+          "text": "100 kilomètres"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "La distance officielle du marathon est de 42,195 kilomètres, soit 26 miles et 385 yards."
+      "correction": "Un marathon mesure 42,195 kilomètres, soit un peu plus de 42 kilomètres."
     },
     {
       "slug": "marathon-1896-distance-vf",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Le marathon des premiers Jeux olympiques modernes de 1896 mesurait déjà exactement 42,195 km.",
+      "prompt": "Aux premiers Jeux olympiques modernes de 1896, le marathon mesurait déjà exactement 42,195 kilomètres.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. Le marathon olympique de 1896 faisait environ 40 km ; la distance de 42,195 km sera standardisée plus tard."
+      "correction": "Faux. Le parcours d’Athènes en 1896 mesurait environ 40 kilomètres. La distance actuelle a été fixée plus tard."
     },
     {
       "slug": "marathon-km-short",
       "type": "SHORT_ANSWER",
       "difficulty": 1,
-      "prompt": "Combien de kilomètres mesure officiellement un marathon ?",
+      "prompt": "Un marathon mesure exactement combien de kilomètres ?",
       "solution": {
         "accepted_answers": [
           "42,195",
           "42.195",
           "42,195 km",
-          "42.195 km"
+          "42.195 km",
+          "42 kilomètres et 195 mètres"
         ]
       },
-      "correction": "Un marathon mesure officiellement 42,195 kilomètres."
+      "correction": "42,195 kilomètres : la distance officielle dépasse donc légèrement 42 kilomètres."
     }
   ],
   "key_points": [
