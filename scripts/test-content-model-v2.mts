@@ -9,6 +9,8 @@ import './test-history-editorial-v2.mts';
 import './test-science-editorial-v2.mts';
 import './test-geography-editorial-v2.mts';
 import './test-institutions-editorial-v2.mts';
+import './test-arts-editorial-v2.mts';
+import './test-diagnostic-catalog-editorial-v2.mts';
 const baseline = '8f5f5517a2a5cf9824e76284fcd8abfa9f62525f';
 // Historical preservation uses the normalization frozen at the 24F cleanup,
 // not today's grader. Broadening correction must never authorize content edits.

@@ -5,6 +5,7 @@ import {gradeShortAnswer} from '../lib/learning/answer-validation-v1.ts';
 const root='content/nodes/politique-institutions/';
 const base='bb73a44ba84e0a91b2dee4744ebfc5d4e241c992';
 const proposals=JSON.parse(readFileSync('docs/editorial/CULTURE_G_V2_INSTITUTIONS_PROPOSALS.json','utf8'));
+assert.equal(proposals.length,42,'All institution cards must be reviewed');
 assert.equal(new Set(proposals.map((p:{slug:string})=>p.slug)).size,proposals.length);
 assert.equal(readdirSync(root).filter(f=>f.endsWith('.json')).length,42);
 let cases=0;
