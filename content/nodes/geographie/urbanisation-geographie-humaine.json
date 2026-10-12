@@ -37,7 +37,7 @@
       "slug": "urbanisation-geographie-humaine-qcm",
       "type": "QCM",
       "difficulty": 3,
-      "prompt": "Quel indicateur décrit principalement l’urbanisation ?",
+      "prompt": "Dans un pays, quel indicateur permet de mesurer la proportion de la population vivant en ville ?",
       "options": [
         {
           "id": "a",
@@ -45,43 +45,43 @@
         },
         {
           "id": "b",
-          "text": "La superficie totale des forêts d’un pays"
+          "text": "La superficie totale des forêts"
         },
         {
           "id": "c",
-          "text": "Le nombre de frontières internationales"
+          "text": "Le nombre de frontières"
         },
         {
           "id": "d",
-          "text": "La part des terres cultivées en montagne"
+          "text": "Le nombre de sommets montagneux"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "L’urbanisation désigne l’augmentation de la proportion de population qui vit dans des espaces urbains."
+      "correction": "La part de population urbaine. Sa progression traduit l’urbanisation, même si les critères définissant une ville varient selon les pays."
     },
     {
       "slug": "urbanisation-geographie-humaine-vf",
       "type": "TRUE_FALSE",
       "difficulty": 3,
-      "prompt": "Les pays utilisent tous exactement les mêmes critères administratifs pour définir une ville.",
+      "prompt": "Tous les pays utilisent exactement le même seuil de population pour définir une ville.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. Les critères nationaux varient; des méthodes harmonisées servent à comparer les degrés d’urbanisation."
+      "correction": "Faux. Les définitions de l’urbain diffèrent selon les pays : elles peuvent faire intervenir population, densité ou statut administratif."
     },
     {
       "slug": "urbanisation-geographie-humaine-short",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel processus désigne la hausse de la proportion de la population vivant en ville ?",
+      "prompt": "Comment nomme-t-on le processus par lequel une part croissante de la population habite dans des espaces urbains ?",
       "solution": {
         "accepted_answers": [
           "urbanisation"
         ]
       },
-      "correction": "Ce processus est l’urbanisation, une transformation démographique et territoriale."
+      "correction": "L’urbanisation. Elle transforme les villes et les relations entre territoires urbains et ruraux."
     }
   ],
   "editorial_review": {

@@ -30,7 +30,7 @@
       "slug": "volcans-types-eruptions-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quelle propriété décrit la résistance d’un magma à l’écoulement ?",
+      "prompt": "Quelle propriété explique qu’une lave épaisse s’écoule moins facilement qu’une lave très fluide ?",
       "options": [
         {
           "id": "a",
@@ -38,7 +38,7 @@
         },
         {
           "id": "b",
-          "text": "Luminosité"
+          "text": "Transparence"
         },
         {
           "id": "c",
@@ -46,36 +46,36 @@
         },
         {
           "id": "d",
-          "text": "Conductivité électrique"
+          "text": "Densité de population"
         }
       ],
       "solution": {
         "correct_option_id": "c"
       },
-      "correction": "Réponse attendue : Viscosité. Un magma fluide permet plus facilement le dégazage et peut produire des coulées ; un magma visqueux peut retenir les gaz et favoriser des explosions. Les volcans se rencontrent souvent aux frontières des plaques, mais aussi en points chauds."
+      "correction": "La viscosité. Plus elle est élevée, plus la lave résiste à l’écoulement."
     },
     {
       "slug": "volcans-types-eruptions-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Les éruptions dépendent notamment de la composition du magma, de sa viscosité et des gaz qu’il contient.",
+      "prompt": "La quantité de gaz et la viscosité du magma peuvent influencer le caractère explosif d’une éruption.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Un magma fluide permet plus facilement le dégazage et peut produire des coulées ; un magma visqueux peut retenir les gaz et favoriser des explosions. Les volcans se rencontrent souvent aux frontières des plaques, mais aussi en points chauds."
+      "correction": "Vrai. Un magma visqueux peut retenir davantage de gaz et favoriser certaines éruptions explosives."
     },
     {
       "slug": "volcans-types-eruptions-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment appelle-t-on la résistance d’un magma à l’écoulement ?",
+      "prompt": "Un magma résiste fortement à l’écoulement et forme une matière épaisse. Quel nom donne-t-on à cette propriété ?",
       "solution": {
         "accepted_answers": [
           "Viscosité"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Viscosité. Un magma fluide permet plus facilement le dégazage et peut produire des coulées ; un magma visqueux peut retenir les gaz et favoriser des explosions. Les volcans se rencontrent souvent aux frontières des plaques, mais aussi en points chauds."
+      "correction": "La viscosité. Elle aide à comprendre pourquoi certaines laves coulent facilement et d’autres sont beaucoup plus épaisses."
     }
   ],
   "editorial_review": {
