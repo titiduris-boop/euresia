@@ -30,7 +30,7 @@
       "slug": "courants-marins-thermohaline-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Comment appelle-t-on un grand système de courants océaniques tournants ?",
+      "prompt": "Comment appelle-t-on un immense mouvement circulaire de courants à la surface des océans ?",
       "options": [
         {
           "id": "a",
@@ -52,32 +52,33 @@
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Réponse attendue : Gyre océanique. Il existe cinq grands gyres subtropicaux : Atlantique Nord et Sud, Pacifique Nord et Sud et océan Indien. Ils se distinguent de la circulation thermohaline profonde liée à la densité de l'eau, même si l'océan combine différents mécanismes de circulation."
+      "correction": "Un gyre océanique. Plusieurs grands gyres parcourent les bassins de l’Atlantique, du Pacifique et de l’océan Indien."
     },
     {
       "slug": "courants-marins-thermohaline-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Les grands gyres océaniques sont exclusivement des courants thermohalins profonds.",
+      "prompt": "Les grands courants tournants de surface sont uniquement dus à l’eau froide et salée qui plonge en profondeur.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. Il existe cinq grands gyres subtropicaux : Atlantique Nord et Sud, Pacifique Nord et Sud et océan Indien. Ils se distinguent de la circulation thermohaline profonde liée à la densité de l'eau, même si l'océan combine différents mécanismes de circulation."
+      "correction": "Faux. Les vents et la rotation de la Terre jouent un rôle majeur dans la circulation de surface."
     },
     {
       "slug": "courants-marins-thermohaline-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel nom porte un grand système de courants océaniques tournants ?",
+      "prompt": "Quel phénomène atmosphérique met directement en mouvement de nombreux courants marins de surface ?",
       "solution": {
         "accepted_answers": [
-          "Gyre",
-          "Gyre océanique",
-          "Un gyre"
+          "vent",
+          "le vent",
+          "vents",
+          "les vents"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Gyre. Il existe cinq grands gyres subtropicaux : Atlantique Nord et Sud, Pacifique Nord et Sud et océan Indien. Ils se distinguent de la circulation thermohaline profonde liée à la densité de l'eau, même si l'océan combine différents mécanismes de circulation."
+      "correction": "Le vent. Il pousse les eaux superficielles et contribue à l’organisation des grands courants."
     }
   ],
   "editorial_review": {

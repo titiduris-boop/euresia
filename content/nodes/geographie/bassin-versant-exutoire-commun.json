@@ -44,7 +44,7 @@
       "slug": "bassin-versant-exutoire-commun-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Qu’est-ce qui définit un bassin versant de surface ?",
+      "prompt": "Quand plusieurs ruisseaux rejoignent une même rivière, quel territoire forment-ils avec leurs affluents ?",
       "options": [
         {
           "id": "a",
@@ -66,35 +66,33 @@
       "solution": {
         "correct_option_id": "b"
       },
-      "correction": "Le drainage vers un exutoire commun définit le bassin. Une frontière, une altitude ou un climat partagé ne suffit pas à le délimiter."
+      "correction": "Un bassin versant : toute l’eau qui s’écoule à sa surface rejoint un même point de sortie."
     },
     {
       "slug": "bassin-versant-exutoire-commun-vf",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "La limite d’un bassin versant doit obligatoirement suivre une frontière administrative.",
+      "prompt": "Les bassins versants correspondent forcément aux frontières entre départements ou pays.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. La limite suit les lignes de partage des eaux. Une coïncidence avec une frontière est possible, mais elle n’est pas nécessaire."
+      "correction": "Faux. Leurs limites suivent surtout le relief et le chemin que prend l’eau."
     },
     {
       "slug": "bassin-versant-exutoire-commun-short",
       "type": "SHORT_ANSWER",
       "difficulty": 2,
-      "prompt": "Comment appelle-t-on le territoire dont les eaux de ruissellement rejoignent le même point de sortie ?",
+      "prompt": "Comment appelle-t-on la ligne de relief qui sépare deux bassins versants ?",
       "solution": {
         "accepted_answers": [
-          "bassin versant",
-          "un bassin versant",
-          "le bassin versant",
-          "bassin de drainage",
-          "un bassin de drainage",
-          "bassin hydrographique",
-          "un bassin hydrographique"
+          "ligne de partage des eaux",
+          "la ligne de partage des eaux",
+          "partage des eaux",
+          "ligne de crête",
+          "une ligne de crête"
         ]
       },
-      "correction": "Ce territoire est un bassin versant, aussi appelé bassin de drainage. Ses limites séparent les écoulements de surface dirigés vers des réseaux différents."
+      "correction": "La ligne de partage des eaux. La pluie qui tombe de chaque côté peut rejoindre des cours d’eau différents."
     }
   ],
   "editorial_review": {

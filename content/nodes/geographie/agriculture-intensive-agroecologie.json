@@ -30,7 +30,7 @@
       "slug": "agriculture-intensive-agroecologie-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quelle approche mobilise des principes écologiques dans les systèmes agricoles ?",
+      "prompt": "Quelle façon de cultiver cherche à travailler avec les équilibres naturels plutôt qu’à les ignorer ?",
       "options": [
         {
           "id": "a",
@@ -52,30 +52,33 @@
       "solution": {
         "correct_option_id": "d"
       },
-      "correction": "Réponse attendue : Agroécologie. Les pratiques varient fortement : irrigation, fertilisation, mécanisation, rotations, diversité des cultures ou lutte biologique. Les effets sur les sols, l’eau, le climat et les rendements dépendent des techniques et des contextes."
+      "correction": "L’agroécologie. Elle mobilise les principes de l’écologie tout en tenant compte des agriculteurs et des territoires."
     },
     {
       "slug": "agriculture-intensive-agroecologie-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : l’agroécologie s’intéresse uniquement aux cultures et exclut les dimensions sociales des systèmes alimentaires.",
+      "prompt": "L’agroécologie ne concerne que les plantes cultivées et ne s’intéresse pas aux conditions sociales.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. Selon la FAO, l’agroécologie applique des principes écologiques et sociaux aux systèmes agricoles et alimentaires, et ne se limite pas aux cultures."
+      "correction": "Faux. Elle prend aussi en compte les agriculteurs, l’alimentation et les relations avec les milieux naturels."
     },
     {
       "slug": "agriculture-intensive-agroecologie-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quelle approche mobilise des principes écologiques dans les systèmes agricoles ?",
+      "prompt": "Comment appelle-t-on la diversité des êtres vivants que l’agroécologie cherche notamment à préserver ?",
       "solution": {
         "accepted_answers": [
-          "Agroécologie"
+          "biodiversité",
+          "la biodiversité",
+          "diversité biologique",
+          "la diversité biologique"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Agroécologie. Les pratiques varient fortement : irrigation, fertilisation, mécanisation, rotations, diversité des cultures ou lutte biologique. Les effets sur les sols, l’eau, le climat et les rendements dépendent des techniques et des contextes."
+      "correction": "La biodiversité. Elle comprend les plantes, les animaux, les champignons et les micro-organismes."
     }
   ],
   "editorial_review": {

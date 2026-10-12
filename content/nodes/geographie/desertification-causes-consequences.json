@@ -31,7 +31,7 @@
       "slug": "desertification-causes-consequences-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel processus désigne la dégradation des terres dans les zones arides, semi-arides et subhumides sèches ?",
+      "prompt": "Que signifie la désertification dans les régions sèches de la planète ?",
       "options": [
         {
           "id": "a",
@@ -53,33 +53,37 @@
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Réponse attendue : Désertification. Elle ne signifie pas simplement que le désert avance. Elle concerne la dégradation des sols, de la végétation et des ressources en eau. Les causes peuvent inclure sécheresses, érosion, déboisement, surpâturage et gestion non durable de l’eau. Les effets touchent la productivité des terres et les moyens de subsistance. Les réponses doivent être adaptées aux écosystèmes locaux."
+      "correction": "La dégradation des terres, sous l’effet de facteurs climatiques et humains. Ce n’est pas seulement l’avancée du sable."
     },
     {
       "slug": "desertification-causes-consequences-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : la désertification désigne uniquement l’avancée naturelle des dunes de sable.",
+      "prompt": "La désertification se résume à l’avancée naturelle des dunes sur les terres cultivées.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. La désertification est la dégradation des terres dans les zones arides, semi-arides et subhumides sèches, due à des facteurs climatiques et à des activités humaines."
+      "correction": "Faux. Elle peut aussi toucher les sols et la végétation sans progression visible d’un désert de sable."
     },
     {
       "slug": "desertification-causes-consequences-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Dans quels types de régions la désertification se produit-elle ?",
+      "prompt": "Dans quels milieux climatiques la désertification peut-elle se produire ?",
       "solution": {
         "accepted_answers": [
           "zones sèches",
+          "les zones sèches",
           "régions sèches",
-          "zones arides, semi-arides et subhumides sèches",
-          "régions arides et semi-arides"
+          "les régions sèches",
+          "zones arides",
+          "régions arides",
+          "zones semi-arides",
+          "zones arides et semi-arides"
         ],
         "answer_kind": "term"
       },
-      "correction": "La désertification concerne les zones arides, semi-arides et subhumides sèches, et non tous les milieux de la planète."
+      "correction": "Dans les régions sèches, notamment arides et semi-arides."
     }
   ],
   "editorial_review": {

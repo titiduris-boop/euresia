@@ -43,7 +43,7 @@
       "slug": "climat-meteo-difference-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quelle notion décrit l’état de l’atmosphère à court terme : la météo ou le climat ?",
+      "prompt": "Quand on annonce de la pluie pour demain, parle-t-on de météo ou de climat ?",
       "options": [
         {
           "id": "a",
@@ -65,33 +65,34 @@
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Réponse attendue : Météo. Une prévision météo porte sur les prochains jours et des variables comme la température, les précipitations ou le vent. Le climat décrit les moyennes, la variabilité et les extrêmes sur de longues périodes, souvent à partir de normales de 30 ans. Un jour froid ne réfute donc pas à lui seul une tendance au réchauffement ; un épisode chaud isolé ne suffit pas non plus à démontrer un changement climatique."
+      "correction": "De météo. Elle décrit l’état de l’atmosphère à court terme ; le climat s’étudie sur de longues périodes."
     },
     {
       "slug": "climat-meteo-difference-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : une journée anormalement froide suffit à réfuter une tendance climatique de plusieurs décennies.",
+      "prompt": "Une seule journée froide suffit à prouver que la Terre ne se réchauffe pas sur plusieurs décennies.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. Un événement ponctuel relève de la météo ; le climat s’apprécie sur de longues périodes. Les normales climatiques usuelles reposent sur 30 ans de données."
+      "correction": "Faux. La météo d’un jour ne permet pas de conclure sur l’évolution du climat à long terme."
     },
     {
       "slug": "climat-meteo-difference-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Sur combien d’années calcule-t-on généralement les normales climatiques officielles ?",
+      "prompt": "Sur combien d’années calcule-t-on généralement les normales climatiques utilisées par les météorologues ?",
       "solution": {
         "accepted_answers": [
+          "30",
           "30 ans",
+          "trente",
           "trente ans",
-          "30 années",
-          "30"
+          "30 années"
         ],
         "answer_kind": "term"
       },
-      "correction": "Les normales climatiques usuelles sont calculées sur une période de 30 ans, comme l’explique la NOAA."
+      "correction": "Sur 30 ans. Cette durée permet de comparer des tendances plutôt que des événements isolés."
     }
   ],
   "editorial_review": {

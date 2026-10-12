@@ -36,7 +36,7 @@
       "slug": "circulation-thermohaline-oceanique-qcm",
       "type": "QCM",
       "difficulty": 4,
-      "prompt": "Quel facteur aide l’eau froide et salée à s’enfoncer dans l’océan ?",
+      "prompt": "Pourquoi une eau de mer très froide et salée peut-elle plonger sous une eau moins froide ?",
       "options": [
         {
           "id": "a",
@@ -58,29 +58,31 @@
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Le refroidissement et la salinité accrue rendent l’eau plus dense, ce qui favorise son enfoncement."
+      "correction": "Parce qu’elle est plus dense. Les différences de densité participent à la circulation des eaux profondes."
     },
     {
       "slug": "circulation-thermohaline-oceanique-vf",
       "type": "TRUE_FALSE",
       "difficulty": 4,
-      "prompt": "Les différences de densité de l’eau contribuent aux courants océaniques profonds.",
+      "prompt": "La température et la salinité de l’eau peuvent influencer les courants océaniques profonds.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. NOAA distingue les courants de surface influencés par le vent et la circulation profonde associée aux différences de température et de salinité."
+      "correction": "Vrai. Elles modifient sa densité, ce qui aide certaines masses d’eau à s’enfoncer."
     },
     {
       "slug": "circulation-thermohaline-oceanique-short",
       "type": "SHORT_ANSWER",
       "difficulty": 4,
-      "prompt": "Quel nom donne-t-on à la circulation profonde liée aux différences de température et de salinité ?",
+      "prompt": "Comment appelle-t-on la circulation océanique profonde liée aux différences de chaleur et de salinité ?",
       "solution": {
         "accepted_answers": [
-          "circulation thermohaline"
+          "circulation thermohaline",
+          "la circulation thermohaline",
+          "circulation océanique thermohaline"
         ]
       },
-      "correction": "On parle de circulation thermohaline, d’après les termes relatifs à la température et à la salinité."
+      "correction": "La circulation thermohaline. Ce terme associe les idées de température et de sel."
     }
   ],
   "editorial_review": {

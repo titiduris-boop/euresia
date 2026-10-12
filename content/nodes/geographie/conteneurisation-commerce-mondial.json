@@ -31,7 +31,7 @@
       "slug": "conteneurisation-commerce-mondial-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel procédé standardise les unités de chargement pour faciliter le transfert entre navire, train et camion ?",
+      "prompt": "Comment transporte-t-on une même cargaison par bateau, train et camion sans devoir tout déballer à chaque étape ?",
       "options": [
         {
           "id": "a",
@@ -53,32 +53,33 @@
       "solution": {
         "correct_option_id": "b"
       },
-      "correction": "Réponse attendue : Conteneurisation. Un conteneur standard peut être déplacé sans décharger sa cargaison à chaque changement de mode de transport. Cette intermodalité accélère la manutention, améliore la sécurité de certaines marchandises et transforme les chaînes logistiques. Elle exige des ports et des infrastructures adaptés. Elle contribue à la mondialisation sans en être l’unique cause."
+      "correction": "Grâce aux conteneurs standardisés. Leur format facilite le chargement et les changements de transport."
     },
     {
       "slug": "conteneurisation-commerce-mondial-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : chaque transfert d’un conteneur du camion au navire oblige à ouvrir le conteneur et à décharger sa marchandise.",
+      "prompt": "Pour passer d’un navire à un camion, il faut toujours ouvrir un conteneur et vider sa marchandise.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. Le conteneur scellé peut passer d’un mode de transport à un autre sans déchargement de la marchandise ; une inspection douanière peut néanmoins justifier son ouverture."
+      "correction": "Faux. Un conteneur peut rester fermé pendant les transferts, sauf contrôle ou nécessité particulière."
     },
     {
       "slug": "conteneurisation-commerce-mondial-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment appelle-t-on le transport d’un même conteneur par plusieurs modes de transport, par exemple navire puis camion, sans décharger la marchandise ?",
+      "prompt": "Comment appelle-t-on le transport de marchandises passant du bateau au train ou au camion dans le même conteneur ?",
       "solution": {
         "accepted_answers": [
           "transport intermodal",
+          "le transport intermodal",
           "intermodalité",
-          "le transport intermodal"
+          "l’intermodalité"
         ],
         "answer_kind": "term"
       },
-      "correction": "C’est le transport intermodal : le conteneur passe d’un mode à un autre tout en conservant sa cargaison."
+      "correction": "Le transport intermodal. Le conteneur change de véhicule, mais les produits restent à l’intérieur."
     }
   ],
   "editorial_review": {

@@ -40,7 +40,7 @@
       "slug": "dorsale-medio-atlantique-divergence-plaques-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Comment bougent les plaques de part et d’autre de la dorsale médio-atlantique ?",
+      "prompt": "Au milieu de l’Atlantique, les plaques tectoniques de chaque côté de la dorsale font-elles route l’une vers l’autre ou s’éloignent-elles ?",
       "options": [
         {
           "id": "a",
@@ -62,30 +62,31 @@
       "solution": {
         "correct_option_id": "b"
       },
-      "correction": "La dorsale correspond à une limite divergente : les plaques s’écartent, au lieu de converger ou de seulement coulisser."
+      "correction": "Elles s’écartent. De la nouvelle croûte océanique se forme progressivement à cette frontière."
     },
     {
       "slug": "dorsale-medio-atlantique-divergence-plaques-vf",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "La majeure partie de la dorsale médio-atlantique se trouve au-dessus du niveau de la mer.",
+      "prompt": "La dorsale médio-atlantique se trouve presque entièrement à l’air libre, au-dessus de la mer.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. Elle est principalement sous-marine ; l’Islande constitue un repère émergé situé sur cette dorsale."
+      "correction": "Faux. Elle est principalement sous l’océan ; l’Islande est l’un de ses rares segments émergés."
     },
     {
       "slug": "dorsale-medio-atlantique-divergence-plaques-short",
       "type": "SHORT_ANSWER",
       "difficulty": 2,
-      "prompt": "Quel pays insulaire se situe sur la dorsale médio-atlantique ?",
+      "prompt": "Quel pays insulaire de l’Atlantique Nord se trouve directement sur cette dorsale ?",
       "solution": {
         "accepted_answers": [
           "Islande",
-          "l’Islande"
+          "l’Islande",
+          "en Islande"
         ]
       },
-      "correction": "L’Islande se trouve sur la dorsale médio-atlantique, une zone de divergence où des séismes se produisent."
+      "correction": "L’Islande. Sa position explique une partie de son activité volcanique et sismique."
     }
   ]
 }
