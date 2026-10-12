@@ -6,6 +6,7 @@ import { validateContent } from './validate-content.mjs';
 import { isKnowledgeDiagramV1 } from '../lib/learning/knowledge-diagram-contract-v1.ts';
 import { buildLearningCardPayload } from './content/mission-factory-v1.mjs';
 import './test-history-editorial-v2.mts';
+import './test-science-editorial-v2.mts';
 const baseline = '8f5f5517a2a5cf9824e76284fcd8abfa9f62525f';
 // Historical preservation uses the normalization frozen at the 24F cleanup,
 // not today's grader. Broadening correction must never authorize content edits.

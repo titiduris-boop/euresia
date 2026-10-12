@@ -23,6 +23,12 @@
       "title": "Molecular Biology of the Cell — Lymphocytes and Adaptive Immunity",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK26921/",
       "accessed_at": "2026-10-10"
+    },
+    {
+      "title": "Auto-immunité et maladies — immunités innée et adaptative",
+      "publisher": "Inserm — Séminaire Ketty Schwartz",
+      "url": "https://ipubli.inserm.fr/bitstream/handle/10608/10043/SKS_2009_Auto-immunite%20et%20Maladies_DossierComplet.pdf",
+      "accessed_at": "2026-10-12"
     }
   ],
   "interactions": [
@@ -30,7 +36,7 @@
       "slug": "systeme-immunitaire-inne-adaptatif-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quelle partie de nos défenses s’appuie sur des lymphocytes capables de reconnaître des cibles précises ?",
+      "prompt": "Quelle partie de nos défenses s’appuie sur les lymphocytes B et T, capables de reconnaître des cibles précises ?",
       "options": [
         {
           "id": "a",
