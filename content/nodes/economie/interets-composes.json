@@ -31,52 +31,53 @@
       "slug": "interets-composes-definition-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Qu'est-ce qui distingue principalement les intérêts composés des intérêts simples ?",
+      "prompt": "Vous placez 100 € à 10 % d’intérêt annuel, réinvesti chaque année. Combien aurez-vous après deux ans, sans frais ni impôts ?",
       "options": [
         {
           "id": "a",
-          "text": "Les intérêts déjà accumulés peuvent eux-mêmes produire des intérêts"
+          "text": "121 €"
         },
         {
           "id": "b",
-          "text": "Le capital initial disparaît après un an"
+          "text": "120 €"
         },
         {
           "id": "c",
-          "text": "Le taux devient nécessairement nul"
+          "text": "110 €"
         },
         {
           "id": "d",
-          "text": "Les intérêts ne dépendent jamais du temps"
+          "text": "200 €"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Avec la capitalisation composée, les intérêts acquis s'ajoutent au capital et peuvent à leur tour produire des intérêts lors des périodes suivantes."
+      "correction": "121 €. Après la première année, vous avez 110 € ; les 10 % de la deuxième année s’appliquent à ces 110 €."
     },
     {
       "slug": "interets-composes-temps-vf",
       "type": "TRUE_FALSE",
       "difficulty": 3,
-      "prompt": "À taux positif constant, les intérêts composés ont un effet qui s’amplifie avec le temps.",
+      "prompt": "À taux positif constant, les intérêts composés peuvent faire croître l’épargne plus vite au fil des années.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Plus la durée est longue, plus les intérêts déjà accumulés ont eux-mêmes le temps de produire de nouveaux intérêts."
+      "correction": "Vrai. Les intérêts déjà gagnés produisent à leur tour des intérêts lorsque ceux-ci sont capitalisés."
     },
     {
       "slug": "interets-composes-nom-short",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment appelle-t-on les intérêts calculés sur le capital de départ et sur les intérêts déjà accumulés ?",
+      "prompt": "Comment appelle-t-on les intérêts qui, une fois ajoutés à l’épargne, produisent eux-mêmes des intérêts ?",
       "solution": {
         "accepted_answers": [
           "intérêts composés",
-          "les intérêts composés"
+          "les intérêts composés",
+          "intérêts capitalisés"
         ]
       },
-      "correction": "Ce sont des intérêts composés. La capitalisation signifie que les intérêts passés s'ajoutent au capital qui servira au calcul suivant."
+      "correction": "Ce sont les intérêts composés : les gains des années précédentes entrent à leur tour dans le calcul."
     }
   ],
   "key_points": [

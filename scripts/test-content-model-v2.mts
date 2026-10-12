@@ -32,31 +32,40 @@ for (const change of promptChanges) {
 }
 // V2 human-centered editorial amendments remain explicit, reviewable, and strictly scoped.
 const sportV2 = JSON.parse(readFileSync(new URL('../docs/editorial/CULTURE_G_V2_HISTORICAL_SPORT_ALLOWLIST.json', import.meta.url), 'utf8'));
+const economyV2 = JSON.parse(readFileSync(new URL('../docs/editorial/CULTURE_G_V2_HISTORICAL_ECONOMY_ALLOWLIST.json', import.meta.url), 'utf8'));
 assert.equal(sportV2.schemaVersion, 2);
+assert.equal(economyV2.schemaVersion, 2);
+assert.equal(economyV2.baseCommit, 'b5480c98f9df1241687cdd627b525c16a4602f2c');
+assert.equal(economyV2.revisions.length, 6, 'Six historical Economy cards are explicitly revised');
 assert.equal(sportV2.baseCommit, 'b5480c98f9df1241687cdd627b525c16a4602f2c');
 assert.equal(sportV2.revisions.length, 6, 'Six historical Sport cards are explicitly revised in this first pass');
-type SportV2Interaction = {
+type HistoricalV2Interaction = {
   slug: string;
   options?: { id: string; text: string }[];
   solution?: Record<string, unknown>;
   [key: string]: unknown;
 };
-type SportV2Amendment = {
+type HistoricalV2Amendment = {
   file: string;
   knowledgeSlug: string;
-  before: SportV2Interaction[];
-  after: SportV2Interaction[];
+  before: HistoricalV2Interaction[];
+  after: HistoricalV2Interaction[];
 };
-const sportV2ByFile = new Map<string, SportV2Amendment>();
-for (const revision of sportV2.revisions) {
-  assert.ok(initialFiles.includes(revision.file), 'V2 amendments apply only to historically protected files');
-  assert.ok(revision.file.startsWith('content/nodes/sport/'), 'This manifest is Sport-only');
-  assert.ok(!sportV2ByFile.has(revision.file), 'No duplicate V2 historical revisions');
-  assert.equal(revision.before.length, 3);
-  assert.equal(revision.after.length, 3);
-  sportV2ByFile.set(revision.file, revision);
+const historicalV2ByFile = new Map<string, HistoricalV2Amendment>();
+for (const [prefix, revisions] of [
+  ['content/nodes/sport/', sportV2.revisions],
+  ['content/nodes/economie/', economyV2.revisions],
+] as const) {
+  for (const revision of revisions) {
+    assert.ok(initialFiles.includes(revision.file), 'V2 amendments apply only to historically protected files');
+    assert.ok(revision.file.startsWith(prefix), 'Historical V2 manifest must match its domain');
+    assert.ok(!historicalV2ByFile.has(revision.file), 'No duplicate V2 historical revisions');
+    assert.equal(revision.before.length, 3);
+    assert.equal(revision.after.length, 3);
+    historicalV2ByFile.set(revision.file, revision);
+  }
 }
-const historicalSportInvariant = (source: SportV2Interaction) => {
+const historicalV2Invariant = (source: HistoricalV2Interaction) => {
   const copy: Record<string, unknown> = structuredClone(source);
   delete copy.prompt;
   delete copy.correction;
@@ -85,7 +94,7 @@ for (const file of initialFiles) {
     assert.equal(change.before, interaction.prompt, `${file}: exact historical prompt, not normalized`);
     const current = node.interactions.find((interaction: { slug: string }) => interaction.slug === change.interactionSlug);
     assert.ok(current);
-    const sportV2Interaction = sportV2ByFile.get(file)?.after.find((item: { slug: string }) => item.slug === change.interactionSlug);
+    const sportV2Interaction = historicalV2ByFile.get(file)?.after.find((item: { slug: string }) => item.slug === change.interactionSlug);
     assert.equal(current.prompt, sportV2Interaction?.prompt ?? change.after,
       `${file}: latest explicitly manifested prompt`);
     interaction.prompt = change.after;
@@ -102,7 +111,7 @@ for (const file of initialFiles) {
   }
   // Apply only explicitly manifested post-V1 Sport edits; all other historical
   // content remains bit-for-bit equivalent to the protected baseline.
-  const sportRevision = sportV2ByFile.get(file);
+  const sportRevision = historicalV2ByFile.get(file);
   if (sportRevision) {
     assert.equal(sportRevision.knowledgeSlug, old.slug);
     assert.deepEqual(sportRevision.before, expected.interactions,
@@ -110,7 +119,7 @@ for (const file of initialFiles) {
     for (let index = 0; index < expected.interactions.length; index++) {
       const prior = sportRevision.before[index];
       const next = sportRevision.after[index];
-      assert.deepEqual(historicalSportInvariant(next), historicalSportInvariant(prior),
+      assert.deepEqual(historicalV2Invariant(next), historicalV2Invariant(prior),
         `${file}: no type, slug, difficulty or grading truth change is authorized`);
       assert.deepEqual(next.options?.map((o: { id: string }) => o.id),
         prior.options?.map((o: { id: string }) => o.id),

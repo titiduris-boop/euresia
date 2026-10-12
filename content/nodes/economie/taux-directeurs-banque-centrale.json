@@ -31,39 +31,39 @@
       "slug": "taux-directeurs-effet-qcm",
       "type": "QCM",
       "difficulty": 4,
-      "prompt": "Comment une hausse des taux directeurs peut-elle agir sur l’économie ?",
+      "prompt": "Une banque centrale augmente ses taux directeurs. Que peut-il arriver au coût des nouveaux crédits ?",
       "options": [
         {
           "id": "a",
-          "text": "Elle tend à rendre le crédit plus coûteux"
+          "text": "Les crédits deviennent généralement plus chers"
         },
         {
           "id": "b",
-          "text": "Elle fixe directement le prix de tous les produits"
+          "text": "Le prix de chaque produit est fixé par la banque centrale"
         },
         {
           "id": "c",
-          "text": "Elle supprime automatiquement les impôts"
+          "text": "Les impôts disparaissent automatiquement"
         },
         {
           "id": "d",
-          "text": "Elle détermine la météo"
+          "text": "Les prix de l’immobilier sont garantis à la baisse"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Une hausse des taux directeurs tend à rendre le financement plus coûteux, ce qui peut modérer le crédit, la demande et à terme les pressions inflationnistes."
+      "correction": "Emprunter devient généralement plus coûteux, ce qui peut ralentir certaines dépenses et investissements."
     },
     {
       "slug": "taux-directeurs-directs-vf",
       "type": "TRUE_FALSE",
       "difficulty": 4,
-      "prompt": "La banque centrale fixe directement le taux exact de chaque prêt accordé à chaque ménage.",
+      "prompt": "La Banque centrale européenne décide directement du taux de chaque prêt immobilier proposé par les banques.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. Elle fixe ses taux directeurs, qui influencent ensuite les taux du système financier sans déterminer directement chaque contrat de crédit."
+      "correction": "Faux. Ses taux directeurs influencent les conditions de financement, mais chaque prêt est fixé par la banque selon son contexte."
     },
     {
       "slug": "taux-directeurs-institution-short",
@@ -78,7 +78,7 @@
           "la Banque centrale européenne"
         ]
       },
-      "correction": "Dans la zone euro, le Conseil des gouverneurs de la Banque centrale européenne décide des principaux taux de politique monétaire."
+      "correction": "C’est la Banque centrale européenne (BCE), par les décisions de son Conseil des gouverneurs."
     }
   ],
   "key_points": [

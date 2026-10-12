@@ -31,51 +31,52 @@
       "slug": "pib-definition-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Que cherche principalement à mesurer le PIB ?",
+      "prompt": "Quel indicateur sert à mesurer la valeur de la production réalisée dans un pays sur une année ?",
       "options": [
         {
           "id": "a",
-          "text": "L'activité de production réalisée sur un territoire pendant une période"
+          "text": "Le produit intérieur brut (PIB)"
         },
         {
           "id": "b",
-          "text": "Le bonheur personnel de chaque habitant"
+          "text": "Le niveau de bonheur des habitants"
         },
         {
           "id": "c",
-          "text": "La température moyenne du pays"
+          "text": "La température moyenne annuelle"
         },
         {
           "id": "d",
-          "text": "Le nombre total de lois votées"
+          "text": "Le nombre de lois votées"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Le PIB mesure l'activité de production et la richesse créée selon les conventions de la comptabilité nationale."
+      "correction": "Le PIB, ou produit intérieur brut, mesure l’activité de production sur un territoire pendant une période donnée."
     },
     {
       "slug": "pib-bien-etre-vf",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Le PIB mesure à lui seul tout le bien-être social, l’état de l’environnement et la répartition des revenus.",
+      "prompt": "Le PIB suffit à lui seul pour connaître le bonheur des habitants et l’état de l’environnement.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. Le PIB mesure l'activité économique mais ne résume pas à lui seul le bien-être, les inégalités ou l'état de l'environnement."
+      "correction": "Faux. Il décrit l’activité économique, mais ne mesure directement ni le bien-être ni la qualité de l’environnement."
     },
     {
       "slug": "pib-sigle-short",
       "type": "SHORT_ANSWER",
       "difficulty": 2,
-      "prompt": "Que signifient les lettres PIB ?",
+      "prompt": "Que signifient les trois lettres de l’indicateur économique « PIB » ?",
       "solution": {
         "accepted_answers": [
-          "produit intérieur brut"
+          "produit intérieur brut",
+          "le produit intérieur brut"
         ]
       },
-      "correction": "PIB signifie « produit intérieur brut », un agrégat central de la comptabilité nationale."
+      "correction": "PIB signifie « produit intérieur brut », un indicateur de la production réalisée sur un territoire."
     }
   ],
   "key_points": [

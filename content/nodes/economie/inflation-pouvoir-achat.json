@@ -31,7 +31,7 @@
       "slug": "inflation-pouvoir-achat-qcm",
       "type": "QCM",
       "difficulty": 3,
-      "prompt": "Si les prix augmentent plus vite que le revenu d’une personne, que devient généralement son pouvoir d’achat ?",
+      "prompt": "Vous gagnez le même salaire, mais votre panier de courses coûte plus cher. Que devient votre pouvoir d’achat ?",
       "options": [
         {
           "id": "a",
@@ -43,33 +43,33 @@
         },
         {
           "id": "c",
-          "text": "Il devient toujours nul"
+          "text": "Il devient forcément nul"
         },
         {
           "id": "d",
-          "text": "Il ne peut jamais changer"
+          "text": "Il reste toujours identique"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Lorsque les prix augmentent plus vite que le revenu, une même somme permet d'acheter moins de biens et services : le pouvoir d'achat diminue."
+      "correction": "Il diminue : avec la même somme d’argent, vous pouvez acheter moins de biens et de services."
     },
     {
       "slug": "inflation-tous-prix-vf",
       "type": "TRUE_FALSE",
       "difficulty": 3,
-      "prompt": "Avec l’inflation, tous les prix augmentent exactement du même pourcentage.",
+      "prompt": "Pendant une période d’inflation, tous les prix augmentent exactement au même rythme.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. L'inflation correspond à une hausse générale des prix, mais certains prix peuvent augmenter davantage, moins, rester stables ou même baisser."
+      "correction": "Faux. L’inflation est une tendance d’ensemble : certains prix montent plus vite, d’autres moins, et certains peuvent baisser."
     },
     {
       "slug": "inflation-concept-short",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment appelle-t-on la quantité de biens et services qu'un revenu permet d'acheter ?",
+      "prompt": "Comment appelle-t-on la quantité de produits et de services qu’une somme d’argent permet d’acheter ?",
       "solution": {
         "accepted_answers": [
           "pouvoir d'achat",
@@ -77,7 +77,7 @@
           "pouvoir d achat"
         ]
       },
-      "correction": "On parle de pouvoir d'achat. Il dépend à la fois du niveau des revenus et de celui des prix."
+      "correction": "C’est le pouvoir d’achat. Il dépend à la fois des revenus et du niveau des prix."
     }
   ],
   "key_points": [
