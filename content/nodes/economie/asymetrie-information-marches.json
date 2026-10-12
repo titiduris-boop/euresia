@@ -46,52 +46,55 @@
     {
       "type": "QCM",
       "difficulty": 3,
-      "prompt": "Quel exemple correspond le mieux à une asymétrie d’information ?",
+      "prompt": "Vous achetez une voiture d’occasion. Quel cas vous désavantage parce que le vendeur en sait plus que vous ?",
       "options": [
         {
           "id": "a",
-          "text": "Le vendeur d’une voiture d’occasion connaît un défaut que l’acheteur ignore"
+          "text": "Il connaît une panne qu’il ne vous révèle pas"
         },
         {
           "id": "b",
-          "text": "Deux personnes disposent exactement des mêmes informations sur le produit"
+          "text": "Il vous transmet l’historique complet du véhicule"
         },
         {
           "id": "c",
-          "text": "Un marché où aucun échange n’a lieu"
+          "text": "Vous consultez tous les deux le même contrôle technique"
         },
         {
           "id": "d",
-          "text": "Une hausse générale des prix sans transaction"
+          "text": "Vous comparez les prix de plusieurs voitures"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Le vendeur possède une information pertinente sur la qualité du véhicule que l’acheteur ne possède pas.",
+      "correction": "Si le vendeur connaît une panne cachée et ne vous la dit pas, il possède une information importante que vous n’avez pas.",
       "slug": "asymetrie-information-marches-qcm"
     },
     {
       "type": "TRUE_FALSE",
       "difficulty": 3,
-      "prompt": "La sélection adverse concerne les différences de qualité ou de risque avant la signature d’un contrat.",
+      "prompt": "Un vendeur peut réduire les doutes d’un acheteur en lui fournissant des informations vérifiables.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Elle peut survenir avant le contrat lorsque les informations cachées influencent les participants qui entrent dans l’échange.",
+      "correction": "Vrai. Historique d’entretien, garanties et contrôles permettent de limiter certaines différences d’information.",
       "slug": "asymetrie-information-marches-vf"
     },
     {
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment appelle-t-on une situation où les participants à un échange n’ont pas les mêmes informations pertinentes ?",
+      "prompt": "Quand un vendeur connaît des informations importantes que l’acheteur ignore, comment appelle-t-on cette situation ?",
       "solution": {
         "accepted_answers": [
-          "Asymétrie d’information"
+          "asymétrie d’information",
+          "une asymétrie d’information",
+          "asymetrie d information",
+          "asymétrie des informations"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Asymétrie d’information. L'asymétrie d'information apparaît notamment lorsqu'un vendeur connaît mieux la qualité d'un produit que l'acheteur, ou lorsqu'un emprunteur connaît mieux son risque que le prêteur. Deux mécanismes classiques sont la sélection adverse et l'aléa moral. La sélection adverse intervient avant la conclusion d'un contrat : les différences de qualité ou de risque peuvent conduire à attirer davantage les participants les moins souhaitables. L'aléa moral intervient après la conclusion : une partie peut modifier son comportement parce qu'elle ne supporte pas entièrement les conséquences de ses actions ou qu'elles sont difficiles à observer. Les garanties, la certification, le contrôle et les contrats peuvent réduire ces problèmes, mais ont eux-mêmes un coût.",
+      "correction": "C’est une asymétrie d’information : les deux parties ne disposent pas des mêmes éléments pour décider.",
       "slug": "asymetrie-information-marches-reponse-courte"
     }
   ],
