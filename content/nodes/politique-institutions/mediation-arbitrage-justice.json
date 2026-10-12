@@ -30,52 +30,53 @@
       "slug": "mediation-arbitrage-justice-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quelle démarche aide des personnes en conflit à trouver elles-mêmes un accord avec l’aide d’un tiers ?",
+      "prompt": "Deux personnes en conflit demandent à un tiers de les aider à trouver un accord, sans lui confier le pouvoir de trancher. Quelle démarche choisissent-elles ?",
       "options": [
         {
           "id": "a",
-          "text": "Arbitrage"
+          "text": "L’arbitrage"
         },
         {
           "id": "b",
-          "text": "Médiation"
+          "text": "La médiation"
         },
         {
           "id": "c",
-          "text": "Jugement pénal"
+          "text": "Le jugement pénal"
         },
         {
           "id": "d",
-          "text": "Appel"
+          "text": "L’appel"
         }
       ],
       "solution": {
         "correct_option_id": "b"
       },
-      "correction": "Réponse attendue : Médiation. La médiation est en principe orientée vers un accord volontaire ; l’arbitrage aboutit généralement à une décision contraignante sous conditions. Les domaines admissibles et les possibilités de recours dépendent du droit applicable."
+      "correction": "La médiation. Le médiateur facilite les échanges ; un arbitre, lui, rend une décision dans le cadre convenu."
     },
     {
       "slug": "mediation-arbitrage-justice-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "En médiation, les parties cherchent elles-mêmes un accord avec l’aide d’un tiers.",
+      "prompt": "Dans une médiation, ce sont les parties qui trouvent et acceptent l’accord, avec l’aide du médiateur.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. La médiation est en principe orientée vers un accord volontaire ; l’arbitrage aboutit généralement à une décision contraignante sous conditions. Les domaines admissibles et les possibilités de recours dépendent du droit applicable."
+      "correction": "Vrai. Le tiers accompagne la recherche d’une solution ; il ne rend pas une sentence arbitrale."
     },
     {
       "slug": "mediation-arbitrage-justice-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment appelle-t-on l’aide d’un tiers pour que des personnes en conflit trouvent elles-mêmes un accord ?",
+      "prompt": "Un médiateur aide des voisins à résoudre leur désaccord. Quel nom porte cette démarche amiable ?",
       "solution": {
         "accepted_answers": [
-          "Médiation"
+          "Médiation",
+          "la médiation"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Médiation. La médiation est en principe orientée vers un accord volontaire ; l’arbitrage aboutit généralement à une décision contraignante sous conditions. Les domaines admissibles et les possibilités de recours dépendent du droit applicable."
+      "correction": "La médiation. Elle peut éviter un procès ou intervenir pendant une procédure."
     }
   ],
   "editorial_review": {

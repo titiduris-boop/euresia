@@ -43,52 +43,54 @@
       "slug": "lobbying-representation-interets-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Comment s’appelle l’activité qui cherche à influencer les décisions publiques au nom de groupes d’intérêts ?",
+      "prompt": "Une association ou une entreprise présente ses arguments à des élus pour peser sur une loi. Comment appelle-t-on cette activité de représentation d’intérêts ?",
       "options": [
         {
           "id": "a",
-          "text": "Lobbying"
+          "text": "Le lobbying"
         },
         {
           "id": "b",
-          "text": "Arbitrage"
+          "text": "L’arbitrage"
         },
         {
           "id": "c",
-          "text": "Scrutin"
+          "text": "Le scrutin"
         },
         {
           "id": "d",
-          "text": "Référendum"
+          "text": "Le référendum"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Réponse attendue : Lobbying. Entreprises, syndicats, associations et ONG transmettent aux décideurs informations, arguments et demandes. Cette activité peut enrichir la décision, mais un accès inégal, un financement opaque ou des conflits d’intérêts créent des risques de capture. Les registres de représentants d’intérêts, déclarations de rencontres et codes de conduite visent à rendre les pratiques plus transparentes."
+      "correction": "Le lobbying. Cette activité vise à influencer la décision publique ; elle ne se confond pas nécessairement avec la corruption."
     },
     {
       "slug": "lobbying-representation-interets-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Le lobbying cherche à influencer une décision publique.",
+      "prompt": "Une ONG qui défend une cause auprès de décideurs publics peut elle aussi pratiquer le lobbying.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Entreprises, syndicats, associations et ONG transmettent aux décideurs informations, arguments et demandes. Cette activité peut enrichir la décision, mais un accès inégal, un financement opaque ou des conflits d’intérêts créent des risques de capture. Les registres de représentants d’intérêts, déclarations de rencontres et codes de conduite visent à rendre les pratiques plus transparentes."
+      "correction": "Vrai. La représentation d’intérêts ne concerne pas seulement les entreprises ; associations et syndicats peuvent aussi y participer."
     },
     {
       "slug": "lobbying-representation-interets-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel terme désigne l’activité qui cherche à influencer les décisions publiques au nom de groupes d’intérêts ?",
+      "prompt": "La HATVP tient un répertoire des représentants d’intérêts. Quel mot anglais désigne couramment leur activité d’influence des décisions publiques ?",
       "solution": {
         "accepted_answers": [
-          "Lobbying"
+          "Lobbying",
+          "le lobbying",
+          "lobbyisme"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Lobbying. Entreprises, syndicats, associations et ONG transmettent aux décideurs informations, arguments et demandes. Cette activité peut enrichir la décision, mais un accès inégal, un financement opaque ou des conflits d’intérêts créent des risques de capture. Les registres de représentants d’intérêts, déclarations de rencontres et codes de conduite visent à rendre les pratiques plus transparentes."
+      "correction": "Le lobbying. Le registre vise à rendre plus visibles les intérêts défendus et les actions menées."
     }
   ],
   "editorial_review": {

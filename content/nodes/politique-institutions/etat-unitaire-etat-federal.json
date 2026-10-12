@@ -30,52 +30,56 @@
       "slug": "etat-unitaire-etat-federal-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Dans quel type d’État la Constitution répartit-elle les compétences entre la fédération et les entités fédérées ?",
+      "prompt": "Aux États-Unis, les États disposent de compétences garanties par la Constitution, aux côtés du pouvoir national. Quel type d’État cela illustre-t-il ?",
       "options": [
         {
           "id": "a",
-          "text": "État fédéral"
+          "text": "Un État fédéral"
         },
         {
           "id": "b",
-          "text": "État unitaire"
+          "text": "Un État unitaire"
         },
         {
           "id": "c",
-          "text": "Cité-État"
+          "text": "Une cité-État"
         },
         {
           "id": "d",
-          "text": "Empire colonial"
+          "text": "Un empire colonial"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Réponse attendue : État fédéral. La décentralisation peut exister dans un État unitaire sans transformer celui-ci en fédération. Dans un système fédéral, les entités disposent de compétences garanties et participent souvent aux institutions fédérales. Les modèles concrets varient fortement."
+      "correction": "Un État fédéral. La Constitution partage les compétences entre la fédération et les entités fédérées."
     },
     {
       "slug": "etat-unitaire-etat-federal-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Dans un État fédéral, la Constitution répartit les compétences entre la fédération et les entités fédérées.",
+      "prompt": "Dans une fédération, le partage des compétences entre le niveau fédéral et les entités fédérées est fixé par la Constitution.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. La décentralisation peut exister dans un État unitaire sans transformer celui-ci en fédération. Dans un système fédéral, les entités disposent de compétences garanties et participent souvent aux institutions fédérales. Les modèles concrets varient fortement."
+      "correction": "Vrai. Ce partage varie selon les pays ; avoir des collectivités décentralisées ne suffit pas à rendre un État fédéral."
     },
     {
       "slug": "etat-unitaire-etat-federal-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment appelle-t-on un État où la Constitution partage les compétences entre la fédération et les entités fédérées ?",
+      "prompt": "L’Allemagne réunit des Länder dont les compétences sont garanties constitutionnellement. Comment qualifie-t-on ce type d’État ?",
       "solution": {
         "accepted_answers": [
-          "État fédéral"
+          "État fédéral",
+          "un État fédéral",
+          "état fédéral",
+          "fédération",
+          "une fédération"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : État fédéral. La décentralisation peut exister dans un État unitaire sans transformer celui-ci en fédération. Dans un système fédéral, les entités disposent de compétences garanties et participent souvent aux institutions fédérales. Les modèles concrets varient fortement."
+      "correction": "Un État fédéral. Les Länder participent aussi à la législation fédérale par le Bundesrat."
     }
   ],
   "editorial_review": {

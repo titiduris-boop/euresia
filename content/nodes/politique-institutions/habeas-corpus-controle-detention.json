@@ -30,52 +30,53 @@
       "slug": "habeas-corpus-controle-detention-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Contre quel risque l’habeas corpus protège-t-il principalement ?",
+      "prompt": "Dans la tradition juridique anglaise, l’habeas corpus oblige à justifier une détention devant un juge. Contre quoi protège-t-il ?",
       "options": [
         {
           "id": "a",
-          "text": "Détention arbitraire"
+          "text": "La détention arbitraire"
         },
         {
           "id": "b",
-          "text": "Double imposition"
+          "text": "La double imposition"
         },
         {
           "id": "c",
-          "text": "Censure préalable"
+          "text": "La censure préalable"
         },
         {
           "id": "d",
-          "text": "Fraude électorale"
+          "text": "La fraude électorale"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Réponse attendue : Détention arbitraire. Ce mécanisme contribue à protéger contre la détention arbitraire; ses modalités dépendent des traditions et systèmes juridiques."
+      "correction": "La détention arbitraire. Ce recours permet un contrôle judiciaire de la privation de liberté ; il ne garantit pas une libération automatique."
     },
     {
       "slug": "habeas-corpus-controle-detention-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "L’habeas corpus est un mode de scrutin proportionnel.",
+      "prompt": "Une procédure d’habeas corpus sert à répartir les sièges d’une assemblée après une élection.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. Ce mécanisme contribue à protéger contre la détention arbitraire; ses modalités dépendent des traditions et systèmes juridiques."
+      "correction": "Faux. Elle concerne le contrôle de la légalité d’une détention, et non un mode de scrutin."
     },
     {
       "slug": "habeas-corpus-controle-detention-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel recours permet de faire contrôler la légalité d'une détention par un juge ?",
+      "prompt": "Quel recours de la tradition anglaise, au nom latin célèbre, permet de faire vérifier une détention par un juge ?",
       "solution": {
         "accepted_answers": [
-          "Habeas corpus"
+          "Habeas corpus",
+          "l’habeas corpus"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Habeas corpus. Ce mécanisme contribue à protéger contre la détention arbitraire; ses modalités dépendent des traditions et systèmes juridiques."
+      "correction": "L’habeas corpus. Ses modalités dépendent du système juridique ; une détention illégale peut conduire à une remise en liberté."
     }
   ],
   "editorial_review": {
