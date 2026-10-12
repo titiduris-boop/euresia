@@ -43,7 +43,7 @@
       "slug": "chute-empire-romain-occident-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quel dirigeant renverse Romulus Augustule en 476 ?",
+      "prompt": "Quel chef a déposé le dernier empereur romain d’Occident, Romulus Augustule, en 476 ?",
       "options": [
         {
           "id": "a",
@@ -59,36 +59,38 @@
         },
         {
           "id": "d",
-          "text": "Alexandre"
+          "text": "Alexandre le Grand"
         }
       ],
       "solution": {
         "correct_option_id": "c"
       },
-      "correction": "Réponse attendue : Odoacre. Au Ve siècle, l’Occident romain connaît des difficultés politiques, militaires et fiscales, tandis que des royaumes germaniques gagnent en importance. En 476, Odoacre dépose Romulus Augustule. L’Empire romain d’Orient continue toutefois d’exister jusqu’en 1453, et de nombreuses pratiques romaines persistent dans les royaumes post-romains. La date est donc un repère politique, non une disparition instantanée de la culture romaine."
+      "correction": "Odoacre a déposé Romulus Augustule en 476, date qui sert de repère à la fin de l’Empire romain d’Occident."
     },
     {
       "slug": "chute-empire-romain-occident-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "476 est une date conventionnelle liée à la déposition de Romulus Augustule.",
+      "prompt": "Après 476, l’Empire romain d’Orient a continué d’exister pendant plusieurs siècles.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Au Ve siècle, l’Occident romain connaît des difficultés politiques, militaires et fiscales, tandis que des royaumes germaniques gagnent en importance. En 476, Odoacre dépose Romulus Augustule. L’Empire romain d’Orient continue toutefois d’exister jusqu’en 1453, et de nombreuses pratiques romaines persistent dans les royaumes post-romains. La date est donc un repère politique, non une disparition instantanée de la culture romaine."
+      "correction": "Vrai. L’Empire d’Orient, souvent appelé byzantin, ne disparaît qu’en 1453."
     },
     {
       "slug": "chute-empire-romain-occident-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Qui dépose Romulus Augustule en 476 ?",
+      "prompt": "Quelle année sert traditionnellement de repère à la fin de l’Empire romain d’Occident ?",
       "solution": {
         "accepted_answers": [
-          "Odoacre"
+          "476",
+          "en 476",
+          "quatre cent soixante-seize"
         ],
         "answer_kind": "name"
       },
-      "correction": "Réponse attendue : Odoacre. Au Ve siècle, l’Occident romain connaît des difficultés politiques, militaires et fiscales, tandis que des royaumes germaniques gagnent en importance. En 476, Odoacre dépose Romulus Augustule. L’Empire romain d’Orient continue toutefois d’exister jusqu’en 1453, et de nombreuses pratiques romaines persistent dans les royaumes post-romains. La date est donc un repère politique, non une disparition instantanée de la culture romaine."
+      "correction": "476, l’année où Romulus Augustule est déposé. La transformation du monde romain a toutefois été progressive."
     }
   ],
   "editorial_review": {

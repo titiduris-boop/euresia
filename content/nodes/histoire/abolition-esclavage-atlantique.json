@@ -30,52 +30,55 @@
       "slug": "abolition-esclavage-atlantique-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quelle révolution de Saint-Domingue constitue une résistance majeure à l’esclavage ?",
+      "prompt": "Quelle révolution menée à Saint-Domingue a conduit à la naissance d’Haïti indépendant en 1804 ?",
       "options": [
         {
           "id": "a",
-          "text": "Révolution haïtienne"
+          "text": "La Révolution haïtienne"
         },
         {
           "id": "b",
-          "text": "Révolution française"
+          "text": "La révolution industrielle"
         },
         {
           "id": "c",
-          "text": "Révolution industrielle"
+          "text": "La révolution russe"
         },
         {
           "id": "d",
-          "text": "Révolution russe"
+          "text": "La révolution de 1848 en France"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Réponse attendue : Révolution haïtienne. La traite atlantique déplace de force des millions d’Africains vers les Amériques. Des révoltes, notamment la Révolution haïtienne, jouent un rôle historique majeur. Les abolitions légales n’effacent pas les inégalités et les systèmes de travail coercitif."
+      "correction": "La Révolution haïtienne, portée notamment par des personnes réduites en esclavage, a conduit à l’indépendance du pays."
     },
     {
       "slug": "abolition-esclavage-atlantique-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "L’esclavage n’a pas été aboli à la même date dans tous les empires et États.",
+      "prompt": "La fin légale de l’esclavage a eu lieu à des dates différentes selon les pays et les empires.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. La traite atlantique déplace de force des millions d’Africains vers les Amériques. Des révoltes, notamment la Révolution haïtienne, jouent un rôle historique majeur. Les abolitions légales n’effacent pas les inégalités et les systèmes de travail coercitif."
+      "correction": "Vrai. Les abolitions ont résulté de luttes, de révoltes et de décisions politiques à des moments différents."
     },
     {
       "slug": "abolition-esclavage-atlantique-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment appelle-t-on la révolution de Saint-Domingue qui a combattu l’esclavage ?",
+      "prompt": "Quel pays des Caraïbes est devenu indépendant en 1804 après une révolution contre l’esclavage à Saint-Domingue ?",
       "solution": {
         "accepted_answers": [
-          "Révolution haïtienne"
+          "Haïti",
+          "Haiti",
+          "la république d’Haïti",
+          "République d’Haïti"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Révolution haïtienne. La traite atlantique déplace de force des millions d’Africains vers les Amériques. Des révoltes, notamment la Révolution haïtienne, jouent un rôle historique majeur. Les abolitions légales n’effacent pas les inégalités et les systèmes de travail coercitif."
+      "correction": "Haïti devient indépendant en 1804, au terme d’une révolution majeure dans l’histoire de l’abolition."
     }
   ],
   "editorial_review": {

@@ -33,53 +33,53 @@
       "slug": "nalanda-transmission-savoir-asie-qcm",
       "type": "QCM",
       "difficulty": 3,
-      "prompt": "Dans quel pays se trouve le site historique de Nalanda Mahavihara ?",
+      "prompt": "Pendant des siècles, à quoi servait principalement le grand site de Nalanda, en Inde ?",
       "options": [
         {
           "id": "a",
-          "text": "En Inde"
+          "text": "À accueillir des moines et des étudiants venus apprendre"
         },
         {
           "id": "b",
-          "text": "Au Népal"
+          "text": "À organiser des courses de chars"
         },
         {
           "id": "c",
-          "text": "En Chine"
+          "text": "À stocker uniquement des armes"
         },
         {
           "id": "d",
-          "text": "Au Sri Lanka"
+          "text": "À servir exclusivement de résidence royale"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Nalanda se trouve dans l’État indien du Bihar."
+      "correction": "Nalanda était à la fois un ensemble monastique et un grand centre de transmission des savoirs."
     },
     {
       "slug": "nalanda-transmission-savoir-asie-vf",
       "type": "TRUE_FALSE",
       "difficulty": 3,
-      "prompt": "Nalanda fut uniquement un ensemble religieux sans fonction d’enseignement.",
+      "prompt": "Nalanda était seulement un lieu religieux où aucun enseignement n’était dispensé.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. Le site comprend des espaces monastiques et éducatifs et est décrit comme un établissement scholastique."
+      "correction": "Faux. Nalanda a été un grand centre d’enseignement et de vie monastique pendant des siècles."
     },
     {
       "slug": "nalanda-transmission-savoir-asie-short",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Pendant environ combien de temps Nalanda a-t-elle assuré une transmission organisée du savoir ?",
+      "prompt": "Dans quel pays se trouvent les vestiges du grand centre d’enseignement de Nalanda ?",
       "solution": {
         "accepted_answers": [
-          "800 ans",
-          "huit siècles",
-          "environ 800 ans"
+          "Inde",
+          "en Inde",
+          "l’Inde"
         ]
       },
-      "correction": "L’UNESCO situe cette transmission sur environ huit siècles."
+      "correction": "En Inde, dans l’État du Bihar. Ce centre d’enseignement a rayonné pendant plusieurs siècles."
     }
   ],
   "editorial_review": {

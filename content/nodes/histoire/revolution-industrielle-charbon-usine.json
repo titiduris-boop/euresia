@@ -30,52 +30,55 @@
       "slug": "revolution-industrielle-charbon-usine-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quelle machine symbolise la première révolution industrielle ?",
+      "prompt": "Quelle invention a permis de faire fonctionner de nombreuses machines et usines au début de la révolution industrielle ?",
       "options": [
         {
           "id": "a",
-          "text": "Machine à vapeur"
+          "text": "La machine à vapeur"
         },
         {
           "id": "b",
-          "text": "Moteur électrique"
+          "text": "Le moteur électrique"
         },
         {
           "id": "c",
-          "text": "Turbine à gaz"
+          "text": "La turbine à gaz"
         },
         {
           "id": "d",
-          "text": "Réacteur nucléaire"
+          "text": "Le réacteur nucléaire"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Réponse attendue : Machine à vapeur. Les innovations textiles, la machine à vapeur et les transports modifient l’organisation du travail et les villes. Le processus est progressif et inégal selon les régions et secteurs. Il s’accompagne de gains de production, mais aussi de conditions de travail difficiles et de nouvelles inégalités."
+      "correction": "La machine à vapeur a transformé la chaleur produite par le charbon en force motrice pour de nombreux usages."
     },
     {
       "slug": "revolution-industrielle-charbon-usine-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "La première révolution industrielle s’appuie notamment sur le charbon et les usines.",
+      "prompt": "Le charbon a joué un rôle majeur dans le développement des usines pendant la première révolution industrielle.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Les innovations textiles, la machine à vapeur et les transports modifient l’organisation du travail et les villes. Le processus est progressif et inégal selon les régions et secteurs. Il s’accompagne de gains de production, mais aussi de conditions de travail difficiles et de nouvelles inégalités."
+      "correction": "Vrai. Il alimentait notamment des machines à vapeur utilisées dans les mines, les usines et les transports."
     },
     {
       "slug": "revolution-industrielle-charbon-usine-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quelle machine emblématique de la première industrialisation fonctionne grâce à la vapeur ?",
+      "prompt": "Quel combustible fossile alimentait de nombreuses machines à vapeur des premières usines ?",
       "solution": {
         "accepted_answers": [
-          "Machine à vapeur"
+          "charbon",
+          "le charbon",
+          "houille",
+          "la houille"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Machine à vapeur. Les innovations textiles, la machine à vapeur et les transports modifient l’organisation du travail et les villes. Le processus est progressif et inégal selon les régions et secteurs. Il s’accompagne de gains de production, mais aussi de conditions de travail difficiles et de nouvelles inégalités."
+      "correction": "Le charbon était une source d’énergie majeure au début de l’industrialisation."
     }
   ],
   "editorial_review": {

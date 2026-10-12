@@ -43,52 +43,57 @@
       "slug": "alexandre-grand-conquetes-heritage-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "De quel royaume Alexandre le Grand devient-il roi en 336 avant notre ère ?",
+      "prompt": "De quel royaume Alexandre le Grand était-il roi avant de conquérir une grande partie de l’Empire perse ?",
       "options": [
         {
           "id": "a",
-          "text": "Égypte"
+          "text": "De l’Égypte"
         },
         {
           "id": "b",
-          "text": "Macédoine"
+          "text": "De Macédoine"
         },
         {
           "id": "c",
-          "text": "Perse"
+          "text": "De Perse"
         },
         {
           "id": "d",
-          "text": "Rome"
+          "text": "De Rome"
         }
       ],
       "solution": {
         "correct_option_id": "b"
       },
-      "correction": "Réponse attendue : Macédoine. Roi de Macédoine à partir de 336 av. n. è., Alexandre mène des campagnes jusqu’en Égypte et au nord-ouest du sous-continent indien. Après sa mort en 323, ses généraux se disputent l’empire et fondent plusieurs royaumes hellénistiques. Les échanges entre populations grecques et locales produisent des formes culturelles diverses : l’hellénisation n’est pas un remplacement uniforme des traditions locales."
+      "correction": "De Macédoine. Alexandre en devient roi en 336 avant notre ère et lance ensuite de vastes conquêtes."
     },
     {
       "slug": "alexandre-grand-conquetes-heritage-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Alexandre devient roi de Macédoine en 336 avant notre ère.",
+      "prompt": "Les conquêtes d’Alexandre ont favorisé la diffusion de la culture grecque sans faire disparaître toutes les traditions locales.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Roi de Macédoine à partir de 336 av. n. è., Alexandre mène des campagnes jusqu’en Égypte et au nord-ouest du sous-continent indien. Après sa mort en 323, ses généraux se disputent l’empire et fondent plusieurs royaumes hellénistiques. Les échanges entre populations grecques et locales produisent des formes culturelles diverses : l’hellénisation n’est pas un remplacement uniforme des traditions locales."
+      "correction": "Vrai. Le monde hellénistique a mêlé des influences grecques et des traditions déjà présentes."
     },
     {
       "slug": "alexandre-grand-conquetes-heritage-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "En 336 avant notre ère, de quel royaume Alexandre le Grand devient-il roi ?",
+      "prompt": "Quel grand empire Alexandre le Grand a-t-il vaincu lors de ses conquêtes en Asie ?",
       "solution": {
         "accepted_answers": [
-          "Macédoine"
+          "Empire perse",
+          "l’Empire perse",
+          "Perse",
+          "la Perse",
+          "empire achéménide",
+          "l’empire achéménide"
         ],
         "answer_kind": "name"
       },
-      "correction": "Réponse attendue : Macédoine. Roi de Macédoine à partir de 336 av. n. è., Alexandre mène des campagnes jusqu’en Égypte et au nord-ouest du sous-continent indien. Après sa mort en 323, ses généraux se disputent l’empire et fondent plusieurs royaumes hellénistiques. Les échanges entre populations grecques et locales produisent des formes culturelles diverses : l’hellénisation n’est pas un remplacement uniforme des traditions locales."
+      "correction": "L’Empire perse, dont la conquête a profondément transformé l’équilibre politique de la région."
     }
   ],
   "editorial_review": {
