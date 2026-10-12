@@ -31,7 +31,7 @@
       "slug": "projection-mercator-distortions-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quelle projection conserve localement les angles mais agrandit les surfaces près des pôles ?",
+      "prompt": "Choisis la bonne réponse. Quelle projection conserve localement les angles tout en agrandissant les surfaces près des pôles ?",
       "options": [
         {
           "id": "a",
@@ -59,24 +59,27 @@
       "slug": "projection-mercator-distortions-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "La projection de Mercator conserve les angles localement.",
+      "prompt": "Vrai ou faux : la projection de Mercator conserve fidèlement les superficies du Groenland et des régions proches des pôles.",
       "solution": {
-        "correct": true
+        "correct": false
       },
-      "correction": "Vrai. Toute carte plane déforme nécessairement certaines propriétés de la Terre. Mercator conserve les angles localement, ce qui est utile pour la navigation, mais l’échelle augmente avec la latitude. Le Groenland et l’Antarctique paraissent donc disproportionnés. Les pôles ne sont pas représentables dans la projection standard : son intérêt dépend de l’usage visé."
+      "correction": "Faux. Mercator conserve localement les angles mais agrandit fortement les surfaces représentées aux hautes latitudes."
     },
     {
       "slug": "projection-mercator-distortions-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment s’appelle la projection qui conserve localement les angles mais agrandit les surfaces près des pôles ?",
+      "prompt": "Quelle propriété géométrique la projection de Mercator conserve-t-elle localement ?",
       "solution": {
         "accepted_answers": [
-          "Mercator"
+          "les angles",
+          "angles",
+          "la conformité",
+          "conformité"
         ],
         "answer_kind": "name"
       },
-      "correction": "Réponse attendue : Mercator. Toute carte plane déforme nécessairement certaines propriétés de la Terre. Mercator conserve les angles localement, ce qui est utile pour la navigation, mais l’échelle augmente avec la latitude. Le Groenland et l’Antarctique paraissent donc disproportionnés. Les pôles ne sont pas représentables dans la projection standard : son intérêt dépend de l’usage visé."
+      "correction": "La projection de Mercator est conforme : elle préserve localement les angles, mais pas les superficies."
     }
   ],
   "editorial_review": {

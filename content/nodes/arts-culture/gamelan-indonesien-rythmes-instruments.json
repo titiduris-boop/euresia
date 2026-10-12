@@ -28,6 +28,12 @@
       "publisher": "UNESCO",
       "url": "https://ich.unesco.org/fr/RL/le-gamelan-01607",
       "accessed_at": "2026-10-10"
+    },
+    {
+      "title": "Gamelan - another Indonesian tradition on UNESCO's Representative List",
+      "publisher": "UNESCO",
+      "url": "https://www.unesco.org/en/articles/gamelan-another-indonesian-tradition-unesco-representative-list-intangible-cultural-heritage",
+      "accessed_at": "2026-10-10"
     }
   ],
   "interactions": [
@@ -72,7 +78,7 @@
     {
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Dans quel pays se trouvent Java et Bali, où sont pratiquées les traditions du gamelan ?",
+      "prompt": "À quel pays les traditions du gamelan de Java et Bali sont-elles associées ?",
       "solution": {
         "accepted_answers": [
           "Indonésie"

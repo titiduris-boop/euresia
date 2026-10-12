@@ -26,8 +26,8 @@
     {
       "title": "Geometric Patterns in Islamic Art",
       "publisher": "The Metropolitan Museum of Art",
-      "url": "https://www.metmuseum.org/fr/essays/geometric-patterns-in-islamic-art",
-      "accessed_at": "2026-10-09"
+      "url": "https://www.metmuseum.org/essays/geometric-patterns-in-islamic-art",
+      "accessed_at": "2026-10-10"
     },
     {
       "title": "Design and make your own Islamic tile and printed pattern",
@@ -46,7 +46,7 @@
     {
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quelles sont trois grandes familles de décors souvent présentes dans l’art islamique ?",
+      "prompt": "Quelles sont trois grandes familles de décoration fréquemment rencontrées dans l’art islamique ?",
       "options": [
         {
           "id": "a",
@@ -74,7 +74,7 @@
     {
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Dans l’art des sociétés musulmanes, toute représentation figurative a toujours été exclue.",
+      "prompt": "L’art des sociétés musulmanes a toujours exclu toute représentation figurative dans tous les contextes.",
       "solution": {
         "correct": false
       },
@@ -84,7 +84,7 @@
     {
       "type": "SHORT_ANSWER",
       "difficulty": 2,
-      "prompt": "Dans l’art islamique, comment s’appelle l’art des lettres souvent associé aux motifs géométriques ?",
+      "prompt": "Quel art des lettres accompagne souvent les motifs géométriques dans l’art islamique ?",
       "solution": {
         "accepted_answers": [
           "Calligraphie"

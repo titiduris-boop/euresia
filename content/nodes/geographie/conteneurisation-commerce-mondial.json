@@ -20,22 +20,10 @@
   ],
   "sources": [
     {
-      "title": "Containerization",
-      "publisher": "Encyclopaedia Britannica",
-      "url": "https://www.britannica.com/technology/containerization",
-      "accessed_at": "2026-10-09"
-    },
-    {
-      "title": "The Box",
-      "publisher": "Princeton University Press",
-      "url": "https://press.princeton.edu/books/paperback/9780691136400/the-box",
-      "accessed_at": "2026-10-09"
-    },
-    {
-      "title": "Review of Maritime Transport",
-      "publisher": "UNCTAD",
-      "url": "https://unctad.org/topic/transport-and-trade-logistics/review-of-maritime-transport",
-      "accessed_at": "2026-10-09"
+      "title": "How Container Shipping Works",
+      "publisher": "World Shipping Council",
+      "url": "https://www.worldshipping.org/how-container-shipping-works",
+      "accessed_at": "2026-10-10"
     }
   ],
   "interactions": [
@@ -43,7 +31,7 @@
       "slug": "conteneurisation-commerce-mondial-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quel procédé utilise des unités de chargement standard pour transférer les marchandises entre navire, train et camion ?",
+      "prompt": "Choisis la bonne réponse. Quel procédé standardise les unités de chargement pour faciliter le transfert entre navire, train et camion ?",
       "options": [
         {
           "id": "a",
@@ -71,24 +59,26 @@
       "slug": "conteneurisation-commerce-mondial-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Un conteneur facilite le passage des marchandises d’un mode de transport à un autre.",
+      "prompt": "Vrai ou faux : chaque transfert d’un conteneur du camion au navire oblige à ouvrir le conteneur et à décharger sa marchandise.",
       "solution": {
-        "correct": true
+        "correct": false
       },
-      "correction": "Vrai. Un conteneur standard peut être déplacé sans décharger sa cargaison à chaque changement de mode de transport. Cette intermodalité accélère la manutention, améliore la sécurité de certaines marchandises et transforme les chaînes logistiques. Elle exige des ports et des infrastructures adaptés. Elle contribue à la mondialisation sans en être l’unique cause."
+      "correction": "Faux. Le conteneur scellé peut passer d’un mode de transport à un autre sans déchargement de la marchandise ; une inspection douanière peut néanmoins justifier son ouverture."
     },
     {
       "slug": "conteneurisation-commerce-mondial-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment appelle-t-on l’usage d’unités de chargement standard pour transférer les marchandises entre navire, train et camion ?",
+      "prompt": "Comment appelle-t-on le transport d’un même conteneur par plusieurs modes de transport, par exemple navire puis camion, sans décharger la marchandise ?",
       "solution": {
         "accepted_answers": [
-          "Conteneurisation"
+          "transport intermodal",
+          "intermodalité",
+          "le transport intermodal"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Conteneurisation. Un conteneur standard peut être déplacé sans décharger sa cargaison à chaque changement de mode de transport. Cette intermodalité accélère la manutention, améliore la sécurité de certaines marchandises et transforme les chaînes logistiques. Elle exige des ports et des infrastructures adaptés. Elle contribue à la mondialisation sans en être l’unique cause."
+      "correction": "C’est le transport intermodal : le conteneur passe d’un mode à un autre tout en conservant sa cargaison."
     }
   ],
   "editorial_review": {

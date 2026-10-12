@@ -23,6 +23,12 @@
       "title": "Le rôle du président et du Premier ministre dans la Ve République",
       "url": "https://www.vie-publique.fr/fiches/19422-irresponsabilite-politique-du-president-de-la-republique",
       "accessed_at": "2026-10-10"
+    },
+    {
+      "title": "Article 21 de la Constitution de 1958",
+      "publisher": "Légifrance",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006527485",
+      "accessed_at": "2026-10-10"
     }
   ],
   "interactions": [
@@ -30,7 +36,7 @@
       "slug": "chef-etat-chef-gouvernement-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Qui dirige généralement le gouvernement lorsque ce rôle est distinct de celui du chef de l’État ?",
+      "prompt": "Choisis la bonne réponse. Comment nomme-t-on la fonction qui dirige généralement l’action gouvernementale dans les systèmes où elle est distincte du chef de l’État ?",
       "options": [
         {
           "id": "a",
@@ -58,24 +64,26 @@
       "slug": "chef-etat-chef-gouvernement-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Le chef du gouvernement dirige généralement l’action gouvernementale.",
+      "prompt": "En France, l'article 21 de la Constitution confie au Président de la République la direction de l'action du Gouvernement.",
       "solution": {
-        "correct": true
+        "correct": false
       },
-      "correction": "Vrai. Dans certaines monarchies parlementaires ou républiques, les fonctions sont séparées ; dans d’autres systèmes présidentiels, le président dirige aussi l’exécutif. Le titre ne suffit donc pas : il faut examiner les compétences juridiques et les pratiques politiques."
+      "correction": "Faux. L'article 21 dispose que le Premier ministre dirige l'action du Gouvernement."
     },
     {
       "slug": "chef-etat-chef-gouvernement-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment appelle-t-on celui qui dirige généralement le gouvernement, quand ce rôle est distinct de celui du chef de l’État ?",
+      "prompt": "Quel article de la Constitution de 1958 prévoit que le Premier ministre dirige l'action du Gouvernement ?",
       "solution": {
         "accepted_answers": [
-          "Chef du gouvernement"
+          "21",
+          "article 21",
+          "l'article 21"
         ],
-        "answer_kind": "term"
+        "answer_kind": "number"
       },
-      "correction": "Réponse attendue : Chef du gouvernement. Dans certaines monarchies parlementaires ou républiques, les fonctions sont séparées ; dans d’autres systèmes présidentiels, le président dirige aussi l’exécutif. Le titre ne suffit donc pas : il faut examiner les compétences juridiques et les pratiques politiques."
+      "correction": "L'article 21 de la Constitution prévoit que le Premier ministre dirige l'action du Gouvernement."
     }
   ],
   "editorial_review": {

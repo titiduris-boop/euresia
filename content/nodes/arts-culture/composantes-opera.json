@@ -24,10 +24,10 @@
   },
   "sources": [
     {
-      "title": "Opera",
-      "publisher": "The Metropolitan Opera — Education",
-      "url": "https://www.metopera.org/discover/education/",
-      "accessed_at": "2026-10-09"
+      "title": "The Language of Opera",
+      "publisher": "Opera Philadelphia",
+      "url": "https://www.operaphila.org/your-visit/opera-101/the-language-of-opera/",
+      "accessed_at": "2026-10-10"
     },
     {
       "title": "Opera",
@@ -36,17 +36,17 @@
       "accessed_at": "2026-10-09"
     },
     {
-      "title": "Opera: A Brief History",
-      "publisher": "Victoria and Albert Museum",
-      "url": "https://www.vam.ac.uk/articles/opera-a-brief-history",
-      "accessed_at": "2026-10-09"
+      "title": "10 Essential Musical Terms - Recitative",
+      "publisher": "Metropolitan Opera",
+      "url": "https://www.metopera.org/discover/education/educator-guides/agrippina/10-essential-musical-terms/",
+      "accessed_at": "2026-10-10"
     }
   ],
   "interactions": [
     {
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "À l’opéra, à quoi sert souvent le récitatif ?",
+      "prompt": "Quelle est une fonction fréquente du récitatif dans l’opéra ?",
       "options": [
         {
           "id": "a",
@@ -74,7 +74,7 @@
     {
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "L’opéra associe généralement la musique, le chant et le théâtre.",
+      "prompt": "L’opéra combine généralement plusieurs arts, notamment la musique, le chant et le théâtre.",
       "solution": {
         "correct": true
       },
@@ -84,7 +84,7 @@
     {
       "type": "SHORT_ANSWER",
       "difficulty": 2,
-      "prompt": "À l’opéra, comment s’appelle le chant proche de la parole qui fait souvent avancer l’action ?",
+      "prompt": "À l’opéra, quelle forme vocale fait souvent avancer l’action par un chant proche de la parole ?",
       "solution": {
         "accepted_answers": [
           "Récitatif"

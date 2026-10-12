@@ -23,6 +23,12 @@
       "title": "Collectivités territoriales : catégories et compétences",
       "url": "https://www.vie-publique.fr/fiches/collectivites-territoriales",
       "accessed_at": "2026-10-10"
+    },
+    {
+      "title": "Action sociale et santé - répartition des compétences",
+      "publisher": "DGCL",
+      "url": "https://www.collectivites-locales.gouv.fr/animer-les-territoires/services-la-population/les-services-publics-locaux/action-sociale-et-sante",
+      "accessed_at": "2026-10-10"
     }
   ],
   "interactions": [
@@ -30,7 +36,7 @@
       "slug": "collectivites-territoriales-competences-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "En France, quelle collectivité joue un rôle important dans l’aide sociale ?",
+      "prompt": "Choisis la bonne réponse. En France, quel niveau de collectivité exerce notamment des compétences importantes en matière d’action sociale ?",
       "options": [
         {
           "id": "a",
@@ -58,24 +64,27 @@
       "slug": "collectivites-territoriales-competences-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Les compétences des collectivités territoriales françaises sont définies par la loi.",
+      "prompt": "Les communes n'ont aucune compétence en matière d'aide sociale puisque le département intervient dans ce domaine.",
       "solution": {
-        "correct": true
+        "correct": false
       },
-      "correction": "Vrai. La commune gère notamment des services de proximité, les départements exercent des compétences sociales importantes et les régions interviennent notamment en développement économique, formation et transports régionaux. Les compétences évoluent selon les réformes et peuvent être partagées."
+      "correction": "Faux. Le département est compétent en matière d'aide sociale, mais les communes peuvent apporter une aide facultative, notamment au travers du CCAS."
     },
     {
       "slug": "collectivites-territoriales-competences-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "En France, quelle collectivité exerce notamment des compétences importantes dans l’aide sociale ?",
+      "prompt": "Quel organisme communal peut proposer une aide sociale facultative aux habitants ?",
       "solution": {
         "accepted_answers": [
-          "Département"
+          "CCAS",
+          "le CCAS",
+          "centre communal d'action sociale",
+          "centre communal d’action sociale"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Département. La commune gère notamment des services de proximité, les départements exercent des compétences sociales importantes et les régions interviennent notamment en développement économique, formation et transports régionaux. Les compétences évoluent selon les réformes et peuvent être partagées."
+      "correction": "Le centre communal d'action sociale (CCAS) peut mettre en place une aide sociale facultative au niveau communal."
     }
   ],
   "editorial_review": {

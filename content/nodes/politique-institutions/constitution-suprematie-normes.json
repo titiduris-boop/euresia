@@ -36,6 +36,18 @@
       "publisher": "Encyclopaedia Britannica",
       "url": "https://www.britannica.com/topic/constitution-politics-and-law",
       "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Le bloc de constitutionnalité",
+      "publisher": "Conseil constitutionnel, QPC360",
+      "url": "https://qpc360.conseil-constitutionnel.fr/bloc-constitutionnalite",
+      "accessed_at": "2026-10-10"
+    },
+    {
+      "title": "La Déclaration des droits de l'homme et du citoyen",
+      "publisher": "Assemblée nationale",
+      "url": "https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/revolution-francaise/la-declaration-des-droits-de-l-homme-et-du-citoyen",
+      "accessed_at": "2026-10-10"
     }
   ],
   "interactions": [
@@ -43,7 +55,7 @@
       "slug": "constitution-suprematie-normes-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quel texte organise les pouvoirs publics au sommet de la hiérarchie des normes internes ?",
+      "prompt": "Choisis la bonne réponse. Quel texte organise les pouvoirs publics au sommet de la hiérarchie des normes internes ?",
       "options": [
         {
           "id": "a",
@@ -71,24 +83,26 @@
       "slug": "constitution-suprematie-normes-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Une Constitution peut garantir des droits.",
+      "prompt": "La Déclaration des droits de l'homme et du citoyen de 1789 fait partie du bloc de constitutionnalité français.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Une Constitution définit les institutions, leurs compétences et souvent les droits fondamentaux. Les normes inférieures doivent respecter les normes supérieures selon les mécanismes prévus. En France, le contrôle de constitutionnalité peut intervenir avant promulgation ou via une question prioritaire de constitutionnalité. Les rapports entre Constitution, traités et droit européen demandent des nuances juridiques propres au système concerné."
+      "correction": "Vrai. La DDHC de 1789 fait partie des textes auxquels renvoie le Préambule de la Constitution de 1958 et constitue une norme du bloc de constitutionnalité."
     },
     {
       "slug": "constitution-suprematie-normes-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment s’appelle le texte qui organise les pouvoirs publics au sommet de la hiérarchie des normes internes ?",
+      "prompt": "Quel texte de 1789 consacré aux droits et libertés appartient au bloc de constitutionnalité ?",
       "solution": {
         "accepted_answers": [
-          "Constitution"
+          "Déclaration des droits de l'homme et du citoyen",
+          "Déclaration des droits de l’homme et du citoyen",
+          "DDHC"
         ],
-        "answer_kind": "term"
+        "answer_kind": "name"
       },
-      "correction": "Réponse attendue : Constitution. Une Constitution définit les institutions, leurs compétences et souvent les droits fondamentaux. Les normes inférieures doivent respecter les normes supérieures selon les mécanismes prévus. En France, le contrôle de constitutionnalité peut intervenir avant promulgation ou via une question prioritaire de constitutionnalité. Les rapports entre Constitution, traités et droit européen demandent des nuances juridiques propres au système concerné."
+      "correction": "La Déclaration des droits de l'homme et du citoyen a été adoptée en août 1789."
     }
   ],
   "editorial_review": {

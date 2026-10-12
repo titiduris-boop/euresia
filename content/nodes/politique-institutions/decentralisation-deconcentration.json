@@ -36,6 +36,12 @@
       "publisher": "Council of Europe",
       "url": "https://www.coe.int/en/web/congress/local-and-regional-democracy",
       "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Qu'est-ce que la déconcentration ?",
+      "publisher": "Vie publique",
+      "url": "https://www.vie-publique.fr/fiches/20167-quest-ce-que-la-deconcentration",
+      "accessed_at": "2026-10-10"
     }
   ],
   "interactions": [
@@ -43,7 +49,7 @@
       "slug": "decentralisation-deconcentration-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Comment s’appelle le transfert de compétences à des collectivités territoriales autonomes ?",
+      "prompt": "Choisis la bonne réponse. Quel mécanisme transfère des compétences à des collectivités territoriales autonomes ?",
       "options": [
         {
           "id": "a",
@@ -71,24 +77,25 @@
       "slug": "decentralisation-deconcentration-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "La décentralisation confie des compétences à des collectivités distinctes de l’État.",
+      "prompt": "La déconcentration rend les services territoriaux de l'État juridiquement autonomes et les soustrait à sa hiérarchie.",
       "solution": {
-        "correct": true
+        "correct": false
       },
-      "correction": "Vrai. Les collectivités territoriales disposent d’organes élus et exercent les compétences que la loi leur attribue. La déconcentration permet à l’État d’agir localement par les préfets et services déconcentrés, qui restent dans sa hiérarchie. Les deux mécanismes peuvent coexister dans une même politique publique, et la répartition des compétences évolue avec les réformes."
+      "correction": "Faux. La déconcentration distribue des compétences au sein des services de l'État, qui demeurent placés dans sa hiérarchie ; la décentralisation concerne des collectivités distinctes."
     },
     {
       "slug": "decentralisation-deconcentration-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel mécanisme donne des compétences à des collectivités territoriales autonomes ?",
+      "prompt": "Comment appelle-t-on la répartition de pouvoirs de décision de l'État entre ses services territoriaux ?",
       "solution": {
         "accepted_answers": [
-          "Décentralisation"
+          "déconcentration",
+          "la déconcentration"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Décentralisation. Les collectivités territoriales disposent d’organes élus et exercent les compétences que la loi leur attribue. La déconcentration permet à l’État d’agir localement par les préfets et services déconcentrés, qui restent dans sa hiérarchie. Les deux mécanismes peuvent coexister dans une même politique publique, et la répartition des compétences évolue avec les réformes."
+      "correction": "La déconcentration confie des pouvoirs à des services territoriaux de l'État sans transférer ceux-ci à une collectivité autonome."
     }
   ],
   "editorial_review": {

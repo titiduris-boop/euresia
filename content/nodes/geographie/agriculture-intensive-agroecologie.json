@@ -30,7 +30,7 @@
       "slug": "agriculture-intensive-agroecologie-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quelle approche agricole s’appuie sur les principes de l’écologie ?",
+      "prompt": "Choisis la bonne réponse. Quelle approche mobilise des principes écologiques dans les systèmes agricoles ?",
       "options": [
         {
           "id": "a",
@@ -58,17 +58,17 @@
       "slug": "agriculture-intensive-agroecologie-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "L’agroécologie s’appuie sur les principes de l’écologie pour les appliquer à l’agriculture.",
+      "prompt": "Vrai ou faux : l’agroécologie s’intéresse uniquement aux cultures et exclut les dimensions sociales des systèmes alimentaires.",
       "solution": {
-        "correct": true
+        "correct": false
       },
-      "correction": "Vrai. Les pratiques varient fortement : irrigation, fertilisation, mécanisation, rotations, diversité des cultures ou lutte biologique. Les effets sur les sols, l’eau, le climat et les rendements dépendent des techniques et des contextes."
+      "correction": "Faux. Selon la FAO, l’agroécologie applique des principes écologiques et sociaux aux systèmes agricoles et alimentaires, et ne se limite pas aux cultures."
     },
     {
       "slug": "agriculture-intensive-agroecologie-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment appelle-t-on l’approche qui applique les principes de l’écologie à l’agriculture ?",
+      "prompt": "Quelle approche mobilise des principes écologiques dans les systèmes agricoles ?",
       "solution": {
         "accepted_answers": [
           "Agroécologie"

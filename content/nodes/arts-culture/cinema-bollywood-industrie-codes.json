@@ -28,6 +28,12 @@
       "publisher": "Encyclopaedia Britannica",
       "url": "https://www.britannica.com/art/Bollywood",
       "accessed_at": "2026-10-10"
+    },
+    {
+      "title": "10 great Bollywood films of the 21st century",
+      "publisher": "British Film Institute",
+      "url": "https://www.bfi.org.uk/lists/10-great-bollywood-films-21st-century",
+      "accessed_at": "2026-10-10"
     }
   ],
   "interactions": [
@@ -72,7 +78,7 @@
     {
       "type": "SHORT_ANSWER",
       "difficulty": 2,
-      "prompt": "Dans quelle ville se trouve principalement Bollywood, l’industrie du cinéma en hindi ?",
+      "prompt": "Dans quelle ville l’industrie du cinéma hindi appelée Bollywood est-elle principalement basée ?",
       "solution": {
         "accepted_answers": [
           "Mumbai",

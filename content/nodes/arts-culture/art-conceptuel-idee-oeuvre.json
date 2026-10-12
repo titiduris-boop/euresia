@@ -28,13 +28,19 @@
       "publisher": "The Museum of Modern Art (MoMA)",
       "url": "https://www.moma.org/collection/terms/conceptual-art",
       "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Conceptual Art - Stanford Encyclopedia of Philosophy",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/conceptual-art/",
+      "accessed_at": "2026-10-10"
     }
   ],
   "interactions": [
     {
       "type": "QCM",
       "difficulty": 3,
-      "prompt": "Quel principe caractérise l’art conceptuel ?",
+      "prompt": "Quel principe est particulièrement associé à l’art conceptuel ?",
       "options": [
         {
           "id": "a",
@@ -62,7 +68,7 @@
     {
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Une œuvre conceptuelle peut être un texte, une instruction ou une documentation.",
+      "prompt": "Une œuvre conceptuelle peut prendre la forme d’un texte, d’une instruction ou d’une documentation.",
       "solution": {
         "correct": true
       },
@@ -72,7 +78,7 @@
     {
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel courant artistique place l’idée ou le projet au centre de l’œuvre ?",
+      "prompt": "Quel courant artistique peut faire de l’idée ou du protocole le centre de l’œuvre ?",
       "solution": {
         "accepted_answers": [
           "Art conceptuel"

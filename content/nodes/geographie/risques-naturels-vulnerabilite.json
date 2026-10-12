@@ -20,22 +20,22 @@
   ],
   "sources": [
     {
-      "title": "Terminology on disaster risk reduction",
+      "title": "Definition: Hazard",
+      "publisher": "Bureau des Nations unies pour la réduction des risques de catastrophe (UNDRR)",
+      "url": "https://www.undrr.org/terminology/hazard",
+      "accessed_at": "2026-10-10"
+    },
+    {
+      "title": "Definition: Exposure",
       "publisher": "UNDRR",
-      "url": "https://www.undrr.org/terminology",
-      "accessed_at": "2026-10-09"
+      "url": "https://www.undrr.org/terminology/exposure",
+      "accessed_at": "2026-10-10"
     },
     {
-      "title": "Disaster risk reduction",
-      "publisher": "WMO",
-      "url": "https://wmo.int/topics/disaster-risk-reduction",
-      "accessed_at": "2026-10-09"
-    },
-    {
-      "title": "Disaster risk management",
-      "publisher": "European Commission",
-      "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/what/civil-protection/disaster-risk-management_en",
-      "accessed_at": "2026-10-09"
+      "title": "Definition: Vulnerability",
+      "publisher": "UNDRR",
+      "url": "https://www.undrr.org/terminology/vulnerability",
+      "accessed_at": "2026-10-10"
     }
   ],
   "interactions": [
@@ -43,7 +43,7 @@
       "slug": "risques-naturels-vulnerabilite-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Dans l’analyse du risque, comment appelle-t-on un phénomène potentiellement dangereux, comme un séisme ?",
+      "prompt": "Choisis la bonne réponse. Quel terme désigne le phénomène potentiellement dangereux, par exemple un séisme, dans l’analyse du risque ?",
       "options": [
         {
           "id": "a",
@@ -71,24 +71,25 @@
       "slug": "risques-naturels-vulnerabilite-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Dans l’analyse du risque, l’aléa est le phénomène potentiellement dangereux.",
+      "prompt": "Vrai ou faux : deux territoires exposés au même aléa subissent nécessairement des dommages identiques.",
       "solution": {
-        "correct": true
+        "correct": false
       },
-      "correction": "Vrai. Un aléa est un phénomène potentiellement dommageable, comme un séisme ou une inondation. L’exposition indique qui ou quoi se trouve dans la zone concernée. La vulnérabilité décrit la propension à subir des dommages, selon la qualité des bâtiments, les ressources ou l’accès à l’information. La préparation et la réponse peuvent réduire les conséquences ; un même aléa produit donc des pertes différentes selon les sociétés."
+      "correction": "Faux. Les conséquences dépendent notamment de l’exposition des personnes et des biens, de leur vulnérabilité et des capacités de prévention."
     },
     {
       "slug": "risques-naturels-vulnerabilite-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel terme désigne un phénomène potentiellement dangereux, comme un séisme, dans l’analyse du risque ?",
+      "prompt": "Comment appelle-t-on la présence de personnes, de biens ou d’infrastructures dans une zone susceptible d’être touchée par un aléa ?",
       "solution": {
         "accepted_answers": [
-          "Aléa"
+          "exposition",
+          "l’exposition"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Aléa. Un aléa est un phénomène potentiellement dommageable, comme un séisme ou une inondation. L’exposition indique qui ou quoi se trouve dans la zone concernée. La vulnérabilité décrit la propension à subir des dommages, selon la qualité des bâtiments, les ressources ou l’accès à l’information. La préparation et la réponse peuvent réduire les conséquences ; un même aléa produit donc des pertes différentes selon les sociétés."
+      "correction": "Il s’agit de l’exposition : la présence de personnes, de biens ou d’infrastructures dans des zones soumises à des aléas."
     }
   ],
   "editorial_review": {

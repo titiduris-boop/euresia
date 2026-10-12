@@ -30,7 +30,7 @@
       "slug": "corruption-transparence-integrite-publique-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Comment appelle-t-on l’abus d’une fonction confiée pour obtenir un avantage auquel on n’a pas droit ?",
+      "prompt": "Choisis la bonne réponse. Quel terme désigne l’abus d’une fonction confiée pour obtenir un avantage indu ?",
       "options": [
         {
           "id": "a",
@@ -58,24 +58,24 @@
       "slug": "corruption-transparence-integrite-publique-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "La corruption consiste à abuser d’une fonction ou d’un pouvoir confié pour obtenir un avantage indu.",
+      "prompt": "La corruption peut impliquer des faveurs ou avantages non financiers, et pas seulement des versements d'argent.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Les formes comprennent pots-de-vin, détournements et conflits d’intérêts selon les cadres juridiques. Les politiques d’intégrité peuvent inclure déclarations d’intérêts, marchés transparents, protection des lanceurs d’alerte et institutions de contrôle."
+      "correction": "Vrai. L'abus d'un pouvoir confié à des fins privées peut prendre des formes monétaires ou non monétaires."
     },
     {
       "slug": "corruption-transparence-integrite-publique-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel nom désigne l’abus d’une fonction confiée pour obtenir un avantage auquel on n’a pas droit ?",
+      "prompt": "Quelle ONG internationale publie l'Indice de perception de la corruption ?",
       "solution": {
         "accepted_answers": [
-          "Corruption"
+          "Transparency International"
         ],
-        "answer_kind": "term"
+        "answer_kind": "name"
       },
-      "correction": "Réponse attendue : Corruption. Les formes comprennent pots-de-vin, détournements et conflits d’intérêts selon les cadres juridiques. Les politiques d’intégrité peuvent inclure déclarations d’intérêts, marchés transparents, protection des lanceurs d’alerte et institutions de contrôle."
+      "correction": "Transparency International publie l'Indice de perception de la corruption et documente les risques liés à la corruption."
     }
   ],
   "editorial_review": {

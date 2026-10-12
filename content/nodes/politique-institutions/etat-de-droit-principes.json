@@ -43,7 +43,7 @@
       "slug": "etat-de-droit-principes-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quel principe impose aux pouvoirs publics de respecter eux-mêmes le droit ?",
+      "prompt": "Choisis la bonne réponse. Quel principe exige que les pouvoirs publics soient eux-mêmes soumis au droit ?",
       "options": [
         {
           "id": "a",
@@ -71,24 +71,25 @@
       "slug": "etat-de-droit-principes-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Dans un État de droit, les autorités publiques doivent respecter le droit.",
+      "prompt": "L'accès à des juridictions indépendantes et impartiales constitue une garantie de l'État de droit.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Les autorités doivent agir selon des normes accessibles et relativement prévisibles, et leurs décisions peuvent être contestées devant des juridictions indépendantes. L’égalité devant la loi, l’accès à la justice et la protection des libertés sont essentiels. La seule existence de lois ne suffit pas : un régime peut adopter des textes sans garantir des recours effectifs ni limiter réellement le pouvoir."
+      "correction": "Vrai. Le Conseil de l'Europe mentionne notamment les juridictions indépendantes, l'égalité devant la loi et la sécurité juridique."
     },
     {
       "slug": "etat-de-droit-principes-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment appelle-t-on le principe qui soumet aussi les pouvoirs publics au droit ?",
+      "prompt": "Quel principe de l'État de droit exige des lois suffisamment claires et prévisibles ?",
       "solution": {
         "accepted_answers": [
-          "État de droit"
+          "sécurité juridique",
+          "la sécurité juridique"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : État de droit. Les autorités doivent agir selon des normes accessibles et relativement prévisibles, et leurs décisions peuvent être contestées devant des juridictions indépendantes. L’égalité devant la loi, l’accès à la justice et la protection des libertés sont essentiels. La seule existence de lois ne suffit pas : un régime peut adopter des textes sans garantir des recours effectifs ni limiter réellement le pouvoir."
+      "correction": "La sécurité juridique suppose que les règles de droit soient claires et suffisamment prévisibles."
     }
   ],
   "editorial_review": {

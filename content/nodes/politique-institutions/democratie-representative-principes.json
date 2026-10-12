@@ -23,6 +23,12 @@
       "title": "Comment définir le Parlement ? Représentation des citoyens",
       "url": "https://www.vie-publique.fr/fiches/19485-comment-definir-le-parlement",
       "accessed_at": "2026-10-10"
+    },
+    {
+      "title": "La citoyenneté démocratique",
+      "publisher": "Conseil de l'Europe",
+      "url": "https://www.coe.int/fr/web/compasito/democratic-citizenship",
+      "accessed_at": "2026-10-10"
     }
   ],
   "interactions": [
@@ -30,7 +36,7 @@
       "slug": "democratie-representative-principes-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Dans quel type de démocratie les citoyens élisent-ils des représentants pour prendre les décisions publiques ?",
+      "prompt": "Choisis la bonne réponse. Dans quel type de démocratie les citoyens élisent-ils des représentants chargés de décider ?",
       "options": [
         {
           "id": "a",
@@ -58,24 +64,30 @@
       "slug": "democratie-representative-principes-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Dans une démocratie représentative, les citoyens élisent des représentants pour prendre les décisions publiques.",
+      "prompt": "Dans une démocratie représentative, les citoyens ne peuvent influencer les décisions publiques qu'au moment des élections.",
       "solution": {
-        "correct": true
+        "correct": false
       },
-      "correction": "Vrai. Les élections permettent l’alternance et la responsabilité politique, mais la qualité démocratique dépend aussi des libertés, de l’information, du pluralisme et de l’État de droit. Les dispositifs participatifs peuvent compléter la représentation sans s’y substituer nécessairement."
+      "correction": "Faux. Ils désignent des représentants, mais peuvent aussi participer aux débats publics, manifester et agir dans des organisations."
     },
     {
       "slug": "democratie-representative-principes-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment appelle-t-on la démocratie où les citoyens élisent des représentants pour décider en leur nom ?",
+      "prompt": "Quel mécanisme permet aux citoyens de choisir périodiquement leurs représentants ?",
       "solution": {
         "accepted_answers": [
-          "Démocratie représentative"
+          "élections",
+          "les élections",
+          "élection",
+          "l'élection",
+          "vote",
+          "le vote",
+          "suffrage"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Démocratie représentative. Les élections permettent l’alternance et la responsabilité politique, mais la qualité démocratique dépend aussi des libertés, de l’information, du pluralisme et de l’État de droit. Les dispositifs participatifs peuvent compléter la représentation sans s’y substituer nécessairement."
+      "correction": "Les élections permettent aux citoyens de désigner des représentants et de renouveler les mandats."
     }
   ],
   "editorial_review": {
