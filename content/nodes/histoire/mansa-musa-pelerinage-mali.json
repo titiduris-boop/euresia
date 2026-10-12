@@ -35,52 +35,54 @@
       "slug": "mansa-musa-pelerinage-mali-qcm",
       "type": "QCM",
       "difficulty": 4,
-      "prompt": "Quel voyage a contribué à faire connaître Mansa Musa loin du Mali ?",
+      "prompt": "Pourquoi Mansa Musa est-il représenté avec une pépite d’or dans l’Atlas catalan du XIVe siècle ?",
       "options": [
         {
           "id": "a",
-          "text": "Son pèlerinage à La Mecque"
+          "text": "Pour souligner la richesse de son empire"
         },
         {
           "id": "b",
-          "text": "Une expédition en Amérique"
+          "text": "Pour célébrer la découverte de l’Amérique"
         },
         {
           "id": "c",
-          "text": "Une ambassade à Rome antique"
+          "text": "Pour rappeler son couronnement à Rome"
         },
         {
           "id": "d",
-          "text": "Une circumnavigation maritime"
+          "text": "Pour montrer qu’il régnait sur la Chine"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Mansa Musa effectua le pèlerinage à La Mecque en 1324–1325."
+      "correction": "L’image souligne la richesse de son empire. Les auteurs européens associent le Mali au commerce de l’or."
     },
     {
       "slug": "mansa-musa-pelerinage-mali-vf",
       "type": "TRUE_FALSE",
       "difficulty": 4,
-      "prompt": "Les images européennes de Mansa Musa reflètent le point de vue de leurs auteurs.",
+      "prompt": "L’image de Mansa Musa dans un atlas européen reflète aussi la vision de ses auteurs.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Le Met souligne que ces images traduisent aussi des conventions et projections européennes."
+      "correction": "Vrai. Une carte est une source historique, mais ses images expriment un point de vue plutôt qu’un portrait neutre."
     },
     {
       "slug": "mansa-musa-pelerinage-mali-short",
       "type": "SHORT_ANSWER",
       "difficulty": 4,
-      "prompt": "Dans quelle ville sainte Mansa Musa accomplit-il son pèlerinage ?",
+      "prompt": "Vers quelle ville sainte de l’islam Mansa Musa se rend-il en pèlerinage au XIVe siècle ?",
       "solution": {
         "accepted_answers": [
           "La Mecque",
-          "Mecque"
+          "Mecque",
+          "Mecca",
+          "à La Mecque"
         ]
       },
-      "correction": "Son pèlerinage, ou hajj, le conduisit à La Mecque."
+      "correction": "La Mecque. Son voyage rend célèbre, bien au-delà du Mali, la richesse de son empire."
     }
   ],
   "editorial_review": {

@@ -30,52 +30,56 @@
       "slug": "pierre-rosette-hieroglyphes-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quelle écriture apparaît sur la pierre de Rosette aux côtés des hiéroglyphes et du démotique ?",
+      "prompt": "Quelle langue de la pierre de Rosette a servi de clé pour comprendre ses inscriptions égyptiennes ?",
       "options": [
         {
           "id": "a",
-          "text": "Latin"
+          "text": "Le latin"
         },
         {
           "id": "b",
-          "text": "Sumérien"
+          "text": "Le sumérien"
         },
         {
           "id": "c",
-          "text": "Grec ancien"
+          "text": "Le grec ancien"
         },
         {
           "id": "d",
-          "text": "Araméen"
+          "text": "L’araméen"
         }
       ],
       "solution": {
         "correct_option_id": "c"
       },
-      "correction": "Réponse attendue : Grec ancien. Elle présente notamment des inscriptions hiéroglyphiques, démotiques et grecques, utiles aux travaux de Champollion."
+      "correction": "Le grec ancien. Les savants pouvaient le lire et comparer le texte aux versions égyptiennes du même décret."
     },
     {
       "slug": "pierre-rosette-hieroglyphes-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "La pierre de Rosette porte un décret de l’époque du pharaon Ptolémée V.",
+      "prompt": "Le décret gravé sur la pierre de Rosette date du règne de Ptolémée V.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Les trois versions du texte gravé sur la pierre correspondent à un décret sacerdotal de 196 av. J.-C., sous le règne de Ptolémée V."
+      "correction": "Vrai. Il est rédigé en 196 avant notre ère, bien avant la découverte de la pierre en 1799."
     },
     {
       "slug": "pierre-rosette-hieroglyphes-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel objet découvert en 1799 a aidé à déchiffrer les hiéroglyphes égyptiens ?",
+      "prompt": "Quelle pierre découverte en Égypte en 1799 a aidé à déchiffrer les hiéroglyphes ?",
       "solution": {
         "accepted_answers": [
-          "Pierre de Rosette"
+          "pierre de Rosette",
+          "la pierre de Rosette",
+          "stèle de Rosette",
+          "la stèle de Rosette",
+          "Rosette"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Pierre de Rosette. Elle présente notamment des inscriptions hiéroglyphiques, démotiques et grecques, utiles aux travaux de Champollion."
+      "correction": "La pierre de Rosette. Ses inscriptions présentent un même décret dans trois écritures différentes."
     }
   ],
   "editorial_review": {

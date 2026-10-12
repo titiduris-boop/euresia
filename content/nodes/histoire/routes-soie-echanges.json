@@ -30,53 +30,53 @@
       "slug": "routes-soie-echanges-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Parmi ces phénomènes, lequel illustre un échange culturel sur les routes de la soie ?",
+      "prompt": "Quelle technique d’origine chinoise s’est diffusée vers l’ouest grâce aux échanges sur les routes de la soie ?",
       "options": [
         {
           "id": "a",
-          "text": "La diffusion du bouddhisme"
+          "text": "La fabrication du papier"
         },
         {
           "id": "b",
-          "text": "La création d'une monnaie unique mondiale"
+          "text": "La construction des aqueducs romains"
         },
         {
           "id": "c",
-          "text": "La disparition de toutes les langues locales"
+          "text": "La fabrication des vitraux gothiques"
         },
         {
           "id": "d",
-          "text": "L'interdiction de toute circulation religieuse"
+          "text": "La fonte des caractères de l’alphabet latin"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Réponse attendue : La diffusion du bouddhisme. Marchands, voyageurs et moines ont transporté des textes, des idées et des pratiques religieuses en même temps que des marchandises. Le bouddhisme est un exemple attesté de diffusion culturelle le long de ces réseaux pluriels, sans en être la seule religion."
+      "correction": "La fabrication du papier. Ces réseaux faisaient circuler des savoir-faire en plus des produits échangés."
     },
     {
       "slug": "routes-soie-echanges-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Les routes de la soie ont seulement servi à transporter des marchandises.",
+      "prompt": "Sur les routes de la soie, les marchands transportaient uniquement du tissu de soie.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. Marchands, voyageurs et moines ont transporté des textes, des idées et des pratiques religieuses en même temps que des marchandises. Le bouddhisme est un exemple attesté de diffusion culturelle le long de ces réseaux pluriels, sans en être la seule religion."
+      "correction": "Faux. Ils échangeaient aussi des épices, des métaux et de nombreux autres produits."
     },
     {
       "slug": "routes-soie-echanges-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quelle religion née en Asie du Sud s’est diffusée vers l’Asie centrale et la Chine par les routes de la soie ?",
+      "prompt": "Quelle religion née en Inde se diffuse vers la Chine, notamment grâce aux moines voyageant sur les routes de la soie ?",
       "solution": {
         "accepted_answers": [
-          "Bouddhisme",
-          "Le bouddhisme"
+          "bouddhisme",
+          "le bouddhisme"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Bouddhisme. Marchands, voyageurs et moines ont transporté des textes, des idées et des pratiques religieuses en même temps que des marchandises. Le bouddhisme est un exemple attesté de diffusion culturelle le long de ces réseaux pluriels, sans en être la seule religion."
+      "correction": "Le bouddhisme. Les moines transportent des textes et contribuent à transmettre les enseignements du Bouddha."
     }
   ],
   "editorial_review": {
