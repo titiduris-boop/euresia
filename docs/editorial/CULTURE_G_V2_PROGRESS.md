@@ -11,11 +11,11 @@
 | Histoire | 45 | 45 | 135 | 0 |
 | Sciences | 46 | 46 | 138 | 0 |
 | Arts & Culture | 44 | 44 | 132 | 0 |
-| Géographie | 16 | 42 | 48 | 26 |
+| Géographie | 32 | 42 | 96 | 10 |
 | Politique & Institutions | 0 | 42 | 0 | 42 |
-| **TOTAL** | **232** | **300** | **696** | **68** |
+| **TOTAL** | **248** | **300** | **744** | **52** |
 
-Il reste **204 questions** dans les fiches non encore reprises intégralement : **78 en Géographie et 126 en Politique & Institutions**. Il ne faut pas annoncer « 900 questions révisées » : l'inventaire initial de 900 est une photographie de la base, pas une preuve de réécriture.
+Il reste **156 questions** dans les fiches non encore reprises intégralement : **30 en Géographie et 126 en Politique & Institutions**. Il ne faut pas annoncer « 900 questions révisées » : l'inventaire initial de 900 est une photographie de la base, pas une preuve de réécriture.
 
 Depuis `46482b8`, neuf commits ajoutent la réconciliation de 32 fiches avec les corrections Mathis, les six lots Arts & Culture et deux lots Géographie. La seule réconciliation de sources ou de corrections antérieures ne compte pas comme une reprise V2 complète. En Arts, les 132 corrections ont été modifiées ; 129 énoncés ont changé et trois sont restés identiques (la réponse courte de Dostoïevski, la date et le vrai/faux de La Nuit étoilée). Leur pertinence reste à confirmer humainement. Le compteur de 696 questions représente donc la couverture des fiches reprises, pas 696 changements littéraux de prompts ni une approbation humaine.
 
@@ -26,12 +26,17 @@ Depuis `46482b8`, neuf commits ajoutent la réconciliation de 32 fiches avec les
 - Les **45 fiches Histoire** ont été réécrites : les huit antérieures, dont Nalanda et la révolution industrielle, sont conservées ; les 37 restantes ajoutent 111 questions avec des angles diversifiés, des corrections courtes et des variantes examinées. Les huit fiches historiquement protégées sont encadrées par `CULTURE_G_V2_HISTORICAL_HISTORY_ALLOWLIST.json`, avec vérification du `before` contre le commit de départ. Le détail des lots, des sources et des limites figure dans [la revue Histoire](CULTURE_G_V2_HISTORY_REVIEW.md).
 - Les **46 fiches Sciences** sont réécrites : la fiche `catalyseur-voie-reactionnelle-alternative` est préservée intégralement ; 45 fiches supplémentaires apportent 135 questions retravaillées en six lots (8, 8, 8, 7, 7, 7). Les réponses canoniques existantes, les valeurs de vérité et les identités sont conservées. Les huit fiches protégées sont couvertes par `CULTURE_G_V2_HISTORICAL_SCIENCE_ALLOWLIST.json`. Voir [la revue Sciences](CULTURE_G_V2_SCIENCE_REVIEW.md) pour les sources et les nuances scientifiques.
 - Les **44 fiches Arts & Culture** ont été reprises dans les commits `de406c3` à `d7ae76c`, après la réconciliation Mathis `ce3d338`. Le manifeste `CULTURE_G_V2_HISTORICAL_ARTS_ALLOWLIST.json` couvre les huit fiches protégées. Aucun rapport factuel Arts ni test dédié de variantes Arts n’a encore été ajouté ; la réécriture ne vaut donc pas validation finale.
-- Les **16 premières fiches Géographie** sont reprises par `ba70995` et `02c0a08` : agriculture, bassins versants, circulation thermohaline (deux fiches), climat/météo, conteneurisation, désertification, dorsale médio-atlantique, Coriolis, El Niño, mix énergétique, fleuves transfrontaliers, forêts, frontières, inégalités territoriales et coordonnées. Leurs 48 énoncés et 48 corrections ont changé. Les deux autres fiches modifiées par la réconciliation Mathis (Mercator et risques naturels) ne sont pas comptées dans ces lots.
+- Les **32 premières fiches Géographie** sont reprises par `ba70995` et `02c0a08` : agriculture, bassins versants, circulation thermohaline (deux fiches), climat/météo, conteneurisation, désertification, dorsale médio-atlantique, Coriolis, El Niño, mix énergétique, fleuves transfrontaliers, forêts, frontières, inégalités territoriales et coordonnées. Leurs 48 énoncés et 48 corrections ont changé. Les deux autres fiches modifiées par la réconciliation Mathis (Mercator et risques naturels) ne sont pas comptées dans ces lots.
 - En **Politique & Institutions**, dix fiches ont reçu des apports Mathis dans `ce3d338`, mais aucune campagne V2 complète n’est encore comptabilisée. Ces apports doivent être conservés au moment de reprendre les 42 fiches.
 - La suite `scripts/test-content-model-v2.mts` conserve les vérifications historiques strictes et n'autorise que les modifications décrites intégralement dans les manifestes avant/après.
 - La suite Histoire intégrée contrôle les 37 fiches, les 111 prompts/corrections réécrits et 157 exemples positifs/négatifs avec le moteur réel. Les vérifications locales de contenu, correction, diagnostic, fiches pédagogiques, missions, duels TypeScript et défi quotidien passent. Les tests PostgreSQL de diagnostic/duels restent à exécuter avec Docker, indisponible ici.
 - La suite Sciences intégrée contrôle les 45 fiches, 135 prompts/corrections, la préservation du catalyseur et 204 cas positifs/négatifs. Les 157 cas Histoire restent inchangés. Galilée conserve ses deux QCM et son vrai/faux : aucun type n’a été converti pour imposer une réponse courte.
 - Les IDs, slugs, types, niveaux, données joueurs, historiques et migrations ne sont pas modifiés par cette PR.
+
+
+## Reprise du 12 octobre — quatre lots de Géographie
+
+Seize nouvelles fiches Géographie ont été retravaillées en trois commits (`ed2918b`, `5e3f1ba`, `dc3c0c2`) : littoral, métropolisation, migrations, mondialisation, Pacifique, PIB/habitant, plaques, relief, ressources minières, ressources renouvelables, séismes, tourisme, urbanisation (deux fiches), volcanisme et ZEE. Soit 48 interactions supplémentaires couvertes ; les réponses exactes, IDs, types et difficultés ont été préservés. Vérifications de structure et d'invariants en mémoire effectuées avant les commits, sans exécution locale de la suite Node/PostgreSQL dans cet environnement : CI GitHub à consulter. Les 8 fiches historiques Géographie nécessitent leur manifeste strict avant/après ; Mercator et risques naturels comportent des apports Mathis et restent à reprendre avec préservation de ces contributions. Aucune écriture Supabase, publication ou fusion.
 
 ## Contrôle de la reprise
 
@@ -54,7 +59,7 @@ La PR #64 reste ouverte et Draft. Son titre affiche encore `381/900` : il est ob
 - Histoire est terminée côté réécriture (**45/45**) ; effectuer la relecture humaine des 135 questions et les tests PostgreSQL dans un environnement avec Docker avant validation finale.
 - Sciences est terminée côté réécriture (**46/46**) ; effectuer la relecture humaine des 138 questions, notamment des niveaux avancés en pH, entropie et sélection naturelle.
 - Documenter la revue Arts (**44/44 fiches reprises**) et vérifier les trois énoncés conservés ainsi que les variantes de réponse.
-- Reprendre les **26 fiches Géographie restantes**, en conservant les 16 fiches déjà reprises et les apports Mathis ; documenter ensuite la revue complète du domaine.
+- Reprendre les **10 fiches Géographie restantes**, en conservant les 16 fiches déjà reprises et les apports Mathis ; documenter ensuite la revue complète du domaine.
 - Reprendre ensuite les **42 fiches Politique & Institutions**, en préservant les dix fiches enrichies par Mathis.
 - Terminer par une relecture transversale du catalogue (faits, équité, intérêt, doublons, feedback), tests GitHub, prévisualisation, validation explicite, puis synchronisation contrôlée et séparée vers Supabase.
 
