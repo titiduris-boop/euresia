@@ -30,53 +30,55 @@
       "slug": "monnaie-fonctions-confiance-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Pourquoi un billet dont le papier vaut très peu peut-il être accepté comme paiement ?",
+      "prompt": "Pourquoi un billet de 20 € peut-il acheter bien plus que ne vaut son papier ?",
       "options": [
         {
           "id": "a",
-          "text": "Parce que son papier est précieux"
+          "text": "Parce que son papier contient beaucoup d’or"
         },
         {
           "id": "b",
-          "text": "Parce qu'il est largement accepté et bénéficie de la confiance"
+          "text": "Parce que la monnaie est acceptée et inspire confiance"
         },
         {
           "id": "c",
-          "text": "Parce qu'il contient toujours de l'or"
+          "text": "Parce qu’il peut être échangé contre une quantité fixe d’or"
         },
         {
           "id": "d",
-          "text": "Parce qu'il est impossible de l'échanger"
+          "text": "Parce qu’il est interdit de l’utiliser pour acheter"
         }
       ],
       "solution": {
         "correct_option_id": "b"
       },
-      "correction": "Réponse attendue : Parce qu'il est largement accepté et bénéficie de la confiance. Les billets modernes ne sont généralement pas échangeables contre une quantité déterminée d'or. Ils servent de monnaie parce qu'ils sont largement acceptés, disposent d'un cadre juridique et s'appuient sur la confiance et la stabilité monétaire poursuivie par les banques centrales."
+      "correction": "Parce que chacun s’attend à ce qu’il soit accepté pour payer : sa valeur dépend notamment de la confiance dans la monnaie."
     },
     {
       "slug": "monnaie-fonctions-confiance-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Une monnaie fiduciaire doit pouvoir être échangée contre de l’or à tout moment.",
+      "prompt": "Aujourd’hui, la valeur d’un billet en euros dépend du droit de l’échanger à tout moment contre de l’or.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. Les billets modernes ne sont généralement pas échangeables contre une quantité déterminée d'or. Ils servent de monnaie parce qu'ils sont largement acceptés, disposent d'un cadre juridique et s'appuient sur la confiance et la stabilité monétaire poursuivie par les banques centrales."
+      "correction": "Faux. L’euro n’est pas convertible en une quantité fixe d’or : il repose notamment sur son acceptation et la confiance."
     },
     {
       "slug": "monnaie-fonctions-confiance-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quelle condition sociale permet aux autres acteurs économiques d’accepter une monnaie ?",
+      "prompt": "Quel élément partagé par les commerçants et les clients fait qu’un billet est volontiers accepté comme paiement ?",
       "solution": {
         "accepted_answers": [
-          "Confiance",
-          "La confiance"
+          "confiance",
+          "la confiance",
+          "confiance dans la monnaie",
+          "la confiance dans la monnaie"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Confiance. Les billets modernes ne sont généralement pas échangeables contre une quantité déterminée d'or. Ils servent de monnaie parce qu'ils sont largement acceptés, disposent d'un cadre juridique et s'appuient sur la confiance et la stabilité monétaire poursuivie par les banques centrales."
+      "correction": "C’est la confiance : nous acceptons un billet parce que nous pensons que d’autres l’accepteront à leur tour."
     }
   ],
   "editorial_review": {

@@ -39,52 +39,56 @@
       "slug": "monnaie-trois-fonctions-qcm",
       "type": "QCM",
       "difficulty": 1,
-      "prompt": "Un magasin exprime tous ses prix en euros. Quelle fonction cela illustre-t-il ?",
+      "prompt": "Dans une boutique, tous les prix sont affichés en euros. À quoi sert ici la monnaie ?",
       "options": [
         {
           "id": "a",
-          "text": "La réserve de valeur"
+          "text": "À garder son épargne pour plus tard"
         },
         {
           "id": "b",
-          "text": "L’unité de compte"
+          "text": "À exprimer et comparer les prix"
         },
         {
           "id": "c",
-          "text": "Le moyen d’échange"
+          "text": "À payer immédiatement les achats"
         },
         {
           "id": "d",
-          "text": "La fixation d’un taux directeur"
+          "text": "À modifier les taux d’intérêt"
         }
       ],
       "solution": {
         "correct_option_id": "b"
       },
-      "correction": "L’euro sert ici d’unité de compte : les prix sont exprimés dans une même unité et peuvent être comparés."
+      "correction": "Elle sert d’unité de compte : un prix commun permet de comparer facilement les produits."
     },
     {
       "slug": "monnaie-trois-fonctions-vf",
       "type": "TRUE_FALSE",
       "difficulty": 1,
-      "prompt": "Utiliser de la monnaie pour payer un achat illustre sa fonction de moyen d’échange.",
+      "prompt": "Lorsque vous payez vos courses avec de la monnaie, elle sert de moyen d’échange.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Le paiement mobilise la fonction de moyen d’échange ; exprimer le prix relève de l’unité de compte."
+      "correction": "Vrai. La monnaie permet de régler un achat ; elle sert aussi à exprimer les prix et à conserver de la valeur."
     },
     {
       "slug": "monnaie-trois-fonctions-short",
       "type": "SHORT_ANSWER",
       "difficulty": 1,
-      "prompt": "Quelle fonction de la monnaie utilise-t-on quand on la conserve pour plus tard ?",
+      "prompt": "Vous mettez une partie de votre argent de côté pour un futur achat. Comment appelle-t-on cette pratique ?",
       "solution": {
         "accepted_answers": [
-          "réserve de valeur",
-          "la réserve de valeur"
+          "épargne",
+          "l’épargne",
+          "epargne",
+          "épargner",
+          "mettre de côté",
+          "mettre de l’argent de côté"
         ]
       },
-      "correction": "La réserve de valeur correspond à la conservation de monnaie pour un usage ultérieur, distinct du paiement immédiat."
+      "correction": "C’est l’épargne : vous gardez de l’argent pour plus tard. Dans ce cas, la monnaie joue son rôle de réserve de valeur."
     }
   ]
 }

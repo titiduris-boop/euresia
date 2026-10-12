@@ -30,53 +30,55 @@
       "slug": "externalites-couts-sociaux-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Une production coûte 100 € à une entreprise et cause 30 € de dommages externes. Quel est son coût social total ?",
+      "prompt": "Pour calculer ce que coûte réellement une usine à la société, que faut-il ajouter à ses propres dépenses ?",
       "options": [
         {
           "id": "a",
-          "text": "70 €"
+          "text": "Seulement le prix affiché en magasin"
         },
         {
           "id": "b",
-          "text": "100 €"
+          "text": "Uniquement les salaires des dirigeants"
         },
         {
           "id": "c",
-          "text": "130 €"
+          "text": "Les dommages supportés par les habitants et l’environnement"
         },
         {
           "id": "d",
-          "text": "300 €"
+          "text": "Le nombre de produits vendus"
         }
       ],
       "solution": {
         "correct_option_id": "c"
       },
-      "correction": "Réponse attendue : 130 €. Si une entreprise supporte 100 euros de coûts privés et cause 30 euros de dommages externes, le coût social atteint 130 euros dans cet exemple. Le prix de marché ne reflète pas nécessairement la totalité des dommages causés à des tiers."
+      "correction": "Il faut aussi compter les dommages qu’elle impose aux autres, par exemple la pollution subie par les habitants."
     },
     {
       "slug": "externalites-couts-sociaux-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "En présence d’une externalité négative, le coût social peut dépasser le coût privé.",
+      "prompt": "La pollution d’une entreprise peut coûter cher aux riverains, même si elle n’apparaît pas dans ses comptes.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Si une entreprise supporte 100 euros de coûts privés et cause 30 euros de dommages externes, le coût social atteint 130 euros dans cet exemple. Le prix de marché ne reflète pas nécessairement la totalité des dommages causés à des tiers."
+      "correction": "Vrai. Ces coûts externes s’ajoutent aux dépenses de l’entreprise lorsqu’on évalue les conséquences pour la société."
     },
     {
       "slug": "externalites-couts-sociaux-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment appelle-t-on la somme du coût privé et des coûts externes d’une production ?",
+      "prompt": "Comment appelle-t-on le coût d’une activité quand on ajoute aussi les dommages qu’elle cause aux autres ?",
       "solution": {
         "accepted_answers": [
-          "Coût social",
-          "Le coût social"
+          "coût social",
+          "le coût social",
+          "cout social",
+          "coût social total"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Coût social. Si une entreprise supporte 100 euros de coûts privés et cause 30 euros de dommages externes, le coût social atteint 130 euros dans cet exemple. Le prix de marché ne reflète pas nécessairement la totalité des dommages causés à des tiers."
+      "correction": "C’est le coût social : les coûts supportés par le producteur plus ceux qu’il impose à d’autres."
     }
   ],
   "editorial_review": {

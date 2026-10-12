@@ -47,52 +47,55 @@
       "slug": "mecanismes-panique-bancaire-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Comment appelle-t-on le retrait simultané d’argent par de nombreux clients d’une banque ?",
+      "prompt": "Une rumeur inquiète les clients d’une banque, qui veulent tous retirer leur argent au même moment. Comment appelle-t-on ce phénomène ?",
       "options": [
         {
           "id": "a",
-          "text": "Diversification"
+          "text": "Une diversification du portefeuille"
         },
         {
           "id": "b",
-          "text": "Amortissement"
+          "text": "Un remboursement anticipé de tous les crédits"
         },
         {
           "id": "c",
-          "text": "Panique bancaire"
+          "text": "Une panique bancaire"
         },
         {
           "id": "d",
-          "text": "Capitalisation"
+          "text": "Une hausse générale des prix"
         }
       ],
       "solution": {
         "correct_option_id": "c"
       },
-      "correction": "Réponse attendue : Panique bancaire. Les banques transforment une partie des dépôts à court terme en prêts souvent plus longs. Elles détiennent des liquidités et des actifs mobilisables, mais ne gardent généralement pas en caisse l’intégralité des dépôts. Si les clients craignent que la banque ne puisse pas rembourser tout le monde, chacun peut avoir intérêt à retirer son argent rapidement ; les retraits peuvent alors aggraver le problème. Une banque peut ainsi subir une crise de liquidité même si la valeur de ses actifs à long terme dépasse ses dettes, tandis qu’une insolvabilité signifie que ses pertes compromettent sa capacité à couvrir ses engagements. Les garanties de dépôts, la banque centrale et la supervision cherchent à limiter ces risques."
+      "correction": "C’est une panique bancaire. Les retraits massifs peuvent mettre la banque en difficulté, même si elle possède des actifs."
     },
     {
       "slug": "mecanismes-panique-bancaire-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Les clients peuvent réclamer rapidement leurs dépôts, alors que certains prêts bancaires durent plusieurs années.",
+      "prompt": "Les banques prêtent une partie de l’argent déposé : elles ne gardent généralement pas tous les dépôts sous forme de billets disponibles.",
       "solution": {
         "correct": true
       },
-      "correction": "Cette affirmation correspond à l’un des points essentiels de la fiche."
+      "correction": "Vrai. Des retraits très nombreux et simultanés peuvent donc créer des tensions de liquidité."
     },
     {
       "slug": "mecanismes-panique-bancaire-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel phénomène se produit quand de nombreux clients cherchent à retirer leur argent d’une banque en même temps ?",
+      "prompt": "Dans beaucoup de pays, quel dispositif protège les dépôts des clients jusqu’à un certain montant si leur banque fait faillite ?",
       "solution": {
         "accepted_answers": [
-          "Panique bancaire"
+          "garantie des dépôts",
+          "la garantie des dépôts",
+          "assurance des dépôts",
+          "garantie bancaire des dépôts"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Panique bancaire. Les banques transforment une partie des dépôts à court terme en prêts souvent plus longs. Elles détiennent des liquidités et des actifs mobilisables, mais ne gardent généralement pas en caisse l’intégralité des dépôts. Si les clients craignent que la banque ne puisse pas rembourser tout le monde, chacun peut avoir intérêt à retirer son argent rapidement ; les retraits peuvent alors aggraver le problème. Une banque peut ainsi subir une crise de liquidité même si la valeur de ses actifs à long terme dépasse ses dettes, tandis qu’une insolvabilité signifie que ses pertes compromettent sa capacité à couvrir ses engagements. Les garanties de dépôts, la banque centrale et la supervision cherchent à limiter ces risques."
+      "correction": "C’est la garantie des dépôts : elle vise à protéger les épargnants dans les limites prévues par la réglementation."
     }
   ],
   "editorial_review": {
