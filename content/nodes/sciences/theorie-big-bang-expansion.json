@@ -43,52 +43,57 @@
       "slug": "theorie-big-bang-expansion-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quel modèle décrit l’évolution de l’Univers à partir d’un état très chaud et dense ?",
+      "prompt": "Quel modèle retrace l’évolution de l’Univers depuis une phase très chaude et très dense ?",
       "options": [
         {
           "id": "a",
-          "text": "Big Bang"
+          "text": "Le Big Bang"
         },
         {
           "id": "b",
-          "text": "État stationnaire"
+          "text": "Le modèle de l’état stationnaire"
         },
         {
           "id": "c",
-          "text": "Géocentrisme"
+          "text": "Le géocentrisme"
         },
         {
           "id": "d",
-          "text": "Modèle de l’atome de Bohr"
+          "text": "Le modèle de l’atome de Bohr"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Réponse attendue : Big Bang. L’Univers observable était autrefois beaucoup plus chaud et dense. Les indices majeurs comprennent l’expansion des galaxies, le fond diffus cosmologique et les abondances de certains éléments légers. Le Big Bang n’est pas une explosion classique dans un espace vide : c’est l’espace lui-même qui se dilate. Les questions sur les conditions initiales ultimes restent des domaines de recherche."
+      "correction": "Le modèle du Big Bang. Il décrit notamment l’expansion et le refroidissement de l’Univers."
     },
     {
       "slug": "theorie-big-bang-expansion-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "L’Univers était plus chaud et plus dense dans le passé.",
+      "prompt": "Au cours de son expansion, l’Univers est passé d’un état plus chaud et plus dense à l’état que nous observons aujourd’hui.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. L’Univers observable était autrefois beaucoup plus chaud et dense. Les indices majeurs comprennent l’expansion des galaxies, le fond diffus cosmologique et les abondances de certains éléments légers. Le Big Bang n’est pas une explosion classique dans un espace vide : c’est l’espace lui-même qui se dilate. Les questions sur les conditions initiales ultimes restent des domaines de recherche."
+      "correction": "Vrai. L’expansion s’accompagne d’un refroidissement de l’Univers à grande échelle."
     },
     {
       "slug": "theorie-big-bang-expansion-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment s’appelle le modèle qui décrit l’évolution de l’Univers depuis un état très chaud et dense ?",
+      "prompt": "Quel modèle cosmologique est notamment étayé par le rayonnement fossile, vestige de l’Univers jeune ?",
       "solution": {
         "accepted_answers": [
-          "Big Bang"
+          "Big Bang",
+          "le Big Bang",
+          "modèle du Big Bang",
+          "le modèle du Big Bang",
+          "théorie du Big Bang",
+          "la théorie du Big Bang"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Big Bang. L’Univers observable était autrefois beaucoup plus chaud et dense. Les indices majeurs comprennent l’expansion des galaxies, le fond diffus cosmologique et les abondances de certains éléments légers. Le Big Bang n’est pas une explosion classique dans un espace vide : c’est l’espace lui-même qui se dilate. Les questions sur les conditions initiales ultimes restent des domaines de recherche."
+      "correction": "Le Big Bang. Ce rayonnement est l’une des observations qui soutiennent l’existence d’un passé chaud et dense."
     }
   ],
   "editorial_review": {

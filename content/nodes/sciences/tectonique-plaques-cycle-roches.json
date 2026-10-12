@@ -30,52 +30,57 @@
       "slug": "tectonique-plaques-cycle-roches-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quelles roches résultent de transformations à l’état solide sous l’effet de la pression et de la température ?",
+      "prompt": "Le marbre provient de la transformation d’un calcaire par la chaleur et la pression, sans fusion complète. À quelle famille appartient-il ?",
       "options": [
         {
           "id": "a",
-          "text": "Roches magmatiques"
+          "text": "Aux roches magmatiques"
         },
         {
           "id": "b",
-          "text": "Roches sédimentaires"
+          "text": "Aux roches sédimentaires"
         },
         {
           "id": "c",
-          "text": "Sédiments meubles"
+          "text": "Aux sédiments meubles"
         },
         {
           "id": "d",
-          "text": "Roches métamorphiques"
+          "text": "Aux roches métamorphiques"
         }
       ],
       "solution": {
         "correct_option_id": "d"
       },
-      "correction": "Réponse attendue : Roches métamorphiques. Le refroidissement du magma forme des roches magmatiques ; l’érosion et la lithification contribuent aux roches sédimentaires ; pression et température transforment des roches en roches métamorphiques. Les voies du cycle sont multiples et peuvent se dérouler sur de très longues durées."
+      "correction": "Aux roches métamorphiques. Le métamorphisme transforme une roche à l’état solide."
     },
     {
       "slug": "tectonique-plaques-cycle-roches-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Le cycle des roches décrit les transformations entre roches magmatiques, sédimentaires et métamorphiques.",
+      "prompt": "Une roche peut changer de famille au cours de son histoire géologique.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Le refroidissement du magma forme des roches magmatiques ; l’érosion et la lithification contribuent aux roches sédimentaires ; pression et température transforment des roches en roches métamorphiques. Les voies du cycle sont multiples et peuvent se dérouler sur de très longues durées."
+      "correction": "Vrai. Le cycle des roches relie notamment l’érosion, la formation des sédiments, le métamorphisme et la fusion."
     },
     {
       "slug": "tectonique-plaques-cycle-roches-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment appelle-t-on les roches transformées à l’état solide par la pression et la température ?",
+      "prompt": "Quel adjectif qualifie les roches transformées à l’état solide par la chaleur et la pression ?",
       "solution": {
         "accepted_answers": [
-          "Roches métamorphiques"
+          "Roches métamorphiques",
+          "métamorphiques",
+          "métamorphique",
+          "roche métamorphique",
+          "une roche métamorphique",
+          "les roches métamorphiques"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Roches métamorphiques. Le refroidissement du magma forme des roches magmatiques ; l’érosion et la lithification contribuent aux roches sédimentaires ; pression et température transforment des roches en roches métamorphiques. Les voies du cycle sont multiples et peuvent se dérouler sur de très longues durées."
+      "correction": "Métamorphiques. Leur transformation se distingue de la formation des roches magmatiques à partir d’un matériau fondu."
     }
   ],
   "editorial_review": {

@@ -35,7 +35,7 @@
       "slug": "galilee-lunette-1609",
       "type": "QCM",
       "difficulty": 1,
-      "prompt": "Quel savant a perfectionné la lunette et l'a utilisée pour observer le ciel dès 1609 ?",
+      "prompt": "Quel savant italien améliore une lunette et la tourne vers le ciel en 1609 ?",
       "options": [
         {
           "id": "a",
@@ -57,17 +57,17 @@
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Galilée construisit ses propres modèles de lunette en 1609 et les utilisa pour observer le ciel."
+      "correction": "Galilée. Il construit des modèles plus performants et les utilise pour étudier les astres."
     },
     {
       "slug": "galilee-observations",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Lequel de ces phénomènes Galilée a-t-il observé grâce à sa lunette ?",
+      "prompt": "Qu’a vu Galilée autour de Jupiter, montrant que des astres pouvaient tourner autour d’un autre centre que la Terre ?",
       "options": [
         {
           "id": "a",
-          "text": "Les satellites de Jupiter"
+          "text": "Des satellites de Jupiter"
         },
         {
           "id": "b",
@@ -75,27 +75,27 @@
         },
         {
           "id": "c",
-          "text": "La surface de Mars en détail"
+          "text": "Les détails de la surface de Mars"
         },
         {
           "id": "d",
-          "text": "Les galaxies lointaines"
+          "text": "Des planètes autour d’une autre étoile"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Galilée observa notamment les satellites de Jupiter grâce à sa lunette."
+      "correction": "Des satellites de Jupiter. Il observe les quatre grandes lunes aujourd’hui appelées satellites galiléens."
     },
     {
       "slug": "galilee-invention-lunette",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Galilée a inventé la première lunette.",
+      "prompt": "La toute première lunette d’observation a été inventée par Galilée.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. Les premières lunettes connues apparurent aux Pays-Bas en 1608. Galilée les perfectionna ensuite."
+      "correction": "Faux. Des lunettes apparaissent aux Pays-Bas avant qu’il ne perfectionne l’instrument pour ses observations."
     }
   ],
   "editorial_review": {
