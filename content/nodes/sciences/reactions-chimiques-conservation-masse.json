@@ -30,52 +30,55 @@
       "slug": "reactions-chimiques-conservation-masse-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Pour chaque élément, que faut-il conserver quand on équilibre l’équation d’une réaction chimique ordinaire ?",
+      "prompt": "On forme de l’eau à partir d’hydrogène et d’oxygène. Que doit-on retrouver en même quantité avant et après, pour chacun des deux éléments ?",
       "options": [
         {
           "id": "a",
-          "text": "Nombre de molécules"
+          "text": "Le nombre de molécules"
         },
         {
           "id": "b",
-          "text": "Volume total de gaz"
+          "text": "Le volume total de gaz"
         },
         {
           "id": "c",
-          "text": "Nombre d’atomes"
+          "text": "Le nombre d’atomes"
         },
         {
           "id": "d",
-          "text": "Température"
+          "text": "La température"
         }
       ],
       "solution": {
         "correct_option_id": "c"
       },
-      "correction": "Réponse attendue : Nombre d’atomes. Les réactifs se transforment en produits par rupture et formation de liaisons. Une équation équilibrée respecte la conservation des atomes et de la charge. Dans un système fermé, la masse totale se conserve à l’échelle de la réaction chimique."
+      "correction": "Le nombre d’atomes. Les atomes se réorganisent en molécules sans être créés ni détruits dans une réaction chimique ordinaire."
     },
     {
       "slug": "reactions-chimiques-conservation-masse-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Une réaction chimique ordinaire conserve le nombre d’atomes de chaque élément.",
+      "prompt": "Une réaction chimique ordinaire dans un récipient fermé conserve le nombre d’atomes de chaque élément.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Les réactifs se transforment en produits par rupture et formation de liaisons. Une équation équilibrée respecte la conservation des atomes et de la charge. Dans un système fermé, la masse totale se conserve à l’échelle de la réaction chimique."
+      "correction": "Vrai. Ils changent de partenaires chimiques, mais restent présents dans le bilan."
     },
     {
       "slug": "reactions-chimiques-conservation-masse-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quand on équilibre une réaction chimique ordinaire, que faut-il conserver pour chaque élément ?",
+      "prompt": "Quand on équilibre une équation chimique, quel nombre doit être identique des deux côtés pour chaque élément ?",
       "solution": {
         "accepted_answers": [
-          "Nombre d’atomes"
+          "Nombre d’atomes",
+          "le nombre d’atomes",
+          "nombre d’atomes de chaque élément",
+          "le nombre d’atomes de chaque élément"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Nombre d’atomes. Les réactifs se transforment en produits par rupture et formation de liaisons. Une équation équilibrée respecte la conservation des atomes et de la charge. Dans un système fermé, la masse totale se conserve à l’échelle de la réaction chimique."
+      "correction": "Le nombre d’atomes de cet élément. Les coefficients ajustent les quantités de molécules pour respecter cette conservation."
     }
   ],
   "editorial_review": {
