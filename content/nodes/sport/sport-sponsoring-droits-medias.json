@@ -30,52 +30,58 @@
       "slug": "sport-sponsoring-droits-medias-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Que paient les diffuseurs pour pouvoir retransmettre des compétitions sportives ?",
+      "prompt": "Quand une chaîne paie pour retransmettre un match ou une compétition, qu’achète-t-elle ?",
       "options": [
         {
           "id": "a",
-          "text": "Sponsoring"
+          "text": "Un contrat de sponsoring"
         },
         {
           "id": "b",
-          "text": "Droits médias"
+          "text": "Des droits médias"
         },
         {
           "id": "c",
-          "text": "Billetterie"
+          "text": "Des billets pour les spectateurs"
         },
         {
           "id": "d",
-          "text": "Cotisations des pratiquants"
+          "text": "Des licences de pratique sportive"
         }
       ],
       "solution": {
         "correct_option_id": "b"
       },
-      "correction": "Réponse attendue : Droits médias. Les revenus commerciaux varient selon l’audience, l’exclusivité et la popularité des disciplines. Ils peuvent soutenir les performances et infrastructures, mais créer une dépendance à quelques financeurs ou accentuer les écarts entre compétitions."
+      "correction": "Elle achète des droits médias, aussi appelés droits de diffusion, pour pouvoir retransmettre les images."
     },
     {
       "slug": "sport-sponsoring-droits-medias-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Le sponsoring finance notamment des événements sportifs en échange de visibilité.",
+      "prompt": "En échange d’une visibilité sur un maillot ou dans un stade, une marque peut financer un club sportif.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Les revenus commerciaux varient selon l’audience, l’exclusivité et la popularité des disciplines. Ils peuvent soutenir les performances et infrastructures, mais créer une dépendance à quelques financeurs ou accentuer les écarts entre compétitions."
+      "correction": "Vrai. Le sponsoring repose sur un partenariat qui apporte des ressources au club et de la visibilité à la marque."
     },
     {
       "slug": "sport-sponsoring-droits-medias-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment appelle-t-on les droits payés pour diffuser des compétitions sportives ?",
+      "prompt": "Comment appelle-t-on les droits qu’une chaîne achète pour diffuser une compétition sportive ?",
       "solution": {
         "accepted_answers": [
-          "Droits médias"
+          "Droits médias",
+          "les droits médias",
+          "droits de diffusion",
+          "les droits de diffusion",
+          "droits TV",
+          "droits télévisuels",
+          "droits audiovisuels"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Droits médias. Les revenus commerciaux varient selon l’audience, l’exclusivité et la popularité des disciplines. Ils peuvent soutenir les performances et infrastructures, mais créer une dépendance à quelques financeurs ou accentuer les écarts entre compétitions."
+      "correction": "Ce sont les droits médias, souvent appelés droits TV ou droits de diffusion."
     }
   ],
   "editorial_review": {

@@ -44,45 +44,45 @@
       "slug": "volleyball-trois-touches-hors-contre-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Au volleyball en salle, qui peut toucher le ballon en premier dans son équipe après un contre ?",
+      "prompt": "Au volley, après avoir contré un ballon, qui peut le toucher en premier dans la même équipe ?",
       "options": [
         {
           "id": "a",
-          "text": "Uniquement un coéquipier qui n’a pas contré"
+          "text": "Seulement un coéquipier qui n’a pas contré"
         },
         {
           "id": "b",
-          "text": "Uniquement le joueur qui vient de contrer"
+          "text": "Seulement le joueur qui vient de contrer"
         },
         {
           "id": "c",
-          "text": "Le joueur qui a contré ou un coéquipier"
+          "text": "Le contreur ou l’un de ses coéquipiers"
         },
         {
           "id": "d",
-          "text": "Aucun joueur : le ballon doit immédiatement être renvoyé"
+          "text": "Personne : le ballon doit être renvoyé directement"
         }
       ],
       "solution": {
         "correct_option_id": "c"
       },
-      "correction": "Le joueur qui a contré peut effectuer la première touche suivante, tout comme un coéquipier. Le contact de contre lui-même n’entre pas dans les trois touches d’équipe."
+      "correction": "Le joueur qui vient de contrer peut rejouer le ballon, comme n’importe lequel de ses coéquipiers."
     },
     {
       "slug": "volleyball-trois-touches-hors-contre-vf",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Au volleyball en salle, une équipe doit toujours utiliser exactement trois touches avant de renvoyer le ballon.",
+      "prompt": "Au volley, une équipe doit obligatoirement toucher le ballon trois fois avant de le renvoyer.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. Les trois touches sont un maximum, pas une obligation ; un renvoi plus tôt est permis."
+      "correction": "Faux. Trois touches constituent un maximum, pas un minimum obligatoire."
     },
     {
       "slug": "volleyball-trois-touches-hors-contre-short",
       "type": "SHORT_ANSWER",
       "difficulty": 2,
-      "prompt": "Au volleyball en salle, quel contact ne compte pas parmi les trois touches autorisées à l’équipe ?",
+      "prompt": "Au volley, quel geste ne compte pas parmi les trois touches d’équipe autorisées ?",
       "solution": {
         "accepted_answers": [
           "contre",
@@ -95,7 +95,7 @@
           "le contact de contre"
         ]
       },
-      "correction": "Le contact de contre ne compte pas comme une touche d’équipe. Le joueur ayant contré peut aussi effectuer la première touche suivante."
+      "correction": "Le contre ne compte pas dans les trois touches ; le contreur peut même rejouer le ballon juste après."
     }
   ],
   "editorial_review": {
