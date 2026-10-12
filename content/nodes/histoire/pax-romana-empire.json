@@ -43,52 +43,56 @@
       "slug": "pax-romana-empire-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "La Pax Romana désigne-t-elle une stabilité relative ou une absence totale de violence ?",
+      "prompt": "Que désigne l’expression latine « Pax Romana » ?",
       "options": [
         {
           "id": "a",
-          "text": "Absence totale de violence"
+          "text": "La paix conclue entre Rome et Carthage"
         },
         {
           "id": "b",
-          "text": "Stabilité relative"
+          "text": "Une période de stabilité relative de l’Empire romain"
         },
         {
           "id": "c",
-          "text": "Absence d’armée"
+          "text": "La trêve observée pendant les Jeux olympiques"
         },
         {
           "id": "d",
-          "text": "Disparition des frontières"
+          "text": "L’accord mettant fin aux guerres de religion"
         }
       ],
       "solution": {
         "correct_option_id": "b"
       },
-      "correction": "Réponse attendue : Stabilité relative. L’autorité impériale, les infrastructures et les échanges favorisent une certaine stabilité intérieure. Les frontières connaissent toutefois des campagnes militaires, tandis que révoltes, répression, esclavage et inégalités persistent. La paix romaine doit donc être comprise comme une stabilité relative maintenue par un pouvoir militaire et administratif, non comme une paix universelle."
+      "correction": "Une période de stabilité relative de l’Empire romain. Elle facilite les échanges, sans faire disparaître les conflits."
     },
     {
       "slug": "pax-romana-empire-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "La Pax Romana est associée aux deux premiers siècles de notre ère.",
+      "prompt": "La Pax Romana couvre notamment les deux premiers siècles de notre ère.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. L’autorité impériale, les infrastructures et les échanges favorisent une certaine stabilité intérieure. Les frontières connaissent toutefois des campagnes militaires, tandis que révoltes, répression, esclavage et inégalités persistent. La paix romaine doit donc être comprise comme une stabilité relative maintenue par un pouvoir militaire et administratif, non comme une paix universelle."
+      "correction": "Vrai. On la situe habituellement entre le règne d’Auguste et la mort de Marc Aurèle en 180."
     },
     {
       "slug": "pax-romana-empire-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment décrit-on la Pax Romana : stabilité relative ou absence totale de violence ?",
+      "prompt": "Quel empereur, premier à régner sur Rome, ouvre la période appelée Pax Romana ?",
       "solution": {
         "accepted_answers": [
-          "Stabilité relative"
+          "Auguste",
+          "Augustus",
+          "Octave",
+          "Octavien",
+          "l’empereur Auguste"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Stabilité relative. L’autorité impériale, les infrastructures et les échanges favorisent une certaine stabilité intérieure. Les frontières connaissent toutefois des campagnes militaires, tandis que révoltes, répression, esclavage et inégalités persistent. La paix romaine doit donc être comprise comme une stabilité relative maintenue par un pouvoir militaire et administratif, non comme une paix universelle."
+      "correction": "Auguste. Son accession au pouvoir marque la fin des guerres civiles de la République."
     }
   ],
   "editorial_review": {

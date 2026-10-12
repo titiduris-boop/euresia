@@ -43,7 +43,7 @@
       "slug": "empire-byzantin-constantinople-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quelle ville devient une capitale impériale sous Constantin en 330 ?",
+      "prompt": "Quelle ville Constantin choisit-il comme nouvelle capitale impériale en 330 ?",
       "options": [
         {
           "id": "a",
@@ -65,30 +65,36 @@
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Réponse attendue : Constantinople. Constantinople est inaugurée comme capitale impériale en 330 par Constantin. Après la fin du pouvoir impérial en Occident, l’empire oriental continue à se considérer comme romain. Le terme « byzantin » est une désignation historiographique postérieure. L’empire préserve et transforme des traditions romaines, grecques et chrétiennes ; sa fin conventionnelle est la prise de Constantinople par les Ottomans en 1453."
+      "correction": "Constantinople. L’empereur transforme l’ancienne Byzance en une « nouvelle Rome »."
     },
     {
       "slug": "empire-byzantin-constantinople-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Constantinople devient une capitale impériale en 330.",
+      "prompt": "Les habitants de l’Empire que nous appelons byzantin se considéraient comme des Romains.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Constantinople est inaugurée comme capitale impériale en 330 par Constantin. Après la fin du pouvoir impérial en Occident, l’empire oriental continue à se considérer comme romain. Le terme « byzantin » est une désignation historiographique postérieure. L’empire préserve et transforme des traditions romaines, grecques et chrétiennes ; sa fin conventionnelle est la prise de Constantinople par les Ottomans en 1453."
+      "correction": "Vrai. Le mot « byzantin » est une appellation utilisée plus tard par les historiens."
     },
     {
       "slug": "empire-byzantin-constantinople-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Sous Constantin, quelle ville devient une capitale impériale en 330 ?",
+      "prompt": "Quel empereur romain a donné son nom à Constantinople ?",
       "solution": {
         "accepted_answers": [
-          "Constantinople"
+          "Constantin",
+          "Constantin Ier",
+          "Constantin I",
+          "Constantin 1er",
+          "Constantin le Grand",
+          "Constantin premier",
+          "l’empereur Constantin"
         ],
         "answer_kind": "name"
       },
-      "correction": "Réponse attendue : Constantinople. Constantinople est inaugurée comme capitale impériale en 330 par Constantin. Après la fin du pouvoir impérial en Occident, l’empire oriental continue à se considérer comme romain. Le terme « byzantin » est une désignation historiographique postérieure. L’empire préserve et transforme des traditions romaines, grecques et chrétiennes ; sa fin conventionnelle est la prise de Constantinople par les Ottomans en 1453."
+      "correction": "Constantin, ou Constantin Ier. La ville est inaugurée comme capitale impériale sous son règne."
     }
   ],
   "editorial_review": {

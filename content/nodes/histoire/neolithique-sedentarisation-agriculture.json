@@ -43,52 +43,53 @@
       "slug": "neolithique-sedentarisation-agriculture-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Comment appelle-t-on le contrôle de la reproduction de plantes ou d’animaux par des communautés humaines ?",
+      "prompt": "Quel changement transforme la manière de se nourrir au Néolithique ?",
       "options": [
         {
           "id": "a",
-          "text": "Domestication"
+          "text": "Le développement de l’agriculture et de l’élevage"
         },
         {
           "id": "b",
-          "text": "Industrialisation"
+          "text": "L’apparition des usines alimentaires"
         },
         {
           "id": "c",
-          "text": "Colonisation"
+          "text": "La généralisation du commerce par monnaie"
         },
         {
           "id": "d",
-          "text": "Urbanisation"
+          "text": "L’introduction de la pomme de terre en Europe"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Réponse attendue : Domestication. À partir d’environ 10 000 avant notre ère dans certaines régions du Proche-Orient, des communautés domestiquent des plantes et des animaux et développent des villages plus permanents. Ces transformations apparaissent indépendamment dans plusieurs régions du monde. Elles facilitent le stockage et de nouvelles organisations sociales, mais peuvent aussi accroître certaines maladies et inégalités. Le Néolithique est une transition plurielle, pas un événement unique."
+      "correction": "Le développement de l’agriculture et de l’élevage. Les humains produisent une part croissante de leur nourriture, à des rythmes différents selon les régions."
     },
     {
       "slug": "neolithique-sedentarisation-agriculture-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Au Néolithique, l’agriculture et l’élevage se développent progressivement.",
+      "prompt": "L’agriculture apparaît progressivement dans plusieurs régions du monde.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. À partir d’environ 10 000 avant notre ère dans certaines régions du Proche-Orient, des communautés domestiquent des plantes et des animaux et développent des villages plus permanents. Ces transformations apparaissent indépendamment dans plusieurs régions du monde. Elles facilitent le stockage et de nouvelles organisations sociales, mais peuvent aussi accroître certaines maladies et inégalités. Le Néolithique est une transition plurielle, pas un événement unique."
+      "correction": "Vrai. Elle se développe dans plusieurs foyers, à des périodes différentes."
     },
     {
       "slug": "neolithique-sedentarisation-agriculture-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel processus permet aux communautés humaines de contrôler la reproduction de plantes ou d’animaux ?",
+      "prompt": "Comment appelle-t-on le processus qui transforme, au fil des générations, des espèces sauvages en plantes cultivées ou en animaux d’élevage ?",
       "solution": {
         "accepted_answers": [
-          "Domestication"
+          "domestication",
+          "la domestication"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Domestication. À partir d’environ 10 000 avant notre ère dans certaines régions du Proche-Orient, des communautés domestiquent des plantes et des animaux et développent des villages plus permanents. Ces transformations apparaissent indépendamment dans plusieurs régions du monde. Elles facilitent le stockage et de nouvelles organisations sociales, mais peuvent aussi accroître certaines maladies et inégalités. Le Néolithique est une transition plurielle, pas un événement unique."
+      "correction": "La domestication. La sélection par les humains modifie les caractères des plantes et des animaux au fil des générations."
     }
   ],
   "editorial_review": {

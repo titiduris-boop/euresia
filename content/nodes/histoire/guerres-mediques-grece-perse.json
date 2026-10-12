@@ -43,7 +43,7 @@
       "slug": "guerres-mediques-grece-perse-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quelle bataille navale voit les Grecs vaincre les Perses en 480 avant notre ère ?",
+      "prompt": "Quelle bataille navale oppose les cités grecques aux Perses en 480 avant notre ère ?",
       "options": [
         {
           "id": "a",
@@ -65,30 +65,37 @@
       "solution": {
         "correct_option_id": "d"
       },
-      "correction": "Réponse attendue : Salamine. Après la révolte des cités ioniennes, les campagnes de 490 et de 480-479 av. n. è. marquent des moments décisifs. Marathon, Salamine et Platées sont des victoires grecques importantes, mais les cités ne forment pas toujours un camp uni. Le prestige d’Athènes augmente et contribue à la formation de la ligue de Délos, qui devient ensuite un instrument de puissance athénienne."
+      "correction": "Salamine. La flotte grecque y remporte une victoire décisive dans un détroit proche d’Athènes."
     },
     {
       "slug": "guerres-mediques-grece-perse-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Les principales campagnes des guerres médiques ont lieu au début du Ve siècle avant notre ère.",
+      "prompt": "Les cités grecques affrontent les grandes invasions perses au début du Ve siècle avant notre ère.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Après la révolte des cités ioniennes, les campagnes de 490 et de 480-479 av. n. è. marquent des moments décisifs. Marathon, Salamine et Platées sont des victoires grecques importantes, mais les cités ne forment pas toujours un camp uni. Le prestige d’Athènes augmente et contribue à la formation de la ligue de Délos, qui devient ensuite un instrument de puissance athénienne."
+      "correction": "Vrai. Les campagnes de 490 et de 480-479 avant notre ère sont les grands épisodes des guerres médiques."
     },
     {
       "slug": "guerres-mediques-grece-perse-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment s’appelle la bataille navale remportée par les Grecs contre les Perses en 480 avant notre ère ?",
+      "prompt": "Quel empire affrontait les cités grecques pendant les guerres médiques ?",
       "solution": {
         "accepted_answers": [
-          "Salamine"
+          "Empire perse",
+          "l’Empire perse",
+          "les Perses",
+          "la Perse",
+          "Perse",
+          "Perses",
+          "Empire achéménide",
+          "l’Empire achéménide"
         ],
         "answer_kind": "name"
       },
-      "correction": "Réponse attendue : Salamine. Après la révolte des cités ioniennes, les campagnes de 490 et de 480-479 av. n. è. marquent des moments décisifs. Marathon, Salamine et Platées sont des victoires grecques importantes, mais les cités ne forment pas toujours un camp uni. Le prestige d’Athènes augmente et contribue à la formation de la ligue de Délos, qui devient ensuite un instrument de puissance athénienne."
+      "correction": "L’Empire perse. Ses souverains Darius Ier puis Xerxès Ier lancent des campagnes contre la Grèce."
     }
   ],
   "editorial_review": {

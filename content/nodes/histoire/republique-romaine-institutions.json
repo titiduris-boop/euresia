@@ -43,7 +43,7 @@
       "slug": "republique-romaine-institutions-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Comment appelle-t-on les plus hauts magistrats ordinaires de la République romaine ?",
+      "prompt": "Sous la République romaine, quel titre portent les deux magistrats qui dirigent chaque année l’État et ses armées ?",
       "options": [
         {
           "id": "a",
@@ -59,36 +59,39 @@
         },
         {
           "id": "d",
-          "text": "Préfets"
+          "text": "Tribuns de la plèbe"
         }
       ],
       "solution": {
         "correct_option_id": "c"
       },
-      "correction": "Réponse attendue : Consuls. Les magistrats exercent des fonctions civiles et militaires, souvent pour un mandat annuel. Les consuls sont les magistrats ordinaires les plus élevés ; le Sénat joue un rôle majeur dans les finances et la politique extérieure ; différentes assemblées votent et élisent selon des règles variables. Le système n’est ni une séparation moderne des pouvoirs ni une égalité politique complète : statut social et richesse comptent beaucoup."
+      "correction": "Les consuls. Leur mandat ordinaire dure un an, et chacun peut faire contrepoids à son collègue."
     },
     {
       "slug": "republique-romaine-institutions-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Dans la République romaine, magistrats, Sénat et assemblées remplissent des fonctions distinctes.",
+      "prompt": "Dans la République romaine, le poids politique des citoyens dépend aussi de leur richesse.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Les magistrats exercent des fonctions civiles et militaires, souvent pour un mandat annuel. Les consuls sont les magistrats ordinaires les plus élevés ; le Sénat joue un rôle majeur dans les finances et la politique extérieure ; différentes assemblées votent et élisent selon des règles variables. Le système n’est ni une séparation moderne des pouvoirs ni une égalité politique complète : statut social et richesse comptent beaucoup."
+      "correction": "Vrai. Les règles des assemblées et l’accès aux charges favorisent les groupes les plus aisés."
     },
     {
       "slug": "republique-romaine-institutions-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel nom portent les plus hauts magistrats ordinaires de la République romaine ?",
+      "prompt": "Quelle assemblée de notables joue un rôle majeur dans les finances et la politique extérieure de la République romaine ?",
       "solution": {
         "accepted_answers": [
-          "Consuls"
+          "Sénat",
+          "le Sénat",
+          "Sénat romain",
+          "le Sénat romain"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Consuls. Les magistrats exercent des fonctions civiles et militaires, souvent pour un mandat annuel. Les consuls sont les magistrats ordinaires les plus élevés ; le Sénat joue un rôle majeur dans les finances et la politique extérieure ; différentes assemblées votent et élisent selon des règles variables. Le système n’est ni une séparation moderne des pouvoirs ni une égalité politique complète : statut social et richesse comptent beaucoup."
+      "correction": "Le Sénat. Son influence est considérable, même si les assemblées de citoyens votent les lois."
     }
   ],
   "editorial_review": {
