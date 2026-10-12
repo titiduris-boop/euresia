@@ -30,53 +30,55 @@
       "slug": "blessure-sport-prevention-charge-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quel aspect de l’entraînement faut-il augmenter progressivement pour limiter les risques liés à une hausse trop rapide ?",
+      "prompt": "Quand on reprend le sport, quelle habitude aide à limiter le risque de blessure ?",
       "options": [
         {
           "id": "a",
-          "text": "Score du match"
+          "text": "Augmenter immédiatement la vitesse de toutes les séances"
         },
         {
           "id": "b",
-          "text": "Nombre de spectateurs"
+          "text": "Multiplier les entraînements sans récupérer"
         },
         {
           "id": "c",
-          "text": "Charge d’entraînement"
+          "text": "Augmenter progressivement la charge d’entraînement"
         },
         {
           "id": "d",
-          "text": "Capacité du stade"
+          "text": "Ne modifier que ses chaussures"
         }
       ],
       "solution": {
         "correct_option_id": "c"
       },
-      "correction": "Réponse attendue : Charge d’entraînement. Aucune stratégie n’élimine tous les risques. Les antécédents, la fatigue, le matériel, le terrain et les changements rapides d’entraînement peuvent jouer un rôle. Les douleurs persistantes ou importantes nécessitent une évaluation adaptée."
+      "correction": "Mieux vaut augmenter progressivement la charge d’entraînement : fréquence, durée et intensité des séances."
     },
     {
       "slug": "blessure-sport-prevention-charge-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Prévenir les blessures demande notamment une progression de la charge d’entraînement et une récupération adaptée.",
+      "prompt": "Pour progresser sans se blesser, la récupération compte autant que la progression des séances.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Aucune stratégie n’élimine tous les risques. Les antécédents, la fatigue, le matériel, le terrain et les changements rapides d’entraînement peuvent jouer un rôle. Les douleurs persistantes ou importantes nécessitent une évaluation adaptée."
+      "correction": "Vrai. Alterner progression et repos aide le corps à s’adapter, même si aucun programme ne supprime tous les risques."
     },
     {
       "slug": "blessure-sport-prevention-charge-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Que faut-il augmenter progressivement à l’entraînement pour limiter les risques liés à une hausse trop rapide ?",
+      "prompt": "En sport, comment appelle-t-on l’ensemble des efforts imposés au corps par les séances ?",
       "solution": {
         "accepted_answers": [
-          "Charge d’entraînement",
-          "Charge"
+          "charge d’entraînement",
+          "la charge d’entraînement",
+          "charge",
+          "charge d entrainement"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Charge d’entraînement. Aucune stratégie n’élimine tous les risques. Les antécédents, la fatigue, le matériel, le terrain et les changements rapides d’entraînement peuvent jouer un rôle. Les douleurs persistantes ou importantes nécessitent une évaluation adaptée."
+      "correction": "C’est la charge d’entraînement : elle tient compte notamment de la fréquence, de la durée et de l’intensité des exercices."
     }
   ],
   "editorial_review": {

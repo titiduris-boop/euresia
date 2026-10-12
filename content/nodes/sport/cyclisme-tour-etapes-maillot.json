@@ -30,52 +30,57 @@
       "slug": "cyclisme-tour-etapes-maillot-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "En cyclisme, quelle grandeur cumulée détermine généralement le classement général d’une course par étapes ?",
+      "prompt": "Au Tour de France, sur quoi repose surtout le classement général ?",
       "options": [
         {
           "id": "a",
-          "text": "Temps"
+          "text": "Le temps total des étapes"
         },
         {
           "id": "b",
-          "text": "Distance seule"
+          "text": "Le nombre d’étapes gagnées"
         },
         {
           "id": "c",
-          "text": "Nombre de spectateurs"
+          "text": "Le total de points au sprint"
         },
         {
           "id": "d",
-          "text": "Puissance maximale seule"
+          "text": "Le nombre de kilomètres parcourus en tête"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Réponse attendue : Temps. Les étapes peuvent être plates, montagneuses ou contre-la-montre. Les équipes organisent protection, relais et stratégie autour de leurs leaders. Les bonifications et règles de classement varient selon l’épreuve."
+      "correction": "Il repose principalement sur le temps total des étapes, avec certaines bonifications ou pénalités."
     },
     {
       "slug": "cyclisme-tour-etapes-maillot-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "En cyclisme, le classement général d’une course par étapes dépend généralement du temps cumulé.",
+      "prompt": "Un coureur peut être en tête du Tour de France sans avoir remporté d’étape.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Les étapes peuvent être plates, montagneuses ou contre-la-montre. Les équipes organisent protection, relais et stratégie autour de leurs leaders. Les bonifications et règles de classement varient selon l’épreuve."
+      "correction": "Vrai. Le classement général récompense le meilleur temps cumulé, pas nécessairement le plus grand nombre de victoires d’étape."
     },
     {
       "slug": "cyclisme-tour-etapes-maillot-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quelle grandeur additionne-t-on généralement pour établir le classement général d’une course cycliste par étapes ?",
+      "prompt": "Dans une course cycliste par étapes, qu’additionne-t-on pour établir le classement général ?",
       "solution": {
         "accepted_answers": [
-          "Temps"
+          "temps",
+          "le temps",
+          "les temps",
+          "temps cumulé",
+          "temps total",
+          "les temps des étapes"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Temps. Les étapes peuvent être plates, montagneuses ou contre-la-montre. Les équipes organisent protection, relais et stratégie autour de leurs leaders. Les bonifications et règles de classement varient selon l’épreuve."
+      "correction": "On additionne les temps des étapes, en tenant compte des éventuelles bonifications et pénalités."
     }
   ],
   "editorial_review": {

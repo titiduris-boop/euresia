@@ -30,52 +30,54 @@
       "slug": "athletisme-distances-pistes-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Combien de mètres mesure un tour de piste d’athlétisme extérieure standard ?",
+      "prompt": "Sur une piste d’athlétisme en plein air, combien de mètres fait un tour complet ?",
       "options": [
         {
           "id": "a",
-          "text": "100"
+          "text": "100 mètres"
         },
         {
           "id": "b",
-          "text": "200"
+          "text": "200 mètres"
         },
         {
           "id": "c",
-          "text": "800"
+          "text": "800 mètres"
         },
         {
           "id": "d",
-          "text": "400"
+          "text": "400 mètres"
         }
       ],
       "solution": {
         "correct_option_id": "d"
       },
-      "correction": "Réponse attendue : 400. Sur piste extérieure, le tour standard mesure 400 mètres. Les courses comprennent notamment sprint, demi-fond, fond, haies et relais. Les épreuves combinées associent plusieurs disciplines et évaluent un ensemble de qualités physiques."
+      "correction": "Un tour de piste extérieure standard mesure 400 mètres, dans le premier couloir."
     },
     {
       "slug": "athletisme-distances-pistes-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "L’athlétisme comprend notamment des courses, des sauts et des lancers.",
+      "prompt": "L’athlétisme ne comprend que des courses à pied.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Sur piste extérieure, le tour standard mesure 400 mètres. Les courses comprennent notamment sprint, demi-fond, fond, haies et relais. Les épreuves combinées associent plusieurs disciplines et évaluent un ensemble de qualités physiques."
+      "correction": "Faux. L’athlétisme comprend aussi des sauts, des lancers et des épreuves combinées."
     },
     {
       "slug": "athletisme-distances-pistes-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quelle est la longueur d’un tour de piste d’athlétisme extérieure standard, en mètres ? Donne seulement le nombre.",
+      "prompt": "Sur une piste d’athlétisme extérieure standard, combien de mètres parcourt-on en un tour ?",
       "solution": {
         "accepted_answers": [
-          "400"
+          "400",
+          "400 mètres",
+          "400 m"
         ],
         "answer_kind": "number"
       },
-      "correction": "Réponse attendue : 400. Sur piste extérieure, le tour standard mesure 400 mètres. Les courses comprennent notamment sprint, demi-fond, fond, haies et relais. Les épreuves combinées associent plusieurs disciplines et évaluent un ensemble de qualités physiques."
+      "correction": "400 mètres : c’est la longueur officielle d’un tour dans le premier couloir."
     }
   ],
   "editorial_review": {
