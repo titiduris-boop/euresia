@@ -43,52 +43,56 @@
       "slug": "bacteries-virus-differences-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Comment appelle-t-on la cellule dont un virus dépend pour se multiplier ?",
+      "prompt": "Un virus ne peut pas produire seul de nouveaux virus. De quoi a-t-il besoin pour se multiplier ?",
       "options": [
         {
           "id": "a",
-          "text": "Cellule hôte"
+          "text": "D’une cellule hôte"
         },
         {
           "id": "b",
-          "text": "Cellule solaire"
+          "text": "D’une cellule morte sans activité"
         },
         {
           "id": "c",
-          "text": "Cellule photovoltaïque"
+          "text": "D’un globule rouge pour tous les virus"
         },
         {
           "id": "d",
-          "text": "Cellule de convection"
+          "text": "D’une autre particule virale seule"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Réponse attendue : Cellule hôte. Les bactéries sont des organismes unicellulaires procaryotes dotés d’une membrane et de matériel génétique. Les virus possèdent un génome entouré d’une coque protéique, parfois d’une enveloppe, et utilisent la machinerie d’une cellule hôte. Les antibiotiques ciblent certaines fonctions bactériennes et n’agissent pas contre les virus. Leur usage inapproprié favorise l’antibiorésistance."
+      "correction": "D’une cellule hôte. Il utilise les ressources et la machinerie de la cellule qu’il infecte."
     },
     {
       "slug": "bacteries-virus-differences-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Les bactéries sont des cellules procaryotes.",
+      "prompt": "Les bactéries sont des cellules dont l’ADN n’est pas enfermé dans un noyau.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Les bactéries sont des organismes unicellulaires procaryotes dotés d’une membrane et de matériel génétique. Les virus possèdent un génome entouré d’une coque protéique, parfois d’une enveloppe, et utilisent la machinerie d’une cellule hôte. Les antibiotiques ciblent certaines fonctions bactériennes et n’agissent pas contre les virus. Leur usage inapproprié favorise l’antibiorésistance."
+      "correction": "Vrai. Ce sont des cellules procaryotes, contrairement aux cellules animales ou végétales."
     },
     {
       "slug": "bacteries-virus-differences-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel nom donne-t-on à la cellule qu’un virus utilise pour produire de nouvelles particules virales ?",
+      "prompt": "Un virus peut infecter une bactérie ou une cellule humaine. Quel nom donne-t-on à la cellule qu’il utilise pour se reproduire ?",
       "solution": {
         "accepted_answers": [
-          "Cellule hôte"
+          "Cellule hôte",
+          "la cellule hôte",
+          "une cellule hôte",
+          "cellule infectée",
+          "la cellule infectée"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Cellule hôte. Les bactéries sont des organismes unicellulaires procaryotes dotés d’une membrane et de matériel génétique. Les virus possèdent un génome entouré d’une coque protéique, parfois d’une enveloppe, et utilisent la machinerie d’une cellule hôte. Les antibiotiques ciblent certaines fonctions bactériennes et n’agissent pas contre les virus. Leur usage inapproprié favorise l’antibiorésistance."
+      "correction": "Une cellule hôte. Le type de cellule utilisable dépend du virus."
     }
   ],
   "editorial_review": {

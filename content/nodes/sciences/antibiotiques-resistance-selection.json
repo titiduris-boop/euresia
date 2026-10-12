@@ -30,53 +30,56 @@
       "slug": "antibiotiques-resistance-selection-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Comment appelle-t-on la résistance de bactéries aux antibiotiques qui les éliminaient auparavant ?",
+      "prompt": "Certaines bactéries survivent à un antibiotique qui les éliminait auparavant. Comment appelle-t-on cette résistance ?",
       "options": [
         {
           "id": "a",
-          "text": "Photosynthèse"
+          "text": "La tolérance du patient"
         },
         {
           "id": "b",
-          "text": "Respiration"
+          "text": "La résistance aux antiviraux"
         },
         {
           "id": "c",
-          "text": "Antibiorésistance"
+          "text": "L’antibiorésistance"
         },
         {
           "id": "d",
-          "text": "Fermentation"
+          "text": "La réaction allergique"
         }
       ],
       "solution": {
         "correct_option_id": "c"
       },
-      "correction": "Réponse attendue : Antibiorésistance. Des mutations ou l’acquisition de gènes peuvent conférer une résistance. Les bactéries résistantes peuvent ensuite se multiplier et se diffuser. L’usage approprié des traitements, la prévention des infections et la surveillance réduisent les pressions et la transmission."
+      "correction": "L’antibiorésistance. Ce sont les bactéries qui deviennent résistantes, pas le corps du patient."
     },
     {
       "slug": "antibiotiques-resistance-selection-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "L’usage des antibiotiques exerce une pression de sélection sur les bactéries.",
+      "prompt": "Un antibiotique peut favoriser les bactéries résistantes en éliminant des bactéries sensibles.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Des mutations ou l’acquisition de gènes peuvent conférer une résistance. Les bactéries résistantes peuvent ensuite se multiplier et se diffuser. L’usage approprié des traitements, la prévention des infections et la surveillance réduisent les pressions et la transmission."
+      "correction": "Vrai. Il exerce une pression de sélection : les bactéries résistantes peuvent alors prendre davantage de place."
     },
     {
       "slug": "antibiotiques-resistance-selection-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel nom donne-t-on à la résistance de bactéries aux antibiotiques qui les éliminaient auparavant ?",
+      "prompt": "Quel nom désigne le problème qui rend certaines infections bactériennes plus difficiles à traiter parce que les bactéries résistent aux antibiotiques ?",
       "solution": {
         "accepted_answers": [
           "Antibiorésistance",
-          "Résistance aux antibiotiques"
+          "Résistance aux antibiotiques",
+          "l’antibiorésistance",
+          "la résistance aux antibiotiques",
+          "résistance bactérienne aux antibiotiques"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Antibiorésistance. Des mutations ou l’acquisition de gènes peuvent conférer une résistance. Les bactéries résistantes peuvent ensuite se multiplier et se diffuser. L’usage approprié des traitements, la prévention des infections et la surveillance réduisent les pressions et la transmission."
+      "correction": "L’antibiorésistance, ou résistance aux antibiotiques. Elle peut concerner un ou plusieurs antibiotiques selon la bactérie."
     }
   ],
   "editorial_review": {
