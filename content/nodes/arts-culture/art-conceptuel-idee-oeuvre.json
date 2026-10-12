@@ -40,7 +40,7 @@
     {
       "type": "QCM",
       "difficulty": 3,
-      "prompt": "Quel principe est particulièrement associé à l’art conceptuel ?",
+      "prompt": "Dans l’art conceptuel, qu’est-ce qui peut compter davantage que la beauté d’un objet exposé ?",
       "options": [
         {
           "id": "a",
@@ -62,30 +62,31 @@
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "L’art conceptuel déplace l’attention vers l’idée, les instructions ou le processus, sans exclure nécessairement les supports matériels.",
+      "correction": "L’idée qui se cache derrière l’œuvre. Certains artistes choisissent des objets ou des textes pour faire réfléchir.",
       "slug": "art-conceptuel-idee-oeuvre-qcm"
     },
     {
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Une œuvre conceptuelle peut prendre la forme d’un texte, d’une instruction ou d’une documentation.",
+      "prompt": "Une œuvre d’art conceptuel peut être présentée sous forme d’instructions ou de documents.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Les pratiques conceptuelles peuvent s’appuyer sur des textes, des protocoles, des actions ou leur documentation.",
+      "correction": "Vrai. L’œuvre peut reposer sur une idée, une action ou des consignes plutôt que sur un tableau traditionnel.",
       "slug": "art-conceptuel-idee-oeuvre-vf"
     },
     {
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel courant artistique peut faire de l’idée ou du protocole le centre de l’œuvre ?",
+      "prompt": "Quel artiste a présenté l’urinoir intitulé Fontaine en 1917, devenu célèbre dans l’histoire de l’art ?",
       "solution": {
         "accepted_answers": [
-          "Art conceptuel"
+          "Marcel Duchamp",
+          "Duchamp"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Art conceptuel. À partir des années 1960, de nombreux artistes remettent en question les attentes liées à l'objet d'art, à la virtuosité technique, à l'exposition et au marché. Une œuvre peut prendre la forme d'un texte, d'une instruction, d'un protocole, d'une documentation ou d'une action. Cela ne signifie pas que les objets disparaissent toujours : une idée peut être présentée par des photographies, des documents ou des éléments matériels. L'art conceptuel désigne des pratiques diverses, parfois liées à des critiques institutionnelles ou politiques, plutôt qu'une technique unique.",
+      "correction": "Marcel Duchamp. Avec ses « ready-made », il a profondément changé la façon de penser ce qui peut être une œuvre d’art.",
       "slug": "art-conceptuel-idee-oeuvre-reponse-courte"
     }
   ],

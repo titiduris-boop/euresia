@@ -46,7 +46,7 @@
     {
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Que représentent principalement les ombres dans l’allégorie de la caverne ?",
+      "prompt": "Dans l’histoire de la caverne imaginée par Platon, que prennent les prisonniers pour la réalité ?",
       "options": [
         {
           "id": "a",
@@ -68,30 +68,31 @@
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Les prisonniers prennent les ombres pour le réel, ce qui permet à Platon d’interroger les limites de l’opinion et de la perception.",
+      "correction": "Des ombres projetées sur un mur. Platon s’en sert pour montrer combien les apparences peuvent nous tromper.",
       "slug": "allegorie-caverne-platon-qcm"
     },
     {
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Dans l’allégorie de la caverne, le prisonnier libéré s’habitue immédiatement et sans difficulté à la lumière.",
+      "prompt": "Dans le récit de Platon, le prisonnier qui sort de la caverne comprend immédiatement tout ce qu’il voit.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. Le passage vers la lumière est progressif et douloureux, ce qui symbolise la difficulté de l’apprentissage.",
+      "correction": "Faux. La lumière l’éblouit d’abord : apprendre demande du temps et remet en cause ses anciennes certitudes.",
       "slug": "allegorie-caverne-platon-vf"
     },
     {
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel philosophe propose l’allégorie de la caverne dans La République ?",
+      "prompt": "Quel philosophe grec raconte l’allégorie de la caverne dans La République ?",
       "solution": {
         "accepted_answers": [
-          "Platon"
+          "Platon",
+          "le philosophe Platon"
         ],
         "answer_kind": "name"
       },
-      "correction": "Réponse attendue : Platon. Dans le livre VII de La République, Platon imagine des personnes enchaînées depuis leur naissance dans une caverne. Elles ne voient que des ombres projetées sur un mur et les considèrent comme la réalité. L'un des prisonniers est libéré : son adaptation à la lumière est douloureuse, puis il découvre progressivement des objets et enfin le monde extérieur. Le retour dans la caverne est également difficile, car les autres prisonniers peuvent rejeter son témoignage. Le récit est une allégorie, pas une expérience scientifique. Il s'inscrit dans la réflexion de Platon sur l'éducation, l'opinion, la connaissance et la difficulté de transformer sa manière de voir. L'interprétation précise de chaque élément peut varier selon les lectures philosophiques.",
+      "correction": "Platon. Cette histoire fait réfléchir à la différence entre ce qu’on croit voir et ce qu’on sait vraiment.",
       "slug": "allegorie-caverne-platon-reponse-courte"
     }
   ],

@@ -47,7 +47,7 @@
       "slug": "arcs-voutes-architecture-romaine-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quelle voûte forme-t-on en croisant deux voûtes en berceau ?",
+      "prompt": "Comment appelle-t-on la voûte obtenue quand deux voûtes en berceau se croisent ?",
       "options": [
         {
           "id": "a",
@@ -69,30 +69,33 @@
       "solution": {
         "correct_option_id": "c"
       },
-      "correction": "Réponse attendue : Voûte d’arêtes. L’arc répartit les charges vers ses appuis grâce à la forme de ses voussoirs. La répétition d’arcs peut former une voûte en berceau ; l’intersection de deux berceaux produit une voûte d’arêtes ; une coupole couvre un espace centré. Les Romains n’ont pas inventé toutes ces formes, mais ils les ont employées à grande échelle avec la maçonnerie et le béton romain. Aqueducs, ponts, thermes, amphithéâtres et bâtiments monumentaux illustrent ces techniques. Leur réussite dépend aussi des contreforts, des murs, des matériaux et de la maîtrise du chantier : l’arc ne rend pas à lui seul toute structure indestructible."
+      "correction": "Une voûte d’arêtes. Les Romains l’utilisaient pour couvrir des salles tout en répartissant leur poids."
     },
     {
       "slug": "arcs-voutes-architecture-romaine-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Un arc transmet le poids qu’il supporte vers ses appuis grâce à ses pièces disposées en courbe.",
+      "prompt": "Dans l’architecture romaine, les arcs permettent de reporter le poids de la construction vers leurs appuis.",
       "solution": {
         "correct": true
       },
-      "correction": "Cette affirmation correspond à l’un des points essentiels de la fiche."
+      "correction": "Vrai. Les pierres en forme de coin transmettent les charges vers les supports placés de chaque côté."
     },
     {
       "slug": "arcs-voutes-architecture-romaine-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment s’appelle la voûte formée par l’intersection de deux voûtes en berceau ?",
+      "prompt": "Quel nom donne-t-on à une longue voûte arrondie, comme un demi-cylindre ?",
       "solution": {
         "accepted_answers": [
-          "Voûte d’arêtes"
+          "voûte en berceau",
+          "une voûte en berceau",
+          "voute en berceau",
+          "berceau"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Voûte d’arêtes. L’arc répartit les charges vers ses appuis grâce à la forme de ses voussoirs. La répétition d’arcs peut former une voûte en berceau ; l’intersection de deux berceaux produit une voûte d’arêtes ; une coupole couvre un espace centré. Les Romains n’ont pas inventé toutes ces formes, mais ils les ont employées à grande échelle avec la maçonnerie et le béton romain. Aqueducs, ponts, thermes, amphithéâtres et bâtiments monumentaux illustrent ces techniques. Leur réussite dépend aussi des contreforts, des murs, des matériaux et de la maîtrise du chantier : l’arc ne rend pas à lui seul toute structure indestructible."
+      "correction": "Une voûte en berceau : sa forme prolonge celle d’un arc et permet de couvrir un passage ou une salle."
     }
   ],
   "editorial_review": {

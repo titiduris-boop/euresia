@@ -41,7 +41,7 @@
       "slug": "chanson-de-geste-roland-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Choisis la bonne réponse. Quel empereur est associé à l’armée dont Roland protège l’arrière-garde dans La Chanson de Roland ?",
+      "prompt": "Dans La Chanson de Roland, quel empereur commande l’armée dont Roland protège l’arrière-garde ?",
       "options": [
         {
           "id": "a",
@@ -63,23 +63,23 @@
       "solution": {
         "correct_option_id": "b"
       },
-      "correction": "Réponse attendue : Charlemagne. Les chansons de geste se développent principalement en langue d’oïl au Moyen Âge central. Elles racontent des exploits guerriers, souvent associés à Charlemagne et à ses barons, et célèbrent des valeurs comme la loyauté, l’honneur et la fidélité au souverain ou à la foi. La Chanson de Roland évoque l’arrière-garde de l’armée de Charlemagne attaquée à Roncevaux. Le récit littéraire transforme un événement historique en épopée héroïque : l’embuscade de 778, probablement menée par des Basques, devient dans le poème une confrontation entre chrétiens et musulmans. La version conservée la plus célèbre est attestée par le manuscrit d’Oxford, généralement daté de la fin du XIe ou du début du XIIe siècle."
+      "correction": "Charlemagne. Cette épopée médiévale transforme un épisode historique en récit de bravoure et de loyauté."
     },
     {
       "slug": "chanson-de-geste-roland-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Vrai ou faux : Une chanson de geste est un poème épique médiéval centré sur des héros et des exploits.",
+      "prompt": "Au Moyen Âge, les chansons de geste racontaient notamment les exploits de héros et de guerriers.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Une chanson de geste est un poème épique médiéval consacré aux exploits de héros, comme La Chanson de Roland."
+      "correction": "Vrai. Ces longs poèmes épiques mettaient en scène des personnages exemplaires et des batailles mémorables."
     },
     {
       "slug": "chanson-de-geste-roland-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "À quel genre de poème épique médiéval appartient La Chanson de Roland ?",
+      "prompt": "Comment appelle-t-on le genre de poème médiéval auquel appartient La Chanson de Roland ?",
       "solution": {
         "accepted_answers": [
           "chanson de geste",
@@ -88,7 +88,7 @@
         ],
         "answer_kind": "term"
       },
-      "correction": "La Chanson de Roland est une chanson de geste, un poème épique médiéval relatant des exploits héroïques. La BnF relie ce récit à l'expédition de Charlemagne en Espagne et à Roncevaux."
+      "correction": "Une chanson de geste : un long poème qui raconte des exploits héroïques."
     }
   ],
   "editorial_review": {
