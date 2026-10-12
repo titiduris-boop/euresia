@@ -30,53 +30,55 @@
       "slug": "jeux-olympiques-histoire-symboles-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Que symbolisent principalement les cinq anneaux olympiques ?",
+      "prompt": "Que représentent les cinq anneaux du drapeau olympique ?",
       "options": [
         {
           "id": "a",
-          "text": "Cinq sports obligatoires"
+          "text": "Les cinq sports des premiers Jeux modernes"
         },
         {
           "id": "b",
-          "text": "L'union des continents et des athlètes"
+          "text": "L’union des continents et des athlètes"
         },
         {
           "id": "c",
-          "text": "Cinq médailles par épreuve"
+          "text": "Les cinq médailles des vainqueurs"
         },
         {
           "id": "d",
-          "text": "Les cinq premières villes hôtes"
+          "text": "Les cinq premières villes olympiques"
         }
       ],
       "solution": {
         "correct_option_id": "b"
       },
-      "correction": "Réponse attendue : L'union des continents et des athlètes. Pierre de Coubertin a dessiné les anneaux en 1913 ; ils apparaissent sur le drapeau olympique aux Jeux d'Anvers en 1920. Les anneaux incarnent l'universalité du mouvement olympique et ne codent pas chacun un continent par une couleur particulière."
+      "correction": "Ils symbolisent l’union des continents et la rencontre des athlètes du monde entier."
     },
     {
       "slug": "jeux-olympiques-histoire-symboles-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "L’anneau olympique vert représente officiellement et exclusivement l’Océanie.",
+      "prompt": "Sur le drapeau olympique, chaque couleur d’anneau correspond officiellement à un continent précis.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. Pierre de Coubertin a dessiné les anneaux en 1913 ; ils apparaissent sur le drapeau olympique aux Jeux d'Anvers en 1920. Les anneaux incarnent l'universalité du mouvement olympique et ne codent pas chacun un continent par une couleur particulière."
+      "correction": "Faux. Aucune couleur n’est officiellement attribuée à un continent en particulier."
     },
     {
       "slug": "jeux-olympiques-histoire-symboles-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Combien d'anneaux entrelacés comporte le symbole olympique ?",
+      "prompt": "Combien d’anneaux entrelacés figurent sur le drapeau olympique ?",
       "solution": {
         "accepted_answers": [
           "5",
-          "cinq"
+          "cinq",
+          "5 anneaux",
+          "cinq anneaux"
         ],
         "answer_kind": "number"
       },
-      "correction": "Réponse attendue : 5. Pierre de Coubertin a dessiné les anneaux en 1913 ; ils apparaissent sur le drapeau olympique aux Jeux d'Anvers en 1920. Les anneaux incarnent l'universalité du mouvement olympique et ne codent pas chacun un continent par une couleur particulière."
+      "correction": "Cinq anneaux entrelacés représentent la rencontre des athlètes du monde entier."
     }
   ],
   "editorial_review": {

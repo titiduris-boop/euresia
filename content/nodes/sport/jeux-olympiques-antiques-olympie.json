@@ -30,7 +30,7 @@
       "slug": "jeux-olympiques-antiques-olympie-qcm",
       "type": "QCM",
       "difficulty": 1,
-      "prompt": "Dans quel lieu se déroulaient les Jeux olympiques antiques ?",
+      "prompt": "Dans quel sanctuaire de la Grèce antique avaient lieu les Jeux olympiques ?",
       "options": [
         {
           "id": "a",
@@ -52,31 +52,34 @@
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Les Jeux antiques se tenaient dans le sanctuaire d’Olympie, dans le Péloponnèse."
+      "correction": "Les Jeux olympiques antiques se déroulaient à Olympie, un sanctuaire du Péloponnèse."
     },
     {
       "slug": "jeux-olympiques-antiques-olympie-vf",
       "type": "TRUE_FALSE",
       "difficulty": 1,
-      "prompt": "Les Jeux olympiques antiques étaient associés au culte de Zeus.",
+      "prompt": "Dans la Grèce antique, les Jeux olympiques étaient aussi une fête religieuse en l’honneur de Zeus.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Les compétitions se tenaient dans un sanctuaire dédié notamment à Zeus."
+      "correction": "Vrai. Les compétitions se tenaient dans le sanctuaire d’Olympie, consacré notamment à Zeus."
     },
     {
       "slug": "jeux-olympiques-antiques-olympie-short",
       "type": "SHORT_ANSWER",
       "difficulty": 1,
-      "prompt": "Tous les combien d’années avaient lieu les Jeux olympiques antiques ?",
+      "prompt": "Dans la Grèce antique, les Jeux olympiques revenaient tous les combien d’années ?",
       "solution": {
         "accepted_answers": [
           "quatre ans",
           "4 ans",
-          "tous les quatre ans"
+          "tous les quatre ans",
+          "4",
+          "quatre",
+          "tous les 4 ans"
         ]
       },
-      "correction": "Les Jeux se tenaient selon un cycle de quatre ans, appelé une olympiade."
+      "correction": "Tous les quatre ans : cet intervalle était appelé une olympiade."
     }
   ],
   "editorial_review": {

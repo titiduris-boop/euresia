@@ -30,52 +30,55 @@
       "slug": "grands-evenements-sport-impact-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Que faut-il regarder pour évaluer les gains d’un événement sportif en tenant compte de ses coûts ?",
+      "prompt": "Pour savoir si l’organisation de grands Jeux a réellement rapporté à une ville, que faut-il comparer ?",
       "options": [
         {
           "id": "a",
-          "text": "Bénéfices nets"
+          "text": "Les bénéfices nets après déduction des coûts"
         },
         {
           "id": "b",
-          "text": "Dépenses brutes seules"
+          "text": "Les dépenses engagées, sans les recettes"
         },
         {
           "id": "c",
-          "text": "Nombre de médailles seul"
+          "text": "Le seul nombre de médailles remportées"
         },
         {
           "id": "d",
-          "text": "Audience seule"
+          "text": "Le seul nombre de téléspectateurs"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Réponse attendue : Bénéfices nets. Les effets dépendent des infrastructures existantes, du financement, de l’usage après événement et de la répartition des bénéfices. Les estimations d’impact sont sensibles aux hypothèses et doivent distinguer dépenses brutes et bénéfices nets."
+      "correction": "Il faut comparer les bénéfices aux dépenses. Les retombées brutes ne disent pas à elles seules si l’événement a été rentable."
     },
     {
       "slug": "grands-evenements-sport-impact-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Les grands événements sportifs peuvent entraîner des dépassements de budget.",
+      "prompt": "Organiser un grand événement sportif peut coûter plus cher que le budget initialement prévu.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Les effets dépendent des infrastructures existantes, du financement, de l’usage après événement et de la répartition des bénéfices. Les estimations d’impact sont sensibles aux hypothèses et doivent distinguer dépenses brutes et bénéfices nets."
+      "correction": "Vrai. De grands événements peuvent connaître des dépassements de budget et des coûts d’infrastructure importants."
     },
     {
       "slug": "grands-evenements-sport-impact-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Pour tenir compte des coûts d’un événement sportif, examine-t-on les dépenses brutes ou les bénéfices nets ?",
+      "prompt": "Une fois les dépenses déduites, comment appelle-t-on ce qui reste des bénéfices d’un événement sportif ?",
       "solution": {
         "accepted_answers": [
-          "Bénéfices nets"
+          "Bénéfices nets",
+          "les bénéfices nets",
+          "bénéfice net",
+          "le bénéfice net"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Bénéfices nets. Les effets dépendent des infrastructures existantes, du financement, de l’usage après événement et de la répartition des bénéfices. Les estimations d’impact sont sensibles aux hypothèses et doivent distinguer dépenses brutes et bénéfices nets."
+      "correction": "Ce sont les bénéfices nets, c’est-à-dire les gains après prise en compte des coûts."
     }
   ],
   "editorial_review": {

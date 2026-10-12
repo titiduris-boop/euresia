@@ -44,45 +44,45 @@
       "slug": "goalball-ballon-sonore-masque-qcm",
       "type": "QCM",
       "difficulty": 1,
-      "prompt": "À quoi servent les clochettes contenues dans le ballon de goalball ?",
+      "prompt": "Au goalball, pourquoi le ballon contient-il de petites clochettes ?",
       "options": [
         {
           "id": "a",
-          "text": "À indiquer qu’un but est marqué"
+          "text": "Pour annoncer les points"
         },
         {
           "id": "b",
-          "text": "À mesurer la vitesse du lancer"
+          "text": "Pour aider l’arbitre à mesurer les tirs"
         },
         {
           "id": "c",
-          "text": "À signaler la fin du temps de jeu"
+          "text": "Pour indiquer la fin d’une période"
         },
         {
           "id": "d",
-          "text": "À localiser le ballon grâce au son"
+          "text": "Pour repérer le ballon grâce au son"
         }
       ],
       "solution": {
         "correct_option_id": "d"
       },
-      "correction": "Les clochettes rendent audible le déplacement du ballon. Les joueurs peuvent ainsi le repérer à l’ouïe malgré leurs masques occultants."
+      "correction": "Le son des clochettes permet aux joueurs de suivre le ballon à l’oreille. Tous portent un masque occultant."
     },
     {
       "slug": "goalball-ballon-sonore-masque-vf",
       "type": "TRUE_FALSE",
       "difficulty": 1,
-      "prompt": "Le goalball est conçu uniquement pour des personnes totalement aveugles.",
+      "prompt": "Le goalball se joue sans masque occultant pour que chacun puisse utiliser sa vue.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. Il est conçu pour des personnes aveugles ou malvoyantes. Les masques occultants égalisent les conditions visuelles."
+      "correction": "Faux. Tous les joueurs portent un masque occultant pour évoluer dans les mêmes conditions visuelles."
     },
     {
       "slug": "goalball-ballon-sonore-masque-short",
       "type": "SHORT_ANSWER",
       "difficulty": 1,
-      "prompt": "Au goalball, que portent les joueurs sur les yeux pour égaliser leurs conditions visuelles ?",
+      "prompt": "Au goalball, que portent les joueurs devant les yeux pour jouer dans les mêmes conditions ?",
       "solution": {
         "accepted_answers": [
           "masque",
@@ -101,7 +101,7 @@
           "un cache-yeux"
         ]
       },
-      "correction": "Un masque occultant bloque la vision et place les joueurs dans les mêmes conditions visuelles, quel que soit leur degré de déficience visuelle."
+      "correction": "Ils portent un masque occultant. Le ballon muni de clochettes se repère alors grâce au son."
     }
   ],
   "editorial_review": {
