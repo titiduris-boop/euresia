@@ -23,6 +23,18 @@
       "publisher": "US Department of State Office of the Historian",
       "url": "https://history.state.gov/historicaldocuments/frus1919Parisv13/ch34subch2",
       "accessed_at": "2026-10-10"
+    },
+    {
+      "title": "The League of Nations, 1920",
+      "publisher": "US Department of State — Office of the Historian",
+      "url": "https://history.state.gov/milestones/1914-1920/league",
+      "accessed_at": "2026-10-12"
+    },
+    {
+      "title": "Extraits du traité de Versailles — article 160",
+      "publisher": "Sénat français",
+      "url": "https://www.senat.fr/connaitre-le-senat/lhistoire-du-senat/20-janvier-1919-le-banquet-wilson/20-janvier-1919-le-banquet-wilson-le-traite-de-paix/extraits-du-traite-de-paix-dit-traite-de-versailles.html",
+      "accessed_at": "2026-10-12"
     }
   ],
   "interactions": [
@@ -30,52 +42,56 @@
       "slug": "traite-versailles-ordre-europeen-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quel traité de 1919 impose des réparations à l’Allemagne après la Première Guerre mondiale ?",
+      "prompt": "Quel traité impose en 1919 des réparations et des restrictions militaires à l’Allemagne ?",
       "options": [
         {
           "id": "a",
-          "text": "Traité de Maastricht"
+          "text": "Le traité de Brest-Litovsk"
         },
         {
           "id": "b",
-          "text": "Traité de Rome"
+          "text": "Le traité de Sèvres"
         },
         {
           "id": "c",
-          "text": "Traité de Vienne"
+          "text": "Le traité de Saint-Germain-en-Laye"
         },
         {
           "id": "d",
-          "text": "Traité de Versailles"
+          "text": "Le traité de Versailles"
         }
       ],
       "solution": {
         "correct_option_id": "d"
       },
-      "correction": "Réponse attendue : Traité de Versailles. Le traité impose notamment des pertes territoriales, des limitations militaires et des réparations à l’Allemagne. Son interprétation et ses effets sont débattus par les historiens ; il ne suffit pas à expliquer seul la Seconde Guerre mondiale. La Société des Nations vise à soutenir une sécurité collective fragile."
+      "correction": "Le traité de Versailles. Il fixe les conditions de paix avec l’Allemagne après la Première Guerre mondiale."
     },
     {
       "slug": "traite-versailles-ordre-europeen-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Le traité de Versailles fixe en 1919 les conditions imposées à l’Allemagne après la Première Guerre mondiale.",
+      "prompt": "Le traité de Versailles limite la taille de l’armée allemande.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Le traité impose notamment des pertes territoriales, des limitations militaires et des réparations à l’Allemagne. Son interprétation et ses effets sont débattus par les historiens ; il ne suffit pas à expliquer seul la Seconde Guerre mondiale. La Société des Nations vise à soutenir une sécurité collective fragile."
+      "correction": "Vrai. Il impose notamment un plafond de 100 000 hommes à l’armée de terre."
     },
     {
       "slug": "traite-versailles-ordre-europeen-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel traité fixe en 1919 les conditions de paix imposées à l’Allemagne ?",
+      "prompt": "Quelle organisation internationale créée après la Première Guerre mondiale devait aider à préserver la paix ?",
       "solution": {
         "accepted_answers": [
-          "Traité de Versailles"
+          "Société des Nations",
+          "la Société des Nations",
+          "SDN",
+          "la SDN",
+          "League of Nations"
         ],
         "answer_kind": "name"
       },
-      "correction": "Réponse attendue : Traité de Versailles. Le traité impose notamment des pertes territoriales, des limitations militaires et des réparations à l’Allemagne. Son interprétation et ses effets sont débattus par les historiens ; il ne suffit pas à expliquer seul la Seconde Guerre mondiale. La Société des Nations vise à soutenir une sécurité collective fragile."
+      "correction": "La Société des Nations, ou SDN. Elle cherche à organiser la sécurité collective, mais ne parvient pas à empêcher une nouvelle guerre mondiale."
     }
   ],
   "editorial_review": {

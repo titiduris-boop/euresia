@@ -23,6 +23,18 @@
       "publisher": "US Department of State Office of the Historian",
       "url": "https://history.state.gov/milestones/1989-1992/collapse-soviet-union",
       "accessed_at": "2026-10-10"
+    },
+    {
+      "title": "The Cuban Missile Crisis, October 1962",
+      "publisher": "US Department of State — Office of the Historian",
+      "url": "https://history.state.gov/milestones/1961-1968/cuban-missile-crisis",
+      "accessed_at": "2026-10-12"
+    },
+    {
+      "title": "History of the Non-Aligned Movement",
+      "publisher": "Non-Aligned Movement",
+      "url": "https://nam.go.ug/history",
+      "accessed_at": "2026-10-12"
     }
   ],
   "interactions": [
@@ -30,52 +42,57 @@
       "slug": "guerre-froide-blocs-crises-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quel mouvement réunit des pays voulant rester autonomes face aux deux blocs de la guerre froide ?",
+      "prompt": "Pendant la guerre froide, quel mouvement cherche à garder son autonomie face aux blocs américain et soviétique ?",
       "options": [
         {
           "id": "a",
-          "text": "Pacte de Varsovie"
+          "text": "Le pacte de Varsovie"
         },
         {
           "id": "b",
-          "text": "OTAN"
+          "text": "L’OTAN"
         },
         {
           "id": "c",
-          "text": "Mouvement des non-alignés"
+          "text": "Le Mouvement des non-alignés"
         },
         {
           "id": "d",
-          "text": "Société des Nations"
+          "text": "La Société des Nations"
         }
       ],
       "solution": {
         "correct_option_id": "c"
       },
-      "correction": "Réponse attendue : Mouvement des non-alignés. Les deux superpuissances évitent généralement une guerre directe totale, mais soutiennent des alliances, une course aux armements et des conflits indirects. Les pays du monde ne sont pas de simples pions : certains cherchent à préserver une autonomie, notamment au sein du mouvement des non-alignés."
+      "correction": "Le Mouvement des non-alignés. Ses membres veulent éviter de dépendre de l’un des deux blocs."
     },
     {
       "slug": "guerre-froide-blocs-crises-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "La guerre froide oppose les États-Unis et l’Union soviétique.",
+      "prompt": "La crise des missiles de Cuba, en 1962, fait craindre une guerre nucléaire.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Les deux superpuissances évitent généralement une guerre directe totale, mais soutiennent des alliances, une course aux armements et des conflits indirects. Les pays du monde ne sont pas de simples pions : certains cherchent à préserver une autonomie, notamment au sein du mouvement des non-alignés."
+      "correction": "Vrai. L’installation de missiles soviétiques à Cuba provoque une confrontation majeure avec les États-Unis."
     },
     {
       "slug": "guerre-froide-blocs-crises-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment appelle-t-on le mouvement des pays cherchant leur autonomie face aux deux blocs de la guerre froide ?",
+      "prompt": "Quelle grande puissance dirige le bloc opposé aux États-Unis pendant la guerre froide ?",
       "solution": {
         "accepted_answers": [
-          "Mouvement des non-alignés"
+          "Union soviétique",
+          "l’Union soviétique",
+          "URSS",
+          "l’URSS",
+          "Union des républiques socialistes soviétiques",
+          "l’Union des républiques socialistes soviétiques"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Mouvement des non-alignés. Les deux superpuissances évitent généralement une guerre directe totale, mais soutiennent des alliances, une course aux armements et des conflits indirects. Les pays du monde ne sont pas de simples pions : certains cherchent à préserver une autonomie, notamment au sein du mouvement des non-alignés."
+      "correction": "L’Union soviétique, ou URSS. La rivalité entre ces puissances structure une grande partie des relations internationales après 1945."
     }
   ],
   "editorial_review": {
