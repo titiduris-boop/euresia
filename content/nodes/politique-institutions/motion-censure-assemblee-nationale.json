@@ -31,15 +31,15 @@
       "slug": "motion-censure-chambre-qcm",
       "type": "QCM",
       "difficulty": 3,
-      "prompt": "En France, quelle assemblée peut mettre en cause la responsabilité du Gouvernement en votant une motion de censure ?",
+      "prompt": "En France, quelle chambre du Parlement peut faire tomber le Gouvernement en adoptant une motion de censure ?",
       "options": [
         {
           "id": "a",
-          "text": "L'Assemblée nationale"
+          "text": "L’Assemblée nationale"
         },
         {
           "id": "b",
-          "text": "Le Sénat seul"
+          "text": "Le Sénat"
         },
         {
           "id": "c",
@@ -47,29 +47,29 @@
         },
         {
           "id": "d",
-          "text": "Le Conseil d'État"
+          "text": "Le Conseil économique, social et environnemental"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "C'est l'Assemblée nationale qui peut mettre en cause la responsabilité du Gouvernement par le vote d'une motion de censure selon l'article 49."
+      "correction": "L’Assemblée nationale. Si la motion est adoptée, le Premier ministre doit remettre la démission du Gouvernement."
     },
     {
       "slug": "motion-censure-majorite-vf",
       "type": "TRUE_FALSE",
       "difficulty": 4,
-      "prompt": "Une motion de censure ordinaire est adoptée seulement si elle recueille la majorité des membres composant l'Assemblée nationale.",
+      "prompt": "Pour adopter une motion de censure ordinaire, il faut les voix de la majorité des membres de l’Assemblée nationale, pas simplement de la majorité des votants.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. L'article 49 exige la majorité des membres composant l'Assemblée nationale, et seuls les votes favorables à la motion sont recensés."
+      "correction": "Vrai. Seuls les votes favorables à la censure sont comptés ; le seuil dépend de l’effectif composant l’Assemblée."
     },
     {
       "slug": "motion-censure-delai-short",
       "type": "SHORT_ANSWER",
       "difficulty": 4,
-      "prompt": "Combien d’heures faut-il attendre au minimum entre le dépôt d’une motion de censure ordinaire et son vote ?",
+      "prompt": "Une motion de censure ordinaire est déposée. Quel délai minimal, en heures, doit s’écouler avant le vote ?",
       "solution": {
         "accepted_answers": [
           "48",
@@ -78,7 +78,7 @@
           "quarante huit heures"
         ]
       },
-      "correction": "Le vote ne peut avoir lieu que quarante-huit heures après le dépôt de la motion, délai prévu par l'article 49 de la Constitution."
+      "correction": "48 heures. Ce délai est fixé par l’article 49 de la Constitution."
     }
   ],
   "key_points": [

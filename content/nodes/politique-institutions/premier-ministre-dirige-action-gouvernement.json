@@ -31,7 +31,7 @@
       "slug": "article21-dirige-gouvernement-qcm",
       "type": "QCM",
       "difficulty": 3,
-      "prompt": "Selon l'article 21 de la Constitution, qui dirige l'action du Gouvernement ?",
+      "prompt": "La Constitution française confie à une personne la direction de l’action du Gouvernement. Qui est-ce ?",
       "options": [
         {
           "id": "a",
@@ -39,37 +39,37 @@
         },
         {
           "id": "b",
-          "text": "Le président du Sénat"
+          "text": "Le Président de la République"
         },
         {
           "id": "c",
-          "text": "Le Conseil d'État"
+          "text": "Le président de l’Assemblée nationale"
         },
         {
           "id": "d",
-          "text": "Le président de l'Assemblée nationale"
+          "text": "Le président du Sénat"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "L'article 21 prévoit que le Premier ministre dirige l'action du Gouvernement. Il assure également l'exécution des lois et exerce le pouvoir réglementaire sous certaines réserves."
+      "correction": "Le Premier ministre. L’article 21 définit cette responsabilité, distincte des attributions du Président."
     },
     {
       "slug": "article21-execution-lois-vf",
       "type": "TRUE_FALSE",
       "difficulty": 3,
-      "prompt": "La Constitution prévoit que le Premier ministre assure l'exécution des lois.",
+      "prompt": "Veiller à l’exécution des lois fait partie des responsabilités constitutionnelles du Premier ministre.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. L'article 21 attribue explicitement au Premier ministre la mission d'assurer l'exécution des lois, en plus de diriger l'action du Gouvernement."
+      "correction": "Vrai. L’article 21 lui confie cette mission et, sous réserve des compétences du Président, le pouvoir réglementaire."
     },
     {
       "slug": "article21-numero-short",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel article de la Constitution française prévoit que le Premier ministre dirige l’action du Gouvernement ?",
+      "prompt": "L’article 20 décrit le rôle du Gouvernement. Quel article suivant précise que le Premier ministre dirige son action ?",
       "solution": {
         "accepted_answers": [
           "21",
@@ -78,7 +78,7 @@
           "l article 21"
         ]
       },
-      "correction": "Il s'agit de l'article 21 de la Constitution de 1958, qui précise plusieurs fonctions essentielles du Premier ministre."
+      "correction": "L’article 21. Il définit plusieurs de ses responsabilités, dont l’exécution des lois."
     }
   ],
   "key_points": [

@@ -31,45 +31,45 @@
       "slug": "navette-chambres-qcm",
       "type": "QCM",
       "difficulty": 3,
-      "prompt": "Entre quelles deux assemblées un texte circule-t-il lors de la navette parlementaire française ?",
+      "prompt": "Un projet de loi fait des allers-retours dans le Parlement français. Entre quelles assemblées voyage-t-il ?",
       "options": [
         {
           "id": "a",
-          "text": "L'Assemblée nationale et le Sénat"
+          "text": "L’Assemblée nationale et le Sénat"
         },
         {
           "id": "b",
-          "text": "Le Conseil constitutionnel et la Cour de cassation"
+          "text": "L’Assemblée nationale et le Conseil constitutionnel"
         },
         {
           "id": "c",
-          "text": "Le Conseil d'État et la Cour des comptes"
+          "text": "Le Sénat et le Conseil d’État"
         },
         {
           "id": "d",
-          "text": "La mairie et la préfecture"
+          "text": "Le Parlement européen et le Sénat"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "La navette désigne les lectures successives d'un texte par l'Assemblée nationale et le Sénat jusqu'à l'adoption d'une rédaction identique ou l'utilisation d'autres mécanismes prévus."
+      "correction": "L’Assemblée nationale et le Sénat. Chacune peut modifier le texte : ces échanges forment la navette parlementaire."
     },
     {
       "slug": "navette-texte-identique-vf",
       "type": "TRUE_FALSE",
       "difficulty": 3,
-      "prompt": "La navette ordinaire prend fin quand les deux assemblées adoptent un texte identique.",
+      "prompt": "Si l’Assemblée nationale et le Sénat votent exactement le même texte, la navette ordinaire est terminée.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Lorsqu'un texte est adopté dans une rédaction identique par les deux chambres, il est définitivement adopté par le Parlement sous réserve des étapes ultérieures."
+      "correction": "Vrai. En cas de désaccord, d’autres mécanismes existent, dont la commission mixte paritaire et, sous conditions, le dernier mot de l’Assemblée nationale."
     },
     {
       "slug": "navette-nom-short",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment appelle-t-on les allers-retours d'un texte entre l'Assemblée nationale et le Sénat ?",
+      "prompt": "Comment appelle-t-on le va-et-vient d’un texte de loi entre les deux chambres françaises ?",
       "solution": {
         "accepted_answers": [
           "navette parlementaire",
@@ -77,7 +77,7 @@
           "navette"
         ]
       },
-      "correction": "Ces allers-retours sont appelés la navette parlementaire."
+      "correction": "La navette parlementaire. Son but est de rapprocher les versions examinées par les deux assemblées."
     }
   ],
   "key_points": [

@@ -31,7 +31,7 @@
       "slug": "article20-gouvernement-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Selon l'article 20 de la Constitution, qui détermine et conduit la politique de la Nation ?",
+      "prompt": "D’après la Constitution française, qui est chargé de définir et de conduire la politique nationale ?",
       "options": [
         {
           "id": "a",
@@ -43,33 +43,33 @@
         },
         {
           "id": "c",
-          "text": "La Cour de cassation"
+          "text": "Le Sénat seul"
         },
         {
           "id": "d",
-          "text": "Le Conseil économique, social et environnemental"
+          "text": "Le Conseil d’État"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "L'article 20 dispose que le Gouvernement détermine et conduit la politique de la Nation. Il dispose aussi de l'administration et de la force armée."
+      "correction": "Le Gouvernement. L’article 20 lui confie cette mission ; le rôle politique du Président varie notamment selon la majorité parlementaire."
     },
     {
       "slug": "article20-responsable-parlement-vf",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Selon la Constitution française, le Gouvernement est responsable devant le Parlement dans les conditions des articles 49 et 50.",
+      "prompt": "Le Gouvernement français doit rendre des comptes au Parlement dans les conditions fixées par la Constitution.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. L'article 20 prévoit explicitement la responsabilité du Gouvernement devant le Parlement selon les procédures constitutionnelles des articles 49 et 50."
+      "correction": "Vrai. Les articles 49 et 50 organisent cette responsabilité ; l’Assemblée nationale peut notamment provoquer sa démission par une motion de censure."
     },
     {
       "slug": "article20-numero-short",
       "type": "SHORT_ANSWER",
       "difficulty": 2,
-      "prompt": "Quel article de la Constitution affirme que le Gouvernement détermine et conduit la politique de la Nation ?",
+      "prompt": "La Constitution attribue au Gouvernement la conduite de la politique nationale : est-ce l’article 20 ou l’article 21 ?",
       "solution": {
         "accepted_answers": [
           "20",
@@ -78,7 +78,7 @@
           "l article 20"
         ]
       },
-      "correction": "Il s'agit de l'article 20 de la Constitution de 1958, qui définit les principales attributions constitutionnelles du Gouvernement."
+      "correction": "L’article 20. L’article 21 concerne, lui, la direction de l’action du Gouvernement par le Premier ministre."
     }
   ],
   "key_points": [
