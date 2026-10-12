@@ -35,7 +35,19 @@ const sportV2 = JSON.parse(readFileSync(new URL('../docs/editorial/CULTURE_G_V2_
 assert.equal(sportV2.schemaVersion, 2);
 assert.equal(sportV2.baseCommit, 'b5480c98f9df1241687cdd627b525c16a4602f2c');
 assert.equal(sportV2.revisions.length, 6, 'Six historical Sport cards are explicitly revised in this first pass');
-const sportV2ByFile = new Map<string, { file: string; knowledgeSlug: string; before: any[]; after: any[] }>();
+type SportV2Interaction = {
+  slug: string;
+  options?: { id: string; text: string }[];
+  solution?: Record<string, unknown>;
+  [key: string]: unknown;
+};
+type SportV2Amendment = {
+  file: string;
+  knowledgeSlug: string;
+  before: SportV2Interaction[];
+  after: SportV2Interaction[];
+};
+const sportV2ByFile = new Map<string, SportV2Amendment>();
 for (const revision of sportV2.revisions) {
   assert.ok(initialFiles.includes(revision.file), 'V2 amendments apply only to historically protected files');
   assert.ok(revision.file.startsWith('content/nodes/sport/'), 'This manifest is Sport-only');
@@ -44,12 +56,15 @@ for (const revision of sportV2.revisions) {
   assert.equal(revision.after.length, 3);
   sportV2ByFile.set(revision.file, revision);
 }
-const historicalSportInvariant = (source: any) => {
-  const copy = structuredClone(source);
+const historicalSportInvariant = (source: SportV2Interaction) => {
+  const copy: Record<string, unknown> = structuredClone(source);
   delete copy.prompt;
   delete copy.correction;
   delete copy.options;
-  if (copy.solution) delete copy.solution.accepted_answers;
+  if (copy.solution && typeof copy.solution === 'object') {
+    const solution = copy.solution as Record<string, unknown>;
+    delete solution.accepted_answers;
+  }
   return copy;
 };
 const assertHistoricalFields = (actual: Record<string, unknown>, expected: Record<string, unknown>, file: string) => {
