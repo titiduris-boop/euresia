@@ -31,52 +31,54 @@
       "slug": "parlement-bicamerisme-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Comment appelle-t-on un système parlementaire à deux chambres ?",
+      "prompt": "Au Royaume-Uni, les Communes et les Lords forment deux chambres. Quel mot désigne cette organisation du Parlement ?",
       "options": [
         {
           "id": "a",
-          "text": "Monocamérisme"
+          "text": "Le monocamérisme"
         },
         {
           "id": "b",
-          "text": "Unicamérisme"
+          "text": "L’unicamérisme"
         },
         {
           "id": "c",
-          "text": "Bicamérisme"
+          "text": "Le bicamérisme"
         },
         {
           "id": "d",
-          "text": "Présidentialisme"
+          "text": "Le présidentialisme"
         }
       ],
       "solution": {
         "correct_option_id": "c"
       },
-      "correction": "Réponse attendue : Bicamérisme. Les deux chambres participent à la procédure législative selon les règles constitutionnelles. Dans certains États fédéraux, l’une représente la population et l’autre les entités fédérées ; ailleurs, elles se distinguent par leur mode d’élection ou leurs fonctions. Leurs pouvoirs peuvent être égaux ou asymétriques. Le bicamérisme peut favoriser la délibération, mais aussi ralentir les décisions ou créer des blocages."
+      "correction": "Le bicamérisme. Il signifie que le Parlement comporte deux chambres, dont les pouvoirs peuvent être différents."
     },
     {
       "slug": "parlement-bicamerisme-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Un parlement bicaméral comprend deux chambres.",
+      "prompt": "Le Parlement français, composé de l’Assemblée nationale et du Sénat, est un parlement bicaméral.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Les deux chambres participent à la procédure législative selon les règles constitutionnelles. Dans certains États fédéraux, l’une représente la population et l’autre les entités fédérées ; ailleurs, elles se distinguent par leur mode d’élection ou leurs fonctions. Leurs pouvoirs peuvent être égaux ou asymétriques. Le bicamérisme peut favoriser la délibération, mais aussi ralentir les décisions ou créer des blocages."
+      "correction": "Vrai. Il comprend deux chambres ; cela ne signifie pas qu’elles disposent de pouvoirs identiques dans toutes les procédures."
     },
     {
       "slug": "parlement-bicamerisme-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel terme désigne un système parlementaire composé de deux chambres ?",
+      "prompt": "Aux États-Unis, le Congrès comprend une Chambre des représentants et un Sénat. Quel terme désigne le fait d’avoir deux chambres ?",
       "solution": {
         "accepted_answers": [
-          "Bicamérisme"
+          "Bicamérisme",
+          "le bicamérisme",
+          "bicaméralisme"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Bicamérisme. Les deux chambres participent à la procédure législative selon les règles constitutionnelles. Dans certains États fédéraux, l’une représente la population et l’autre les entités fédérées ; ailleurs, elles se distinguent par leur mode d’élection ou leurs fonctions. Leurs pouvoirs peuvent être égaux ou asymétriques. Le bicamérisme peut favoriser la délibération, mais aussi ralentir les décisions ou créer des blocages."
+      "correction": "Le bicamérisme. Le terme décrit leur nombre, et non à lui seul le régime politique."
     }
   ],
   "editorial_review": {

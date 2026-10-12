@@ -43,52 +43,54 @@
       "slug": "referendum-democratie-directe-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quel vote permet aux électeurs de répondre directement à une question ou de se prononcer sur un texte ?",
+      "prompt": "Les électeurs doivent approuver ou rejeter directement un texte, plutôt que choisir des représentants. Quel vote organise-t-on ?",
       "options": [
         {
           "id": "a",
-          "text": "Référendum"
+          "text": "Un référendum"
         },
         {
           "id": "b",
-          "text": "Motion de censure"
+          "text": "Une motion de censure"
         },
         {
           "id": "c",
-          "text": "Nomination ministérielle"
+          "text": "Une nomination ministérielle"
         },
         {
           "id": "d",
-          "text": "Décret"
+          "text": "Un décret"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Réponse attendue : Référendum. Selon les pays, un référendum peut être obligatoire ou facultatif, lancé par les autorités ou par initiative citoyenne, consultatif ou contraignant. La formulation de la question, les seuils de participation et les règles de majorité influencent son résultat. Le référendum est un outil de démocratie directe ou semi-directe, mais il ne remplace pas nécessairement les institutions représentatives."
+      "correction": "Un référendum. Les citoyens se prononcent eux-mêmes sur la question soumise au vote."
     },
     {
       "slug": "referendum-democratie-directe-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Un référendum soumet une question au vote populaire.",
+      "prompt": "Un référendum permet aux électeurs de répondre directement à une question soumise au vote.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Selon les pays, un référendum peut être obligatoire ou facultatif, lancé par les autorités ou par initiative citoyenne, consultatif ou contraignant. La formulation de la question, les seuils de participation et les règles de majorité influencent son résultat. Le référendum est un outil de démocratie directe ou semi-directe, mais il ne remplace pas nécessairement les institutions représentatives."
+      "correction": "Vrai. Ses conditions et ses effets varient selon les pays et les textes ; il peut notamment être consultatif ou contraignant."
     },
     {
       "slug": "referendum-democratie-directe-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment s’appelle le vote où les électeurs se prononcent directement sur une question ou un texte ?",
+      "prompt": "En 2005, les Français ont voté oui ou non sur le traité établissant une Constitution pour l’Europe. Quel nom porte ce type de consultation ?",
       "solution": {
         "accepted_answers": [
-          "Référendum"
+          "Référendum",
+          "un référendum",
+          "le référendum"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Référendum. Selon les pays, un référendum peut être obligatoire ou facultatif, lancé par les autorités ou par initiative citoyenne, consultatif ou contraignant. La formulation de la question, les seuils de participation et les règles de majorité influencent son résultat. Le référendum est un outil de démocratie directe ou semi-directe, mais il ne remplace pas nécessairement les institutions représentatives."
+      "correction": "Un référendum. Il porte sur un texte ou une question ; une élection choisit des personnes ou des listes."
     }
   ],
   "editorial_review": {

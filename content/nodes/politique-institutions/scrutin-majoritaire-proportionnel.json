@@ -43,52 +43,56 @@
       "slug": "scrutin-majoritaire-proportionnel-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quel mode de scrutin vise à répartir les sièges selon les voix obtenues ?",
+      "prompt": "Une liste obtient environ 30 % des voix et reçoit une part des sièges proche de ce résultat. Quel mode de scrutin recherche cette correspondance ?",
       "options": [
         {
           "id": "a",
-          "text": "Scrutin majoritaire"
+          "text": "Le scrutin majoritaire"
         },
         {
           "id": "b",
-          "text": "Tirage au sort"
+          "text": "Le tirage au sort"
         },
         {
           "id": "c",
-          "text": "Scrutin proportionnel"
+          "text": "Le scrutin proportionnel"
         },
         {
           "id": "d",
-          "text": "Nomination"
+          "text": "La nomination"
         }
       ],
       "solution": {
         "correct_option_id": "c"
       },
-      "correction": "Réponse attendue : Scrutin proportionnel. Dans un scrutin majoritaire, le candidat ou la liste arrivée en tête peut obtenir une part des sièges supérieure à sa part des voix. La proportionnelle cherche à rapprocher sièges et suffrages, mais les seuils, circonscriptions et méthodes de calcul modifient les résultats. Chaque système implique des compromis entre représentativité, simplicité, proximité des élus et stabilité gouvernementale."
+      "correction": "Le scrutin proportionnel. Les seuils et les méthodes de répartition peuvent toutefois empêcher une proportion exacte."
     },
     {
       "slug": "scrutin-majoritaire-proportionnel-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Le scrutin majoritaire privilégie les candidats arrivés en tête.",
+      "prompt": "Dans un scrutin majoritaire, arriver en tête peut donner un avantage en sièges supérieur à sa part des voix.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Dans un scrutin majoritaire, le candidat ou la liste arrivée en tête peut obtenir une part des sièges supérieure à sa part des voix. La proportionnelle cherche à rapprocher sièges et suffrages, mais les seuils, circonscriptions et méthodes de calcul modifient les résultats. Chaque système implique des compromis entre représentativité, simplicité, proximité des élus et stabilité gouvernementale."
+      "correction": "Vrai. Le résultat dépend des règles du scrutin, des circonscriptions et, lorsqu’il y en a, des tours de vote."
     },
     {
       "slug": "scrutin-majoritaire-proportionnel-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment appelle-t-on le mode de scrutin qui vise à répartir les sièges selon les voix obtenues ?",
+      "prompt": "Quel mode de scrutin cherche à traduire la part des voix de chaque liste en une part correspondante des sièges ?",
       "solution": {
         "accepted_answers": [
-          "Scrutin proportionnel"
+          "Scrutin proportionnel",
+          "proportionnelle",
+          "la proportionnelle",
+          "scrutin à la proportionnelle",
+          "le scrutin proportionnel"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Scrutin proportionnel. Dans un scrutin majoritaire, le candidat ou la liste arrivée en tête peut obtenir une part des sièges supérieure à sa part des voix. La proportionnelle cherche à rapprocher sièges et suffrages, mais les seuils, circonscriptions et méthodes de calcul modifient les résultats. Chaque système implique des compromis entre représentativité, simplicité, proximité des élus et stabilité gouvernementale."
+      "correction": "Le scrutin proportionnel. Il favorise la représentation de plusieurs courants, sous réserve des règles de répartition."
     }
   ],
   "editorial_review": {
