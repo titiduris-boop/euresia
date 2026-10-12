@@ -46,7 +46,7 @@
     {
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Pourquoi étudier aussi le costume et les gestes pour comprendre un masque ?",
+      "prompt": "Pour comprendre un masque utilisé lors d’une cérémonie, pourquoi faut-il aussi regarder la danse et le costume ?",
       "options": [
         {
           "id": "a",
@@ -68,30 +68,33 @@
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Le costume, la danse, la musique et le contexte de la cérémonie peuvent être essentiels à la signification du masque.",
+      "correction": "Parce que son sens dépend souvent du rituel, des gestes et de la communauté qui l’utilise, pas seulement de sa forme.",
       "slug": "masques-fonctions-societes-africaines-qcm"
     },
     {
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Les masques de toutes les sociétés africaines remplissent une fonction identique.",
+      "prompt": "Tous les masques traditionnels africains ont la même signification et sont utilisés de la même manière.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. Les usages et les significations varient fortement selon les communautés, les rituels et les époques.",
+      "correction": "Faux. Les fonctions, les styles et les traditions sont très divers d’une société à l’autre.",
       "slug": "masques-fonctions-societes-africaines-vf"
     },
     {
       "type": "SHORT_ANSWER",
       "difficulty": 2,
-      "prompt": "Lors d’une mascarade, quelle activité corporelle anime le masque au rythme de la musique ?",
+      "prompt": "Quel art du mouvement donne souvent vie à un masque pendant une fête ou une cérémonie ?",
       "solution": {
         "accepted_answers": [
-          "Danse"
+          "danse",
+          "la danse",
+          "une danse",
+          "danse rituelle"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Danse. Un masque ne se comprend pas toujours comme une sculpture autonome. Il peut être porté avec des fibres, des tissus, une coiffe ou d'autres accessoires, et prendre vie dans une danse ou une cérémonie. Selon les communautés et les circonstances, les mascarades peuvent accompagner des funérailles, des initiations, des récoltes, l'éducation, la médiation de conflits ou des fêtes publiques. Les matériaux, les personnes autorisées à porter ou voir certains masques et leurs significations varient énormément. Il est donc trompeur de parler d'une fonction unique des « masques africains » : les pratiques sont nombreuses, localisées et historiques.",
+      "correction": "La danse. Les gestes et la musique peuvent faire partie intégrante de la signification du masque.",
       "slug": "masques-fonctions-societes-africaines-reponse-courte"
     }
   ],

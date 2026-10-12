@@ -33,7 +33,7 @@
       "slug": "grande-mosquee-djenne-architecture-terre-qcm",
       "type": "QCM",
       "difficulty": 3,
-      "prompt": "Quel matériau caractérise les bâtiments traditionnels de Djenné, dont la Grande Mosquée ?",
+      "prompt": "Avec quel matériau la Grande Mosquée de Djenné, au Mali, est-elle principalement construite ?",
       "options": [
         {
           "id": "a",
@@ -55,31 +55,31 @@
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "L’UNESCO décrit des briques de terre séchées au soleil, recouvertes d’un enduit de terre."
+      "correction": "Avec des briques de terre crue recouvertes d’un enduit. Cet immense bâtiment est un symbole de l’architecture en terre."
     },
     {
       "slug": "grande-mosquee-djenne-architecture-terre-vf",
       "type": "TRUE_FALSE",
       "difficulty": 3,
-      "prompt": "Chaque année, un nouvel enduit aide à entretenir la Grande Mosquée de Djenné, construite en terre.",
+      "prompt": "À Djenné, la Grande Mosquée a besoin d’un nouvel enduit de terre pour résister au temps.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. L’entretien régulier protège les surfaces de terre du bâtiment."
+      "correction": "Vrai. Son entretien régulier mobilise traditionnellement les habitants de la ville."
     },
     {
       "slug": "grande-mosquee-djenne-architecture-terre-short",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "De quel matériau sont faites les briques de la Grande Mosquée de Djenné ?",
+      "prompt": "Dans quel pays d’Afrique de l’Ouest se trouve la Grande Mosquée de Djenné ?",
       "solution": {
         "accepted_answers": [
-          "terre",
-          "architecture de terre",
-          "briques de terre"
+          "Mali",
+          "le Mali",
+          "au Mali"
         ]
       },
-      "correction": "La Grande Mosquée est un exemple majeur d’architecture de terre."
+      "correction": "Au Mali. Cette mosquée est l’un des exemples les plus connus d’architecture monumentale en terre."
     }
   ],
   "editorial_review": {

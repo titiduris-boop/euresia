@@ -47,7 +47,7 @@
       "slug": "mahabharata-epopee-indienne-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quel dialogue entre Arjuna et Krishna fait partie du Mahabharata ?",
+      "prompt": "Quel célèbre dialogue entre Arjuna et Krishna trouve-t-on dans l’épopée du Mahabharata ?",
       "options": [
         {
           "id": "a",
@@ -69,30 +69,34 @@
       "solution": {
         "correct_option_id": "d"
       },
-      "correction": "Réponse attendue : Bhagavad-Gita. Le Mahabharata est l’un des grands textes de la tradition indienne ancienne. Son récit central porte sur une lutte dynastique au sein de la famille Bharata, mais il contient aussi des récits secondaires, des enseignements religieux et philosophiques et des réflexions sur le dharma, notion complexe de devoir, d’ordre et de conduite juste. La Bhagavad-Gita, dialogue entre Arjuna et Krishna à la veille du combat, est intégrée à l’épopée. Le texte s’est formé et développé sur une longue période ; il ne doit donc pas être traité comme l’œuvre certaine d’un auteur unique à une date précise."
+      "correction": "La Bhagavad-Gita, un texte majeur de la tradition hindoue où Krishna s’adresse au guerrier Arjuna."
     },
     {
       "slug": "mahabharata-epopee-indienne-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Dans le Mahabharata, les Pandava et les Kaurava sont deux branches d’une même famille qui s’affrontent.",
+      "prompt": "Dans le Mahabharata, deux branches d’une même famille, les Pandava et les Kaurava, s’affrontent.",
       "solution": {
         "correct": true
       },
-      "correction": "Cette affirmation correspond à l’un des points essentiels de la fiche."
+      "correction": "Vrai. Leur rivalité est l’un des grands fils conducteurs de cette vaste épopée indienne."
     },
     {
       "slug": "mahabharata-epopee-indienne-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment s’appelle le dialogue entre Arjuna et Krishna intégré au Mahabharata ?",
+      "prompt": "À quel pays et à quelle tradition culturelle est associée l’épopée du Mahabharata ?",
       "solution": {
         "accepted_answers": [
-          "Bhagavad-Gita"
+          "Inde",
+          "l’Inde",
+          "en Inde",
+          "la tradition indienne",
+          "culture indienne"
         ],
         "answer_kind": "name"
       },
-      "correction": "Réponse attendue : Bhagavad-Gita. Le Mahabharata est l’un des grands textes de la tradition indienne ancienne. Son récit central porte sur une lutte dynastique au sein de la famille Bharata, mais il contient aussi des récits secondaires, des enseignements religieux et philosophiques et des réflexions sur le dharma, notion complexe de devoir, d’ordre et de conduite juste. La Bhagavad-Gita, dialogue entre Arjuna et Krishna à la veille du combat, est intégrée à l’épopée. Le texte s’est formé et développé sur une longue période ; il ne doit donc pas être traité comme l’œuvre certaine d’un auteur unique à une date précise."
+      "correction": "À l’Inde. Ce récit ancien occupe une place majeure dans la culture et les traditions de l’Asie du Sud."
     }
   ],
   "editorial_review": {
