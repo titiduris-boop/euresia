@@ -35,7 +35,7 @@ export async function attachAnonymousEmailV1(auth: Auth, email: string) {
   } catch { return { error: unavailable }; }
 }
 export async function verifyAnonymousEmailV1(auth: Auth, email: string, token: string, expectedUserId: string, verifier: Auth) {
-  if (!/^\d{6}$/.test(token)) return { error: "Saisis le code à six chiffres reçu par e-mail." };
+  if (!/^\d{6,8}$/.test(token)) return { error: "Saisis les 6 à 8 chiffres du code reçu par e-mail." };
   try {
     const before = await auth.getUser();
     if (before.error || before.data.user?.id !== expectedUserId) return { error: "Ta session a changé. Retourne sur le navigateur de ton profil avant de vérifier cet e-mail." };
