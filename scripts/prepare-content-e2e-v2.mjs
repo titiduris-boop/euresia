@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, copyFileSync } from 'node:fs';
 import { spawnSync } from 'node:child_process';
 import { createClient } from '@supabase/supabase-js';
+import { loadContentCatalog } from './content/catalog-v2.mjs';
 
 // Deliberately restricted to an ephemeral GitHub runner, never a hosted project.
 assert.equal(process.env.GITHUB_ACTIONS, 'true');
@@ -42,7 +43,8 @@ const admin = createClient(url, env.SUPABASE_SECRET_KEY, { auth: { persistSessio
 const checked = async result => { if (result.error) throw result.error; return result.data; };
 const interactions = await checked(await admin.from('interactions').select('*').limit(2000));
 const solutions = await checked(await admin.from('interaction_solutions').select('*').limit(2000));
-assert.equal(interactions.filter(i => i.validation_status === 'validated').length, 900);
+const catalogSlugs = new Set(loadContentCatalog().flatMap(({ content }) => content.interactions.map(i => i.slug)));
+assert.equal(interactions.filter(i => catalogSlugs.has(i.slug) && i.validation_status === 'validated').length, 900);
 const solutionsById = new Map(solutions.map(s => [s.interaction_id, s]));
 const versions = interactions.map(i => ({ interaction_id: i.id, knowledge_node_id: i.knowledge_node_id,
   interaction_type: i.interaction_type, base_difficulty: i.base_difficulty, prompt: i.prompt,
