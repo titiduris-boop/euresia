@@ -1,20 +1,20 @@
 # Eurésia — Suivi Culture G V2
 
-**Actualisation du 13 octobre après accord :** revue humaine générale V2 et 92 comparaisons approuvées sans réserve, liées aux empreintes dans `CULTURE_G_V2_HUMAN_APPROVAL.json`. Connexion CLI Vercel `titiduris-5419` confirmée, projet `euresia` vérifié. L’utilisateur choisit une recette isolée GitHub Actions sans branche Supabase facturée. La PR reste Draft pendant cette recette ; aucune écriture Supabase ou publication n’a eu lieu. Les mentions d’approbation ou de connexion absentes ci-dessous décrivent l’étape précédente.
+**État publié le 13 octobre 2026 : 300/300 fiches et 900/900 questions V2 actives en production.** La PR #64 est fusionnée à `733861cf11121c4fe1b68b7bb75d92ebe9ecf843`. Le serveur compatible est déployé sur https://euresia.vercel.app avec le versionnement activé. Les 92 décisions approuvées sont publiées dans un nouveau catalogue immuable ; les parcours existants restent V1. Les dix tables joueurs contrôlées ont des empreintes identiques avant/après. Lire [le rapport de publication et de passation](PASSATION_PUBLICATION_CULTURE_G_V2.md) pour les preuves actuelles. Les observations précédant la publication sont conservées plus bas comme historique.
 
-État du **13 octobre 2026**, après reprise du commit `bb73a44ba84e0a91b2dee4744ebfc5d4e241c992`. Réécriture achevée à `6cc8b45` ; correction de métadonnée UNESCO autorisée dans `545681c`. Branche `content/culture-g-editorial-v2`, PR #64. **Catalogue entièrement couvert côté Git ; versionnement préparé et testé ; publication bloquée par la revue et la recette.**
+Réécriture achevée à `6cc8b45` ; correction de métadonnée UNESCO autorisée dans `545681c`. Branche `content/culture-g-editorial-v2`, PR #64 fusionnée. Les contrôles de publication passent sur `9a00501`, avec le même arbre applicatif que le commit fusionné et le checkout de déploiement.
 
-Les reprises sont préparées et vérifiées avec assistance IA. La revue humaine V2 et les 92 comparaisons sont approuvées dans `CULTURE_G_V2_HUMAN_APPROVAL.json`. Les anciens statuts `editorial_review.approved` ne constituent pas cette nouvelle revue. La PR reste Draft pendant la recette technique.
+Les reprises sont préparées et vérifiées avec assistance IA. La revue humaine V2 et les 92 comparaisons sont approuvées dans `CULTURE_G_V2_HUMAN_APPROVAL.json`. Les anciens statuts `editorial_review.approved` ne constituent pas cette nouvelle revue. La recette complète a réussi dans GitHub Actions isolé, sans accès à la base hébergée.
 
 ## Sécurisation technique du 13 octobre
 
-Les 92 comparaisons de notation sont documentées avant/après dans `CULTURE_G_V2_GRADING_DECISIONS.md` et son manifeste : 75 cibles courtes changées, une reformulation équivalente (externalité), une cible QCM changée et 15 assertions vrai/faux avec vérité différente. L’utilisateur a autorisé uniquement la correction `answer_kind: date` → `name` d’UNESCO, sans changer ses variantes. Les approbations globales des 92 cas restent absentes.
+Les 92 comparaisons de notation sont documentées avant/après dans `CULTURE_G_V2_GRADING_DECISIONS.md` et son manifeste : 75 cibles courtes changées, une reformulation équivalente (externalité), une cible QCM changée et 15 assertions vrai/faux avec vérité différente. L’utilisateur a approuvé ces 92 cas et la revue générale ; la correction UNESCO `answer_kind: date` → `name` possède aussi sa trace distincte.
 
-Le [versionnement](CULTURE_G_V2_VERSIONING.md) conserve les UUID, versions privées immuables et catalogues des parcours, y compris sessions parentes, diagnostics, duels, défis et anciens onglets. Les 59 sources s’ajoutent dans la transaction d’activation. Le réglage applicatif reste désactivé par défaut ; aucune migration ni activation Supabase n’a été exécutée.
+Le [versionnement](CULTURE_G_V2_VERSIONING.md) conserve les UUID, versions privées immuables et catalogues des parcours, y compris sessions parentes, diagnostics, duels, défis et anciens onglets. La migration est appliquée ; la transaction d’activation a publié les 923 projections, dont 900 cibles, et 59 sources. `CONTENT_VERSIONING_V2=1` est vérifié en production ; sa valeur par défaut reste désactivée dans le code. Les anciens serveurs sans protocole versionné ne peuvent plus enregistrer de tentative après activation.
 
 Une sauvegarde réelle cohérente des neuf tables éditoriales a été restaurée nativement dans PostgreSQL portable 17.11 isolé, avec comparaison exacte de toutes les lignes. Le plan réel de 923 versions et ses 59 sources a été activé deux fois puis annulé localement : 320 fiches conservées et zéro doublon. [Preuve de restauration](CULTURE_G_V2_RESTORE_PROOF.json). Les tests SQL synthétiques couvrent également concurrence, immutabilité, droits et conservation de l’activité récente lors du rollback.
 
-Le contrôle réel en lecture seule relève 19 missions et 2 diagnostics en cours à la dernière photographie. Les nouvelles activités ne sont ni supprimées ni recalculées. La CLI Vercel et l’accès OIDC à la preview sont vérifiés ; la recette V2 isolée GitHub Actions reste nécessaire avant publication.
+Le contrôle réel relève 19 missions et 3 diagnostics en cours avant/après publication, tous conservés en V1. Les dix tables joueurs contrôlées sont inchangées, dont 617 tentatives historiques. Le compte de vérification production n’a soumis aucune réponse ni changé de score ; ses sessions ont été révoquées. Les accès privés sont refusés aux rôles anon et authenticated ; zéro erreur apparaît dans les journaux contrôlés du nouveau déploiement.
 
 ## Avancement
 
@@ -52,24 +52,24 @@ L’audit transversal examine les 900 interactions : aucun énoncé exactement d
 
 ## Validation technique
 
-Le [journal de validation](CULTURE_G_V2_VALIDATION.json) conserve chaque commande et code de sortie. Trente suites locales de contenu, correction, diagnostic, fiches pédagogiques, missions, sessions, amis, identité, duels, défis, progression, scores et badges passent. Lint, TypeScript et build de production passent également. La synchronisation ciblée testée est simulée ; le plan d’import est hors ligne.
+Le [journal de validation](CULTURE_G_V2_VALIDATION.json) conserve chaque commande et code de sortie. Trente-deux suites locales de contenu, correction, diagnostic, fiches pédagogiques, missions, sessions, amis, identité, duels, défis, progression, scores et badges passent. Lint, TypeScript et build de production passent également. La synchronisation ciblée testée est simulée ; le plan d’import est hors ligne. La publication réelle utilise les RPC de versionnement, pas ces anciens scripts.
 
 Audit qualité : **0 erreur, 30 avertissements, 714 informations**. Les avertissements portent sur des variantes apparemment redondantes ; ne pas les supprimer en bloc. Certaines variantes, notamment `Joule` et `unesco`, restent nécessaires avec les catégories sensibles à la casse.
 
-Docker est absent localement : le test PostgreSQL diagnostic annonce `SKIP` (code 0) ; celui des duels échoue avant connexion avec `Local Docker required` (code 1). **Les deux suites ont ensuite réussi en CI GitHub isolée le 13 octobre** : [diagnostic](https://github.com/titiduris-boop/euresia/actions/runs/38363464228), [duels](https://github.com/titiduris-boop/euresia/actions/runs/38363464171). La nouvelle CI Duels réutilise les tests existants et leur comparateur historique exact, sans retirer d’assertion. Aucun test SQL n’a été exécuté sur la production. La restauration et le versionnement du contenu restent, eux, à tester avant publication.
+Docker est absent localement : trois suites SQL du journal local ne sont pas exécutables avec Docker. Elles passent en CI GitHub isolée, dont les diagnostics et duels. Le versionnement et la restauration réelle passent aussi dans PostgreSQL portable 17.11 local. La recette complète utilise un Supabase local éphémère GitHub Actions ; aucun test SQL de mutation n’a été exécuté sur la production. Les contrôles post-publication sont des lectures et un smoke check avec compte distinct, sans tentative ni score.
 
-## Supabase et Vercel : autorisation et blocages
+## Supabase et Vercel : publication effectuée
 
 Les dernières instructions de l’utilisateur **autorisent** synchronisation et publication après vérification des prérequis. Elles remplacent l’ancienne interdiction de principe, mais imposent un arrêt en cas de différences de bonnes réponses, de risque pour les historiques, de sauvegarde/restauration non vérifiée ou d’approbation obligatoire manquante.
 
-Le projet Supabase identifié est `ishxjyxupdjooiundlfq`. Le [dry-run](CULTURE_G_V2_SUPABASE_DRY_RUN.json) compare les contenus et sources actifs aux 300 fiches Git :
+Le projet Supabase est `ishxjyxupdjooiundlfq`. Le [dry-run avant publication](CULTURE_G_V2_SUPABASE_DRY_RUN.json) a établi :
 
 - 320 fiches physiques, 923 interactions et solutions ; les 300/900 attendues sont déjà présentes, avec 20 fiches anciennes hors catalogue à conserver.
 - Zéro création de fiche ou interaction, zéro suppression ; 898 interactions à modifier, 59 sources à ajouter et 18 références supplémentaires à conserver.
 - **92 conflits de notation** : 76 cibles de réponses courtes différentes, 15 valeurs vrai/faux et une option QCM correcte différente.
-- Sauvegarde locale des neuf tables éditoriales, empreinte SHA-256 et relecture JSON vérifiées. Sauvegarde hors Git dans `.editorial-backups/` ; restauration PostgreSQL non testée et aucune sauvegarde des joueurs revendiquée.
-- 18 missions et un diagnostic en cours observés. Le correcteur lit encore les solutions courantes pour ces parcours : une mise à jour directe pourrait noter une question ancienne avec une solution nouvelle.
+- Sauvegarde cohérente des neuf tables éditoriales en une instruction MVCC, restaurée nativement avec comparaison exacte. Archive hors Git ; aucune sauvegarde des joueurs revendiquée.
+- 19 missions et 3 diagnostics en cours, désormais conservés en V1 ; le correcteur compatible utilise la solution immuable du parcours.
 
-**Aucune écriture Supabase ni synchronisation réelle effectuée.** Préparer un versionnement compatible, revoir les 92 conflits et tester sauvegarde/restauration sur PostgreSQL local avant d’envisager une transaction de publication. Un rollback Vercel seul ne remettrait pas la base dans son état antérieur.
+Migration additive appliquée, V1 capturée et vérifiée, V2 stockée puis activée transactionnellement après déploiement compatible. Le contrôle après publication retrouve 320 fiches, 923 interactions physiques, 1 846 versions immuables et 504 sources. Les dix tables joueurs contrôlées sont inchangées. Un rollback éditorial conserve les parcours V2 et leurs résultats ; un rollback vers un ancien code sans versionnement serait incompatible avec le marqueur SQL irréversible.
 
-L’intégration GitHub/Vercel existante produit des prévisualisations. Le connecteur Vercel renvoie 403 pour l’équipe `titiduris-5419` ; la CLI n’a pas d’identifiants. Aucune fusion, promotion ou publication de production effectuée. L’accès, la revue humaine et les contrôles PostgreSQL doivent être rétablis avant publication ; voir le rapport final pour l’URL et les contrôles CI du dernier push.
+PR #64 fusionnée après accord humain et CI vertes, sans règle d’approbation GitHub manquante ni contournement. Le commit fusionné `733861c` est déployé par CLI depuis un checkout isolé propre, sur `titiduris-5419/euresia`. Production : https://euresia.vercel.app ; preview validée : https://euresia-k8gdx4izn-titiduris-5419.vercel.app. La protection Vercel reste active. Le [rapport de publication](PASSATION_PUBLICATION_CULTURE_G_V2.md) recense les preuves et limites.

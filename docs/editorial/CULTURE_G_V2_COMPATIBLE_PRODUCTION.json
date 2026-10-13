@@ -1,0 +1,36 @@
+{
+  "checkedAt": "2026-10-13T14:11:48.328Z",
+  "origin": "https://euresia.vercel.app",
+  "pages": [
+    {
+      "path": "/",
+      "status": 200
+    },
+    {
+      "path": "/mentions-legales",
+      "status": 200
+    },
+    {
+      "path": "/confidentialite",
+      "status": 200
+    },
+    {
+      "path": "/auth/login",
+      "status": 200
+    }
+  ],
+  "status": "PASS",
+  "activeCatalogBeforeActivation": "legacy-v1",
+  "authenticatedVersioningProbe": {
+    "status": 400,
+    "body": {
+      "error": "Invalid run"
+    }
+  },
+  "versioningFlagVerified": true,
+  "runtimeTreeSha256": "e025e400baacf363de78163b1d40b41ddcb0e2a6c06fddfd06fc429e8ad3ab01",
+  "testAccountOnly": true,
+  "gameplayAttemptsWritten": 0,
+  "playerScoresModified": 0,
+  "errors": []
+}

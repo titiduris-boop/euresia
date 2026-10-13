@@ -1,6 +1,6 @@
 # Passation Eurésia — Refonte éditoriale Culture G V2
 
-> **Photographie initiale archivée.** La reprise suivante a terminé les sept domaines : **300/300 fiches et 900/900 questions couvertes côté Git**. Lire d’abord [le bilan final](CULTURE_G_V2_FINAL_REVIEW.md) et [le suivi actuel](CULTURE_G_V2_PROGRESS.md). La mission et les interdictions de publication décrites ci-dessous sont historiques : les dernières instructions utilisateur autorisent Supabase/Vercel sous conditions. La publication reste bloquée par 92 conflits de notation avec la base active, les parties en cours, la restauration PostgreSQL non testée, la revue humaine absente et l’accès Vercel indisponible. Aucun changement de production n’a été exécuté.
+> **Photographie du 12 octobre archivée.** Depuis, les sept domaines ont été achevés, les 92 décisions revues humainement, la sauvegarde restaurée et la recette isolée réussie. **Les 300 fiches / 900 questions V2 sont publiées en production depuis le 13 octobre 2026 ; PR #64 fusionnée.** Pour reprendre, utiliser [la passation actuelle de publication](PASSATION_PUBLICATION_CULTURE_G_V2.md). Les compteurs, tâches et interdictions ci-dessous décrivent exclusivement l’état ancien ; ne pas recommencer leurs synchronisations ou réécritures.
 
 Document préparé le **12 octobre 2026** pour reprendre le travail dans une nouvelle conversation ChatGPT/Codex.
 

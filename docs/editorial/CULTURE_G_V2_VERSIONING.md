@@ -1,6 +1,6 @@
 # Culture G V2 — Versionnement et conditions de publication
 
-Travail local du 13 octobre 2026. **Migration non appliquée à Supabase ; catalogue actif non modifié.**
+**Publié le 13 octobre 2026.** Migration appliquée à `ishxjyxupdjooiundlfq`, catalogue `culture-g-v2-f67f6a8af8591ee4` actif, serveur compatible sur https://euresia.vercel.app, PR #64 fusionnée. Les dix tables joueurs contrôlées sont inchangées. [Rapport actuel et preuves](PASSATION_PUBLICATION_CULTURE_G_V2.md). L’architecture ci-dessous décrit le code publié ; les listes de conditions et photographies d’accès décrivent leur état avant publication et sont désormais satisfaites.
 
 **Actualisation après accord utilisateur :** la revue générale V2 et les 92 comparaisons sont approuvées sans réserve (« J'ai revu les questions c'est bon tu peux valider »), avec empreintes exactes dans `CULTURE_G_V2_HUMAN_APPROVAL.json`. La CLI Vercel est connectée à `titiduris-5419` et le projet `euresia` est confirmé. L’utilisateur choisit une recette Supabase éphémère GitHub Actions, sans branche facturée. `content-v2-browser.yml` prépare ce contrôle ; sa réussite reste requise. La preview protégée redirige encore vers le SSO, sans désactivation de protection. Les mentions de revue ou de connexion attendues plus bas décrivent l’état précédent et sont remplacées par cette actualisation. La PR reste Draft jusqu’aux contrôles techniques ; aucune publication n’a été effectuée.
 

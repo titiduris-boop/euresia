@@ -1,0 +1,80 @@
+{
+  "mode": "READ_ONLY_AFTER_ACTIVATION",
+  "tables": {
+    "attempts": {
+      "count": 617,
+      "sha256": "b4ba0763d45414d276b5f929e259b4cd44323f4a451702833f66181a2173a084"
+    },
+    "xp_events": {
+      "count": 96,
+      "sha256": "93874378b96e14ae8cd8d72bc22a3fecb55f5661496e8f3945eb7227aed90edd"
+    },
+    "user_streaks": {
+      "count": 9,
+      "sha256": "98796407b85b80eb71bc097ce05f6a22a3d93b39745b4811f9628a55d636a561"
+    },
+    "streak_events": {
+      "count": 20,
+      "sha256": "a6725dfe42cef74cf2c4a8f4932006ef7db5e19c48c126ed2e17dfd57c953012"
+    },
+    "league_memberships": {
+      "count": 8,
+      "sha256": "7623bb87a33a393e488e7603014f9c25607d724682625af807dd11d3de5f23c6"
+    },
+    "league_point_events": {
+      "count": 26,
+      "sha256": "70c8a8556a84e7c5f8062afa186413ce8be59b6bfbd65993cac6fcb093f5fbac"
+    },
+    "user_domain_ratings": {
+      "count": 92,
+      "sha256": "898f408f7a571849e7e2e9f94896aff293b442a6cacfcebacdaaf1ee3508c381"
+    },
+    "user_global_ratings": {
+      "count": 14,
+      "sha256": "ddcf4437d0d645549a301dce36fda9c594cc48b9b04f4b0edf91bdfe73504404"
+    },
+    "user_rating_history": {
+      "count": 890,
+      "sha256": "e99c581dfe5e439526b18ea172b13c187ea68c71b083322c69a2d6fc3270d1d9"
+    },
+    "user_knowledge_states": {
+      "count": 318,
+      "sha256": "9836886483d12cc702eacb472f42a53a2cbd06942f000bbf64d8445ddd6f92b3"
+    }
+  },
+  "project": "ishxjyxupdjooiundlfq",
+  "checkedAt": "2026-10-13T14:13:53.165181+00:00",
+  "openDuels": 0,
+  "activeMissions": 19,
+  "activeDiagnostics": 3,
+  "historicalEvents": {
+    "cutoff": "2026-10-13T13:56:42.56831+00:00",
+    "tables": {
+      "attempts": {
+        "count": 617,
+        "sha256": "b4ba0763d45414d276b5f929e259b4cd44323f4a451702833f66181a2173a084"
+      },
+      "xp_events": {
+        "count": 96,
+        "sha256": "93874378b96e14ae8cd8d72bc22a3fecb55f5661496e8f3945eb7227aed90edd"
+      },
+      "streak_events": {
+        "count": 20,
+        "sha256": "a6725dfe42cef74cf2c4a8f4932006ef7db5e19c48c126ed2e17dfd57c953012"
+      },
+      "league_point_events": {
+        "count": 26,
+        "sha256": "70c8a8556a84e7c5f8062afa186413ce8be59b6bfbd65993cac6fcb093f5fbac"
+      },
+      "user_rating_history": {
+        "count": 890,
+        "sha256": "e99c581dfe5e439526b18ea172b13c187ea68c71b083322c69a2d6fc3270d1d9"
+      }
+    },
+    "checkedAt": "2026-10-13T14:12:54.670459+00:00"
+  },
+  "allHistoricalEventFieldsUnchanged": true,
+  "allTenMonitoredPlayerTablesUnchanged": true,
+  "changedCurrentStateTables": [],
+  "fixtureOnly": "Dedicated auth/profile smoke account; no game answers or scores written"
+}

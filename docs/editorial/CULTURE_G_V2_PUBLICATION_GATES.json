@@ -5,7 +5,7 @@
   "runtimeTreeSha256": "e025e400baacf363de78163b1d40b41ddcb0e2a6c06fddfd06fc429e8ad3ab01",
   "technicalValidationComplete": true,
   "stageAllowed": true,
-  "activationAllowed": false,
+  "activationAllowed": true,
   "isolatedBrowser": {
     "commit": "34ecad6dd1621b085c9de007e760f033177d924a",
     "hostedDatabaseWrites": 0,
@@ -49,11 +49,47 @@
     "reference": "CULTURE_G_V2_VALIDATION.json"
   },
   "compatibleProduction": {
-    "status": "PENDING_DEPLOYMENT",
-    "versioningFlagVerified": false,
+    "checkedAt": "2026-10-13T14:11:48.328Z",
+    "origin": "https://euresia.vercel.app",
+    "pages": [
+      {
+        "path": "/",
+        "status": 200
+      },
+      {
+        "path": "/mentions-legales",
+        "status": 200
+      },
+      {
+        "path": "/confidentialite",
+        "status": 200
+      },
+      {
+        "path": "/auth/login",
+        "status": 200
+      }
+    ],
+    "status": "PASS",
+    "activeCatalogBeforeActivation": "legacy-v1",
+    "authenticatedVersioningProbe": {
+      "status": 400,
+      "body": {
+        "error": "Invalid run"
+      }
+    },
+    "versioningFlagVerified": true,
+    "runtimeTreeSha256": "e025e400baacf363de78163b1d40b41ddcb0e2a6c06fddfd06fc429e8ad3ab01",
+    "testAccountOnly": true,
+    "gameplayAttemptsWritten": 0,
+    "playerScoresModified": 0,
+    "errors": [],
+    "sourceCommit": "733861cf11121c4fe1b68b7bb75d92ebe9ecf843",
+    "sourceKind": "CLI_FROM_CLEAN_VERIFIED_COMMIT",
+    "deploymentId": "dpl_3M7Sa8rTChWjCBULN16EPeFYkxtR",
+    "deployment": "https://euresia-iumnlbqs6-titiduris-5419.vercel.app",
+    "readyState": "READY",
     "legacyBackendWriteGuardVerified": true,
-    "guardEvidence": "CULTURE_G_V2_RESTORE_PROOF.json",
-    "runtimeTreeSha256": null
+    "guardEvidence": "CULTURE_G_V2_RESTORE_PROOF.json"
   },
   "humanApproval": "CULTURE_G_V2_HUMAN_APPROVAL.json"
 }

@@ -1,0 +1,62 @@
+{
+  "checkedAt": "2026-10-13T14:16:24.167Z",
+  "status": "PASS",
+  "activeRelease": "culture-g-v2-f67f6a8af8591ee4",
+  "actualV2PresentationOwnedByTestAccount": true,
+  "promptExactlyMatchesReviewedV2": true,
+  "privateSolutionAbsentFromPublicPresentation": true,
+  "privateTableDenials": [
+    {
+      "role": "anon",
+      "table": "content_releases_v2",
+      "code": "42501",
+      "status": 401
+    },
+    {
+      "role": "anon",
+      "table": "interaction_versions_v2",
+      "code": "42501",
+      "status": 401
+    },
+    {
+      "role": "anon",
+      "table": "content_activation_v2",
+      "code": "42501",
+      "status": 401
+    },
+    {
+      "role": "anon",
+      "table": "question_presentations_v2",
+      "code": "42501",
+      "status": 401
+    },
+    {
+      "role": "authenticated",
+      "table": "content_releases_v2",
+      "code": "42501",
+      "status": 403
+    },
+    {
+      "role": "authenticated",
+      "table": "interaction_versions_v2",
+      "code": "42501",
+      "status": 403
+    },
+    {
+      "role": "authenticated",
+      "table": "content_activation_v2",
+      "code": "42501",
+      "status": 403
+    },
+    {
+      "role": "authenticated",
+      "table": "question_presentations_v2",
+      "code": "42501",
+      "status": 403
+    }
+  ],
+  "testAccountsUsed": 1,
+  "gameplayAttemptsWritten": 0,
+  "scoresModified": 0,
+  "testSessionsRevoked": true
+}

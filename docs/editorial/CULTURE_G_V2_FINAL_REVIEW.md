@@ -1,6 +1,6 @@
 # Eurésia — Bilan final Culture G V2 et état de publication
 
-**Actualisation du 13 octobre après accord :** la revue générale et les 92 comparaisons de notation sont approuvées par l’utilisateur, sans réserve, dans `CULTURE_G_V2_HUMAN_APPROVAL.json`. La CLI Vercel est connectée au compte propriétaire du projet `euresia`. La recette complète passe désormais par un Supabase éphémère GitHub Actions, conformément au choix utilisateur ; la preview reste protégée. Les mentions de revue humaine absente et de CLI non connectée ci-dessous sont historiques. La recette technique reste nécessaire : aucune écriture Supabase, fusion ou publication de production n’a été effectuée.
+**État actuel : publication réussie le 13 octobre 2026.** Les 300 fiches et 900 questions V2 sont actives dans Supabase et sur https://euresia.vercel.app. Revue humaine des 92 cas, restauration native, CI PostgreSQL et recette navigateur isolée réussies ; PR #64 fusionnée à `733861c`. Les dix tables joueurs contrôlées sont inchangées avant/après. [Rapport de publication et passation actuelle](PASSATION_PUBLICATION_CULTURE_G_V2.md). **Les sections ci-dessous conservent l’analyse préalable et ses anciennes conditions d’arrêt ; elles ne décrivent plus l’état de publication.**
 
 Reprise des 12 et 13 octobre 2026, depuis `bb73a44`. **300/300 fiches, 900/900 questions couvertes côté Git. Publication non effectuée.** Ce document sert de point de reprise ; les autorisations les plus récentes permettent la synchronisation et le déploiement, sous les conditions de sécurité fixées par l’utilisateur.
 
