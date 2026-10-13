@@ -56,7 +56,7 @@ jobs:
       - name: Build original production code against isolated stack
         run: |
           cp .env.local .editorial-backups/pre-anonymous-code/.env.local
-          ln -s "$GITHUB_WORKSPACE/node_modules" .editorial-backups/pre-anonymous-code/node_modules
+          npm ci --prefix .editorial-backups/pre-anonymous-code
           npm run build --prefix .editorial-backups/pre-anonymous-code
       - run: npm run build
       - name: Existing permanent account full gameplay before anonymous scenarios
