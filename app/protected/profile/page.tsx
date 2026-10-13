@@ -31,10 +31,10 @@ async function ProfileContent() {
                     <Sparkles size={13} aria-hidden="true" /> Profil invité
                   </span>
                   <h2 id="save-progress-title" className="text-lg font-extrabold leading-snug tracking-tight text-white sm:text-xl">
-                    Ton aventure mérite d'être sauvegardée.
+                    Ton aventure mérite d&apos;être sauvegardée.
                   </h2>
                   <p className="mt-1.5 max-w-xl text-sm leading-6 text-slate-300">
-                    Ajoute un e-mail vérifié pour retrouver ta progression même en changeant d'appareil. C'est facultatif.
+                    Ajoute un e-mail vérifié pour retrouver ta progression même en changeant d&apos;appareil. C&apos;est facultatif.
                   </p>
                 </div>
               </div>
