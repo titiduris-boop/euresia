@@ -1,0 +1,310 @@
+{
+  "mode": "READ_ONLY_NO_PLAYER_ROWS",
+  "rpcs": [
+    {
+      "definer": false,
+      "function": "activate_content_release_v2(text,text)",
+      "anonExecute": false,
+      "serviceRoleExecute": true,
+      "authenticatedExecute": false
+    },
+    {
+      "definer": true,
+      "function": "claim_username_v1(uuid,text)",
+      "anonExecute": false,
+      "serviceRoleExecute": true,
+      "authenticatedExecute": false
+    },
+    {
+      "definer": true,
+      "function": "create_duel_v1(uuid,text)",
+      "anonExecute": false,
+      "serviceRoleExecute": true,
+      "authenticatedExecute": false
+    },
+    {
+      "definer": true,
+      "function": "get_duel_play_state_v1(uuid,uuid)",
+      "anonExecute": false,
+      "serviceRoleExecute": true,
+      "authenticatedExecute": false
+    },
+    {
+      "definer": true,
+      "function": "get_friends_overview_v1(uuid)",
+      "anonExecute": false,
+      "serviceRoleExecute": true,
+      "authenticatedExecute": false
+    },
+    {
+      "definer": true,
+      "function": "get_profile_achievement_facts_v1(uuid)",
+      "anonExecute": false,
+      "serviceRoleExecute": true,
+      "authenticatedExecute": false
+    },
+    {
+      "definer": false,
+      "function": "present_question_v2(uuid,uuid)",
+      "anonExecute": false,
+      "serviceRoleExecute": true,
+      "authenticatedExecute": false
+    },
+    {
+      "definer": false,
+      "function": "stage_content_release_v2(text,text,jsonb,jsonb)",
+      "anonExecute": false,
+      "serviceRoleExecute": true,
+      "authenticatedExecute": false
+    }
+  ],
+  "tables": [
+    {
+      "rls": true,
+      "table": "attempts",
+      "policies": [
+        {
+          "name": "Users can read own attempts",
+          "check": null,
+          "roles": [
+            "authenticated"
+          ],
+          "using": "(( SELECT auth.uid() AS uid) = user_id)",
+          "command": "SELECT"
+        }
+      ],
+      "authenticatedSelect": true,
+      "authenticatedUpdate": false
+    },
+    {
+      "rls": true,
+      "table": "daily_challenge_runs_v1",
+      "policies": [],
+      "authenticatedSelect": false,
+      "authenticatedUpdate": false
+    },
+    {
+      "rls": true,
+      "table": "diagnostic_runs",
+      "policies": [
+        {
+          "name": "Users can read own diagnostic runs",
+          "check": null,
+          "roles": [
+            "authenticated"
+          ],
+          "using": "(( SELECT auth.uid() AS uid) = user_id)",
+          "command": "SELECT"
+        }
+      ],
+      "authenticatedSelect": true,
+      "authenticatedUpdate": false
+    },
+    {
+      "rls": true,
+      "table": "duel_answers",
+      "policies": [],
+      "authenticatedSelect": false,
+      "authenticatedUpdate": false
+    },
+    {
+      "rls": true,
+      "table": "duels",
+      "policies": [],
+      "authenticatedSelect": false,
+      "authenticatedUpdate": false
+    },
+    {
+      "rls": true,
+      "table": "friend_requests",
+      "policies": [],
+      "authenticatedSelect": false,
+      "authenticatedUpdate": false
+    },
+    {
+      "rls": true,
+      "table": "friendships",
+      "policies": [],
+      "authenticatedSelect": false,
+      "authenticatedUpdate": false
+    },
+    {
+      "rls": true,
+      "table": "interaction_solutions",
+      "policies": [],
+      "authenticatedSelect": false,
+      "authenticatedUpdate": false
+    },
+    {
+      "rls": true,
+      "table": "interaction_versions_v2",
+      "policies": [],
+      "authenticatedSelect": false,
+      "authenticatedUpdate": false
+    },
+    {
+      "rls": true,
+      "table": "learning_sessions",
+      "policies": [
+        {
+          "name": "Users can read own learning sessions",
+          "check": null,
+          "roles": [
+            "authenticated"
+          ],
+          "using": "(( SELECT auth.uid() AS uid) = user_id)",
+          "command": "SELECT"
+        }
+      ],
+      "authenticatedSelect": true,
+      "authenticatedUpdate": false
+    },
+    {
+      "rls": true,
+      "table": "mission_runs",
+      "policies": [
+        {
+          "name": "Users can read own mission runs",
+          "check": null,
+          "roles": [
+            "authenticated"
+          ],
+          "using": "(( SELECT auth.uid() AS uid) = user_id)",
+          "command": "SELECT"
+        }
+      ],
+      "authenticatedSelect": true,
+      "authenticatedUpdate": false
+    },
+    {
+      "rls": true,
+      "table": "profiles",
+      "policies": [
+        {
+          "name": "Users can read own profile",
+          "check": null,
+          "roles": [
+            "authenticated"
+          ],
+          "using": "(( SELECT auth.uid() AS uid) = id)",
+          "command": "SELECT"
+        },
+        {
+          "name": "Users can update own profile",
+          "check": "(( SELECT auth.uid() AS uid) = id)",
+          "roles": [
+            "authenticated"
+          ],
+          "using": "(( SELECT auth.uid() AS uid) = id)",
+          "command": "UPDATE"
+        }
+      ],
+      "authenticatedSelect": true,
+      "authenticatedUpdate": false
+    },
+    {
+      "rls": true,
+      "table": "user_domain_ratings",
+      "policies": [
+        {
+          "name": "Users can read own domain ratings",
+          "check": null,
+          "roles": [
+            "authenticated"
+          ],
+          "using": "(( SELECT auth.uid() AS uid) = user_id)",
+          "command": "SELECT"
+        }
+      ],
+      "authenticatedSelect": true,
+      "authenticatedUpdate": false
+    },
+    {
+      "rls": true,
+      "table": "user_global_ratings",
+      "policies": [
+        {
+          "name": "Users can read own global rating",
+          "check": null,
+          "roles": [
+            "authenticated"
+          ],
+          "using": "(( SELECT auth.uid() AS uid) = user_id)",
+          "command": "SELECT"
+        }
+      ],
+      "authenticatedSelect": true,
+      "authenticatedUpdate": false
+    },
+    {
+      "rls": true,
+      "table": "user_knowledge_states",
+      "policies": [
+        {
+          "name": "Users can read own knowledge states",
+          "check": null,
+          "roles": [
+            "authenticated"
+          ],
+          "using": "(( SELECT auth.uid() AS uid) = user_id)",
+          "command": "SELECT"
+        }
+      ],
+      "authenticatedSelect": true,
+      "authenticatedUpdate": false
+    },
+    {
+      "rls": true,
+      "table": "user_onboarding_profiles",
+      "policies": [
+        {
+          "name": "Users can read own onboarding profile",
+          "check": null,
+          "roles": [
+            "authenticated"
+          ],
+          "using": "(( SELECT auth.uid() AS uid) = user_id)",
+          "command": "SELECT"
+        }
+      ],
+      "authenticatedSelect": true,
+      "authenticatedUpdate": false
+    },
+    {
+      "rls": true,
+      "table": "user_rating_history",
+      "policies": [
+        {
+          "name": "Users can read own rating history",
+          "check": null,
+          "roles": [
+            "authenticated"
+          ],
+          "using": "(( SELECT auth.uid() AS uid) = user_id)",
+          "command": "SELECT"
+        }
+      ],
+      "authenticatedSelect": true,
+      "authenticatedUpdate": false
+    },
+    {
+      "rls": true,
+      "table": "xp_events",
+      "policies": [
+        {
+          "name": "Users can read own XP events",
+          "check": null,
+          "roles": [
+            "authenticated"
+          ],
+          "using": "(( SELECT auth.uid() AS uid) = user_id)",
+          "command": "SELECT"
+        }
+      ],
+      "authenticatedSelect": true,
+      "authenticatedUpdate": false
+    }
+  ],
+  "project": "ishxjyxupdjooiundlfq",
+  "checkedAt": "2026-10-13T15:20:36.688851+00:00"
+}
