@@ -38,7 +38,7 @@
         "explanation": "La nationalité. Elle se distingue du lieu de résidence et peut donner accès à certains droits politiques."
       },
       "proposed": {
-        "prompt": "Une étudiante espagnole habite à Lyon. Quel lien juridique la rattache toujours à l'Espagne ?",
+        "prompt": "Une étudiante possède un passeport espagnol, mais habite à Lyon. Quel lien juridique la rattache à l'Espagne ?",
         "public_payload": {
           "options": [
             {
@@ -68,7 +68,7 @@
       "review": {
         "status": "A_VALIDER",
         "priority": "P1",
-        "reason": "Exemple simple pour distinguer nationalité et résidence ; vérifier la pertinence du mot « toujours » pour les doubles nationalités.",
+        "reason": "Le passeport et le lieu de vie rendent tangible la différence entre nationalité et résidence, sans utiliser de mot-piège.",
         "answer_target_changed": false,
         "truth_value_changed": false,
         "source_check_required": true,
