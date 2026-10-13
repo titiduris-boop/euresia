@@ -6,7 +6,8 @@ import {readdirSync} from 'node:fs';
 const exec=promisify(execFile),name=`euresia-versions-pg-${process.pid}`;
 const migration='20261013080035_interaction_catalog_versions_v2.sql';
 const docker=async args=>(await exec('docker',args,{maxBuffer:24*1024*1024})).stdout.trim();
-const sql=(q,db='postgres')=>docker(['exec',name,'psql','-U','postgres','-d',db,'-X','-Atq','-v','ON_ERROR_STOP=1','-c',q]);
+// TCP excludes the image's temporary Unix-only initialization server.
+const sql=(q,db='postgres')=>docker(['exec',name,'psql','-h','127.0.0.1','-U','postgres','-d',db,'-X','-Atq','-v','ON_ERROR_STOP=1','-c',q]);
 const role=q=>sql('set role service_role; '+q);
 try {await docker(['info']);}catch(error){
  if(process.env.CI)throw error;
