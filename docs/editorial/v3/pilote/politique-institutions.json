@@ -1,0 +1,488 @@
+{
+  "schema_version": "v3-proposals-1",
+  "source_release": "culture-g-v2-f67f6a8af8591ee4",
+  "status": "EDITORIAL_DRAFT_NOT_FOR_IMPORT",
+  "domain": "Politique & Institutions",
+  "entries": [
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "citoyennete-nationalite-droits",
+      "interaction_slug": "citoyennete-nationalite-droits-qcm",
+      "interaction_id": "67b11688-f9e9-4249-86b2-6a5aed800fb3",
+      "type": "qcm",
+      "base": {
+        "prompt": "Habiter dans un pays ne signifie pas forcément en être ressortissant. Quel lien juridique unit une personne à un État ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le domicile"
+            },
+            {
+              "id": "b",
+              "label": "La profession"
+            },
+            {
+              "id": "c",
+              "label": "La nationalité"
+            },
+            {
+              "id": "d",
+              "label": "La résidence temporaire"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "La nationalité. Elle se distingue du lieu de résidence et peut donner accès à certains droits politiques."
+      },
+      "proposed": {
+        "prompt": "Une étudiante espagnole habite à Lyon. Quel lien juridique la rattache toujours à l'Espagne ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Son domicile"
+            },
+            {
+              "id": "b",
+              "label": "Son lieu de résidence"
+            },
+            {
+              "id": "c",
+              "label": "Sa nationalité"
+            },
+            {
+              "id": "d",
+              "label": "Son inscription dans une commune"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Sa nationalité la rattache juridiquement à un État. On peut vivre dans un autre pays sans en acquérir automatiquement la nationalité.",
+        "player_level": "Découverte"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Exemple simple pour distinguer nationalité et résidence ; vérifier la pertinence du mot « toujours » pour les doubles nationalités.",
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "service-public-principes",
+      "interaction_slug": "service-public-principes-qcm",
+      "interaction_id": "96be3e98-6733-4e07-a55e-4ab08a997246",
+      "type": "qcm",
+      "base": {
+        "prompt": "Un service public doit fonctionner régulièrement, selon sa mission et ses horaires. Quel principe répond à cette exigence ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "L’adaptabilité"
+            },
+            {
+              "id": "b",
+              "label": "L’égalité"
+            },
+            {
+              "id": "c",
+              "label": "La continuité"
+            },
+            {
+              "id": "d",
+              "label": "La privatisation"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "La continuité. Elle ne signifie pas que chaque guichet doit ouvrir jour et nuit ; les exigences dépendent du service."
+      },
+      "proposed": {
+        "prompt": "Les urgences d'un hôpital public restent accessibles la nuit. Quel principe du service public cela illustre-t-il ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "L'adaptabilité"
+            },
+            {
+              "id": "b",
+              "label": "L'égalité"
+            },
+            {
+              "id": "c",
+              "label": "La continuité"
+            },
+            {
+              "id": "d",
+              "label": "La neutralité"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "La continuité du service public doit être adaptée à sa mission : les urgences sont organisées pour fonctionner en permanence.",
+        "player_level": "Curiosité"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Fait rencontrer quatre vrais principes plutôt que des distracteurs sans rapport.",
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "decentralisation-deconcentration",
+      "interaction_slug": "decentralisation-deconcentration-qcm",
+      "interaction_id": "f0b7441b-98e9-46fe-a6a2-c451caff2dcd",
+      "type": "qcm",
+      "base": {
+        "prompt": "L’État confie une compétence à une collectivité territoriale dotée d’élus et d’une autonomie juridique. Comment appelle-t-on ce transfert ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La déconcentration"
+            },
+            {
+              "id": "b",
+              "label": "La centralisation"
+            },
+            {
+              "id": "c",
+              "label": "La nationalisation"
+            },
+            {
+              "id": "d",
+              "label": "La décentralisation"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "La décentralisation. La collectivité est distincte de l’État, contrairement à ses services déconcentrés."
+      },
+      "proposed": {
+        "prompt": "Une région élue reçoit de l'État la gestion d'une compétence. Comment appelle-t-on ce transfert ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La déconcentration"
+            },
+            {
+              "id": "b",
+              "label": "La centralisation"
+            },
+            {
+              "id": "c",
+              "label": "La coopération intercommunale"
+            },
+            {
+              "id": "d",
+              "label": "La décentralisation"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "La décentralisation transfère des responsabilités à des collectivités dotées d'élus et d'une autonomie juridique. Ce n'est pas la délégation à un préfet.",
+        "player_level": "Curiosité"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Mise en situation courte pour une distinction difficile mais utile.",
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "navette-parlementaire",
+      "interaction_slug": "navette-nom-short",
+      "interaction_id": "b3bef7a4-89ec-4752-9192-195885264d02",
+      "type": "short_answer",
+      "base": {
+        "prompt": "Comment appelle-t-on le va-et-vient d’un texte de loi entre les deux chambres françaises ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "navette parlementaire",
+            "la navette parlementaire",
+            "navette"
+          ]
+        },
+        "explanation": "La navette parlementaire. Son but est de rapprocher les versions examinées par les deux assemblées."
+      },
+      "proposed": {
+        "prompt": "Un projet de loi passe de l'Assemblée nationale au Sénat, puis revient à l'Assemblée. Comment appelle-t-on cet aller-retour ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "navette parlementaire",
+            "la navette parlementaire",
+            "navette"
+          ]
+        },
+        "explanation": "C'est la navette parlementaire : les deux chambres examinent successivement un texte pour tenter de s'accorder sur sa rédaction.",
+        "player_level": "Curiosité"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Fait visualiser les étapes avant de demander un terme.",
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "decentralisation-deconcentration",
+      "interaction_slug": "decentralisation-deconcentration-reponse-courte",
+      "interaction_id": "a6ef0516-c895-4d87-880c-2d0a00b150ac",
+      "type": "short_answer",
+      "base": {
+        "prompt": "Pour décider plus près du terrain, l’État donne des pouvoirs à ses préfets et à ses services locaux. Quel mécanisme utilise-t-il ?",
+        "public_payload": {},
+        "solution_payload": {
+          "answer_kind": "term",
+          "accepted_answers": [
+            "déconcentration",
+            "la déconcentration"
+          ]
+        },
+        "explanation": "La déconcentration. Les décisions restent prises au nom de l’État, et non d’une collectivité autonome."
+      },
+      "proposed": {
+        "prompt": "Un préfet prend localement des décisions au nom de l'État. Comment appelle-t-on cette organisation des services de l'État ?",
+        "public_payload": {},
+        "solution_payload": {
+          "answer_kind": "term",
+          "accepted_answers": [
+            "déconcentration",
+            "la déconcentration"
+          ]
+        },
+        "explanation": "La déconcentration : l'État reste responsable, mais ses représentants peuvent agir plus près du terrain.",
+        "player_level": "Exploration"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Distingue le préfet des élus d'une collectivité, sans demander un mécanisme non contextualisé.",
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "habeas-corpus-controle-detention",
+      "interaction_slug": "habeas-corpus-controle-detention-reponse-courte",
+      "interaction_id": "8f56aba2-baa9-4b2a-90af-28825528b2db",
+      "type": "short_answer",
+      "base": {
+        "prompt": "Quel recours de la tradition anglaise, au nom latin célèbre, permet de faire vérifier une détention par un juge ?",
+        "public_payload": {},
+        "solution_payload": {
+          "answer_kind": "term",
+          "accepted_answers": [
+            "Habeas corpus",
+            "l’habeas corpus"
+          ]
+        },
+        "explanation": "L’habeas corpus. Ses modalités dépendent du système juridique ; une détention illégale peut conduire à une remise en liberté."
+      },
+      "proposed": {
+        "prompt": "Dans la tradition juridique anglaise, quel recours permet à un juge de contrôler rapidement la légalité d'une détention ?",
+        "public_payload": {},
+        "solution_payload": {
+          "answer_kind": "term",
+          "accepted_answers": [
+            "Habeas corpus",
+            "l’habeas corpus"
+          ]
+        },
+        "explanation": "L'habeas corpus est une garantie contre la détention arbitraire ; ses modalités dépendent du système juridique concerné.",
+        "player_level": "Exploration"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P0_RECONSIDER_TOPIC",
+        "reason": "Encore un rappel de vocabulaire spécialisé ; **candidat à un QCM ou à une autre connaissance** si les testeurs ne le trouvent pas captivant.",
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "separation-pouvoirs-principe",
+      "interaction_slug": "separation-pouvoirs-principe-short",
+      "interaction_id": "fc2212f1-4152-4f3a-b2e4-47390dac85b7",
+      "type": "short_answer",
+      "base": {
+        "prompt": "Faire les lois relève du législatif, les mettre en œuvre de l’exécutif. Quelle fonction tranche les litiges selon le droit ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "judiciaire",
+            "la fonction judiciaire",
+            "fonction judiciaire",
+            "le pouvoir judiciaire",
+            "pouvoir judiciaire"
+          ]
+        },
+        "explanation": "La fonction judiciaire. L’indépendance des juges contribue à protéger contre les abus de pouvoir."
+      },
+      "proposed": {
+        "prompt": "Le Parlement fait les lois, le gouvernement les applique. Quel pouvoir est chargé de juger les litiges ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "judiciaire",
+            "la fonction judiciaire",
+            "fonction judiciaire",
+            "le pouvoir judiciaire",
+            "pouvoir judiciaire"
+          ]
+        },
+        "explanation": "Le pouvoir judiciaire tranche les litiges et veille à l'application du droit. Son indépendance protège les justiciables.",
+        "player_level": "Découverte"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Utilise des rôles compréhensibles plutôt qu'une question scolaire sur « la fonction ».",
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "collectivites-territoriales-competences",
+      "interaction_slug": "collectivites-territoriales-competences-vrai-faux",
+      "interaction_id": "5e4cafcf-95f8-42ba-83b7-07fa1a1bf5b2",
+      "type": "true_false",
+      "base": {
+        "prompt": "Puisque le département intervient dans l’aide sociale, une commune n’a jamais le droit de proposer une aide aux habitants.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Les communes peuvent notamment proposer des aides facultatives, par exemple par leur centre communal d’action sociale."
+      },
+      "proposed": {
+        "prompt": "En France, une commune peut proposer des aides sociales facultatives, même si le département agit aussi dans ce domaine.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Une commune peut notamment accorder des aides complémentaires par son centre communal d'action sociale.",
+        "player_level": "Curiosité"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Remplace un faux artificiel en « jamais » par un fait positif et utile ; inversion de verdict proposée.",
+        "answer_target_changed": false,
+        "truth_value_changed": true,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "droit-international-traite-coutume",
+      "interaction_slug": "droit-international-traite-coutume-vrai-faux",
+      "interaction_id": "2d92e303-907d-493d-b570-dcb58d75ea2d",
+      "type": "true_false",
+      "base": {
+        "prompt": "Une habitude répétée entre États devient forcément une coutume juridique, même s’ils ne la considèrent pas comme une obligation.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. La pratique doit aussi être acceptée comme du droit : la répétition seule ne suffit pas."
+      },
+      "proposed": {
+        "prompt": "Un usage répété entre États suffit, à lui seul, à créer une règle obligatoire de droit international.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Pour constituer une coutume juridique, la pratique doit aussi être acceptée comme une obligation de droit.",
+        "player_level": "Exploration"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "La condition juridique manquante est la connaissance, pas un mot-piège.",
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "chef-etat-chef-gouvernement",
+      "interaction_slug": "chef-etat-chef-gouvernement-vrai-faux",
+      "interaction_id": "7ff8c2ba-3034-47f6-9200-dc86f51e9d97",
+      "type": "true_false",
+      "base": {
+        "prompt": "Selon l’article 21, c’est le Président de la République qui dirige l’action du Gouvernement français.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Cette mission revient au Premier ministre. Il faut distinguer les compétences constitutionnelles des équilibres politiques en pratique."
+      },
+      "proposed": {
+        "prompt": "Selon la Constitution française, le président de la République dirige officiellement l'action du gouvernement.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. L'article 21 confie cette mission au Premier ministre, même si le rôle politique du président varie selon les majorités.",
+        "player_level": "Curiosité"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Fait découvrir une distinction souvent mal connue entre textes et pratique, sans numéro d'article dans la question.",
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    }
+  ]
+}
