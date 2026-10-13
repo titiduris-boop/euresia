@@ -1,14 +1,41 @@
 // Isolated PostgreSQL 17 only. No Supabase credentials or remote database.
 import assert from 'node:assert/strict';
-import {execFile} from 'node:child_process';
+import {execFile,spawn} from 'node:child_process';
 import {promisify} from 'node:util';
-import {readdirSync} from 'node:fs';
+import {readdirSync,mkdirSync,readFileSync,writeFileSync} from 'node:fs';
+import {resolve,join} from 'node:path';
+import {createHash} from 'node:crypto';
+import {loadContentCatalog} from './content/catalog-v2.mjs';
 const exec=promisify(execFile),name=`euresia-versions-pg-${process.pid}`;
 const migration='20261013080035_interaction_catalog_versions_v2.sql';
-const docker=async args=>(await exec('docker',args,{maxBuffer:24*1024*1024})).stdout.trim();
+const native=process.argv.includes('--native');
+const nativeBin=resolve('.editorial-backups/pg-portable/pgsql/bin');
+const nativeData=resolve('.editorial-backups/pg-test-'+process.pid);
+const nativePort='55464';
+const run=async(command,args)=>(await exec(command,args,{maxBuffer:24*1024*1024,windowsHide:true})).stdout.trim();
+// On Windows postgres can inherit pg_ctl's pipe handles; wait on the control
+// process exit with no pipes, not on an inherited server stdout closing.
+const control=args=>new Promise((resolve,reject)=>{
+ const child=spawn(join(nativeBin,'pg_ctl.exe'),args,{stdio:'ignore',windowsHide:true});
+ child.once('error',reject);child.once('exit',code=>code===0?resolve(''):reject(new Error('pg_ctl failed: '+code)));
+});
+const docker=async args=>{
+ if(!native)return run('docker',args);
+ if(args[0]==='info')return run(join(nativeBin,'postgres.exe'),['--version']);
+ if(args[0]==='run'){
+  mkdirSync(nativeData,{recursive:true});
+  await run(join(nativeBin,'initdb.exe'),['-D',join(nativeData,'data'),'-U','postgres','-A','trust','--encoding=UTF8','--locale=C']);
+  return control(['-D',join(nativeData,'data'),'-l',join(nativeData,'server.log'),'-o',`-h 127.0.0.1 -p ${nativePort}`,'-w','start']);
+ }
+ if(args[0]==='rm')return control(['-D',join(nativeData,'data'),'-m','fast','-w','stop']);
+ assert.equal(args[0],'exec');
+ const command=args[2];
+ const mapped=args.slice(3).map(a=>a.startsWith('/workspace/')?resolve(a.slice(11)):a.startsWith('/tmp/')?join(nativeData,a.slice(5)):a);
+ return run(join(nativeBin,command+'.exe'),['-h','127.0.0.1','-p',nativePort,...mapped]);
+};
 // TCP excludes the image's temporary Unix-only initialization server.
-const sql=(q,db='postgres')=>docker(['exec',name,'psql','-h','127.0.0.1','-U','postgres','-d',db,'-X','-Atq','-v','ON_ERROR_STOP=1','-c',q]);
-const role=q=>sql('set role service_role; '+q);
+const sql=(q,db='postgres')=>docker(['exec',name,'psql','-h','127.0.0.1','-U','postgres','-d',db,'-X','-Atq','-v','ON_ERROR_STOP=1','-c',"set timezone='UTC'; "+q]);
+const role=(q,db='postgres')=>sql('set role service_role; '+q,db);
 try {await docker(['info']);}catch(error){
  if(process.env.CI)throw error;
  console.log('BLOCKED_DOCKER: no PostgreSQL versioning or restore test executed locally.');process.exit(2);
@@ -139,6 +166,72 @@ try {
  }
  await sql(`update interactions set prompt='Unexpected edit' where id='${q}'`);
  await assert.rejects(role(`select activate_content_release_v2('test-v2','legacy-v1')`),/Unexpected concurrent editorial change/);
+ // Optional real coherent editorial snapshot: never uploaded to CI or Git.
+ // Reconstruct its actual 9-table data in an independent local schema, take
+ // a native archive, restore again, then verify every row and stage the V2.
+ const snapshotIndex=process.argv.indexOf('--snapshot');
+ if(snapshotIndex>=0){
+  assert.ok(native,'Actual snapshot restore is restricted to local portable PostgreSQL');
+  const snapshotFile=process.argv[snapshotIndex+1],bytes=readFileSync(snapshotFile),snapshot=JSON.parse(bytes);
+  assert.equal(snapshot.project,'ishxjyxupdjooiundlfq');
+  assert.equal(snapshot.consistency,'SINGLE_STATEMENT_MVCC_SNAPSHOT');
+  const db='actual_editorial_input',restored='actual_editorial_restored';
+  await docker(['exec',name,'createdb','-U','postgres',db]);
+  await sql('create schema auth;create table auth.users(id uuid primary key);create function auth.uid() returns uuid language sql as $$select null::uuid$$;grant usage on schema public,auth to service_role,authenticated;',db);
+  const restoreSchema=['exec',name,'psql','-U','postgres','-d',db,'-v','ON_ERROR_STOP=1'];
+  for(const file of readdirSync('supabase/migrations').filter(f=>f.endsWith('.sql')&&!f.includes('deduplicate_bastille')&&f!==migration).sort())restoreSchema.push('-f','/workspace/supabase/migrations/'+file);
+  await docker(restoreSchema);
+  await sql('truncate public.domains cascade;',db); // Isolated empty schema only.
+  const tables=['domains','themes','chapters','knowledge_nodes','knowledge_node_sources','interactions','interaction_solutions','missions','mission_steps'];
+  for(const table of tables){
+   const json=JSON.stringify(snapshot.tables[table]);assert.ok(!json.includes('$snapshot$'));
+   const seedFile=join(nativeData,table+'.sql');
+   writeFileSync(seedFile,`insert into public.${table} select * from jsonb_populate_recordset(null::public.${table},$snapshot$${json}$snapshot$::jsonb);\n`);
+   await docker(['exec',name,'psql','-U','postgres','-d',db,'-v','ON_ERROR_STOP=1','-f',seedFile]);
+  }
+  const compare=async database=>{
+   for(const table of tables){
+    const data=JSON.parse(await sql(`select jsonb_agg(to_jsonb(t) order by ${table==='interaction_solutions'?'interaction_id':'id'}) from public.${table} t`,database));
+    assert.deepEqual(data,snapshot.tables[table],`Exact coherent snapshot restore: ${table}`);
+   }
+  };
+  await compare(db);
+  await docker(['exec',name,'pg_dump','-U','postgres','-Fc','-f','/tmp/actual-editorial.dump',db]);
+  await docker(['exec',name,'createdb','-U','postgres',restored]);
+  await docker(['exec',name,'pg_restore','-U','postgres','-d',restored,'/tmp/actual-editorial.dump']);
+  await compare(restored);
+  await docker(['exec',name,'psql','-U','postgres','-d',restored,'-v','ON_ERROR_STOP=1','-f','/workspace/supabase/migrations/'+migration]);
+  const catalog=loadContentCatalog().map(e=>e.content);
+  const local=new Map(catalog.flatMap(n=>n.interactions.map(q=>[q.slug,q])));
+  const solutionMap=new Map(snapshot.tables.interaction_solutions.map(s=>[s.interaction_id,s]));
+  const versions=snapshot.tables.interactions.map(i=>{
+   const s=solutionMap.get(i.id),q=local.get(i.slug);
+   return {interaction_id:i.id,knowledge_node_id:i.knowledge_node_id,interaction_type:i.interaction_type,base_difficulty:Number(i.base_difficulty),
+    prompt:q?.prompt??i.prompt,public_payload:q?(q.type==='QCM'?{options:q.options.map(o=>({id:o.id,label:o.text}))}:{}):i.public_payload,
+    solution_payload:q?(q.type==='TRUE_FALSE'?{value:q.solution.correct}:q.solution):s.solution_payload,explanation:q?.correction??s.explanation};
+  });
+  const planFile=join(nativeData,'actual-stage.sql');
+  const sourceAdds=catalog.flatMap(n=>{
+   const node=snapshot.tables.knowledge_nodes.find(r=>r.slug===n.slug);assert.ok(node);
+   return n.sources.filter(s=>!snapshot.tables.knowledge_node_sources.some(r=>r.knowledge_node_id===node.id&&r.url===s.url)).map(s=>({knowledge_node_id:node.id,...s}));
+  });
+  assert.equal(sourceAdds.length,59);
+  writeFileSync(planFile,`set role service_role;select stage_content_release_v2('actual-v2',repeat('f',64),$snapshot$${JSON.stringify(versions)}$snapshot$::jsonb,$sources$${JSON.stringify(sourceAdds)}$sources$::jsonb);select activate_content_release_v2('legacy-v1','actual-v2');\n`);
+  await docker(['exec',name,'psql','-U','postgres','-d',restored,'-v','ON_ERROR_STOP=1','-f',planFile]);
+  assert.equal(await sql("select count(*) from interaction_versions_v2 where release_id='actual-v2'",restored),'923');
+  assert.equal(await sql('select count(*) from knowledge_nodes',restored),'320');
+  assert.equal(await sql('select count(*) from knowledge_node_sources',restored),'504');
+  await docker(['exec',name,'psql','-U','postgres','-d',restored,'-v','ON_ERROR_STOP=1','-f',planFile]);
+  assert.equal(await sql('select count(*) from knowledge_node_sources',restored),'504','Second full publication adds no duplicate source');
+  await role("select activate_content_release_v2('actual-v2','legacy-v1')",restored);
+  assert.equal(await sql('select count(*) from knowledge_node_sources',restored),'504','Rollback retains additive factual references');
+  const proof={testedAt:new Date().toISOString(),mode:'LOCAL_ISOLATED_POSTGRES_ONLY',engine:await docker(['info']),snapshotFile,
+   snapshotSha256:createHash('sha256').update(bytes).digest('hex'),snapshotConsistency:snapshot.consistency,restoredTables:tables,
+   counts:Object.fromEntries(tables.map(t=>[t,snapshot.tables[t].length])),nativeRestore:true,exactAllRows:true,actualV2StagedAndActivatedLocally:true,
+   sourceAdds:59,idempotentActualPublication:true,localRollback:true,playerDataIncluded:false,remoteWrites:0,archive:join(nativeData,'actual-editorial.dump')};
+  writeFileSync('docs/editorial/CULTURE_G_V2_RESTORE_PROOF.json',JSON.stringify(proof,null,2)+'\n');
+  console.log('PASS actual coherent snapshot: exact 9-table reconstruction and native pg_restore, 320 nodes / 923 versions; actual V2 activated only in local isolated database');
+ }
  console.log('PASS PostgreSQL V2: real migration chain; 18 old missions + diagnostic; sessions, standalone, daily snapshots; immutable versions; RLS/ACL; idempotence; concurrent activation; rollback preserving new attempts; two native isolated pg_dump/pg_restore restores');
 }catch(error){console.error(error.stdout??'',error.stderr??'');throw error;}
 finally{if(started)await docker(['rm','-f',name]);}

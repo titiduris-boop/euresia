@@ -24,7 +24,7 @@ Les duels conservent leurs instantanés publics et privés existants ; leur cré
 
 Le rollback est une activation de l’ancien catalogue, après la même comparaison stricte. Il ne supprime ni les versions V2 ni les présentations, parcours ou réponses créés entre-temps. Un parcours V2 conserve ses questions V2 après rollback. Une restauration générale en production serait inappropriée : elle pourrait écraser de nouvelles activités.
 
-Le script `prepare-content-release-v2.mjs` prépare hors ligne les 923 images avant/après, dont les 900 cibles et les interactions des 20 fiches legacy. Il prépare aussi les ajouts de sources, **qui ne sont pas encore intégrés à la RPC d’activation**. Son plan reste explicitement non publiable tant que les contrôles de publication manquent. Les images complètes sont conservées hors Git.
+Le script `prepare-content-release-v2.mjs` prépare hors ligne les 923 images avant/après, dont les 900 cibles et les interactions des 20 fiches legacy. Les 59 ajouts de sources sont stockés dans le catalogue préparé puis insérés par la transaction d’activation. Les références supplémentaires existantes sont conservées ; une URL déjà présente avec des champs différents fait échouer la transaction. Un rollback conserve ces références factuelles ajoutées. Le plan reste explicitement non publiable tant que les contrôles de publication manquent. Les images complètes sont conservées hors Git.
 
 L’isolement et les verrous s’appuient sur la [documentation PostgreSQL 17](https://www.postgresql.org/docs/17/transaction-iso.html). Les droits navigateur et les solutions privées suivent les recommandations de [RLS Supabase](https://supabase.com/docs/guides/database/postgres/row-level-security).
 
@@ -34,7 +34,9 @@ Le test HTTP utilise le véritable correcteur : même réponse à une ancienne e
 
 Le test PostgreSQL rejoue les migrations réelles dans un conteneur PostgreSQL 17 sans réseau. Il simule 18 missions et un diagnostic ouverts avant migration, les sessions parentes, les présentations, défis et duels ; contrôle les droits, immutabilité, reprises, idempotence, attente réelle de verrou, rollback et conservation des données d’apprentissage. Deux archives natives sont restaurées dans des bases distinctes avec `pg_restore`.
 
-**Ces restaurations portent sur des fixtures isolées, pas encore sur la sauvegarde cohérente réelle de publication.** La copie JSON de production du dry-run reste une lecture successive de tables. Docker est indisponible localement ; le test SQL est exécuté en CI isolée. Aucune connexion de test ne pointe vers Supabase.
+La sauvegarde du 13 octobre est issue d’une seule instruction SQL en lecture seule, donc d’un instantané MVCC cohérent des neuf tables. **Cette sauvegarde réelle a maintenant été reconstruite puis restaurée nativement dans deux PostgreSQL locaux isolés, avec comparaison exacte de chaque ligne et de tous les champs**, dates et précision incluses. Les 923 versions V2 et 59 sources ont ensuite été activées localement : 320 fiches conservées, 504 sources, second appel idempotent et rollback réussis. Les preuves figurent dans `CULTURE_G_V2_RESTORE_PROOF.json` ; aucune donnée joueur n’était incluse.
+
+Docker reste indisponible sur ce poste, mais PostgreSQL portable 17.11 a été téléchargé depuis l’archive EDB référencée par le [site PostgreSQL officiel](https://www.postgresql.org/download/windows/). Le serveur de test était limité à `127.0.0.1:55464`, sans service système, et a été arrêté après les tests. Les binaires, bases et archives restent sous `.editorial-backups`, hors Git. Aucune connexion de test ne pointe vers Supabase. La CI conserve PostgreSQL 17 éphémère avec Docker.
 
 Les 92 décisions sont proposées dans `CULTURE_G_V2_GRADING_DECISIONS.md` et son manifeste. Les sources du catalogue sont référencées, mais ne sont pas toutes déclarées réouvertes pour cette revue. L’accord explicite sur UNESCO concerne uniquement `answer_kind: date` → `name` ; il ne vaut pas accord global de publication.
 
@@ -42,8 +44,8 @@ Les 92 décisions sont proposées dans `CULTURE_G_V2_GRADING_DECISIONS.md` et so
 
 1. Achever et consigner la vérification factuelle des 92 décisions et obtenir la revue humaine requise.
 2. Obtenir l’identité CLI Vercel de l’équipe ciblée, vérifier le projet et un environnement V2 isolé ; effectuer la recette complète sans toucher les joueurs de production.
-3. Fournir une sauvegarde transactionnellement cohérente du périmètre réel et restaurer cette sauvegarde dans un PostgreSQL isolé. Tester le plan réel de 923 versions et ses sources.
-4. Intégrer les sources à une publication transactionnelle idempotente ; refaire dry-run et comparaison stricte avec les images approuvées.
+3. Renouveler la sauvegarde cohérente dans la fenêtre de publication et réutiliser la procédure de restauration vérifiée ; la photographie actuelle ne prouve pas l’absence de changements ultérieurs.
+4. Refaire dry-run et comparaison stricte avec les images approuvées, incluant les sources.
 5. Vérifier le schéma et toutes les politiques sur les données réelles en lecture seule, puis appliquer uniquement la migration validée.
 6. Déployer le code compatible V1/V2, activer et vérifier le réglage en V1 avant toute bascule de contenu. Tenir compte des anciennes requêtes encore en vol et des instances de code antérieures.
 7. Activer la V2, contrôler 300/900 et les 20 legacy, ainsi que les résultats historiques et l’activité concurrente ; garder le rollback éditorial disponible.

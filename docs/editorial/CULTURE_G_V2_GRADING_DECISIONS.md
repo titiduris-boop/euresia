@@ -2,9 +2,9 @@
 
 Comparaison hors ligne avec la sauvegarde Supabase identifiée et vérifiée par SHA-256. Aucune écriture distante, aucune nouvelle réécriture. Ce rapport prépare la revue humaine ; il ne constitue pas une approbation ni une vérification nouvelle de chaque source.
 
-76 changements de cible de réponse courte, un changement de cible QCM et 15 changements d’assertion accompagnés de changements de vérité. Les 15 cas ne sont pas tous une simple négation mot pour mot de la V1. Aucune différence n’est neutralisée en restaurant artificiellement une réponse.
+75 changements de cible de réponse courte, une reformulation avec variante équivalente (externalité), un changement de cible QCM et 15 changements d’assertion accompagnés de changements de vérité. Les 15 cas ne sont pas tous une simple négation mot pour mot de la V1. Aucune différence n’est neutralisée en restaurant artificiellement une réponse.
 
-Les sources et corrections ci-dessous constituent la justification éditoriale existante, à contrôler individuellement. Le manifeste contient les options, variantes, corrections intégrales et empreintes avant/après. Les 92 approbations sont actuellement nulles.
+Les sources et corrections ci-dessous constituent la justification éditoriale existante, à contrôler individuellement. Le manifeste contient les options, variantes, corrections intégrales, résultats du correcteur entre versions et empreintes avant/après. Les 92 approbations sont actuellement nulles. Les contrôles factuels ciblés sont explicitement distingués des références non réouvertes.
 
 Risque commun : corriger une question V1 avec une solution V2. Décision technique proposée : conserver des versions immuables, rattacher chaque parcours à son catalogue et ne recalculer aucun résultat historique.
 
@@ -24,6 +24,8 @@ Justification existante : Des bassins, des réservoirs, des canaux et des digues
 
 - [Angkor — World Heritage List](https://whc.unesco.org/en/list/668)
 
+Contrôle ciblé : Les ouvrages hydrauliques d’Angkor comprennent bassins, canaux, barays et digues. [Source](https://www.unesco.org/en/articles/angkor-water-crisis-0). Méthode : Primary indexed text.
+
 ## 2. architecture-gothique-caracteristiques-reponse-courte
 
 Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
@@ -41,6 +43,8 @@ Justification existante : Des vitraux. Ils diffusent une lumière colorée et re
 - [Gothic architecture, an introduction](https://smarthistory.org/gothic-architecture-an-introduction/)
 - [The Gothic style – an introduction](https://www.vam.ac.uk/articles/the-gothic-style-an-introduction)
 - [Gothic architecture](https://www.britannica.com/art/Gothic-architecture)
+
+Contrôle ciblé : Les églises gothiques possèdent des fenêtres en verre coloré représentant notamment des récits religieux. [Source](https://www.vam.ac.uk/articles/sacred-stained-glass). Méthode : Primary indexed text.
 
 ## 3. arcs-voutes-architecture-romaine-reponse-courte
 
@@ -77,6 +81,8 @@ Justification existante : Marcel Duchamp. Avec ses « ready-made », il a profon
 - [Conceptual art](https://www.moma.org/collection/terms/conceptual-art)
 - [Conceptual Art - Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/conceptual-art/)
 
+Contrôle ciblé : Duchamp soumet l’urinoir Fontaine sous un pseudonyme en avril 1917. [Source](https://www.sfmoma.org/artwork/98.291). Méthode : Primary indexed text.
+
 ## 5. chanson-de-geste-roland-reponse-courte
 
 Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
@@ -111,6 +117,8 @@ Justification existante : Le Caravage. Ses personnages surgissent souvent de l�
 - [Baroque art and architecture](https://www.metmuseum.org/essays/baroque-art-and-architecture)
 - [Caravaggio](https://www.nationalgallery.org.uk/artists/michelangelo-merisi-da-caravaggio)
 - [Chiaroscuro](https://www.tate.org.uk/art/art-terms/c/chiaroscuro)
+
+Contrôle ciblé : Caravage emploie des contrastes de lumière et d’ombre pour renforcer le drame. [Source](https://www.nationalgallery.org.uk/paintings/michelangelo-merisi-da-caravaggio-the-supper-at-emmaus). Méthode : Primary indexed text.
 
 ## 7. composantes-opera-reponse-courte
 
@@ -161,6 +169,8 @@ Solution V2 : `{"accepted_answers":["Claude Monet","Monet"]}`.
 Justification existante : Claude Monet. Le titre de cette toile a inspiré le nom du mouvement.
 
 - [L'impressionnisme : caractéristiques, artistes](https://histoiredesarts.culture.gouv.fr/Mouvements-artistiques/L-impressionnisme)
+
+Contrôle ciblé : Impression, soleil levant est une œuvre de Claude Monet liée au nom du mouvement. [Source](https://histoiredesarts.culture.gouv.fr/Mouvements-artistiques/L-impressionnisme). Méthode : Primary indexed text.
 
 ## 10. mahabharata-epopee-indienne-reponse-courte
 
@@ -215,6 +225,8 @@ Justification existante : Wolfgang Amadeus Mozart. Cet opéra a été créé à 
 - [Baroque music](https://www.britannica.com/art/Baroque-music)
 - [Classical period (music)](https://www.britannica.com/art/Classical-period)
 - [Romanticism in music](https://www.metmuseum.org/essays/romanticism-in-music)
+
+Contrôle ciblé : Le Metropolitan Opera identifie Mozart comme compositeur de La Flûte enchantée. [Source](https://www.metopera.org/discover/synopses/the-magic-flute/). Méthode : Primary indexed text.
 
 ## 13. racines-blues-histoire-musicale-reponse-courte
 
@@ -283,6 +295,8 @@ Solution V2 : `{"accepted_answers":["Pixar","studio Pixar","les studios Pixar"]}
 Justification existante : Pixar. Le studio a produit ce film avant de devenir l’un des grands noms du cinéma d’animation.
 
 - [Pixar — Our story](https://www.pixar.com/our-story)
+
+Contrôle ciblé : Pixar présente Toy Story comme son long métrage de 1995 réalisé en animation informatique. [Source](https://www.pixar.com/our-story). Méthode : Primary indexed text.
 
 ## 17. unesco-protection-patrimoine-reponse-courte
 
@@ -434,7 +448,7 @@ Justification existante : C’est la dette publique : contrairement au déficit 
 
 ## 26. externalite-effet-hors-marche-short
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `EQUIVALENT_VARIANT_WITH_REFRAMING`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
 
 V1 : Dans le prix de marché, quel type d’effet sur les tiers n’est pas pris en compte dans une externalité ?
 
@@ -447,6 +461,8 @@ Solution V2 : `{"accepted_answers":["externalité","une externalité","effet ext
 Justification existante : C’est une externalité : elle peut être positive ou négative pour des personnes extérieures à l’échange.
 
 - [Externalities: OECD Handbook on Measuring the Space Economy, 2nd Edition](https://www.oecd.org/en/publications/oecd-handbook-on-measuring-the-space-economy-2nd-edition_8bfef437-en/full-report/component-10.html)
+
+Point à résoudre : Le terme « effet externe » reste accepté en V2, mais le pluriel historique « les effets externes » ne l’est plus. Cas de reformulation équivalente avec une variation des réponses admises, à examiner humainement.
 
 ## 27. impots-directs-indirects-reponse-courte
 
@@ -602,7 +618,7 @@ Justification existante : C’est le coût du travail : pour l’employeur, il d
 
 ## 36. agriculture-intensive-agroecologie-vrai-faux
 
-Classification : `CHANGED_ASSERTION_AND_TRUTH`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `LOGICAL_INVERSION_WITH_CHANGED_ASSERTION`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
 
 V1 : L’agroécologie s’appuie sur les principes de l’écologie pour les appliquer à l’agriculture.
 
@@ -615,6 +631,8 @@ Solution V2 : `{"value":false}`.
 Justification existante : Faux. Elle prend aussi en compte les agriculteurs, l’alimentation et les relations avec les milieux naturels.
 
 - [Qu'est-ce que l'agroécologie ?](https://www.fao.org/agroecology/overview/what-is-agroecology/fr)
+
+Contrôle ciblé : L’agroécologie intègre dimensions écologiques et sociales et préservation de la biodiversité. [Source](https://www.fao.org/agroecology/overview/what-is-agroecology/fr). Méthode : Primary page opened and relevant passages read.
 
 ## 37. agriculture-intensive-agroecologie-reponse-courte
 
@@ -631,6 +649,8 @@ Solution V2 : `{"accepted_answers":["biodiversité","la biodiversité","diversit
 Justification existante : La biodiversité. Elle comprend les plantes, les animaux, les champignons et les micro-organismes.
 
 - [Qu'est-ce que l'agroécologie ?](https://www.fao.org/agroecology/overview/what-is-agroecology/fr)
+
+Contrôle ciblé : L’agroécologie intègre dimensions écologiques et sociales et préservation de la biodiversité. [Source](https://www.fao.org/agroecology/overview/what-is-agroecology/fr). Méthode : Primary page opened and relevant passages read.
 
 ## 38. bassin-versant-exutoire-commun-short
 
@@ -650,7 +670,7 @@ Justification existante : La ligne de partage des eaux. La pluie qui tombe de ch
 
 ## 39. climat-meteo-difference-vrai-faux
 
-Classification : `CHANGED_ASSERTION_AND_TRUTH`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `LOGICAL_INVERSION_WITH_CHANGED_ASSERTION`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
 
 V1 : La météo décrit l’état de l’atmosphère à court terme.
 
@@ -665,6 +685,8 @@ Justification existante : Faux. La météo d’un jour ne permet pas de conclure
 - [Climate](https://wmo.int/topics/climate)
 - [What is climate change?](https://science.nasa.gov/climate-change/what-is-climate-change/)
 - [Climate normals](https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals)
+
+Contrôle ciblé : Le changement climatique concerne l’évolution durable des moyennes météorologiques ; une journée ne permet pas de conclure sur des décennies. [Source](https://science.nasa.gov/climate-change/what-is-climate-change/). Méthode : Primary page opened; application to the assertion is an inference.
 
 ## 40. climat-meteo-difference-reponse-courte
 
@@ -686,7 +708,7 @@ Justification existante : Sur 30 ans. Cette durée permet de comparer des tendan
 
 ## 41. conteneurisation-commerce-mondial-vrai-faux
 
-Classification : `CHANGED_ASSERTION_AND_TRUTH`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `LOGICAL_INVERSION_WITH_CHANGED_ASSERTION`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
 
 V1 : Un conteneur facilite le passage des marchandises d’un mode de transport à un autre.
 
@@ -699,6 +721,8 @@ Solution V2 : `{"value":false}`.
 Justification existante : Faux. Un conteneur peut rester fermé pendant les transferts, sauf contrôle ou nécessité particulière.
 
 - [How Container Shipping Works](https://www.worldshipping.org/how-container-shipping-works)
+
+Contrôle ciblé : Le conteneur débarqué peut être chargé sur un camion ou transporté par train ; il n’a pas besoin d’être vidé systématiquement. [Source](https://www.worldshipping.org/how-container-shipping-works). Méthode : Primary page opened and transfer description read.
 
 ## 42. conteneurisation-commerce-mondial-reponse-courte
 
@@ -715,6 +739,8 @@ Solution V2 : `{"accepted_answers":["transport intermodal","le transport intermo
 Justification existante : Le transport intermodal. Le conteneur change de véhicule, mais les produits restent à l’intérieur.
 
 - [How Container Shipping Works](https://www.worldshipping.org/how-container-shipping-works)
+
+Contrôle ciblé : Le conteneur débarqué peut être chargé sur un camion ou transporté par train ; il n’a pas besoin d’être vidé systématiquement. [Source](https://www.worldshipping.org/how-container-shipping-works). Méthode : Primary page opened and transfer description read.
 
 ## 43. courants-marins-thermohaline-reponse-courte
 
@@ -734,7 +760,7 @@ Justification existante : Le vent. Il pousse les eaux superficielles et contribu
 
 ## 44. desertification-causes-consequences-vrai-faux
 
-Classification : `CHANGED_ASSERTION_AND_TRUTH`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `LOGICAL_INVERSION_WITH_CHANGED_ASSERTION`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
 
 V1 : La désertification touche les terres des zones sèches.
 
@@ -747,6 +773,8 @@ Solution V2 : `{"value":false}`.
 Justification existante : Faux. Elle peut aussi toucher les sols et la végétation sans progression visible d’un désert de sable.
 
 - [UNCCD FAQ: desertification](https://www.unccd.int/unccd-faq)
+
+Contrôle ciblé : Dégradation des terres arides, semi-arides et subhumides sèches, distincte d’une simple expansion naturelle des déserts. [Source](https://www.unccd.int/unccd-faq). Méthode : Primary page opened and definition read.
 
 ## 45. desertification-causes-consequences-reponse-courte
 
@@ -763,6 +791,8 @@ Solution V2 : `{"accepted_answers":["zones sèches","les zones sèches","région
 Justification existante : Dans les régions sèches, notamment arides et semi-arides.
 
 - [UNCCD FAQ: desertification](https://www.unccd.int/unccd-faq)
+
+Contrôle ciblé : Dégradation des terres arides, semi-arides et subhumides sèches, distincte d’une simple expansion naturelle des déserts. [Source](https://www.unccd.int/unccd-faq). Méthode : Primary page opened and definition read.
 
 ## 46. energie-renouvelable-mix-energetique-qcm
 
@@ -784,9 +814,11 @@ Justification existante : L’énergie éolienne. Elle utilise le mouvement de l
 - [Chiffres clés de l'énergie, édition 2026](https://www.statistiques.developpement-durable.gouv.fr/chiffres-cles-de-lenergie-edition-2026?rubrique=18)
 - [L’énergie en France et dans le monde : deux bouquets bien différents](https://www.notre-environnement.gouv.fr/actualites/breves/article/l-energie-en-france-et-dans-le-monde-deux-bouquets-bien-differents)
 
+Contrôle ciblé : Le mix concerne l’ensemble des sources d’énergie, comprenant notamment l’éolien renouvelable, et dépasse la seule production d’électricité. [Source](https://www.notre-environnement.gouv.fr/actualites/breves/article/l-energie-en-france-et-dans-le-monde-deux-bouquets-bien-differents). Méthode : Primary page opened and definition read.
+
 ## 47. energie-renouvelable-mix-energetique-vrai-faux
 
-Classification : `CHANGED_ASSERTION_AND_TRUTH`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `LOGICAL_INVERSION_WITH_CHANGED_ASSERTION`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
 
 V1 : Le mix énergétique décrit la répartition des sources utilisées pour répondre aux besoins énergétiques d’un territoire.
 
@@ -801,9 +833,11 @@ Justification existante : Faux. Il prend aussi en compte les énergies utilisée
 - [Chiffres clés de l'énergie, édition 2026](https://www.statistiques.developpement-durable.gouv.fr/chiffres-cles-de-lenergie-edition-2026?rubrique=18)
 - [L’énergie en France et dans le monde : deux bouquets bien différents](https://www.notre-environnement.gouv.fr/actualites/breves/article/l-energie-en-france-et-dans-le-monde-deux-bouquets-bien-differents)
 
+Contrôle ciblé : Le mix concerne l’ensemble des sources d’énergie, comprenant notamment l’éolien renouvelable, et dépasse la seule production d’électricité. [Source](https://www.notre-environnement.gouv.fr/actualites/breves/article/l-energie-en-france-et-dans-le-monde-deux-bouquets-bien-differents). Méthode : Primary page opened and definition read.
+
 ## 48. fleuves-transfrontaliers-enjeux-vrai-faux
 
-Classification : `CHANGED_ASSERTION_AND_TRUTH`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `LOGICAL_INVERSION_WITH_CHANGED_ASSERTION`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
 
 V1 : Les aménagements en amont peuvent modifier la quantité et la qualité de l’eau en aval.
 
@@ -821,7 +855,7 @@ Justification existante : Faux. La coopération internationale prévoit notammen
 
 ## 49. forets-deforestation-fragmentation-vrai-faux
 
-Classification : `CHANGED_ASSERTION_AND_TRUTH`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `LOGICAL_INVERSION_WITH_CHANGED_ASSERTION`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
 
 V1 : La fragmentation divise les habitats forestiers en parcelles isolées.
 
@@ -885,7 +919,7 @@ Justification existante : Un désert médical. L’expression désigne les terri
 
 ## 53. latitude-longitude-coordonnees-vrai-faux
 
-Classification : `CHANGED_ASSERTION_AND_TRUTH`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `LOGICAL_INVERSION_WITH_CHANGED_ASSERTION`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
 
 V1 : La latitude est mesurée depuis l’équateur.
 
@@ -917,7 +951,7 @@ Justification existante : Le méridien de Greenwich, qui correspond à 0° de lo
 
 ## 55. projection-mercator-distortions-vrai-faux
 
-Classification : `CHANGED_ASSERTION_AND_TRUTH`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `LOGICAL_INVERSION_WITH_CHANGED_ASSERTION`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
 
 V1 : La projection de Mercator conserve les angles localement.
 
@@ -930,6 +964,8 @@ Solution V2 : `{"value":false}`.
 Justification existante : Faux. Les régions proches des pôles sont agrandies davantage. Le Groenland paraît donc disproportionné par rapport à l’Afrique.
 
 - [Mercator — projection properties and distortion](https://pro.arcgis.com/en/pro-app/3.3/help/mapping/properties/mercator.htm)
+
+Contrôle ciblé : Mercator conserve localement les angles ; ses superficies se déforment davantage vers les pôles. [Source](https://pro.arcgis.com/en/pro-app/3.3/help/mapping/properties/mercator.htm). Méthode : Original technical documentation opened and distortion section read.
 
 ## 56. projection-mercator-distortions-reponse-courte
 
@@ -947,9 +983,11 @@ Justification existante : Les angles. On dit que cette projection est conforme ;
 
 - [Mercator — projection properties and distortion](https://pro.arcgis.com/en/pro-app/3.3/help/mapping/properties/mercator.htm)
 
+Contrôle ciblé : Mercator conserve localement les angles ; ses superficies se déforment davantage vers les pôles. [Source](https://pro.arcgis.com/en/pro-app/3.3/help/mapping/properties/mercator.htm). Méthode : Original technical documentation opened and distortion section read.
+
 ## 57. risques-naturels-vulnerabilite-vrai-faux
 
-Classification : `CHANGED_ASSERTION_AND_TRUTH`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `LOGICAL_INVERSION_WITH_CHANGED_ASSERTION`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
 
 V1 : Dans l’analyse du risque, l’aléa est le phénomène potentiellement dangereux.
 
@@ -964,6 +1002,8 @@ Justification existante : Faux. La population exposée, la solidité des bâtime
 - [Definition: Hazard](https://www.undrr.org/terminology/hazard)
 - [Definition: Exposure](https://www.undrr.org/terminology/exposure)
 - [Definition: Vulnerability](https://www.undrr.org/terminology/vulnerability)
+
+Contrôle ciblé : La vulnérabilité dépend de facteurs physiques, sociaux, économiques et environnementaux ; un même aléa ne garantit pas les mêmes dégâts. [Source](https://www.undrr.org/terminology/vulnerability). Méthode : Primary definition opened; comparison between cities is an inference.
 
 ## 58. risques-naturels-vulnerabilite-reponse-courte
 
@@ -982,6 +1022,8 @@ Justification existante : L’exposition. La vulnérabilité décrit, elle, leur
 - [Definition: Hazard](https://www.undrr.org/terminology/hazard)
 - [Definition: Exposure](https://www.undrr.org/terminology/exposure)
 - [Definition: Vulnerability](https://www.undrr.org/terminology/vulnerability)
+
+Contrôle ciblé : L’exposition est la présence de personnes ou de biens dans des zones soumises à l’aléa. [Source](https://www.undrr.org/terminology/exposure). Méthode : Primary definition opened and read.
 
 ## 59. abolition-esclavage-atlantique-reponse-courte
 
@@ -1332,7 +1374,7 @@ Justification existante : Le maire. Il gère la commune sous les contrôles pré
 
 ## 79. chef-etat-chef-gouvernement-vrai-faux
 
-Classification : `CHANGED_ASSERTION_AND_TRUTH`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `LOGICAL_INVERSION_WITH_CHANGED_ASSERTION`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
 
 V1 : Le chef du gouvernement dirige généralement l’action gouvernementale.
 
@@ -1346,6 +1388,8 @@ Justification existante : Faux. Cette mission revient au Premier ministre. Il fa
 
 - [Le rôle du président et du Premier ministre dans la Ve République](https://www.vie-publique.fr/fiches/19422-irresponsabilite-politique-du-president-de-la-republique)
 - [Article 21 de la Constitution de 1958](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006527485)
+
+Contrôle ciblé : L’article 21 attribue la direction de l’action du Gouvernement au Premier ministre. [Source](https://qpc360.conseil-constitutionnel.fr/constitution-4-octobre-1958). Méthode : Official indexed article; direct opening failed.
 
 ## 80. chef-etat-chef-gouvernement-reponse-courte
 
@@ -1364,9 +1408,11 @@ Justification existante : L’article 21. L’article 20 définit les missions d
 - [Le rôle du président et du Premier ministre dans la Ve République](https://www.vie-publique.fr/fiches/19422-irresponsabilite-politique-du-president-de-la-republique)
 - [Article 21 de la Constitution de 1958](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006527485)
 
+Contrôle ciblé : L’article 21 attribue la direction de l’action du Gouvernement au Premier ministre. [Source](https://qpc360.conseil-constitutionnel.fr/constitution-4-octobre-1958). Méthode : Official indexed article; direct opening failed.
+
 ## 81. collectivites-territoriales-competences-vrai-faux
 
-Classification : `CHANGED_ASSERTION_AND_TRUTH`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `LOGICAL_INVERSION_WITH_CHANGED_ASSERTION`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
 
 V1 : Les compétences des collectivités territoriales françaises sont définies par la loi.
 
@@ -1380,6 +1426,8 @@ Justification existante : Faux. Les communes peuvent notamment proposer des aide
 
 - [Collectivités territoriales : catégories et compétences](https://www.vie-publique.fr/fiches/collectivites-territoriales)
 - [Action sociale et santé - répartition des compétences](https://www.collectivites-locales.gouv.fr/animer-les-territoires/services-la-population/les-services-publics-locaux/action-sociale-et-sante)
+
+Contrôle ciblé : Le CCAS intervient dans l’action sociale communale, qui n’est pas exclue par les compétences du département. [Source](https://www.collectivites-locales.gouv.fr/animer-les-territoires/services-la-population/les-services-publics-locaux/action-sociale-et-sante). Méthode : Official indexed text and page opened.
 
 ## 82. collectivites-territoriales-competences-reponse-courte
 
@@ -1397,6 +1445,8 @@ Justification existante : Le CCAS, centre communal d’action sociale. Il accomp
 
 - [Collectivités territoriales : catégories et compétences](https://www.vie-publique.fr/fiches/collectivites-territoriales)
 - [Action sociale et santé - répartition des compétences](https://www.collectivites-locales.gouv.fr/animer-les-territoires/services-la-population/les-services-publics-locaux/action-sociale-et-sante)
+
+Contrôle ciblé : Le CCAS intervient dans l’action sociale communale, qui n’est pas exclue par les compétences du département. [Source](https://www.collectivites-locales.gouv.fr/animer-les-territoires/services-la-population/les-services-publics-locaux/action-sociale-et-sante). Méthode : Official indexed text and page opened.
 
 ## 83. constitution-suprematie-normes-reponse-courte
 
@@ -1436,7 +1486,7 @@ Justification existante : Transparency International. Son indice porte sur la pe
 
 ## 85. decentralisation-deconcentration-vrai-faux
 
-Classification : `CHANGED_ASSERTION_AND_TRUTH`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `LOGICAL_INVERSION_WITH_CHANGED_ASSERTION`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
 
 V1 : La décentralisation confie des compétences à des collectivités distinctes de l’État.
 
@@ -1474,7 +1524,7 @@ Justification existante : La déconcentration. Les décisions restent prises au 
 
 ## 87. democratie-representative-principes-vrai-faux
 
-Classification : `CHANGED_ASSERTION_AND_TRUTH`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `LOGICAL_INVERSION_WITH_CHANGED_ASSERTION`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
 
 V1 : Dans une démocratie représentative, les citoyens élisent des représentants pour prendre les décisions publiques.
 
@@ -1508,7 +1558,7 @@ Justification existante : Les élections. Le vote permet de désigner les repré
 
 ## 89. droit-international-traite-coutume-vrai-faux
 
-Classification : `CHANGED_ASSERTION_AND_TRUTH`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `LOGICAL_INVERSION_WITH_CHANGED_ASSERTION`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
 
 V1 : Les traités sont des accords écrits régis par le droit international.
 
@@ -1522,6 +1572,8 @@ Justification existante : Faux. La pratique doit aussi être acceptée comme du 
 
 - [Statut de la Cour internationale de Justice — article 38](https://www.un.org/fr/about-us/un-charter/statute-of-the-international-court-of-justice)
 - [Statute of the International Court of Justice - Article 38](https://legal.un.org/avl/ha/sicj/sicj.html)
+
+Contrôle ciblé : L’article 38 vise notamment les traités et la pratique générale acceptée comme du droit : la seule répétition ne suffit pas. [Source](https://www.icj-cij.org/statute). Méthode : Official indexed statute; direct opening failed.
 
 ## 90. droit-international-traite-coutume-reponse-courte
 
@@ -1539,6 +1591,8 @@ Justification existante : L’article 38. Il indique le droit que la Cour appliq
 
 - [Statut de la Cour internationale de Justice — article 38](https://www.un.org/fr/about-us/un-charter/statute-of-the-international-court-of-justice)
 - [Statute of the International Court of Justice - Article 38](https://legal.un.org/avl/ha/sicj/sicj.html)
+
+Contrôle ciblé : L’article 38 vise notamment les traités et la pratique générale acceptée comme du droit : la seule répétition ne suffit pas. [Source](https://www.icj-cij.org/statute). Méthode : Official indexed statute; direct opening failed.
 
 ## 91. etat-de-droit-principes-reponse-courte
 

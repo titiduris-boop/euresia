@@ -1,0 +1,28 @@
+{
+  "reviewDate": "2026-10-13",
+  "scope": "Targeted primary-source checks of V2 facts, not human approval or a claim that every bibliography link was reopened",
+  "checks": [
+    {"numbers":[1],"url":"https://www.unesco.org/en/articles/angkor-water-crisis-0","finding":"Les ouvrages hydrauliques d’Angkor comprennent bassins, canaux, barays et digues.","method":"Primary indexed text"},
+    {"numbers":[2],"url":"https://www.vam.ac.uk/articles/sacred-stained-glass","finding":"Les églises gothiques possèdent des fenêtres en verre coloré représentant notamment des récits religieux.","method":"Primary indexed text"},
+    {"numbers":[4],"url":"https://www.sfmoma.org/artwork/98.291","finding":"Duchamp soumet l’urinoir Fontaine sous un pseudonyme en avril 1917.","method":"Primary indexed text"},
+    {"numbers":[6],"url":"https://www.nationalgallery.org.uk/paintings/michelangelo-merisi-da-caravaggio-the-supper-at-emmaus","finding":"Caravage emploie des contrastes de lumière et d’ombre pour renforcer le drame.","method":"Primary indexed text"},
+    {"numbers":[9],"url":"https://histoiredesarts.culture.gouv.fr/Mouvements-artistiques/L-impressionnisme","finding":"Impression, soleil levant est une œuvre de Claude Monet liée au nom du mouvement.","method":"Primary indexed text"},
+    {"numbers":[12],"url":"https://www.metopera.org/discover/synopses/the-magic-flute/","finding":"Le Metropolitan Opera identifie Mozart comme compositeur de La Flûte enchantée.","method":"Primary indexed text"},
+    {"numbers":[16],"url":"https://www.pixar.com/our-story","finding":"Pixar présente Toy Story comme son long métrage de 1995 réalisé en animation informatique.","method":"Primary indexed text"},
+    {"numbers":[36,37],"url":"https://www.fao.org/agroecology/overview/what-is-agroecology/fr","finding":"L’agroécologie intègre dimensions écologiques et sociales et préservation de la biodiversité.","method":"Primary page opened and relevant passages read"},
+    {"numbers":[39],"url":"https://science.nasa.gov/climate-change/what-is-climate-change/","finding":"Le changement climatique concerne l’évolution durable des moyennes météorologiques ; une journée ne permet pas de conclure sur des décennies.","method":"Primary page opened; application to the assertion is an inference"},
+    {"numbers":[41,42],"url":"https://www.worldshipping.org/how-container-shipping-works","finding":"Le conteneur débarqué peut être chargé sur un camion ou transporté par train ; il n’a pas besoin d’être vidé systématiquement.","method":"Primary page opened and transfer description read"},
+    {"numbers":[44,45],"url":"https://www.unccd.int/unccd-faq","finding":"Dégradation des terres arides, semi-arides et subhumides sèches, distincte d’une simple expansion naturelle des déserts.","method":"Primary page opened and definition read"},
+    {"numbers":[46,47],"url":"https://www.notre-environnement.gouv.fr/actualites/breves/article/l-energie-en-france-et-dans-le-monde-deux-bouquets-bien-differents","finding":"Le mix concerne l’ensemble des sources d’énergie, comprenant notamment l’éolien renouvelable, et dépasse la seule production d’électricité.","method":"Primary page opened and definition read"},
+    {"numbers":[55,56],"url":"https://pro.arcgis.com/en/pro-app/3.3/help/mapping/properties/mercator.htm","finding":"Mercator conserve localement les angles ; ses superficies se déforment davantage vers les pôles.","method":"Original technical documentation opened and distortion section read"},
+    {"numbers":[57],"url":"https://www.undrr.org/terminology/vulnerability","finding":"La vulnérabilité dépend de facteurs physiques, sociaux, économiques et environnementaux ; un même aléa ne garantit pas les mêmes dégâts.","method":"Primary definition opened; comparison between cities is an inference"},
+    {"numbers":[58],"url":"https://www.undrr.org/terminology/exposure","finding":"L’exposition est la présence de personnes ou de biens dans des zones soumises à l’aléa.","method":"Primary definition opened and read"},
+    {"numbers":[79,80],"url":"https://qpc360.conseil-constitutionnel.fr/constitution-4-octobre-1958","finding":"L’article 21 attribue la direction de l’action du Gouvernement au Premier ministre.","method":"Official indexed article; direct opening failed"},
+    {"numbers":[81,82],"url":"https://www.collectivites-locales.gouv.fr/animer-les-territoires/services-la-population/les-services-publics-locaux/action-sociale-et-sante","finding":"Le CCAS intervient dans l’action sociale communale, qui n’est pas exclue par les compétences du département.","method":"Official indexed text and page opened"},
+    {"numbers":[89,90],"url":"https://www.icj-cij.org/statute","finding":"L’article 38 vise notamment les traités et la pratique générale acceptée comme du droit : la seule répétition ne suffit pas.","method":"Official indexed statute; direct opening failed"}
+  ],
+  "accessLimits": [
+    "Certaines pages ONU, Légifrance, Conseil constitutionnel et Vie publique refusent l’ouverture automatisée. Les extraits indexés officiels sont distingués des pages réellement ouvertes.",
+    "Les autres cas disposent de leurs corrections et références du catalogue ; une vérification factuelle complète de chaque ancienne/nouvelle cible reste à consigner."
+  ]
+}

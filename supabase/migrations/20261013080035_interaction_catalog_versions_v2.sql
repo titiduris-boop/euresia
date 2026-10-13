@@ -4,6 +4,7 @@ begin;
 lock table public.interactions, public.interaction_solutions in share row exclusive mode;
 create table public.content_releases_v2 (
  id text primary key, manifest_sha256 text not null check(length(manifest_sha256)=64),
+ sources jsonb not null default '[]'::jsonb check(jsonb_typeof(sources)='array'),
  created_at timestamptz not null default clock_timestamp()
 );
 create table public.interaction_versions_v2 (
@@ -27,7 +28,7 @@ create table public.question_presentations_v2 (
  foreign key(release_id,interaction_id) references public.interaction_versions_v2(release_id,interaction_id) on delete restrict
 );
 -- The baseline is captured inside the same transaction that protects legacy runs.
-insert into public.content_releases_v2 values('legacy-v1',repeat('0',64),clock_timestamp());
+insert into public.content_releases_v2(id,manifest_sha256) values('legacy-v1',repeat('0',64));
 insert into public.interaction_versions_v2
  select 'legacy-v1',i.id,i.knowledge_node_id,i.interaction_type,i.base_difficulty,i.prompt,i.public_payload,s.solution_payload,s.explanation
  from public.interactions i join public.interaction_solutions s on s.interaction_id=i.id;
@@ -111,6 +112,10 @@ alter table public.question_presentations_v2 enable row level security;
 revoke all on public.content_releases_v2,public.interaction_versions_v2,public.content_activation_v2,public.question_presentations_v2 from public,anon,authenticated;
 grant select,insert on public.content_releases_v2,public.interaction_versions_v2,public.question_presentations_v2 to service_role;
 grant select,update on public.content_activation_v2 to service_role;
+-- Explicit server-only read required for validating source node references;
+-- do not depend on platform-specific default grants in a fresh PostgreSQL DB.
+grant select on public.knowledge_nodes to service_role;
+grant select,insert,update on public.knowledge_node_sources to service_role;
 revoke all on function public.reject_content_mutation_v2(),public.pin_content_release_v2() from public,anon,authenticated;
 
 create function public.present_question_v2(p_actor_id uuid,p_interaction_id uuid) returns jsonb
@@ -128,7 +133,7 @@ begin
  return jsonb_build_object('presentationId',v_id,'id',p_interaction_id,'prompt',v_question.prompt,
   'interactionType',v_question.interaction_type,'publicPayload',v_question.public_payload,'baseDifficulty',v_question.base_difficulty);
 end $$;
-create function public.stage_content_release_v2(p_release text,p_manifest_sha256 text,p_versions jsonb) returns text
+create function public.stage_content_release_v2(p_release text,p_manifest_sha256 text,p_versions jsonb,p_sources jsonb default '[]'::jsonb) returns text
 language plpgsql security invoker set search_path='' as $$
 declare v_existing text;
 begin
@@ -137,6 +142,7 @@ begin
  select manifest_sha256 into v_existing from public.content_releases_v2 where id=p_release;
  if found then
   if v_existing<>p_manifest_sha256 then raise exception 'Release manifest mismatch'; end if;
+  if (select sources from public.content_releases_v2 where id=p_release) is distinct from p_sources then raise exception 'Release sources mismatch';end if;
   if (select jsonb_agg(to_jsonb(v)-'release_id' order by interaction_id) from public.interaction_versions_v2 v where release_id=p_release)
      is distinct from (select jsonb_agg(e order by (e->>'interaction_id')::uuid) from jsonb_array_elements(p_versions) e) then
    raise exception 'Release contents mismatch';
@@ -149,7 +155,12 @@ begin
   where i.id is null or i.knowledge_node_id is distinct from (e->>'knowledge_node_id')::uuid
    or i.interaction_type is distinct from e->>'interaction_type'
    or i.base_difficulty is distinct from (e->>'base_difficulty')::numeric) then raise exception 'Identity/type/difficulty mutation'; end if;
- insert into public.content_releases_v2(id,manifest_sha256) values(p_release,p_manifest_sha256);
+ if jsonb_typeof(p_sources) is distinct from 'array' then raise exception 'Invalid sources';end if;
+ if exists(select 1 from jsonb_to_recordset(p_sources) r(knowledge_node_id uuid,title text,publisher text,url text,accessed_at date)
+  left join public.knowledge_nodes n on n.id=r.knowledge_node_id
+  where n.id is null or nullif(btrim(r.title),'') is null or nullif(btrim(r.publisher),'') is null or r.url is null or r.url not like 'https://%' or r.accessed_at is null) then raise exception 'Invalid source reference';end if;
+ if exists(select 1 from jsonb_to_recordset(p_sources) r(knowledge_node_id uuid,url text) group by r.knowledge_node_id,r.url having count(*)>1) then raise exception 'Duplicate release source';end if;
+ insert into public.content_releases_v2(id,manifest_sha256,sources) values(p_release,p_manifest_sha256,p_sources);
  insert into public.interaction_versions_v2
   select p_release,r.* from jsonb_to_recordset(p_versions) as r(interaction_id uuid,knowledge_node_id uuid,interaction_type text,
    base_difficulty numeric,prompt text,public_payload jsonb,solution_payload jsonb,explanation text);
@@ -161,7 +172,7 @@ declare v_active text;
 begin
  select release_id into strict v_active from public.content_activation_v2 where singleton for update;
  if v_active not in (p_expected,p_target) then raise exception 'Concurrent activation'; end if;
- lock table public.interactions,public.interaction_solutions in share row exclusive mode;
+ lock table public.interactions,public.interaction_solutions,public.knowledge_node_sources in share row exclusive mode;
  if (select count(*) from public.interaction_solutions)<>(select count(*) from public.interactions) then
   raise exception 'Incomplete active solutions';
  end if;
@@ -175,6 +186,15 @@ begin
  if (select count(*) from public.interaction_versions_v2 where release_id=p_target)<>(select count(*) from public.interactions)
   or not exists(select 1 from public.content_releases_v2 where id=p_target) then raise exception 'Incomplete target release'; end if;
  if v_active=p_target then return p_target; end if;
+ if exists(select 1 from public.content_releases_v2 release cross join lateral jsonb_to_recordset(release.sources)
+  r(knowledge_node_id uuid,title text,publisher text,url text,accessed_at date)
+  join public.knowledge_node_sources s on s.knowledge_node_id=r.knowledge_node_id and s.url=r.url
+  where release.id=p_target and (s.title is distinct from r.title or s.publisher is distinct from r.publisher or s.accessed_at is distinct from r.accessed_at)) then
+  raise exception 'Concurrent source reference change';end if;
+ insert into public.knowledge_node_sources(knowledge_node_id,title,publisher,url,accessed_at)
+  select r.* from public.content_releases_v2 release cross join lateral jsonb_to_recordset(release.sources)
+   r(knowledge_node_id uuid,title text,publisher text,url text,accessed_at date)
+  where release.id=p_target and not exists(select 1 from public.knowledge_node_sources s where s.knowledge_node_id=r.knowledge_node_id and s.url=r.url);
  update public.interactions i set prompt=v.prompt,public_payload=v.public_payload
   from public.interaction_versions_v2 v where v.release_id=p_target and v.interaction_id=i.id;
  update public.interaction_solutions s set solution_payload=v.solution_payload,explanation=v.explanation
@@ -182,8 +202,8 @@ begin
  update public.content_activation_v2 set release_id=p_target where singleton;
  return p_target;
 end $$;
-revoke all on function public.present_question_v2(uuid,uuid),public.stage_content_release_v2(text,text,jsonb),public.activate_content_release_v2(text,text) from public,anon,authenticated;
-grant execute on function public.present_question_v2(uuid,uuid),public.stage_content_release_v2(text,text,jsonb),public.activate_content_release_v2(text,text) to service_role;
+revoke all on function public.present_question_v2(uuid,uuid),public.stage_content_release_v2(text,text,jsonb,jsonb),public.activate_content_release_v2(text,text) from public,anon,authenticated;
+grant execute on function public.present_question_v2(uuid,uuid),public.stage_content_release_v2(text,text,jsonb,jsonb),public.activate_content_release_v2(text,text) to service_role;
 
 -- Duels already snapshot both public and private data. Pin/lock the release
 -- before their existing snapshot query, without changing answers or timers.

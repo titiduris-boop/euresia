@@ -3,7 +3,7 @@
   "mode": "OFFLINE_PREPARATION_NO_WRITES",
   "releaseId": "culture-g-v2-f67f6a8af8591ee4",
   "catalogueSha256": "f67f6a8af8591ee4984c7d799b3c64efca715439939cb8f6fd4e54f5f119204f",
-  "snapshotSha256": "8db467633cd197bb759b7a50983a2929a659697e461679ee908f2ae9e54b2d8c",
+  "snapshotSha256": "719aa89dcbddfca42ea6e5d7d5e1c681b4507aadcb41dd12f0c40f5e7fe7ecca",
   "expected": {
     "nodes": 300,
     "questions": 900,
@@ -106,9 +106,10 @@
     "etat-de-droit-principes-reponse-courte",
     "catalyseur-voie-reactionnelle-alternative-short"
   ],
+  "verifiedSnapshotRestore": true,
   "readyToPublish": false,
   "remainingGates": [
-    "Fresh consistent snapshot and native isolated restore of that actual snapshot",
+    "Refresh snapshot in actual publication window; current snapshot restore is verified",
     "Human decisions for all 92 cases and complete V2 review",
     "Sources verified case by case",
     "Verified Vercel identity and isolated V2 end-to-end recipe",

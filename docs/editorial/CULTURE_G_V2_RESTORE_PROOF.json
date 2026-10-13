@@ -1,0 +1,39 @@
+{
+  "testedAt": "2026-10-13T08:44:50.308Z",
+  "mode": "LOCAL_ISOLATED_POSTGRES_ONLY",
+  "engine": "postgres (PostgreSQL) 17.11",
+  "snapshotFile": ".editorial-backups/culture-g-v2-consistent-2026-10-13T08-28-50-765071-00-00.json",
+  "snapshotSha256": "719aa89dcbddfca42ea6e5d7d5e1c681b4507aadcb41dd12f0c40f5e7fe7ecca",
+  "snapshotConsistency": "SINGLE_STATEMENT_MVCC_SNAPSHOT",
+  "restoredTables": [
+    "domains",
+    "themes",
+    "chapters",
+    "knowledge_nodes",
+    "knowledge_node_sources",
+    "interactions",
+    "interaction_solutions",
+    "missions",
+    "mission_steps"
+  ],
+  "counts": {
+    "domains": 7,
+    "themes": 140,
+    "chapters": 210,
+    "knowledge_nodes": 320,
+    "knowledge_node_sources": 445,
+    "interactions": 923,
+    "interaction_solutions": 923,
+    "missions": 301,
+    "mission_steps": 1204
+  },
+  "nativeRestore": true,
+  "exactAllRows": true,
+  "actualV2StagedAndActivatedLocally": true,
+  "sourceAdds": 59,
+  "idempotentActualPublication": true,
+  "localRollback": true,
+  "playerDataIncluded": false,
+  "remoteWrites": 0,
+  "archive": "C:\\Users\\TitouanPETIT\\Dev\\euresia\\.editorial-backups\\pg-test-30104\\actual-editorial.dump"
+}

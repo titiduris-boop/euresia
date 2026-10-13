@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "status": "PROPOSED_REQUIRES_HUMAN_REVIEW",
-  "snapshotSha256": "8db467633cd197bb759b7a50983a2929a659697e461679ee908f2ae9e54b2d8c",
+  "snapshotSha256": "719aa89dcbddfca42ea6e5d7d5e1c681b4507aadcb41dd12f0c40f5e7fe7ecca",
   "catalogSha256": "f67f6a8af8591ee4984c7d799b3c64efca715439939cb8f6fd4e54f5f119204f",
   "counts": {
     "total": 92,
@@ -77,7 +77,115 @@
           "accessed_at": "2026-10-07"
         }
       ],
-      "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "sourceVerification": "TARGETED_V2_FACT_CHECKED",
+      "verifiedSources": [
+        {
+          "numbers": [
+            1
+          ],
+          "url": "https://www.unesco.org/en/articles/angkor-water-crisis-0",
+          "finding": "Les ouvrages hydrauliques d’Angkor comprennent bassins, canaux, barays et digues.",
+          "method": "Primary indexed text"
+        }
+      ],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "les ouvrages hydrauliques",
+            "accepted": false
+          },
+          {
+            "answer": "ouvrages hydrauliques",
+            "accepted": false
+          },
+          {
+            "answer": "les infrastructures hydrauliques",
+            "accepted": false
+          },
+          {
+            "answer": "infrastructures hydrauliques",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "bassins",
+            "accepted": false
+          },
+          {
+            "answer": "un bassin",
+            "accepted": false
+          },
+          {
+            "answer": "des bassins",
+            "accepted": false
+          },
+          {
+            "answer": "bassin",
+            "accepted": false
+          },
+          {
+            "answer": "réservoir",
+            "accepted": false
+          },
+          {
+            "answer": "réservoirs",
+            "accepted": false
+          },
+          {
+            "answer": "un réservoir",
+            "accepted": false
+          },
+          {
+            "answer": "des réservoirs",
+            "accepted": false
+          },
+          {
+            "answer": "canal",
+            "accepted": false
+          },
+          {
+            "answer": "canaux",
+            "accepted": false
+          },
+          {
+            "answer": "un canal",
+            "accepted": false
+          },
+          {
+            "answer": "des canaux",
+            "accepted": false
+          },
+          {
+            "answer": "digue",
+            "accepted": false
+          },
+          {
+            "answer": "digues",
+            "accepted": false
+          },
+          {
+            "answer": "une digue",
+            "accepted": false
+          },
+          {
+            "answer": "des digues",
+            "accepted": false
+          },
+          {
+            "answer": "baray",
+            "accepted": false
+          },
+          {
+            "answer": "barays",
+            "accepted": false
+          },
+          {
+            "answer": "un baray",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -148,7 +256,47 @@
           "accessed_at": "2026-10-09"
         }
       ],
-      "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "sourceVerification": "TARGETED_V2_FACT_CHECKED",
+      "verifiedSources": [
+        {
+          "numbers": [
+            2
+          ],
+          "url": "https://www.vam.ac.uk/articles/sacred-stained-glass",
+          "finding": "Les églises gothiques possèdent des fenêtres en verre coloré représentant notamment des récits religieux.",
+          "method": "Primary indexed text"
+        }
+      ],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "Arc-boutant",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "vitraux",
+            "accepted": false
+          },
+          {
+            "answer": "les vitraux",
+            "accepted": false
+          },
+          {
+            "answer": "vitrail",
+            "accepted": false
+          },
+          {
+            "answer": "un vitrail",
+            "accepted": false
+          },
+          {
+            "answer": "des vitraux",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -219,6 +367,33 @@
         }
       ],
       "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "verifiedSources": [],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "Voûte d’arêtes",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "voûte en berceau",
+            "accepted": false
+          },
+          {
+            "answer": "une voûte en berceau",
+            "accepted": false
+          },
+          {
+            "answer": "voute en berceau",
+            "accepted": false
+          },
+          {
+            "answer": "berceau",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -280,7 +455,35 @@
           "accessed_at": "2026-10-10"
         }
       ],
-      "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "sourceVerification": "TARGETED_V2_FACT_CHECKED",
+      "verifiedSources": [
+        {
+          "numbers": [
+            4
+          ],
+          "url": "https://www.sfmoma.org/artwork/98.291",
+          "finding": "Duchamp soumet l’urinoir Fontaine sous un pseudonyme en avril 1917.",
+          "method": "Primary indexed text"
+        }
+      ],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "Art conceptuel",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "Marcel Duchamp",
+            "accepted": false
+          },
+          {
+            "answer": "Duchamp",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -344,6 +547,29 @@
         }
       ],
       "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "verifiedSources": [],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "Charlemagne",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "chanson de geste",
+            "accepted": false
+          },
+          {
+            "answer": "une chanson de geste",
+            "accepted": false
+          },
+          {
+            "answer": "les chansons de geste",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -414,7 +640,47 @@
           "accessed_at": "2026-10-09"
         }
       ],
-      "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "sourceVerification": "TARGETED_V2_FACT_CHECKED",
+      "verifiedSources": [
+        {
+          "numbers": [
+            6
+          ],
+          "url": "https://www.nationalgallery.org.uk/paintings/michelangelo-merisi-da-caravaggio-the-supper-at-emmaus",
+          "finding": "Caravage emploie des contrastes de lumière et d’ombre pour renforcer le drame.",
+          "method": "Primary indexed text"
+        }
+      ],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "Clair-obscur",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "Caravage",
+            "accepted": false
+          },
+          {
+            "answer": "Le Caravage",
+            "accepted": false
+          },
+          {
+            "answer": "Caravaggio",
+            "accepted": false
+          },
+          {
+            "answer": "Michelangelo Merisi",
+            "accepted": false
+          },
+          {
+            "answer": "Michelangelo Merisi da Caravaggio",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -486,6 +752,37 @@
         }
       ],
       "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "verifiedSources": [],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "Récitatif",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "air",
+            "accepted": false
+          },
+          {
+            "answer": "un air",
+            "accepted": false
+          },
+          {
+            "answer": "aria",
+            "accepted": false
+          },
+          {
+            "answer": "une aria",
+            "accepted": false
+          },
+          {
+            "answer": "air d’opéra",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -543,6 +840,37 @@
         }
       ],
       "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "verifiedSources": [],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "terre",
+            "accepted": false
+          },
+          {
+            "answer": "architecture de terre",
+            "accepted": false
+          },
+          {
+            "answer": "briques de terre",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "Mali",
+            "accepted": false
+          },
+          {
+            "answer": "le Mali",
+            "accepted": false
+          },
+          {
+            "answer": "au Mali",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -598,7 +926,43 @@
           "accessed_at": "2026-09-29"
         }
       ],
-      "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "sourceVerification": "TARGETED_V2_FACT_CHECKED",
+      "verifiedSources": [
+        {
+          "numbers": [
+            9
+          ],
+          "url": "https://histoiredesarts.culture.gouv.fr/Mouvements-artistiques/L-impressionnisme",
+          "finding": "Impression, soleil levant est une œuvre de Claude Monet liée au nom du mouvement.",
+          "method": "Primary indexed text"
+        }
+      ],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "impressionnisme",
+            "accepted": false
+          },
+          {
+            "answer": "l'impressionnisme",
+            "accepted": false
+          },
+          {
+            "answer": "l impressionnisme",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "Claude Monet",
+            "accepted": false
+          },
+          {
+            "answer": "Monet",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -670,6 +1034,37 @@
         }
       ],
       "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "verifiedSources": [],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "Bhagavad-Gita",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "Inde",
+            "accepted": false
+          },
+          {
+            "answer": "l’Inde",
+            "accepted": false
+          },
+          {
+            "answer": "en Inde",
+            "accepted": false
+          },
+          {
+            "answer": "la tradition indienne",
+            "accepted": false
+          },
+          {
+            "answer": "culture indienne",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -740,6 +1135,33 @@
         }
       ],
       "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "verifiedSources": [],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "Ionique",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "dorique",
+            "accepted": false
+          },
+          {
+            "answer": "ordre dorique",
+            "accepted": false
+          },
+          {
+            "answer": "l’ordre dorique",
+            "accepted": false
+          },
+          {
+            "answer": "le dorique",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -809,7 +1231,43 @@
           "accessed_at": "2026-10-09"
         }
       ],
-      "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "sourceVerification": "TARGETED_V2_FACT_CHECKED",
+      "verifiedSources": [
+        {
+          "numbers": [
+            12
+          ],
+          "url": "https://www.metopera.org/discover/synopses/the-magic-flute/",
+          "finding": "Le Metropolitan Opera identifie Mozart comme compositeur de La Flûte enchantée.",
+          "method": "Primary indexed text"
+        }
+      ],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "Conventionnelles",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "Mozart",
+            "accepted": false
+          },
+          {
+            "answer": "Wolfgang Amadeus Mozart",
+            "accepted": false
+          },
+          {
+            "answer": "Wolfgang Mozart",
+            "accepted": false
+          },
+          {
+            "answer": "W. A. Mozart",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -878,6 +1336,25 @@
         }
       ],
       "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "verifiedSources": [],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "États-Unis",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "jazz",
+            "accepted": false
+          },
+          {
+            "answer": "le jazz",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -949,6 +1426,37 @@
         }
       ],
       "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "verifiedSources": [],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "Surréalisme",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "automatisme",
+            "accepted": false
+          },
+          {
+            "answer": "l’automatisme",
+            "accepted": false
+          },
+          {
+            "answer": "écriture automatique",
+            "accepted": false
+          },
+          {
+            "answer": "l’écriture automatique",
+            "accepted": false
+          },
+          {
+            "answer": "dessin automatique",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -1004,6 +1512,29 @@
         }
       ],
       "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "verifiedSources": [],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "Kyôgen",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "Japon",
+            "accepted": false
+          },
+          {
+            "answer": "le Japon",
+            "accepted": false
+          },
+          {
+            "answer": "au Japon",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -1061,7 +1592,51 @@
           "accessed_at": "2026-08-22"
         }
       ],
-      "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "sourceVerification": "TARGETED_V2_FACT_CHECKED",
+      "verifiedSources": [
+        {
+          "numbers": [
+            16
+          ],
+          "url": "https://www.pixar.com/our-story",
+          "finding": "Pixar présente Toy Story comme son long métrage de 1995 réalisé en animation informatique.",
+          "method": "Primary indexed text"
+        }
+      ],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "animation par ordinateur",
+            "accepted": false
+          },
+          {
+            "answer": "animation informatique",
+            "accepted": false
+          },
+          {
+            "answer": "animation 3D",
+            "accepted": false
+          },
+          {
+            "answer": "animation par ordinateur 3D",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "Pixar",
+            "accepted": false
+          },
+          {
+            "answer": "studio Pixar",
+            "accepted": false
+          },
+          {
+            "answer": "les studios Pixar",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -1122,6 +1697,41 @@
         }
       ],
       "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "verifiedSources": [],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "1972",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "UNESCO",
+            "accepted": false
+          },
+          {
+            "answer": "unesco",
+            "accepted": false
+          },
+          {
+            "answer": "l'unesco",
+            "accepted": false
+          },
+          {
+            "answer": "Organisation des Nations unies pour l’éducation, la science et la culture",
+            "accepted": false
+          },
+          {
+            "answer": "l’UNESCO",
+            "accepted": false
+          },
+          {
+            "answer": "Organisation des Nations unies pour l’éducation la science et la culture",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -1187,6 +1797,29 @@
         }
       ],
       "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "verifiedSources": [],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "gamelan",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "Indonésie",
+            "accepted": false
+          },
+          {
+            "answer": "l’Indonésie",
+            "accepted": false
+          },
+          {
+            "answer": "en Indonésie",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -1257,6 +1890,33 @@
         }
       ],
       "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "verifiedSources": [],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "Action",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "obligation",
+            "accepted": false
+          },
+          {
+            "answer": "une obligation",
+            "accepted": false
+          },
+          {
+            "answer": "titre obligataire",
+            "accepted": false
+          },
+          {
+            "answer": "un titre obligataire",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -1315,6 +1975,33 @@
         }
       ],
       "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "verifiedSources": [],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "Pays A",
+            "accepted": false
+          },
+          {
+            "answer": "A",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "avantage comparatif",
+            "accepted": false
+          },
+          {
+            "answer": "un avantage comparatif",
+            "accepted": false
+          },
+          {
+            "answer": "l’avantage comparatif",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -1372,6 +2059,29 @@
         }
       ],
       "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "verifiedSources": [],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "Chômage conjoncturel",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "chômage structurel",
+            "accepted": false
+          },
+          {
+            "answer": "le chômage structurel",
+            "accepted": false
+          },
+          {
+            "answer": "structurel",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -1429,6 +2139,37 @@
         }
       ],
       "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "verifiedSources": [],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "la meilleure alternative abandonnée",
+            "accepted": false
+          },
+          {
+            "answer": "la meilleure option abandonnée",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "coût d’opportunité",
+            "accepted": false
+          },
+          {
+            "answer": "le coût d’opportunité",
+            "accepted": false
+          },
+          {
+            "answer": "cout d opportunite",
+            "accepted": false
+          },
+          {
+            "answer": "coût d'opportunité",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -1486,6 +2227,29 @@
         }
       ],
       "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "verifiedSources": [],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "Croissance intensive",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "croissance extensive",
+            "accepted": false
+          },
+          {
+            "answer": "la croissance extensive",
+            "accepted": false
+          },
+          {
+            "answer": "extensive",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -1543,6 +2307,29 @@
         }
       ],
       "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "verifiedSources": [],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "Expansion",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "récession",
+            "accepted": false
+          },
+          {
+            "answer": "une récession",
+            "accepted": false
+          },
+          {
+            "answer": "phase de récession",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -1600,6 +2387,29 @@
         }
       ],
       "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "verifiedSources": [],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "Stock",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "dette publique",
+            "accepted": false
+          },
+          {
+            "answer": "la dette publique",
+            "accepted": false
+          },
+          {
+            "answer": "endettement public",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -1612,7 +2422,7 @@
       "nodeSlug": "externalite-effet-hors-marche",
       "domain": "Économie",
       "reason": "CANONICAL_ANSWER_CHANGE",
-      "category": "INTENTIONAL_TARGET_CHANGE",
+      "category": "EQUIVALENT_VARIANT_WITH_REFRAMING",
       "before": {
         "interactionId": "0e205ed5-6f7d-4a88-a54c-2c61c043f29f",
         "knowledgeNodeId": "c0809d46-e7ef-47a4-9e2e-9631b2365f2b",
@@ -1657,11 +2467,44 @@
         }
       ],
       "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "verifiedSources": [],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "effet externe",
+            "accepted": true
+          },
+          {
+            "answer": "les effets externes",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "externalité",
+            "accepted": false
+          },
+          {
+            "answer": "une externalité",
+            "accepted": false
+          },
+          {
+            "answer": "effet externe",
+            "accepted": true
+          },
+          {
+            "answer": "un effet externe",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
       "metadataDecision": null,
-      "issues": []
+      "issues": [
+        "Le terme « effet externe » reste accepté en V2, mais le pluriel historique « les effets externes » ne l’est plus. Cas de reformulation équivalente avec une variation des réponses admises, à examiner humainement."
+      ]
     },
     {
       "number": 27,
@@ -1715,6 +2558,33 @@
         }
       ],
       "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "verifiedSources": [],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "Impôt indirect",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "impôt direct",
+            "accepted": false
+          },
+          {
+            "answer": "un impôt direct",
+            "accepted": false
+          },
+          {
+            "answer": "impots directs",
+            "accepted": false
+          },
+          {
+            "answer": "les impôts directs",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -1773,6 +2643,33 @@
         }
       ],
       "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "verifiedSources": [],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "Inflation",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "pouvoir d’achat",
+            "accepted": false
+          },
+          {
+            "answer": "le pouvoir d’achat",
+            "accepted": false
+          },
+          {
+            "answer": "pouvoir d achat",
+            "accepted": false
+          },
+          {
+            "answer": "capacité d’achat",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -1843,6 +2740,33 @@
         }
       ],
       "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "verifiedSources": [],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "Panique bancaire",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "garantie des dépôts",
+            "accepted": false
+          },
+          {
+            "answer": "la garantie des dépôts",
+            "accepted": false
+          },
+          {
+            "answer": "assurance des dépôts",
+            "accepted": false
+          },
+          {
+            "answer": "garantie bancaire des dépôts",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -1902,6 +2826,45 @@
         }
       ],
       "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "verifiedSources": [],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "réserve de valeur",
+            "accepted": false
+          },
+          {
+            "answer": "la réserve de valeur",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "épargne",
+            "accepted": false
+          },
+          {
+            "answer": "l’épargne",
+            "accepted": false
+          },
+          {
+            "answer": "epargne",
+            "accepted": false
+          },
+          {
+            "answer": "épargner",
+            "accepted": false
+          },
+          {
+            "answer": "mettre de côté",
+            "accepted": false
+          },
+          {
+            "answer": "mettre de l’argent de côté",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -1962,6 +2925,41 @@
         }
       ],
       "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "verifiedSources": [],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "Travailleurs",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "employeurs",
+            "accepted": false
+          },
+          {
+            "answer": "les employeurs",
+            "accepted": false
+          },
+          {
+            "answer": "entreprises",
+            "accepted": false
+          },
+          {
+            "answer": "les entreprises",
+            "accepted": false
+          },
+          {
+            "answer": "recruteurs",
+            "accepted": false
+          },
+          {
+            "answer": "les recruteurs",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -2021,6 +3019,37 @@
         }
       ],
       "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "verifiedSources": [],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "Taux fixe",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "mensualité",
+            "accepted": false
+          },
+          {
+            "answer": "une mensualité",
+            "accepted": false
+          },
+          {
+            "answer": "la mensualité",
+            "accepted": false
+          },
+          {
+            "answer": "échéance mensuelle",
+            "accepted": false
+          },
+          {
+            "answer": "une échéance mensuelle",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -2093,6 +3122,41 @@
         }
       ],
       "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "verifiedSources": [],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "Productivité",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "innovation",
+            "accepted": false
+          },
+          {
+            "answer": "une innovation",
+            "accepted": false
+          },
+          {
+            "answer": "innovation technique",
+            "accepted": false
+          },
+          {
+            "answer": "innovation technologique",
+            "accepted": false
+          },
+          {
+            "answer": "progrès technique",
+            "accepted": false
+          },
+          {
+            "answer": "le progrès technique",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -2163,6 +3227,33 @@
         }
       ],
       "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "verifiedSources": [],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "Diversification",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "risque de marché",
+            "accepted": false
+          },
+          {
+            "answer": "le risque de marché",
+            "accepted": false
+          },
+          {
+            "answer": "risque systématique",
+            "accepted": false
+          },
+          {
+            "answer": "le risque systématique",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -2234,6 +3325,37 @@
         }
       ],
       "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "verifiedSources": [],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "Salaire brut",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "coût du travail",
+            "accepted": false
+          },
+          {
+            "answer": "le coût du travail",
+            "accepted": false
+          },
+          {
+            "answer": "coût employeur",
+            "accepted": false
+          },
+          {
+            "answer": "coût total employeur",
+            "accepted": false
+          },
+          {
+            "answer": "coût total du travail",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -2246,7 +3368,7 @@
       "nodeSlug": "agriculture-intensive-agroecologie",
       "domain": "Géographie",
       "reason": "BOOLEAN_TRUTH_CHANGE",
-      "category": "CHANGED_ASSERTION_AND_TRUTH",
+      "category": "LOGICAL_INVERSION_WITH_CHANGED_ASSERTION",
       "before": {
         "interactionId": "5bfe3b4f-8dc9-4223-8e33-275447523fb1",
         "knowledgeNodeId": "d980fc74-1f8d-4b09-a30d-e46a5f80b1fe",
@@ -2282,7 +3404,19 @@
           "accessed_at": "2026-10-10"
         }
       ],
-      "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "sourceVerification": "TARGETED_V2_FACT_CHECKED",
+      "verifiedSources": [
+        {
+          "numbers": [
+            36,
+            37
+          ],
+          "url": "https://www.fao.org/agroecology/overview/what-is-agroecology/fr",
+          "finding": "L’agroécologie intègre dimensions écologiques et sociales et préservation de la biodiversité.",
+          "method": "Primary page opened and relevant passages read"
+        }
+      ],
+      "crossGrading": null,
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -2340,7 +3474,44 @@
           "accessed_at": "2026-10-10"
         }
       ],
-      "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "sourceVerification": "TARGETED_V2_FACT_CHECKED",
+      "verifiedSources": [
+        {
+          "numbers": [
+            36,
+            37
+          ],
+          "url": "https://www.fao.org/agroecology/overview/what-is-agroecology/fr",
+          "finding": "L’agroécologie intègre dimensions écologiques et sociales et préservation de la biodiversité.",
+          "method": "Primary page opened and relevant passages read"
+        }
+      ],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "Agroécologie",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "biodiversité",
+            "accepted": false
+          },
+          {
+            "answer": "la biodiversité",
+            "accepted": false
+          },
+          {
+            "answer": "diversité biologique",
+            "accepted": false
+          },
+          {
+            "answer": "la diversité biologique",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -2404,6 +3575,61 @@
         }
       ],
       "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "verifiedSources": [],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "bassin versant",
+            "accepted": false
+          },
+          {
+            "answer": "un bassin versant",
+            "accepted": false
+          },
+          {
+            "answer": "le bassin versant",
+            "accepted": false
+          },
+          {
+            "answer": "bassin de drainage",
+            "accepted": false
+          },
+          {
+            "answer": "un bassin de drainage",
+            "accepted": false
+          },
+          {
+            "answer": "bassin hydrographique",
+            "accepted": false
+          },
+          {
+            "answer": "un bassin hydrographique",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "ligne de partage des eaux",
+            "accepted": false
+          },
+          {
+            "answer": "la ligne de partage des eaux",
+            "accepted": false
+          },
+          {
+            "answer": "partage des eaux",
+            "accepted": false
+          },
+          {
+            "answer": "ligne de crête",
+            "accepted": false
+          },
+          {
+            "answer": "une ligne de crête",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -2416,7 +3642,7 @@
       "nodeSlug": "climat-meteo-difference",
       "domain": "Géographie",
       "reason": "BOOLEAN_TRUTH_CHANGE",
-      "category": "CHANGED_ASSERTION_AND_TRUTH",
+      "category": "LOGICAL_INVERSION_WITH_CHANGED_ASSERTION",
       "before": {
         "interactionId": "855aa120-decf-449f-bc3f-bbca037322c3",
         "knowledgeNodeId": "fff92894-5037-4591-a66d-d69f7c430a73",
@@ -2464,7 +3690,18 @@
           "accessed_at": "2026-10-09"
         }
       ],
-      "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "sourceVerification": "TARGETED_V2_FACT_CHECKED",
+      "verifiedSources": [
+        {
+          "numbers": [
+            39
+          ],
+          "url": "https://science.nasa.gov/climate-change/what-is-climate-change/",
+          "finding": "Le changement climatique concerne l’évolution durable des moyennes météorologiques ; une journée ne permet pas de conclure sur des décennies.",
+          "method": "Primary page opened; application to the assertion is an inference"
+        }
+      ],
+      "crossGrading": null,
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -2536,6 +3773,37 @@
         }
       ],
       "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "verifiedSources": [],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "Météo",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "30",
+            "accepted": false
+          },
+          {
+            "answer": "30 ans",
+            "accepted": false
+          },
+          {
+            "answer": "trente",
+            "accepted": false
+          },
+          {
+            "answer": "trente ans",
+            "accepted": false
+          },
+          {
+            "answer": "30 années",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -2548,7 +3816,7 @@
       "nodeSlug": "conteneurisation-commerce-mondial",
       "domain": "Géographie",
       "reason": "BOOLEAN_TRUTH_CHANGE",
-      "category": "CHANGED_ASSERTION_AND_TRUTH",
+      "category": "LOGICAL_INVERSION_WITH_CHANGED_ASSERTION",
       "before": {
         "interactionId": "3dff33c4-e467-45de-a1df-827409285803",
         "knowledgeNodeId": "decc2aab-dde1-4cbf-b9e0-153bfeeb1843",
@@ -2584,7 +3852,19 @@
           "accessed_at": "2026-10-10"
         }
       ],
-      "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "sourceVerification": "TARGETED_V2_FACT_CHECKED",
+      "verifiedSources": [
+        {
+          "numbers": [
+            41,
+            42
+          ],
+          "url": "https://www.worldshipping.org/how-container-shipping-works",
+          "finding": "Le conteneur débarqué peut être chargé sur un camion ou transporté par train ; il n’a pas besoin d’être vidé systématiquement.",
+          "method": "Primary page opened and transfer description read"
+        }
+      ],
+      "crossGrading": null,
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -2642,7 +3922,44 @@
           "accessed_at": "2026-10-10"
         }
       ],
-      "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "sourceVerification": "TARGETED_V2_FACT_CHECKED",
+      "verifiedSources": [
+        {
+          "numbers": [
+            41,
+            42
+          ],
+          "url": "https://www.worldshipping.org/how-container-shipping-works",
+          "finding": "Le conteneur débarqué peut être chargé sur un camion ou transporté par train ; il n’a pas besoin d’être vidé systématiquement.",
+          "method": "Primary page opened and transfer description read"
+        }
+      ],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "Conteneurisation",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "transport intermodal",
+            "accepted": false
+          },
+          {
+            "answer": "le transport intermodal",
+            "accepted": false
+          },
+          {
+            "answer": "intermodalité",
+            "accepted": false
+          },
+          {
+            "answer": "l’intermodalité",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -2703,6 +4020,41 @@
         }
       ],
       "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "verifiedSources": [],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "Gyre",
+            "accepted": false
+          },
+          {
+            "answer": "Gyre océanique",
+            "accepted": false
+          },
+          {
+            "answer": "Un gyre",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "vent",
+            "accepted": false
+          },
+          {
+            "answer": "le vent",
+            "accepted": false
+          },
+          {
+            "answer": "vents",
+            "accepted": false
+          },
+          {
+            "answer": "les vents",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -2715,7 +4067,7 @@
       "nodeSlug": "desertification-causes-consequences",
       "domain": "Géographie",
       "reason": "BOOLEAN_TRUTH_CHANGE",
-      "category": "CHANGED_ASSERTION_AND_TRUTH",
+      "category": "LOGICAL_INVERSION_WITH_CHANGED_ASSERTION",
       "before": {
         "interactionId": "1a2cfbd8-3d95-487b-8912-0a6d1e2d7300",
         "knowledgeNodeId": "83ff10f3-342e-4027-b584-cc4ba985cbc6",
@@ -2751,7 +4103,19 @@
           "accessed_at": "2026-10-10"
         }
       ],
-      "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "sourceVerification": "TARGETED_V2_FACT_CHECKED",
+      "verifiedSources": [
+        {
+          "numbers": [
+            44,
+            45
+          ],
+          "url": "https://www.unccd.int/unccd-faq",
+          "finding": "Dégradation des terres arides, semi-arides et subhumides sèches, distincte d’une simple expansion naturelle des déserts.",
+          "method": "Primary page opened and definition read"
+        }
+      ],
+      "crossGrading": null,
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -2813,7 +4177,60 @@
           "accessed_at": "2026-10-10"
         }
       ],
-      "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "sourceVerification": "TARGETED_V2_FACT_CHECKED",
+      "verifiedSources": [
+        {
+          "numbers": [
+            44,
+            45
+          ],
+          "url": "https://www.unccd.int/unccd-faq",
+          "finding": "Dégradation des terres arides, semi-arides et subhumides sèches, distincte d’une simple expansion naturelle des déserts.",
+          "method": "Primary page opened and definition read"
+        }
+      ],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "Désertification",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "zones sèches",
+            "accepted": false
+          },
+          {
+            "answer": "les zones sèches",
+            "accepted": false
+          },
+          {
+            "answer": "régions sèches",
+            "accepted": false
+          },
+          {
+            "answer": "les régions sèches",
+            "accepted": false
+          },
+          {
+            "answer": "zones arides",
+            "accepted": false
+          },
+          {
+            "answer": "régions arides",
+            "accepted": false
+          },
+          {
+            "answer": "zones semi-arides",
+            "accepted": false
+          },
+          {
+            "answer": "zones arides et semi-arides",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -2906,7 +4323,19 @@
           "accessed_at": "2026-10-10"
         }
       ],
-      "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "sourceVerification": "TARGETED_V2_FACT_CHECKED",
+      "verifiedSources": [
+        {
+          "numbers": [
+            46,
+            47
+          ],
+          "url": "https://www.notre-environnement.gouv.fr/actualites/breves/article/l-energie-en-france-et-dans-le-monde-deux-bouquets-bien-differents",
+          "finding": "Le mix concerne l’ensemble des sources d’énergie, comprenant notamment l’éolien renouvelable, et dépasse la seule production d’électricité.",
+          "method": "Primary page opened and definition read"
+        }
+      ],
+      "crossGrading": null,
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -2919,7 +4348,7 @@
       "nodeSlug": "energie-renouvelable-mix-energetique",
       "domain": "Géographie",
       "reason": "BOOLEAN_TRUTH_CHANGE",
-      "category": "CHANGED_ASSERTION_AND_TRUTH",
+      "category": "LOGICAL_INVERSION_WITH_CHANGED_ASSERTION",
       "before": {
         "interactionId": "8f31bf34-8162-45cc-95a6-e58733cf6830",
         "knowledgeNodeId": "a04d2087-d348-4fad-b6fb-ea93b05e986c",
@@ -2961,7 +4390,19 @@
           "accessed_at": "2026-10-10"
         }
       ],
-      "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "sourceVerification": "TARGETED_V2_FACT_CHECKED",
+      "verifiedSources": [
+        {
+          "numbers": [
+            46,
+            47
+          ],
+          "url": "https://www.notre-environnement.gouv.fr/actualites/breves/article/l-energie-en-france-et-dans-le-monde-deux-bouquets-bien-differents",
+          "finding": "Le mix concerne l’ensemble des sources d’énergie, comprenant notamment l’éolien renouvelable, et dépasse la seule production d’électricité.",
+          "method": "Primary page opened and definition read"
+        }
+      ],
+      "crossGrading": null,
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -2974,7 +4415,7 @@
       "nodeSlug": "fleuves-transfrontaliers-enjeux",
       "domain": "Géographie",
       "reason": "BOOLEAN_TRUTH_CHANGE",
-      "category": "CHANGED_ASSERTION_AND_TRUTH",
+      "category": "LOGICAL_INVERSION_WITH_CHANGED_ASSERTION",
       "before": {
         "interactionId": "ad85f4a8-f794-4db1-818a-7fb00cb07c2a",
         "knowledgeNodeId": "2cfb425b-784d-43de-973b-3452b258ffbd",
@@ -3023,6 +4464,8 @@
         }
       ],
       "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "verifiedSources": [],
+      "crossGrading": null,
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -3035,7 +4478,7 @@
       "nodeSlug": "forets-deforestation-fragmentation",
       "domain": "Géographie",
       "reason": "BOOLEAN_TRUTH_CHANGE",
-      "category": "CHANGED_ASSERTION_AND_TRUTH",
+      "category": "LOGICAL_INVERSION_WITH_CHANGED_ASSERTION",
       "before": {
         "interactionId": "1f2deeaf-ab9e-4e06-9b15-fd06b22b18c8",
         "knowledgeNodeId": "33d670e7-03b8-45b9-94d2-4332d8f879ea",
@@ -3072,6 +4515,8 @@
         }
       ],
       "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "verifiedSources": [],
+      "crossGrading": null,
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -3128,6 +4573,25 @@
         }
       ],
       "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "verifiedSources": [],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "Fragmentation",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "déforestation",
+            "accepted": false
+          },
+          {
+            "answer": "la déforestation",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -3185,6 +4649,29 @@
         }
       ],
       "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "verifiedSources": [],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "Frontière",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "passeport",
+            "accepted": false
+          },
+          {
+            "answer": "un passeport",
+            "accepted": false
+          },
+          {
+            "answer": "le passeport",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -3244,6 +4731,37 @@
         }
       ],
       "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "verifiedSources": [],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "Territoriales",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "désert médical",
+            "accepted": false
+          },
+          {
+            "answer": "un désert médical",
+            "accepted": false
+          },
+          {
+            "answer": "desert medical",
+            "accepted": false
+          },
+          {
+            "answer": "zone sous-dotée en médecins",
+            "accepted": false
+          },
+          {
+            "answer": "zone sous dotée en médecins",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -3256,7 +4774,7 @@
       "nodeSlug": "latitude-longitude-coordonnees",
       "domain": "Géographie",
       "reason": "BOOLEAN_TRUTH_CHANGE",
-      "category": "CHANGED_ASSERTION_AND_TRUTH",
+      "category": "LOGICAL_INVERSION_WITH_CHANGED_ASSERTION",
       "before": {
         "interactionId": "908fcab7-781e-432f-b0c4-bf0c057a418f",
         "knowledgeNodeId": "f802f5f5-abf5-4cd2-b5de-644d7462c2d7",
@@ -3293,6 +4811,8 @@
         }
       ],
       "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "verifiedSources": [],
+      "crossGrading": null,
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -3351,6 +4871,33 @@
         }
       ],
       "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "verifiedSources": [],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "Latitude",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "Greenwich",
+            "accepted": false
+          },
+          {
+            "answer": "méridien de Greenwich",
+            "accepted": false
+          },
+          {
+            "answer": "le méridien de Greenwich",
+            "accepted": false
+          },
+          {
+            "answer": "prime méridien",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -3363,7 +4910,7 @@
       "nodeSlug": "projection-mercator-distortions",
       "domain": "Géographie",
       "reason": "BOOLEAN_TRUTH_CHANGE",
-      "category": "CHANGED_ASSERTION_AND_TRUTH",
+      "category": "LOGICAL_INVERSION_WITH_CHANGED_ASSERTION",
       "before": {
         "interactionId": "03a5d99c-ac74-4c7a-9c62-051e11a3c996",
         "knowledgeNodeId": "0b799ea4-f2d0-47ea-aa4e-9d6660d7d88c",
@@ -3399,7 +4946,19 @@
           "accessed_at": "2026-10-10"
         }
       ],
-      "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "sourceVerification": "TARGETED_V2_FACT_CHECKED",
+      "verifiedSources": [
+        {
+          "numbers": [
+            55,
+            56
+          ],
+          "url": "https://pro.arcgis.com/en/pro-app/3.3/help/mapping/properties/mercator.htm",
+          "finding": "Mercator conserve localement les angles ; ses superficies se déforment davantage vers les pôles.",
+          "method": "Original technical documentation opened and distortion section read"
+        }
+      ],
+      "crossGrading": null,
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -3457,7 +5016,44 @@
           "accessed_at": "2026-10-10"
         }
       ],
-      "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "sourceVerification": "TARGETED_V2_FACT_CHECKED",
+      "verifiedSources": [
+        {
+          "numbers": [
+            55,
+            56
+          ],
+          "url": "https://pro.arcgis.com/en/pro-app/3.3/help/mapping/properties/mercator.htm",
+          "finding": "Mercator conserve localement les angles ; ses superficies se déforment davantage vers les pôles.",
+          "method": "Original technical documentation opened and distortion section read"
+        }
+      ],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "Mercator",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "les angles",
+            "accepted": false
+          },
+          {
+            "answer": "angles",
+            "accepted": false
+          },
+          {
+            "answer": "la conformité",
+            "accepted": false
+          },
+          {
+            "answer": "conformité",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -3470,7 +5066,7 @@
       "nodeSlug": "risques-naturels-vulnerabilite",
       "domain": "Géographie",
       "reason": "BOOLEAN_TRUTH_CHANGE",
-      "category": "CHANGED_ASSERTION_AND_TRUTH",
+      "category": "LOGICAL_INVERSION_WITH_CHANGED_ASSERTION",
       "before": {
         "interactionId": "1e3a802c-74ef-4600-bd98-392965501810",
         "knowledgeNodeId": "7824152e-e145-473d-989a-3ea9525b95bd",
@@ -3518,7 +5114,18 @@
           "accessed_at": "2026-10-10"
         }
       ],
-      "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "sourceVerification": "TARGETED_V2_FACT_CHECKED",
+      "verifiedSources": [
+        {
+          "numbers": [
+            57
+          ],
+          "url": "https://www.undrr.org/terminology/vulnerability",
+          "finding": "La vulnérabilité dépend de facteurs physiques, sociaux, économiques et environnementaux ; un même aléa ne garantit pas les mêmes dégâts.",
+          "method": "Primary definition opened; comparison between cities is an inference"
+        }
+      ],
+      "crossGrading": null,
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -3586,7 +5193,35 @@
           "accessed_at": "2026-10-10"
         }
       ],
-      "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "sourceVerification": "TARGETED_V2_FACT_CHECKED",
+      "verifiedSources": [
+        {
+          "numbers": [
+            58
+          ],
+          "url": "https://www.undrr.org/terminology/exposure",
+          "finding": "L’exposition est la présence de personnes ou de biens dans des zones soumises à l’aléa.",
+          "method": "Primary definition opened and read"
+        }
+      ],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "Aléa",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "exposition",
+            "accepted": false
+          },
+          {
+            "answer": "l’exposition",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -3645,6 +5280,33 @@
         }
       ],
       "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "verifiedSources": [],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "Révolution haïtienne",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "Haïti",
+            "accepted": false
+          },
+          {
+            "answer": "Haiti",
+            "accepted": false
+          },
+          {
+            "answer": "la république d’Haïti",
+            "accepted": false
+          },
+          {
+            "answer": "République d’Haïti",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -3717,6 +5379,41 @@
         }
       ],
       "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "verifiedSources": [],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "Macédoine",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "Empire perse",
+            "accepted": false
+          },
+          {
+            "answer": "l’Empire perse",
+            "accepted": false
+          },
+          {
+            "answer": "Perse",
+            "accepted": false
+          },
+          {
+            "answer": "la Perse",
+            "accepted": false
+          },
+          {
+            "answer": "empire achéménide",
+            "accepted": false
+          },
+          {
+            "answer": "l’empire achéménide",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -3786,6 +5483,29 @@
         }
       ],
       "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "verifiedSources": [],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "Odoacre",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "476",
+            "accepted": false
+          },
+          {
+            "answer": "en 476",
+            "accepted": false
+          },
+          {
+            "answer": "quatre cent soixante-seize",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -3844,6 +5564,33 @@
         }
       ],
       "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "verifiedSources": [],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "Traité de Maastricht",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "traités de Rome",
+            "accepted": false
+          },
+          {
+            "answer": "les traités de Rome",
+            "accepted": false
+          },
+          {
+            "answer": "traité de Rome",
+            "accepted": false
+          },
+          {
+            "answer": "le traité de Rome",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -3906,6 +5653,25 @@
         }
       ],
       "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "verifiedSources": [],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "Décolonisation",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "Inde",
+            "accepted": false
+          },
+          {
+            "answer": "l’Inde",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -3984,6 +5750,65 @@
         }
       ],
       "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "verifiedSources": [],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "Directe",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "femmes",
+            "accepted": false
+          },
+          {
+            "answer": "les femmes",
+            "accepted": false
+          },
+          {
+            "answer": "femme",
+            "accepted": false
+          },
+          {
+            "answer": "esclaves",
+            "accepted": false
+          },
+          {
+            "answer": "les esclaves",
+            "accepted": false
+          },
+          {
+            "answer": "personnes esclavisées",
+            "accepted": false
+          },
+          {
+            "answer": "étrangers",
+            "accepted": false
+          },
+          {
+            "answer": "les étrangers",
+            "accepted": false
+          },
+          {
+            "answer": "étrangers résidents",
+            "accepted": false
+          },
+          {
+            "answer": "métèques",
+            "accepted": false
+          },
+          {
+            "answer": "les métèques",
+            "accepted": false
+          },
+          {
+            "answer": "métèque",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -4058,6 +5883,49 @@
         }
       ],
       "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "verifiedSources": [],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "Constantinople",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "Constantin",
+            "accepted": false
+          },
+          {
+            "answer": "Constantin Ier",
+            "accepted": false
+          },
+          {
+            "answer": "Constantin I",
+            "accepted": false
+          },
+          {
+            "answer": "Constantin 1er",
+            "accepted": false
+          },
+          {
+            "answer": "Constantin le Grand",
+            "accepted": false
+          },
+          {
+            "answer": "Constantin premier",
+            "accepted": false
+          },
+          {
+            "answer": "l’empereur Constantin",
+            "accepted": false
+          },
+          {
+            "answer": "constantin 1er",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -4130,6 +5998,41 @@
         }
       ],
       "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "verifiedSources": [],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "Mouvement des non-alignés",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "Union soviétique",
+            "accepted": false
+          },
+          {
+            "answer": "l’Union soviétique",
+            "accepted": false
+          },
+          {
+            "answer": "URSS",
+            "accepted": false
+          },
+          {
+            "answer": "l’URSS",
+            "accepted": false
+          },
+          {
+            "answer": "Union des républiques socialistes soviétiques",
+            "accepted": false
+          },
+          {
+            "answer": "l’Union des républiques socialistes soviétiques",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -4204,6 +6107,49 @@
         }
       ],
       "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "verifiedSources": [],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "Salamine",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "Empire perse",
+            "accepted": false
+          },
+          {
+            "answer": "l’Empire perse",
+            "accepted": false
+          },
+          {
+            "answer": "les Perses",
+            "accepted": false
+          },
+          {
+            "answer": "la Perse",
+            "accepted": false
+          },
+          {
+            "answer": "Perse",
+            "accepted": false
+          },
+          {
+            "answer": "Perses",
+            "accepted": false
+          },
+          {
+            "answer": "Empire achéménide",
+            "accepted": false
+          },
+          {
+            "answer": "l’Empire achéménide",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -4271,6 +6217,45 @@
         }
       ],
       "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "verifiedSources": [],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "Édit de Nantes",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "Henri IV",
+            "accepted": false
+          },
+          {
+            "answer": "Henri 4",
+            "accepted": false
+          },
+          {
+            "answer": "Henri quatre",
+            "accepted": false
+          },
+          {
+            "answer": "Henri de Navarre",
+            "accepted": false
+          },
+          {
+            "answer": "Henry IV",
+            "accepted": false
+          },
+          {
+            "answer": "le roi Henri IV",
+            "accepted": false
+          },
+          {
+            "answer": "henri 4",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -4336,6 +6321,45 @@
         }
       ],
       "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "verifiedSources": [],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "Gonaïves",
+            "accepted": false
+          },
+          {
+            "answer": "à Gonaïves",
+            "accepted": false
+          },
+          {
+            "answer": "aux Gonaïves",
+            "accepted": false
+          },
+          {
+            "answer": "les Gonaïves",
+            "accepted": false
+          },
+          {
+            "answer": "la ville de Gonaïves",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "Haïti",
+            "accepted": false
+          },
+          {
+            "answer": "la république d’Haïti",
+            "accepted": false
+          },
+          {
+            "answer": "république d’Haïti",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -4393,6 +6417,37 @@
         }
       ],
       "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "verifiedSources": [],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "800 ans",
+            "accepted": false
+          },
+          {
+            "answer": "huit siècles",
+            "accepted": false
+          },
+          {
+            "answer": "environ 800 ans",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "Inde",
+            "accepted": false
+          },
+          {
+            "answer": "en Inde",
+            "accepted": false
+          },
+          {
+            "answer": "l’Inde",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -4470,6 +6525,37 @@
         }
       ],
       "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "verifiedSources": [],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "Stabilité relative",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "Auguste",
+            "accepted": false
+          },
+          {
+            "answer": "Augustus",
+            "accepted": false
+          },
+          {
+            "answer": "Octave",
+            "accepted": false
+          },
+          {
+            "answer": "Octavien",
+            "accepted": false
+          },
+          {
+            "answer": "l’empereur Auguste",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -4534,6 +6620,33 @@
         }
       ],
       "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "verifiedSources": [],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "Guerre totale",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "poilus",
+            "accepted": false
+          },
+          {
+            "answer": "les poilus",
+            "accepted": false
+          },
+          {
+            "answer": "poilu",
+            "accepted": false
+          },
+          {
+            "answer": "un poilu",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -4597,6 +6710,29 @@
         }
       ],
       "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "verifiedSources": [],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "Humanisme",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "Italie",
+            "accepted": false
+          },
+          {
+            "answer": "l’Italie",
+            "accepted": false
+          },
+          {
+            "answer": "en Italie",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -4667,6 +6803,33 @@
         }
       ],
       "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "verifiedSources": [],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "Consuls",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "Sénat",
+            "accepted": false
+          },
+          {
+            "answer": "le Sénat",
+            "accepted": false
+          },
+          {
+            "answer": "Sénat romain",
+            "accepted": false
+          },
+          {
+            "answer": "le Sénat romain",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -4725,6 +6888,33 @@
         }
       ],
       "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "verifiedSources": [],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "Machine à vapeur",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "charbon",
+            "accepted": false
+          },
+          {
+            "answer": "le charbon",
+            "accepted": false
+          },
+          {
+            "answer": "houille",
+            "accepted": false
+          },
+          {
+            "answer": "la houille",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -4782,6 +6972,37 @@
         }
       ],
       "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "verifiedSources": [],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "car il s’agissait d’un réseau de routes",
+            "accepted": false
+          },
+          {
+            "answer": "parce qu’il s’agissait d’un réseau de routes",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "Chine",
+            "accepted": false
+          },
+          {
+            "answer": "la Chine",
+            "accepted": false
+          },
+          {
+            "answer": "de Chine",
+            "accepted": false
+          },
+          {
+            "answer": "de la Chine",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -4853,6 +7074,37 @@
         }
       ],
       "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "verifiedSources": [],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "Traité de Versailles",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "Société des Nations",
+            "accepted": false
+          },
+          {
+            "answer": "la Société des Nations",
+            "accepted": false
+          },
+          {
+            "answer": "SDN",
+            "accepted": false
+          },
+          {
+            "answer": "la SDN",
+            "accepted": false
+          },
+          {
+            "answer": "League of Nations",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -4927,6 +7179,25 @@
         }
       ],
       "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "verifiedSources": [],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "Préfet",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "maire",
+            "accepted": false
+          },
+          {
+            "answer": "le maire",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -4939,7 +7210,7 @@
       "nodeSlug": "chef-etat-chef-gouvernement",
       "domain": "Politique & Institutions",
       "reason": "BOOLEAN_TRUTH_CHANGE",
-      "category": "CHANGED_ASSERTION_AND_TRUTH",
+      "category": "LOGICAL_INVERSION_WITH_CHANGED_ASSERTION",
       "before": {
         "interactionId": "7ff8c2ba-3034-47f6-9200-dc86f51e9d97",
         "knowledgeNodeId": "e85c871d-98ee-4c1b-9138-4dce7ca66aa4",
@@ -4981,7 +7252,19 @@
           "accessed_at": "2026-10-10"
         }
       ],
-      "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "sourceVerification": "TARGETED_V2_FACT_CHECKED",
+      "verifiedSources": [
+        {
+          "numbers": [
+            79,
+            80
+          ],
+          "url": "https://qpc360.conseil-constitutionnel.fr/constitution-4-octobre-1958",
+          "finding": "L’article 21 attribue la direction de l’action du Gouvernement au Premier ministre.",
+          "method": "Official indexed article; direct opening failed"
+        }
+      ],
+      "crossGrading": null,
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -5044,7 +7327,40 @@
           "accessed_at": "2026-10-10"
         }
       ],
-      "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "sourceVerification": "TARGETED_V2_FACT_CHECKED",
+      "verifiedSources": [
+        {
+          "numbers": [
+            79,
+            80
+          ],
+          "url": "https://qpc360.conseil-constitutionnel.fr/constitution-4-octobre-1958",
+          "finding": "L’article 21 attribue la direction de l’action du Gouvernement au Premier ministre.",
+          "method": "Official indexed article; direct opening failed"
+        }
+      ],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "Chef du gouvernement",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "21",
+            "accepted": false
+          },
+          {
+            "answer": "article 21",
+            "accepted": false
+          },
+          {
+            "answer": "l'article 21",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -5057,7 +7373,7 @@
       "nodeSlug": "collectivites-territoriales-competences",
       "domain": "Politique & Institutions",
       "reason": "BOOLEAN_TRUTH_CHANGE",
-      "category": "CHANGED_ASSERTION_AND_TRUTH",
+      "category": "LOGICAL_INVERSION_WITH_CHANGED_ASSERTION",
       "before": {
         "interactionId": "5e4cafcf-95f8-42ba-83b7-07fa1a1bf5b2",
         "knowledgeNodeId": "77853193-8d76-4254-95a6-3b83b87095a5",
@@ -5099,7 +7415,19 @@
           "accessed_at": "2026-10-10"
         }
       ],
-      "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "sourceVerification": "TARGETED_V2_FACT_CHECKED",
+      "verifiedSources": [
+        {
+          "numbers": [
+            81,
+            82
+          ],
+          "url": "https://www.collectivites-locales.gouv.fr/animer-les-territoires/services-la-population/les-services-publics-locaux/action-sociale-et-sante",
+          "finding": "Le CCAS intervient dans l’action sociale communale, qui n’est pas exclue par les compétences du département.",
+          "method": "Official indexed text and page opened"
+        }
+      ],
+      "crossGrading": null,
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -5163,7 +7491,44 @@
           "accessed_at": "2026-10-10"
         }
       ],
-      "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "sourceVerification": "TARGETED_V2_FACT_CHECKED",
+      "verifiedSources": [
+        {
+          "numbers": [
+            81,
+            82
+          ],
+          "url": "https://www.collectivites-locales.gouv.fr/animer-les-territoires/services-la-population/les-services-publics-locaux/action-sociale-et-sante",
+          "finding": "Le CCAS intervient dans l’action sociale communale, qui n’est pas exclue par les compétences du département.",
+          "method": "Official indexed text and page opened"
+        }
+      ],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "Département",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "CCAS",
+            "accepted": false
+          },
+          {
+            "answer": "le CCAS",
+            "accepted": false
+          },
+          {
+            "answer": "centre communal d'action sociale",
+            "accepted": false
+          },
+          {
+            "answer": "centre communal d’action sociale",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -5245,6 +7610,29 @@
         }
       ],
       "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "verifiedSources": [],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "Constitution",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "Déclaration des droits de l'homme et du citoyen",
+            "accepted": false
+          },
+          {
+            "answer": "Déclaration des droits de l’homme et du citoyen",
+            "accepted": false
+          },
+          {
+            "answer": "DDHC",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -5300,6 +7688,21 @@
         }
       ],
       "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "verifiedSources": [],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "Corruption",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "Transparency International",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -5312,7 +7715,7 @@
       "nodeSlug": "decentralisation-deconcentration",
       "domain": "Politique & Institutions",
       "reason": "BOOLEAN_TRUTH_CHANGE",
-      "category": "CHANGED_ASSERTION_AND_TRUTH",
+      "category": "LOGICAL_INVERSION_WITH_CHANGED_ASSERTION",
       "before": {
         "interactionId": "09b92350-4d0f-4f2b-bbc3-60c2d554b07b",
         "knowledgeNodeId": "c2377646-85a6-426e-9420-02cb20f1f48f",
@@ -5367,6 +7770,8 @@
         }
       ],
       "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "verifiedSources": [],
+      "crossGrading": null,
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -5441,6 +7846,25 @@
         }
       ],
       "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "verifiedSources": [],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "Décentralisation",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "déconcentration",
+            "accepted": false
+          },
+          {
+            "answer": "la déconcentration",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -5453,7 +7877,7 @@
       "nodeSlug": "democratie-representative-principes",
       "domain": "Politique & Institutions",
       "reason": "BOOLEAN_TRUTH_CHANGE",
-      "category": "CHANGED_ASSERTION_AND_TRUTH",
+      "category": "LOGICAL_INVERSION_WITH_CHANGED_ASSERTION",
       "before": {
         "interactionId": "39225e9c-91eb-4dbf-9557-aa89c62f502d",
         "knowledgeNodeId": "df05ae47-3d9f-4f08-b57c-4bdd58b34f47",
@@ -5496,6 +7920,8 @@
         }
       ],
       "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "verifiedSources": [],
+      "crossGrading": null,
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -5563,6 +7989,45 @@
         }
       ],
       "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "verifiedSources": [],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "Démocratie représentative",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "élections",
+            "accepted": false
+          },
+          {
+            "answer": "les élections",
+            "accepted": false
+          },
+          {
+            "answer": "élection",
+            "accepted": false
+          },
+          {
+            "answer": "l'élection",
+            "accepted": false
+          },
+          {
+            "answer": "vote",
+            "accepted": false
+          },
+          {
+            "answer": "le vote",
+            "accepted": false
+          },
+          {
+            "answer": "suffrage",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -5575,7 +8040,7 @@
       "nodeSlug": "droit-international-traite-coutume",
       "domain": "Politique & Institutions",
       "reason": "BOOLEAN_TRUTH_CHANGE",
-      "category": "CHANGED_ASSERTION_AND_TRUTH",
+      "category": "LOGICAL_INVERSION_WITH_CHANGED_ASSERTION",
       "before": {
         "interactionId": "2d92e303-907d-493d-b570-dcb58d75ea2d",
         "knowledgeNodeId": "6f15ef85-c634-4595-956c-335a1a104615",
@@ -5617,7 +8082,19 @@
           "accessed_at": "2026-10-10"
         }
       ],
-      "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "sourceVerification": "TARGETED_V2_FACT_CHECKED",
+      "verifiedSources": [
+        {
+          "numbers": [
+            89,
+            90
+          ],
+          "url": "https://www.icj-cij.org/statute",
+          "finding": "L’article 38 vise notamment les traités et la pratique générale acceptée comme du droit : la seule répétition ne suffit pas.",
+          "method": "Official indexed statute; direct opening failed"
+        }
+      ],
+      "crossGrading": null,
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -5680,7 +8157,40 @@
           "accessed_at": "2026-10-10"
         }
       ],
-      "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "sourceVerification": "TARGETED_V2_FACT_CHECKED",
+      "verifiedSources": [
+        {
+          "numbers": [
+            89,
+            90
+          ],
+          "url": "https://www.icj-cij.org/statute",
+          "finding": "L’article 38 vise notamment les traités et la pratique générale acceptée comme du droit : la seule répétition ne suffit pas.",
+          "method": "Official indexed statute; direct opening failed"
+        }
+      ],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "Coutume",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "38",
+            "accepted": false
+          },
+          {
+            "answer": "article 38",
+            "accepted": false
+          },
+          {
+            "answer": "l'article 38",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -5749,6 +8259,25 @@
         }
       ],
       "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "verifiedSources": [],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "État de droit",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "sécurité juridique",
+            "accepted": false
+          },
+          {
+            "answer": "la sécurité juridique",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
@@ -5807,6 +8336,41 @@
         }
       ],
       "sourceVerification": "CATALOG_REFERENCES_NOT_REOPENED_FOR_THIS_DECISION",
+      "verifiedSources": [],
+      "crossGrading": {
+        "oldAnswersAgainstV2": [
+          {
+            "answer": "un mécanisme réactionnel",
+            "accepted": false
+          },
+          {
+            "answer": "mécanisme réactionnel alternatif",
+            "accepted": false
+          },
+          {
+            "answer": "une voie réactionnelle alternative",
+            "accepted": false
+          }
+        ],
+        "newAnswersAgainstV1": [
+          {
+            "answer": "catalyseur",
+            "accepted": false
+          },
+          {
+            "answer": "un catalyseur",
+            "accepted": false
+          },
+          {
+            "answer": "catalyseurs",
+            "accepted": false
+          },
+          {
+            "answer": "un agent catalytique",
+            "accepted": false
+          }
+        ]
+      },
       "historicalRisk": "Une ancienne présentation corrigée avec la nouvelle solution peut changer de résultat. Conserver l’ancienne version ; ne jamais recalculer les tentatives.",
       "proposedDecision": "PUBLISH_AS_NEW_IMMUTABLE_VERSION_ONLY",
       "humanApproval": null,
