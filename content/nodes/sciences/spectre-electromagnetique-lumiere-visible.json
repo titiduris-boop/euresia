@@ -31,52 +31,53 @@
       "slug": "spectre-visible-position-qcm",
       "type": "QCM",
       "difficulty": 3,
-      "prompt": "Quelle part du spectre électromagnétique correspond à la lumière visible ?",
+      "prompt": "Entre les ondes radio et les rayons gamma, quelle place occupe la lumière que nos yeux perçoivent ?",
       "options": [
         {
           "id": "a",
-          "text": "Une petite bande de longueurs d'onde"
+          "text": "Une petite bande de longueurs d’onde"
         },
         {
           "id": "b",
-          "text": "La totalité du spectre"
+          "text": "Tout le spectre sauf les ondes radio"
         },
         {
           "id": "c",
-          "text": "Uniquement les rayons gamma"
+          "text": "La même bande que les rayons X"
         },
         {
           "id": "d",
-          "text": "Uniquement les ondes radio"
+          "text": "La même bande que les micro-ondes"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "La lumière visible n'est qu'une petite bande du spectre électromagnétique, détectable par l'œil humain."
+      "correction": "Une petite bande de longueurs d’onde. Nos yeux ne détectent qu’une partie du spectre électromagnétique."
     },
     {
       "slug": "spectre-visible-oeil-vf",
       "type": "TRUE_FALSE",
       "difficulty": 3,
-      "prompt": "L'œil humain peut normalement voir l'ensemble du spectre électromagnétique.",
+      "prompt": "Un œil humain peut voir directement les infrarouges émis par un objet tiède.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. L'œil humain ne détecte qu'une petite région du spectre, appelée lumière visible."
+      "correction": "Faux. Il faut un capteur adapté, comme celui d’une caméra thermique, pour détecter ce rayonnement."
     },
     {
       "slug": "spectre-visible-couleur-courte-short",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Dans le visible, quelle couleur se situe vers les longueurs d'onde les plus courtes ?",
+      "prompt": "Parmi les couleurs de l’arc-en-ciel, laquelle correspond aux longueurs d’onde les plus courtes ?",
       "solution": {
         "accepted_answers": [
           "violet",
-          "le violet"
+          "le violet",
+          "violette"
         ]
       },
-      "correction": "Le violet se situe vers les longueurs d'onde visibles les plus courtes, alors que le rouge est vers les plus longues."
+      "correction": "Le violet. Dans le visible, ses longueurs d’onde sont plus courtes que celles du rouge."
     }
   ],
   "key_points": [

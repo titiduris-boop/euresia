@@ -30,52 +30,55 @@
       "slug": "shoah-genocide-nazi-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Comment appelle-t-on le génocide des Juifs d’Europe commis par les nazis et leurs collaborateurs ?",
+      "prompt": "Quelle population les nazis et leurs collaborateurs cherchent-ils à exterminer dans la Shoah ?",
       "options": [
         {
           "id": "a",
-          "text": "Apartheid"
+          "text": "Les Roms et les Sinti"
         },
         {
           "id": "b",
-          "text": "Guerre froide"
+          "text": "Les prisonniers de guerre soviétiques"
         },
         {
           "id": "c",
-          "text": "Shoah"
+          "text": "Les Juifs d’Europe"
         },
         {
           "id": "d",
-          "text": "Décolonisation"
+          "text": "Les opposants politiques allemands"
         }
       ],
       "solution": {
         "correct_option_id": "c"
       },
-      "correction": "Réponse attendue : Shoah. La persécution évolue de l’exclusion et de la dépossession aux fusillades de masse et aux centres de mise à mort. Environ six millions de Juifs sont assassinés. D’autres groupes sont aussi persécutés et tués par le régime nazi, selon des politiques distinctes."
+      "correction": "Les Juifs d’Europe. La Shoah désigne leur génocide ; le régime nazi persécute et tue aussi d’autres groupes selon des politiques distinctes."
     },
     {
       "slug": "shoah-genocide-nazi-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "La Shoah est le génocide des Juifs d’Europe commis par les nazis et leurs collaborateurs pendant la Seconde Guerre mondiale.",
+      "prompt": "Environ six millions de Juifs sont assassinés pendant la Shoah.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. La persécution évolue de l’exclusion et de la dépossession aux fusillades de masse et aux centres de mise à mort. Environ six millions de Juifs sont assassinés. D’autres groupes sont aussi persécutés et tués par le régime nazi, selon des politiques distinctes."
+      "correction": "Vrai. Ce bilan englobe notamment les victimes des fusillades de masse et des centres de mise à mort."
     },
     {
       "slug": "shoah-genocide-nazi-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel nom désigne le génocide des Juifs d’Europe commis par les nazis et leurs collaborateurs ?",
+      "prompt": "Quel nom hébreu, couramment utilisé en français, désigne le génocide des Juifs d’Europe par les nazis et leurs collaborateurs ?",
       "solution": {
         "accepted_answers": [
-          "Shoah"
+          "Shoah",
+          "la Shoah",
+          "Choa",
+          "la Choa"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Shoah. La persécution évolue de l’exclusion et de la dépossession aux fusillades de masse et aux centres de mise à mort. Environ six millions de Juifs sont assassinés. D’autres groupes sont aussi persécutés et tués par le régime nazi, selon des politiques distinctes."
+      "correction": "La Shoah. Le mot signifie « catastrophe » en hébreu ; le terme Holocauste désigne aussi ce génocide."
     }
   ],
   "editorial_review": {

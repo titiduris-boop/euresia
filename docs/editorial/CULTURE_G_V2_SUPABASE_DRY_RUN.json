@@ -1,0 +1,8291 @@
+{
+  "schemaVersion": 1,
+  "mode": "READ_ONLY_NO_WRITES",
+  "snapshotMode": "CONSISTENT_SINGLE_STATEMENT_INPUT",
+  "project": "ishxjyxupdjooiundlfq",
+  "gitCommit": "50c533a67a64f0e9d567097127b412df3fafc82e",
+  "createdAt": "2026-10-13T13:53:45.124331+00:00",
+  "counts": {
+    "domains": 7,
+    "themes": 140,
+    "chapters": 210,
+    "knowledge_nodes": 320,
+    "knowledge_node_sources": 445,
+    "interactions": 923,
+    "interaction_solutions": 923,
+    "missions": 301,
+    "mission_steps": 1204
+  },
+  "expected": {
+    "nodes": 300,
+    "interactions": 900
+  },
+  "creates": [],
+  "nodeUpdates": [],
+  "interactionUpdates": [
+    {
+      "slug": "allegorie-caverne-platon-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "allegorie-caverne-platon-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "allegorie-caverne-platon-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "angkor-ville-temples-hydraulique-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "angkor-ville-temples-hydraulique-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "angkor-ville-temples-hydraulique-short",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "architecture-gothique-caracteristiques-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "architecture-gothique-caracteristiques-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "architecture-gothique-caracteristiques-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "arcs-voutes-architecture-romaine-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "arcs-voutes-architecture-romaine-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "arcs-voutes-architecture-romaine-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "art-conceptuel-idee-oeuvre-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "art-conceptuel-idee-oeuvre-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "art-conceptuel-idee-oeuvre-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "brecht-distanciation-theatrale-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "brecht-distanciation-theatrale-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "brecht-distanciation-theatrale-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "chanson-de-geste-roland-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "chanson-de-geste-roland-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "chanson-de-geste-roland-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "chinua-achebe-roman-postcolonial-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "chinua-achebe-roman-postcolonial-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "chinua-achebe-roman-postcolonial-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "cinema-bollywood-industrie-codes-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "cinema-bollywood-industrie-codes-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "cinema-bollywood-industrie-codes-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "clair-obscur-peinture-baroque-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "clair-obscur-peinture-baroque-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "clair-obscur-peinture-baroque-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "composantes-opera-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "composantes-opera-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "composantes-opera-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "courant-conscience-definition-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "courant-conscience-modernisme-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "courant-conscience-woolf-short",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "cubisme-artistes-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "cubisme-point-vue-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "cubisme-braque-short",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "dante-divine-comedie-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "dante-divine-comedie-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "dante-divine-comedie-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "dostoievski-roman-psychologique-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "dostoievski-roman-psychologique-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "dostoievski-roman-psychologique-reponse-courte",
+      "fields": [
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "estampe-japonaise-ukiyo-e-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "estampe-japonaise-ukiyo-e-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "estampe-japonaise-ukiyo-e-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "fugue-voix-sujet-musical-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "fugue-voix-sujet-musical-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "fugue-voix-sujet-musical-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "gamelan-indonesien-rythmes-instruments-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "gamelan-indonesien-rythmes-instruments-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "gamelan-indonesien-rythmes-instruments-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "grande-mosquee-djenne-architecture-terre-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "grande-mosquee-djenne-architecture-terre-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "grande-mosquee-djenne-architecture-terre-short",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "grande-vague-hokusai-estampe-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "grande-vague-hokusai-estampe-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "grande-vague-hokusai-estampe-short",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "impressionnisme-caracteristique-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "impressionnisme-academique-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "impressionnisme-mouvement-short",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "leonard-de-vinci-renaissance-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "leonard-de-vinci-renaissance-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "leonard-de-vinci-renaissance-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "mahabharata-epopee-indienne-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "mahabharata-epopee-indienne-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "mahabharata-epopee-indienne-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "masques-fonctions-societes-africaines-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "masques-fonctions-societes-africaines-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "masques-fonctions-societes-africaines-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "moliere-comedie-caractere-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "moliere-comedie-caractere-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "moliere-comedie-caractere-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "montage-langage-cinematographique-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "montage-langage-cinematographique-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "montage-langage-cinematographique-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "motifs-geometriques-art-islamique-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "motifs-geometriques-art-islamique-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "motifs-geometriques-art-islamique-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "beethoven9-premiere-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "beethoven9-choeur-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "beethoven9-poete-short",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "nuit-etoilee-artiste",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "nuit-etoilee-1889",
+      "fields": [
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "nuit-etoilee-saint-remy",
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "slug": "odyssee-heros-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "odyssee-retour-ithaque-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "odyssee-auteur-short",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "ordres-architecturaux-grecs-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "ordres-architecturaux-grecs-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "ordres-architecturaux-grecs-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "jazz-ville-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "jazz-blues-ragtime-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "jazz-siecle-short",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "periodes-musique-classique-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "periodes-musique-classique-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "periodes-musique-classique-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "perspective-point-fuite-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "perspective-profondeur-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "perspective-brunelleschi-short",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "lumiere-date-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "lumiere-seuls-inventeurs-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "lumiere-appareil-short",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "racines-blues-histoire-musicale-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "racines-blues-histoire-musicale-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "racines-blues-histoire-musicale-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "renaissance-humanisme-redecouverte-antiquite-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "renaissance-humanisme-redecouverte-antiquite-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "renaissance-humanisme-redecouverte-antiquite-short",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "surrealisme-inconscient-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "surrealisme-inconscient-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "surrealisme-inconscient-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "sxsw-origine",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "sxsw-ajout-film-interactive",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "sxsw-origine-musique",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "theatre-nogaku-noh-kyogen-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "theatre-nogaku-noh-kyogen-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "theatre-nogaku-noh-kyogen-short",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "toy-story-1995",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "toy-story-pixar",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "toy-story-animation-ordinateur",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "tragedie-grecque-conventions-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "tragedie-grecque-conventions-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "tragedie-grecque-conventions-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "unesco-protection-patrimoine-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "unesco-protection-patrimoine-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "unesco-protection-patrimoine-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "wayang-theatre-ombres-indonesie-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "wayang-theatre-ombres-indonesie-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "wayang-theatre-ombres-indonesie-short",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "actions-obligations-differences-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "actions-obligations-differences-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "actions-obligations-differences-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "asymetrie-information-marches-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "asymetrie-information-marches-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "asymetrie-information-marches-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "avantage-comparatif-specialisation-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "avantage-comparatif-specialisation-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "avantage-comparatif-specialisation-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "avantage-comparatif-relatif-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "avantage-comparatif-absolu-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "avantage-comparatif-economiste-short",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "balance-commerciale-balance-paiements-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "balance-commerciale-balance-paiements-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "balance-commerciale-balance-paiements-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "banque-centrale-politique-monetaire-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "banque-centrale-politique-monetaire-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "banque-centrale-politique-monetaire-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "bien-public-non-rival-non-excluable-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "bien-public-non-rival-non-excluable-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "bien-public-non-rival-non-excluable-short",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "biens-publics-rivalite-exclusion-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "biens-publics-rivalite-exclusion-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "biens-publics-rivalite-exclusion-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "chomage-structurel-conjoncturel-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "chomage-structurel-conjoncturel-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "chomage-structurel-conjoncturel-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "concurrence-parfaite-modele-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "concurrence-parfaite-modele-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "concurrence-parfaite-modele-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "cout-marginal-unite-supplementaire-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "cout-marginal-unite-supplementaire-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "cout-marginal-unite-supplementaire-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "cout-opportunite-meilleure-alternative-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "cout-opportunite-meilleure-alternative-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "cout-opportunite-meilleure-alternative-short",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "croissance-developpement-difference-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "croissance-developpement-difference-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "croissance-developpement-difference-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "croissance-extensive-intensive-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "croissance-extensive-intensive-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "croissance-extensive-intensive-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "cycle-economique-recession-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "cycle-economique-recession-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "cycle-economique-recession-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "deficit-public-dette-publique-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "deficit-public-dette-publique-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "deficit-public-dette-publique-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "elasticite-prix-demande-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "elasticite-prix-demande-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "elasticite-prix-demande-short",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "externalite-effet-hors-marche-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "externalite-effet-hors-marche-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "externalite-effet-hors-marche-short",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "externalites-couts-sociaux-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "externalites-couts-sociaux-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "externalites-couts-sociaux-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "impot-progressif-taux-moyen-revenu-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "impot-progressif-taux-moyen-revenu-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "impot-progressif-taux-moyen-revenu-short",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "impots-directs-indirects-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "impots-directs-indirects-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "impots-directs-indirects-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "inflation-mesure-pouvoir-achat-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "inflation-mesure-pouvoir-achat-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "inflation-mesure-pouvoir-achat-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "inflation-pouvoir-achat-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "inflation-tous-prix-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "inflation-concept-short",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "interets-composes-definition-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "interets-composes-temps-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "interets-composes-nom-short",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "mecanismes-panique-bancaire-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "mecanismes-panique-bancaire-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "mecanismes-panique-bancaire-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "monnaie-fonctions-confiance-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "monnaie-fonctions-confiance-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "monnaie-fonctions-confiance-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "monnaie-trois-fonctions-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "monnaie-trois-fonctions-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "monnaie-trois-fonctions-short",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "monopole-pouvoir-marche-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "monopole-pouvoir-marche-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "monopole-pouvoir-marche-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "offre-demande-equilibre-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "offre-demande-prix-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "offre-demande-vendeurs-short",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "offre-demande-travail-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "offre-demande-travail-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "offre-demande-travail-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "pib-definition-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "pib-bien-etre-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "pib-sigle-short",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "pret-taux-fixe-fonctionnement-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "pret-taux-fixe-fonctionnement-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "pret-taux-fixe-fonctionnement-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "productivite-horaire-valeur-ajoutee-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "progres-technique-productivite-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "progres-technique-productivite-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "progres-technique-productivite-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "risque-diversification-portefeuille-qcm",
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "slug": "risque-diversification-portefeuille-vrai-faux",
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "slug": "risque-diversification-portefeuille-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "role-banques-commerciales-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "role-banques-commerciales-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "role-banques-commerciales-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "salaire-brut-net-cout-travail-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "salaire-brut-net-cout-travail-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "salaire-brut-net-cout-travail-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "taux-chomage-population-active-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "taux-chomage-population-active-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "taux-chomage-population-active-short",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "taux-directeurs-effet-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "taux-directeurs-directs-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "taux-directeurs-institution-short",
+      "fields": [
+        "explanation"
+      ]
+    },
+    {
+      "slug": "taux-interet-nominal-reel-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "taux-interet-nominal-reel-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "taux-interet-nominal-reel-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "utilite-marginale-consommateur-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "utilite-marginale-consommateur-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "utilite-marginale-consommateur-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "valeur-ajoutee-chiffre-affaires-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "valeur-ajoutee-chiffre-affaires-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "valeur-ajoutee-chiffre-affaires-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "agriculture-intensive-agroecologie-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "agriculture-intensive-agroecologie-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "agriculture-intensive-agroecologie-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "bassin-versant-exutoire-commun-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "bassin-versant-exutoire-commun-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "bassin-versant-exutoire-commun-short",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "ring-fire-ocean-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "ring-fire-seismes-volcans-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "ring-fire-processus-short",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "circulation-thermohaline-oceanique-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "circulation-thermohaline-oceanique-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "circulation-thermohaline-oceanique-short",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "climat-meteo-difference-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "climat-meteo-difference-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "climat-meteo-difference-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "conteneurisation-commerce-mondial-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "conteneurisation-commerce-mondial-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "conteneurisation-commerce-mondial-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "courants-marins-thermohaline-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "courants-marins-thermohaline-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "courants-marins-thermohaline-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "desertification-causes-consequences-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "desertification-causes-consequences-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "desertification-causes-consequences-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "dorsale-medio-atlantique-divergence-plaques-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "dorsale-medio-atlantique-divergence-plaques-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "dorsale-medio-atlantique-divergence-plaques-short",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "effet-coriolis-hemispheres-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "effet-coriolis-hemispheres-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "effet-coriolis-hemispheres-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "el-nino-couplage-ocean-atmosphere-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "el-nino-couplage-ocean-atmosphere-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "el-nino-couplage-ocean-atmosphere-short",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "energie-renouvelable-mix-energetique-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "energie-renouvelable-mix-energetique-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "energie-renouvelable-mix-energetique-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "equateur-hemispheres-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "equateur-latitude-zero-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "equateur-nom-short",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "fleuves-transfrontaliers-enjeux-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "fleuves-transfrontaliers-enjeux-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "fleuves-transfrontaliers-enjeux-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "forets-deforestation-fragmentation-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "forets-deforestation-fragmentation-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "forets-deforestation-fragmentation-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "himalaya-plaques-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "himalaya-tectonique-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "himalaya-continent-short",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "frontieres-etats-trace-fonctions-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "frontieres-etats-trace-fonctions-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "frontieres-etats-trace-fonctions-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "inegalites-territoriales-acces-services-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "inegalites-territoriales-acces-services-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "inegalites-territoriales-acces-services-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "latitude-longitude-coordonnees-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "latitude-longitude-coordonnees-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "latitude-longitude-coordonnees-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "littoral-erosion-submersion-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "littoral-erosion-submersion-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "littoral-erosion-submersion-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "greenwich-longitude-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "greenwich-est-ouest-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "greenwich-ville-short",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "metropolisation-fonctions-commandement-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "metropolisation-fonctions-commandement-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "metropolisation-fonctions-commandement-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "migration-solde-migratoire-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "migration-solde-migratoire-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "migration-solde-migratoire-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "mondialisation-flux-reseaux-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "mondialisation-flux-reseaux-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "mondialisation-flux-reseaux-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "mousson-definition-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "mousson-pluie-seulement-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "mousson-contraste-short",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "nil-mer-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "nil-direction-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "nil-pays-embouchure-short",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "pacifique-plus-grand-bassin-oceanique-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "pacifique-plus-grand-bassin-oceanique-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "pacifique-plus-grand-bassin-oceanique-short",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "pib-par-habitant-limites-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "pib-par-habitant-limites-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "pib-par-habitant-limites-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "plaques-tectoniques-frontieres-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "plaques-tectoniques-frontieres-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "plaques-tectoniques-frontieres-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "projection-mercator-distortions-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "projection-mercator-distortions-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "projection-mercator-distortions-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "relief-erosion-sedimentation-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "relief-erosion-sedimentation-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "relief-erosion-sedimentation-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "ressources-minieres-enjeux-geopolitiques-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "ressources-minieres-enjeux-geopolitiques-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "ressources-minieres-enjeux-geopolitiques-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "ressources-renouvelables-non-renouvelables-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "ressources-renouvelables-non-renouvelables-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "ressources-renouvelables-non-renouvelables-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "risques-naturels-vulnerabilite-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "risques-naturels-vulnerabilite-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "risques-naturels-vulnerabilite-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "sahel-position-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "sahel-pays-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "sahel-desert-short",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "seismes-magnitude-intensite-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "seismes-magnitude-intensite-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "seismes-magnitude-intensite-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "tourisme-masse-impacts-territoires-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "tourisme-masse-impacts-territoires-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "tourisme-masse-impacts-territoires-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "transition-demographique-definition-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "transition-demographique-mortalite-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "transition-demographique-regime-final-short",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "urbanisation-etalement-urbain-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "urbanisation-etalement-urbain-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "urbanisation-etalement-urbain-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "urbanisation-geographie-humaine-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "urbanisation-geographie-humaine-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "urbanisation-geographie-humaine-short",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "volcans-types-eruptions-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "volcans-types-eruptions-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "volcans-types-eruptions-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "zones-economiques-exclusives-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "zones-economiques-exclusives-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "zones-economiques-exclusives-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "abolition-esclavage-atlantique-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "abolition-esclavage-atlantique-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "abolition-esclavage-atlantique-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "alexandre-grand-conquetes-heritage-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "alexandre-grand-conquetes-heritage-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "alexandre-grand-conquetes-heritage-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "constantinople-date-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "constantinople-byzance-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "constantinople-mehmet-short",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "chute-empire-romain-occident-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "chute-empire-romain-occident-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "chute-empire-romain-occident-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "mur-berlin-date-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "mur-berlin-reunification-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "mur-berlin-mois-short",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "hammurabi-babylone-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "hammurabi-code-moderne-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "hammurabi-roi-short",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "bandung-annee-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "bandung-colonialisme-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "bandung-pays-short",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "construction-europeenne-etapes-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "construction-europeenne-etapes-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "construction-europeenne-etapes-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "croisades-causes-consequences-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "croisades-causes-consequences-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "croisades-causes-consequences-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "declaration-droits-homme-1789-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "declaration-droits-homme-1789-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "declaration-droits-homme-1789-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "decolonisation-independance-processus-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "decolonisation-independance-processus-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "decolonisation-independance-processus-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "democratie-athenienne-limites-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "democratie-athenienne-limites-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "democratie-athenienne-limites-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "empire-byzantin-constantinople-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "empire-byzantin-constantinople-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "empire-byzantin-constantinople-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "empire-mongol-expansion-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "empire-mongol-expansion-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "empire-mongol-expansion-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "empire-romain-occident-476-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "empire-romain-occident-476-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "empire-romain-occident-476-short",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "guerre-froide-blocs-crises-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "guerre-froide-blocs-crises-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "guerre-froide-blocs-crises-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "guerres-mediques-grece-perse-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "guerres-mediques-grece-perse-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "guerres-mediques-grece-perse-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "guerres-religion-france-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "guerres-religion-france-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "guerres-religion-france-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "haiti-independance-1804-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "haiti-independance-1804-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "haiti-independance-1804-short",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "imprimerie-gutenberg-revolution-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "imprimerie-gutenberg-revolution-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "imprimerie-gutenberg-revolution-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "gutenberg-innovation-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "gutenberg-premiere-imprimerie-monde-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "gutenberg-ville-short",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "magna-carta-roi-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "magna-carta-roi-loi-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "magna-carta-annee-short",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "mansa-musa-pelerinage-mali-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "mansa-musa-pelerinage-mali-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "mansa-musa-pelerinage-mali-short",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "mesopotamie-premieres-villes-ecriture-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "mesopotamie-premieres-villes-ecriture-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "mesopotamie-premieres-villes-ecriture-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "monarchie-absolue-louis-xiv-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "monarchie-absolue-louis-xiv-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "monarchie-absolue-louis-xiv-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "nalanda-transmission-savoir-asie-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "nalanda-transmission-savoir-asie-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "nalanda-transmission-savoir-asie-short",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "neolithique-sedentarisation-agriculture-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "neolithique-sedentarisation-agriculture-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "neolithique-sedentarisation-agriculture-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "pax-romana-empire-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "pax-romana-empire-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "pax-romana-empire-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "pierre-rosette-hieroglyphes-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "pierre-rosette-hieroglyphes-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "pierre-rosette-hieroglyphes-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "premier-tour-monde-magellan",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "premier-tour-monde-elcano",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "premier-tour-monde-magellan-mort",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "premiere-guerre-mondiale-guerre-totale-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "premiere-guerre-mondiale-guerre-totale-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "premiere-guerre-mondiale-guerre-totale-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "premieres-villes-ecriture-mesopotamie-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "premieres-villes-ecriture-mesopotamie-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "premieres-villes-ecriture-mesopotamie-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "bastille-date-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "bastille-symbol-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "bastille-short",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "luther-theses-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "luther-indulgences-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "luther-annee-short",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "reforme-protestante-causes-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "reforme-protestante-causes-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "reforme-protestante-causes-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "renaissance-humanisme-imprimerie-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "renaissance-humanisme-imprimerie-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "renaissance-humanisme-imprimerie-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "republique-romaine-institutions-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "republique-romaine-institutions-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "republique-romaine-institutions-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "revolution-francaise-1789-causes-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "revolution-francaise-1789-causes-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "revolution-francaise-1789-causes-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "revolution-industrielle-charbon-usine-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "revolution-industrielle-charbon-usine-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "revolution-industrielle-charbon-usine-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "routes-soie-echanges-eurasiens-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "routes-soie-echanges-eurasiens-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "routes-soie-echanges-eurasiens-short",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "routes-soie-echanges-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "routes-soie-echanges-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "routes-soie-echanges-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "routes-transsahariennes-echanges-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "routes-transsahariennes-echanges-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "routes-transsahariennes-echanges-short",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "shoah-genocide-nazi-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "shoah-genocide-nazi-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "shoah-genocide-nazi-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "traite-tordesillas-1494-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "traite-tordesillas-1494-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "traite-tordesillas-1494-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "traite-versailles-ordre-europeen-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "traite-versailles-ordre-europeen-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "traite-versailles-ordre-europeen-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "administration-prefet-maire-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "administration-prefet-maire-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "administration-prefet-maire-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "assemblee-generale-onu-une-voix-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "assemblee-generale-onu-une-voix-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "assemblee-generale-onu-une-voix-short",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "chef-etat-chef-gouvernement-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "chef-etat-chef-gouvernement-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "chef-etat-chef-gouvernement-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "citoyennete-nationalite-droits-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "citoyennete-nationalite-droits-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "citoyennete-nationalite-droits-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "collectivites-territoriales-competences-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "collectivites-territoriales-competences-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "collectivites-territoriales-competences-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "commission-europeenne-propose-lois-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "commission-europeenne-propose-lois-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "commission-europeenne-propose-lois-short",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "conseil-municipal-affaires-commune-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "conseil-municipal-affaires-commune-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "conseil-municipal-affaires-commune-short",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "conseil-securite-onu-droit-veto-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "conseil-securite-onu-droit-veto-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "conseil-securite-onu-droit-veto-short",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "constitution-suprematie-normes-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "constitution-suprematie-normes-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "constitution-suprematie-normes-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "article61-moment-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "article61-60-deputes-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "article61-institution-short",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "convention-europeenne-droits-homme-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "convention-europeenne-droits-homme-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "convention-europeenne-droits-homme-short",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "corruption-transparence-integrite-publique-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "corruption-transparence-integrite-publique-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "corruption-transparence-integrite-publique-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "decentralisation-deconcentration-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "decentralisation-deconcentration-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "decentralisation-deconcentration-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "declaration-universelle-droits-homme-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "declaration-universelle-droits-homme-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "declaration-universelle-droits-homme-short",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "democratie-representative-principes-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "democratie-representative-principes-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "democratie-representative-principes-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "droit-international-traite-coutume-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "droit-international-traite-coutume-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "droit-international-traite-coutume-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "droits-fondamentaux-conventions-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "droits-fondamentaux-conventions-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "droits-fondamentaux-conventions-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "etat-de-droit-principes-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "etat-de-droit-principes-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "etat-de-droit-principes-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "etat-unitaire-etat-federal-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "etat-unitaire-etat-federal-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "etat-unitaire-etat-federal-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "article20-gouvernement-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "article20-responsable-parlement-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "article20-numero-short",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "habeas-corpus-controle-detention-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "habeas-corpus-controle-detention-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "habeas-corpus-controle-detention-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "justice-judiciaire-administrative-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "justice-judiciaire-administrative-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "justice-judiciaire-administrative-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "liberte-presse-pluralisme-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "liberte-presse-pluralisme-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "liberte-presse-pluralisme-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "lobbying-representation-interets-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "lobbying-representation-interets-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "lobbying-representation-interets-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "mediation-arbitrage-justice-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "mediation-arbitrage-justice-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "mediation-arbitrage-justice-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "motion-censure-chambre-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "motion-censure-majorite-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "motion-censure-delai-short",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "navette-chambres-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "navette-texte-identique-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "navette-nom-short",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "parlement-bicamerisme-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "parlement-bicamerisme-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "parlement-bicamerisme-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "parlement-europeen-election-directe-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "parlement-europeen-election-directe-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "parlement-europeen-election-directe-short",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "parlement-francais-deux-chambres-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "parlement-francais-deux-chambres-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "parlement-francais-deux-chambres-short",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "partis-politiques-fonctions-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "partis-politiques-fonctions-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "partis-politiques-fonctions-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "article21-dirige-gouvernement-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "article21-execution-lois-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "article21-numero-short",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "qpc-objet-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "qpc-proces-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "qpc-cours-filtre-short",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "referendum-democratie-directe-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "referendum-democratie-directe-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "referendum-democratie-directe-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "responsabilite-gouvernement-motion-censure-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "responsabilite-gouvernement-motion-censure-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "responsabilite-gouvernement-motion-censure-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "scrutin-majoritaire-proportionnel-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "scrutin-majoritaire-proportionnel-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "scrutin-majoritaire-proportionnel-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "separation-eglise-etat-laicite-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "separation-eglise-etat-laicite-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "separation-eglise-etat-laicite-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "separation-pouvoirs-montesquieu-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "separation-pouvoirs-montesquieu-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "separation-pouvoirs-montesquieu-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "separation-pouvoirs-principe-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "separation-pouvoirs-principe-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "separation-pouvoirs-principe-short",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "separation-pouvoirs-regimes-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "separation-pouvoirs-regimes-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "separation-pouvoirs-regimes-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "service-public-principes-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "service-public-principes-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "service-public-principes-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "union-europeenne-commission-parlement-conseil-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "union-europeenne-commission-parlement-conseil-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "union-europeenne-commission-parlement-conseil-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "acides-bases-ph-echelle-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "acides-bases-ph-echelle-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "acides-bases-ph-echelle-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "adn-genes-chromosomes-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "adn-genes-chromosomes-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "adn-genes-chromosomes-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "adn-paires-bases-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "adn-deux-brins-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "adn-forme-short",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "antibiotiques-resistance-selection-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "antibiotiques-resistance-selection-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "antibiotiques-resistance-selection-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "atome-noyau-electrons-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "atome-noyau-electrons-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "atome-noyau-electrons-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "bacteries-virus-differences-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "bacteries-virus-differences-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "bacteries-virus-differences-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "biodiversite-especes-ecosystemes-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "biodiversite-especes-ecosystemes-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "biodiversite-especes-ecosystemes-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "catalyseur-voie-reactionnelle-alternative-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "catalyseur-voie-reactionnelle-alternative-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "catalyseur-voie-reactionnelle-alternative-short",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "cellule-organites-fonctions-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "cellule-organites-fonctions-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "cellule-organites-fonctions-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "conservation-energie-transformation-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "conservation-energie-transformation-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "conservation-energie-transformation-short",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "cycle-carbone-reservoirs-terre-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "cycle-carbone-reservoirs-terre-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "cycle-carbone-reservoirs-terre-short",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "ph-logarithmique-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "ph-echelle-lineaire-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "ph-ion-short",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "effet-doppler-frequence-onde-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "effet-doppler-frequence-onde-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "effet-doppler-frequence-onde-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "effet-serre-naturel-renforce-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "effet-serre-naturel-renforce-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "effet-serre-naturel-renforce-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "empreinte-carbone-cycle-vie-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "empreinte-carbone-cycle-vie-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "empreinte-carbone-cycle-vie-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "energie-puissance-difference-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "energie-puissance-difference-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "energie-puissance-difference-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "entropie-seconde-loi-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "entropie-locale-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "entropie-chaleur-short",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "galilee-lunette-1609",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "galilee-observations",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "galilee-invention-lunette",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "genes-alleles-heredite-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "genes-alleles-heredite-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "genes-alleles-heredite-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "lois-newton-mouvement-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "lois-newton-mouvement-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "lois-newton-mouvement-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "lumiere-refraction-reflexion-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "lumiere-refraction-reflexion-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "lumiere-refraction-reflexion-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "mercure-planete-plus-proche-soleil-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "mercure-planete-plus-proche-soleil-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "mercure-planete-plus-proche-soleil-short",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "methode-scientifique-hypothese-reproductibilite-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "methode-scientifique-hypothese-reproductibilite-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "methode-scientifique-hypothese-reproductibilite-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "microbiome-humain-ecosysteme-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "microbiome-humain-ecosysteme-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "microbiome-humain-ecosysteme-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "mitose-repartition-chromosomes-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "mitose-repartition-chromosomes-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "mitose-repartition-chromosomes-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "ondes-electromagnetiques-spectre-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "ondes-electromagnetiques-spectre-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "ondes-electromagnetiques-spectre-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "osmose-membrane-semi-permeable-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "osmose-membrane-semi-permeable-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "osmose-membrane-semi-permeable-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "photosynthese-reactifs-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "photosynthese-oxygene-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "photosynthese-organelle-short",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "photosynthese-respiration-cellulaire-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "photosynthese-respiration-cellulaire-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "photosynthese-respiration-cellulaire-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "probabilite-statistique-correlation-causation-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "probabilite-statistique-correlation-causation-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "probabilite-statistique-correlation-causation-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "reactions-chimiques-conservation-masse-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "reactions-chimiques-conservation-masse-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "reactions-chimiques-conservation-masse-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "relativite-restreinte-espace-temps-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "relativite-restreinte-espace-temps-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "relativite-restreinte-espace-temps-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "revolution-terre-duree-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "revolution-terre-saisons-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "revolution-terre-astre-short",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "selection-naturelle-evolution-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "selection-naturelle-evolution-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "selection-naturelle-evolution-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "selection-naturelle-condition-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "selection-naturelle-besoin-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "selection-naturelle-generations-short",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "spectre-visible-position-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "spectre-visible-oeil-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "spectre-visible-couleur-courte-short",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "systeme-immunitaire-inne-adaptatif-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "systeme-immunitaire-inne-adaptatif-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "systeme-immunitaire-inne-adaptatif-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "tableau-periodique-elements-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "tableau-periodique-elements-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "tableau-periodique-elements-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "tectonique-plaques-cycle-roches-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "tectonique-plaques-cycle-roches-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "tectonique-plaques-cycle-roches-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "theorie-big-bang-expansion-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "theorie-big-bang-expansion-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "theorie-big-bang-expansion-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "theorie-cellulaire-unite-vie-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "theorie-cellulaire-unite-vie-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "theorie-cellulaire-unite-vie-short",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "theorie-microbienne-maladies-infectieuses-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "theorie-microbienne-maladies-infectieuses-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "theorie-microbienne-maladies-infectieuses-short",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "thermodynamique-premier-second-principe-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "thermodynamique-premier-second-principe-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "thermodynamique-premier-second-principe-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "newton-troisieme-loi-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "newton-forces-annulent-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "newton-loi-numero-short",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "vaccins-memoire-immunitaire-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "vaccins-memoire-immunitaire-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "vaccins-memoire-immunitaire-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "vitesse-lumiere-vide-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "vitesse-lumiere-vide-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "vitesse-lumiere-vide-short",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "athletisme-distances-pistes-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "athletisme-distances-pistes-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "athletisme-distances-pistes-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "basketball-24-secondes-possession-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "basketball-24-secondes-possession-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "basketball-24-secondes-possession-short",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "basketball-origines-nba-fiba-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "basketball-origines-nba-fiba-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "basketball-origines-nba-fiba-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "blessure-sport-prevention-charge-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "blessure-sport-prevention-charge-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "blessure-sport-prevention-charge-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "cyclisme-dopage-histoire-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "cyclisme-dopage-histoire-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "cyclisme-dopage-histoire-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "cyclisme-tour-etapes-maillot-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "cyclisme-tour-etapes-maillot-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "cyclisme-tour-etapes-maillot-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "dopage-sport-controles-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "dopage-sport-controles-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "dopage-sport-controles-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "endurance-aerobie-anaerobie-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "endurance-aerobie-anaerobie-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "endurance-aerobie-anaerobie-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "entrainement-surcharge-recuperation-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "entrainement-surcharge-recuperation-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "entrainement-surcharge-recuperation-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "esport-definition-structures-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "esport-definition-structures-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "esport-definition-structures-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "force-puissance-vitesse-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "force-puissance-vitesse-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "force-puissance-vitesse-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "fosbury-jeux-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "fosbury-dos-barre-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "fosbury-athlete-short",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "frequence-cardiaque-zones-effort-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "frequence-cardiaque-zones-effort-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "frequence-cardiaque-zones-effort-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "goalball-ballon-sonore-masque-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "goalball-ballon-sonore-masque-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "goalball-ballon-sonore-masque-short",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "grands-evenements-sport-impact-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "grands-evenements-sport-impact-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "grands-evenements-sport-impact-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "histoire-football-regles-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "histoire-football-regles-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "histoire-football-regles-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "jeux-olympiques-antiques-olympie-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "jeux-olympiques-antiques-olympie-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "jeux-olympiques-antiques-olympie-short",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "jeux-olympiques-histoire-symboles-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "jeux-olympiques-histoire-symboles-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "jeux-olympiques-histoire-symboles-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "judo-kano-education-sport-moderne-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "judo-kano-education-sport-moderne-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "judo-kano-education-sport-moderne-short",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "maillot-jaune-classement-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "maillot-jaune-1919-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "maillot-jaune-premier-porteur-short",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "marathon-distance-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "marathon-1896-distance-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "marathon-km-short",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "natation-nages-reglementation-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "natation-nages-reglementation-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "natation-nages-reglementation-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "origines-jeux-paralympiques-stoke-mandeville-rome-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "origines-jeux-paralympiques-stoke-mandeville-rome-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "origines-jeux-paralympiques-stoke-mandeville-rome-short",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "paralympiques-origines-classification-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "paralympiques-origines-classification-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "paralympiques-origines-classification-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "participation-femmes-jeux-olympiques-paris-1900-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "participation-femmes-jeux-olympiques-paris-1900-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "participation-femmes-jeux-olympiques-paris-1900-short",
+      "fields": [
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "performance-mesure-records-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "performance-mesure-records-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "performance-mesure-records-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "jo-modernes-ville-qcm",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "jo-modernes-1896-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "jo-modernes-annee-short",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "quatre-nages-individuel-ordre-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "quatre-nages-individuel-ordre-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "quatre-nages-individuel-ordre-short",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "recuperation-sommeil-performance-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "recuperation-sommeil-performance-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "recuperation-sommeil-performance-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "hors-jeu-position-infraction-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "hors-jeu-touche-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "hors-jeu-loi-short",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "regles-arbitrage-var-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "regles-arbitrage-var-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "regles-arbitrage-var-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "rugby-essai-transformation-penalite-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "rugby-essai-transformation-penalite-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "rugby-essai-transformation-penalite-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "sport-feminin-professionnalisation-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "sport-feminin-professionnalisation-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "sport-feminin-professionnalisation-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "sport-handicap-inclusion-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "sport-handicap-inclusion-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "sport-handicap-inclusion-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "sport-nutrition-hydratation-effort-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "sport-nutrition-hydratation-effort-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "sport-nutrition-hydratation-effort-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "sport-sponsoring-droits-medias-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "sport-sponsoring-droits-medias-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "sport-sponsoring-droits-medias-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "tennis-jeu-set-match-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "tennis-jeu-set-match-vrai-faux",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "tennis-jeu-set-match-reponse-courte",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "tiebreak-points-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "tiebreak-7-6-points-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "tiebreak-set-score-short",
+      "fields": [
+        "prompt",
+        "explanation",
+        "solution_payload"
+      ]
+    },
+    {
+      "slug": "volleyball-trois-touches-hors-contre-qcm",
+      "fields": [
+        "prompt",
+        "public_payload",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "volleyball-trois-touches-hors-contre-vf",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    },
+    {
+      "slug": "volleyball-trois-touches-hors-contre-short",
+      "fields": [
+        "prompt",
+        "explanation"
+      ]
+    }
+  ],
+  "deletes": [],
+  "legacyPreserved": [
+    "edit-de-nantes-henri-iv-1598",
+    "austerlitz-1805",
+    "canberra-capitale-australie",
+    "danube-traverse-budapest",
+    "detroit-bering-asie-amerique",
+    "mercure-planete-proche-soleil",
+    "ohm-unite-resistance-electrique",
+    "mitochondrie-production-atp",
+    "joconde-leonard-de-vinci",
+    "cent-ans-solitude-garcia-marquez",
+    "sacre-printemps-stravinsky",
+    "inflation-hausse-generale-prix",
+    "hausse-taux-directeurs-credit",
+    "cout-opportunite",
+    "president-nomme-premier-ministre",
+    "assemblee-nationale-motion-censure",
+    "article-49-alinea-3",
+    "football-onze-joueurs",
+    "tennis-quatre-grand-chelem",
+    "decathlon-dix-epreuves"
+  ],
+  "conflicts": [
+    {
+      "slug": "angkor-ville-temples-hydraulique-short",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "les ouvrages hydrauliques",
+        "ouvrages hydrauliques",
+        "les infrastructures hydrauliques",
+        "infrastructures hydrauliques"
+      ],
+      "after": [
+        "bassins",
+        "un bassin",
+        "des bassins",
+        "bassin",
+        "réservoir",
+        "réservoirs",
+        "un réservoir",
+        "des réservoirs",
+        "canal",
+        "canaux",
+        "un canal",
+        "des canaux",
+        "digue",
+        "digues",
+        "une digue",
+        "des digues",
+        "baray",
+        "barays",
+        "un baray"
+      ]
+    },
+    {
+      "slug": "architecture-gothique-caracteristiques-reponse-courte",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "Arc-boutant"
+      ],
+      "after": [
+        "vitraux",
+        "les vitraux",
+        "vitrail",
+        "un vitrail",
+        "des vitraux"
+      ]
+    },
+    {
+      "slug": "arcs-voutes-architecture-romaine-reponse-courte",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "Voûte d’arêtes"
+      ],
+      "after": [
+        "voûte en berceau",
+        "une voûte en berceau",
+        "voute en berceau",
+        "berceau"
+      ]
+    },
+    {
+      "slug": "art-conceptuel-idee-oeuvre-reponse-courte",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "Art conceptuel"
+      ],
+      "after": [
+        "Marcel Duchamp",
+        "Duchamp"
+      ]
+    },
+    {
+      "slug": "chanson-de-geste-roland-reponse-courte",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "Charlemagne"
+      ],
+      "after": [
+        "chanson de geste",
+        "une chanson de geste",
+        "les chansons de geste"
+      ]
+    },
+    {
+      "slug": "clair-obscur-peinture-baroque-reponse-courte",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "Clair-obscur"
+      ],
+      "after": [
+        "Caravage",
+        "Le Caravage",
+        "Caravaggio",
+        "Michelangelo Merisi",
+        "Michelangelo Merisi da Caravaggio"
+      ]
+    },
+    {
+      "slug": "composantes-opera-reponse-courte",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "Récitatif"
+      ],
+      "after": [
+        "air",
+        "un air",
+        "aria",
+        "une aria",
+        "air d’opéra"
+      ]
+    },
+    {
+      "slug": "grande-mosquee-djenne-architecture-terre-short",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "terre",
+        "architecture de terre",
+        "briques de terre"
+      ],
+      "after": [
+        "Mali",
+        "le Mali",
+        "au Mali"
+      ]
+    },
+    {
+      "slug": "impressionnisme-mouvement-short",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "impressionnisme",
+        "l'impressionnisme",
+        "l impressionnisme"
+      ],
+      "after": [
+        "Claude Monet",
+        "Monet"
+      ]
+    },
+    {
+      "slug": "mahabharata-epopee-indienne-reponse-courte",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "Bhagavad-Gita"
+      ],
+      "after": [
+        "Inde",
+        "l’Inde",
+        "en Inde",
+        "la tradition indienne",
+        "culture indienne"
+      ]
+    },
+    {
+      "slug": "ordres-architecturaux-grecs-reponse-courte",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "Ionique"
+      ],
+      "after": [
+        "dorique",
+        "ordre dorique",
+        "l’ordre dorique",
+        "le dorique"
+      ]
+    },
+    {
+      "slug": "periodes-musique-classique-reponse-courte",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "Conventionnelles"
+      ],
+      "after": [
+        "Mozart",
+        "Wolfgang Amadeus Mozart",
+        "Wolfgang Mozart",
+        "W. A. Mozart"
+      ]
+    },
+    {
+      "slug": "racines-blues-histoire-musicale-reponse-courte",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "États-Unis"
+      ],
+      "after": [
+        "jazz",
+        "le jazz"
+      ]
+    },
+    {
+      "slug": "surrealisme-inconscient-reponse-courte",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "Surréalisme"
+      ],
+      "after": [
+        "automatisme",
+        "l’automatisme",
+        "écriture automatique",
+        "l’écriture automatique",
+        "dessin automatique"
+      ]
+    },
+    {
+      "slug": "theatre-nogaku-noh-kyogen-short",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "Kyôgen"
+      ],
+      "after": [
+        "Japon",
+        "le Japon",
+        "au Japon"
+      ]
+    },
+    {
+      "slug": "toy-story-animation-ordinateur",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "animation par ordinateur",
+        "animation informatique",
+        "animation 3D",
+        "animation par ordinateur 3D"
+      ],
+      "after": [
+        "Pixar",
+        "studio Pixar",
+        "les studios Pixar"
+      ]
+    },
+    {
+      "slug": "unesco-protection-patrimoine-reponse-courte",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "1972"
+      ],
+      "after": [
+        "UNESCO",
+        "unesco",
+        "l'unesco",
+        "Organisation des Nations unies pour l’éducation, la science et la culture",
+        "l’UNESCO",
+        "Organisation des Nations unies pour l’éducation la science et la culture"
+      ]
+    },
+    {
+      "slug": "wayang-theatre-ombres-indonesie-short",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "gamelan"
+      ],
+      "after": [
+        "Indonésie",
+        "l’Indonésie",
+        "en Indonésie"
+      ]
+    },
+    {
+      "slug": "actions-obligations-differences-reponse-courte",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "Action"
+      ],
+      "after": [
+        "obligation",
+        "une obligation",
+        "titre obligataire",
+        "un titre obligataire"
+      ]
+    },
+    {
+      "slug": "avantage-comparatif-specialisation-reponse-courte",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "Pays A",
+        "A"
+      ],
+      "after": [
+        "avantage comparatif",
+        "un avantage comparatif",
+        "l’avantage comparatif"
+      ]
+    },
+    {
+      "slug": "chomage-structurel-conjoncturel-reponse-courte",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "Chômage conjoncturel"
+      ],
+      "after": [
+        "chômage structurel",
+        "le chômage structurel",
+        "structurel"
+      ]
+    },
+    {
+      "slug": "cout-opportunite-meilleure-alternative-short",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "la meilleure alternative abandonnée",
+        "la meilleure option abandonnée"
+      ],
+      "after": [
+        "coût d’opportunité",
+        "le coût d’opportunité",
+        "cout d opportunite",
+        "coût d'opportunité"
+      ]
+    },
+    {
+      "slug": "croissance-extensive-intensive-reponse-courte",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "Croissance intensive"
+      ],
+      "after": [
+        "croissance extensive",
+        "la croissance extensive",
+        "extensive"
+      ]
+    },
+    {
+      "slug": "cycle-economique-recession-reponse-courte",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "Expansion"
+      ],
+      "after": [
+        "récession",
+        "une récession",
+        "phase de récession"
+      ]
+    },
+    {
+      "slug": "deficit-public-dette-publique-reponse-courte",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "Stock"
+      ],
+      "after": [
+        "dette publique",
+        "la dette publique",
+        "endettement public"
+      ]
+    },
+    {
+      "slug": "externalite-effet-hors-marche-short",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "effet externe",
+        "les effets externes"
+      ],
+      "after": [
+        "externalité",
+        "une externalité",
+        "effet externe",
+        "un effet externe"
+      ]
+    },
+    {
+      "slug": "impots-directs-indirects-reponse-courte",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "Impôt indirect"
+      ],
+      "after": [
+        "impôt direct",
+        "un impôt direct",
+        "impots directs",
+        "les impôts directs"
+      ]
+    },
+    {
+      "slug": "inflation-mesure-pouvoir-achat-reponse-courte",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "Inflation"
+      ],
+      "after": [
+        "pouvoir d’achat",
+        "le pouvoir d’achat",
+        "pouvoir d achat",
+        "capacité d’achat"
+      ]
+    },
+    {
+      "slug": "mecanismes-panique-bancaire-reponse-courte",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "Panique bancaire"
+      ],
+      "after": [
+        "garantie des dépôts",
+        "la garantie des dépôts",
+        "assurance des dépôts",
+        "garantie bancaire des dépôts"
+      ]
+    },
+    {
+      "slug": "monnaie-trois-fonctions-short",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "réserve de valeur",
+        "la réserve de valeur"
+      ],
+      "after": [
+        "épargne",
+        "l’épargne",
+        "epargne",
+        "épargner",
+        "mettre de côté",
+        "mettre de l’argent de côté"
+      ]
+    },
+    {
+      "slug": "offre-demande-travail-reponse-courte",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "Travailleurs"
+      ],
+      "after": [
+        "employeurs",
+        "les employeurs",
+        "entreprises",
+        "les entreprises",
+        "recruteurs",
+        "les recruteurs"
+      ]
+    },
+    {
+      "slug": "pret-taux-fixe-fonctionnement-reponse-courte",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "Taux fixe"
+      ],
+      "after": [
+        "mensualité",
+        "une mensualité",
+        "la mensualité",
+        "échéance mensuelle",
+        "une échéance mensuelle"
+      ]
+    },
+    {
+      "slug": "progres-technique-productivite-reponse-courte",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "Productivité"
+      ],
+      "after": [
+        "innovation",
+        "une innovation",
+        "innovation technique",
+        "innovation technologique",
+        "progrès technique",
+        "le progrès technique"
+      ]
+    },
+    {
+      "slug": "risque-diversification-portefeuille-reponse-courte",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "Diversification"
+      ],
+      "after": [
+        "risque de marché",
+        "le risque de marché",
+        "risque systématique",
+        "le risque systématique"
+      ]
+    },
+    {
+      "slug": "salaire-brut-net-cout-travail-reponse-courte",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "Salaire brut"
+      ],
+      "after": [
+        "coût du travail",
+        "le coût du travail",
+        "coût employeur",
+        "coût total employeur",
+        "coût total du travail"
+      ]
+    },
+    {
+      "slug": "agriculture-intensive-agroecologie-vrai-faux",
+      "reason": "BOOLEAN_TRUTH_CHANGE",
+      "before": true,
+      "after": false
+    },
+    {
+      "slug": "agriculture-intensive-agroecologie-reponse-courte",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "Agroécologie"
+      ],
+      "after": [
+        "biodiversité",
+        "la biodiversité",
+        "diversité biologique",
+        "la diversité biologique"
+      ]
+    },
+    {
+      "slug": "bassin-versant-exutoire-commun-short",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "bassin versant",
+        "un bassin versant",
+        "le bassin versant",
+        "bassin de drainage",
+        "un bassin de drainage",
+        "bassin hydrographique",
+        "un bassin hydrographique"
+      ],
+      "after": [
+        "ligne de partage des eaux",
+        "la ligne de partage des eaux",
+        "partage des eaux",
+        "ligne de crête",
+        "une ligne de crête"
+      ]
+    },
+    {
+      "slug": "climat-meteo-difference-vrai-faux",
+      "reason": "BOOLEAN_TRUTH_CHANGE",
+      "before": true,
+      "after": false
+    },
+    {
+      "slug": "climat-meteo-difference-reponse-courte",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "Météo"
+      ],
+      "after": [
+        "30",
+        "30 ans",
+        "trente",
+        "trente ans",
+        "30 années"
+      ]
+    },
+    {
+      "slug": "conteneurisation-commerce-mondial-vrai-faux",
+      "reason": "BOOLEAN_TRUTH_CHANGE",
+      "before": true,
+      "after": false
+    },
+    {
+      "slug": "conteneurisation-commerce-mondial-reponse-courte",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "Conteneurisation"
+      ],
+      "after": [
+        "transport intermodal",
+        "le transport intermodal",
+        "intermodalité",
+        "l’intermodalité"
+      ]
+    },
+    {
+      "slug": "courants-marins-thermohaline-reponse-courte",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "Gyre",
+        "Gyre océanique",
+        "Un gyre"
+      ],
+      "after": [
+        "vent",
+        "le vent",
+        "vents",
+        "les vents"
+      ]
+    },
+    {
+      "slug": "desertification-causes-consequences-vrai-faux",
+      "reason": "BOOLEAN_TRUTH_CHANGE",
+      "before": true,
+      "after": false
+    },
+    {
+      "slug": "desertification-causes-consequences-reponse-courte",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "Désertification"
+      ],
+      "after": [
+        "zones sèches",
+        "les zones sèches",
+        "régions sèches",
+        "les régions sèches",
+        "zones arides",
+        "régions arides",
+        "zones semi-arides",
+        "zones arides et semi-arides"
+      ]
+    },
+    {
+      "slug": "energie-renouvelable-mix-energetique-qcm",
+      "reason": "CORRECT_OPTION_CHANGE",
+      "before": "b",
+      "after": "c"
+    },
+    {
+      "slug": "energie-renouvelable-mix-energetique-vrai-faux",
+      "reason": "BOOLEAN_TRUTH_CHANGE",
+      "before": true,
+      "after": false
+    },
+    {
+      "slug": "fleuves-transfrontaliers-enjeux-vrai-faux",
+      "reason": "BOOLEAN_TRUTH_CHANGE",
+      "before": true,
+      "after": false
+    },
+    {
+      "slug": "forets-deforestation-fragmentation-vrai-faux",
+      "reason": "BOOLEAN_TRUTH_CHANGE",
+      "before": true,
+      "after": false
+    },
+    {
+      "slug": "forets-deforestation-fragmentation-reponse-courte",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "Fragmentation"
+      ],
+      "after": [
+        "déforestation",
+        "la déforestation"
+      ]
+    },
+    {
+      "slug": "frontieres-etats-trace-fonctions-reponse-courte",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "Frontière"
+      ],
+      "after": [
+        "passeport",
+        "un passeport",
+        "le passeport"
+      ]
+    },
+    {
+      "slug": "inegalites-territoriales-acces-services-reponse-courte",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "Territoriales"
+      ],
+      "after": [
+        "désert médical",
+        "un désert médical",
+        "desert medical",
+        "zone sous-dotée en médecins",
+        "zone sous dotée en médecins"
+      ]
+    },
+    {
+      "slug": "latitude-longitude-coordonnees-vrai-faux",
+      "reason": "BOOLEAN_TRUTH_CHANGE",
+      "before": true,
+      "after": false
+    },
+    {
+      "slug": "latitude-longitude-coordonnees-reponse-courte",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "Latitude"
+      ],
+      "after": [
+        "Greenwich",
+        "méridien de Greenwich",
+        "le méridien de Greenwich",
+        "prime méridien"
+      ]
+    },
+    {
+      "slug": "projection-mercator-distortions-vrai-faux",
+      "reason": "BOOLEAN_TRUTH_CHANGE",
+      "before": true,
+      "after": false
+    },
+    {
+      "slug": "projection-mercator-distortions-reponse-courte",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "Mercator"
+      ],
+      "after": [
+        "les angles",
+        "angles",
+        "la conformité",
+        "conformité"
+      ]
+    },
+    {
+      "slug": "risques-naturels-vulnerabilite-vrai-faux",
+      "reason": "BOOLEAN_TRUTH_CHANGE",
+      "before": true,
+      "after": false
+    },
+    {
+      "slug": "risques-naturels-vulnerabilite-reponse-courte",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "Aléa"
+      ],
+      "after": [
+        "exposition",
+        "l’exposition"
+      ]
+    },
+    {
+      "slug": "abolition-esclavage-atlantique-reponse-courte",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "Révolution haïtienne"
+      ],
+      "after": [
+        "Haïti",
+        "Haiti",
+        "la république d’Haïti",
+        "République d’Haïti"
+      ]
+    },
+    {
+      "slug": "alexandre-grand-conquetes-heritage-reponse-courte",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "Macédoine"
+      ],
+      "after": [
+        "Empire perse",
+        "l’Empire perse",
+        "Perse",
+        "la Perse",
+        "empire achéménide",
+        "l’empire achéménide"
+      ]
+    },
+    {
+      "slug": "chute-empire-romain-occident-reponse-courte",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "Odoacre"
+      ],
+      "after": [
+        "476",
+        "en 476",
+        "quatre cent soixante-seize"
+      ]
+    },
+    {
+      "slug": "construction-europeenne-etapes-reponse-courte",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "Traité de Maastricht"
+      ],
+      "after": [
+        "traités de Rome",
+        "les traités de Rome",
+        "traité de Rome",
+        "le traité de Rome"
+      ]
+    },
+    {
+      "slug": "decolonisation-independance-processus-reponse-courte",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "Décolonisation"
+      ],
+      "after": [
+        "Inde",
+        "l’Inde"
+      ]
+    },
+    {
+      "slug": "democratie-athenienne-limites-reponse-courte",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "Directe"
+      ],
+      "after": [
+        "femmes",
+        "les femmes",
+        "femme",
+        "esclaves",
+        "les esclaves",
+        "personnes esclavisées",
+        "étrangers",
+        "les étrangers",
+        "étrangers résidents",
+        "métèques",
+        "les métèques",
+        "métèque"
+      ]
+    },
+    {
+      "slug": "empire-byzantin-constantinople-reponse-courte",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "Constantinople"
+      ],
+      "after": [
+        "Constantin",
+        "Constantin Ier",
+        "Constantin I",
+        "Constantin 1er",
+        "Constantin le Grand",
+        "Constantin premier",
+        "l’empereur Constantin",
+        "constantin 1er"
+      ]
+    },
+    {
+      "slug": "guerre-froide-blocs-crises-reponse-courte",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "Mouvement des non-alignés"
+      ],
+      "after": [
+        "Union soviétique",
+        "l’Union soviétique",
+        "URSS",
+        "l’URSS",
+        "Union des républiques socialistes soviétiques",
+        "l’Union des républiques socialistes soviétiques"
+      ]
+    },
+    {
+      "slug": "guerres-mediques-grece-perse-reponse-courte",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "Salamine"
+      ],
+      "after": [
+        "Empire perse",
+        "l’Empire perse",
+        "les Perses",
+        "la Perse",
+        "Perse",
+        "Perses",
+        "Empire achéménide",
+        "l’Empire achéménide"
+      ]
+    },
+    {
+      "slug": "guerres-religion-france-reponse-courte",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "Édit de Nantes"
+      ],
+      "after": [
+        "Henri IV",
+        "Henri 4",
+        "Henri quatre",
+        "Henri de Navarre",
+        "Henry IV",
+        "le roi Henri IV",
+        "henri 4"
+      ]
+    },
+    {
+      "slug": "haiti-independance-1804-short",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "Gonaïves",
+        "à Gonaïves",
+        "aux Gonaïves",
+        "les Gonaïves",
+        "la ville de Gonaïves"
+      ],
+      "after": [
+        "Haïti",
+        "la république d’Haïti",
+        "république d’Haïti"
+      ]
+    },
+    {
+      "slug": "nalanda-transmission-savoir-asie-short",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "800 ans",
+        "huit siècles",
+        "environ 800 ans"
+      ],
+      "after": [
+        "Inde",
+        "en Inde",
+        "l’Inde"
+      ]
+    },
+    {
+      "slug": "pax-romana-empire-reponse-courte",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "Stabilité relative"
+      ],
+      "after": [
+        "Auguste",
+        "Augustus",
+        "Octave",
+        "Octavien",
+        "l’empereur Auguste"
+      ]
+    },
+    {
+      "slug": "premiere-guerre-mondiale-guerre-totale-reponse-courte",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "Guerre totale"
+      ],
+      "after": [
+        "poilus",
+        "les poilus",
+        "poilu",
+        "un poilu"
+      ]
+    },
+    {
+      "slug": "renaissance-humanisme-imprimerie-reponse-courte",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "Humanisme"
+      ],
+      "after": [
+        "Italie",
+        "l’Italie",
+        "en Italie"
+      ]
+    },
+    {
+      "slug": "republique-romaine-institutions-reponse-courte",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "Consuls"
+      ],
+      "after": [
+        "Sénat",
+        "le Sénat",
+        "Sénat romain",
+        "le Sénat romain"
+      ]
+    },
+    {
+      "slug": "revolution-industrielle-charbon-usine-reponse-courte",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "Machine à vapeur"
+      ],
+      "after": [
+        "charbon",
+        "le charbon",
+        "houille",
+        "la houille"
+      ]
+    },
+    {
+      "slug": "routes-soie-echanges-eurasiens-short",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "car il s’agissait d’un réseau de routes",
+        "parce qu’il s’agissait d’un réseau de routes"
+      ],
+      "after": [
+        "Chine",
+        "la Chine",
+        "de Chine",
+        "de la Chine"
+      ]
+    },
+    {
+      "slug": "traite-versailles-ordre-europeen-reponse-courte",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "Traité de Versailles"
+      ],
+      "after": [
+        "Société des Nations",
+        "la Société des Nations",
+        "SDN",
+        "la SDN",
+        "League of Nations"
+      ]
+    },
+    {
+      "slug": "administration-prefet-maire-reponse-courte",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "Préfet"
+      ],
+      "after": [
+        "maire",
+        "le maire"
+      ]
+    },
+    {
+      "slug": "chef-etat-chef-gouvernement-vrai-faux",
+      "reason": "BOOLEAN_TRUTH_CHANGE",
+      "before": true,
+      "after": false
+    },
+    {
+      "slug": "chef-etat-chef-gouvernement-reponse-courte",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "Chef du gouvernement"
+      ],
+      "after": [
+        "21",
+        "article 21",
+        "l'article 21"
+      ]
+    },
+    {
+      "slug": "collectivites-territoriales-competences-vrai-faux",
+      "reason": "BOOLEAN_TRUTH_CHANGE",
+      "before": true,
+      "after": false
+    },
+    {
+      "slug": "collectivites-territoriales-competences-reponse-courte",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "Département"
+      ],
+      "after": [
+        "CCAS",
+        "le CCAS",
+        "centre communal d'action sociale",
+        "centre communal d’action sociale"
+      ]
+    },
+    {
+      "slug": "constitution-suprematie-normes-reponse-courte",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "Constitution"
+      ],
+      "after": [
+        "Déclaration des droits de l'homme et du citoyen",
+        "Déclaration des droits de l’homme et du citoyen",
+        "DDHC"
+      ]
+    },
+    {
+      "slug": "corruption-transparence-integrite-publique-reponse-courte",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "Corruption"
+      ],
+      "after": [
+        "Transparency International"
+      ]
+    },
+    {
+      "slug": "decentralisation-deconcentration-vrai-faux",
+      "reason": "BOOLEAN_TRUTH_CHANGE",
+      "before": true,
+      "after": false
+    },
+    {
+      "slug": "decentralisation-deconcentration-reponse-courte",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "Décentralisation"
+      ],
+      "after": [
+        "déconcentration",
+        "la déconcentration"
+      ]
+    },
+    {
+      "slug": "democratie-representative-principes-vrai-faux",
+      "reason": "BOOLEAN_TRUTH_CHANGE",
+      "before": true,
+      "after": false
+    },
+    {
+      "slug": "democratie-representative-principes-reponse-courte",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "Démocratie représentative"
+      ],
+      "after": [
+        "élections",
+        "les élections",
+        "élection",
+        "l'élection",
+        "vote",
+        "le vote",
+        "suffrage"
+      ]
+    },
+    {
+      "slug": "droit-international-traite-coutume-vrai-faux",
+      "reason": "BOOLEAN_TRUTH_CHANGE",
+      "before": true,
+      "after": false
+    },
+    {
+      "slug": "droit-international-traite-coutume-reponse-courte",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "Coutume"
+      ],
+      "after": [
+        "38",
+        "article 38",
+        "l'article 38"
+      ]
+    },
+    {
+      "slug": "etat-de-droit-principes-reponse-courte",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "État de droit"
+      ],
+      "after": [
+        "sécurité juridique",
+        "la sécurité juridique"
+      ]
+    },
+    {
+      "slug": "catalyseur-voie-reactionnelle-alternative-short",
+      "reason": "CANONICAL_ANSWER_CHANGE",
+      "before": [
+        "un mécanisme réactionnel",
+        "mécanisme réactionnel alternatif",
+        "une voie réactionnelle alternative"
+      ],
+      "after": [
+        "catalyseur",
+        "un catalyseur",
+        "catalyseurs",
+        "un agent catalytique"
+      ]
+    }
+  ],
+  "backup": {
+    "verified": true,
+    "file": ".editorial-backups/culture-g-v2-consistent-2026-10-13T13-53-45-124Z.json",
+    "sha256": "17052f854ba76554f673835f1b055b6d4289c9cc2046746aba4c62fcbb5267f6",
+    "consistency": "SINGLE_STATEMENT_MVCC_SNAPSHOT",
+    "restoreExecuted": true,
+    "restoreProof": "docs/editorial/CULTURE_G_V2_RESTORE_PROOF.json",
+    "scope": "Editorial tables only; no player data or production restore"
+  },
+  "sourceChanges": {
+    "add": [
+      {
+        "knowledgeSlug": "art-conceptuel-idee-oeuvre",
+        "url": "https://plato.stanford.edu/entries/conceptual-art/"
+      },
+      {
+        "knowledgeSlug": "brecht-distanciation-theatrale",
+        "url": "https://discovery.ucl.ac.uk/id/eprint/10108823/"
+      },
+      {
+        "knowledgeSlug": "chanson-de-geste-roland",
+        "url": "https://catalogue.bnf.fr/ark:/12148/cb45868686x"
+      },
+      {
+        "knowledgeSlug": "chinua-achebe-roman-postcolonial",
+        "url": "https://www.penguinrandomhouse.com/books/565351/things-fall-apart-by-chinua-achebe/paperback/"
+      },
+      {
+        "knowledgeSlug": "cinema-bollywood-industrie-codes",
+        "url": "https://www.bfi.org.uk/lists/10-great-bollywood-films-21st-century"
+      },
+      {
+        "knowledgeSlug": "composantes-opera",
+        "url": "https://www.operaphila.org/your-visit/opera-101/the-language-of-opera/"
+      },
+      {
+        "knowledgeSlug": "composantes-opera",
+        "url": "https://www.metopera.org/discover/education/educator-guides/agrippina/10-essential-musical-terms/"
+      },
+      {
+        "knowledgeSlug": "dante-divine-comedie",
+        "url": "https://www.poetryfoundation.org/poets/dante-alighieri"
+      },
+      {
+        "knowledgeSlug": "dostoievski-roman-psychologique",
+        "url": "https://www.penguinrandomhouse.com/books/42242/crime-and-punishment-by-fyodor-dostoevsky/"
+      },
+      {
+        "knowledgeSlug": "estampe-japonaise-ukiyo-e",
+        "url": "https://www.metmuseum.org/essays/woodblock-prints-in-the-ukiyo-e-style"
+      },
+      {
+        "knowledgeSlug": "gamelan-indonesien-rythmes-instruments",
+        "url": "https://www.unesco.org/en/articles/gamelan-another-indonesian-tradition-unesco-representative-list-intangible-cultural-heritage"
+      },
+      {
+        "knowledgeSlug": "motifs-geometriques-art-islamique",
+        "url": "https://www.metmuseum.org/essays/geometric-patterns-in-islamic-art"
+      },
+      {
+        "knowledgeSlug": "conteneurisation-commerce-mondial",
+        "url": "https://www.worldshipping.org/how-container-shipping-works"
+      },
+      {
+        "knowledgeSlug": "desertification-causes-consequences",
+        "url": "https://www.unccd.int/unccd-faq"
+      },
+      {
+        "knowledgeSlug": "energie-renouvelable-mix-energetique",
+        "url": "https://www.notre-environnement.gouv.fr/actualites/breves/article/l-energie-en-france-et-dans-le-monde-deux-bouquets-bien-differents"
+      },
+      {
+        "knowledgeSlug": "latitude-longitude-coordonnees",
+        "url": "https://education.nationalgeographic.org/resource/prime-meridian/"
+      },
+      {
+        "knowledgeSlug": "risques-naturels-vulnerabilite",
+        "url": "https://www.undrr.org/terminology/hazard"
+      },
+      {
+        "knowledgeSlug": "risques-naturels-vulnerabilite",
+        "url": "https://www.undrr.org/terminology/exposure"
+      },
+      {
+        "knowledgeSlug": "risques-naturels-vulnerabilite",
+        "url": "https://www.undrr.org/terminology/vulnerability"
+      },
+      {
+        "knowledgeSlug": "croisades-causes-consequences",
+        "url": "https://www.metmuseum.org/de/essays/the-crusades-1095-1291"
+      },
+      {
+        "knowledgeSlug": "decolonisation-independance-processus",
+        "url": "https://www.un.org/en/observances/non-violence-day"
+      },
+      {
+        "knowledgeSlug": "guerre-froide-blocs-crises",
+        "url": "https://history.state.gov/milestones/1961-1968/cuban-missile-crisis"
+      },
+      {
+        "knowledgeSlug": "guerre-froide-blocs-crises",
+        "url": "https://nam.go.ug/history"
+      },
+      {
+        "knowledgeSlug": "guerres-religion-france",
+        "url": "https://museeprotestant.org/notice/les-huit-guerres-de-religion-1562-1598/"
+      },
+      {
+        "knowledgeSlug": "imprimerie-gutenberg-revolution",
+        "url": "https://blogs.loc.gov/international-collections/2023/10/man-behind-the-bible-johannes-gutenbergs-life-of-adventure-and-art-loclr-blogint/"
+      },
+      {
+        "knowledgeSlug": "mesopotamie-premieres-villes-ecriture",
+        "url": "https://www.britishmuseum.org/blog/how-write-cuneiform"
+      },
+      {
+        "knowledgeSlug": "monarchie-absolue-louis-xiv",
+        "url": "https://www.chateauversailles.fr/decouvrir/histoire/grands-personnages/louis-xiv"
+      },
+      {
+        "knowledgeSlug": "neolithique-sedentarisation-agriculture",
+        "url": "https://openstax.org/books/world-history-volume-1/pages/2-3-the-neolithic-revolution"
+      },
+      {
+        "knowledgeSlug": "pax-romana-empire",
+        "url": "https://www.worldhistory.org/Pax_Romana/"
+      },
+      {
+        "knowledgeSlug": "pierre-rosette-hieroglyphes",
+        "url": "https://www.britishmuseum.org/blog/everything-you-ever-wanted-know-about-rosetta-stone"
+      },
+      {
+        "knowledgeSlug": "premiere-guerre-mondiale-guerre-totale",
+        "url": "https://www.defense.gouv.fr/chemins-memoire/histoire-memoires/ressources-historiques/premiere-guerre-mondiale/sorties-guerre/memoires-guerre-2"
+      },
+      {
+        "knowledgeSlug": "premieres-villes-ecriture-mesopotamie",
+        "url": "https://www.britishmuseum.org/blog/how-write-cuneiform"
+      },
+      {
+        "knowledgeSlug": "renaissance-humanisme-imprimerie",
+        "url": "https://www.loc.gov/exhibits/vatican/humanism.html"
+      },
+      {
+        "knowledgeSlug": "traite-versailles-ordre-europeen",
+        "url": "https://history.state.gov/milestones/1914-1920/league"
+      },
+      {
+        "knowledgeSlug": "traite-versailles-ordre-europeen",
+        "url": "https://www.senat.fr/connaitre-le-senat/lhistoire-du-senat/20-janvier-1919-le-banquet-wilson/20-janvier-1919-le-banquet-wilson-le-traite-de-paix/extraits-du-traite-de-paix-dit-traite-de-versailles.html"
+      },
+      {
+        "knowledgeSlug": "administration-prefet-maire",
+        "url": "https://www.collectivites-locales.gouv.fr/connaitre-les-acteurs-et-les-institutions/controle-de-legalite/procedure-prefectorale"
+      },
+      {
+        "knowledgeSlug": "administration-prefet-maire",
+        "url": "https://www.collectivites-locales.gouv.fr/connaitre-les-acteurs-et-les-institutions/elus-locaux/le-maire/le-maire-chef-de-ladministration-municipale"
+      },
+      {
+        "knowledgeSlug": "administration-prefet-maire",
+        "url": "https://www.collectivites-locales.gouv.fr/connaitre-les-acteurs-et-les-institutions/elus-locaux/le-maire/le-maire-agent-de-letat"
+      },
+      {
+        "knowledgeSlug": "chef-etat-chef-gouvernement",
+        "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006527485"
+      },
+      {
+        "knowledgeSlug": "collectivites-territoriales-competences",
+        "url": "https://www.collectivites-locales.gouv.fr/animer-les-territoires/services-la-population/les-services-publics-locaux/action-sociale-et-sante"
+      },
+      {
+        "knowledgeSlug": "conseil-municipal-affaires-commune",
+        "url": "https://www.collectivites-locales.gouv.fr/connaitre-les-acteurs-et-les-institutions/elus-locaux/le-maire/lelection-du-maire"
+      },
+      {
+        "knowledgeSlug": "constitution-suprematie-normes",
+        "url": "https://qpc360.conseil-constitutionnel.fr/bloc-constitutionnalite"
+      },
+      {
+        "knowledgeSlug": "constitution-suprematie-normes",
+        "url": "https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/revolution-francaise/la-declaration-des-droits-de-l-homme-et-du-citoyen"
+      },
+      {
+        "knowledgeSlug": "decentralisation-deconcentration",
+        "url": "https://www.vie-publique.fr/fiches/20167-quest-ce-que-la-deconcentration"
+      },
+      {
+        "knowledgeSlug": "democratie-representative-principes",
+        "url": "https://www.coe.int/fr/web/compasito/democratic-citizenship"
+      },
+      {
+        "knowledgeSlug": "droit-international-traite-coutume",
+        "url": "https://legal.un.org/avl/ha/sicj/sicj.html"
+      },
+      {
+        "knowledgeSlug": "adn-genes-chromosomes",
+        "url": "https://www.genome.gov/About-Genomics/Introduction-to-Genomics"
+      },
+      {
+        "knowledgeSlug": "antibiotiques-resistance-selection",
+        "url": "https://www.inserm.fr/dossier/resistance-antibiotiques/"
+      },
+      {
+        "knowledgeSlug": "bacteries-virus-differences",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7123905/"
+      },
+      {
+        "knowledgeSlug": "cellule-organites-fonctions",
+        "url": "https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells"
+      },
+      {
+        "knowledgeSlug": "galilee-lunette-astronomique",
+        "url": "https://galileo.library.rice.edu/sci/instruments/telescope.html"
+      },
+      {
+        "knowledgeSlug": "genes-alleles-heredite",
+        "url": "https://www.genome.gov/genetics-glossary/Polygenic-Trait"
+      },
+      {
+        "knowledgeSlug": "lois-newton-mouvement",
+        "url": "https://science.nasa.gov/solar-system/orbits-and-keplers-laws/"
+      },
+      {
+        "knowledgeSlug": "lumiere-refraction-reflexion",
+        "url": "https://openstax.org/books/physics/pages/16-2-refraction"
+      },
+      {
+        "knowledgeSlug": "microbiome-humain-ecosysteme",
+        "url": "https://www.inserm.fr/dossier/microbiote-intestinal-flore-intestinale/"
+      },
+      {
+        "knowledgeSlug": "mitose-repartition-chromosomes",
+        "url": "https://www.genome.gov/genetics-glossary/Mitosis"
+      },
+      {
+        "knowledgeSlug": "mitose-repartition-chromosomes",
+        "url": "https://www.genome.gov/genetics-glossary/Meiosis"
+      },
+      {
+        "knowledgeSlug": "relativite-restreinte-espace-temps",
+        "url": "https://www.einstein-online.info/en/speed_of_light/"
+      },
+      {
+        "knowledgeSlug": "systeme-immunitaire-inne-adaptatif",
+        "url": "https://ipubli.inserm.fr/bitstream/handle/10608/10043/SKS_2009_Auto-immunite%20et%20Maladies_DossierComplet.pdf"
+      }
+    ],
+    "update": [],
+    "preserveUnlisted": [
+      {
+        "knowledgeSlug": "brecht-distanciation-theatrale",
+        "url": "https://www.vam.ac.uk/articles/bertolt-brecht"
+      },
+      {
+        "knowledgeSlug": "chinua-achebe-roman-postcolonial",
+        "url": "https://www.penguinrandomhouse.com/books/"
+      },
+      {
+        "knowledgeSlug": "composantes-opera",
+        "url": "https://www.vam.ac.uk/articles/opera-a-brief-history"
+      },
+      {
+        "knowledgeSlug": "composantes-opera",
+        "url": "https://www.metopera.org/discover/education/"
+      },
+      {
+        "knowledgeSlug": "dante-divine-comedie",
+        "url": "https://www.worldhistory.org/Divine_Comedy/"
+      },
+      {
+        "knowledgeSlug": "estampe-japonaise-ukiyo-e",
+        "url": "https://www.metmuseum.org/pt/essays/woodblock-prints-in-the-ukiyo-e-style"
+      },
+      {
+        "knowledgeSlug": "motifs-geometriques-art-islamique",
+        "url": "https://www.metmuseum.org/fr/essays/geometric-patterns-in-islamic-art"
+      },
+      {
+        "knowledgeSlug": "conteneurisation-commerce-mondial",
+        "url": "https://www.britannica.com/technology/containerization"
+      },
+      {
+        "knowledgeSlug": "conteneurisation-commerce-mondial",
+        "url": "https://unctad.org/topic/transport-and-trade-logistics/review-of-maritime-transport"
+      },
+      {
+        "knowledgeSlug": "conteneurisation-commerce-mondial",
+        "url": "https://press.princeton.edu/books/paperback/9780691136400/the-box"
+      },
+      {
+        "knowledgeSlug": "desertification-causes-consequences",
+        "url": "https://www.unccd.int/land-and-life/desertification/overview"
+      },
+      {
+        "knowledgeSlug": "desertification-causes-consequences",
+        "url": "https://www.fao.org/land-water/land/land-governance/land-degradation-neutrality/en/"
+      },
+      {
+        "knowledgeSlug": "desertification-causes-consequences",
+        "url": "https://www.unep.org/topics/land-restoration/desertification"
+      },
+      {
+        "knowledgeSlug": "latitude-longitude-coordonnees",
+        "url": "https://www.britannica.com/science/latitude"
+      },
+      {
+        "knowledgeSlug": "risques-naturels-vulnerabilite",
+        "url": "https://wmo.int/topics/disaster-risk-reduction"
+      },
+      {
+        "knowledgeSlug": "risques-naturels-vulnerabilite",
+        "url": "https://www.undrr.org/terminology"
+      },
+      {
+        "knowledgeSlug": "risques-naturels-vulnerabilite",
+        "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/what/civil-protection/disaster-risk-management_en"
+      },
+      {
+        "knowledgeSlug": "prise-bastille-14-juillet-1789",
+        "url": "https://www.chateauversailles.fr/decouvrir/histoire/grandes-dates/prise-bastille"
+      }
+    ]
+  }
+}

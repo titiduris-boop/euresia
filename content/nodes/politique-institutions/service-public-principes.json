@@ -30,52 +30,55 @@
       "slug": "service-public-principes-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quel principe du service public vise à assurer son fonctionnement régulier dans le temps ?",
+      "prompt": "Un service public doit fonctionner régulièrement, selon sa mission et ses horaires. Quel principe répond à cette exigence ?",
       "options": [
         {
           "id": "a",
-          "text": "Adaptabilité"
+          "text": "L’adaptabilité"
         },
         {
           "id": "b",
-          "text": "Égalité"
+          "text": "L’égalité"
         },
         {
           "id": "c",
-          "text": "Continuité"
+          "text": "La continuité"
         },
         {
           "id": "d",
-          "text": "Privatisation"
+          "text": "La privatisation"
         }
       ],
       "solution": {
         "correct_option_id": "c"
       },
-      "correction": "Réponse attendue : Continuité. Ces principes guident l’organisation des services et la relation aux usagers. L’égalité n’exige pas toujours un traitement identique si des différences objectives justifient une adaptation. La continuité peut être conciliée avec d’autres droits selon les règles applicables."
+      "correction": "La continuité. Elle ne signifie pas que chaque guichet doit ouvrir jour et nuit ; les exigences dépendent du service."
     },
     {
       "slug": "service-public-principes-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "La continuité fait partie des principes du service public.",
+      "prompt": "La continuité fait partie des principes qui guident le fonctionnement des services publics français.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Ces principes guident l’organisation des services et la relation aux usagers. L’égalité n’exige pas toujours un traitement identique si des différences objectives justifient une adaptation. La continuité peut être conciliée avec d’autres droits selon les règles applicables."
+      "correction": "Vrai. Elle s’articule avec l’égalité et l’adaptabilité, ainsi qu’avec d’autres droits dans les conditions prévues par la loi."
     },
     {
       "slug": "service-public-principes-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment s’appelle le principe qui vise à maintenir le fonctionnement régulier d’un service public dans le temps ?",
+      "prompt": "Un service public organise son fonctionnement pour éviter les interruptions injustifiées. Quel principe cherche-t-il à respecter ?",
       "solution": {
         "accepted_answers": [
-          "Continuité"
+          "Continuité",
+          "la continuité",
+          "continuité du service public",
+          "principe de continuité"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Continuité. Ces principes guident l’organisation des services et la relation aux usagers. L’égalité n’exige pas toujours un traitement identique si des différences objectives justifient une adaptation. La continuité peut être conciliée avec d’autres droits selon les règles applicables."
+      "correction": "La continuité. Selon la mission, cela peut demander une permanence ou simplement le respect des horaires prévus."
     }
   ],
   "editorial_review": {

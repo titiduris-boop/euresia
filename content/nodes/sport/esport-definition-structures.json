@@ -30,52 +30,55 @@
       "slug": "esport-definition-structures-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Comment s’appelle la pratique organisée des jeux vidéo en compétition ?",
+      "prompt": "Dans l’esport, qui peut organiser des compétitions de jeux vidéo ?",
       "options": [
         {
           "id": "a",
-          "text": "Esport"
+          "text": "Des éditeurs, des ligues et des organisateurs indépendants"
         },
         {
           "id": "b",
-          "text": "Jeu libre solitaire"
+          "text": "Uniquement les fabricants d’ordinateurs"
         },
         {
           "id": "c",
-          "text": "Cinéma interactif"
+          "text": "Seulement les chaînes de télévision"
         },
         {
           "id": "d",
-          "text": "Streaming sans compétition"
+          "text": "Exclusivement les consoles de jeux"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Réponse attendue : Esport. Les compétitions peuvent être organisées par éditeurs, ligues, équipes ou organisateurs indépendants. Les revenus proviennent notamment de sponsors, droits médias, billetterie et partenariats, avec des modèles variables selon les jeux. Les règles et la propriété intellectuelle dépendent fortement des éditeurs."
+      "correction": "Des éditeurs de jeux, des ligues et des organisateurs indépendants peuvent organiser des tournois d’esport."
     },
     {
       "slug": "esport-definition-structures-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "L’esport comprend des tournois amateurs et des ligues professionnelles.",
+      "prompt": "Il existe des compétitions d’esport amateurs, mais aussi des ligues professionnelles.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Les compétitions peuvent être organisées par éditeurs, ligues, équipes ou organisateurs indépendants. Les revenus proviennent notamment de sponsors, droits médias, billetterie et partenariats, avec des modèles variables selon les jeux. Les règles et la propriété intellectuelle dépendent fortement des éditeurs."
+      "correction": "Vrai. L’esport réunit aussi bien de petits tournois locaux que des compétitions professionnelles suivies en ligne."
     },
     {
       "slug": "esport-definition-structures-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel terme désigne les compétitions organisées de jeux vidéo ?",
+      "prompt": "Comment appelle-t-on les compétitions organisées autour des jeux vidéo ?",
       "solution": {
         "accepted_answers": [
-          "Esport"
+          "Esport",
+          "e-sport",
+          "sport électronique",
+          "sports électroniques"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Esport. Les compétitions peuvent être organisées par éditeurs, ligues, équipes ou organisateurs indépendants. Les revenus proviennent notamment de sponsors, droits médias, billetterie et partenariats, avec des modèles variables selon les jeux. Les règles et la propriété intellectuelle dépendent fortement des éditeurs."
+      "correction": "C’est l’esport : des joueurs ou des équipes s’affrontent dans des compétitions encadrées."
     }
   ],
   "editorial_review": {

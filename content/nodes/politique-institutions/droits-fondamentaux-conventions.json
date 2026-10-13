@@ -30,7 +30,7 @@
       "slug": "droits-fondamentaux-conventions-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "En quelle année la Déclaration universelle des droits de l’homme a-t-elle été adoptée ?",
+      "prompt": "La Déclaration universelle des droits de l’homme appartient à l’après-guerre. Quelle date correspond à son adoption par l’ONU ?",
       "options": [
         {
           "id": "a",
@@ -52,30 +52,31 @@
       "solution": {
         "correct_option_id": "c"
       },
-      "correction": "Réponse attendue : 1948. La Déclaration universelle de 1948 est une référence majeure, tandis que des traités comme la Convention européenne des droits de l’homme créent des obligations juridiques pour leurs États parties. L’effectivité dépend des recours, des institutions et de l’exécution des décisions."
+      "correction": "1948. Elle pose une référence internationale, distincte de la Déclaration française de 1789."
     },
     {
       "slug": "droits-fondamentaux-conventions-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Les droits fondamentaux peuvent être garantis par les constitutions.",
+      "prompt": "Une Constitution peut protéger des libertés fondamentales contre les décisions des pouvoirs publics.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. La Déclaration universelle de 1948 est une référence majeure, tandis que des traités comme la Convention européenne des droits de l’homme créent des obligations juridiques pour leurs États parties. L’effectivité dépend des recours, des institutions et de l’exécution des décisions."
+      "correction": "Vrai. Ces garanties peuvent être complétées par des traités ; les recours et les institutions contribuent à les rendre effectives."
     },
     {
       "slug": "droits-fondamentaux-conventions-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quelle est l’année d’adoption de la Déclaration universelle des droits de l’homme ?",
+      "prompt": "La Déclaration française date de 1789 ; en quelle année a été adoptée la Déclaration universelle des droits de l’homme ?",
       "solution": {
         "accepted_answers": [
-          "1948"
+          "1948",
+          "en 1948"
         ],
         "answer_kind": "date"
       },
-      "correction": "Réponse attendue : 1948. La Déclaration universelle de 1948 est une référence majeure, tandis que des traités comme la Convention européenne des droits de l’homme créent des obligations juridiques pour leurs États parties. L’effectivité dépend des recours, des institutions et de l’exécution des décisions."
+      "correction": "1948. La Déclaration universelle a ensuite inspiré des traités imposant des obligations aux États parties."
     }
   ],
   "editorial_review": {

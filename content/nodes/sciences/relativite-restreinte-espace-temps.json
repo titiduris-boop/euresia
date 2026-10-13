@@ -23,6 +23,12 @@
       "title": "Physics — 10.1 Postulates of Special Relativity",
       "url": "https://openstax.org/books/physics/pages/10-1-postulates-of-special-relativity",
       "accessed_at": "2026-10-10"
+    },
+    {
+      "title": "Special relativity: The speed of light",
+      "publisher": "Einstein Online — Max Planck Institute for Gravitational Physics",
+      "url": "https://www.einstein-online.info/en/speed_of_light/",
+      "accessed_at": "2026-10-12"
     }
   ],
   "interactions": [
@@ -30,52 +36,56 @@
       "slug": "relativite-restreinte-espace-temps-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Selon la relativité restreinte, la vitesse de la lumière dans le vide est-elle constante ou variable ?",
+      "prompt": "Deux observateurs se déplacent à vitesse constante l’un par rapport à l’autre. Comment mesurent-ils la vitesse d’un même rayon lumineux dans le vide ?",
       "options": [
         {
           "id": "a",
-          "text": "Variable"
+          "text": "Variable selon la vitesse de chaque observateur"
         },
         {
           "id": "b",
-          "text": "Nulle"
+          "text": "Nulle pour celui qui s’approche de la lumière"
         },
         {
           "id": "c",
-          "text": "Infinie"
+          "text": "Infinie pour celui qui s’éloigne de la lumière"
         },
         {
           "id": "d",
-          "text": "Constante"
+          "text": "Constante et identique pour les deux"
         }
       ],
       "solution": {
         "correct_option_id": "d"
       },
-      "correction": "Réponse attendue : Constante. Ces principes impliquent que mesures de temps et de longueur dépendent du référentiel et que l’énergie et la masse sont liées. Les effets deviennent particulièrement importants à des vitesses proches de celle de la lumière et sont confirmés par des expériences."
+      "correction": "Ils trouvent la même vitesse, constante. C’est un postulat de la relativité restreinte, même s’ils sont en mouvement l’un par rapport à l’autre."
     },
     {
       "slug": "relativite-restreinte-espace-temps-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "En relativité restreinte, les lois physiques sont les mêmes pour les observateurs sans accélération.",
+      "prompt": "En relativité restreinte, deux observateurs en mouvement rectiligne uniforme l’un par rapport à l’autre utilisent les mêmes lois physiques.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Ces principes impliquent que mesures de temps et de longueur dépendent du référentiel et que l’énergie et la masse sont liées. Les effets deviennent particulièrement importants à des vitesses proches de celle de la lumière et sont confirmés par des expériences."
+      "correction": "Vrai. Aucun de ces référentiels inertiels n’a de statut privilégié pour les lois de la physique."
     },
     {
       "slug": "relativite-restreinte-espace-temps-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "En relativité restreinte, la vitesse de la lumière dans le vide est-elle constante ou variable ?",
+      "prompt": "Complétez ce principe d’Einstein : pour les observateurs inertiels, la vitesse de la lumière dans le vide est… ?",
       "solution": {
         "accepted_answers": [
-          "Constante"
+          "Constante",
+          "invariante",
+          "la même",
+          "identique",
+          "toujours la même"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Constante. Ces principes impliquent que mesures de temps et de longueur dépendent du référentiel et que l’énergie et la masse sont liées. Les effets deviennent particulièrement importants à des vitesses proches de celle de la lumière et sont confirmés par des expériences."
+      "correction": "Constante, ou invariante. Cela concerne la lumière dans le vide ; sa propagation dans un matériau peut être plus lente."
     }
   ],
   "editorial_review": {

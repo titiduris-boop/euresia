@@ -42,7 +42,7 @@
       "slug": "basketball-24-secondes-possession-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Selon la FIBA, quel délai normal une équipe a-t-elle pour tenter un tir après avoir pris le contrôle du ballon ?",
+      "prompt": "Au basket international, combien de secondes une équipe a-t-elle normalement pour tenter un tir ?",
       "options": [
         {
           "id": "a",
@@ -64,23 +64,23 @@
       "solution": {
         "correct_option_id": "c"
       },
-      "correction": "Le délai normal est de 24 secondes. Des situations particulières prévues à l’article 29 donnent lieu à une remise à 14 secondes."
+      "correction": "Une équipe dispose normalement de 24 secondes pour tirer selon les règles FIBA. Le chronomètre peut être remis à 14 secondes dans certains cas."
     },
     {
       "slug": "basketball-24-secondes-possession-vf",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Un tir doit obligatoirement être entré dans le panier avant le signal des 24 secondes pour respecter ce délai.",
+      "prompt": "Au basket, un tir doit entrer dans le panier avant la sirène des 24 secondes pour être valable.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. Le ballon doit quitter les mains avant le signal, puis toucher l’anneau ou entrer dans le panier. Le signal peut retentir pendant son trajet."
+      "correction": "Faux. Le ballon doit quitter les mains à temps, puis toucher l’anneau ou entrer dans le panier."
     },
     {
       "slug": "basketball-24-secondes-possession-short",
       "type": "SHORT_ANSWER",
       "difficulty": 2,
-      "prompt": "Après un tir qui touche l’anneau, la même équipe reprend le ballon : à combien de secondes revient le chronomètre FIBA ?",
+      "prompt": "Au basket FIBA, un tir touche l’anneau et la même équipe récupère le ballon. À combien de secondes repart le chronomètre ?",
       "solution": {
         "accepted_answers": [
           "14",
@@ -89,7 +89,7 @@
           "quatorze secondes"
         ]
       },
-      "correction": "Il est remis à 14 secondes lorsque la même équipe reprend le contrôle après contact avec l’anneau, et non à un nouveau délai de 24 secondes."
+      "correction": "Il repart à 14 secondes lorsque l’équipe en attaque récupère le ballon après un tir qui a touché l’anneau."
     }
   ]
 }

@@ -23,6 +23,12 @@
       "publisher": "Ministère de la Transition écologique — SDES",
       "url": "https://www.statistiques.developpement-durable.gouv.fr/chiffres-cles-de-lenergie-edition-2026?rubrique=18",
       "accessed_at": "2026-10-10"
+    },
+    {
+      "title": "L’énergie en France et dans le monde : deux bouquets bien différents",
+      "publisher": "Commissariat général au développement durable",
+      "url": "https://www.notre-environnement.gouv.fr/actualites/breves/article/l-energie-en-france-et-dans-le-monde-deux-bouquets-bien-differents",
+      "accessed_at": "2026-10-10"
     }
   ],
   "interactions": [
@@ -30,52 +36,55 @@
       "slug": "energie-renouvelable-mix-energetique-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Comment appelle-t-on la répartition des sources d’énergie utilisées par un territoire ?",
+      "prompt": "Parmi les sources d’énergie suivantes, laquelle se renouvelle naturellement grâce au vent ?",
       "options": [
         {
           "id": "a",
-          "text": "Bilan migratoire"
+          "text": "Le charbon"
         },
         {
           "id": "b",
-          "text": "Mix énergétique"
+          "text": "Le pétrole"
         },
         {
           "id": "c",
-          "text": "Solde commercial"
+          "text": "L’énergie éolienne"
         },
         {
           "id": "d",
-          "text": "Densité urbaine"
+          "text": "Le gaz naturel"
         }
       ],
       "solution": {
-        "correct_option_id": "b"
+        "correct_option_id": "c"
       },
-      "correction": "Réponse attendue : Mix énergétique. Il peut inclure combustibles fossiles, nucléaire, hydraulique, éolien, solaire et biomasse. La transition énergétique modifie la production, les réseaux, les usages et les besoins en stockage. Les émissions dépendent de l’ensemble du système, pas uniquement d’une source isolée."
+      "correction": "L’énergie éolienne. Elle utilise le mouvement de l’air pour produire de l’électricité."
     },
     {
       "slug": "energie-renouvelable-mix-energetique-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Le mix énergétique décrit la répartition des sources utilisées pour répondre aux besoins énergétiques d’un territoire.",
+      "prompt": "Le mix énergétique d’un pays se limite à l’électricité qu’il produit.",
       "solution": {
-        "correct": true
+        "correct": false
       },
-      "correction": "Vrai. Il peut inclure combustibles fossiles, nucléaire, hydraulique, éolien, solaire et biomasse. La transition énergétique modifie la production, les réseaux, les usages et les besoins en stockage. Les émissions dépendent de l’ensemble du système, pas uniquement d’une source isolée."
+      "correction": "Faux. Il prend aussi en compte les énergies utilisées pour le chauffage, les transports et l’industrie."
     },
     {
       "slug": "energie-renouvelable-mix-energetique-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel nom donne-t-on à la répartition des sources d’énergie utilisées pour répondre aux besoins d’un territoire ?",
+      "prompt": "Comment appelle-t-on la répartition des différentes sources d’énergie utilisées par un pays ?",
       "solution": {
         "accepted_answers": [
-          "Mix énergétique"
+          "mix énergétique",
+          "le mix énergétique",
+          "bouquet énergétique",
+          "le bouquet énergétique"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Mix énergétique. Il peut inclure combustibles fossiles, nucléaire, hydraulique, éolien, solaire et biomasse. La transition énergétique modifie la production, les réseaux, les usages et les besoins en stockage. Les émissions dépendent de l’ensemble du système, pas uniquement d’une source isolée."
+      "correction": "Le mix énergétique. Il peut inclure pétrole, gaz, nucléaire, hydraulique, solaire et éolien."
     }
   ],
   "editorial_review": {

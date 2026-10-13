@@ -37,52 +37,54 @@
       "slug": "bastille-date-qcm",
       "type": "QCM",
       "difficulty": 1,
-      "prompt": "À quelle date la Bastille est-elle prise ?",
+      "prompt": "Dans quelle ville une foule prend-elle une forteresse-prison au début de la Révolution française ?",
       "options": [
         {
           "id": "a",
-          "text": "14 juillet 1789"
+          "text": "Paris"
         },
         {
           "id": "b",
-          "text": "4 août 1789"
+          "text": "Lyon"
         },
         {
           "id": "c",
-          "text": "21 janvier 1793"
+          "text": "Marseille"
         },
         {
           "id": "d",
-          "text": "18 brumaire 1799"
+          "text": "Bordeaux"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "La Bastille est prise le 14 juillet 1789. Cet événement devient rapidement l'un des grands symboles du début de la Révolution française."
+      "correction": "Paris. La prise de cette forteresse devient l’un des épisodes emblématiques de la Révolution."
     },
     {
       "slug": "bastille-symbol-vf",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "La prise de la Bastille devient un symbole de la contestation de l'autorité royale.",
+      "prompt": "La prise de la Bastille devient un symbole de la révolte contre l’arbitraire royal.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Au-delà de sa fonction militaire et carcérale, la Bastille représente symboliquement l'autorité royale et son arbitraire aux yeux de nombreux contemporains."
+      "correction": "Vrai. Cette forteresse-prison incarnait l’autorité du roi et les emprisonnements décidés par son pouvoir."
     },
     {
       "slug": "bastille-short",
       "type": "SHORT_ANSWER",
       "difficulty": 2,
-      "prompt": "Quel bâtiment parisien est pris le 14 juillet 1789 ?",
+      "prompt": "Quelle forteresse-prison parisienne est prise par la foule le 14 juillet 1789 ?",
       "solution": {
         "accepted_answers": [
-          "la bastille",
-          "bastille"
+          "la Bastille",
+          "Bastille",
+          "la prison de la Bastille",
+          "la forteresse de la Bastille"
         ]
       },
-      "correction": "Il s'agit de la Bastille, forteresse parisienne dont la prise devient un symbole majeur de la Révolution française."
+      "correction": "La Bastille. Sa prise devient un symbole majeur de la Révolution française."
     }
   ],
   "key_points": [

@@ -30,52 +30,54 @@
       "slug": "methode-scientifique-hypothese-reproductibilite-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Comment appelle-t-on une proposition scientifique testable que l’on compare aux observations ?",
+      "prompt": "Une chercheuse propose une explication et imagine une expérience pour la mettre à l’épreuve. Comment appelle-t-on cette proposition ?",
       "options": [
         {
           "id": "a",
-          "text": "Dogme"
+          "text": "Un dogme"
         },
         {
           "id": "b",
-          "text": "Hypothèse"
+          "text": "Une hypothèse"
         },
         {
           "id": "c",
-          "text": "Opinion non testable"
+          "text": "Un résultat déjà mesuré"
         },
         {
           "id": "d",
-          "text": "Certitude irréfutable"
+          "text": "Une conclusion définitive"
         }
       ],
       "solution": {
         "correct_option_id": "b"
       },
-      "correction": "Réponse attendue : Hypothèse. Les pratiques varient selon les disciplines, mais incluent souvent mesure, comparaison, analyse et discussion des limites. La reproductibilité n’exige pas toujours des résultats identiques ; elle vise à vérifier la robustesse des méthodes et conclusions."
+      "correction": "Une hypothèse. Elle doit pouvoir être confrontée à des observations ou à des résultats expérimentaux."
     },
     {
       "slug": "methode-scientifique-hypothese-reproductibilite-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "La recherche scientifique confronte les prédictions de ses hypothèses aux observations.",
+      "prompt": "Décrire précisément une expérience aide d’autres équipes à vérifier ses résultats.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Les pratiques varient selon les disciplines, mais incluent souvent mesure, comparaison, analyse et discussion des limites. La reproductibilité n’exige pas toujours des résultats identiques ; elle vise à vérifier la robustesse des méthodes et conclusions."
+      "correction": "Vrai. Rendre les méthodes accessibles permet de tester la robustesse des résultats, en tenant compte des incertitudes."
     },
     {
       "slug": "methode-scientifique-hypothese-reproductibilite-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel nom donne-t-on à une proposition scientifique testable que l’on confronte aux observations ?",
+      "prompt": "Quel terme désigne une explication provisoire dont on peut tester les prédictions ?",
       "solution": {
         "accepted_answers": [
-          "Hypothèse"
+          "Hypothèse",
+          "une hypothèse",
+          "l’hypothèse"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Hypothèse. Les pratiques varient selon les disciplines, mais incluent souvent mesure, comparaison, analyse et discussion des limites. La reproductibilité n’exige pas toujours des résultats identiques ; elle vise à vérifier la robustesse des méthodes et conclusions."
+      "correction": "Une hypothèse. Si les observations la contredisent, il faut la revoir ou l’abandonner."
     }
   ],
   "editorial_review": {

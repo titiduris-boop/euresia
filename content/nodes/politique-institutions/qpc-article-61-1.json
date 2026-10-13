@@ -31,52 +31,54 @@
       "slug": "qpc-objet-qcm",
       "type": "QCM",
       "difficulty": 5,
-      "prompt": "Que peut-on contester avec une question prioritaire de constitutionnalité (QPC) ?",
+      "prompt": "Lors d’un procès, une personne estime qu’une loi porte atteinte à ses droits constitutionnels. Que peut-elle contester par une QPC ?",
       "options": [
         {
           "id": "a",
-          "text": "Une disposition législative qui porterait atteinte aux droits et libertés garantis par la Constitution"
+          "text": "Une disposition législative portant atteinte aux droits et libertés constitutionnels"
         },
         {
           "id": "b",
-          "text": "La météo d'une commune"
+          "text": "Une décision de justice simplement jugée injuste"
         },
         {
           "id": "c",
-          "text": "Le résultat d'un match sportif"
+          "text": "N’importe quel arrêté municipal directement devant le Conseil constitutionnel"
         },
         {
           "id": "d",
-          "text": "Un règlement intérieur d'entreprise sans aucun lien juridique"
+          "text": "Toute modification de la Constitution"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "La QPC permet de soutenir qu'une disposition législative applicable au litige porte atteinte aux droits et libertés garantis par la Constitution."
+      "correction": "Une disposition législative portant atteinte aux droits et libertés garantis par la Constitution. La QPC permet de contrôler une loi déjà en vigueur."
     },
     {
       "slug": "qpc-proces-vf",
       "type": "TRUE_FALSE",
       "difficulty": 5,
-      "prompt": "Une QPC peut être soulevée lors d’une procédure en cours devant une juridiction.",
+      "prompt": "Une personne peut soulever une QPC dans le cadre d’une affaire en cours devant un tribunal.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. C'est précisément dans le cadre d'un litige que la constitutionnalité d'une disposition législative peut être contestée par la voie de la QPC."
+      "correction": "Vrai. La demande passe par un filtrage avant une éventuelle transmission au Conseil constitutionnel ; ce n’est pas une saisine directe par le justiciable."
     },
     {
       "slug": "qpc-cours-filtre-short",
       "type": "SHORT_ANSWER",
       "difficulty": 5,
-      "prompt": "Quelles deux hautes juridictions peuvent transmettre une QPC au Conseil constitutionnel ?",
+      "prompt": "Une QPC doit passer par l’une de deux hautes juridictions avant d’arriver au Conseil constitutionnel. Lesquelles ?",
       "solution": {
         "accepted_answers": [
           "Conseil d'État et Cour de cassation",
-          "Cour de cassation et Conseil d'État"
+          "Cour de cassation et Conseil d'État",
+          "le Conseil d’État et la Cour de cassation",
+          "la Cour de cassation et le Conseil d’État"
         ]
       },
-      "correction": "Le Conseil d'État et la Cour de cassation jouent le rôle de filtre avant un éventuel renvoi de la QPC au Conseil constitutionnel."
+      "correction": "Le Conseil d’État et la Cour de cassation. Ils assurent le filtrage dans leurs ordres de juridiction respectifs."
     }
   ],
   "key_points": [

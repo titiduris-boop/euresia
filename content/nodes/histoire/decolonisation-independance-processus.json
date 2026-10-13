@@ -23,6 +23,12 @@
       "publisher": "Organisation des Nations unies",
       "url": "https://www.un.org/fr/global-issues/decolonization",
       "accessed_at": "2026-10-10"
+    },
+    {
+      "title": "International Day of Non-Violence — Gandhi",
+      "publisher": "United Nations",
+      "url": "https://www.un.org/en/observances/non-violence-day",
+      "accessed_at": "2026-10-12"
     }
   ],
   "interactions": [
@@ -30,52 +36,53 @@
       "slug": "decolonisation-independance-processus-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quel processus permet aux territoires colonisés d’accéder à l’indépendance ?",
+      "prompt": "Que désigne la décolonisation ?",
       "options": [
         {
           "id": "a",
-          "text": "Colonisation"
+          "text": "L’annexion d’un pays voisin"
         },
         {
           "id": "b",
-          "text": "Centralisation"
+          "text": "Le déplacement d’une capitale"
         },
         {
           "id": "c",
-          "text": "Décolonisation"
+          "text": "L’accès à l’indépendance de territoires colonisés"
         },
         {
           "id": "d",
-          "text": "Industrialisation"
+          "text": "Le regroupement de plusieurs colonies sous une même administration"
         }
       ],
       "solution": {
         "correct_option_id": "c"
       },
-      "correction": "Réponse attendue : Décolonisation. Les trajectoires vont de négociations à des guerres longues, selon les empires et les mouvements nationalistes. Les facteurs comprennent l’affaiblissement des puissances coloniales, les mobilisations locales et l’évolution du contexte international. L’indépendance ne met pas automatiquement fin aux dépendances économiques ou aux conflits."
+      "correction": "L’accès à l’indépendance de territoires colonisés. Selon les pays, ce processus passe par des négociations, des mobilisations ou des guerres."
     },
     {
       "slug": "decolonisation-independance-processus-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "La décolonisation s’accélère surtout après la Seconde Guerre mondiale.",
+      "prompt": "La décolonisation prend une ampleur nouvelle après la Seconde Guerre mondiale.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Les trajectoires vont de négociations à des guerres longues, selon les empires et les mouvements nationalistes. Les facteurs comprennent l’affaiblissement des puissances coloniales, les mobilisations locales et l’évolution du contexte international. L’indépendance ne met pas automatiquement fin aux dépendances économiques ou aux conflits."
+      "correction": "Vrai. De nombreux pays d’Asie puis d’Afrique obtiennent leur indépendance dans les décennies qui suivent."
     },
     {
       "slug": "decolonisation-independance-processus-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment appelle-t-on le processus par lequel des territoires colonisés obtiennent leur indépendance ?",
+      "prompt": "Quel pays d’Asie obtient son indépendance du Royaume-Uni en 1947, après une lutte dont Gandhi est une figure majeure ?",
       "solution": {
         "accepted_answers": [
-          "Décolonisation"
+          "Inde",
+          "l’Inde"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Décolonisation. Les trajectoires vont de négociations à des guerres longues, selon les empires et les mouvements nationalistes. Les facteurs comprennent l’affaiblissement des puissances coloniales, les mobilisations locales et l’évolution du contexte international. L’indépendance ne met pas automatiquement fin aux dépendances économiques ou aux conflits."
+      "correction": "L’Inde. Son indépendance s’accompagne de la partition et de la création du Pakistan."
     }
   ],
   "editorial_review": {

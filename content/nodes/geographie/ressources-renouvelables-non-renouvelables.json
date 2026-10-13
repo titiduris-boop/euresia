@@ -43,7 +43,7 @@
       "slug": "ressources-renouvelables-non-renouvelables-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Comment qualifie-t-on une ressource qui se reconstitue naturellement à une échelle de temps pertinente ?",
+      "prompt": "Une forêt peut repousser après une coupe si les prélèvements restent compatibles avec sa régénération. Comment qualifie-t-on cette ressource ?",
       "options": [
         {
           "id": "a",
@@ -55,40 +55,40 @@
         },
         {
           "id": "c",
-          "text": "Épuisée"
+          "text": "Fossile"
         },
         {
           "id": "d",
-          "text": "Fossile"
+          "text": "Minérale"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Réponse attendue : Renouvelable. Le caractère renouvelable dépend du rythme de régénération et de l’intensité des prélèvements. Une forêt peut se renouveler mais être dégradée par la surexploitation ; une nappe peut se recharger lentement ou être quasi fossile. Les minerais et combustibles fossiles sont généralement non renouvelables à l’échelle humaine. Renouvelable ne signifie ni illimité ni sans impact."
+      "correction": "Renouvelable. Elle peut se reconstituer naturellement, mais seulement si on lui en laisse le temps."
     },
     {
       "slug": "ressources-renouvelables-non-renouvelables-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Le rythme auquel une ressource se reconstitue détermine son caractère renouvelable.",
+      "prompt": "Une ressource renouvelable peut malgré tout être surexploitée si on la prélève trop rapidement.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Le caractère renouvelable dépend du rythme de régénération et de l’intensité des prélèvements. Une forêt peut se renouveler mais être dégradée par la surexploitation ; une nappe peut se recharger lentement ou être quasi fossile. Les minerais et combustibles fossiles sont généralement non renouvelables à l’échelle humaine. Renouvelable ne signifie ni illimité ni sans impact."
+      "correction": "Vrai. Une forêt ou une nappe d’eau peut se dégrader si les prélèvements dépassent son rythme de renouvellement."
     },
     {
       "slug": "ressources-renouvelables-non-renouvelables-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel adjectif désigne une ressource qui se reconstitue naturellement à une échelle de temps pertinente ?",
+      "prompt": "Quel adjectif désigne une ressource que la nature peut reconstituer à une échelle de temps utile aux humains ?",
       "solution": {
         "accepted_answers": [
           "Renouvelable"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Renouvelable. Le caractère renouvelable dépend du rythme de régénération et de l’intensité des prélèvements. Une forêt peut se renouveler mais être dégradée par la surexploitation ; une nappe peut se recharger lentement ou être quasi fossile. Les minerais et combustibles fossiles sont généralement non renouvelables à l’échelle humaine. Renouvelable ne signifie ni illimité ni sans impact."
+      "correction": "Renouvelable. Ce mot ne signifie pas que la ressource est illimitée ou sans impact sur l’environnement."
     }
   ],
   "editorial_review": {

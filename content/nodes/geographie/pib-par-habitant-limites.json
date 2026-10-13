@@ -43,7 +43,7 @@
       "slug": "pib-par-habitant-limites-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Par quoi divise-t-on le PIB d’un territoire pour obtenir le PIB par habitant ?",
+      "prompt": "Pour calculer le PIB par habitant d’un pays, par quel nombre divise-t-on son PIB ?",
       "options": [
         {
           "id": "a",
@@ -55,40 +55,40 @@
         },
         {
           "id": "c",
-          "text": "Nombre d’actifs"
+          "text": "Nombre de personnes ayant un emploi"
         },
         {
           "id": "d",
-          "text": "Population"
+          "text": "Population totale"
         }
       ],
       "solution": {
         "correct_option_id": "d"
       },
-      "correction": "Réponse attendue : Population. Le PIB mesure la valeur des biens et services finaux produits sur un territoire pendant une période. Divisé par la population, il donne une moyenne utile pour comparer la production par personne. Mais une moyenne masque les inégalités et ne renseigne pas directement sur la santé, l’éducation, le travail non rémunéré ou l’environnement. La parité de pouvoir d’achat et des indicateurs complémentaires comme l’IDH apportent d’autres éclairages."
+      "correction": "Par sa population. Le résultat donne une moyenne de production économique par personne, pas un salaire moyen."
     },
     {
       "slug": "pib-par-habitant-limites-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Le PIB par habitant est une moyenne de production par personne.",
+      "prompt": "Deux pays ayant le même PIB par habitant peuvent connaître des inégalités de revenus très différentes.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Le PIB mesure la valeur des biens et services finaux produits sur un territoire pendant une période. Divisé par la population, il donne une moyenne utile pour comparer la production par personne. Mais une moyenne masque les inégalités et ne renseigne pas directement sur la santé, l’éducation, le travail non rémunéré ou l’environnement. La parité de pouvoir d’achat et des indicateurs complémentaires comme l’IDH apportent d’autres éclairages."
+      "correction": "Vrai. Cette moyenne ne dit pas comment les richesses sont réparties entre les habitants."
     },
     {
       "slug": "pib-par-habitant-limites-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Pour calculer le PIB par habitant, par quelle grandeur divise-t-on le PIB ?",
+      "prompt": "Un économiste veut ramener la production annuelle d’un pays à une valeur « par habitant ». Par quoi doit-il diviser le PIB ?",
       "solution": {
         "accepted_answers": [
           "Population"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Population. Le PIB mesure la valeur des biens et services finaux produits sur un territoire pendant une période. Divisé par la population, il donne une moyenne utile pour comparer la production par personne. Mais une moyenne masque les inégalités et ne renseigne pas directement sur la santé, l’éducation, le travail non rémunéré ou l’environnement. La parité de pouvoir d’achat et des indicateurs complémentaires comme l’IDH apportent d’autres éclairages."
+      "correction": "Par la population du pays. Le PIB par habitant ne suffit pas, à lui seul, pour mesurer le bien-être ou les inégalités."
     }
   ],
   "editorial_review": {

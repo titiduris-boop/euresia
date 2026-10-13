@@ -36,9 +36,9 @@
       "accessed_at": "2026-10-09"
     },
     {
-      "title": "Things Fall Apart",
+      "title": "Things Fall Apart - Chinua Achebe",
       "publisher": "Penguin Random House",
-      "url": "https://www.penguinrandomhouse.com/books/",
+      "url": "https://www.penguinrandomhouse.com/books/565351/things-fall-apart-by-chinua-achebe/paperback/",
       "accessed_at": "2026-10-09"
     }
   ],
@@ -46,7 +46,7 @@
     {
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quel sujet est au cœur de Things Fall Apart (Le Monde s’effondre) ?",
+      "prompt": "Dans Le Monde s’effondre, quel bouleversement touche la communauté igbo racontée par Chinua Achebe ?",
       "options": [
         {
           "id": "a",
@@ -68,30 +68,31 @@
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Le roman met en scène une communauté igbo et les transformations liées à l’arrivée des missionnaires et de l’administration coloniale.",
+      "correction": "L’arrivée de missionnaires et du pouvoir colonial. Le roman décrit aussi la richesse et les tensions de la société igbo.",
       "slug": "chinua-achebe-roman-postcolonial-qcm"
     },
     {
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Achebe décrit la société igbo comme une société sans tensions ni contradictions internes.",
+      "prompt": "Dans Le Monde s’effondre, la communauté igbo est décrite comme une société sans aucun conflit interne.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. Le roman décrit ses institutions, ses normes et ses tensions, en plus des bouleversements coloniaux.",
+      "correction": "Faux. Le livre raconte aussi les règles, les rivalités et les tensions qui existaient avant la domination coloniale.",
       "slug": "chinua-achebe-roman-postcolonial-vf"
     },
     {
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Qui a écrit Things Fall Apart, traduit sous le titre Le Monde s’effondre ?",
+      "prompt": "Quel écrivain nigérian a écrit Le Monde s’effondre, publié en 1958 ?",
       "solution": {
         "accepted_answers": [
-          "Chinua Achebe"
+          "Chinua Achebe",
+          "Achebe"
         ],
         "answer_kind": "name"
       },
-      "correction": "Réponse attendue : Chinua Achebe. L’écrivain nigérian Chinua Achebe (1930–2013) publie Things Fall Apart en 1958, traduit en français sous le titre Le Monde s’effondre. Le roman met en scène la société igbo à la fin du XIXe siècle et les bouleversements provoqués par l’arrivée des missionnaires et de l’administration coloniale britannique. Achebe ne présente pas une société immobile ou parfaite : il en décrit les institutions, les tensions internes, les normes et les conflits. Cette approche répond notamment aux représentations coloniales qui avaient souvent effacé les voix et les complexités des sociétés africaines. Le terme « postcolonial » désigne ici un champ d’étude et de création critique, pas seulement une période postérieure à l’indépendance.",
+      "correction": "Chinua Achebe. Ce roman majeur raconte la colonisation depuis la perspective d’une communauté africaine.",
       "slug": "chinua-achebe-roman-postcolonial-reponse-courte"
     }
   ],

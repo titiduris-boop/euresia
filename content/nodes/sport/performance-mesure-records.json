@@ -30,7 +30,7 @@
       "slug": "performance-mesure-records-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Comment qualifie-t-on un record officiellement validé par l’organisme chargé de le vérifier ?",
+      "prompt": "Quand une fédération a vérifié et reconnu officiellement un record, comment dit-on qu’il est ?",
       "options": [
         {
           "id": "a",
@@ -52,30 +52,34 @@
       "solution": {
         "correct_option_id": "c"
       },
-      "correction": "Réponse attendue : Homologué. Les records peuvent dépendre de la précision des instruments, du vent, de l’altitude, du parcours ou des contrôles réglementaires. Les comparaisons historiques exigent de tenir compte des changements de règles et de matériel."
+      "correction": "On dit qu’il est homologué. Les conditions de mesure et les règles de la discipline ont été vérifiées."
     },
     {
       "slug": "performance-mesure-records-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Un record homologué doit respecter les règles de validation de la discipline.",
+      "prompt": "Pour être homologué, un record sportif doit respecter les règles de sa discipline.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Les records peuvent dépendre de la précision des instruments, du vent, de l’altitude, du parcours ou des contrôles réglementaires. Les comparaisons historiques exigent de tenir compte des changements de règles et de matériel."
+      "correction": "Vrai. Selon le sport, les équipements de mesure ou les conditions de réalisation peuvent compter dans la validation."
     },
     {
       "slug": "performance-mesure-records-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel mot désigne un record officiellement validé par l’organisme chargé de le vérifier ?",
+      "prompt": "Comment appelle-t-on un record qui a été officiellement reconnu par la fédération ?",
       "solution": {
         "accepted_answers": [
-          "Homologué"
+          "Homologué",
+          "homologué",
+          "record homologué",
+          "validé",
+          "officiellement validé"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Homologué. Les records peuvent dépendre de la précision des instruments, du vent, de l’altitude, du parcours ou des contrôles réglementaires. Les comparaisons historiques exigent de tenir compte des changements de règles et de matériel."
+      "correction": "Un record homologué a été vérifié et reconnu selon les règles de la discipline."
     }
   ],
   "editorial_review": {

@@ -23,6 +23,12 @@
       "title": "Physics — 16.1 Reflection",
       "url": "https://openstax.org/books/physics/pages/16-1-reflection",
       "accessed_at": "2026-10-10"
+    },
+    {
+      "title": "Refraction — total internal reflection and optical fibers",
+      "publisher": "OpenStax — Rice University",
+      "url": "https://openstax.org/books/physics/pages/16-2-refraction",
+      "accessed_at": "2026-10-12"
     }
   ],
   "interactions": [
@@ -30,52 +36,56 @@
       "slug": "lumiere-refraction-reflexion-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quel phénomène renvoie la lumière à la surface séparant deux milieux ?",
+      "prompt": "Quel phénomène permet à un miroir de nous renvoyer notre image ?",
       "options": [
         {
           "id": "a",
-          "text": "Réflexion"
+          "text": "La réflexion"
         },
         {
           "id": "b",
-          "text": "Réfraction"
+          "text": "La réfraction"
         },
         {
           "id": "c",
-          "text": "Absorption"
+          "text": "L’absorption"
         },
         {
           "id": "d",
-          "text": "Émission"
+          "text": "L’émission"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Réponse attendue : Réflexion. La réflexion suit une relation entre angles d’incidence et de réflexion. La réfraction se décrit notamment par la loi de Snell-Descartes. L’indice du milieu, la longueur d’onde et la géométrie déterminent le comportement de la lumière."
+      "correction": "La réflexion. La lumière repart de la surface du miroir vers nos yeux."
     },
     {
       "slug": "lumiere-refraction-reflexion-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "La réflexion renvoie la lumière sur une surface.",
+      "prompt": "Une paille plongée dans l’eau peut paraître cassée à cause du changement de direction de la lumière entre l’eau et l’air.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. La réflexion suit une relation entre angles d’incidence et de réflexion. La réfraction se décrit notamment par la loi de Snell-Descartes. L’indice du milieu, la longueur d’onde et la géométrie déterminent le comportement de la lumière."
+      "correction": "Vrai. Ce changement de direction s’appelle la réfraction."
     },
     {
       "slug": "lumiere-refraction-reflexion-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment appelle-t-on le phénomène qui renvoie la lumière sur une surface ?",
+      "prompt": "Dans une fibre optique, quel phénomène peut être « total interne » et renvoyer la lumière vers l’intérieur de la fibre ?",
       "solution": {
         "accepted_answers": [
-          "Réflexion"
+          "Réflexion",
+          "la réflexion",
+          "réflexion totale interne",
+          "la réflexion totale interne",
+          "réflexion totale"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Réflexion. La réflexion suit une relation entre angles d’incidence et de réflexion. La réfraction se décrit notamment par la loi de Snell-Descartes. L’indice du milieu, la longueur d’onde et la géométrie déterminent le comportement de la lumière."
+      "correction": "La réflexion. La réflexion totale interne permet de guider la lumière dans certaines conditions."
     }
   ],
   "editorial_review": {

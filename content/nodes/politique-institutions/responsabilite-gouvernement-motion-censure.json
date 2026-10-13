@@ -30,52 +30,54 @@
       "slug": "responsabilite-gouvernement-motion-censure-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quel mécanisme permet à une assemblée parlementaire de retirer sa confiance au gouvernement ?",
+      "prompt": "Dans un régime parlementaire, comment une assemblée peut-elle formellement retirer sa confiance au gouvernement ?",
       "options": [
         {
           "id": "a",
-          "text": "Promulgation"
+          "text": "Par une promulgation"
         },
         {
           "id": "b",
-          "text": "Motion de censure"
+          "text": "Par une motion de censure"
         },
         {
           "id": "c",
-          "text": "Question écrite"
+          "text": "Par une question écrite"
         },
         {
           "id": "d",
-          "text": "Amendement budgétaire"
+          "text": "Par un amendement budgétaire"
         }
       ],
       "solution": {
         "correct_option_id": "b"
       },
-      "correction": "Réponse attendue : Motion de censure. Les procédures, majorités requises et conséquences varient selon les constitutions. Une motion peut entraîner la démission du gouvernement ou déclencher d’autres mécanismes institutionnels. Elle est à distinguer d’un vote législatif ordinaire."
+      "correction": "Par une motion de censure. Les conditions d’adoption et les conséquences sont fixées par la Constitution de chaque pays."
     },
     {
       "slug": "responsabilite-gouvernement-motion-censure-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Dans un régime parlementaire, une motion de censure peut permettre à une assemblée de retirer sa confiance au gouvernement.",
+      "prompt": "Une motion de censure peut mettre en jeu la survie politique d’un gouvernement dans un régime parlementaire.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Les procédures, majorités requises et conséquences varient selon les constitutions. Une motion peut entraîner la démission du gouvernement ou déclencher d’autres mécanismes institutionnels. Elle est à distinguer d’un vote législatif ordinaire."
+      "correction": "Vrai. Elle permet de lui retirer la confiance ; certains pays imposent aussi de désigner un successeur."
     },
     {
       "slug": "responsabilite-gouvernement-motion-censure-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment s’appelle le mécanisme parlementaire qui permet à une assemblée de retirer sa confiance au gouvernement ?",
+      "prompt": "Une assemblée veut retirer sa confiance au gouvernement par un vote prévu à cet effet. Comment appelle-t-on la motion soumise au vote ?",
       "solution": {
         "accepted_answers": [
-          "Motion de censure"
+          "Motion de censure",
+          "une motion de censure",
+          "la motion de censure"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Motion de censure. Les procédures, majorités requises et conséquences varient selon les constitutions. Une motion peut entraîner la démission du gouvernement ou déclencher d’autres mécanismes institutionnels. Elle est à distinguer d’un vote législatif ordinaire."
+      "correction": "Une motion de censure. Elle se distingue d’une simple question ou critique adressée au gouvernement."
     }
   ],
   "editorial_review": {

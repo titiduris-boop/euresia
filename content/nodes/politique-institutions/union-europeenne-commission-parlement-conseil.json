@@ -43,52 +43,55 @@
       "slug": "union-europeenne-commission-parlement-conseil-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quelle institution de l’Union européenne propose généralement les nouveaux textes législatifs ?",
+      "prompt": "Dans l’Union européenne, qui présente généralement les propositions de législation ensuite examinées par le Parlement et le Conseil ?",
       "options": [
         {
           "id": "a",
-          "text": "Conseil européen"
+          "text": "Le Conseil européen"
         },
         {
           "id": "b",
-          "text": "Banque centrale européenne"
+          "text": "La Banque centrale européenne"
         },
         {
           "id": "c",
-          "text": "Cour de justice de l’Union européenne"
+          "text": "La Cour de justice de l’Union européenne"
         },
         {
           "id": "d",
-          "text": "Commission européenne"
+          "text": "La Commission européenne"
         }
       ],
       "solution": {
         "correct_option_id": "d"
       },
-      "correction": "Réponse attendue : Commission européenne. La Commission défend l’intérêt général de l’Union et dispose, dans la plupart des domaines, de l’initiative législative. Le Parlement européen est élu directement et représente les citoyens ; le Conseil de l’UE réunit les ministres des États membres selon le sujet. Dans la procédure ordinaire, Parlement et Conseil doivent généralement s’accorder. Le Conseil européen fixe les grandes orientations et ne doit pas être confondu avec le Conseil de l’UE."
+      "correction": "La Commission européenne. Le Parlement représente les citoyens ; le Conseil de l’Union européenne réunit les ministres des États membres."
     },
     {
       "slug": "union-europeenne-commission-parlement-conseil-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "La Commission européenne propose généralement les nouveaux textes législatifs.",
+      "prompt": "La Commission peut proposer une loi européenne sans être l’institution qui l’adopte seule.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. La Commission défend l’intérêt général de l’Union et dispose, dans la plupart des domaines, de l’initiative législative. Le Parlement européen est élu directement et représente les citoyens ; le Conseil de l’UE réunit les ministres des États membres selon le sujet. Dans la procédure ordinaire, Parlement et Conseil doivent généralement s’accorder. Le Conseil européen fixe les grandes orientations et ne doit pas être confondu avec le Conseil de l’UE."
+      "correction": "Vrai. Dans la procédure ordinaire, le Parlement européen et le Conseil de l’Union européenne adoptent ensemble le texte."
     },
     {
       "slug": "union-europeenne-commission-parlement-conseil-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quelle institution européenne est généralement à l’origine des propositions de loi de l’Union ?",
+      "prompt": "Le Conseil européen fixe les grandes orientations. Quelle institution détient généralement l’initiative des nouveaux textes législatifs de l’Union ?",
       "solution": {
         "accepted_answers": [
-          "Commission européenne"
+          "Commission européenne",
+          "la Commission européenne",
+          "Commission",
+          "la Commission"
         ],
         "answer_kind": "name"
       },
-      "correction": "Réponse attendue : Commission européenne. La Commission défend l’intérêt général de l’Union et dispose, dans la plupart des domaines, de l’initiative législative. Le Parlement européen est élu directement et représente les citoyens ; le Conseil de l’UE réunit les ministres des États membres selon le sujet. Dans la procédure ordinaire, Parlement et Conseil doivent généralement s’accorder. Le Conseil européen fixe les grandes orientations et ne doit pas être confondu avec le Conseil de l’UE."
+      "correction": "La Commission européenne. Le Conseil européen, composé des chefs d’État ou de gouvernement, est distinct du Conseil de l’Union européenne."
     }
   ],
   "editorial_review": {

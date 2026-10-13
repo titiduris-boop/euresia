@@ -31,53 +31,54 @@
       "slug": "mur-berlin-date-qcm",
       "type": "QCM",
       "difficulty": 1,
-      "prompt": "En quelle année le mur de Berlin s'ouvre-t-il ?",
+      "prompt": "Que séparait le mur de Berlin au cœur de la ville ?",
       "options": [
         {
           "id": "a",
-          "text": "1989"
+          "text": "Berlin-Est et Berlin-Ouest"
         },
         {
           "id": "b",
-          "text": "1961"
+          "text": "L’Allemagne et la France"
         },
         {
           "id": "c",
-          "text": "1975"
+          "text": "La Pologne et l’Union soviétique"
         },
         {
           "id": "d",
-          "text": "1995"
+          "text": "Berlin et Munich"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Le mur de Berlin s'ouvre le 9 novembre 1989, événement devenu emblématique de la fin de la guerre froide en Europe."
+      "correction": "Berlin-Est et Berlin-Ouest. Le mur matérialisait la division de la ville pendant la guerre froide."
     },
     {
       "slug": "mur-berlin-reunification-vf",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "L’Allemagne est juridiquement réunifiée dès le soir de l’ouverture du mur de Berlin, le 9 novembre 1989.",
+      "prompt": "L’Allemagne est réunifiée dès le soir de l’ouverture du mur, le 9 novembre 1989.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. L'ouverture du mur a lieu en novembre 1989, tandis que la réunification officielle de l'Allemagne intervient le 3 octobre 1990."
+      "correction": "Faux. L’ouverture du mur précède la réunification officielle, le 3 octobre 1990."
     },
     {
       "slug": "mur-berlin-mois-short",
       "type": "SHORT_ANSWER",
       "difficulty": 2,
-      "prompt": "Au cours de quel mois de 1989 le mur de Berlin s'ouvre-t-il ?",
+      "prompt": "Durant quel mois de 1989 les Berlinois peuvent-ils enfin franchir librement le mur ?",
       "solution": {
         "accepted_answers": [
           "novembre",
           "en novembre",
-          "novembre 1989"
+          "novembre 1989",
+          "en novembre 1989"
         ]
       },
-      "correction": "L'ouverture des points de passage intervient le 9 novembre 1989."
+      "correction": "Novembre. Les points de passage s’ouvrent dans la soirée du 9 novembre 1989."
     }
   ],
   "key_points": [

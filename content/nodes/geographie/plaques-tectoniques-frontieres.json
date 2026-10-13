@@ -31,7 +31,7 @@
       "slug": "plaques-tectoniques-frontieres-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quelle enveloppe rigide de la Terre est divisée en plaques tectoniques ?",
+      "prompt": "Les plaques tectoniques regroupent la croûte terrestre et la partie supérieure rigide du manteau. Comment s’appelle cette enveloppe ?",
       "options": [
         {
           "id": "a",
@@ -39,7 +39,7 @@
         },
         {
           "id": "b",
-          "text": "Atmosphère"
+          "text": "Asthénosphère"
         },
         {
           "id": "c",
@@ -47,36 +47,36 @@
         },
         {
           "id": "d",
-          "text": "Noyau externe"
+          "text": "Manteau inférieur"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Réponse attendue : Lithosphère. Les plaques comprennent la croûte et la partie supérieure rigide du manteau. Aux frontières divergentes, elles s’écartent ; aux frontières convergentes, elles se rapprochent, avec subduction ou collision ; aux frontières transformantes, elles coulissent. Ces mouvements expliquent une grande partie des séismes, dorsales et chaînes de montagnes, même si des phénomènes géologiques existent aussi à l’intérieur des plaques."
+      "correction": "La lithosphère. Elle est découpée en plaques qui se déplacent lentement à la surface du globe."
     },
     {
       "slug": "plaques-tectoniques-frontieres-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Les plaques tectoniques sont des parties rigides de la lithosphère.",
+      "prompt": "Deux plaques tectoniques peuvent s’écarter, se rapprocher ou coulisser l’une contre l’autre.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Les plaques comprennent la croûte et la partie supérieure rigide du manteau. Aux frontières divergentes, elles s’écartent ; aux frontières convergentes, elles se rapprochent, avec subduction ou collision ; aux frontières transformantes, elles coulissent. Ces mouvements expliquent une grande partie des séismes, dorsales et chaînes de montagnes, même si des phénomènes géologiques existent aussi à l’intérieur des plaques."
+      "correction": "Vrai. Selon le type de frontière, leurs mouvements forment notamment des dorsales, des chaînes de montagnes ou des failles."
     },
     {
       "slug": "plaques-tectoniques-frontieres-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment appelle-t-on l’enveloppe rigide de la Terre divisée en plaques tectoniques ?",
+      "prompt": "Comment nomme-t-on la couche rigide de la Terre découpée en plaques, au-dessus d’une partie plus déformable du manteau ?",
       "solution": {
         "accepted_answers": [
           "Lithosphère"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Lithosphère. Les plaques comprennent la croûte et la partie supérieure rigide du manteau. Aux frontières divergentes, elles s’écartent ; aux frontières convergentes, elles se rapprochent, avec subduction ou collision ; aux frontières transformantes, elles coulissent. Ces mouvements expliquent une grande partie des séismes, dorsales et chaînes de montagnes, même si des phénomènes géologiques existent aussi à l’intérieur des plaques."
+      "correction": "La lithosphère. Elle comprend la croûte et la partie supérieure rigide du manteau."
     }
   ],
   "editorial_review": {

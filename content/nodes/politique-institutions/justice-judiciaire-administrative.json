@@ -30,52 +30,56 @@
       "slug": "justice-judiciaire-administrative-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "En France, quel ordre de justice juge en principe les litiges liés aux pouvoirs publics de l’administration ?",
+      "prompt": "Vous contestez le refus d’un permis de construire délivré par une mairie française. Vers quel ordre de justice vous tournez-vous en principe ?",
       "options": [
         {
           "id": "a",
-          "text": "Ordre judiciaire"
+          "text": "L’ordre judiciaire"
         },
         {
           "id": "b",
-          "text": "Justice militaire exclusivement"
+          "text": "La justice militaire"
         },
         {
           "id": "c",
-          "text": "Ordre administratif"
+          "text": "L’ordre administratif"
         },
         {
           "id": "d",
-          "text": "Arbitrage privé exclusivement"
+          "text": "Un arbitrage privé"
         }
       ],
       "solution": {
         "correct_option_id": "c"
       },
-      "correction": "Réponse attendue : Ordre administratif. L’ordre judiciaire comprend notamment les juridictions civiles et pénales ; l’ordre administratif comprend tribunaux administratifs, cours administratives d’appel et Conseil d’État. La répartition des compétences comporte des exceptions et des mécanismes de règlement des conflits."
+      "correction": "L’ordre administratif. Il contrôle notamment les décisions administratives ; la répartition des compétences comporte des exceptions."
     },
     {
       "slug": "justice-judiciaire-administrative-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "En France, la justice judiciaire traite notamment les conflits entre particuliers.",
+      "prompt": "Un litige entre particuliers, par exemple un désaccord sur une dette privée, relève en principe de la justice judiciaire.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. L’ordre judiciaire comprend notamment les juridictions civiles et pénales ; l’ordre administratif comprend tribunaux administratifs, cours administratives d’appel et Conseil d’État. La répartition des compétences comporte des exceptions et des mécanismes de règlement des conflits."
+      "correction": "Vrai. Ses juridictions civiles règlent notamment ces conflits ; ses juridictions pénales jugent les infractions."
     },
     {
       "slug": "justice-judiciaire-administrative-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "En France, comment s’appelle l’ordre de justice qui juge en principe les litiges liés aux pouvoirs publics de l’administration ?",
+      "prompt": "Les tribunaux administratifs, les cours administratives d’appel et le Conseil d’État appartiennent à quel ordre de justice français ?",
       "solution": {
         "accepted_answers": [
-          "Ordre administratif"
+          "Ordre administratif",
+          "l’ordre administratif",
+          "administratif",
+          "justice administrative",
+          "la justice administrative"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Ordre administratif. L’ordre judiciaire comprend notamment les juridictions civiles et pénales ; l’ordre administratif comprend tribunaux administratifs, cours administratives d’appel et Conseil d’État. La répartition des compétences comporte des exceptions et des mécanismes de règlement des conflits."
+      "correction": "L’ordre administratif. Il est distinct de l’ordre judiciaire, dont la Cour de cassation est la juridiction suprême."
     }
   ],
   "editorial_review": {

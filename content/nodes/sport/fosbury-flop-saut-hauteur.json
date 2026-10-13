@@ -31,45 +31,45 @@
       "slug": "fosbury-jeux-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "À quels Jeux olympiques Dick Fosbury a-t-il popularisé sa technique en remportant l’or au saut en hauteur ?",
+      "prompt": "Aux Jeux de quelle ville Dick Fosbury a-t-il remporté l’or en sautant dos à la barre ?",
       "options": [
         {
           "id": "a",
-          "text": "Mexico 1968"
+          "text": "Mexico en 1968"
         },
         {
           "id": "b",
-          "text": "Tokyo 1964"
+          "text": "Tokyo en 1964"
         },
         {
           "id": "c",
-          "text": "Munich 1972"
+          "text": "Munich en 1972"
         },
         {
           "id": "d",
-          "text": "Montréal 1976"
+          "text": "Montréal en 1976"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Dick Fosbury remporte le saut en hauteur aux Jeux de Mexico en 1968 avec sa technique dos à la barre, qui sera ensuite appelée Fosbury Flop."
+      "correction": "À Mexico en 1968. Sa technique a révolutionné le saut en hauteur."
     },
     {
       "slug": "fosbury-dos-barre-vf",
       "type": "TRUE_FALSE",
       "difficulty": 3,
-      "prompt": "Avec le Fosbury Flop, l’athlète franchit la barre en lui tournant le dos.",
+      "prompt": "Avec le Fosbury Flop, un sauteur franchit la barre le dos tourné vers elle.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Fosbury franchit la barre tête et épaules d'abord, avec le dos orienté vers la barre, une technique devenue ensuite dominante au saut en hauteur."
+      "correction": "Vrai. Dick Fosbury a popularisé cette technique au saut en hauteur lors des Jeux de Mexico en 1968."
     },
     {
       "slug": "fosbury-athlete-short",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel athlète donne son nom au Fosbury Flop ?",
+      "prompt": "Quel athlète a donné son nom au célèbre saut en hauteur « Fosbury Flop » ?",
       "solution": {
         "accepted_answers": [
           "dick fosbury",
@@ -77,7 +77,7 @@
           "richard fosbury"
         ]
       },
-      "correction": "La technique porte le nom de Dick Fosbury, champion olympique du saut en hauteur à Mexico en 1968 avec cette méthode novatrice."
+      "correction": "Dick Fosbury, champion olympique à Mexico en 1968, a donné son nom à cette technique."
     }
   ],
   "key_points": [

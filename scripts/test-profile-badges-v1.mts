@@ -5,6 +5,8 @@ import { pathToFileURL } from "node:url";
 import React from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import "./player-progression-test-runtime.mts";
+import nextConfig from "../next.config.ts";
+import {canonicalPlayerUrlV1} from "../lib/routes/player-urls-v1.ts";
 
 registerHooks({ resolve(specifier, context, next) {
   if (specifier === "next/image") return { url: pathToFileURL(`${process.cwd()}/scripts/test-image-component-v1.mts`).href, shortCircuit: true };
@@ -67,8 +69,16 @@ const navSource = readFileSync("components/product-navigation-v1.tsx", "utf8");
 assert.match(navSource, /PRODUCT_DESTINATIONS_V1 = \[/);
 assert.deepEqual([...navSource.matchAll(/label: "([^"]+)"/g)].map(match => match[1]).slice(0, 6), ["Accueil", "Mon cerveau", "Savoirs", "Progression", "Ligue", "Social"]);
 assert.doesNotMatch(navSource, /href: "\/protected\/profile"/);
-assert.match(readFileSync("components/app-user-menu.tsx", "utf8"), /href="\/protected\/profile"[^>]*><User[^>]*\/>Mon profil/);
-assert.match(readFileSync("components/navigation/sidebar-player-summary-v1.tsx", "utf8"), /href="\/protected\/profile"/);
+assert.match(readFileSync("components/app-user-menu.tsx", "utf8"), /href="\/jeu\/profil"[^>]*><User[^>]*\/>Mon profil/);
+assert.match(readFileSync("components/navigation/sidebar-player-summary-v1.tsx", "utf8"), /href="\/jeu\/profil"/);
+// The URL cleanup in e0ab91a changed public links, while retaining the private
+// page tree. Verify both directions rather than accepting either path loosely.
+assert.equal(canonicalPlayerUrlV1("/protected/profile"), "/jeu/profil");
+const redirects = await nextConfig.redirects!();
+assert.ok(redirects.some(r => r.source === "/protected/profile/:path*" && r.destination === "/jeu/profil/:path*" && r.permanent));
+const rewrites = await nextConfig.rewrites!();
+assert.ok(Array.isArray(rewrites));
+assert.ok(rewrites.some(r => r.source === "/jeu/profil/:path*" && r.destination === "/protected/profile/:path*"));
 assert.ok(existsSync("app/protected/profile/page.tsx"));
 const migration = readFileSync("supabase/migrations/20261007100000_profile_achievement_facts_v1.sql", "utf8");
 assert.match(migration, /security definer[\s\S]*set search_path = ''/i);

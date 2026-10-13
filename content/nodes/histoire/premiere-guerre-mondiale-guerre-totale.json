@@ -23,6 +23,12 @@
       "publisher": "Imperial War Museums",
       "url": "https://www.iwm.org.uk/sites/default/files/files/2023-10/first_world_war_large_print_guide.pdf",
       "accessed_at": "2026-10-10"
+    },
+    {
+      "title": "La mémoire de la Grande Guerre",
+      "publisher": "Ministère des Armées",
+      "url": "https://www.defense.gouv.fr/chemins-memoire/histoire-memoires/ressources-historiques/premiere-guerre-mondiale/sorties-guerre/memoires-guerre-2",
+      "accessed_at": "2026-10-12"
     }
   ],
   "interactions": [
@@ -30,52 +36,55 @@
       "slug": "premiere-guerre-mondiale-guerre-totale-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Comment qualifie-t-on une guerre qui mobilise largement les civils et l’économie, en plus des armées ?",
+      "prompt": "Comment appelle-t-on une guerre qui mobilise largement les usines et la population civile, en plus des armées ?",
       "options": [
         {
           "id": "a",
-          "text": "Guerre limitée"
+          "text": "Une guerre de succession"
         },
         {
           "id": "b",
-          "text": "Guerre uniquement navale"
+          "text": "Une guerre de mouvement"
         },
         {
           "id": "c",
-          "text": "Guerre totale"
+          "text": "Une guerre totale"
         },
         {
           "id": "d",
-          "text": "Guerre exclusivement professionnelle"
+          "text": "Une guerre de siège"
         }
       ],
       "solution": {
         "correct_option_id": "c"
       },
-      "correction": "Réponse attendue : Guerre totale. La guerre de tranchées sur le front occidental coexiste avec d’autres fronts et formes de combat. Les États organisent production, propagande et emprunts ; les civils subissent occupations, pénuries et violences. Les empires multinationaux sont profondément déstabilisés."
+      "correction": "Une guerre totale. La Première Guerre mondiale mobilise l’ensemble de la société pour soutenir l’effort militaire."
     },
     {
       "slug": "premiere-guerre-mondiale-guerre-totale-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "La Première Guerre mondiale mobilise aussi les populations civiles et les industries.",
+      "prompt": "Pendant la Première Guerre mondiale, des usines civiles sont reconverties pour produire des armes et des munitions.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. La guerre de tranchées sur le front occidental coexiste avec d’autres fronts et formes de combat. Les États organisent production, propagande et emprunts ; les civils subissent occupations, pénuries et violences. Les empires multinationaux sont profondément déstabilisés."
+      "correction": "Vrai. L’industrie et la main-d’œuvre civile jouent un rôle essentiel dans l’effort de guerre."
     },
     {
       "slug": "premiere-guerre-mondiale-guerre-totale-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel terme désigne une guerre qui mobilise largement les armées, les civils et l’économie ?",
+      "prompt": "Quel surnom est devenu emblématique des soldats français de la Première Guerre mondiale ?",
       "solution": {
         "accepted_answers": [
-          "Guerre totale"
+          "poilus",
+          "les poilus",
+          "poilu",
+          "un poilu"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Guerre totale. La guerre de tranchées sur le front occidental coexiste avec d’autres fronts et formes de combat. Les États organisent production, propagande et emprunts ; les civils subissent occupations, pénuries et violences. Les empires multinationaux sont profondément déstabilisés."
+      "correction": "Les poilus. Ce surnom reste associé aux hommes qui ont combattu, notamment dans les tranchées."
     }
   ],
   "editorial_review": {

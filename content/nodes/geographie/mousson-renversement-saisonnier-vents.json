@@ -31,7 +31,7 @@
       "slug": "mousson-definition-qcm",
       "type": "QCM",
       "difficulty": 3,
-      "prompt": "Qu'est-ce qui définit d'abord une mousson ?",
+      "prompt": "En Inde, la mousson ne se résume pas aux pluies. Quel changement en est la caractéristique essentielle ?",
       "options": [
         {
           "id": "a",
@@ -39,37 +39,37 @@
         },
         {
           "id": "b",
-          "text": "Un séisme sous-marin"
+          "text": "Un changement quotidien lié aux brises côtières"
         },
         {
           "id": "c",
-          "text": "Une température toujours inférieure à 0 °C"
+          "text": "Un déplacement permanent des courants océaniques"
         },
         {
           "id": "d",
-          "text": "Une marée exceptionnelle"
+          "text": "Une hausse uniforme de la température toute l’année"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Une mousson est d'abord un régime de circulation atmosphérique marqué par un changement saisonnier des vents, souvent accompagné d'une saison humide."
+      "correction": "Un changement saisonnier marqué des vents. En été, ils apportent souvent de l’air humide depuis l’océan."
     },
     {
       "slug": "mousson-pluie-seulement-vf",
       "type": "TRUE_FALSE",
       "difficulty": 3,
-      "prompt": "Le mot mousson désigne uniquement une période de fortes pluies, indépendamment des vents.",
+      "prompt": "On peut définir la mousson uniquement par la quantité de pluie, sans tenir compte des vents.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. La mousson est d'abord liée à une circulation saisonnière des vents ; les fortes pluies sont une conséquence fréquente de la mousson d'été dans certaines régions."
+      "correction": "Faux. La mousson est un régime saisonnier de vents. Les fortes pluies sont une conséquence fréquente de sa phase humide."
     },
     {
       "slug": "mousson-contraste-short",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Entre quelles surfaces le contraste de température selon les saisons contribue-t-il aux moussons ?",
+      "prompt": "La mousson doit notamment son rythme au réchauffement différent de deux grandes surfaces. Lesquelles ?",
       "solution": {
         "accepted_answers": [
           "continents et océans",
@@ -78,7 +78,7 @@
           "terres et océans"
         ]
       },
-      "correction": "Le contraste de réchauffement entre les terres continentales et les océans contribue à modifier les pressions et la direction saisonnière des vents."
+      "correction": "Les continents et les océans. Les terres chauffent et refroidissent plus vite, ce qui contribue aux variations de pression et de vents."
     }
   ],
   "key_points": [

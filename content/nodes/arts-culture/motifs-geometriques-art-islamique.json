@@ -26,8 +26,8 @@
     {
       "title": "Geometric Patterns in Islamic Art",
       "publisher": "The Metropolitan Museum of Art",
-      "url": "https://www.metmuseum.org/fr/essays/geometric-patterns-in-islamic-art",
-      "accessed_at": "2026-10-09"
+      "url": "https://www.metmuseum.org/essays/geometric-patterns-in-islamic-art",
+      "accessed_at": "2026-10-10"
     },
     {
       "title": "Design and make your own Islamic tile and printed pattern",
@@ -46,7 +46,7 @@
     {
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quelles sont trois grandes familles de décors souvent présentes dans l’art islamique ?",
+      "prompt": "Quels décors rencontre-t-on souvent dans l’art des sociétés musulmanes, sur les murs et les objets ?",
       "options": [
         {
           "id": "a",
@@ -68,30 +68,32 @@
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Les motifs géométriques, les formes végétales et la calligraphie peuvent apparaître séparément ou ensemble.",
+      "correction": "Des motifs géométriques, des formes végétales et de la calligraphie, parfois réunis dans une même œuvre.",
       "slug": "motifs-geometriques-art-islamique-qcm"
     },
     {
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Dans l’art des sociétés musulmanes, toute représentation figurative a toujours été exclue.",
+      "prompt": "Dans les arts du monde islamique, toute image d’un être vivant a toujours été interdite, quel que soit le contexte.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. Les usages varient selon les contextes ; des images figuratives sont présentes notamment dans certains manuscrits et arts de cour.",
+      "correction": "Faux. Les pratiques varient selon les époques, les régions et les usages religieux ou profanes.",
       "slug": "motifs-geometriques-art-islamique-vf"
     },
     {
       "type": "SHORT_ANSWER",
       "difficulty": 2,
-      "prompt": "Dans l’art islamique, comment s’appelle l’art des lettres souvent associé aux motifs géométriques ?",
+      "prompt": "Comment appelle-t-on l’art de tracer les lettres de manière décorative et expressive ?",
       "solution": {
         "accepted_answers": [
-          "Calligraphie"
+          "calligraphie",
+          "la calligraphie",
+          "écriture calligraphique"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Calligraphie. Cercles, carrés, étoiles et polygones peuvent être répétés, imbriqués ou transformés en réseaux continus. Ces motifs décorent l'architecture, les carreaux, les manuscrits, les objets métalliques et les textiles. Ils côtoient souvent la calligraphie et les motifs végétaux. Leur présence est importante dans de nombreuses traditions artistiques des sociétés musulmanes, mais l'art islamique n'est pas exclusivement géométrique : les images figuratives existent aussi dans plusieurs contextes, notamment dans les manuscrits et les arts de cour. Les styles varient selon les régions, les périodes et les usages.",
+      "correction": "La calligraphie. Elle occupe une place importante dans de nombreuses traditions artistiques, dont l’art islamique.",
       "slug": "motifs-geometriques-art-islamique-reponse-courte"
     }
   ],

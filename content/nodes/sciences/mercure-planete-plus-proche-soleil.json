@@ -43,7 +43,7 @@
       "slug": "mercure-planete-plus-proche-soleil-qcm",
       "type": "QCM",
       "difficulty": 1,
-      "prompt": "Quelle planète est la plus proche du Soleil ?",
+      "prompt": "Quand on range les planètes en partant du Soleil, laquelle vient en premier ?",
       "options": [
         {
           "id": "a",
@@ -65,32 +65,37 @@
       "solution": {
         "correct_option_id": "c"
       },
-      "correction": "Mercure est la première planète depuis le Soleil ; sa distance moyenne à celui-ci est d’environ 58 millions de kilomètres."
+      "correction": "Mercure. C’est la planète dont l’orbite est la plus proche du Soleil."
     },
     {
       "slug": "mercure-planete-plus-proche-soleil-vf",
       "type": "TRUE_FALSE",
       "difficulty": 1,
-      "prompt": "Être la planète la plus proche du Soleil fait de Mercure la planète la plus chaude.",
+      "prompt": "Mercure est la planète la plus chaude, puisqu’elle est la plus proche du Soleil.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. Vénus est plus chaude grâce à son atmosphère dense : la distance au Soleil ne détermine pas seule la température."
+      "correction": "Faux. Vénus est plus chaude en raison de son atmosphère dense et de son puissant effet de serre."
     },
     {
       "slug": "mercure-planete-plus-proche-soleil-short",
       "type": "SHORT_ANSWER",
       "difficulty": 1,
-      "prompt": "Combien de jours terrestres environ dure une révolution de Mercure autour du Soleil ?",
+      "prompt": "En combien de jours terrestres environ Mercure fait-elle le tour du Soleil ?",
       "solution": {
         "accepted_answers": [
           "88",
           "88 jours",
           "88 jours terrestres",
-          "environ 88 jours"
+          "environ 88 jours",
+          "88 jours terrestres environ",
+          "environ 88",
+          "quatre-vingt-huit",
+          "quatre vingt huit",
+          "quatre-vingt-huit jours"
         ]
       },
-      "correction": "Mercure accomplit un tour du Soleil en environ 88 jours terrestres. Il s’agit de sa révolution, et non de sa rotation sur elle-même."
+      "correction": "88 jours terrestres. Cette durée est celle de sa révolution autour du Soleil, pas de sa rotation sur elle-même."
     }
   ]
 }

@@ -33,45 +33,45 @@
       "slug": "convention-europeenne-droits-homme-qcm",
       "type": "QCM",
       "difficulty": 3,
-      "prompt": "De quelle organisation relève la Convention européenne des droits de l’homme ?",
+      "prompt": "La Convention européenne des droits de l’homme vient d’une organisation distincte de l’Union européenne. Laquelle ?",
       "options": [
         {
           "id": "a",
-          "text": "Au Conseil de l’Europe"
+          "text": "Le Conseil de l’Europe"
         },
         {
           "id": "b",
-          "text": "À l’Union européenne"
+          "text": "L’Union européenne"
         },
         {
           "id": "c",
-          "text": "À l’Organisation mondiale du commerce"
+          "text": "L’Organisation mondiale du commerce"
         },
         {
           "id": "d",
-          "text": "À l’Organisation des Nations unies"
+          "text": "Les Nations unies"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "La Convention relève du Conseil de l’Europe, qui est distinct de l’Union européenne."
+      "correction": "Le Conseil de l’Europe. Il rassemble des États engagés dans la protection des droits humains, de la démocratie et de l’État de droit."
     },
     {
       "slug": "convention-europeenne-droits-homme-vf",
       "type": "TRUE_FALSE",
       "difficulty": 3,
-      "prompt": "La Convention européenne des droits de l’homme engage les États qui l’ont ratifiée.",
+      "prompt": "Un État qui ratifie la Convention européenne des droits de l’homme s’engage à respecter les droits qu’elle garantit.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Les États qui y sont parties se sont engagés à respecter les droits garantis."
+      "correction": "Vrai. La Convention crée des obligations juridiques pour ses États parties, sous le contrôle de la Cour européenne des droits de l’homme."
     },
     {
       "slug": "convention-europeenne-droits-homme-short",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel tribunal contrôle le respect de la Convention européenne des droits de l’homme ?",
+      "prompt": "À Strasbourg, quelle cour peut examiner une requête contre un État pour violation de la Convention européenne des droits de l’homme ?",
       "solution": {
         "accepted_answers": [
           "Cour européenne des droits de l’homme",
@@ -79,7 +79,7 @@
           "CEDH"
         ]
       },
-      "correction": "La Cour européenne des droits de l’homme contrôle l’application de la Convention."
+      "correction": "La Cour européenne des droits de l’homme, ou CEDH. Une requête doit respecter les conditions de recevabilité, notamment l’épuisement des recours internes."
     }
   ],
   "editorial_review": {

@@ -30,7 +30,7 @@
       "slug": "frontieres-etats-trace-fonctions-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Comment appelle-t-on une limite entre des territoires soumis à des autorités politiques différentes ?",
+      "prompt": "Sur une carte politique, comment appelle-t-on la ligne qui sépare les territoires de deux États ?",
       "options": [
         {
           "id": "a",
@@ -52,30 +52,32 @@
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Réponse attendue : Frontière. Les frontières peuvent suivre des éléments physiques ou résulter d’accords historiques. Elles filtrent différemment les personnes, marchandises et capitaux selon les règles en vigueur. Certaines sont fortement contrôlées ; d’autres sont ouvertes ou gérées conjointement."
+      "correction": "Une frontière. Elle peut suivre un cours d’eau, une montagne ou un tracé fixé par accord."
     },
     {
       "slug": "frontieres-etats-trace-fonctions-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Une frontière délimite des territoires soumis à des autorités politiques différentes.",
+      "prompt": "Une frontière entre deux pays peut parfois suivre un fleuve ou une chaîne de montagnes.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Les frontières peuvent suivre des éléments physiques ou résulter d’accords historiques. Elles filtrent différemment les personnes, marchandises et capitaux selon les règles en vigueur. Certaines sont fortement contrôlées ; d’autres sont ouvertes ou gérées conjointement."
+      "correction": "Vrai. D’autres frontières sont tracées par des accords sans correspondre à un relief particulier."
     },
     {
       "slug": "frontieres-etats-trace-fonctions-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel nom donne-t-on à la limite entre des territoires soumis à des autorités politiques différentes ?",
+      "prompt": "Quel document de voyage permet souvent de prouver son identité lorsqu’on franchit une frontière internationale ?",
       "solution": {
         "accepted_answers": [
-          "Frontière"
+          "passeport",
+          "un passeport",
+          "le passeport"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Frontière. Les frontières peuvent suivre des éléments physiques ou résulter d’accords historiques. Elles filtrent différemment les personnes, marchandises et capitaux selon les règles en vigueur. Certaines sont fortement contrôlées ; d’autres sont ouvertes ou gérées conjointement."
+      "correction": "Un passeport. Les exigences varient selon les pays et les accords de circulation."
     }
   ],
   "editorial_review": {

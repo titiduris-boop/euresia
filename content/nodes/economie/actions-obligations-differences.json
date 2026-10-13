@@ -47,52 +47,55 @@
       "slug": "actions-obligations-differences-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quel titre financier représente une part de propriété dans une entreprise ?",
+      "prompt": "Quand vous achetez une action d’une entreprise, que possédez-vous ?",
       "options": [
         {
           "id": "a",
-          "text": "Obligation"
+          "text": "Une somme prêtée à l’entreprise"
         },
         {
           "id": "b",
-          "text": "Bon du Trésor"
+          "text": "Une part de ses dettes"
         },
         {
           "id": "c",
-          "text": "Action"
+          "text": "Une part de son capital"
         },
         {
           "id": "d",
-          "text": "Prêt bancaire"
+          "text": "Un remboursement garanti par l’État"
         }
       ],
       "solution": {
         "correct_option_id": "c"
       },
-      "correction": "Réponse attendue : Action. L’actionnaire détient une fraction du capital et peut bénéficier de dividendes et d’une hausse du cours, mais il supporte le risque de perte et n’a pas de rendement garanti. L’obligataire prête de l’argent à l’émetteur et reçoit normalement des intérêts selon les conditions du titre, puis le remboursement du principal à l’échéance si l’émetteur honore ses engagements. Une obligation peut elle aussi perdre de la valeur avant l’échéance, notamment lorsque les taux d’intérêt montent ou que la solvabilité de l’émetteur se dégrade. Les droits, risques et rendements varient selon les titres."
+      "correction": "Vous détenez une petite part de l’entreprise. Sa valeur peut monter ou baisser, sans gain garanti."
     },
     {
       "slug": "actions-obligations-differences-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Une action donne une part du capital d’une société.",
+      "prompt": "Acheter une obligation revient généralement à prêter de l’argent à celui qui l’émet.",
       "solution": {
         "correct": true
       },
-      "correction": "Cette affirmation correspond à l’un des points essentiels de la fiche."
+      "correction": "Vrai. Une obligation est un titre de dette ; l’émetteur doit en principe payer les intérêts prévus et rembourser selon ses engagements."
     },
     {
       "slug": "actions-obligations-differences-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment appelle-t-on un titre financier qui donne une part de propriété dans une entreprise ?",
+      "prompt": "Quel titre financier correspond à un prêt consenti à une entreprise ou à un État ?",
       "solution": {
         "accepted_answers": [
-          "Action"
+          "obligation",
+          "une obligation",
+          "titre obligataire",
+          "un titre obligataire"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Action. L’actionnaire détient une fraction du capital et peut bénéficier de dividendes et d’une hausse du cours, mais il supporte le risque de perte et n’a pas de rendement garanti. L’obligataire prête de l’argent à l’émetteur et reçoit normalement des intérêts selon les conditions du titre, puis le remboursement du principal à l’échéance si l’émetteur honore ses engagements. Une obligation peut elle aussi perdre de la valeur avant l’échéance, notamment lorsque les taux d’intérêt montent ou que la solvabilité de l’émetteur se dégrade. Les droits, risques et rendements varient selon les titres."
+      "correction": "C’est une obligation. Contrairement à une action, elle ne donne pas de part de propriété dans l’émetteur."
     }
   ],
   "editorial_review": {

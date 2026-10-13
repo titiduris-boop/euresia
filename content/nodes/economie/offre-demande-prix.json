@@ -31,45 +31,45 @@
       "slug": "offre-demande-equilibre-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Dans le modèle simple d’offre et de demande, que signifie un équilibre du marché ?",
+      "prompt": "Il reste très peu de billets pour un concert très demandé. Dans un marché où les prix peuvent varier, que risque-t-il de se passer ?",
       "options": [
         {
           "id": "a",
-          "text": "Une situation où quantité offerte et quantité demandée coïncident"
+          "text": "Les prix peuvent monter si la demande dépasse l’offre"
         },
         {
           "id": "b",
-          "text": "Une situation où aucun bien n'est échangé"
+          "text": "Les places disponibles deviennent illimitées"
         },
         {
           "id": "c",
-          "text": "Une obligation pour tous les producteurs d'avoir le même coût"
+          "text": "Tout billet devient forcément gratuit"
         },
         {
           "id": "d",
-          "text": "Un prix fixé sans lien avec les acheteurs et les vendeurs"
+          "text": "Les acheteurs disparaissent dès qu’un billet est mis en vente"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Dans le modèle de base, l'équilibre correspond au point où la quantité que les vendeurs souhaitent offrir rejoint la quantité que les acheteurs souhaitent demander."
+      "correction": "Quand la demande dépasse fortement le nombre de places disponibles, les prix peuvent avoir tendance à augmenter."
     },
     {
       "slug": "offre-demande-prix-vf",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Dans le modèle simple, si le reste ne change pas, une hausse du prix tend à réduire la quantité demandée.",
+      "prompt": "À conditions identiques, un prix plus élevé pousse généralement certains acheteurs à réduire leurs achats.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Dans le modèle standard, la quantité demandée tend à diminuer lorsque le prix augmente, si les autres facteurs restent inchangés."
+      "correction": "Vrai. La demande d’un bien tend souvent à diminuer quand son prix augmente, toutes choses égales par ailleurs."
     },
     {
       "slug": "offre-demande-vendeurs-short",
       "type": "SHORT_ANSWER",
       "difficulty": 2,
-      "prompt": "Comment appelle-t-on la quantité que les producteurs souhaitent vendre sur un marché à différents prix ?",
+      "prompt": "Comment appelle-t-on l’ensemble des produits que les vendeurs proposent sur un marché ?",
       "solution": {
         "accepted_answers": [
           "offre",
@@ -77,7 +77,7 @@
           "l offre"
         ]
       },
-      "correction": "On parle de l'offre. Elle décrit les quantités que les producteurs ou vendeurs souhaitent proposer à différents niveaux de prix."
+      "correction": "C’est l’offre : la quantité de biens ou de services proposée par les vendeurs."
     }
   ],
   "key_points": [

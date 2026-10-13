@@ -30,52 +30,56 @@
       "slug": "dopage-sport-controles-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quelle organisation met à jour la Liste des interdictions antidopage ?",
+      "prompt": "Quelle organisation internationale tient à jour la liste des substances interdites dans le sport ?",
       "options": [
         {
           "id": "a",
-          "text": "Comité international olympique"
+          "text": "Le Comité international olympique"
         },
         {
           "id": "b",
-          "text": "Agence mondiale antidopage"
+          "text": "L’Agence mondiale antidopage"
         },
         {
           "id": "c",
-          "text": "FIFA"
+          "text": "La FIFA"
         },
         {
           "id": "d",
-          "text": "Organisation mondiale du commerce"
+          "text": "L’Organisation mondiale de la santé"
         }
       ],
       "solution": {
         "correct_option_id": "b"
       },
-      "correction": "Réponse attendue : Agence mondiale antidopage. La Liste des interdictions est mise à jour par l’Agence mondiale antidopage. Les contrôles peuvent être réalisés en compétition ou hors compétition, et les procédures incluent analyse, résultats et possibilités de contestation. Les règles reposent sur un cadre juridique sportif spécifique."
+      "correction": "C’est l’Agence mondiale antidopage (AMA), qui met à jour la Liste des interdictions."
     },
     {
       "slug": "dopage-sport-controles-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "L’usage de certaines substances pour améliorer la performance est interdit par les règles antidopage.",
+      "prompt": "Un sportif peut être contrôlé contre le dopage même en dehors d’une compétition.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. La Liste des interdictions est mise à jour par l’Agence mondiale antidopage. Les contrôles peuvent être réalisés en compétition ou hors compétition, et les procédures incluent analyse, résultats et possibilités de contestation. Les règles reposent sur un cadre juridique sportif spécifique."
+      "correction": "Vrai. Les contrôles antidopage peuvent aussi être réalisés lors des périodes d’entraînement."
     },
     {
       "slug": "dopage-sport-controles-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment s’appelle l’organisation qui met à jour la Liste des interdictions antidopage ?",
+      "prompt": "Quel est le nom de l’agence internationale qui coordonne la lutte contre le dopage ?",
       "solution": {
         "accepted_answers": [
-          "Agence mondiale antidopage"
+          "Agence mondiale antidopage",
+          "l’Agence mondiale antidopage",
+          "AMA",
+          "WADA",
+          "World Anti-Doping Agency"
         ],
         "answer_kind": "name"
       },
-      "correction": "Réponse attendue : Agence mondiale antidopage. La Liste des interdictions est mise à jour par l’Agence mondiale antidopage. Les contrôles peuvent être réalisés en compétition ou hors compétition, et les procédures incluent analyse, résultats et possibilités de contestation. Les règles reposent sur un cadre juridique sportif spécifique."
+      "correction": "L’Agence mondiale antidopage, ou AMA, coordonne notamment les règles et la Liste des interdictions."
     }
   ],
   "editorial_review": {

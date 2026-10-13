@@ -30,52 +30,56 @@
       "slug": "probabilite-statistique-correlation-causation-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Comment appelle-t-on le lien entre deux variables qui varient ensemble, sans que cela prouve que l’une cause l’autre ?",
+      "prompt": "Les ventes de glaces et les baignades augmentent ensemble en été. Quel mot décrit ce lien statistique, sans dire que les glaces provoquent les baignades ?",
       "options": [
         {
           "id": "a",
-          "text": "Causalité"
+          "text": "Une causalité démontrée"
         },
         {
           "id": "b",
-          "text": "Corrélation"
+          "text": "Une corrélation"
         },
         {
           "id": "c",
-          "text": "Indépendance statistique"
+          "text": "Une indépendance statistique"
         },
         {
           "id": "d",
-          "text": "Randomisation"
+          "text": "Une répartition aléatoire des participants"
         }
       ],
       "solution": {
         "correct_option_id": "b"
       },
-      "correction": "Réponse attendue : Corrélation. Une troisième variable peut influencer les deux, ou le lien observé peut être fortuit. Les expériences contrôlées, les mécanismes plausibles et les méthodes causales permettent d’évaluer une hypothèse, sans garantir automatiquement une conclusion parfaite."
+      "correction": "Une corrélation. La température peut influencer les deux : leur variation commune ne prouve pas un lien de cause à effet."
     },
     {
       "slug": "probabilite-statistique-correlation-causation-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Une corrélation ne suffit pas à prouver qu’une variable en cause une autre.",
+      "prompt": "Une troisième variable peut expliquer pourquoi deux phénomènes varient ensemble.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Une troisième variable peut influencer les deux, ou le lien observé peut être fortuit. Les expériences contrôlées, les mécanismes plausibles et les méthodes causales permettent d’évaluer une hypothèse, sans garantir automatiquement une conclusion parfaite."
+      "correction": "Vrai. Il faut examiner cette possibilité avant de conclure que l’un provoque l’autre."
     },
     {
       "slug": "probabilite-statistique-correlation-causation-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel terme désigne le lien entre deux variables qui varient ensemble sans prouver une relation de cause à effet ?",
+      "prompt": "Dans des données, une variable tend à diminuer quand une autre augmente. Quel terme général désigne ce lien statistique ?",
       "solution": {
         "accepted_answers": [
-          "Corrélation"
+          "Corrélation",
+          "une corrélation",
+          "la corrélation",
+          "corrélation négative",
+          "une corrélation négative"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Corrélation. Une troisième variable peut influencer les deux, ou le lien observé peut être fortuit. Les expériences contrôlées, les mécanismes plausibles et les méthodes causales permettent d’évaluer une hypothèse, sans garantir automatiquement une conclusion parfaite."
+      "correction": "Une corrélation, ici négative. Elle décrit une association entre variables sans prouver à elle seule une causalité."
     }
   ],
   "editorial_review": {

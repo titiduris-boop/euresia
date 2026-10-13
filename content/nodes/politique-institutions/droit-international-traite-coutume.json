@@ -23,6 +23,12 @@
       "title": "Statut de la Cour internationale de Justice — article 38",
       "url": "https://www.un.org/fr/about-us/un-charter/statute-of-the-international-court-of-justice",
       "accessed_at": "2026-10-10"
+    },
+    {
+      "title": "Statute of the International Court of Justice - Article 38",
+      "publisher": "ONU, Audiovisual Library of International Law",
+      "url": "https://legal.un.org/avl/ha/sicj/sicj.html",
+      "accessed_at": "2026-10-10"
     }
   ],
   "interactions": [
@@ -30,52 +36,54 @@
       "slug": "droit-international-traite-coutume-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quelle source du droit international repose sur une pratique générale reconnue comme une règle de droit ?",
+      "prompt": "Des États suivent une pratique générale parce qu’ils la considèrent comme une obligation juridique. Quelle source du droit international cela peut-il former ?",
       "options": [
         {
           "id": "a",
-          "text": "Traité"
+          "text": "Un traité écrit"
         },
         {
           "id": "b",
-          "text": "Coutume"
+          "text": "Une coutume internationale"
         },
         {
           "id": "c",
-          "text": "Décret national"
+          "text": "Un décret national"
         },
         {
           "id": "d",
-          "text": "Circulaire administrative"
+          "text": "Une circulaire administrative"
         }
       ],
       "solution": {
         "correct_option_id": "b"
       },
-      "correction": "Réponse attendue : Coutume. La force obligatoire d’un traité dépend notamment du consentement et des règles applicables à son entrée en vigueur. La coutume nécessite une pratique générale et l’opinio juris. Les sources du droit international et leur articulation demandent une analyse juridique contextualisée."
+      "correction": "La coutume internationale. Elle associe une pratique générale à la conviction d’agir selon le droit, pas simplement par habitude."
     },
     {
       "slug": "droit-international-traite-coutume-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Les traités sont des accords écrits régis par le droit international.",
+      "prompt": "Une habitude répétée entre États devient forcément une coutume juridique, même s’ils ne la considèrent pas comme une obligation.",
       "solution": {
-        "correct": true
+        "correct": false
       },
-      "correction": "Vrai. La force obligatoire d’un traité dépend notamment du consentement et des règles applicables à son entrée en vigueur. La coutume nécessite une pratique générale et l’opinio juris. Les sources du droit international et leur articulation demandent une analyse juridique contextualisée."
+      "correction": "Faux. La pratique doit aussi être acceptée comme du droit : la répétition seule ne suffit pas."
     },
     {
       "slug": "droit-international-traite-coutume-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment appelle-t-on une pratique générale acceptée comme une règle de droit international ?",
+      "prompt": "Dans le Statut de la Cour internationale de Justice, l’article 38 ou 36 énumère-t-il les traités et la coutume parmi les sources du droit ?",
       "solution": {
         "accepted_answers": [
-          "Coutume"
+          "38",
+          "article 38",
+          "l'article 38"
         ],
-        "answer_kind": "term"
+        "answer_kind": "number"
       },
-      "correction": "Réponse attendue : Coutume. La force obligatoire d’un traité dépend notamment du consentement et des règles applicables à son entrée en vigueur. La coutume nécessite une pratique générale et l’opinio juris. Les sources du droit international et leur articulation demandent une analyse juridique contextualisée."
+      "correction": "L’article 38. Il indique le droit que la Cour applique pour régler les différends qui lui sont soumis."
     }
   ],
   "editorial_review": {

@@ -31,7 +31,7 @@
       "slug": "perspective-point-fuite-qcm",
       "type": "QCM",
       "difficulty": 3,
-      "prompt": "Dans une perspective linéaire à un point, vers quoi semblent converger certaines lignes parallèles ?",
+      "prompt": "En dessin, comment appelle-t-on l’endroit où semblent se rejoindre des lignes parallèles qui s’éloignent ?",
       "options": [
         {
           "id": "a",
@@ -53,30 +53,30 @@
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "La perspective à un point organise certaines lignes de profondeur de façon qu'elles convergent visuellement vers un point de fuite."
+      "correction": "Le point de fuite. Il aide à représenter la profondeur sur une surface plane."
     },
     {
       "slug": "perspective-profondeur-vf",
       "type": "TRUE_FALSE",
       "difficulty": 3,
-      "prompt": "La perspective linéaire utilise la géométrie pour donner une impression de profondeur sur une surface plane.",
+      "prompt": "La perspective linéaire utilise des règles géométriques pour donner une impression de profondeur.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Elle organise notamment les lignes et les proportions afin de représenter l'espace tridimensionnel sur une surface bidimensionnelle."
+      "correction": "Vrai. Les artistes de la Renaissance ont développé des méthodes pour organiser l’espace représenté."
     },
     {
       "slug": "perspective-brunelleschi-short",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel architecte florentin est associé aux débuts de la perspective linéaire au XVe siècle ?",
+      "prompt": "Quel architecte florentin du XVe siècle est associé aux premières expériences de perspective linéaire ?",
       "solution": {
         "accepted_answers": [
-          "Brunelleschi",
-          "Filippo Brunelleschi"
+          "Filippo Brunelleschi",
+          "Brunelleschi"
         ]
       },
-      "correction": "Filippo Brunelleschi est associé aux premières démonstrations systématiques de perspective linéaire dans la Florence du début du XVe siècle."
+      "correction": "Filippo Brunelleschi. Ses recherches ont influencé les peintres de la Renaissance."
     }
   ],
   "key_points": [

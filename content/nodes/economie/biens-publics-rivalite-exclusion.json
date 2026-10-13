@@ -30,54 +30,56 @@
       "slug": "biens-publics-rivalite-exclusion-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Une pêcherie en libre accès est rivale et non excluable. Comment la classe-t-on ?",
+      "prompt": "Pourquoi les poissons d’une zone de pêche ouverte à tous sont-ils une ressource commune ?",
       "options": [
         {
           "id": "a",
-          "text": "Bien public pur"
+          "text": "Parce que personne ne peut jamais y pêcher"
         },
         {
           "id": "b",
-          "text": "Ressource commune"
+          "text": "Parce que la pêche de l’un réduit ce qui reste aux autres"
         },
         {
           "id": "c",
-          "text": "Bien de club"
+          "text": "Parce que le stock de poissons est illimité"
         },
         {
           "id": "d",
-          "text": "Bien privé classique"
+          "text": "Parce que chaque poisson appartient à l’État"
         }
       ],
       "solution": {
         "correct_option_id": "b"
       },
-      "correction": "Réponse attendue : Ressource commune. Un stock de poissons accessible à tous est une ressource commune : la pêche d'une personne réduit la quantité restant aux autres, alors que l'accès peut être difficile à interdire. Cette classification distingue les ressources communes des biens publics purs et des biens privés."
+      "correction": "Tous peuvent y accéder, mais un poisson pêché n’est plus disponible pour les autres."
     },
     {
       "slug": "biens-publics-rivalite-exclusion-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Dans une pêcherie en libre accès, le poisson pris par un pêcheur reste disponible pour les autres.",
+      "prompt": "Dans une zone de pêche, un poisson capturé reste disponible pour les autres pêcheurs.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. Un stock de poissons accessible à tous est une ressource commune : la pêche d'une personne réduit la quantité restant aux autres, alors que l'accès peut être difficile à interdire. Cette classification distingue les ressources communes des biens publics purs et des biens privés."
+      "correction": "Faux. Ce poisson n’est plus dans le stock : la ressource est dite « rivale »."
     },
     {
       "slug": "biens-publics-rivalite-exclusion-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment appelle-t-on en économie un bien à la fois rival et non excluable ?",
+      "prompt": "Comment appelle-t-on une ressource accessible à tous, mais qui peut s’épuiser quand chacun l’utilise ?",
       "solution": {
         "accepted_answers": [
-          "Ressource commune",
-          "Bien commun",
-          "Bien commun économique"
+          "ressource commune",
+          "une ressource commune",
+          "bien commun",
+          "un bien commun",
+          "bien commun économique"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Ressource commune. Un stock de poissons accessible à tous est une ressource commune : la pêche d'une personne réduit la quantité restant aux autres, alors que l'accès peut être difficile à interdire. Cette classification distingue les ressources communes des biens publics purs et des biens privés."
+      "correction": "Une ressource commune : par exemple, un stock de poissons accessible sans restriction."
     }
   ],
   "editorial_review": {

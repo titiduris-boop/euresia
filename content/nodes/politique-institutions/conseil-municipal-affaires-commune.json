@@ -26,6 +26,12 @@
       "publisher": "Direction générale des collectivités locales, ministère de l’Intérieur",
       "url": "https://www.collectivites-locales.gouv.fr/connaitre-les-acteurs-et-les-institutions/structures-territoriales/les-communes/le-conseil-municipal",
       "accessed_at": "2026-10-07"
+    },
+    {
+      "title": "L'élection du maire",
+      "publisher": "DGCL",
+      "url": "https://www.collectivites-locales.gouv.fr/connaitre-les-acteurs-et-les-institutions/elus-locaux/le-maire/lelection-du-maire",
+      "accessed_at": "2026-10-10"
     }
   ],
   "interactions": [
@@ -33,7 +39,7 @@
       "slug": "conseil-municipal-affaires-commune-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Qui élit le maire en France après le renouvellement municipal ?",
+      "prompt": "Après les élections municipales françaises, qui choisit le maire ?",
       "options": [
         {
           "id": "a",
@@ -49,37 +55,41 @@
         },
         {
           "id": "d",
-          "text": "Les électeurs lors d’un scrutin national"
+          "text": "Les habitants par un vote séparé pour le maire"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Le maire est élu par le conseil municipal en son sein."
+      "correction": "Le conseil municipal, parmi ses membres. Les habitants élisent les conseillers ; ceux-ci élisent ensuite le maire."
     },
     {
       "slug": "conseil-municipal-affaires-commune-vf",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Le conseil municipal peut voter le budget de la commune.",
+      "prompt": "Le budget d’une commune doit être voté par son conseil municipal.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Le vote du budget fait partie des attributions présentées pour le conseil municipal."
+      "correction": "Vrai. Ce vote autorise les recettes et dépenses prévues ; le maire exécute ensuite le budget."
     },
     {
       "slug": "conseil-municipal-affaires-commune-short",
       "type": "SHORT_ANSWER",
       "difficulty": 2,
-      "prompt": "Comment le conseil municipal prend-il ses décisions sur les affaires communales ?",
+      "prompt": "Le conseil municipal se réunit et vote sur les affaires de la commune. Par quel type de décisions les règle-t-il ?",
       "solution": {
         "accepted_answers": [
           "par des délibérations",
           "par délibération",
-          "par ses délibérations"
+          "par ses délibérations",
+          "délibérations",
+          "délibération",
+          "des délibérations",
+          "les délibérations"
         ]
       },
-      "correction": "Le conseil municipal règle les affaires de la commune par ses délibérations."
+      "correction": "Par des délibérations. Le maire est ensuite chargé d’exécuter les décisions relevant de ses attributions."
     }
   ],
   "editorial_review": {

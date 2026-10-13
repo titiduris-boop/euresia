@@ -30,7 +30,7 @@
       "slug": "conservation-energie-transformation-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quand une balle tombe et accélère, que devient principalement son énergie potentielle gravitationnelle ?",
+      "prompt": "Une balle lâchée en hauteur accélère pendant sa chute. En négligeant l’air, que devient l’énergie liée à sa hauteur ?",
       "options": [
         {
           "id": "a",
@@ -38,45 +38,49 @@
         },
         {
           "id": "b",
-          "text": "Elle est détruite sans laisser de trace"
+          "text": "Elle augmente en restant une énergie de hauteur"
         },
         {
           "id": "c",
-          "text": "Elle devient de la matière"
+          "text": "Elle se transforme principalement en énergie chimique"
         },
         {
           "id": "d",
-          "text": "Elle cesse d’exister au début de la chute"
+          "text": "Elle se transforme principalement en énergie électrique"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Pendant la chute, une partie de l’énergie potentielle se convertit en énergie cinétique."
+      "correction": "Elle devient de l’énergie cinétique, liée au mouvement. La diminution de hauteur s’accompagne d’une augmentation de vitesse."
     },
     {
       "slug": "conservation-energie-transformation-vf",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "L’énergie totale d’un système isolé peut disparaître au cours d’une transformation.",
+      "prompt": "Quand des freins ralentissent une roue, son énergie de mouvement disparaît du bilan total.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. Dans un système isolé, l’énergie totale se conserve, même si elle change de forme."
+      "correction": "Faux. Elle est notamment transformée en énergie interne : les freins et leur environnement s’échauffent."
     },
     {
       "slug": "conservation-energie-transformation-short",
       "type": "SHORT_ANSWER",
       "difficulty": 2,
-      "prompt": "Quel principe affirme que l’énergie totale d’un système isolé reste constante ?",
+      "prompt": "Quel principe explique que l’énergie totale reste constante quand un système n’échange ni matière ni énergie avec l’extérieur ?",
       "solution": {
         "accepted_answers": [
           "la conservation de l’énergie",
           "conservation de l’énergie",
-          "le principe de conservation de l’énergie"
+          "le principe de conservation de l’énergie",
+          "conservation énergétique",
+          "principe de conservation de l’énergie",
+          "la loi de conservation de l’énergie",
+          "loi de conservation de l’énergie"
         ]
       },
-      "correction": "C’est le principe de conservation de l’énergie, associé au premier principe de la thermodynamique."
+      "correction": "La conservation de l’énergie. L’énergie peut changer de forme, mais son bilan total reste constant dans ce système isolé."
     }
   ],
   "editorial_review": {

@@ -31,7 +31,7 @@
       "slug": "lumiere-date-qcm",
       "type": "QCM",
       "difficulty": 1,
-      "prompt": "En quelle année a lieu la célèbre séance publique payante du Cinématographe Lumière au Grand Café ?",
+      "prompt": "En quelle année les frères Lumière organisent-ils leur célèbre séance de cinéma payante à Paris ?",
       "options": [
         {
           "id": "a",
@@ -53,30 +53,32 @@
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "La séance commerciale emblématique des frères Lumière a lieu à Paris le 28 décembre 1895."
+      "correction": "En 1895, au Grand Café. Cette date marque un jalon de l’histoire des projections cinématographiques."
     },
     {
       "slug": "lumiere-seuls-inventeurs-vf",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "À la fin du XIXe siècle, seuls les frères Lumière travaillent sur les images animées.",
+      "prompt": "Les frères Lumière étaient les seuls inventeurs du XIXe siècle à travailler sur les images animées.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. Plusieurs inventeurs travaillent alors sur les images animées. Les Lumière occupent une place majeure grâce au Cinématographe et à leurs projections publiques."
+      "correction": "Faux. D’autres pionniers avaient aussi mis au point des systèmes de prise de vues et de projection."
     },
     {
       "slug": "lumiere-appareil-short",
       "type": "SHORT_ANSWER",
       "difficulty": 1,
-      "prompt": "Comment s'appelle l'appareil des frères Lumière utilisé pour leurs projections de 1895 ?",
+      "prompt": "Comment s’appelait l’appareil des frères Lumière qui permettait de filmer et de projeter des images ?",
       "solution": {
         "accepted_answers": [
           "Cinématographe",
-          "le Cinématographe"
+          "le Cinématographe",
+          "cinématographe Lumière",
+          "le cinématographe Lumière"
         ]
       },
-      "correction": "L'appareil est appelé le Cinématographe Lumière ; il permet notamment la prise de vues et la projection d'images animées."
+      "correction": "Le Cinématographe. Il pouvait servir à filmer et à projeter de courtes scènes animées."
     }
   ],
   "key_points": [

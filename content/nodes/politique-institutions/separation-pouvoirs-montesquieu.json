@@ -43,7 +43,7 @@
       "slug": "separation-pouvoirs-montesquieu-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Qui a publié De l’esprit des lois en 1748 ?",
+      "prompt": "Quel penseur des Lumières explique dans De l’esprit des lois que le pouvoir doit pouvoir arrêter le pouvoir ?",
       "options": [
         {
           "id": "a",
@@ -65,30 +65,33 @@
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Réponse attendue : Montesquieu. Dans De l’esprit des lois (1748), Montesquieu soutient que le pouvoir doit pouvoir arrêter le pouvoir. Distinguer faire la loi, exécuter les décisions et juger sert à limiter l’arbitraire. Les régimes réels combinent ces fonctions différemment et prévoient souvent coopération et contrôle réciproque ; la séparation n’implique pas toujours une étanchéité absolue."
+      "correction": "Montesquieu. Publié en 1748, son ouvrage développe une réflexion majeure sur la limitation du pouvoir."
     },
     {
       "slug": "separation-pouvoirs-montesquieu-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Montesquieu expose sa réflexion sur les pouvoirs dans De l’esprit des lois, publié en 1748.",
+      "prompt": "De l’esprit des lois, paru en 1748, est l’ouvrage dans lequel Montesquieu développe sa réflexion sur l’équilibre des pouvoirs.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Dans De l’esprit des lois (1748), Montesquieu soutient que le pouvoir doit pouvoir arrêter le pouvoir. Distinguer faire la loi, exécuter les décisions et juger sert à limiter l’arbitraire. Les régimes réels combinent ces fonctions différemment et prévoient souvent coopération et contrôle réciproque ; la séparation n’implique pas toujours une étanchéité absolue."
+      "correction": "Vrai. Distinguer faire la loi, l’exécuter et juger contribue à prévenir l’arbitraire ; cela n’impose pas l’absence de toute relation entre institutions."
     },
     {
       "slug": "separation-pouvoirs-montesquieu-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel auteur a écrit De l’esprit des lois, publié en 1748 ?",
+      "prompt": "À quel auteur associe-t-on De l’esprit des lois et l’idée de freiner le pouvoir par des contre-pouvoirs ?",
       "solution": {
         "accepted_answers": [
-          "Montesquieu"
+          "Montesquieu",
+          "Charles de Montesquieu",
+          "Charles-Louis de Secondat",
+          "Charles Louis de Secondat"
         ],
         "answer_kind": "name"
       },
-      "correction": "Réponse attendue : Montesquieu. Dans De l’esprit des lois (1748), Montesquieu soutient que le pouvoir doit pouvoir arrêter le pouvoir. Distinguer faire la loi, exécuter les décisions et juger sert à limiter l’arbitraire. Les régimes réels combinent ces fonctions différemment et prévoient souvent coopération et contrôle réciproque ; la séparation n’implique pas toujours une étanchéité absolue."
+      "correction": "Montesquieu. Il étudie les lois et les régimes politiques pour comprendre les conditions d’un gouvernement modéré."
     }
   ],
   "editorial_review": {

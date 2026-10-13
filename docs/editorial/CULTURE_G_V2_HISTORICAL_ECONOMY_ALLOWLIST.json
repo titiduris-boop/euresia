@@ -1,0 +1,676 @@
+{
+  "schemaVersion": 2,
+  "baseCommit": "b5480c98f9df1241687cdd627b525c16a4602f2c",
+  "reviewDate": "2026-10-12",
+  "purpose": "Manifest exact des modifications éditoriales sur six fiches Économie historiques, sans modifier les réponses passées",
+  "revisions": [
+    {
+      "file": "content/nodes/economie/avantage-comparatif.json",
+      "knowledgeSlug": "avantage-comparatif",
+      "before": [
+        {
+          "slug": "avantage-comparatif-relatif-qcm",
+          "type": "QCM",
+          "difficulty": 4,
+          "prompt": "Sur quoi repose principalement l'idée d'avantage comparatif ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Les coûts d'opportunité relatifs entre productions"
+            },
+            {
+              "id": "b",
+              "text": "Le fait d'être absolument meilleur dans toutes les productions"
+            },
+            {
+              "id": "c",
+              "text": "L'interdiction de tout commerce extérieur"
+            },
+            {
+              "id": "d",
+              "text": "L'existence obligatoire d'une monnaie unique"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "L'avantage comparatif repose sur les coûts d'opportunité relatifs. Un pays peut gagner à l'échange même s'il n'est pas le meilleur producteur en valeur absolue."
+        },
+        {
+          "slug": "avantage-comparatif-absolu-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 4,
+          "prompt": "Selon l’avantage comparatif, un pays doit avoir un avantage absolu pour bénéficier de l’échange.",
+          "solution": {
+            "correct": false
+          },
+          "correction": "Faux. Le principe d'avantage comparatif montre précisément qu'un pays peut bénéficier de l'échange même sans avantage absolu, grâce aux différences relatives."
+        },
+        {
+          "slug": "avantage-comparatif-economiste-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 4,
+          "prompt": "Quel économiste classique est associé à la théorie de l’avantage comparatif ?",
+          "solution": {
+            "accepted_answers": [
+              "david ricardo",
+              "ricardo"
+            ]
+          },
+          "correction": "David Ricardo est historiquement associé à la formulation classique de l'avantage comparatif dans l'analyse du commerce international."
+        }
+      ],
+      "after": [
+        {
+          "slug": "avantage-comparatif-relatif-qcm",
+          "type": "QCM",
+          "difficulty": 4,
+          "prompt": "Pourquoi deux pays peuvent-ils avoir intérêt à échanger, même si l’un est plus productif dans tous les domaines ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Le coût des autres productions auxquelles chacun doit renoncer"
+            },
+            {
+              "id": "b",
+              "text": "La nécessité pour un pays d’être meilleur dans tous les domaines"
+            },
+            {
+              "id": "c",
+              "text": "L’interdiction de tout commerce entre pays"
+            },
+            {
+              "id": "d",
+              "text": "L’obligation d’utiliser la même monnaie"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "Parce qu’ils peuvent se spécialiser dans ce qui leur coûte relativement le moins, puis échanger une partie de leur production."
+        },
+        {
+          "slug": "avantage-comparatif-absolu-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 4,
+          "prompt": "Un pays doit forcément produire mieux que tous les autres pour tirer profit du commerce international.",
+          "solution": {
+            "correct": false
+          },
+          "correction": "Faux. Même un pays moins productif dans l’ensemble peut avoir intérêt à se spécialiser selon ses avantages comparatifs."
+        },
+        {
+          "slug": "avantage-comparatif-economiste-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 4,
+          "prompt": "Quel économiste britannique du XIXe siècle est surtout associé à la théorie de l’avantage comparatif ?",
+          "solution": {
+            "accepted_answers": [
+              "david ricardo",
+              "ricardo"
+            ]
+          },
+          "correction": "David Ricardo a popularisé cette idée : les échanges peuvent être utiles même lorsqu’un pays est plus efficace dans plusieurs domaines."
+        }
+      ]
+    },
+    {
+      "file": "content/nodes/economie/inflation-pouvoir-achat.json",
+      "knowledgeSlug": "inflation-pouvoir-achat",
+      "before": [
+        {
+          "slug": "inflation-pouvoir-achat-qcm",
+          "type": "QCM",
+          "difficulty": 3,
+          "prompt": "Si les prix augmentent plus vite que le revenu d’une personne, que devient généralement son pouvoir d’achat ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Il diminue"
+            },
+            {
+              "id": "b",
+              "text": "Il double automatiquement"
+            },
+            {
+              "id": "c",
+              "text": "Il devient toujours nul"
+            },
+            {
+              "id": "d",
+              "text": "Il ne peut jamais changer"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "Lorsque les prix augmentent plus vite que le revenu, une même somme permet d'acheter moins de biens et services : le pouvoir d'achat diminue."
+        },
+        {
+          "slug": "inflation-tous-prix-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Avec l’inflation, tous les prix augmentent exactement du même pourcentage.",
+          "solution": {
+            "correct": false
+          },
+          "correction": "Faux. L'inflation correspond à une hausse générale des prix, mais certains prix peuvent augmenter davantage, moins, rester stables ou même baisser."
+        },
+        {
+          "slug": "inflation-concept-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 3,
+          "prompt": "Comment appelle-t-on la quantité de biens et services qu'un revenu permet d'acheter ?",
+          "solution": {
+            "accepted_answers": [
+              "pouvoir d'achat",
+              "le pouvoir d'achat",
+              "pouvoir d achat"
+            ]
+          },
+          "correction": "On parle de pouvoir d'achat. Il dépend à la fois du niveau des revenus et de celui des prix."
+        }
+      ],
+      "after": [
+        {
+          "slug": "inflation-pouvoir-achat-qcm",
+          "type": "QCM",
+          "difficulty": 3,
+          "prompt": "Vous gagnez le même salaire, mais votre panier de courses coûte plus cher. Que devient votre pouvoir d’achat ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Il diminue"
+            },
+            {
+              "id": "b",
+              "text": "Il double automatiquement"
+            },
+            {
+              "id": "c",
+              "text": "Il devient forcément nul"
+            },
+            {
+              "id": "d",
+              "text": "Il reste toujours identique"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "Il diminue : avec la même somme d’argent, vous pouvez acheter moins de biens et de services."
+        },
+        {
+          "slug": "inflation-tous-prix-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Pendant une période d’inflation, tous les prix augmentent exactement au même rythme.",
+          "solution": {
+            "correct": false
+          },
+          "correction": "Faux. L’inflation est une tendance d’ensemble : certains prix montent plus vite, d’autres moins, et certains peuvent baisser."
+        },
+        {
+          "slug": "inflation-concept-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 3,
+          "prompt": "Comment appelle-t-on la quantité de produits et de services qu’une somme d’argent permet d’acheter ?",
+          "solution": {
+            "accepted_answers": [
+              "pouvoir d'achat",
+              "le pouvoir d'achat",
+              "pouvoir d achat"
+            ]
+          },
+          "correction": "C’est le pouvoir d’achat. Il dépend à la fois des revenus et du niveau des prix."
+        }
+      ]
+    },
+    {
+      "file": "content/nodes/economie/interets-composes.json",
+      "knowledgeSlug": "interets-composes",
+      "before": [
+        {
+          "slug": "interets-composes-definition-qcm",
+          "type": "QCM",
+          "difficulty": 2,
+          "prompt": "Qu'est-ce qui distingue principalement les intérêts composés des intérêts simples ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Les intérêts déjà accumulés peuvent eux-mêmes produire des intérêts"
+            },
+            {
+              "id": "b",
+              "text": "Le capital initial disparaît après un an"
+            },
+            {
+              "id": "c",
+              "text": "Le taux devient nécessairement nul"
+            },
+            {
+              "id": "d",
+              "text": "Les intérêts ne dépendent jamais du temps"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "Avec la capitalisation composée, les intérêts acquis s'ajoutent au capital et peuvent à leur tour produire des intérêts lors des périodes suivantes."
+        },
+        {
+          "slug": "interets-composes-temps-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "À taux positif constant, les intérêts composés ont un effet qui s’amplifie avec le temps.",
+          "solution": {
+            "correct": true
+          },
+          "correction": "Vrai. Plus la durée est longue, plus les intérêts déjà accumulés ont eux-mêmes le temps de produire de nouveaux intérêts."
+        },
+        {
+          "slug": "interets-composes-nom-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 3,
+          "prompt": "Comment appelle-t-on les intérêts calculés sur le capital de départ et sur les intérêts déjà accumulés ?",
+          "solution": {
+            "accepted_answers": [
+              "intérêts composés",
+              "les intérêts composés"
+            ]
+          },
+          "correction": "Ce sont des intérêts composés. La capitalisation signifie que les intérêts passés s'ajoutent au capital qui servira au calcul suivant."
+        }
+      ],
+      "after": [
+        {
+          "slug": "interets-composes-definition-qcm",
+          "type": "QCM",
+          "difficulty": 2,
+          "prompt": "Vous placez 100 € à 10 % d’intérêt annuel, réinvesti chaque année. Combien aurez-vous après deux ans, sans frais ni impôts ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "121 €"
+            },
+            {
+              "id": "b",
+              "text": "120 €"
+            },
+            {
+              "id": "c",
+              "text": "110 €"
+            },
+            {
+              "id": "d",
+              "text": "200 €"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "121 €. Après la première année, vous avez 110 € ; les 10 % de la deuxième année s’appliquent à ces 110 €."
+        },
+        {
+          "slug": "interets-composes-temps-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "À taux positif constant, les intérêts composés peuvent faire croître l’épargne plus vite au fil des années.",
+          "solution": {
+            "correct": true
+          },
+          "correction": "Vrai. Les intérêts déjà gagnés produisent à leur tour des intérêts lorsque ceux-ci sont capitalisés."
+        },
+        {
+          "slug": "interets-composes-nom-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 3,
+          "prompt": "Comment appelle-t-on les intérêts qui, une fois ajoutés à l’épargne, produisent eux-mêmes des intérêts ?",
+          "solution": {
+            "accepted_answers": [
+              "intérêts composés",
+              "les intérêts composés",
+              "intérêts capitalisés"
+            ]
+          },
+          "correction": "Ce sont les intérêts composés : les gains des années précédentes entrent à leur tour dans le calcul."
+        }
+      ]
+    },
+    {
+      "file": "content/nodes/economie/offre-demande-prix.json",
+      "knowledgeSlug": "offre-demande-prix",
+      "before": [
+        {
+          "slug": "offre-demande-equilibre-qcm",
+          "type": "QCM",
+          "difficulty": 2,
+          "prompt": "Dans le modèle simple d’offre et de demande, que signifie un équilibre du marché ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Une situation où quantité offerte et quantité demandée coïncident"
+            },
+            {
+              "id": "b",
+              "text": "Une situation où aucun bien n'est échangé"
+            },
+            {
+              "id": "c",
+              "text": "Une obligation pour tous les producteurs d'avoir le même coût"
+            },
+            {
+              "id": "d",
+              "text": "Un prix fixé sans lien avec les acheteurs et les vendeurs"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "Dans le modèle de base, l'équilibre correspond au point où la quantité que les vendeurs souhaitent offrir rejoint la quantité que les acheteurs souhaitent demander."
+        },
+        {
+          "slug": "offre-demande-prix-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Dans le modèle simple, si le reste ne change pas, une hausse du prix tend à réduire la quantité demandée.",
+          "solution": {
+            "correct": true
+          },
+          "correction": "Vrai. Dans le modèle standard, la quantité demandée tend à diminuer lorsque le prix augmente, si les autres facteurs restent inchangés."
+        },
+        {
+          "slug": "offre-demande-vendeurs-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 2,
+          "prompt": "Comment appelle-t-on la quantité que les producteurs souhaitent vendre sur un marché à différents prix ?",
+          "solution": {
+            "accepted_answers": [
+              "offre",
+              "l'offre",
+              "l offre"
+            ]
+          },
+          "correction": "On parle de l'offre. Elle décrit les quantités que les producteurs ou vendeurs souhaitent proposer à différents niveaux de prix."
+        }
+      ],
+      "after": [
+        {
+          "slug": "offre-demande-equilibre-qcm",
+          "type": "QCM",
+          "difficulty": 2,
+          "prompt": "Il reste très peu de billets pour un concert très demandé. Dans un marché où les prix peuvent varier, que risque-t-il de se passer ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Les prix peuvent monter si la demande dépasse l’offre"
+            },
+            {
+              "id": "b",
+              "text": "Les places disponibles deviennent illimitées"
+            },
+            {
+              "id": "c",
+              "text": "Tout billet devient forcément gratuit"
+            },
+            {
+              "id": "d",
+              "text": "Les acheteurs disparaissent dès qu’un billet est mis en vente"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "Quand la demande dépasse fortement le nombre de places disponibles, les prix peuvent avoir tendance à augmenter."
+        },
+        {
+          "slug": "offre-demande-prix-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "À conditions identiques, un prix plus élevé pousse généralement certains acheteurs à réduire leurs achats.",
+          "solution": {
+            "correct": true
+          },
+          "correction": "Vrai. La demande d’un bien tend souvent à diminuer quand son prix augmente, toutes choses égales par ailleurs."
+        },
+        {
+          "slug": "offre-demande-vendeurs-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 2,
+          "prompt": "Comment appelle-t-on l’ensemble des produits que les vendeurs proposent sur un marché ?",
+          "solution": {
+            "accepted_answers": [
+              "offre",
+              "l'offre",
+              "l offre"
+            ]
+          },
+          "correction": "C’est l’offre : la quantité de biens ou de services proposée par les vendeurs."
+        }
+      ]
+    },
+    {
+      "file": "content/nodes/economie/pib-mesure-production.json",
+      "knowledgeSlug": "pib-mesure-production",
+      "before": [
+        {
+          "slug": "pib-definition-qcm",
+          "type": "QCM",
+          "difficulty": 2,
+          "prompt": "Que cherche principalement à mesurer le PIB ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "L'activité de production réalisée sur un territoire pendant une période"
+            },
+            {
+              "id": "b",
+              "text": "Le bonheur personnel de chaque habitant"
+            },
+            {
+              "id": "c",
+              "text": "La température moyenne du pays"
+            },
+            {
+              "id": "d",
+              "text": "Le nombre total de lois votées"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "Le PIB mesure l'activité de production et la richesse créée selon les conventions de la comptabilité nationale."
+        },
+        {
+          "slug": "pib-bien-etre-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Le PIB mesure à lui seul tout le bien-être social, l’état de l’environnement et la répartition des revenus.",
+          "solution": {
+            "correct": false
+          },
+          "correction": "Faux. Le PIB mesure l'activité économique mais ne résume pas à lui seul le bien-être, les inégalités ou l'état de l'environnement."
+        },
+        {
+          "slug": "pib-sigle-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 2,
+          "prompt": "Que signifient les lettres PIB ?",
+          "solution": {
+            "accepted_answers": [
+              "produit intérieur brut"
+            ]
+          },
+          "correction": "PIB signifie « produit intérieur brut », un agrégat central de la comptabilité nationale."
+        }
+      ],
+      "after": [
+        {
+          "slug": "pib-definition-qcm",
+          "type": "QCM",
+          "difficulty": 2,
+          "prompt": "Quel indicateur sert à mesurer la valeur de la production réalisée dans un pays sur une année ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Le produit intérieur brut (PIB)"
+            },
+            {
+              "id": "b",
+              "text": "Le niveau de bonheur des habitants"
+            },
+            {
+              "id": "c",
+              "text": "La température moyenne annuelle"
+            },
+            {
+              "id": "d",
+              "text": "Le nombre de lois votées"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "Le PIB, ou produit intérieur brut, mesure l’activité de production sur un territoire pendant une période donnée."
+        },
+        {
+          "slug": "pib-bien-etre-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Le PIB suffit à lui seul pour connaître le bonheur des habitants et l’état de l’environnement.",
+          "solution": {
+            "correct": false
+          },
+          "correction": "Faux. Il décrit l’activité économique, mais ne mesure directement ni le bien-être ni la qualité de l’environnement."
+        },
+        {
+          "slug": "pib-sigle-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 2,
+          "prompt": "Que signifient les trois lettres de l’indicateur économique « PIB » ?",
+          "solution": {
+            "accepted_answers": [
+              "produit intérieur brut",
+              "le produit intérieur brut"
+            ]
+          },
+          "correction": "PIB signifie « produit intérieur brut », un indicateur de la production réalisée sur un territoire."
+        }
+      ]
+    },
+    {
+      "file": "content/nodes/economie/taux-directeurs-banque-centrale.json",
+      "knowledgeSlug": "taux-directeurs-banque-centrale",
+      "before": [
+        {
+          "slug": "taux-directeurs-effet-qcm",
+          "type": "QCM",
+          "difficulty": 4,
+          "prompt": "Comment une hausse des taux directeurs peut-elle agir sur l’économie ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Elle tend à rendre le crédit plus coûteux"
+            },
+            {
+              "id": "b",
+              "text": "Elle fixe directement le prix de tous les produits"
+            },
+            {
+              "id": "c",
+              "text": "Elle supprime automatiquement les impôts"
+            },
+            {
+              "id": "d",
+              "text": "Elle détermine la météo"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "Une hausse des taux directeurs tend à rendre le financement plus coûteux, ce qui peut modérer le crédit, la demande et à terme les pressions inflationnistes."
+        },
+        {
+          "slug": "taux-directeurs-directs-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 4,
+          "prompt": "La banque centrale fixe directement le taux exact de chaque prêt accordé à chaque ménage.",
+          "solution": {
+            "correct": false
+          },
+          "correction": "Faux. Elle fixe ses taux directeurs, qui influencent ensuite les taux du système financier sans déterminer directement chaque contrat de crédit."
+        },
+        {
+          "slug": "taux-directeurs-institution-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 4,
+          "prompt": "Dans la zone euro, quelle institution fixe les principaux taux de politique monétaire ?",
+          "solution": {
+            "accepted_answers": [
+              "BCE",
+              "la BCE",
+              "Banque centrale européenne",
+              "la Banque centrale européenne"
+            ]
+          },
+          "correction": "Dans la zone euro, le Conseil des gouverneurs de la Banque centrale européenne décide des principaux taux de politique monétaire."
+        }
+      ],
+      "after": [
+        {
+          "slug": "taux-directeurs-effet-qcm",
+          "type": "QCM",
+          "difficulty": 4,
+          "prompt": "Une banque centrale augmente ses taux directeurs. Que peut-il arriver au coût des nouveaux crédits ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Les crédits deviennent généralement plus chers"
+            },
+            {
+              "id": "b",
+              "text": "Le prix de chaque produit est fixé par la banque centrale"
+            },
+            {
+              "id": "c",
+              "text": "Les impôts disparaissent automatiquement"
+            },
+            {
+              "id": "d",
+              "text": "Les prix de l’immobilier sont garantis à la baisse"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "Emprunter devient généralement plus coûteux, ce qui peut ralentir certaines dépenses et investissements."
+        },
+        {
+          "slug": "taux-directeurs-directs-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 4,
+          "prompt": "La Banque centrale européenne décide directement du taux de chaque prêt immobilier proposé par les banques.",
+          "solution": {
+            "correct": false
+          },
+          "correction": "Faux. Ses taux directeurs influencent les conditions de financement, mais chaque prêt est fixé par la banque selon son contexte."
+        },
+        {
+          "slug": "taux-directeurs-institution-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 4,
+          "prompt": "Dans la zone euro, quelle institution fixe les principaux taux de politique monétaire ?",
+          "solution": {
+            "accepted_answers": [
+              "BCE",
+              "la BCE",
+              "Banque centrale européenne",
+              "la Banque centrale européenne"
+            ]
+          },
+          "correction": "C’est la Banque centrale européenne (BCE), par les décisions de son Conseil des gouverneurs."
+        }
+      ]
+    }
+  ]
+}

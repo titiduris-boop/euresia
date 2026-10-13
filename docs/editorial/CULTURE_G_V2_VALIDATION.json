@@ -1,0 +1,323 @@
+{
+  "testedAt": "2026-10-13T13:02:19.056Z",
+  "contentCommit": "f267882cee6eceb7073165c8b368058160d5fcf8",
+  "catalogSha256": "f67f6a8af8591ee4984c7d799b3c64efca715439939cb8f6fd4e54f5f119204f",
+  "results": [
+    {
+      "command": "node scripts/validate-all-content.mjs",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 676,
+      "evidence": [
+        "Errors: 0"
+      ]
+    },
+    {
+      "command": "node scripts/test-content-model-v2.mts",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 8853,
+      "evidence": [
+        "History editorial V2 PASS: 37 revised cards, 111 rewritten prompts/corrections, stable identities and grading truths; 157 positive/negative semantic grading cases",
+        "Science editorial V2 PASS: 45 cards / 135 rewritten interactions; catalyst unchanged; all original canonical answers, IDs, types, levels and truth values retained; 204 positive/negative grading cases",
+        "Geography editorial V2 PASS: 42 cards; previous 32 frozen; ten final cards preserve grading; 46 semantic cases",
+        "Institutions editorial V2 PASS: 42 reviewed cards; stable truths and Mathis fields; 241 grading cases",
+        "Arts editorial V2 PASS: 44 cards; stable grading since handover; 308 accepted/refused grading cases",
+        "Diagnostic catalogue V2 PASS: three representative 10/30 plans; seven domains, initial levels <=2, forty distinct knowledge groups per profile. Slug-based fixtures, not live player plans.",
+        "Content Model V2 PASS: 300 nodes; all 50 approved originals protected against 8f5f5517a2a5cf9824e76284fcd8abfa9f62525f; 50 exact manifested prompts, frozen answer deduplication, unauthorized mutation probes; V1 compatibility and invalid fixtures",
+        "PASS optional editorial diagrams: 15 valid public concept maps, concise labels separate from full key_points, historical offside labels preserved"
+      ]
+    },
+    {
+      "command": "node scripts/test-content-quality-v2.mts",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 1422,
+      "evidence": [
+        "Quality Gates V2 PASS: approved zero errors, invalid fixtures, probable duplicates, deterministic report, optional fields and immutability",
+        "Runtime normalization parity and technical/linguistic distinction PASS"
+      ]
+    },
+    {
+      "command": "node scripts/audit-content-quality-v2.mjs --check",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 578,
+      "evidence": [
+        "Quality V2: 300 Nodes; 0 ERROR / 30 WARNING / 714 INFO; approved hard errors: 0"
+      ]
+    },
+    {
+      "command": "node scripts/validate-import-plan-mathis-300.mjs",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 591,
+      "evidence": [
+        "PASS: content is structurally importable by state."
+      ]
+    },
+    {
+      "command": "node scripts/test-alpha-content-hardening-v1.mts",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 12022,
+      "evidence": [
+        "Alpha Content Hardening V1 PASS: gate blocking fixtures, pending isolation, duration arithmetic, deterministic CLI bytes, no content writes"
+      ]
+    },
+    {
+      "command": "node scripts/test-short-answer-grading-v1-6.mts",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 325,
+      "evidence": [
+        "Short-answer V1.6 PASS: 66 cases, exact variants, conservative typos, protected values, immutability and shared server engine"
+      ]
+    },
+    {
+      "command": "node scripts/test-diagnostic-seven-v1.mts",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 102,
+      "evidence": [
+        "Diagnostic seven-question coverage PASS",
+        "Diagnostic persisted-plan reuse and batch-insert contract PASS",
+        "Attempts server validation, idempotence, and context ownership contract PASS"
+      ]
+    },
+    {
+      "command": "node scripts/test-diagnostic-equivalence-v1-6.mts",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 367,
+      "evidence": [
+        "PASS V1.6 equivalence registry: 3 groups/6 nodes, 10+30 distinct, legacy aliases, related facts, interrupted reservations, server ownership, pagination, fail closed, persisted resume and no partial plans"
+      ]
+    },
+    {
+      "command": "node scripts/test-diagnostic-two-stage-v1-6.mts",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 235,
+      "evidence": [
+        "PASS V1.6 two-stage HTTP: 10+30 SHORT_ANSWER, 7 domains, varied difficulty, persisted resume, concurrent starts/submits, blank rejection, first verdict, immutable results, ownership, legacy onboarding, insufficient content and registry parity",
+        "Diagnostic completed but Knowledge Rating update failed Error: Injected storage failure"
+      ]
+    },
+    {
+      "command": "node scripts/test-diagnostic-profile-v1-6.mts",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 663,
+      "evidence": [
+        "PASS V1.6 profile UI: four states, public labels, accessible CTAs, unchanged XP/streak/rating/ten badges and no private identifiers"
+      ]
+    },
+    {
+      "command": "node scripts/test-diagnostic-catalog-editorial-v2.mts",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 257,
+      "evidence": [
+        "Diagnostic catalogue V2 PASS: three representative 10/30 plans; seven domains, initial levels <=2, forty distinct knowledge groups per profile. Slug-based fixtures, not live player plans."
+      ]
+    },
+    {
+      "command": "node scripts/test-learning-cards-v1.mts",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 1620,
+      "evidence": []
+    },
+    {
+      "command": "node scripts/test-learning-cards-v2.mts",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 2421,
+      "evidence": [
+        "Learning Card V2 static responsive, semantic, focus and 44px target checks PASS",
+        "PASS V3: canonical full disclosure, immediate coreIdea, complete points/misconception, safe public-only concept map and V1 fallback",
+        "PASS V3 separation: valid editorial diagram only; complete keyPoints only in Comprendre; no clipping",
+        "PASS diagram regression: valid editorial labels only; absent/invalid maps render nothing, including offside; complete points only in Comprendre; no mutation"
+      ]
+    },
+    {
+      "command": "node scripts/test-mission-gameplay-v2.mts",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 94,
+      "evidence": [
+        "PASS Mission Gameplay V2 scoring, combos, medals, perfect run and authoritative latest-attempt selection"
+      ]
+    },
+    {
+      "command": "node scripts/test-duels-v1.mts",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 184,
+      "evidence": []
+    },
+    {
+      "command": "node scripts/test-daily-challenge-v1.mts",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 512,
+      "evidence": [
+        "Daily Challenge V1.2 PASS: exact balance, crossed constraints, scarce level 5, decimal fallback, independent oracle, freshness, historical/security contracts and scoring. 21,000 candidates: 126ms; peak states: 66"
+      ]
+    },
+    {
+      "command": "node scripts/test-daily-challenge-leaderboard-v1-3.mts",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 516,
+      "evidence": [
+        "Daily Challenge V1.3/V1.4 PASS: public pseudonyms, premium podium, Top 10/personal, ties, Paris/DST, safe projection, authenticated read, error isolation, removed preferences and incremental SQL contract."
+      ]
+    },
+    {
+      "command": "node scripts/test-daily-challenge-result-model-v1.mts",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 82,
+      "evidence": []
+    },
+    {
+      "command": "node scripts/test-friends-v1.mts",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 89,
+      "evidence": []
+    },
+    {
+      "command": "node scripts/test-auth-public-identity-v1.mts",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 626,
+      "evidence": [
+        "PASS public redirect origin: localhost, development Codespaces HTTPS, production and untrusted header rejection",
+        "PASS 26F-0: all internal development hosts, strict Codespaces proxy validation, public origin preservation and production isolation"
+      ]
+    },
+    {
+      "command": "node scripts/test-auth-routes-v1.mts",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 256,
+      "evidence": [
+        "PASS real /auth/continue redirects: development Codespaces, safe fallback, production and external next rejection",
+        "PASS 26F-0 real handlers: login/username/onboarding/diagnostic entry, callback/confirm/error/recovery and proxy retain Codespaces origin"
+      ]
+    },
+    {
+      "command": "node scripts/test-player-progression-v1.mts",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 105,
+      "evidence": []
+    },
+    {
+      "command": "node scripts/test-rating-history-v1.mts",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 734,
+      "evidence": []
+    },
+    {
+      "command": "node scripts/test-reward-events-v1.mts",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 281,
+      "evidence": [
+        "PASS reward event diff: all badge thresholds, level jumps, record-only streaks, event ordering, deterministic output and input immutability"
+      ]
+    },
+    {
+      "command": "node scripts/test-profile-badges-v1.mts",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 383,
+      "evidence": [
+        "PASS profile badges: ten ordered assets, exact thresholds, historical permanence, sample mixed state, progress accessibility, private route links and unchanged main navigation"
+      ]
+    },
+    {
+      "command": "node scripts/test-player-url-routing-v1.mts",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 83,
+      "evidence": []
+    },
+    {
+      "command": "node scripts/test-session-engine-v1.mjs",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 2659,
+      "evidence": []
+    },
+    {
+      "command": "node scripts/test-review-session-v1.mts",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 108,
+      "evidence": []
+    },
+    {
+      "command": "node --experimental-vm-modules --test scripts/test-mission-targeted-sync-v1.mjs",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 7334,
+      "evidence": [
+        "ℹ tests 7",
+        "ℹ pass 7",
+        "ℹ fail 0"
+      ]
+    },
+    {
+      "command": "node scripts/test-content-versions-v2.mts",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 270,
+      "evidence": [
+        "PASS content versions V2: exact 92 manifests, real HTTP grader, V1/V2 isolation, ownership, public payload, fail-closed, immutable previous results",
+        "Attempt API error Error: Question presentation unavailable"
+      ]
+    },
+    {
+      "command": "node scripts/test-rc1-mission-concurrency-v1.mts",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 153,
+      "evidence": [
+        "PASS RC1 standalone Mission and answer concurrency"
+      ]
+    },
+    {
+      "command": "node scripts/test-diagnostic-postgres-v1-6.mjs",
+      "status": "BLOCKED_DOCKER",
+      "exitCode": 0,
+      "durationMs": 57,
+      "evidence": [
+        "PASS UUID fixtures Diagnostic V1.6 : 29 occurrences au format 8-4-4-4-12",
+        "SKIP PostgreSQL V1.6 : Docker absent ou moteur indisponible. Aucun test SQL exécuté."
+      ]
+    },
+    {
+      "command": "node scripts/test-duels-postgres-v1.mjs",
+      "status": "BLOCKED_DOCKER",
+      "exitCode": 1,
+      "durationMs": 87,
+      "evidence": [
+        "if(spawnSync('docker',['info','--format','{{.ServerVersion}}'],{encoding:'utf8'}).status!==0) throw new Error('Local Docker required');\r",
+        "Error: Local Docker required\r"
+      ]
+    },
+    {
+      "command": "node scripts/test-content-versions-postgres-v2.mjs",
+      "status": "BLOCKED_DOCKER",
+      "exitCode": 2,
+      "durationMs": 88,
+      "evidence": []
+    }
+  ]
+}

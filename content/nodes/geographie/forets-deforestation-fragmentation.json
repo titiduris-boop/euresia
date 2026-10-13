@@ -30,7 +30,7 @@
       "slug": "forets-deforestation-fragmentation-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Comment appelle-t-on la séparation d’un habitat forestier en parcelles isolées ?",
+      "prompt": "Que se passe-t-il quand une route et des champs découpent une grande forêt en petits îlots ?",
       "options": [
         {
           "id": "a",
@@ -52,30 +52,31 @@
       "solution": {
         "correct_option_id": "d"
       },
-      "correction": "Réponse attendue : Fragmentation. L’expansion agricole, l’exploitation forestière, les infrastructures et les incendies peuvent contribuer à la perte ou à la fragmentation des forêts. Ces phénomènes affectent la biodiversité, les stocks de carbone et les communautés locales."
+      "correction": "La forêt se fragmente. Les animaux peuvent alors avoir davantage de difficultés à circuler entre les habitats."
     },
     {
       "slug": "forets-deforestation-fragmentation-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "La fragmentation divise les habitats forestiers en parcelles isolées.",
+      "prompt": "Une forêt fragmentée a forcément perdu la totalité de ses arbres.",
       "solution": {
-        "correct": true
+        "correct": false
       },
-      "correction": "Vrai. L’expansion agricole, l’exploitation forestière, les infrastructures et les incendies peuvent contribuer à la perte ou à la fragmentation des forêts. Ces phénomènes affectent la biodiversité, les stocks de carbone et les communautés locales."
+      "correction": "Faux. Des morceaux de forêt subsistent, mais ils sont séparés les uns des autres."
     },
     {
       "slug": "forets-deforestation-fragmentation-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment appelle-t-on la division d’une forêt en parcelles isolées ?",
+      "prompt": "Comment appelle-t-on la disparition durable d’une forêt remplacée par des cultures ou des bâtiments ?",
       "solution": {
         "accepted_answers": [
-          "Fragmentation"
+          "déforestation",
+          "la déforestation"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Fragmentation. L’expansion agricole, l’exploitation forestière, les infrastructures et les incendies peuvent contribuer à la perte ou à la fragmentation des forêts. Ces phénomènes affectent la biodiversité, les stocks de carbone et les communautés locales."
+      "correction": "La déforestation. Elle ne doit pas être confondue avec la fragmentation, où des parcelles forestières restent présentes."
     }
   ],
   "editorial_review": {

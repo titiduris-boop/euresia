@@ -33,53 +33,55 @@
       "slug": "bien-public-non-rival-non-excluable-qcm",
       "type": "QCM",
       "difficulty": 3,
-      "prompt": "Quelles deux propriétés définissent un bien public pur ?",
+      "prompt": "Pourquoi la lumière d’un phare est-elle souvent donnée en exemple pour expliquer les biens publics ?",
       "options": [
         {
           "id": "a",
-          "text": "Il est non rival et non excluable"
+          "text": "Tous les bateaux peuvent en bénéficier sans épuiser sa lumière"
         },
         {
           "id": "b",
-          "text": "Il est rare et vendu à prix fixe"
+          "text": "Chaque bateau doit acheter toute la lumière disponible"
         },
         {
           "id": "c",
-          "text": "Il est rival et réservé aux entreprises"
+          "text": "La lumière appartient nécessairement à une entreprise privée"
         },
         {
           "id": "d",
-          "text": "Il est gratuit et produit par l’État"
+          "text": "Un seul bateau peut en profiter à la fois"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Un bien public pur combine la non-rivalité et la non-exclusion ; son financement public n’est pas le critère de définition."
+      "correction": "Plusieurs bateaux peuvent profiter de sa lumière sans en priver les autres, et il est difficile d’en exclure certains."
     },
     {
       "slug": "bien-public-non-rival-non-excluable-vf",
       "type": "TRUE_FALSE",
       "difficulty": 3,
-      "prompt": "Un bien est non rival si une personne peut le consommer sans réduire ce qui reste pour les autres.",
+      "prompt": "Si deux bateaux utilisent la lumière d’un phare, le second ne prive pas le premier de cette lumière.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. La non-rivalité décrit précisément l’absence de diminution de la consommation possible pour autrui."
+      "correction": "Vrai. C’est un exemple de non-rivalité : l’usage par l’un ne réduit pas l’usage possible par l’autre."
     },
     {
       "slug": "bien-public-non-rival-non-excluable-short",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel critère signifie qu’une personne ne peut pas être empêchée de bénéficier du bien ?",
+      "prompt": "Quand il est difficile d’empêcher quelqu’un de bénéficier d’un service, comment appelle-t-on cette propriété ?",
       "solution": {
         "accepted_answers": [
           "non-exclusion",
+          "la non-exclusion",
           "non excluabilité",
-          "non-excluabilité"
+          "non-excluabilité",
+          "non-excluable"
         ]
       },
-      "correction": "La non-exclusion décrit la difficulté ou l’impossibilité d’écarter des bénéficiaires."
+      "correction": "On parle de non-exclusion : il est difficile, parfois impossible, d’écarter certains bénéficiaires."
     }
   ],
   "editorial_review": {

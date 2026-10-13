@@ -30,52 +30,53 @@
       "slug": "balance-commerciale-balance-paiements-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quelle balance compare les exportations et les importations de biens ?",
+      "prompt": "Un pays exporte davantage de marchandises qu’il n’en importe. Quelle est sa situation commerciale ?",
       "options": [
         {
           "id": "a",
-          "text": "Balance des paiements"
+          "text": "Un déficit commercial"
         },
         {
           "id": "b",
-          "text": "Balance commerciale"
+          "text": "Un excédent commercial"
         },
         {
           "id": "c",
-          "text": "Budget public"
+          "text": "Une absence totale d’échanges"
         },
         {
           "id": "d",
-          "text": "Bilan bancaire"
+          "text": "Une dette publique plus élevée"
         }
       ],
       "solution": {
         "correct_option_id": "b"
       },
-      "correction": "Réponse attendue : Balance commerciale. La balance des paiements comprend notamment les comptes courant, de capital et financier. Les services, revenus et transferts comptent aussi dans les échanges extérieurs. Les conventions comptables imposent une cohérence globale des comptes."
+      "correction": "Il enregistre un excédent commercial de biens : ses exportations dépassent ses importations."
     },
     {
       "slug": "balance-commerciale-balance-paiements-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "La balance des paiements enregistre les transactions entre résidents et non-résidents.",
+      "prompt": "La balance des paiements d’un pays prend aussi en compte les services et les flux financiers.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. La balance des paiements comprend notamment les comptes courant, de capital et financier. Les services, revenus et transferts comptent aussi dans les échanges extérieurs. Les conventions comptables imposent une cohérence globale des comptes."
+      "correction": "Vrai. Elle retrace bien plus que les seuls échanges de marchandises entre pays."
     },
     {
       "slug": "balance-commerciale-balance-paiements-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment appelle-t-on la balance qui compare les ventes et les achats de biens avec l’étranger ?",
+      "prompt": "Comment s’appelle le bilan qui compare les marchandises vendues et achetées à l’étranger ?",
       "solution": {
         "accepted_answers": [
-          "Balance commerciale"
+          "balance commerciale",
+          "la balance commerciale"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Balance commerciale. La balance des paiements comprend notamment les comptes courant, de capital et financier. Les services, revenus et transferts comptent aussi dans les échanges extérieurs. Les conventions comptables imposent une cohérence globale des comptes."
+      "correction": "C’est la balance commerciale, qui compare les exportations et les importations de biens."
     }
   ],
   "editorial_review": {

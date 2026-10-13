@@ -31,45 +31,45 @@
       "slug": "transition-demographique-definition-qcm",
       "type": "QCM",
       "difficulty": 3,
-      "prompt": "Que décrit principalement la transition démographique ?",
+      "prompt": "Quand un pays connaît moins de décès puis moins de naissances, quelle grande transformation appelle-t-on « transition démographique » ?",
       "options": [
         {
           "id": "a",
-          "text": "Le passage d'une population rurale à une population urbaine"
+          "text": "Le passage d’une population rurale à une population urbaine"
         },
         {
           "id": "b",
-          "text": "Le passage d'une forte mortalité et fécondité à des niveaux faibles de mortalité et de fécondité"
+          "text": "Le passage d’une mortalité et d’une fécondité élevées à des niveaux faibles"
         },
         {
           "id": "c",
-          "text": "Le déplacement d'une population d'un pays vers un autre"
+          "text": "Le déplacement d’une population vers un autre pays"
         },
         {
           "id": "d",
-          "text": "La disparition complète de la croissance démographique"
+          "text": "L’arrêt nécessaire de toute croissance de population"
         }
       ],
       "solution": {
         "correct_option_id": "b"
       },
-      "correction": "La transition démographique décrit le passage d'un régime où mortalité et fécondité sont élevées à un régime où elles sont toutes deux faibles."
+      "correction": "Le passage de niveaux élevés de mortalité et de fécondité à des niveaux faibles. Ce modèle décrit une transformation de longue durée, avec des rythmes différents selon les pays."
     },
     {
       "slug": "transition-demographique-mortalite-vf",
       "type": "TRUE_FALSE",
       "difficulty": 4,
-      "prompt": "Dans le schéma classique de transition démographique, la mortalité baisse généralement avant la fécondité.",
+      "prompt": "Dans le modèle classique, la population peut croître rapidement lorsque la mortalité baisse avant la fécondité.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Dans le modèle classique, la mortalité diminue d'abord, puis la fécondité baisse avec un décalage, ce qui peut provoquer une période de forte croissance."
+      "correction": "Vrai. Pendant ce décalage, les naissances restent nombreuses alors que les décès diminuent."
     },
     {
       "slug": "transition-demographique-regime-final-short",
       "type": "SHORT_ANSWER",
       "difficulty": 4,
-      "prompt": "À la fin d’une transition démographique classique, mortalité et fécondité sont-elles plutôt élevées ou faibles ?",
+      "prompt": "À la fin du modèle classique de transition démographique, mortalité et fécondité sont-elles plutôt fortes ou faibles ?",
       "solution": {
         "accepted_answers": [
           "faibles",
@@ -78,7 +78,7 @@
           "les deux sont faibles"
         ]
       },
-      "correction": "À l'issue de la transition, mortalité et fécondité sont généralement faibles, formant un nouveau régime démographique différent du régime traditionnel."
+      "correction": "Faibles. Cela ne signifie pas que la population reste forcément stable : les migrations et la structure par âge comptent aussi."
     }
   ],
   "key_points": [

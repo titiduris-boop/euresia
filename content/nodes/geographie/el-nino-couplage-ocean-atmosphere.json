@@ -39,7 +39,7 @@
       "slug": "el-nino-couplage-ocean-atmosphere-qcm",
       "type": "QCM",
       "difficulty": 3,
-      "prompt": "Quel phénomène se trouve au cœur d’El Niño ?",
+      "prompt": "Pourquoi El Niño peut-il modifier la météo dans plusieurs régions du monde ?",
       "options": [
         {
           "id": "a",
@@ -61,31 +61,33 @@
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "El Niño fait partie d’un phénomène couplé où l’océan et l’atmosphère du Pacifique se modifient mutuellement."
+      "correction": "Parce qu’il s’accompagne de changements dans la température de l’océan Pacifique et dans les vents qui le surplombent."
     },
     {
       "slug": "el-nino-couplage-ocean-atmosphere-vf",
       "type": "TRUE_FALSE",
       "difficulty": 3,
-      "prompt": "Les effets d’El Niño sur les précipitations sont identiques dans toutes les régions du globe.",
+      "prompt": "El Niño provoque exactement les mêmes sécheresses et pluies dans tous les pays.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. Les effets varient selon les régions et les saisons, même si les téléconnexions peuvent être lointaines."
+      "correction": "Faux. Ses effets varient beaucoup selon les régions et les saisons."
     },
     {
       "slug": "el-nino-couplage-ocean-atmosphere-short",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Dans quel océan se déroule le phénomène El Niño ?",
+      "prompt": "Dans quel océan prend naissance le phénomène El Niño ?",
       "solution": {
         "accepted_answers": [
-          "le Pacifique",
           "Pacifique",
-          "océan Pacifique"
+          "le Pacifique",
+          "océan Pacifique",
+          "l’océan Pacifique",
+          "dans le Pacifique"
         ]
       },
-      "correction": "El Niño est lié aux variations de l’océan Pacifique équatorial."
+      "correction": "Dans le Pacifique équatorial. Ses variations peuvent influencer la météo bien au-delà de cette région."
     }
   ],
   "editorial_review": {

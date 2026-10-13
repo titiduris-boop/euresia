@@ -31,52 +31,52 @@
       "slug": "magna-carta-roi-qcm",
       "type": "QCM",
       "difficulty": 3,
-      "prompt": "Quel roi d'Angleterre est associé à la Magna Carta de 1215 ?",
+      "prompt": "Quel roi anglais doit accepter la Magna Carta face à ses barons ?",
       "options": [
         {
           "id": "a",
-          "text": "Jean"
+          "text": "Jean sans Terre"
         },
         {
           "id": "b",
-          "text": "Henri VIII"
+          "text": "Richard Cœur de Lion"
         },
         {
           "id": "c",
-          "text": "Édouard VIII"
+          "text": "Henri VIII"
         },
         {
           "id": "d",
-          "text": "Richard III"
+          "text": "Édouard III"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "La Magna Carta est scellée en 1215 par le roi Jean d'Angleterre après une crise avec des barons rebelles."
+      "correction": "Jean, dit Jean sans Terre. Les barons lui imposent une charte qui limite certaines décisions royales."
     },
     {
       "slug": "magna-carta-roi-loi-vf",
       "type": "TRUE_FALSE",
       "difficulty": 3,
-      "prompt": "La Magna Carta est historiquement associée au principe selon lequel le roi n'est pas au-dessus de la loi.",
+      "prompt": "La Magna Carta contribue à affirmer que le roi lui-même doit respecter la loi.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. L'une de ses grandes significations historiques est d'avoir formulé par écrit l'idée que le roi et son gouvernement sont eux aussi soumis au droit."
+      "correction": "Vrai. Elle limite l’arbitraire royal, sans être pour autant une déclaration de droits égaux pour toute la population."
     },
     {
       "slug": "magna-carta-annee-short",
       "type": "SHORT_ANSWER",
       "difficulty": 2,
-      "prompt": "En quelle année la première Magna Carta est-elle scellée ?",
+      "prompt": "En quelle année la première Magna Carta est-elle scellée en Angleterre ?",
       "solution": {
         "accepted_answers": [
           "1215",
           "en 1215"
         ]
       },
-      "correction": "La première version de la Magna Carta est scellée en 1215 à Runnymede."
+      "correction": "1215. La charte est scellée à Runnymede, à la suite d’un conflit entre le roi et ses barons."
     }
   ],
   "key_points": [

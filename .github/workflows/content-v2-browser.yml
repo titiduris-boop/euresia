@@ -1,0 +1,66 @@
+name: Content V2 isolated browser
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'scripts/*content*e2e*'
+      - '.github/workflows/content-v2-browser.yml'
+      - 'app/auth/username/**'
+      - 'components/username-form-v1.tsx'
+      - 'lib/auth/**'
+      - 'supabase/migrations/**'
+      - 'app/api/**'
+      - 'app/play/**'
+      - 'components/mission-runner.tsx'
+      - 'components/playable-question.tsx'
+      - 'lib/learning/content-version-v2.ts'
+      - 'lib/learning/diagnostic-two-stage-v1-6.ts'
+      - 'package.json'
+      - 'package-lock.json'
+permissions:
+  contents: read
+concurrency:
+  group: content-v2-browser-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci
+      - uses: actions/cache/restore@v4
+        id: fixture-cache
+        with:
+          path: .editorial-backups/e2e-catalog.dump
+          key: culture-v2-e2e-editorial-v1-${{ hashFiles('content/nodes/**/*.json', 'supabase/migrations/*.sql', 'scripts/import-content.mjs', 'scripts/sync-missions.mjs', 'scripts/content/**') }}
+      - run: node scripts/prepare-content-e2e-v2.mjs --configure
+      - name: Start isolated Supabase (credentials suppressed)
+        run: |
+          mkdir -p .editorial-backups
+          npx supabase start --workdir .editorial-backups/e2e-stack --exclude studio,postgres-meta,logflare,vector,edge-runtime,imgproxy,storage-api,realtime,supavisor > .editorial-backups/e2e-start.log 2>&1
+      - run: node scripts/prepare-content-e2e-v2.mjs
+      - uses: actions/cache/save@v4
+        if: steps.fixture-cache.outputs.cache-hit != 'true'
+        with:
+          path: .editorial-backups/e2e-catalog.dump
+          key: ${{ steps.fixture-cache.outputs.cache-primary-key }}
+      - run: npx playwright install --with-deps chromium
+      - run: npm run build
+      - name: Run actual browser against isolated V2
+        run: |
+          npm run start -- --hostname localhost > .editorial-backups/e2e-next.log 2>&1 &
+          node scripts/test-content-e2e-v2.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: content-v2-browser-proof
+          path: .editorial-backups/e2e-proof/
+          if-no-files-found: ignore
+          retention-days: 7
+      - name: Stop isolated database
+        if: always()
+        run: npx supabase stop --workdir .editorial-backups/e2e-stack --no-backup

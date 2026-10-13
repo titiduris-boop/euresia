@@ -31,7 +31,7 @@
       "slug": "constantinople-date-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "En quelle année Constantinople est-elle conquise par les Ottomans ?",
+      "prompt": "En quelle année les Ottomans s’emparent-ils de Constantinople ?",
       "options": [
         {
           "id": "a",
@@ -53,32 +53,36 @@
       "solution": {
         "correct_option_id": "b"
       },
-      "correction": "Constantinople est conquise par les Ottomans en 1453. Cette date constitue un repère majeur car elle correspond à la fin de l'Empire byzantin."
+      "correction": "1453. La capitale byzantine tombe après un siège mené par les Ottomans."
     },
     {
       "slug": "constantinople-byzance-vf",
       "type": "TRUE_FALSE",
       "difficulty": 3,
-      "prompt": "La conquête de Constantinople en 1453 met fin à l'Empire byzantin.",
+      "prompt": "La prise de Constantinople par les Ottomans marque la fin de l’Empire byzantin.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. La prise de Constantinople par les Ottomans en 1453 entraîne la disparition de l'Empire byzantin, héritier de l'Empire romain d'Orient."
+      "correction": "Vrai. La chute de sa capitale en 1453 est le repère habituel de la fin de cet empire."
     },
     {
       "slug": "constantinople-mehmet-short",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel sultan ottoman conquiert Constantinople en 1453 ?",
+      "prompt": "Quel sultan mène la conquête de Constantinople au XVe siècle ?",
       "solution": {
         "accepted_answers": [
-          "mehmet ii",
+          "Mehmed II",
+          "Mehmed 2",
+          "Mehmet II",
+          "Mehmet 2",
+          "Mehmed le Conquérant",
+          "Mehmet le Conquérant",
           "mehmet 2",
-          "mehmed ii",
           "mehmed 2"
         ]
       },
-      "correction": "La conquête est menée par Mehmet II, surnommé plus tard le Conquérant. Il règne sur l'Empire ottoman lors de la prise de Constantinople."
+      "correction": "Mehmed II, aussi appelé Mehmet II. Cette conquête lui vaut le surnom de « Conquérant »."
     }
   ],
   "key_points": [

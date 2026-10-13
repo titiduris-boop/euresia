@@ -40,39 +40,39 @@
       "slug": "participation-femmes-jeux-olympiques-paris-1900-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "À quels Jeux olympiques modernes les femmes ont-elles participé pour la première fois ?",
+      "prompt": "Lors de quels Jeux olympiques modernes les femmes ont-elles participé pour la première fois ?",
       "options": [
         {
           "id": "a",
-          "text": "Athènes 1896"
+          "text": "Athènes en 1896"
         },
         {
           "id": "b",
-          "text": "Paris 1900"
+          "text": "Paris en 1900"
         },
         {
           "id": "c",
-          "text": "Londres 1908"
+          "text": "Londres en 1908"
         },
         {
           "id": "d",
-          "text": "Anvers 1920"
+          "text": "Anvers en 1920"
         }
       ],
       "solution": {
         "correct_option_id": "b"
       },
-      "correction": "Les femmes apparaissent pour la première fois aux épreuves olympiques modernes à Paris en 1900."
+      "correction": "C’était aux Jeux de Paris en 1900. Les femmes ne participaient pas encore à ceux d’Athènes en 1896."
     },
     {
       "slug": "participation-femmes-jeux-olympiques-paris-1900-vf",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Des femmes ont participé aux premiers Jeux olympiques modernes d’Athènes, en 1896.",
+      "prompt": "Les femmes participaient déjà aux premiers Jeux olympiques modernes, en 1896.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. Les femmes participent aux épreuves olympiques modernes à partir des Jeux de Paris en 1900."
+      "correction": "Faux. Leur première participation aux Jeux olympiques modernes date de Paris 1900."
     },
     {
       "slug": "participation-femmes-jeux-olympiques-paris-1900-short",
@@ -82,10 +82,11 @@
       "solution": {
         "accepted_answers": [
           "1900",
+          "en 1900",
           "mille neuf cents"
         ]
       },
-      "correction": "Les femmes font leur première apparition olympique moderne à Paris en 1900."
+      "correction": "En 1900, aux Jeux de Paris. Leur présence dans les compétitions olympiques s’est ensuite élargie progressivement."
     }
   ],
   "schema_version": "2.0",

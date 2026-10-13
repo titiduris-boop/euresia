@@ -30,7 +30,7 @@
       "slug": "basketball-origines-nba-fiba-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Qui a inventé le basketball en 1891 ?",
+      "prompt": "Qui a inventé le basket-ball en 1891 ?",
       "options": [
         {
           "id": "a",
@@ -52,30 +52,31 @@
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Réponse attendue : James Naismith. Le jeu se développe dans les écoles et associations avant l’essor des ligues professionnelles. La NBA et la FIBA sont des institutions différentes avec des cadres de compétition et des règles parfois distincts."
+      "correction": "James Naismith a imaginé ce sport en 1891 pour proposer une activité d’intérieur."
     },
     {
       "slug": "basketball-origines-nba-fiba-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "James Naismith a inventé le basketball en 1891 aux États-Unis.",
+      "prompt": "Le basket-ball a été inventé aux États-Unis à la fin du XIXe siècle.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Le jeu se développe dans les écoles et associations avant l’essor des ligues professionnelles. La NBA et la FIBA sont des institutions différentes avec des cadres de compétition et des règles parfois distincts."
+      "correction": "Vrai. James Naismith l’a créé en 1891 ; le sport s’est ensuite diffusé bien au-delà des États-Unis."
     },
     {
       "slug": "basketball-origines-nba-fiba-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel est le nom de l’inventeur du basketball en 1891 ?",
+      "prompt": "Quel est le nom de l’homme qui a inventé le basket-ball ?",
       "solution": {
         "accepted_answers": [
-          "James Naismith"
+          "James Naismith",
+          "Naismith"
         ],
         "answer_kind": "name"
       },
-      "correction": "Réponse attendue : James Naismith. Le jeu se développe dans les écoles et associations avant l’essor des ligues professionnelles. La NBA et la FIBA sont des institutions différentes avec des cadres de compétition et des règles parfois distincts."
+      "correction": "Il s’agit de James Naismith, un professeur d’éducation physique qui a créé ce jeu en 1891."
     }
   ],
   "editorial_review": {

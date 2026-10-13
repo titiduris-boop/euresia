@@ -46,7 +46,7 @@
     {
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quel est l’un des effets possibles du montage au cinéma ?",
+      "prompt": "Au cinéma, que peut produire le rapprochement de deux plans différents ?",
       "options": [
         {
           "id": "a",
@@ -68,30 +68,32 @@
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "L’ordre et la durée des plans, ainsi que leurs rapprochements, peuvent créer des associations, du suspense ou des émotions.",
+      "correction": "Il peut créer une idée, une émotion ou un nouveau sens : c’est l’un des pouvoirs du montage.",
       "slug": "montage-langage-cinematographique-qcm"
     },
     {
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Au cinéma, une ellipse permet de ne pas montrer une partie du temps qui s’écoule.",
+      "prompt": "Au cinéma, une ellipse permet de passer directement à une scène plus tardive sans montrer tout ce qui s’est écoulé.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Une ellipse omet une période jugée inutile à montrer en détail et permet de condenser le récit.",
+      "correction": "Vrai. Le récit saute une durée pour se concentrer sur les moments importants.",
       "slug": "montage-langage-cinematographique-vf"
     },
     {
       "type": "SHORT_ANSWER",
       "difficulty": 2,
-      "prompt": "Quel procédé cinématographique organise l’ordre et la durée des plans ?",
+      "prompt": "Comment appelle-t-on l’assemblage des plans d’un film pour en construire le rythme et le récit ?",
       "solution": {
         "accepted_answers": [
-          "Montage"
+          "montage",
+          "le montage",
+          "montage cinématographique"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Montage. Un film est généralement constitué de plans assemblés. Leur ordre, leur durée, les raccords, les ellipses et les alternances modifient la façon dont le public comprend une action. Le montage peut rendre une scène fluide en assurant la continuité, ou au contraire rendre visibles des ruptures pour créer un choc, une comparaison ou un rythme particulier. Le montage parallèle alterne des actions distinctes présentées comme simultanées ou liées ; le montage alterné est souvent employé pour rapprocher des actions qui convergent. Les frontières terminologiques varient selon les traditions d’analyse, mais l’idée centrale est que le sens ne dépend pas seulement de chaque plan isolé : il se construit aussi entre les plans.",
+      "correction": "Le montage. L’ordre et la durée des plans influencent ce que comprend le spectateur.",
       "slug": "montage-langage-cinematographique-reponse-courte"
     }
   ],

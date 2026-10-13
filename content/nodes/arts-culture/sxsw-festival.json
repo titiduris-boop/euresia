@@ -35,7 +35,7 @@
       "slug": "sxsw-origine",
       "type": "QCM",
       "difficulty": 1,
-      "prompt": "Quel festival a débuté à Austin en 1987 autour de la musique ?",
+      "prompt": "Quel festival né à Austin, au Texas, réunit aujourd’hui musique, cinéma et nouvelles technologies ?",
       "options": [
         {
           "id": "a",
@@ -57,13 +57,13 @@
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "SXSW a débuté à Austin en 1987 comme festival et conférence consacrés à la musique."
+      "correction": "SXSW, ou South by Southwest. Il est né en 1987 autour de la musique avant de diversifier sa programmation."
     },
     {
       "slug": "sxsw-ajout-film-interactive",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "En quelle année SXSW a-t-il ajouté les volets Film et Interactive ?",
+      "prompt": "En quelle année SXSW a-t-il lancé ses sections consacrées au cinéma et au numérique ?",
       "options": [
         {
           "id": "a",
@@ -85,17 +85,17 @@
       "solution": {
         "correct_option_id": "c"
       },
-      "correction": "Les volets Film et Interactive ont été ajoutés à SXSW en 1994."
+      "correction": "En 1994. Le festival musical s’est progressivement ouvert au cinéma et aux technologies."
     },
     {
       "slug": "sxsw-origine-musique",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "SXSW était à l’origine une conférence consacrée à la technologie.",
+      "prompt": "Le festival SXSW a été créé à l’origine comme un événement uniquement consacré à la technologie.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. SXSW a commencé comme festival et conférence consacrés à la musique."
+      "correction": "Faux. À ses débuts en 1987, il était centré sur la musique."
     }
   ],
   "editorial_review": {

@@ -30,52 +30,55 @@
       "slug": "entrainement-surcharge-recuperation-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quelle phase complète la charge d’entraînement pour permettre au corps de se reposer et de s’adapter ?",
+      "prompt": "Entre deux séances de sport intenses, de quoi le corps a-t-il besoin pour progresser ?",
       "options": [
         {
           "id": "a",
-          "text": "Surcharge continue"
+          "text": "D’un effort encore plus intense"
         },
         {
           "id": "b",
-          "text": "Privation de sommeil"
+          "text": "De moins de sommeil"
         },
         {
           "id": "c",
-          "text": "Accumulation sans repos"
+          "text": "D’un entraînement sans pause"
         },
         {
           "id": "d",
-          "text": "Récupération"
+          "text": "De récupération"
         }
       ],
       "solution": {
         "correct_option_id": "d"
       },
-      "correction": "Réponse attendue : Récupération. La charge comprend volume, intensité et fréquence, mais aussi contraintes de vie et sommeil. Une hausse trop rapide peut accroître le risque de blessure ou de fatigue excessive. L’adaptation varie selon les personnes, les disciplines et l’expérience."
+      "correction": "De récupération. Le repos et le sommeil permettent au corps de s’adapter aux efforts."
     },
     {
       "slug": "entrainement-surcharge-recuperation-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Une récupération suffisante aide le corps à s’adapter à l’entraînement.",
+      "prompt": "Le repos fait partie de l’entraînement : il aide le corps à s’adapter aux efforts.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. La charge comprend volume, intensité et fréquence, mais aussi contraintes de vie et sommeil. Une hausse trop rapide peut accroître le risque de blessure ou de fatigue excessive. L’adaptation varie selon les personnes, les disciplines et l’expérience."
+      "correction": "Vrai. La progression dépend autant de la charge d’entraînement que des périodes de récupération."
     },
     {
       "slug": "entrainement-surcharge-recuperation-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment s’appelle la phase de repos qui complète la charge d’entraînement et permet au corps de s’adapter ?",
+      "prompt": "Comment appelle-t-on le temps laissé au corps pour se remettre d’un entraînement ?",
       "solution": {
         "accepted_answers": [
-          "Récupération"
+          "Récupération",
+          "la récupération",
+          "temps de récupération",
+          "repos"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Récupération. La charge comprend volume, intensité et fréquence, mais aussi contraintes de vie et sommeil. Une hausse trop rapide peut accroître le risque de blessure ou de fatigue excessive. L’adaptation varie selon les personnes, les disciplines et l’expérience."
+      "correction": "C’est la récupération : elle comprend notamment le repos et un sommeil suffisant."
     }
   ],
   "editorial_review": {

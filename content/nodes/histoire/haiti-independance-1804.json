@@ -46,7 +46,7 @@
       "slug": "haiti-independance-1804-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quel dirigeant conduit la proclamation de l’indépendance d’Haïti le 1er janvier 1804 ?",
+      "prompt": "Qui proclame en 1804 l’indépendance de l’ancienne colonie française de Saint-Domingue ?",
       "options": [
         {
           "id": "a",
@@ -68,33 +68,31 @@
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "La proclamation est conduite par Jean-Jacques Dessalines. L’acte de rupture avec la France porte sa signature et celles de plusieurs officiers."
+      "correction": "Jean-Jacques Dessalines. Il mène les forces qui achèvent la lutte pour l’indépendance après l’arrestation de Toussaint Louverture."
     },
     {
       "slug": "haiti-independance-1804-vf",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "L’indépendance d’Haïti est proclamée le 1er janvier 1804.",
+      "prompt": "Haïti proclame son indépendance le jour de l’An de 1804.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Cette date correspond à la proclamation faite à Gonaïves sous la conduite de Dessalines."
+      "correction": "Vrai. Elle est proclamée après une longue révolution contre l’esclavage et la domination coloniale."
     },
     {
       "slug": "haiti-independance-1804-short",
       "type": "SHORT_ANSWER",
       "difficulty": 2,
-      "prompt": "Dans quelle ville l’indépendance d’Haïti est-elle proclamée le 1er janvier 1804 ?",
+      "prompt": "Quel pays des Caraïbes naît de la révolution menée dans l’ancienne colonie française de Saint-Domingue ?",
       "solution": {
         "accepted_answers": [
-          "Gonaïves",
-          "à Gonaïves",
-          "aux Gonaïves",
-          "les Gonaïves",
-          "la ville de Gonaïves"
+          "Haïti",
+          "la république d’Haïti",
+          "république d’Haïti"
         ]
       },
-      "correction": "La proclamation a lieu à Gonaïves. Associer ce lieu à la date du 1er janvier 1804 aide à situer l’événement."
+      "correction": "Haïti. Son indépendance marque une victoire historique contre l’esclavage colonial."
     }
   ],
   "editorial_review": {

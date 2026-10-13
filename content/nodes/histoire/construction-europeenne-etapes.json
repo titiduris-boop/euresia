@@ -30,52 +30,55 @@
       "slug": "construction-europeenne-etapes-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quel traité crée l’Union européenne en entrant en vigueur en 1993 ?",
+      "prompt": "Quel traité, entré en vigueur en 1993, a donné naissance à l’Union européenne ?",
       "options": [
         {
           "id": "a",
-          "text": "Traité de Versailles"
+          "text": "Le traité de Versailles"
         },
         {
           "id": "b",
-          "text": "Traité de Lisbonne"
+          "text": "Le traité de Lisbonne"
         },
         {
           "id": "c",
-          "text": "Traité de Nice"
+          "text": "Le traité de Nice"
         },
         {
           "id": "d",
-          "text": "Traité de Maastricht"
+          "text": "Le traité de Maastricht"
         }
       ],
       "solution": {
         "correct_option_id": "d"
       },
-      "correction": "Réponse attendue : Traité de Maastricht. La CECA est créée en 1951, les traités de Rome instituent la CEE en 1957, et le traité de Maastricht crée l’Union européenne en 1993. Les compétences, les membres et les formes d’intégration évoluent par traités successifs."
+      "correction": "Le traité de Maastricht a créé l’Union européenne, à la suite de plusieurs décennies de coopération."
     },
     {
       "slug": "construction-europeenne-etapes-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Après 1945, la coopération économique et politique européenne se développe par des institutions communes.",
+      "prompt": "Après la Seconde Guerre mondiale, plusieurs pays européens ont commencé à créer des institutions communes.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. La CECA est créée en 1951, les traités de Rome instituent la CEE en 1957, et le traité de Maastricht crée l’Union européenne en 1993. Les compétences, les membres et les formes d’intégration évoluent par traités successifs."
+      "correction": "Vrai. La coopération économique d’après-guerre a progressivement posé les bases de l’Union européenne."
     },
     {
       "slug": "construction-europeenne-etapes-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment s’appelle le traité qui crée l’Union européenne lors de son entrée en vigueur en 1993 ?",
+      "prompt": "Quels traités signés en 1957 ont notamment créé la Communauté économique européenne ?",
       "solution": {
         "accepted_answers": [
-          "Traité de Maastricht"
+          "traités de Rome",
+          "les traités de Rome",
+          "traité de Rome",
+          "le traité de Rome"
         ],
         "answer_kind": "name"
       },
-      "correction": "Réponse attendue : Traité de Maastricht. La CECA est créée en 1951, les traités de Rome instituent la CEE en 1957, et le traité de Maastricht crée l’Union européenne en 1993. Les compétences, les membres et les formes d’intégration évoluent par traités successifs."
+      "correction": "Les traités de Rome ont fondé la CEE en 1957, une étape importante de la construction européenne."
     }
   ],
   "editorial_review": {

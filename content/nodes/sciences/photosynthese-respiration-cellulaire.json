@@ -30,52 +30,53 @@
       "slug": "photosynthese-respiration-cellulaire-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quel processus transforme l’énergie lumineuse en énergie chimique stockée ?",
+      "prompt": "Comment une plante met-elle en réserve une partie de l’énergie reçue du Soleil sous forme de sucres ?",
       "options": [
         {
           "id": "a",
-          "text": "Photosynthèse"
+          "text": "Par la photosynthèse"
         },
         {
           "id": "b",
-          "text": "Respiration cellulaire"
+          "text": "Par la respiration cellulaire"
         },
         {
           "id": "c",
-          "text": "Fermentation"
+          "text": "Par la fermentation"
         },
         {
           "id": "d",
-          "text": "Digestion"
+          "text": "Par la digestion"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Réponse attendue : Photosynthèse. Chez les plantes, la photosynthèse utilise lumière, eau et dioxyde de carbone pour produire des composés organiques et libérer de l’oxygène. La respiration utilise des molécules organiques pour fournir de l’énergie aux cellules. Les deux processus sont liés mais ne sont pas de simples inverses en toutes circonstances."
+      "correction": "Par la photosynthèse. L’énergie lumineuse est convertie en énergie chimique dans des molécules organiques."
     },
     {
       "slug": "photosynthese-respiration-cellulaire-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "La respiration cellulaire libère de l’énergie utilisable à partir de molécules organiques.",
+      "prompt": "Les plantes respirent aussi : leurs cellules utilisent des molécules organiques pour obtenir de l’énergie.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Chez les plantes, la photosynthèse utilise lumière, eau et dioxyde de carbone pour produire des composés organiques et libérer de l’oxygène. La respiration utilise des molécules organiques pour fournir de l’énergie aux cellules. Les deux processus sont liés mais ne sont pas de simples inverses en toutes circonstances."
+      "correction": "Vrai. La respiration cellulaire ne se limite pas aux animaux et ne s’arrête pas automatiquement à la lumière."
     },
     {
       "slug": "photosynthese-respiration-cellulaire-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel processus permet de stocker l’énergie de la lumière sous forme chimique ?",
+      "prompt": "Quelle activité des plantes fait entrer le carbone du CO2 dans les sucres grâce à la lumière ?",
       "solution": {
         "accepted_answers": [
-          "Photosynthèse"
+          "Photosynthèse",
+          "la photosynthèse"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Photosynthèse. Chez les plantes, la photosynthèse utilise lumière, eau et dioxyde de carbone pour produire des composés organiques et libérer de l’oxygène. La respiration utilise des molécules organiques pour fournir de l’énergie aux cellules. Les deux processus sont liés mais ne sont pas de simples inverses en toutes circonstances."
+      "correction": "La photosynthèse. Elle produit la matière organique que la plante peut ensuite utiliser, notamment pour sa respiration."
     }
   ],
   "editorial_review": {

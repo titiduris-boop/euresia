@@ -43,52 +43,63 @@
       "slug": "democratie-athenienne-limites-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Pour ses citoyens, la démocratie athénienne classique est-elle directe ou représentative ?",
+      "prompt": "Dans l’Athènes antique, les citoyens votaient eux-mêmes certaines décisions. Quel type de démocratie était-ce ?",
       "options": [
         {
           "id": "a",
-          "text": "Représentative"
+          "text": "Une démocratie représentative moderne"
         },
         {
           "id": "b",
-          "text": "Absolutiste"
+          "text": "Une monarchie absolue"
         },
         {
           "id": "c",
-          "text": "Héréditaire"
+          "text": "Une monarchie héréditaire"
         },
         {
           "id": "d",
-          "text": "Directe"
+          "text": "Une démocratie directe"
         }
       ],
       "solution": {
         "correct_option_id": "d"
       },
-      "correction": "Réponse attendue : Directe. Au Ve siècle av. n. è., l’Assemblée des citoyens vote des décisions et d’autres institutions exercent des fonctions politiques et judiciaires. Il s’agit d’une démocratie directe pour un corps civique restreint, non d’un système représentatif moderne. La citoyenneté exclut la majorité des habitants. Les institutions ont évolué au fil du temps et leur fonctionnement dépend aussi des rapports sociaux."
+      "correction": "Une démocratie directe : les citoyens participaient aux décisions, mais tous les habitants n’étaient pas citoyens."
     },
     {
       "slug": "democratie-athenienne-limites-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "À Athènes, les citoyens masculins participent directement à l’Assemblée.",
+      "prompt": "Dans l’Athènes antique, les citoyens pouvaient participer directement à l’Assemblée pour prendre des décisions.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Au Ve siècle av. n. è., l’Assemblée des citoyens vote des décisions et d’autres institutions exercent des fonctions politiques et judiciaires. Il s’agit d’une démocratie directe pour un corps civique restreint, non d’un système représentatif moderne. La citoyenneté exclut la majorité des habitants. Les institutions ont évolué au fil du temps et leur fonctionnement dépend aussi des rapports sociaux."
+      "correction": "Vrai. Cependant, la citoyenneté politique était réservée à une partie seulement des habitants."
     },
     {
       "slug": "democratie-athenienne-limites-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "La démocratie athénienne classique était-elle directe ou représentative pour ses citoyens ?",
+      "prompt": "Cite un groupe d’habitants qui était exclu des droits politiques des citoyens dans l’Athènes antique.",
       "solution": {
         "accepted_answers": [
-          "Directe"
+          "femmes",
+          "les femmes",
+          "femme",
+          "esclaves",
+          "les esclaves",
+          "personnes esclavisées",
+          "étrangers",
+          "les étrangers",
+          "étrangers résidents",
+          "métèques",
+          "les métèques",
+          "métèque"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Directe. Au Ve siècle av. n. è., l’Assemblée des citoyens vote des décisions et d’autres institutions exercent des fonctions politiques et judiciaires. Il s’agit d’une démocratie directe pour un corps civique restreint, non d’un système représentatif moderne. La citoyenneté exclut la majorité des habitants. Les institutions ont évolué au fil du temps et leur fonctionnement dépend aussi des rapports sociaux."
+      "correction": "Les femmes, les personnes esclavisées et les étrangers résidents n’avaient pas les mêmes droits politiques que les citoyens."
     }
   ],
   "editorial_review": {

@@ -23,6 +23,12 @@
       "publisher": "Château de Versailles",
       "url": "https://www.chateauversailles.fr/decouvrir/les-ressources/versailles-cour",
       "accessed_at": "2026-10-10"
+    },
+    {
+      "title": "Louis XIV",
+      "publisher": "Château de Versailles",
+      "url": "https://www.chateauversailles.fr/decouvrir/histoire/grands-personnages/louis-xiv",
+      "accessed_at": "2026-10-12"
     }
   ],
   "interactions": [
@@ -30,54 +36,57 @@
       "slug": "monarchie-absolue-louis-xiv-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quel palais devient un centre politique et symbolique du pouvoir de Louis XIV ?",
+      "prompt": "Que signifie la monarchie absolue sous Louis XIV ?",
       "options": [
         {
           "id": "a",
-          "text": "Chambord"
+          "text": "Les ministres élisent le roi"
         },
         {
           "id": "b",
-          "text": "Fontainebleau"
+          "text": "Les provinces deviennent des États indépendants"
         },
         {
           "id": "c",
-          "text": "L’Élysée"
+          "text": "Un parlement élu gouverne à la place du roi"
         },
         {
           "id": "d",
-          "text": "Versailles"
+          "text": "Le roi concentre l’autorité politique"
         }
       ],
       "solution": {
         "correct_option_id": "d"
       },
-      "correction": "Réponse attendue : Versailles. Le roi s’appuie sur les intendants, la cour et l’administration, tandis que Versailles devient un centre politique et symbolique. Les guerres, les impôts et les résistances montrent les limites pratiques du pouvoir."
+      "correction": "Le roi concentre l’autorité politique. Il ne partage pas la souveraineté avec un parlement élu, mais rencontre des limites dans l’exercice de son pouvoir."
     },
     {
       "slug": "monarchie-absolue-louis-xiv-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Louis XIV renforce le pouvoir royal sans supprimer tous les contre-pouvoirs locaux et institutionnels.",
+      "prompt": "Sous Louis XIV, certaines institutions et certains privilèges locaux continuent de limiter l’action du roi.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Le roi s’appuie sur les intendants, la cour et l’administration, tandis que Versailles devient un centre politique et symbolique. Les guerres, les impôts et les résistances montrent les limites pratiques du pouvoir."
+      "correction": "Vrai. L’absolutisme est une ambition de pouvoir, pas la disparition de toutes les contraintes."
     },
     {
       "slug": "monarchie-absolue-louis-xiv-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Sous Louis XIV, quel palais devient un centre politique et symbolique du pouvoir royal ?",
+      "prompt": "Dans quel château Louis XIV installe-t-il durablement sa cour en 1682 ?",
       "solution": {
         "accepted_answers": [
           "Versailles",
-          "Palais de Versailles",
-          "Château de Versailles"
+          "palais de Versailles",
+          "le palais de Versailles",
+          "château de Versailles",
+          "le château de Versailles",
+          "à Versailles"
         ],
         "answer_kind": "name"
       },
-      "correction": "Réponse attendue : Versailles. Le roi s’appuie sur les intendants, la cour et l’administration, tandis que Versailles devient un centre politique et symbolique. Les guerres, les impôts et les résistances montrent les limites pratiques du pouvoir."
+      "correction": "Versailles. La présence de la cour en fait un centre politique et un symbole de la puissance royale."
     }
   ],
   "editorial_review": {

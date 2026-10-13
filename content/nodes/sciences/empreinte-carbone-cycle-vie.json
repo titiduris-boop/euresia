@@ -30,52 +30,54 @@
       "slug": "empreinte-carbone-cycle-vie-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quel indicateur estime les émissions de gaz à effet de serre liées à une activité donnée ?",
+      "prompt": "Quel indicateur peut comparer les émissions de gaz à effet de serre associées à un voyage en train ou en avion ?",
       "options": [
         {
           "id": "a",
-          "text": "Empreinte carbone"
+          "text": "L’empreinte carbone"
         },
         {
           "id": "b",
-          "text": "Empreinte au sol"
+          "text": "L’emprise au sol"
         },
         {
           "id": "c",
-          "text": "Densité de population"
+          "text": "La densité de population"
         },
         {
           "id": "d",
-          "text": "Indice de réfraction"
+          "text": "L’indice de réfraction"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Réponse attendue : Empreinte carbone. Les évaluations peuvent inclure émissions directes et indirectes, fabrication, transport, usage et fin de vie. Les résultats dépendent des frontières du calcul et des données disponibles. Les comparaisons sont pertinentes seulement si les méthodes sont compatibles."
+      "correction": "L’empreinte carbone. La comparaison doit préciser ce qui est compté, par exemple le trajet et les étapes de production incluses."
     },
     {
       "slug": "empreinte-carbone-cycle-vie-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "L’empreinte carbone estime les émissions de gaz à effet de serre sur un périmètre défini.",
+      "prompt": "Pour comparer deux empreintes carbone, il faut vérifier qu’elles comptent les mêmes étapes et services.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Les évaluations peuvent inclure émissions directes et indirectes, fabrication, transport, usage et fin de vie. Les résultats dépendent des frontières du calcul et des données disponibles. Les comparaisons sont pertinentes seulement si les méthodes sont compatibles."
+      "correction": "Vrai. Un bilan limité à l’utilisation n’est pas directement comparable à un bilan couvrant tout le cycle de vie."
     },
     {
       "slug": "empreinte-carbone-cycle-vie-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment s’appelle l’indicateur qui estime les émissions de gaz à effet de serre d’une activité ?",
+      "prompt": "Comment s’appelle le bilan des émissions de gaz à effet de serre associées à un produit, à une personne ou à une activité, sur un périmètre précisé ?",
       "solution": {
         "accepted_answers": [
-          "Empreinte carbone"
+          "Empreinte carbone",
+          "l’empreinte carbone",
+          "une empreinte carbone"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Empreinte carbone. Les évaluations peuvent inclure émissions directes et indirectes, fabrication, transport, usage et fin de vie. Les résultats dépendent des frontières du calcul et des données disponibles. Les comparaisons sont pertinentes seulement si les méthodes sont compatibles."
+      "correction": "L’empreinte carbone. Elle peut inclure plusieurs gaz, exprimés en équivalent CO2 pour les comparer."
     }
   ],
   "editorial_review": {

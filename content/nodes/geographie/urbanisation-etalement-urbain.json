@@ -43,11 +43,11 @@
       "slug": "urbanisation-etalement-urbain-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Comment appelle-t-on l’extension des zones bâties dans l’espace ?",
+      "prompt": "Quand les constructions d’une ville gagnent du terrain sur les espaces agricoles alentour, quel phénomène observe-t-on ?",
       "options": [
         {
           "id": "a",
-          "text": "Solde migratoire"
+          "text": "Densification urbaine"
         },
         {
           "id": "b",
@@ -55,40 +55,40 @@
         },
         {
           "id": "c",
-          "text": "Densification"
+          "text": "Rénovation urbaine"
         },
         {
           "id": "d",
-          "text": "Désertification"
+          "text": "Verticalisation"
         }
       ],
       "solution": {
         "correct_option_id": "b"
       },
-      "correction": "Réponse attendue : Étalement urbain. L’urbanisation peut résulter de la croissance naturelle, des migrations et du reclassement de localités. L’étalement urbain décrit une extension des constructions vers les périphéries, parfois plus rapide que la croissance de la population. Il peut accroître les distances et la consommation de terres, mais ses effets dépendent des politiques de logement, de transport et d’aménagement."
+      "correction": "L’étalement urbain. La ville s’étend dans l’espace, ce qui peut augmenter les déplacements et la consommation de terres."
     },
     {
       "slug": "urbanisation-etalement-urbain-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "L’urbanisation modifie la population et les fonctions des espaces urbains.",
+      "prompt": "Une ville peut gagner des habitants sans s’étendre autant dans l’espace si elle densifie ses quartiers existants.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. L’urbanisation peut résulter de la croissance naturelle, des migrations et du reclassement de localités. L’étalement urbain décrit une extension des constructions vers les périphéries, parfois plus rapide que la croissance de la population. Il peut accroître les distances et la consommation de terres, mais ses effets dépendent des politiques de logement, de transport et d’aménagement."
+      "correction": "Vrai. La croissance urbaine ne se traduit pas toujours par un étalement : elle peut aussi passer par la construction dans les espaces déjà urbanisés."
     },
     {
       "slug": "urbanisation-etalement-urbain-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel terme désigne l’extension des zones bâties dans l’espace ?",
+      "prompt": "Des lotissements et des zones commerciales apparaissent toujours plus loin du centre-ville. Comment appelle-t-on cette extension des espaces bâtis ?",
       "solution": {
         "accepted_answers": [
           "Étalement urbain"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Étalement urbain. L’urbanisation peut résulter de la croissance naturelle, des migrations et du reclassement de localités. L’étalement urbain décrit une extension des constructions vers les périphéries, parfois plus rapide que la croissance de la population. Il peut accroître les distances et la consommation de terres, mais ses effets dépendent des politiques de logement, de transport et d’aménagement."
+      "correction": "L’étalement urbain. Il modifie les périphéries des villes et peut accroître les distances à parcourir."
     }
   ],
   "editorial_review": {

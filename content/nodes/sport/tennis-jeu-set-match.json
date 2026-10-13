@@ -30,52 +30,56 @@
       "slug": "tennis-jeu-set-match-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Au tennis, quelle unité de score regroupe plusieurs jeux ?",
+      "prompt": "Au tennis, comment appelle-t-on un ensemble de plusieurs jeux ?",
       "options": [
         {
           "id": "a",
-          "text": "Point"
+          "text": "Un point"
         },
         {
           "id": "b",
-          "text": "Échange"
+          "text": "Un échange"
         },
         {
           "id": "c",
-          "text": "Set"
+          "text": "Un set"
         },
         {
           "id": "d",
-          "text": "Service"
+          "text": "Un service"
         }
       ],
       "solution": {
         "correct_option_id": "c"
       },
-      "correction": "Réponse attendue : Set. Les règles usuelles exigent souvent deux points d’écart pour gagner un jeu et six jeux avec deux d’écart pour gagner un set, avec des tie-breaks selon les formats. Le nombre de sets et les règles du dernier set varient selon les compétitions."
+      "correction": "Un set est composé de plusieurs jeux. Il faut généralement en gagner au moins six, avec un écart suffisant."
     },
     {
       "slug": "tennis-jeu-set-match-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Au tennis, plusieurs jeux composent un set.",
+      "prompt": "Au tennis, plusieurs jeux forment un set.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Les règles usuelles exigent souvent deux points d’écart pour gagner un jeu et six jeux avec deux d’écart pour gagner un set, avec des tie-breaks selon les formats. Le nombre de sets et les règles du dernier set varient selon les compétitions."
+      "correction": "Vrai. Un match se joue en plusieurs sets, eux-mêmes composés de jeux et de points."
     },
     {
       "slug": "tennis-jeu-set-match-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment s’appelle l’unité de score qui regroupe plusieurs jeux au tennis ?",
+      "prompt": "Quel mot désigne la partie d’un match de tennis composée de plusieurs jeux ?",
       "solution": {
         "accepted_answers": [
-          "Set"
+          "Set",
+          "un set",
+          "le set",
+          "manche",
+          "une manche"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Set. Les règles usuelles exigent souvent deux points d’écart pour gagner un jeu et six jeux avec deux d’écart pour gagner un set, avec des tie-breaks selon les formats. Le nombre de sets et les règles du dernier set varient selon les compétitions."
+      "correction": "C’est un set : une partie du match qui se dispute en plusieurs jeux."
     }
   ],
   "editorial_review": {

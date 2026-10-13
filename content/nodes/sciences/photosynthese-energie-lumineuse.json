@@ -31,54 +31,56 @@
       "slug": "photosynthese-reactifs-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "De quoi les plantes ont-elles notamment besoin pour la photosynthèse ?",
+      "prompt": "De quoi une plante verte se sert-elle pour fabriquer des sucres grâce à la photosynthèse ?",
       "options": [
         {
           "id": "a",
-          "text": "Lumière, dioxyde de carbone et eau"
+          "text": "De lumière, de dioxyde de carbone et d’eau"
         },
         {
           "id": "b",
-          "text": "Azote pur et métal"
+          "text": "De lumière, d’oxygène et de sel"
         },
         {
           "id": "c",
-          "text": "Oxygène uniquement"
+          "text": "De chaleur, de dioxyde de carbone et de sable"
         },
         {
           "id": "d",
-          "text": "Sel et méthane uniquement"
+          "text": "D’eau, d’oxygène et de chaleur"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "La photosynthèse utilise l'énergie lumineuse ainsi que du dioxyde de carbone et de l'eau pour produire des molécules organiques et libérer de l'oxygène."
+      "correction": "De lumière, de dioxyde de carbone et d’eau. L’énergie lumineuse permet de produire de la matière organique."
     },
     {
       "slug": "photosynthese-oxygene-vf",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "La photosynthèse oxygénique libère de l'oxygène.",
+      "prompt": "En réalisant la photosynthèse, les plantes vertes libèrent du dioxygène.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Chez les plantes, l'eau participe aux réactions dépendantes de la lumière et de l'oxygène est libéré comme produit de la photosynthèse."
+      "correction": "Vrai. Ce dioxygène provient de l’eau utilisée dans les réactions de la photosynthèse."
     },
     {
       "slug": "photosynthese-organelle-short",
       "type": "SHORT_ANSWER",
       "difficulty": 2,
-      "prompt": "Dans quel organite d’une cellule végétale la photosynthèse a-t-elle principalement lieu ?",
+      "prompt": "Dans une cellule de feuille, quels petits compartiments contenant de la chlorophylle accueillent la photosynthèse ?",
       "solution": {
         "accepted_answers": [
           "chloroplaste",
           "chloroplastes",
           "le chloroplaste",
-          "les chloroplastes"
+          "les chloroplastes",
+          "un chloroplaste",
+          "des chloroplastes"
         ]
       },
-      "correction": "La photosynthèse se déroule principalement dans les chloroplastes, organites contenant notamment la chlorophylle."
+      "correction": "Les chloroplastes. Ces organites captent l’énergie lumineuse grâce à leurs pigments."
     }
   ],
   "key_points": [

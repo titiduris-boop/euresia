@@ -31,52 +31,54 @@
       "slug": "theorie-cellulaire-unite-vie-qcm",
       "type": "QCM",
       "difficulty": 3,
-      "prompt": "Quel principe appartient à la théorie cellulaire ?",
+      "prompt": "Comment une nouvelle cellule apparaît-elle normalement dans un organisme vivant ?",
       "options": [
         {
           "id": "a",
-          "text": "Les nouvelles cellules proviennent de cellules préexistantes"
+          "text": "À partir d’une cellule préexistante"
         },
         {
           "id": "b",
-          "text": "Toutes les cellules possèdent un noyau"
+          "text": "Par apparition spontanée dans l’eau pure"
         },
         {
           "id": "c",
-          "text": "Les organismes vivent sans matière cellulaire"
+          "text": "Par assemblage direct de minéraux dans les tissus"
         },
         {
           "id": "d",
-          "text": "Seuls les animaux sont faits de cellules"
+          "text": "À partir de particules virales seules"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "La théorie cellulaire moderne affirme que les cellules proviennent d’autres cellules."
+      "correction": "À partir d’une cellule préexistante. La division des cellules permet notamment la croissance et le renouvellement des tissus."
     },
     {
       "slug": "theorie-cellulaire-unite-vie-vf",
       "type": "TRUE_FALSE",
       "difficulty": 3,
-      "prompt": "Selon la théorie cellulaire, un organisme unicellulaire est constitué d’une cellule.",
+      "prompt": "Une levure est un organisme qui peut vivre sous la forme d’une seule cellule.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Un organisme peut être constitué d’une seule cellule ou de plusieurs."
+      "correction": "Vrai. Un être vivant peut être unicellulaire ; il n’a pas besoin d’avoir plusieurs tissus."
     },
     {
       "slug": "theorie-cellulaire-unite-vie-short",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quelle structure est considérée comme l’unité fondamentale du vivant ?",
+      "prompt": "Quelle unité du vivant peut constituer à elle seule un organisme comme une bactérie ?",
       "solution": {
         "accepted_answers": [
           "la cellule",
-          "cellule"
+          "cellule",
+          "une cellule",
+          "la cellule vivante"
         ]
       },
-      "correction": "La cellule est l’unité fondamentale de structure et de fonction du vivant."
+      "correction": "La cellule. Les organismes multicellulaires, comme les humains, en possèdent de très nombreuses."
     }
   ],
   "editorial_review": {

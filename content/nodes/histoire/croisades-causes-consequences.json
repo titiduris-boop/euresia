@@ -36,6 +36,12 @@
       "publisher": "World History Encyclopedia",
       "url": "https://www.worldhistory.org/Crusades/",
       "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "The Crusades (1095–1291)",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/de/essays/the-crusades-1095-1291",
+      "accessed_at": "2026-10-12"
     }
   ],
   "interactions": [
@@ -43,53 +49,57 @@
       "slug": "croisades-causes-consequences-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quel pape lance l’appel à la première croisade en 1095 ?",
+      "prompt": "Quelle ville sainte les participants à la première croisade cherchent-ils à conquérir ?",
       "options": [
         {
           "id": "a",
-          "text": "Urbain II"
+          "text": "Jérusalem"
         },
         {
           "id": "b",
-          "text": "Innocent III"
+          "text": "Rome"
         },
         {
           "id": "c",
-          "text": "Grégoire VII"
+          "text": "Constantinople"
         },
         {
           "id": "d",
-          "text": "Boniface VIII"
+          "text": "La Mecque"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Réponse attendue : Urbain II. La première croisade suit l’appel du pape Urbain II en 1095 et aboutit à la prise de Jérusalem en 1099. Les motivations des participants sont diverses. Les croisades ne se limitent pas à la Terre sainte : la quatrième aboutit notamment au sac de Constantinople en 1204. Elles entraînent des violences contre des populations musulmanes, juives et chrétiennes, ainsi que des transformations politiques durables."
+      "correction": "Jérusalem. Ils s’en emparent en 1099, au terme d’une expédition marquée par de nombreuses violences."
     },
     {
       "slug": "croisades-causes-consequences-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Urbain II lance son appel à la première croisade en 1095.",
+      "prompt": "Les croisades mêlent des motivations religieuses à des ambitions politiques et territoriales.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. La première croisade suit l’appel du pape Urbain II en 1095 et aboutit à la prise de Jérusalem en 1099. Les motivations des participants sont diverses. Les croisades ne se limitent pas à la Terre sainte : la quatrième aboutit notamment au sac de Constantinople en 1204. Elles entraînent des violences contre des populations musulmanes, juives et chrétiennes, ainsi que des transformations politiques durables."
+      "correction": "Vrai. Elles ne s’expliquent pas par la seule foi : les intérêts des princes et la conquête de terres comptent aussi."
     },
     {
       "slug": "croisades-causes-consequences-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Qui est le pape qui appelle à la première croisade en 1095 ?",
+      "prompt": "Quel pape appelle à la première croisade lors du concile de Clermont, en 1095 ?",
       "solution": {
         "accepted_answers": [
           "Urbain II",
-          "Pape Urbain II"
+          "Urbain 2",
+          "pape Urbain II",
+          "le pape Urbain II",
+          "Urbain deuxième",
+          "urbain 2"
         ],
         "answer_kind": "name"
       },
-      "correction": "Réponse attendue : Urbain II. La première croisade suit l’appel du pape Urbain II en 1095 et aboutit à la prise de Jérusalem en 1099. Les motivations des participants sont diverses. Les croisades ne se limitent pas à la Terre sainte : la quatrième aboutit notamment au sac de Constantinople en 1204. Elles entraînent des violences contre des populations musulmanes, juives et chrétiennes, ainsi que des transformations politiques durables."
+      "correction": "Urbain II. Son appel lance une vague d’expéditions vers la Terre sainte."
     }
   ],
   "editorial_review": {

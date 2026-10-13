@@ -1,0 +1,901 @@
+{
+  "schemaVersion": 2,
+  "baseCommit": "f8b0511853d116111e49798ee729f83aa075cd1e",
+  "reviewDate": "2026-10-12",
+  "purpose": "Human-centered Arts & Culture V2 rewrite; exact allowed interaction before/after, immutable player history",
+  "revisions": [
+    {
+      "file": "content/nodes/arts-culture/courant-de-conscience-litterature.json",
+      "knowledgeSlug": "courant-de-conscience-litterature",
+      "before": [
+        {
+          "slug": "courant-conscience-definition-qcm",
+          "type": "QCM",
+          "difficulty": 3,
+          "prompt": "En littérature, que cherche à représenter le courant de conscience ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Le flux intérieur des pensées et perceptions d'un personnage"
+            },
+            {
+              "id": "b",
+              "text": "Uniquement la chronologie politique d'une époque"
+            },
+            {
+              "id": "c",
+              "text": "Des dialogues sans aucun accès à l'intériorité"
+            },
+            {
+              "id": "d",
+              "text": "Une liste objective de faits sans point de vue"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "Le courant de conscience cherche à représenter le flux des pensées, perceptions et associations d'un personnage, souvent de façon moins ordonnée qu'un récit classique."
+        },
+        {
+          "slug": "courant-conscience-modernisme-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 4,
+          "prompt": "Le courant de conscience est fortement associé à la littérature moderniste du XXe siècle.",
+          "solution": {
+            "correct": true
+          },
+          "correction": "Vrai. Cette technique est notamment associée à des écrivains modernistes comme James Joyce et Virginia Woolf, qui explorent intensément la vie intérieure."
+        },
+        {
+          "slug": "courant-conscience-woolf-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 4,
+          "prompt": "Quelle romancière britannique, auteure de Mrs Dalloway, utilise souvent le courant de conscience ?",
+          "solution": {
+            "accepted_answers": [
+              "virginia woolf",
+              "woolf",
+              "virginia"
+            ]
+          },
+          "correction": "Virginia Woolf est l'une des grandes figures associées au courant de conscience, notamment dans Mrs Dalloway et d'autres romans modernistes."
+        }
+      ],
+      "after": [
+        {
+          "slug": "courant-conscience-definition-qcm",
+          "type": "QCM",
+          "difficulty": 3,
+          "prompt": "En littérature, quelle technique permet au lecteur de suivre les pensées d’un personnage presque en direct ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Le flux intérieur des pensées et perceptions d'un personnage"
+            },
+            {
+              "id": "b",
+              "text": "Uniquement la chronologie politique d'une époque"
+            },
+            {
+              "id": "c",
+              "text": "Des dialogues sans aucun accès à l'intériorité"
+            },
+            {
+              "id": "d",
+              "text": "Une liste objective de faits sans point de vue"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "Le courant de conscience restitue sensations, souvenirs et associations d’idées sans toujours suivre un récit bien ordonné."
+        },
+        {
+          "slug": "courant-conscience-modernisme-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 4,
+          "prompt": "Le courant de conscience est une technique particulièrement associée aux écrivains modernistes du XXe siècle.",
+          "solution": {
+            "correct": true
+          },
+          "correction": "Vrai. Virginia Woolf et James Joyce l’ont utilisée pour explorer la vie intérieure de leurs personnages."
+        },
+        {
+          "slug": "courant-conscience-woolf-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 4,
+          "prompt": "Quelle écrivaine britannique a écrit Mrs Dalloway, célèbre pour sa manière de raconter les pensées ?",
+          "solution": {
+            "accepted_answers": [
+              "Virginia Woolf",
+              "Woolf",
+              "Virginia"
+            ]
+          },
+          "correction": "Virginia Woolf. Ses romans plongent le lecteur dans les impressions et les souvenirs des personnages."
+        }
+      ]
+    },
+    {
+      "file": "content/nodes/arts-culture/cubisme-picasso-braque.json",
+      "knowledgeSlug": "cubisme-picasso-braque",
+      "before": [
+        {
+          "slug": "cubisme-artistes-qcm",
+          "type": "QCM",
+          "difficulty": 4,
+          "prompt": "Quels artistes sont particulièrement associés au développement du cubisme ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Pablo Picasso et Georges Braque"
+            },
+            {
+              "id": "b",
+              "text": "Monet et Renoir"
+            },
+            {
+              "id": "c",
+              "text": "Michel-Ange et Raphaël"
+            },
+            {
+              "id": "d",
+              "text": "Warhol et Lichtenstein"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "Pablo Picasso et Georges Braque travaillent étroitement au développement du cubisme au début du XXe siècle."
+        },
+        {
+          "slug": "cubisme-point-vue-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 4,
+          "prompt": "Le cubisme peut montrer un même sujet sous plusieurs points de vue.",
+          "solution": {
+            "correct": true
+          },
+          "correction": "Vrai. La fragmentation et la combinaison de plusieurs aspects d'un sujet font partie des innovations majeures du cubisme."
+        },
+        {
+          "slug": "cubisme-braque-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 4,
+          "prompt": "Quel peintre français développe le cubisme en étroite collaboration avec Picasso ?",
+          "solution": {
+            "accepted_answers": [
+              "Georges Braque",
+              "Braque"
+            ]
+          },
+          "correction": "Georges Braque travaille en dialogue étroit avec Pablo Picasso pendant les premières années du cubisme."
+        }
+      ],
+      "after": [
+        {
+          "slug": "cubisme-artistes-qcm",
+          "type": "QCM",
+          "difficulty": 4,
+          "prompt": "Quels deux peintres ont joué un rôle majeur dans la naissance du cubisme ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Pablo Picasso et Georges Braque"
+            },
+            {
+              "id": "b",
+              "text": "Monet et Renoir"
+            },
+            {
+              "id": "c",
+              "text": "Michel-Ange et Raphaël"
+            },
+            {
+              "id": "d",
+              "text": "Warhol et Lichtenstein"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "Pablo Picasso et Georges Braque. Ils ont expérimenté de nouvelles façons de représenter les objets au début du XXe siècle."
+        },
+        {
+          "slug": "cubisme-point-vue-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 4,
+          "prompt": "Une peinture cubiste peut montrer plusieurs faces d’un objet dans une même image.",
+          "solution": {
+            "correct": true
+          },
+          "correction": "Vrai. Le cubisme fragmente les formes et réunit différents points de vue."
+        },
+        {
+          "slug": "cubisme-braque-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 4,
+          "prompt": "Quel peintre français a développé le cubisme en travaillant étroitement avec Picasso ?",
+          "solution": {
+            "accepted_answers": [
+              "Georges Braque",
+              "Braque"
+            ]
+          },
+          "correction": "Georges Braque. Leurs recherches communes ont transformé la peinture moderne."
+        }
+      ]
+    },
+    {
+      "file": "content/nodes/arts-culture/impressionnisme-lumiere-instant.json",
+      "knowledgeSlug": "impressionnisme-lumiere-instant",
+      "before": [
+        {
+          "slug": "impressionnisme-caracteristique-qcm",
+          "type": "QCM",
+          "difficulty": 2,
+          "prompt": "Quelle caractéristique est particulièrement associée à l’impressionnisme ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Des touches visibles et une attention aux effets de lumière"
+            },
+            {
+              "id": "b",
+              "text": "L'interdiction de peindre des paysages"
+            },
+            {
+              "id": "c",
+              "text": "L'usage exclusif du noir et blanc"
+            },
+            {
+              "id": "d",
+              "text": "La recherche systématique de contours extrêmement précis"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "Les impressionnistes utilisent souvent une touche visible et libre et cherchent à saisir les effets changeants de la lumière et de la couleur."
+        },
+        {
+          "slug": "impressionnisme-academique-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Les impressionnistes cherchent généralement à suivre strictement les conventions de la peinture académique.",
+          "solution": {
+            "correct": false
+          },
+          "correction": "Faux. Les impressionnistes s'écartent de nombreuses conventions académiques, notamment par leur touche libre, leurs sujets modernes et leur traitement de la lumière."
+        },
+        {
+          "slug": "impressionnisme-mouvement-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 2,
+          "prompt": "Quel mouvement pictural du XIXe siècle est notamment associé à Monet, Renoir, Morisot et Pissarro ?",
+          "solution": {
+            "accepted_answers": [
+              "impressionnisme",
+              "l'impressionnisme",
+              "l impressionnisme"
+            ]
+          },
+          "correction": "Il s'agit de l'impressionnisme, mouvement qui se développe en France et renouvelle notamment le traitement de la lumière, de la couleur et de l'instant."
+        }
+      ],
+      "after": [
+        {
+          "slug": "impressionnisme-caracteristique-qcm",
+          "type": "QCM",
+          "difficulty": 2,
+          "prompt": "Quelle manière de peindre associe-t-on souvent aux impressionnistes, comme Monet ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Des touches visibles et une attention aux effets de lumière"
+            },
+            {
+              "id": "b",
+              "text": "L'interdiction de peindre des paysages"
+            },
+            {
+              "id": "c",
+              "text": "L'usage exclusif du noir et blanc"
+            },
+            {
+              "id": "d",
+              "text": "La recherche systématique de contours extrêmement précis"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "Des touches visibles et une attention aux effets de lumière. Les peintres cherchent notamment à saisir les variations de lumière et l’impression d’un instant."
+        },
+        {
+          "slug": "impressionnisme-academique-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Les impressionnistes ont cherché à respecter scrupuleusement toutes les règles de la peinture académique.",
+          "solution": {
+            "correct": false
+          },
+          "correction": "Faux. Ils ont renouvelé les sujets, les couleurs et la manière de poser la peinture."
+        },
+        {
+          "slug": "impressionnisme-mouvement-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 2,
+          "prompt": "Quel peintre a réalisé Impression, soleil levant, tableau qui a donné son nom à l’impressionnisme ?",
+          "solution": {
+            "accepted_answers": [
+              "Claude Monet",
+              "Monet"
+            ]
+          },
+          "correction": "Claude Monet. Le titre de cette toile a inspiré le nom du mouvement."
+        }
+      ]
+    },
+    {
+      "file": "content/nodes/arts-culture/neuvieme-symphonie-beethoven.json",
+      "knowledgeSlug": "neuvieme-symphonie-beethoven",
+      "before": [
+        {
+          "slug": "beethoven9-premiere-qcm",
+          "type": "QCM",
+          "difficulty": 2,
+          "prompt": "En quelle année la Neuvième Symphonie de Beethoven est-elle créée à Vienne ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "1824"
+            },
+            {
+              "id": "b",
+              "text": "1724"
+            },
+            {
+              "id": "c",
+              "text": "1889"
+            },
+            {
+              "id": "d",
+              "text": "1918"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "La Neuvième Symphonie est créée à Vienne le 7 mai 1824."
+        },
+        {
+          "slug": "beethoven9-choeur-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Le dernier mouvement de la Neuvième Symphonie de Beethoven fait intervenir des voix.",
+          "solution": {
+            "correct": true
+          },
+          "correction": "Vrai. Le finale associe orchestre, solistes et chœur sur un texte inspiré de l'« Ode à la joie » de Friedrich Schiller."
+        },
+        {
+          "slug": "beethoven9-poete-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 2,
+          "prompt": "Quel poète allemand a écrit l’Ode à la joie reprise dans le dernier mouvement de la Neuvième de Beethoven ?",
+          "solution": {
+            "accepted_answers": [
+              "Schiller",
+              "Friedrich Schiller"
+            ]
+          },
+          "correction": "Le texte du finale reprend des passages de l'« Ode à la joie » de Friedrich Schiller."
+        }
+      ],
+      "after": [
+        {
+          "slug": "beethoven9-premiere-qcm",
+          "type": "QCM",
+          "difficulty": 2,
+          "prompt": "En quelle année a-t-on entendu pour la première fois la Neuvième Symphonie de Beethoven à Vienne ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "1824"
+            },
+            {
+              "id": "b",
+              "text": "1724"
+            },
+            {
+              "id": "c",
+              "text": "1889"
+            },
+            {
+              "id": "d",
+              "text": "1918"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "En 1824. Ce concert a fait découvrir une œuvre devenue célèbre dans le monde entier."
+        },
+        {
+          "slug": "beethoven9-choeur-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "La Neuvième Symphonie de Beethoven fait intervenir des chanteurs et un chœur dans son dernier mouvement.",
+          "solution": {
+            "correct": true
+          },
+          "correction": "Vrai. Son finale reprend l’Ode à la joie, sur un poème de Friedrich Schiller."
+        },
+        {
+          "slug": "beethoven9-poete-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 2,
+          "prompt": "Quel poète allemand a écrit l’Ode à la joie mise en musique par Beethoven ?",
+          "solution": {
+            "accepted_answers": [
+              "Friedrich Schiller",
+              "Schiller"
+            ]
+          },
+          "correction": "Friedrich Schiller. Les paroles ont inspiré le dernier mouvement de la Neuvième Symphonie."
+        }
+      ]
+    },
+    {
+      "file": "content/nodes/arts-culture/odyssee-homere.json",
+      "knowledgeSlug": "odyssee-homere",
+      "before": [
+        {
+          "slug": "odyssee-heros-qcm",
+          "type": "QCM",
+          "difficulty": 1,
+          "prompt": "Quel héros est au centre de L'Odyssée ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Achille"
+            },
+            {
+              "id": "b",
+              "text": "Ulysse"
+            },
+            {
+              "id": "c",
+              "text": "Œdipe"
+            },
+            {
+              "id": "d",
+              "text": "Orphée"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "b"
+          },
+          "correction": "Ulysse est le héros central de L'Odyssée. Le poème raconte notamment son long et difficile retour vers Ithaque après la guerre de Troie."
+        },
+        {
+          "slug": "odyssee-retour-ithaque-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 1,
+          "prompt": "Une grande partie de L'Odyssée est consacrée au retour d'Ulysse vers Ithaque.",
+          "solution": {
+            "correct": true
+          },
+          "correction": "Vrai. Le retour d'Ulysse vers son royaume d'Ithaque constitue le cœur du récit, même si le poème suit aussi Télémaque et utilise des récits rétrospectifs."
+        },
+        {
+          "slug": "odyssee-auteur-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 1,
+          "prompt": "À quel poète grec attribue-t-on traditionnellement L’Odyssée ?",
+          "solution": {
+            "accepted_answers": [
+              "homère",
+              "à homère"
+            ]
+          },
+          "correction": "L'Odyssée est traditionnellement attribuée à Homère, auquel l'Iliade est également associée dans la tradition littéraire grecque."
+        }
+      ],
+      "after": [
+        {
+          "slug": "odyssee-heros-qcm",
+          "type": "QCM",
+          "difficulty": 1,
+          "prompt": "Quel héros de la mythologie grecque tente de rejoindre Ithaque après la guerre de Troie ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Achille"
+            },
+            {
+              "id": "b",
+              "text": "Ulysse"
+            },
+            {
+              "id": "c",
+              "text": "Œdipe"
+            },
+            {
+              "id": "d",
+              "text": "Orphée"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "b"
+          },
+          "correction": "Ulysse. Dans L’Odyssée, son voyage est semé d’épreuves et de rencontres extraordinaires."
+        },
+        {
+          "slug": "odyssee-retour-ithaque-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 1,
+          "prompt": "Dans L’Odyssée, la déesse Athéna aide à plusieurs reprises Ulysse et son fils Télémaque.",
+          "solution": {
+            "correct": true
+          },
+          "correction": "Vrai. Athéna intervient en leur faveur tout au long du récit."
+        },
+        {
+          "slug": "odyssee-auteur-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 1,
+          "prompt": "À quel poète grec de l’Antiquité attribue-t-on traditionnellement L’Odyssée ?",
+          "solution": {
+            "accepted_answers": [
+              "Homère",
+              "à Homère",
+              "Homere"
+            ]
+          },
+          "correction": "À Homère, auquel on attribue aussi L’Iliade. L’origine exacte de ces poèmes reste discutée."
+        }
+      ]
+    },
+    {
+      "file": "content/nodes/arts-culture/origines-jazz-nouvelle-orleans.json",
+      "knowledgeSlug": "origines-jazz-nouvelle-orleans",
+      "before": [
+        {
+          "slug": "jazz-ville-qcm",
+          "type": "QCM",
+          "difficulty": 2,
+          "prompt": "Quelle ville américaine est particulièrement associée aux origines du jazz ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "La Nouvelle-Orléans"
+            },
+            {
+              "id": "b",
+              "text": "Seattle"
+            },
+            {
+              "id": "c",
+              "text": "Boston"
+            },
+            {
+              "id": "d",
+              "text": "Denver"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "La Nouvelle-Orléans est particulièrement associée au développement du jazz autour du début du XXe siècle, avant sa diffusion à travers les États-Unis."
+        },
+        {
+          "slug": "jazz-blues-ragtime-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Le blues et le ragtime comptent parmi les traditions qui ont contribué à l'émergence du jazz.",
+          "solution": {
+            "correct": true
+          },
+          "correction": "Vrai. Le jazz s'est développé à partir d'une synthèse de plusieurs traditions, dont le blues et le ragtime, dans le contexte musical de La Nouvelle-Orléans."
+        },
+        {
+          "slug": "jazz-siecle-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 3,
+          "prompt": "Au début de quel siècle le jazz se développe-t-il à La Nouvelle-Orléans ?",
+          "solution": {
+            "accepted_answers": [
+              "xxe siècle",
+              "20e siècle",
+              "20eme siècle",
+              "xxe",
+              "20e"
+            ]
+          },
+          "correction": "Le jazz se développe à La Nouvelle-Orléans autour du début du XXe siècle, avant de devenir rapidement un phénomène musical international."
+        }
+      ],
+      "after": [
+        {
+          "slug": "jazz-ville-qcm",
+          "type": "QCM",
+          "difficulty": 2,
+          "prompt": "Dans quelle ville du sud des États-Unis le jazz s’est-il particulièrement développé ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "La Nouvelle-Orléans"
+            },
+            {
+              "id": "b",
+              "text": "Seattle"
+            },
+            {
+              "id": "c",
+              "text": "Boston"
+            },
+            {
+              "id": "d",
+              "text": "Denver"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "À La Nouvelle-Orléans, au croisement de différentes traditions musicales afro-américaines."
+        },
+        {
+          "slug": "jazz-blues-ragtime-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Le blues et le ragtime ont contribué à l’émergence du jazz.",
+          "solution": {
+            "correct": true
+          },
+          "correction": "Vrai. Le jazz mêle plusieurs influences rythmiques, mélodiques et culturelles."
+        },
+        {
+          "slug": "jazz-siecle-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 3,
+          "prompt": "Au début de quel siècle le jazz commence-t-il à se développer à La Nouvelle-Orléans ?",
+          "solution": {
+            "accepted_answers": [
+              "XXe siècle",
+              "20e siècle",
+              "20ème siècle",
+              "vingtième siècle",
+              "20e",
+              "XXe"
+            ]
+          },
+          "correction": "Au début du XXe siècle, avant de se diffuser dans le reste des États-Unis et du monde."
+        }
+      ]
+    },
+    {
+      "file": "content/nodes/arts-culture/perspective-lineaire-renaissance.json",
+      "knowledgeSlug": "perspective-lineaire-renaissance",
+      "before": [
+        {
+          "slug": "perspective-point-fuite-qcm",
+          "type": "QCM",
+          "difficulty": 3,
+          "prompt": "Dans une perspective linéaire à un point, vers quoi semblent converger certaines lignes parallèles ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Un point de fuite"
+            },
+            {
+              "id": "b",
+              "text": "Le bord inférieur uniquement"
+            },
+            {
+              "id": "c",
+              "text": "Plusieurs couleurs"
+            },
+            {
+              "id": "d",
+              "text": "Le centre physique de la toile uniquement"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "La perspective à un point organise certaines lignes de profondeur de façon qu'elles convergent visuellement vers un point de fuite."
+        },
+        {
+          "slug": "perspective-profondeur-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "La perspective linéaire utilise la géométrie pour donner une impression de profondeur sur une surface plane.",
+          "solution": {
+            "correct": true
+          },
+          "correction": "Vrai. Elle organise notamment les lignes et les proportions afin de représenter l'espace tridimensionnel sur une surface bidimensionnelle."
+        },
+        {
+          "slug": "perspective-brunelleschi-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 3,
+          "prompt": "Quel architecte florentin est associé aux débuts de la perspective linéaire au XVe siècle ?",
+          "solution": {
+            "accepted_answers": [
+              "Brunelleschi",
+              "Filippo Brunelleschi"
+            ]
+          },
+          "correction": "Filippo Brunelleschi est associé aux premières démonstrations systématiques de perspective linéaire dans la Florence du début du XVe siècle."
+        }
+      ],
+      "after": [
+        {
+          "slug": "perspective-point-fuite-qcm",
+          "type": "QCM",
+          "difficulty": 3,
+          "prompt": "En dessin, comment appelle-t-on l’endroit où semblent se rejoindre des lignes parallèles qui s’éloignent ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Un point de fuite"
+            },
+            {
+              "id": "b",
+              "text": "Le bord inférieur uniquement"
+            },
+            {
+              "id": "c",
+              "text": "Plusieurs couleurs"
+            },
+            {
+              "id": "d",
+              "text": "Le centre physique de la toile uniquement"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "Le point de fuite. Il aide à représenter la profondeur sur une surface plane."
+        },
+        {
+          "slug": "perspective-profondeur-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "La perspective linéaire utilise des règles géométriques pour donner une impression de profondeur.",
+          "solution": {
+            "correct": true
+          },
+          "correction": "Vrai. Les artistes de la Renaissance ont développé des méthodes pour organiser l’espace représenté."
+        },
+        {
+          "slug": "perspective-brunelleschi-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 3,
+          "prompt": "Quel architecte florentin du XVe siècle est associé aux premières expériences de perspective linéaire ?",
+          "solution": {
+            "accepted_answers": [
+              "Filippo Brunelleschi",
+              "Brunelleschi"
+            ]
+          },
+          "correction": "Filippo Brunelleschi. Ses recherches ont influencé les peintres de la Renaissance."
+        }
+      ]
+    },
+    {
+      "file": "content/nodes/arts-culture/premieres-projections-lumiere-1895.json",
+      "knowledgeSlug": "premieres-projections-lumiere-1895",
+      "before": [
+        {
+          "slug": "lumiere-date-qcm",
+          "type": "QCM",
+          "difficulty": 1,
+          "prompt": "En quelle année a lieu la célèbre séance publique payante du Cinématographe Lumière au Grand Café ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "1895"
+            },
+            {
+              "id": "b",
+              "text": "1789"
+            },
+            {
+              "id": "c",
+              "text": "1914"
+            },
+            {
+              "id": "d",
+              "text": "1939"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "La séance commerciale emblématique des frères Lumière a lieu à Paris le 28 décembre 1895."
+        },
+        {
+          "slug": "lumiere-seuls-inventeurs-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "À la fin du XIXe siècle, seuls les frères Lumière travaillent sur les images animées.",
+          "solution": {
+            "correct": false
+          },
+          "correction": "Faux. Plusieurs inventeurs travaillent alors sur les images animées. Les Lumière occupent une place majeure grâce au Cinématographe et à leurs projections publiques."
+        },
+        {
+          "slug": "lumiere-appareil-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 1,
+          "prompt": "Comment s'appelle l'appareil des frères Lumière utilisé pour leurs projections de 1895 ?",
+          "solution": {
+            "accepted_answers": [
+              "Cinématographe",
+              "le Cinématographe"
+            ]
+          },
+          "correction": "L'appareil est appelé le Cinématographe Lumière ; il permet notamment la prise de vues et la projection d'images animées."
+        }
+      ],
+      "after": [
+        {
+          "slug": "lumiere-date-qcm",
+          "type": "QCM",
+          "difficulty": 1,
+          "prompt": "En quelle année les frères Lumière organisent-ils leur célèbre séance de cinéma payante à Paris ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "1895"
+            },
+            {
+              "id": "b",
+              "text": "1789"
+            },
+            {
+              "id": "c",
+              "text": "1914"
+            },
+            {
+              "id": "d",
+              "text": "1939"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "En 1895, au Grand Café. Cette date marque un jalon de l’histoire des projections cinématographiques."
+        },
+        {
+          "slug": "lumiere-seuls-inventeurs-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Les frères Lumière étaient les seuls inventeurs du XIXe siècle à travailler sur les images animées.",
+          "solution": {
+            "correct": false
+          },
+          "correction": "Faux. D’autres pionniers avaient aussi mis au point des systèmes de prise de vues et de projection."
+        },
+        {
+          "slug": "lumiere-appareil-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 1,
+          "prompt": "Comment s’appelait l’appareil des frères Lumière qui permettait de filmer et de projeter des images ?",
+          "solution": {
+            "accepted_answers": [
+              "Cinématographe",
+              "le Cinématographe",
+              "cinématographe Lumière",
+              "le cinématographe Lumière"
+            ]
+          },
+          "correction": "Le Cinématographe. Il pouvait servir à filmer et à projeter de courtes scènes animées."
+        }
+      ]
+    }
+  ]
+}

@@ -34,52 +34,55 @@
       "slug": "impot-progressif-taux-moyen-revenu-qcm",
       "type": "QCM",
       "difficulty": 3,
-      "prompt": "Quel indicateur définit la progressivité d’un impôt dans la définition retenue par l’OCDE ?",
+      "prompt": "Un impôt prélève en moyenne une part plus importante du revenu chez les personnes qui gagnent davantage. Comment le qualifie-t-on ?",
       "options": [
         {
           "id": "a",
-          "text": "Le taux moyen augmente avec le revenu"
+          "text": "Un impôt progressif"
         },
         {
           "id": "b",
-          "text": "Le montant payé reste identique pour tous"
+          "text": "Un impôt identique en euros pour tous"
         },
         {
           "id": "c",
-          "text": "Le taux marginal est toujours nul"
+          "text": "Un impôt supprimé pour tous"
         },
         {
           "id": "d",
-          "text": "Les recettes publiques diminuent chaque année"
+          "text": "Une taxe à montant fixe par achat"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "La définition porte sur la hausse du taux moyen d’imposition lorsque le revenu augmente."
+      "correction": "C’est un impôt progressif : la part du revenu versée en impôt augmente avec le revenu."
     },
     {
       "slug": "impot-progressif-taux-moyen-revenu-vf",
       "type": "TRUE_FALSE",
       "difficulty": 3,
-      "prompt": "Le taux moyen d’imposition correspond au montant total de l’impôt rapporté au revenu.",
+      "prompt": "Le taux moyen d’imposition indique quelle part du revenu total est payée en impôt.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. C’est la part du revenu représentée par l’impôt total."
+      "correction": "Vrai. Il rapporte l’impôt payé à l’ensemble du revenu, et non à sa seule dernière tranche."
     },
     {
       "slug": "impot-progressif-taux-moyen-revenu-short",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Dans un système d’imposition progressif, qu’est-ce qui augmente avec le revenu : le taux marginal ou le taux moyen ?",
+      "prompt": "Quel taux indique la part de son revenu qu’une personne paie effectivement en impôt au total ?",
       "solution": {
         "accepted_answers": [
+          "taux moyen",
           "le taux moyen",
-          "taux moyen"
+          "taux moyen d’imposition",
+          "le taux moyen d’imposition",
+          "taux d’imposition moyen"
         ]
       },
-      "correction": "La définition générale de la progressivité repose sur un taux moyen qui augmente avec le revenu."
+      "correction": "C’est le taux moyen d’imposition, qui ne doit pas être confondu avec le taux de la dernière tranche."
     }
   ],
   "editorial_review": {

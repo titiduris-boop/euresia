@@ -30,52 +30,60 @@
       "slug": "histoire-football-regles-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Dans quelle région du monde le football moderne s’est-il organisé au XIXe siècle ?",
+      "prompt": "Dans quelle région du monde les règles du football moderne se sont-elles organisées au XIXe siècle ?",
       "options": [
         {
           "id": "a",
-          "text": "Brésil"
+          "text": "En Amérique du Sud"
         },
         {
           "id": "b",
-          "text": "Grande-Bretagne"
+          "text": "En Grande-Bretagne"
         },
         {
           "id": "c",
-          "text": "France"
+          "text": "En Afrique du Nord"
         },
         {
           "id": "d",
-          "text": "Italie"
+          "text": "En Asie de l’Est"
         }
       ],
       "solution": {
         "correct_option_id": "b"
       },
-      "correction": "Réponse attendue : Grande-Bretagne. Les règles se distinguent progressivement d’autres formes de football et évoluent ensuite avec les institutions internationales. Le hors-jeu, les équipements, l’arbitrage et les compétitions changent au fil du temps."
+      "correction": "En Grande-Bretagne, surtout en Angleterre, les règles modernes du football ont été codifiées au XIXe siècle."
     },
     {
       "slug": "histoire-football-regles-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Le football moderne s’est organisé au XIXe siècle en Grande-Bretagne.",
+      "prompt": "Les premières règles du football moderne ont été mises par écrit en Grande-Bretagne au XIXe siècle.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Les règles se distinguent progressivement d’autres formes de football et évoluent ensuite avec les institutions internationales. Le hors-jeu, les équipements, l’arbitrage et les compétitions changent au fil du temps."
+      "correction": "Vrai. L’Angleterre a joué un rôle majeur dans leur codification, avant la diffusion mondiale de ce sport."
     },
     {
       "slug": "histoire-football-regles-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Sur quelle grande île européenne les règles du football moderne se sont-elles structurées au XIXe siècle ?",
+      "prompt": "Dans quel pays le football moderne a-t-il commencé à se structurer au XIXe siècle ?",
       "solution": {
         "accepted_answers": [
-          "Grande-Bretagne"
+          "Grande-Bretagne",
+          "la Grande-Bretagne",
+          "en Grande-Bretagne",
+          "Angleterre",
+          "l’Angleterre",
+          "en Angleterre",
+          "Royaume-Uni",
+          "le Royaume-Uni",
+          "au Royaume-Uni"
         ],
         "answer_kind": "name"
       },
-      "correction": "Réponse attendue : Grande-Bretagne. Les règles se distinguent progressivement d’autres formes de football et évoluent ensuite avec les institutions internationales. Le hors-jeu, les équipements, l’arbitrage et les compétitions changent au fil du temps."
+      "correction": "En Grande-Bretagne, notamment en Angleterre, où les premières règles communes ont été codifiées."
     }
   ],
   "editorial_review": {

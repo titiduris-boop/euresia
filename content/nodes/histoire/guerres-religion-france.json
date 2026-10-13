@@ -23,6 +23,12 @@
       "publisher": "Larousse",
       "url": "https://www.larousse.fr/encyclopedie/divers/guerres_de_Religion/140624",
       "accessed_at": "2026-10-10"
+    },
+    {
+      "title": "Les huit guerres de Religion (1562–1598)",
+      "publisher": "Musée protestant",
+      "url": "https://museeprotestant.org/notice/les-huit-guerres-de-religion-1562-1598/",
+      "accessed_at": "2026-10-12"
     }
   ],
   "interactions": [
@@ -30,52 +36,58 @@
       "slug": "guerres-religion-france-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quel édit accorde des droits limités aux protestants en France en 1598 ?",
+      "prompt": "Quel texte de 1598 autorise le culte protestant dans certains lieux du royaume de France ?",
       "options": [
         {
           "id": "a",
-          "text": "Édit de Nantes"
+          "text": "L’édit de Nantes"
         },
         {
           "id": "b",
-          "text": "Édit de Fontainebleau"
+          "text": "L’édit de Fontainebleau"
         },
         {
           "id": "c",
-          "text": "Édit de Milan"
+          "text": "L’édit de Milan"
         },
         {
           "id": "d",
-          "text": "Édit de Worms"
+          "text": "L’édit de Worms"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Réponse attendue : Édit de Nantes. Les conflits se déroulent principalement de 1562 à 1598 et comprennent des massacres, dont celui de la Saint-Barthélemy en 1572. L’édit de Nantes de 1598 accorde des droits limités aux protestants avant sa révocation en 1685."
+      "correction": "L’édit de Nantes. Il organise une coexistence religieuse limitée après des décennies de guerre civile."
     },
     {
       "slug": "guerres-religion-france-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Au XVIe siècle, les guerres de Religion en France opposent catholiques et protestants.",
+      "prompt": "En France, les guerres de Religion du XVIe siècle opposent notamment catholiques et protestants.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Les conflits se déroulent principalement de 1562 à 1598 et comprennent des massacres, dont celui de la Saint-Barthélemy en 1572. L’édit de Nantes de 1598 accorde des droits limités aux protestants avant sa révocation en 1685."
+      "correction": "Vrai. Les rivalités politiques et dynastiques se mêlent aussi aux divisions religieuses."
     },
     {
       "slug": "guerres-religion-france-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment s’appelle l’édit de 1598 qui accorde des droits limités aux protestants en France ?",
+      "prompt": "Quel roi de France promulgue l’édit de Nantes en 1598 ?",
       "solution": {
         "accepted_answers": [
-          "Édit de Nantes"
+          "Henri IV",
+          "Henri 4",
+          "Henri quatre",
+          "Henri de Navarre",
+          "Henry IV",
+          "le roi Henri IV",
+          "henri 4"
         ],
         "answer_kind": "name"
       },
-      "correction": "Réponse attendue : Édit de Nantes. Les conflits se déroulent principalement de 1562 à 1598 et comprennent des massacres, dont celui de la Saint-Barthélemy en 1572. L’édit de Nantes de 1598 accorde des droits limités aux protestants avant sa révocation en 1685."
+      "correction": "Henri IV. Ancien protestant converti au catholicisme, il cherche à rétablir la paix civile."
     }
   ],
   "editorial_review": {

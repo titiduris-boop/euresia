@@ -30,7 +30,7 @@
       "slug": "energie-puissance-difference-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quelle unité du Système international mesure la puissance ?",
+      "prompt": "Un appareil porte l’indication « 1 000 W ». Que signifie le W, l’unité de puissance ?",
       "options": [
         {
           "id": "a",
@@ -52,32 +52,36 @@
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Réponse attendue : Watt. La puissance mesure le rythme de transfert de l'énergie et non une quantité d'énergie accumulée. Un appareil de puissance constante de 100 W transfère une énergie de 100 J à chaque seconde ; le joule et le watt désignent donc des grandeurs distinctes."
+      "correction": "Watt. La puissance indique à quel rythme l’appareil reçoit ou transfère de l’énergie."
     },
     {
       "slug": "energie-puissance-difference-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Un watt correspond à un joule transféré par seconde.",
+      "prompt": "Une puissance d’un watt correspond à un transfert d’un joule chaque seconde.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. La puissance mesure le rythme de transfert de l'énergie et non une quantité d'énergie accumulée. Un appareil de puissance constante de 100 W transfère une énergie de 100 J à chaque seconde ; le joule et le watt désignent donc des grandeurs distinctes."
+      "correction": "Vrai. Le watt mesure un rythme de transfert d’énergie, pas une quantité d’énergie accumulée."
     },
     {
       "slug": "energie-puissance-difference-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quelle unité du Système international mesure une quantité d’énergie ?",
+      "prompt": "Quelle unité d’énergie du Système international porte le nom d’un physicien britannique et s’abrège J ?",
       "solution": {
         "accepted_answers": [
           "Joule",
           "Le joule",
-          "J"
+          "J",
+          "joule",
+          "le joule",
+          "joules",
+          "des joules"
         ],
         "answer_kind": "unit"
       },
-      "correction": "Réponse attendue : Joule. La puissance mesure le rythme de transfert de l'énergie et non une quantité d'énergie accumulée. Un appareil de puissance constante de 100 W transfère une énergie de 100 J à chaque seconde ; le joule et le watt désignent donc des grandeurs distinctes."
+      "correction": "Le joule. Il sert à mesurer l’énergie, alors que le watt mesure la puissance."
     }
   ],
   "editorial_review": {

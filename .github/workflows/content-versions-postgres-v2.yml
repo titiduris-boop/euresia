@@ -1,0 +1,33 @@
+name: Content versions V2 PostgreSQL
+on:
+  pull_request:
+    paths:
+      - 'supabase/migrations/**'
+      - 'lib/learning/content-version-v2.ts'
+      - 'app/api/attempts/**'
+      - 'app/api/mission-runs/questions/**'
+      - 'app/api/mission-runs/start/**'
+      - 'app/api/diagnostic/**'
+      - 'app/play/**'
+      - 'components/mission-runner.tsx'
+      - 'components/playable-question.tsx'
+      - 'lib/learning/diagnostic-two-stage-v1-6.ts'
+      - 'content/**'
+      - 'docs/editorial/CULTURE_G_V2_GRADING*'
+      - 'scripts/test-content-versions*'
+      - '.github/workflows/content-versions-postgres-v2.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  versioning:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci
+      - run: node scripts/test-content-versions-v2.mts
+      - run: node scripts/test-content-versions-postgres-v2.mjs

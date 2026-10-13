@@ -36,17 +36,17 @@
       "accessed_at": "2026-10-09"
     },
     {
-      "title": "Brechtian theatre",
-      "publisher": "Victoria and Albert Museum",
-      "url": "https://www.vam.ac.uk/articles/bertolt-brecht",
-      "accessed_at": "2026-10-09"
+      "title": "Alienation and theatricality in Brecht and Diderot",
+      "publisher": "UCL Discovery",
+      "url": "https://discovery.ucl.ac.uk/id/eprint/10108823/",
+      "accessed_at": "2026-10-10"
     }
   ],
   "interactions": [
     {
       "type": "QCM",
       "difficulty": 3,
-      "prompt": "Chez Brecht, à quoi sert principalement la distanciation ?",
+      "prompt": "Au théâtre, pourquoi Bertolt Brecht voulait-il parfois casser l’illusion du spectacle ?",
       "options": [
         {
           "id": "a",
@@ -68,23 +68,23 @@
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "La distanciation rend les procédés visibles afin de soutenir une réflexion critique sur les rapports sociaux.",
+      "correction": "Pour inviter le public à réfléchir aux situations sociales montrées sur scène plutôt qu’à seulement s’identifier aux personnages.",
       "slug": "brecht-distanciation-theatrale-qcm"
     },
     {
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Chez Brecht, des chansons ou des panneaux peuvent rappeler au public qu’il assiste à une représentation.",
+      "prompt": "Chez Brecht, une chanson ou un panneau sur scène peut rappeler au public qu’il regarde une pièce.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Ces procédés peuvent rappeler le caractère construit du spectacle et inviter le public à réfléchir.",
+      "correction": "Vrai. Ces procédés interrompent l’illusion théâtrale et encouragent le regard critique.",
       "slug": "brecht-distanciation-theatrale-vf"
     },
     {
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel dramaturge est associé à l’effet de distanciation dans le théâtre épique ?",
+      "prompt": "Quel dramaturge allemand est connu pour son « effet de distanciation » au théâtre ?",
       "solution": {
         "accepted_answers": [
           "Bertolt Brecht",
@@ -92,7 +92,7 @@
         ],
         "answer_kind": "name"
       },
-      "correction": "Réponse attendue : Bertolt Brecht. Bertolt Brecht (1898–1956) développe une pratique théâtrale souvent associée à l'effet de distanciation, traduit aussi par « effet d'étrangeté ». Plutôt que de faire oublier au public qu'il assiste à une représentation, la mise en scène peut rendre visibles les procédés théâtraux : chansons, commentaires, pancartes, interruptions, changements de rôle ou adresse directe aux spectateurs. Ces techniques ne visent pas simplement à rendre l'histoire froide ; elles cherchent à transformer l'émotion en observation critique et à montrer que les situations sociales sont historiques, donc susceptibles de changer. Les productions de Brecht ont varié, et la distanciation n'est pas une recette identique dans toutes ses pièces.",
+      "correction": "Bertolt Brecht. Son théâtre invite le spectateur à observer et à questionner les comportements représentés.",
       "slug": "brecht-distanciation-theatrale-reponse-courte"
     }
   ],

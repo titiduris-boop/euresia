@@ -33,45 +33,45 @@
       "slug": "pacifique-plus-grand-bassin-oceanique-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quelle comparaison décrit correctement la superficie du Pacifique ?",
+      "prompt": "Quelle affirmation est juste à propos de la taille de l’océan Pacifique ?",
       "options": [
         {
           "id": "a",
-          "text": "Son bassin est plus vaste que les terres émergées de tous les continents réunis"
+          "text": "Sa superficie dépasse celle des terres émergées réunies"
         },
         {
           "id": "b",
-          "text": "Il couvre moins de 10 % de la surface terrestre"
+          "text": "Il couvre moins d’un dixième de la surface de la Terre"
         },
         {
           "id": "c",
-          "text": "Il est le plus petit des bassins océaniques"
+          "text": "Il est moins vaste que l’Atlantique"
         },
         {
           "id": "d",
-          "text": "Il est limité à l’hémisphère Sud"
+          "text": "Il se trouve uniquement au sud de l’équateur"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "La NOAA indique que le bassin pacifique dépasse en superficie l’ensemble des terres émergées des continents."
+      "correction": "Sa superficie dépasse celle de toutes les terres émergées réunies. Le Pacifique est le plus vaste bassin océanique du globe."
     },
     {
       "slug": "pacifique-plus-grand-bassin-oceanique-vf",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Le Pacifique couvre plus de 30 % de la surface de la Terre.",
+      "prompt": "L’océan Pacifique s’étend à la fois au nord et au sud de l’équateur.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. La NOAA estime sa couverture à plus de 30 % de la surface terrestre."
+      "correction": "Vrai. Il s’étire sur les deux hémisphères, de l’Asie et de l’Océanie vers les Amériques."
     },
     {
       "slug": "pacifique-plus-grand-bassin-oceanique-short",
       "type": "SHORT_ANSWER",
       "difficulty": 2,
-      "prompt": "Quel est le plus vaste bassin océanique de la Terre ?",
+      "prompt": "Quel océan sépare notamment le Japon de la côte ouest des États-Unis ?",
       "solution": {
         "accepted_answers": [
           "océan Pacifique",
@@ -79,7 +79,7 @@
           "Pacifique"
         ]
       },
-      "correction": "Le Pacifique est le plus vaste bassin océanique."
+      "correction": "Le Pacifique. C’est aussi le plus grand bassin océanique de la planète."
     }
   ],
   "editorial_review": {

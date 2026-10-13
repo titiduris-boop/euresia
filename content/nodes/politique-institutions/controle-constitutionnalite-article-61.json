@@ -31,7 +31,7 @@
       "slug": "article61-moment-qcm",
       "type": "QCM",
       "difficulty": 4,
-      "prompt": "Selon l’article 61 de la Constitution, à quel moment le Conseil constitutionnel examine-t-il une loi qui lui est soumise ?",
+      "prompt": "Une loi vient d’être votée. Dans le contrôle prévu par l’article 61, quand peut-elle être examinée par le Conseil constitutionnel ?",
       "options": [
         {
           "id": "a",
@@ -39,7 +39,7 @@
         },
         {
           "id": "b",
-          "text": "Uniquement dix ans après son entrée en vigueur"
+          "text": "Après sa promulgation, à l’occasion d’un procès"
         },
         {
           "id": "c",
@@ -47,36 +47,36 @@
         },
         {
           "id": "d",
-          "text": "Après chaque élection municipale"
+          "text": "Uniquement après sa première application"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Le contrôle de l'article 61 intervient avant la promulgation de la loi, d'où son caractère de contrôle a priori."
+      "correction": "Avant sa promulgation. Ce contrôle intervient avant que le Président donne à la loi son caractère exécutoire."
     },
     {
       "slug": "article61-60-deputes-vf",
       "type": "TRUE_FALSE",
       "difficulty": 4,
-      "prompt": "Soixante députés ou soixante sénateurs peuvent saisir le Conseil constitutionnel d'une loi avant sa promulgation.",
+      "prompt": "Même sans être majoritaires, 60 députés ou 60 sénateurs peuvent demander le contrôle constitutionnel d’une loi avant sa promulgation.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. L'article 61 prévoit notamment cette possibilité de saisine, aux côtés d'autres autorités constitutionnelles."
+      "correction": "Vrai. L’article 61 permet cette saisine, notamment pour donner à l’opposition un moyen de faire contrôler une loi."
     },
     {
       "slug": "article61-institution-short",
       "type": "SHORT_ANSWER",
       "difficulty": 4,
-      "prompt": "Quelle institution vérifie qu’une loi respecte la Constitution dans le cadre de l’article 61 ?",
+      "prompt": "Des parlementaires estiment qu’une loi votée porte atteinte à la Constitution. À quelle institution peuvent-ils la soumettre avant sa promulgation ?",
       "solution": {
         "accepted_answers": [
           "Conseil constitutionnel",
           "le Conseil constitutionnel"
         ]
       },
-      "correction": "C'est le Conseil constitutionnel qui exerce le contrôle prévu par l'article 61."
+      "correction": "Le Conseil constitutionnel. Il vérifie la conformité du texte aux normes constitutionnelles."
     }
   ],
   "key_points": [

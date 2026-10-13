@@ -32,7 +32,7 @@
       "slug": "cycle-carbone-reservoirs-terre-qcm",
       "type": "QCM",
       "difficulty": 4,
-      "prompt": "Quel processus fait entrer du carbone atmosphérique dans la matière des plantes ?",
+      "prompt": "Par quelle activité un arbre incorpore-t-il du carbone de l’air dans sa matière ?",
       "options": [
         {
           "id": "a",
@@ -40,43 +40,46 @@
         },
         {
           "id": "b",
-          "text": "La sédimentation seule"
+          "text": "La respiration"
         },
         {
           "id": "c",
-          "text": "La marée"
+          "text": "La combustion"
         },
         {
           "id": "d",
-          "text": "La cristallisation du sel"
+          "text": "L’évaporation"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Les plantes captent du dioxyde de carbone au cours de la photosynthèse."
+      "correction": "La photosynthèse. L’arbre utilise du dioxyde de carbone pour fabriquer des molécules organiques grâce à la lumière."
     },
     {
       "slug": "cycle-carbone-reservoirs-terre-vf",
       "type": "TRUE_FALSE",
       "difficulty": 4,
-      "prompt": "Le carbone circule à des vitesses différentes dans les cycles rapide et lent.",
+      "prompt": "Le carbone peut circuler rapidement entre l’air et les êtres vivants, mais rester bien plus longtemps dans certaines roches.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Les transferts biologiques rapides diffèrent des processus géologiques très lents."
+      "correction": "Vrai. Le cycle du carbone associe des échanges rapides et des processus géologiques beaucoup plus lents."
     },
     {
       "slug": "cycle-carbone-reservoirs-terre-short",
       "type": "SHORT_ANSWER",
       "difficulty": 4,
-      "prompt": "Comment s’appelle l’ensemble des échanges de carbone entre les réservoirs de la Terre ?",
+      "prompt": "Quel nom donne-t-on aux échanges qui font passer le carbone entre l’atmosphère, les océans, les êtres vivants et les roches ?",
       "solution": {
         "accepted_answers": [
-          "cycle du carbone"
+          "cycle du carbone",
+          "le cycle du carbone",
+          "cycle biogéochimique du carbone",
+          "le cycle biogéochimique du carbone"
         ]
       },
-      "correction": "On appelle cela le cycle du carbone, qui relie plusieurs réservoirs terrestres."
+      "correction": "Le cycle du carbone. Ces différents réservoirs stockent du carbone et en échangent à des rythmes très variés."
     }
   ],
   "editorial_review": {

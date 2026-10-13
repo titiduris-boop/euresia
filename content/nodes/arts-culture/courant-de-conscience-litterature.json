@@ -31,7 +31,7 @@
       "slug": "courant-conscience-definition-qcm",
       "type": "QCM",
       "difficulty": 3,
-      "prompt": "En littérature, que cherche à représenter le courant de conscience ?",
+      "prompt": "En littérature, quelle technique permet au lecteur de suivre les pensées d’un personnage presque en direct ?",
       "options": [
         {
           "id": "a",
@@ -53,31 +53,31 @@
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Le courant de conscience cherche à représenter le flux des pensées, perceptions et associations d'un personnage, souvent de façon moins ordonnée qu'un récit classique."
+      "correction": "Le courant de conscience restitue sensations, souvenirs et associations d’idées sans toujours suivre un récit bien ordonné."
     },
     {
       "slug": "courant-conscience-modernisme-vf",
       "type": "TRUE_FALSE",
       "difficulty": 4,
-      "prompt": "Le courant de conscience est fortement associé à la littérature moderniste du XXe siècle.",
+      "prompt": "Le courant de conscience est une technique particulièrement associée aux écrivains modernistes du XXe siècle.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Cette technique est notamment associée à des écrivains modernistes comme James Joyce et Virginia Woolf, qui explorent intensément la vie intérieure."
+      "correction": "Vrai. Virginia Woolf et James Joyce l’ont utilisée pour explorer la vie intérieure de leurs personnages."
     },
     {
       "slug": "courant-conscience-woolf-short",
       "type": "SHORT_ANSWER",
       "difficulty": 4,
-      "prompt": "Quelle romancière britannique, auteure de Mrs Dalloway, utilise souvent le courant de conscience ?",
+      "prompt": "Quelle écrivaine britannique a écrit Mrs Dalloway, célèbre pour sa manière de raconter les pensées ?",
       "solution": {
         "accepted_answers": [
-          "virginia woolf",
-          "woolf",
-          "virginia"
+          "Virginia Woolf",
+          "Woolf",
+          "Virginia"
         ]
       },
-      "correction": "Virginia Woolf est l'une des grandes figures associées au courant de conscience, notamment dans Mrs Dalloway et d'autres romans modernistes."
+      "correction": "Virginia Woolf. Ses romans plongent le lecteur dans les impressions et les souvenirs des personnages."
     }
   ],
   "key_points": [

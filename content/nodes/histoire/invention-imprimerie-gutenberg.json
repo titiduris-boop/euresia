@@ -31,52 +31,54 @@
       "slug": "gutenberg-innovation-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quelle innovation est particulièrement associée à Gutenberg en Europe au XVe siècle ?",
+      "prompt": "Quelle technique Gutenberg perfectionne-t-il en Europe au XVe siècle ?",
       "options": [
         {
           "id": "a",
-          "text": "Un système d'impression combinant caractères métalliques mobiles et presse"
+          "text": "L’impression avec des caractères métalliques mobiles et une presse"
         },
         {
           "id": "b",
-          "text": "L'invention du papier"
+          "text": "L’impression avec des planches de bois gravées pour chaque page"
         },
         {
           "id": "c",
-          "text": "La première écriture alphabétique"
+          "text": "La copie des textes à la main sur du parchemin"
         },
         {
           "id": "d",
-          "text": "La photographie"
+          "text": "La reproduction des textes par la photographie"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Gutenberg est associé en Europe à un système d'impression combinant notamment caractères métalliques mobiles, encre et presse, ce qui permet de reproduire les textes beaucoup plus rapidement."
+      "correction": "L’impression avec des caractères métalliques mobiles et une presse. Les lettres peuvent être réutilisées pour composer d’autres pages."
     },
     {
       "slug": "gutenberg-premiere-imprimerie-monde-vf",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Gutenberg est le premier humain de l'histoire à avoir utilisé une forme d'impression.",
+      "prompt": "Avant Gutenberg, aucune forme d’impression n’avait été utilisée dans le monde.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. Des techniques d'impression existaient déjà en Asie. L'importance de Gutenberg tient à la mise au point d'un système européen très efficace de caractères métalliques mobiles associé à la presse."
+      "correction": "Faux. Des techniques d’impression existaient déjà en Asie, notamment en Chine et en Corée."
     },
     {
       "slug": "gutenberg-ville-short",
       "type": "SHORT_ANSWER",
       "difficulty": 2,
-      "prompt": "Dans quelle ville allemande Gutenberg développe-t-il son système d'impression au XVe siècle ?",
+      "prompt": "Dans quelle ville allemande Gutenberg met-il au point son système d’impression ?",
       "solution": {
         "accepted_answers": [
           "Mayence",
-          "Mainz"
+          "Mainz",
+          "à Mayence",
+          "à Mainz"
         ]
       },
-      "correction": "Gutenberg travaille à Mayence, appelée Mainz en allemand. La ville devient un repère majeur de l'histoire européenne de l'imprimerie."
+      "correction": "Mayence, appelée Mainz en allemand. Son atelier y produit notamment une célèbre Bible au milieu du XVe siècle."
     }
   ],
   "key_points": [

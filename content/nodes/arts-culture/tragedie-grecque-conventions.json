@@ -46,7 +46,7 @@
     {
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quel rôle le chœur joue-t-il fréquemment dans la tragédie grecque ?",
+      "prompt": "Dans une tragédie grecque antique, quel rôle joue souvent le chœur sur scène ?",
       "options": [
         {
           "id": "a",
@@ -68,30 +68,32 @@
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Le chœur intervient par des chants qui réagissent à l’action et proposent souvent un commentaire sur les événements.",
+      "correction": "Il chante, réagit aux événements et aide le public à prendre du recul sur l’action.",
       "slug": "tragedie-grecque-conventions-qcm"
     },
     {
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Les tragédies grecques classiques sont souvent fondées sur des récits mythiques.",
+      "prompt": "Beaucoup de tragédies grecques classiques s’inspirent d’histoires de dieux et de héros mythologiques.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Les mythes fournissent une grande partie des personnages et des intrigues, même si les auteurs les réinterprètent.",
+      "correction": "Vrai. Les auteurs reprenaient ces récits pour poser des questions humaines et politiques.",
       "slug": "tragedie-grecque-conventions-vf"
     },
     {
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Dans quelle cité grecque la tragédie classique est-elle jouée lors des fêtes civiques et religieuses ?",
+      "prompt": "Dans quelle cité de Grèce antique les tragédies d’Eschyle, de Sophocle et d’Euripide étaient-elles jouées ?",
       "solution": {
         "accepted_answers": [
-          "Athènes"
+          "Athènes",
+          "à Athènes",
+          "Athenes"
         ],
         "answer_kind": "name"
       },
-      "correction": "Réponse attendue : Athènes. La tragédie atteint une forme majeure à Athènes au Ve siècle av. J.-C. dans le cadre des fêtes liées à Dionysos. Les pièces conservées d'Eschyle, Sophocle et Euripide mettent souvent en scène des personnages confrontés à des conflits de devoir, de pouvoir, de famille, de justice ou de destin. Le chœur chante et commente l'action, tandis que les acteurs interprètent les personnages. Les pièces suivent souvent une organisation comprenant prologue, entrée du chœur, épisodes, chants choraux et dénouement, mais cette structure n'est pas identique dans toutes les œuvres. Les intrigues s'appuient fréquemment sur les mythes, sans être de simples récits religieux : elles donnent lieu à des interprétations politiques et morales.",
+      "correction": "À Athènes, notamment lors des fêtes consacrées au dieu Dionysos.",
       "slug": "tragedie-grecque-conventions-reponse-courte"
     }
   ],

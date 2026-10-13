@@ -30,52 +30,55 @@
       "slug": "acides-bases-ph-echelle-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quel indicateur mesure l’acidité d’une solution aqueuse ?",
+      "prompt": "Quel indicateur permet de comparer l’acidité d’un jus de citron et celle de l’eau ?",
       "options": [
         {
           "id": "a",
-          "text": "pH"
+          "text": "Le pH"
         },
         {
           "id": "b",
-          "text": "Masse volumique"
+          "text": "La masse volumique"
         },
         {
           "id": "c",
-          "text": "Température"
+          "text": "La température"
         },
         {
           "id": "d",
-          "text": "Conductivité seule"
+          "text": "La conductivité seule"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Réponse attendue : pH. L’échelle de pH est logarithmique : une différence d’une unité correspond à un facteur dix dans l’activité des ions hydronium dans les conditions usuelles. Acides et bases se définissent plus largement par leur comportement chimique, notamment dans les réactions de transfert de proton."
+      "correction": "Le pH. À température identique, un pH plus bas correspond à une solution plus acide."
     },
     {
       "slug": "acides-bases-ph-echelle-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Le pH caractérise l’acidité d’une solution aqueuse.",
+      "prompt": "À 25 °C, une solution aqueuse de pH 7 est neutre.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. L’échelle de pH est logarithmique : une différence d’une unité correspond à un facteur dix dans l’activité des ions hydronium dans les conditions usuelles. Acides et bases se définissent plus largement par leur comportement chimique, notamment dans les réactions de transfert de proton."
+      "correction": "Vrai. À cette température, une solution acide a un pH inférieur à 7 et une solution basique, supérieur à 7."
     },
     {
       "slug": "acides-bases-ph-echelle-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment s’appelle l’indicateur qui caractérise l’acidité d’une solution aqueuse ?",
+      "prompt": "Quel sigle figure sur les bandelettes et les appareils utilisés pour mesurer l’acidité d’une solution aqueuse ?",
       "solution": {
         "accepted_answers": [
-          "pH"
+          "pH",
+          "le pH",
+          "potentiel hydrogène",
+          "ph"
         ],
         "answer_kind": "acronym"
       },
-      "correction": "Réponse attendue : pH. L’échelle de pH est logarithmique : une différence d’une unité correspond à un facteur dix dans l’activité des ions hydronium dans les conditions usuelles. Acides et bases se définissent plus largement par leur comportement chimique, notamment dans les réactions de transfert de proton."
+      "correction": "pH. Cet indicateur se rapporte aux ions hydrogène présents en solution."
     }
   ],
   "editorial_review": {

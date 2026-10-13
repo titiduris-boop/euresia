@@ -43,54 +43,63 @@
       "slug": "empire-romain-occident-476-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quel événement fait de 476 un repère conventionnel de la fin de l’Empire romain d’Occident ?",
+      "prompt": "Pourquoi l’année 476 sert-elle de repère à la fin de l’Empire romain d’Occident ?",
       "options": [
         {
           "id": "a",
-          "text": "La fondation de Rome"
+          "text": "Rome est fondée par Romulus"
         },
         {
           "id": "b",
-          "text": "La déposition de Romulus Augustule par Odoacre"
+          "text": "Odoacre dépose l’empereur Romulus Augustule"
         },
         {
           "id": "c",
-          "text": "La prise de Constantinople"
+          "text": "Les Ottomans prennent Constantinople"
         },
         {
           "id": "d",
-          "text": "Le couronnement de Charlemagne"
+          "text": "Charlemagne est couronné empereur"
         }
       ],
       "solution": {
         "correct_option_id": "b"
       },
-      "correction": "La déposition de Romulus Augustule sert de repère pour la fin politique de l’Empire d’Occident. Elle ne résume pas toutes les transformations de cette période."
+      "correction": "Odoacre dépose Romulus Augustule. Cette date résume une transformation politique qui s’étend sur plusieurs décennies."
     },
     {
       "slug": "empire-romain-occident-476-vf",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "En 476, la langue latine et tout héritage romain disparaissent immédiatement en Occident.",
+      "prompt": "Après 476, le latin cesse aussitôt d’être utilisé en Europe occidentale.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. Des héritages romains persistent. Une rupture du pouvoir politique ne supprime pas d’un coup une langue et une culture."
+      "correction": "Faux. Il reste utilisé pendant des siècles, notamment dans l’Église et les textes savants."
     },
     {
       "slug": "empire-romain-occident-476-short",
       "type": "SHORT_ANSWER",
       "difficulty": 2,
-      "prompt": "Après 476, quelle partie de l’Empire romain survit : l’Orient ou l’Occident ?",
+      "prompt": "Quelle moitié de l’Empire romain continue d’exister après 476 : l’Orient ou l’Occident ?",
       "solution": {
         "accepted_answers": [
           "Orient",
           "l’Orient",
           "Empire romain d’Orient",
-          "l’Empire romain d’Orient"
+          "l’Empire romain d’Orient",
+          "Empire d’Orient",
+          "l’Empire d’Orient",
+          "Empire byzantin",
+          "l’Empire byzantin",
+          "Byzance",
+          "la partie orientale",
+          "la moitié orientale",
+          "l’Est",
+          "Est"
         ]
       },
-      "correction": "L’Empire d’Orient survit. La date de 476 concerne conventionnellement la fin de l’Empire d’Occident."
+      "correction": "L’Orient. Cet empire, dont la capitale est Constantinople, est aujourd’hui appelé Empire byzantin."
     }
   ]
 }

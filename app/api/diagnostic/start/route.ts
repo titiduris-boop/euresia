@@ -20,6 +20,7 @@ import { excludeDiagnosticKnowledgeV1_6, type DiagnosticKnowledgeReferenceV1_6 }
 import { loadUserDiagnosticReservationsV1_6 } from "@/lib/learning/diagnostic-history-exclusions-v1-6";
 import { KNOWLEDGE_EQUIVALENCE_VERSION } from "@/lib/learning/knowledge-equivalence-registry-v1-6";
 import { prepareAnalysisV1_6, DiagnosticUnavailableV1_6, repairDiagnosticCompletionV1_6 } from "@/lib/learning/diagnostic-two-stage-v1-6";
+import { contentVersioningEnabledV2, resolveQuestionVersionV2 } from "@/lib/learning/content-version-v2";
 
 
 function withServerTiming(response: NextResponse, startedAt: number) {
@@ -228,6 +229,7 @@ async function legacyPOST() {
         );
       }
 
+      const version = contentVersioningEnabledV2() ? await resolveQuestionVersionV2(admin,user.id,pendingItem.interaction_id,{diagnosticRunId:diagnosticRun.id}) : null;
       return withServerTiming(NextResponse.json({
         diagnosticRunId:
           diagnosticRun.id,
@@ -261,7 +263,7 @@ async function legacyPOST() {
           selectionReason:
             pendingItem.selection_reason,
 
-          interaction,
+          interaction: version ? { ...interaction, prompt: version.prompt, public_payload: version.public_payload, base_difficulty: version.base_difficulty } : interaction,
         },
       }), startedAt);
     };
@@ -626,7 +628,9 @@ async function legacyPOST() {
     // =====================================================
 
     const diagnosticItem = insertedItems[0];
-    const selectedInteraction = planned[0].interaction;
+    const initialInteraction = planned[0].interaction;
+    const version = contentVersioningEnabledV2() ? await resolveQuestionVersionV2(admin,user.id,initialInteraction.id,{diagnosticRunId:diagnosticRun.id}) : null;
+    const selectedInteraction = version ? {...initialInteraction,prompt:version.prompt,public_payload:version.public_payload,base_difficulty:version.base_difficulty} : initialInteraction;
     return withServerTiming(NextResponse.json({
       diagnosticRunId:
         diagnosticRun.id,

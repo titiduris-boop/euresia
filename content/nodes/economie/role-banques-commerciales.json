@@ -46,52 +46,55 @@
     {
       "type": "QCM",
       "difficulty": 3,
-      "prompt": "Que se passe-t-il généralement quand une banque commerciale accorde un nouveau prêt ?",
+      "prompt": "Quand une banque accorde un prêt pour acheter une voiture, que se passe-t-il généralement sur les comptes ?",
       "options": [
         {
           "id": "a",
-          "text": "Elle inscrit un prêt à son actif et crée simultanément un dépôt au passif"
+          "text": "Elle enregistre un prêt et crédite un compte du montant accordé"
         },
         {
           "id": "b",
-          "text": "Elle crée uniquement des billets imprimés par elle-même"
+          "text": "Elle imprime directement des billets dans ses bureaux"
         },
         {
           "id": "c",
-          "text": "Elle transfère obligatoirement la totalité d’un dépôt existant sans autre écriture"
+          "text": "Elle efface automatiquement la dette du client"
         },
         {
           "id": "d",
-          "text": "Elle supprime la dette de l’emprunteur"
+          "text": "Elle doit nécessairement vendre une action à chaque prêt"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "L’octroi du crédit se traduit généralement par une créance à l’actif de la banque et un dépôt au passif, qui constitue de la monnaie scripturale.",
+      "correction": "La banque enregistre une créance et crée un dépôt correspondant au prêt. Elle ne fabrique pas elle-même des billets.",
       "slug": "role-banques-commerciales-qcm"
     },
     {
       "type": "TRUE_FALSE",
       "difficulty": 3,
-      "prompt": "Une banque peut accorder des crédits sans aucune limite dès lors qu’elle crée des dépôts.",
+      "prompt": "Une banque peut accorder autant de crédits qu’elle le souhaite, sans limite financière ni réglementaire.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. Le risque de crédit, les fonds propres, la liquidité, le financement, la demande et la réglementation limitent les prêts.",
+      "correction": "Faux. Les risques, les fonds propres, la liquidité et la réglementation limitent les prêts.",
       "slug": "role-banques-commerciales-vf"
     },
     {
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Lorsqu’un prêt bancaire crée un dépôt, quel mécanisme monétaire est à l’œuvre ?",
+      "prompt": "Comment appelle-t-on la création de monnaie qui peut accompagner l’octroi d’un prêt bancaire ?",
       "solution": {
         "accepted_answers": [
-          "Création monétaire"
+          "création monétaire",
+          "la création monétaire",
+          "création de monnaie",
+          "création monétaire bancaire"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Création monétaire. Une banque commerciale tient des comptes, permet les paiements, collecte des dépôts et accorde des prêts aux ménages, aux entreprises ou aux administrations selon son statut et les règles applicables. Lorsqu'une banque accorde un crédit, elle inscrit généralement simultanément une créance à son actif et un dépôt au passif : ce dépôt constitue de la monnaie scripturale. La capacité de prêter n'est pas illimitée. Elle dépend notamment de la solvabilité des emprunteurs, des fonds propres réglementaires, de la liquidité, du coût du financement, du risque et de la politique monétaire. Les banques règlent aussi leurs paiements entre elles en utilisant des réserves et des infrastructures de règlement. Les dépôts bancaires ne sont donc pas simplement un stock fixe de billets que la banque prête ensuite intégralement.",
+      "correction": "C’est la création monétaire. Un crédit peut faire apparaître un dépôt utilisable pour les paiements.",
       "slug": "role-banques-commerciales-reponse-courte"
     }
   ],

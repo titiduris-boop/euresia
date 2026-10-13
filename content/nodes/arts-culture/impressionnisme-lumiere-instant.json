@@ -31,7 +31,7 @@
       "slug": "impressionnisme-caracteristique-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quelle caractéristique est particulièrement associée à l’impressionnisme ?",
+      "prompt": "Quelle manière de peindre associe-t-on souvent aux impressionnistes, comme Monet ?",
       "options": [
         {
           "id": "a",
@@ -53,31 +53,30 @@
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Les impressionnistes utilisent souvent une touche visible et libre et cherchent à saisir les effets changeants de la lumière et de la couleur."
+      "correction": "Des touches visibles et une attention aux effets de lumière. Les peintres cherchent notamment à saisir les variations de lumière et l’impression d’un instant."
     },
     {
       "slug": "impressionnisme-academique-vf",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Les impressionnistes cherchent généralement à suivre strictement les conventions de la peinture académique.",
+      "prompt": "Les impressionnistes ont cherché à respecter scrupuleusement toutes les règles de la peinture académique.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. Les impressionnistes s'écartent de nombreuses conventions académiques, notamment par leur touche libre, leurs sujets modernes et leur traitement de la lumière."
+      "correction": "Faux. Ils ont renouvelé les sujets, les couleurs et la manière de poser la peinture."
     },
     {
       "slug": "impressionnisme-mouvement-short",
       "type": "SHORT_ANSWER",
       "difficulty": 2,
-      "prompt": "Quel mouvement pictural du XIXe siècle est notamment associé à Monet, Renoir, Morisot et Pissarro ?",
+      "prompt": "Quel peintre a réalisé Impression, soleil levant, tableau qui a donné son nom à l’impressionnisme ?",
       "solution": {
         "accepted_answers": [
-          "impressionnisme",
-          "l'impressionnisme",
-          "l impressionnisme"
+          "Claude Monet",
+          "Monet"
         ]
       },
-      "correction": "Il s'agit de l'impressionnisme, mouvement qui se développe en France et renouvelle notamment le traitement de la lumière, de la couleur et de l'instant."
+      "correction": "Claude Monet. Le titre de cette toile a inspiré le nom du mouvement."
     }
   ],
   "key_points": [

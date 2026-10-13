@@ -30,53 +30,55 @@
       "slug": "selection-naturelle-evolution-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quel mécanisme peut changer au hasard la fréquence des allèles, surtout dans une petite population ?",
+      "prompt": "Dans une petite population, certaines versions de gènes deviennent plus fréquentes par simple hasard. Quel phénomène est à l’œuvre ?",
       "options": [
         {
           "id": "a",
-          "text": "Dérive génétique"
+          "text": "La dérive génétique"
         },
         {
           "id": "b",
-          "text": "Photosynthèse"
+          "text": "La sélection naturelle"
         },
         {
           "id": "c",
-          "text": "Méiose"
+          "text": "La sélection artificielle"
         },
         {
           "id": "d",
-          "text": "Sélection artificielle uniquement"
+          "text": "La photosynthèse"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Réponse attendue : Dérive génétique. La sélection naturelle dépend de différences de survie et de reproduction associées à des caractères héritables. La dérive génétique est un changement aléatoire de fréquence des allèles, particulièrement sensible dans de petites populations ; elle n'implique pas qu'une variante donne un avantage adaptatif."
+      "correction": "La dérive génétique. Elle peut modifier une population sans que ces versions apportent un avantage."
     },
     {
       "slug": "selection-naturelle-evolution-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Tous les changements de fréquence des allèles sont forcément dus à une sélection naturelle favorable.",
+      "prompt": "Si une version d’un gène devient plus fréquente, cela prouve qu’elle apporte un avantage de survie.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. La sélection naturelle dépend de différences de survie et de reproduction associées à des caractères héritables. La dérive génétique est un changement aléatoire de fréquence des allèles, particulièrement sensible dans de petites populations ; elle n'implique pas qu'une variante donne un avantage adaptatif."
+      "correction": "Faux. Le hasard peut aussi changer la fréquence des versions d’un gène, en particulier dans de petites populations."
     },
     {
       "slug": "selection-naturelle-evolution-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment s’appelle le mécanisme qui change au hasard la fréquence des allèles ?",
+      "prompt": "Une catastrophe élimine au hasard une partie des individus et change les fréquences des gènes parmi les survivants. Comment appelle-t-on cette évolution due au hasard ?",
       "solution": {
         "accepted_answers": [
           "Dérive génétique",
-          "La dérive génétique"
+          "La dérive génétique",
+          "dérive",
+          "la dérive"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Dérive génétique. La sélection naturelle dépend de différences de survie et de reproduction associées à des caractères héritables. La dérive génétique est un changement aléatoire de fréquence des allèles, particulièrement sensible dans de petites populations ; elle n'implique pas qu'une variante donne un avantage adaptatif."
+      "correction": "La dérive génétique. Un tel changement peut se produire sans sélection d’un caractère avantageux."
     }
   ],
   "editorial_review": {

@@ -35,52 +35,54 @@
       "slug": "routes-soie-echanges-eurasiens-qcm",
       "type": "QCM",
       "difficulty": 3,
-      "prompt": "Quelle description correspond le mieux aux routes de la soie ?",
+      "prompt": "Les « routes de la soie » formaient-elles une seule route ou un ensemble d’itinéraires ?",
       "options": [
         {
           "id": "a",
-          "text": "Un réseau changeant de voies terrestres et maritimes"
+          "text": "Un réseau de routes terrestres et maritimes"
         },
         {
           "id": "b",
-          "text": "Une route unique réservée aux armées romaines"
+          "text": "Une seule route pavée de la Chine à Rome"
         },
         {
           "id": "c",
-          "text": "Un canal construit entre la Chine et la Méditerranée"
+          "text": "Un réseau de canaux reliant les capitales d’Asie"
         },
         {
           "id": "d",
-          "text": "Une ligne de chemin de fer du XIXe siècle"
+          "text": "Une voie ferrée reliant la Chine à l’Europe"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "L’UNESCO décrit des réseaux de voies terrestres et maritimes connectés et transformés dans le temps."
+      "correction": "Un ensemble d’itinéraires terrestres et maritimes. Les trajets changeaient selon les époques et les échanges."
     },
     {
       "slug": "routes-soie-echanges-eurasiens-vf",
       "type": "TRUE_FALSE",
       "difficulty": 3,
-      "prompt": "Les routes de la soie ont aussi favorisé la circulation de savoirs, de croyances et de techniques.",
+      "prompt": "Des croyances et des techniques circulaient aussi sur les routes de la soie.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. La transmission culturelle et intellectuelle accompagnait les échanges de marchandises."
+      "correction": "Vrai. Les rencontres entre voyageurs favorisaient les échanges d’idées autant que ceux de marchandises."
     },
     {
       "slug": "routes-soie-echanges-eurasiens-short",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Pourquoi le pluriel « routes de la soie » est-il plus juste que l’idée d’une route unique ?",
+      "prompt": "De quel pays vient à l’origine la soie qui a donné son nom à ces routes commerciales ?",
       "solution": {
         "accepted_answers": [
-          "car il s’agissait d’un réseau de routes",
-          "parce qu’il s’agissait d’un réseau de routes"
+          "Chine",
+          "la Chine",
+          "de Chine",
+          "de la Chine"
         ]
       },
-      "correction": "Les itinéraires formaient un réseau terrestre et maritime, utilisé de façons diverses selon les périodes."
+      "correction": "La Chine. Ce tissu précieux devient l’un des produits emblématiques des échanges à travers l’Eurasie."
     }
   ],
   "editorial_review": {

@@ -1,0 +1,30 @@
+{
+  "commit": "34ecad6dd1621b085c9de007e760f033177d924a",
+  "hostedDatabaseWrites": 0,
+  "checks": [
+    "Public route /",
+    "Public route /mentions-legales",
+    "Public route /confidentialite",
+    "Public route /auth/login",
+    "Browser signup creates isolated auth user",
+    "Browser public username claim",
+    "Browser password login",
+    "Browser onboarding saved through API",
+    "Ten browser diagnostic questions: V2 prompts, grading, corrections, completion",
+    "Browser mission: QCM / true-false / short answer; V2 attempt pinning and XP",
+    "Browser daily challenge: seven answers, correction and V2 snapshot",
+    "Browser friendship request and acceptance",
+    "Browser badge celebration: knowledge-10",
+    "Browser badge celebration: duel-1",
+    "Browser duel: invitation, acceptance, twenty graded answers and correction",
+    "Authenticated route /jeu",
+    "Authenticated route /jeu/profil",
+    "Authenticated route /jeu/amis",
+    "Authenticated route /jeu/duels",
+    "Mobile authenticated layout without horizontal overflow"
+  ],
+  "status": "PASS",
+  "headCommit": "50c533a67a64f0e9d567097127b412df3fafc82e",
+  "runUrl": "https://github.com/titiduris-boop/euresia/actions/runs/38408667073",
+  "runtimeTreeSha256": "e025e400baacf363de78163b1d40b41ddcb0e2a6c06fddfd06fc429e8ad3ab01"
+}

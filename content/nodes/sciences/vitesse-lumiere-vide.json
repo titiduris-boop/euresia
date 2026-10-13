@@ -39,52 +39,54 @@
       "slug": "vitesse-lumiere-vide-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quel ordre de grandeur correspond à la vitesse de la lumière dans le vide ?",
+      "prompt": "Dans le vide, quelle distance la lumière parcourt-elle en une seconde, à peu près ?",
       "options": [
         {
           "id": "a",
-          "text": "300 000 mètres par seconde"
+          "text": "300 000 mètres"
         },
         {
           "id": "b",
-          "text": "300 000 kilomètres par seconde"
+          "text": "300 000 kilomètres"
         },
         {
           "id": "c",
-          "text": "300 000 kilomètres par heure"
+          "text": "300 kilomètres"
         },
         {
           "id": "d",
-          "text": "300 kilomètres par heure"
+          "text": "30 kilomètres"
         }
       ],
       "solution": {
         "correct_option_id": "b"
       },
-      "correction": "299 792 458 m/s correspondent à environ 300 000 km/s : il faut distinguer mètres et kilomètres."
+      "correction": "300 000 kilomètres. Sa vitesse exacte est de 299 792 458 mètres par seconde."
     },
     {
       "slug": "vitesse-lumiere-vide-vf",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Dans le Système international, la valeur de la vitesse de la lumière dans le vide est révisée chaque année.",
+      "prompt": "La valeur de référence de la vitesse de la lumière dans le vide est changée tous les ans pour définir les unités.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. La valeur de c est fixée exactement dans le SI ; elle intervient dans la définition du mètre."
+      "correction": "Faux. Sa valeur numérique est fixée exactement dans le Système international."
     },
     {
       "slug": "vitesse-lumiere-vide-short",
       "type": "SHORT_ANSWER",
       "difficulty": 2,
-      "prompt": "Quelle unité de longueur du Système international est définie à partir de la vitesse de la lumière et de la seconde ?",
+      "prompt": "Quelle unité de longueur, utilisée pour mesurer la taille d’une pièce, est définie grâce à la vitesse de la lumière ? Donnez son nom en toutes lettres.",
       "solution": {
         "accepted_answers": [
           "mètre",
-          "le mètre"
+          "le mètre",
+          "un mètre",
+          "mètre SI"
         ]
       },
-      "correction": "Le mètre est défini en fixant la valeur de c, exprimée en mètres par seconde, à 299 792 458."
+      "correction": "Le mètre. Sa définition repose sur la distance parcourue par la lumière dans le vide pendant une fraction précise de seconde."
     }
   ]
 }

@@ -34,7 +34,7 @@
     {
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quel personnage de Molière est connu pour son avarice ?",
+      "prompt": "Quel personnage de Molière est célèbre pour son obsession de l’argent ?",
       "options": [
         {
           "id": "a",
@@ -56,30 +56,33 @@
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Harpagon est le personnage central de L’Avare, dont l’avarice organise de nombreux conflits comiques.",
+      "correction": "Harpagon, le héros de L’Avare. Son avarice entraîne de nombreuses situations comiques.",
       "slug": "moliere-comedie-caractere-qcm"
     },
     {
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Dans une comédie de caractère, un défaut exagéré peut devenir la principale source du comique.",
+      "prompt": "Dans les comédies de Molière, exagérer un défaut de caractère peut faire rire tout en critiquant la société.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. L’exagération d’un défaut ou d’une obsession rend les comportements du personnage comiques et conflictuels.",
+      "correction": "Vrai. L’avarice, l’hypocrisie ou la vanité deviennent des ressorts comiques.",
       "slug": "moliere-comedie-caractere-vf"
     },
     {
       "type": "SHORT_ANSWER",
       "difficulty": 2,
-      "prompt": "Dans L’Avare de Molière, quel défaut domine Harpagon ?",
+      "prompt": "Quel défaut donne son titre à la pièce de Molière dont Harpagon est le personnage principal ?",
       "solution": {
         "accepted_answers": [
-          "Avarice"
+          "avarice",
+          "l’avarice",
+          "avare",
+          "être avare"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Avarice. Dans le théâtre de Molière, certains personnages sont dominés par une tendance poussée à l'excès : l'avarice d'Harpagon dans L'Avare, l'hypocondrie d'Argan dans Le Malade imaginaire ou la crédulité et la vanité de personnages divers. Le rire naît de la répétition, de la disproportion entre l'obsession et la situation, et du décalage entre ce que le personnage croit être et ce que le public observe. Les pièces de Molière mêlent souvent plusieurs procédés — satire sociale, comédie d'intrigue, farce et comédie de caractère — : il ne faut donc pas enfermer chaque pièce dans une seule catégorie rigide.",
+      "correction": "L’avarice. Harpagon préfère son argent au bonheur de ceux qui l’entourent.",
       "slug": "moliere-comedie-caractere-reponse-courte"
     }
   ],

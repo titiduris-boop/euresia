@@ -36,17 +36,17 @@
       "accessed_at": "2026-10-09"
     },
     {
-      "title": "The Divine Comedy",
-      "publisher": "World History Encyclopedia",
-      "url": "https://www.worldhistory.org/Divine_Comedy/",
-      "accessed_at": "2026-10-09"
+      "title": "Dante Alighieri - Biography and Divine Comedy",
+      "publisher": "Poetry Foundation",
+      "url": "https://www.poetryfoundation.org/poets/dante-alighieri",
+      "accessed_at": "2026-10-10"
     }
   ],
   "interactions": [
     {
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quelles sont les trois parties de la Divine Comédie ?",
+      "prompt": "Dans quels trois mondes imaginaires Dante voyage-t-il dans la Divine Comédie ?",
       "options": [
         {
           "id": "a",
@@ -68,23 +68,23 @@
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Le voyage de Dante traverse l’Enfer, le Purgatoire et le Paradis.",
+      "correction": "À travers l’Enfer, le Purgatoire et le Paradis, au cours d’un voyage poétique et spirituel.",
       "slug": "dante-divine-comedie-qcm"
     },
     {
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "La Divine Comédie est écrite dans la langue courante de Florence, plutôt qu’en latin.",
+      "prompt": "Dante a écrit la Divine Comédie dans une langue italienne de son époque, plutôt qu’en latin.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Le choix de la langue vernaculaire a contribué à l’importance de Dante dans l’histoire littéraire italienne.",
+      "correction": "Vrai. Ce choix a contribué à la place majeure de son œuvre dans l’histoire de la langue italienne.",
       "slug": "dante-divine-comedie-vf"
     },
     {
       "type": "SHORT_ANSWER",
       "difficulty": 2,
-      "prompt": "Qui est l’auteur de la Divine Comédie ?",
+      "prompt": "Quel poète italien est l’auteur de la Divine Comédie ?",
       "solution": {
         "accepted_answers": [
           "Dante Alighieri",
@@ -92,7 +92,7 @@
         ],
         "answer_kind": "name"
       },
-      "correction": "Réponse attendue : Dante Alighieri. Dante Alighieri compose la Commedia au début du XIVe siècle, probablement durant ses années d'exil, et meurt en 1321. Le narrateur raconte un voyage guidé d'abord par Virgile, puis par Béatrice et d'autres figures, à travers trois royaumes de l'au-delà : Inferno, Purgatorio et Paradiso. Le texte associe une architecture imaginaire précise à des références bibliques, classiques, philosophiques et politiques. Écrit en langue vernaculaire florentine plutôt qu'en latin, il contribue au prestige littéraire de cette langue. L'adjectif « divine » s'est imposé dans la tradition postérieure : le titre de l'œuvre est simplement Commedia dans le texte de Dante.",
+      "correction": "Dante Alighieri. Son grand poème a été écrit au début du XIVe siècle.",
       "slug": "dante-divine-comedie-reponse-courte"
     }
   ],

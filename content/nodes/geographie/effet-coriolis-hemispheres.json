@@ -30,7 +30,7 @@
       "slug": "effet-coriolis-hemispheres-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Dans l’hémisphère Sud, vers quel côté du mouvement Coriolis dévie-t-il généralement les déplacements ?",
+      "prompt": "Dans l’hémisphère Sud, de quel côté la rotation terrestre dévie-t-elle les grands mouvements d’air ?",
       "options": [
         {
           "id": "a",
@@ -52,30 +52,33 @@
       "solution": {
         "correct_option_id": "b"
       },
-      "correction": "Réponse attendue : Gauche. L'effet de Coriolis intervient dans les mouvements atmosphériques et océaniques, sans déterminer seul la direction des vents."
+      "correction": "Vers la gauche de leur trajectoire. C’est un effet de la rotation de la Terre."
     },
     {
       "slug": "effet-coriolis-hemispheres-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Coriolis dévie les déplacements du même côté dans les deux hémisphères.",
+      "prompt": "L’effet de Coriolis dévie les vents du même côté dans l’hémisphère Nord et dans l’hémisphère Sud.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. L'effet de Coriolis intervient dans les mouvements atmosphériques et océaniques, sans déterminer seul la direction des vents."
+      "correction": "Faux. La déviation se fait vers la droite dans le Nord et vers la gauche dans le Sud."
     },
     {
       "slug": "effet-coriolis-hemispheres-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "De quel côté sont déviés les déplacements par l'effet de Coriolis dans l'hémisphère Nord ?",
+      "prompt": "Dans l’hémisphère Nord, vers quel côté les grands mouvements d’air sont-ils déviés par l’effet de Coriolis ?",
       "solution": {
         "accepted_answers": [
-          "Droite"
+          "droite",
+          "à droite",
+          "vers la droite",
+          "la droite"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Droite. L'effet de Coriolis intervient dans les mouvements atmosphériques et océaniques, sans déterminer seul la direction des vents."
+      "correction": "Vers la droite. Cette déviation joue un rôle dans la circulation atmosphérique."
     }
   ],
   "editorial_review": {

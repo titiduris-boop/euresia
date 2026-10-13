@@ -20,22 +20,10 @@
   ],
   "sources": [
     {
-      "title": "Containerization",
-      "publisher": "Encyclopaedia Britannica",
-      "url": "https://www.britannica.com/technology/containerization",
-      "accessed_at": "2026-10-09"
-    },
-    {
-      "title": "The Box",
-      "publisher": "Princeton University Press",
-      "url": "https://press.princeton.edu/books/paperback/9780691136400/the-box",
-      "accessed_at": "2026-10-09"
-    },
-    {
-      "title": "Review of Maritime Transport",
-      "publisher": "UNCTAD",
-      "url": "https://unctad.org/topic/transport-and-trade-logistics/review-of-maritime-transport",
-      "accessed_at": "2026-10-09"
+      "title": "How Container Shipping Works",
+      "publisher": "World Shipping Council",
+      "url": "https://www.worldshipping.org/how-container-shipping-works",
+      "accessed_at": "2026-10-10"
     }
   ],
   "interactions": [
@@ -43,7 +31,7 @@
       "slug": "conteneurisation-commerce-mondial-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quel procédé utilise des unités de chargement standard pour transférer les marchandises entre navire, train et camion ?",
+      "prompt": "Comment transporte-t-on une même cargaison par bateau, train et camion sans devoir tout déballer à chaque étape ?",
       "options": [
         {
           "id": "a",
@@ -65,30 +53,33 @@
       "solution": {
         "correct_option_id": "b"
       },
-      "correction": "Réponse attendue : Conteneurisation. Un conteneur standard peut être déplacé sans décharger sa cargaison à chaque changement de mode de transport. Cette intermodalité accélère la manutention, améliore la sécurité de certaines marchandises et transforme les chaînes logistiques. Elle exige des ports et des infrastructures adaptés. Elle contribue à la mondialisation sans en être l’unique cause."
+      "correction": "Grâce aux conteneurs standardisés. Leur format facilite le chargement et les changements de transport."
     },
     {
       "slug": "conteneurisation-commerce-mondial-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Un conteneur facilite le passage des marchandises d’un mode de transport à un autre.",
+      "prompt": "Pour passer d’un navire à un camion, il faut toujours ouvrir un conteneur et vider sa marchandise.",
       "solution": {
-        "correct": true
+        "correct": false
       },
-      "correction": "Vrai. Un conteneur standard peut être déplacé sans décharger sa cargaison à chaque changement de mode de transport. Cette intermodalité accélère la manutention, améliore la sécurité de certaines marchandises et transforme les chaînes logistiques. Elle exige des ports et des infrastructures adaptés. Elle contribue à la mondialisation sans en être l’unique cause."
+      "correction": "Faux. Un conteneur peut rester fermé pendant les transferts, sauf contrôle ou nécessité particulière."
     },
     {
       "slug": "conteneurisation-commerce-mondial-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment appelle-t-on l’usage d’unités de chargement standard pour transférer les marchandises entre navire, train et camion ?",
+      "prompt": "Comment appelle-t-on le transport de marchandises passant du bateau au train ou au camion dans le même conteneur ?",
       "solution": {
         "accepted_answers": [
-          "Conteneurisation"
+          "transport intermodal",
+          "le transport intermodal",
+          "intermodalité",
+          "l’intermodalité"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Conteneurisation. Un conteneur standard peut être déplacé sans décharger sa cargaison à chaque changement de mode de transport. Cette intermodalité accélère la manutention, améliore la sécurité de certaines marchandises et transforme les chaînes logistiques. Elle exige des ports et des infrastructures adaptés. Elle contribue à la mondialisation sans en être l’unique cause."
+      "correction": "Le transport intermodal. Le conteneur change de véhicule, mais les produits restent à l’intérieur."
     }
   ],
   "editorial_review": {

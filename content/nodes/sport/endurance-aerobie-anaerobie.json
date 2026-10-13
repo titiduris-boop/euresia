@@ -30,52 +30,56 @@
       "slug": "endurance-aerobie-anaerobie-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quelle filière énergétique utilise l’oxygène et domine généralement pendant les efforts prolongés ?",
+      "prompt": "Lors d’une longue course à allure modérée, quel mode de production d’énergie est le plus sollicité ?",
       "options": [
         {
           "id": "a",
-          "text": "Filière anaérobie lactique"
+          "text": "La filière anaérobie lactique"
         },
         {
           "id": "b",
-          "text": "Filière anaérobie alactique"
+          "text": "La filière anaérobie alactique"
         },
         {
           "id": "c",
-          "text": "Filière aérobie"
+          "text": "La filière aérobie"
         },
         {
           "id": "d",
-          "text": "Aucune filière"
+          "text": "Aucune production d’énergie"
         }
       ],
       "solution": {
         "correct_option_id": "c"
       },
-      "correction": "Réponse attendue : Filière aérobie. La voie aérobie utilise l’oxygène dans la production d’énergie et domine généralement les efforts prolongés. Les voies anaérobies contribuent davantage lors d’efforts très intenses ou lorsque la demande énergétique est rapide. Elles fonctionnent en parallèle plutôt que de manière totalement exclusive."
+      "correction": "La filière aérobie utilise l’oxygène et devient prédominante pendant les efforts prolongés."
     },
     {
       "slug": "endurance-aerobie-anaerobie-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Plusieurs filières énergétiques contribuent ensemble à fournir l’énergie aux muscles.",
+      "prompt": "Quand on fait du sport, le corps peut utiliser plusieurs filières énergétiques en même temps.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. La voie aérobie utilise l’oxygène dans la production d’énergie et domine généralement les efforts prolongés. Les voies anaérobies contribuent davantage lors d’efforts très intenses ou lorsque la demande énergétique est rapide. Elles fonctionnent en parallèle plutôt que de manière totalement exclusive."
+      "correction": "Vrai. Les filières aérobie et anaérobies fonctionnent ensemble, dans des proportions qui varient avec l’intensité."
     },
     {
       "slug": "endurance-aerobie-anaerobie-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment s’appelle la filière énergétique qui utilise l’oxygène et domine généralement lors des efforts prolongés ?",
+      "prompt": "Comment appelle-t-on la filière qui utilise l’oxygène pour fournir de l’énergie lors d’un effort prolongé ?",
       "solution": {
         "accepted_answers": [
-          "Filière aérobie"
+          "Filière aérobie",
+          "la filière aérobie",
+          "aérobie",
+          "la voie aérobie",
+          "voie aérobie"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Filière aérobie. La voie aérobie utilise l’oxygène dans la production d’énergie et domine généralement les efforts prolongés. Les voies anaérobies contribuent davantage lors d’efforts très intenses ou lorsque la demande énergétique est rapide. Elles fonctionnent en parallèle plutôt que de manière totalement exclusive."
+      "correction": "C’est la filière aérobie. Elle utilise l’oxygène et joue un rôle majeur dans les sports d’endurance."
     }
   ],
   "editorial_review": {

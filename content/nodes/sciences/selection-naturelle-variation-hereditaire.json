@@ -31,53 +31,56 @@
       "slug": "selection-naturelle-condition-qcm",
       "type": "QCM",
       "difficulty": 4,
-      "prompt": "Quelle condition est nécessaire pour que la sélection naturelle puisse modifier une population ?",
+      "prompt": "Pour que la sélection naturelle favorise certains caractères, que faut-il dans la population ?",
       "options": [
         {
           "id": "a",
-          "text": "Des variations héréditaires influençant la survie ou la reproduction"
+          "text": "Des différences héréditaires influençant la survie ou la reproduction"
         },
         {
           "id": "b",
-          "text": "Tous les individus doivent être génétiquement identiques"
+          "text": "Des différences acquises qui ne sont jamais transmises"
         },
         {
           "id": "c",
-          "text": "Les organismes doivent choisir consciemment leurs mutations"
+          "text": "Des mutations choisies par les individus"
         },
         {
           "id": "d",
-          "text": "L'environnement doit rester parfaitement constant"
+          "text": "La même réussite reproductive pour tous les caractères"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "La sélection naturelle nécessite des variations héréditaires qui entraînent des différences de survie ou de reproduction entre individus."
+      "correction": "Des différences héréditaires qui influencent la survie ou la reproduction. Les individus portant certains caractères laissent alors, en moyenne, davantage de descendants."
     },
     {
       "slug": "selection-naturelle-besoin-vf",
       "type": "TRUE_FALSE",
       "difficulty": 5,
-      "prompt": "La sélection naturelle crée directement un nouveau caractère chez un organisme parce qu'il en a besoin pour survivre.",
+      "prompt": "Un animal développe par sélection naturelle une mutation précise parce qu’il en a besoin.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. La sélection naturelle trie des variations présentes dans une population ; elle ne produit pas volontairement un caractère en réponse à un besoin."
+      "correction": "Faux. Les mutations n’apparaissent pas pour répondre à un besoin ; la sélection agit sur les variations déjà présentes."
     },
     {
       "slug": "selection-naturelle-generations-short",
       "type": "SHORT_ANSWER",
       "difficulty": 5,
-      "prompt": "Au fil de quoi la sélection naturelle change-t-elle la fréquence des caractères dans une population ?",
+      "prompt": "La sélection naturelle fait évoluer les populations : cela se joue au fil des jours d’un individu ou au fil des… ?",
       "solution": {
         "accepted_answers": [
           "générations",
           "des générations",
-          "au fil des générations"
+          "au fil des générations",
+          "génération",
+          "les générations",
+          "plusieurs générations"
         ]
       },
-      "correction": "La sélection naturelle modifie la fréquence de caractères dans une population au fil des générations, via des différences de succès reproductif."
+      "correction": "Générations. Ce sont les caractères de la population qui changent au fil des descendants, pas un individu qui se transforme à volonté."
     }
   ],
   "key_points": [

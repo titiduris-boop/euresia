@@ -44,7 +44,7 @@
       "slug": "grande-vague-hokusai-estampe-qcm",
       "type": "QCM",
       "difficulty": 1,
-      "prompt": "Avec quelle technique Hokusai a-t-il réalisé La Grande Vague de Kanagawa ?",
+      "prompt": "La Grande Vague de Kanagawa n’est pas une peinture à l’huile. Avec quelle technique a-t-elle été produite ?",
       "options": [
         {
           "id": "a",
@@ -66,30 +66,30 @@
       "solution": {
         "correct_option_id": "c"
       },
-      "correction": "La notice du musée décrit une impression sur bois avec encre et couleurs sur papier. C’est une estampe, et non une peinture à l’huile."
+      "correction": "C’est une estampe imprimée à partir de planches de bois, selon une tradition artistique japonaise."
     },
     {
       "slug": "grande-vague-hokusai-estampe-vf",
       "type": "TRUE_FALSE",
       "difficulty": 1,
-      "prompt": "La Grande Vague de Kanagawa appartient à la série des Trente-six vues du mont Fuji.",
+      "prompt": "La Grande Vague fait partie d’une série d’Hokusai consacrée au mont Fuji.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. La notice du Metropolitan Museum of Art rattache l’œuvre à cette série de Hokusai."
+      "correction": "Vrai. Même si la vague occupe le premier plan, on aperçoit le mont Fuji au loin."
     },
     {
       "slug": "grande-vague-hokusai-estampe-short",
       "type": "SHORT_ANSWER",
       "difficulty": 1,
-      "prompt": "Quel artiste a conçu La Grande Vague de Kanagawa ?",
+      "prompt": "Quel artiste japonais a créé La Grande Vague de Kanagawa ?",
       "solution": {
         "accepted_answers": [
           "Hokusai",
           "Katsushika Hokusai"
         ]
       },
-      "correction": "Katsushika Hokusai est l’artiste de cette estampe sur bois appartenant aux Trente-six vues du mont Fuji."
+      "correction": "Katsushika Hokusai. Cette estampe du XIXe siècle est devenue l’une des images les plus célèbres du Japon."
     }
   ],
   "editorial_review": {

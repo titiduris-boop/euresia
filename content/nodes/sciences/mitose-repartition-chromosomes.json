@@ -23,6 +23,18 @@
       "publisher": "NHGRI (NIH)",
       "url": "https://www.genome.gov/genetics-glossary?id=41",
       "accessed_at": "2026-10-10"
+    },
+    {
+      "title": "Mitosis",
+      "publisher": "NHGRI (NIH)",
+      "url": "https://www.genome.gov/genetics-glossary/Mitosis",
+      "accessed_at": "2026-10-12"
+    },
+    {
+      "title": "Meiosis",
+      "publisher": "NHGRI (NIH)",
+      "url": "https://www.genome.gov/genetics-glossary/Meiosis",
+      "accessed_at": "2026-10-12"
     }
   ],
   "interactions": [
@@ -30,52 +42,53 @@
       "slug": "mitose-repartition-chromosomes-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quel processus réduit généralement de moitié le nombre de jeux de chromosomes ?",
+      "prompt": "Quelle division prépare les cellules reproductrices humaines en réduisant de moitié leur nombre de jeux de chromosomes ?",
       "options": [
         {
           "id": "a",
-          "text": "Mitose"
+          "text": "La mitose"
         },
         {
           "id": "b",
-          "text": "Méiose"
+          "text": "La méiose"
         },
         {
           "id": "c",
-          "text": "Osmose"
+          "text": "L’osmose"
         },
         {
           "id": "d",
-          "text": "Diffusion"
+          "text": "La diffusion"
         }
       ],
       "solution": {
         "correct_option_id": "b"
       },
-      "correction": "Réponse attendue : Méiose. Dans les cellules eucaryotes, la mitose intervient notamment dans la croissance et le renouvellement, contrairement à la méiose qui réduit le nombre de jeux chromosomiques."
+      "correction": "La méiose. Elle contribue à former des cellules reproductrices avec un seul jeu de chromosomes."
     },
     {
       "slug": "mitose-repartition-chromosomes-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "La mitose et la méiose sont exactement le même processus.",
+      "prompt": "La mitose réduit de moitié le nombre de jeux de chromosomes, comme la méiose.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. Dans les cellules eucaryotes, la mitose intervient notamment dans la croissance et le renouvellement, contrairement à la méiose qui réduit le nombre de jeux chromosomiques."
+      "correction": "Faux. La mitose conserve normalement ce nombre, tandis que la méiose le réduit."
     },
     {
       "slug": "mitose-repartition-chromosomes-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel processus répartit les chromosomes dupliqués entre deux noyaux fils ?",
+      "prompt": "Lors de la croissance ou du renouvellement de nos tissus, quelle division répartit les chromosomes dupliqués entre deux nouveaux noyaux ?",
       "solution": {
         "accepted_answers": [
-          "Mitose"
+          "Mitose",
+          "la mitose"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Mitose. Dans les cellules eucaryotes, la mitose intervient notamment dans la croissance et le renouvellement, contrairement à la méiose qui réduit le nombre de jeux chromosomiques."
+      "correction": "La mitose. Elle permet aux deux noyaux de recevoir normalement le même jeu de chromosomes."
     }
   ],
   "editorial_review": {

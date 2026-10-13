@@ -44,45 +44,45 @@
       "slug": "separation-pouvoirs-principe-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "À quoi sert la séparation des pouvoirs ?",
+      "prompt": "Pourquoi éviter de confier à la même autorité le soin de faire les lois, de les appliquer et de juger ?",
       "options": [
         {
           "id": "a",
-          "text": "Confier toutes les décisions à une seule autorité"
+          "text": "Pour confier toutes les décisions à une seule autorité"
         },
         {
           "id": "b",
-          "text": "Limiter les abus liés à la concentration du pouvoir"
+          "text": "Pour limiter les abus liés à la concentration du pouvoir"
         },
         {
           "id": "c",
-          "text": "Supprimer la fonction judiciaire"
+          "text": "Pour supprimer la fonction judiciaire"
         },
         {
           "id": "d",
-          "text": "Interdire toute relation entre les institutions"
+          "text": "Pour interdire toute relation entre les institutions"
         }
       ],
       "solution": {
         "correct_option_id": "b"
       },
-      "correction": "Distinguer les fonctions et organiser des contre-pouvoirs aide à limiter les abus ; il ne s’agit pas de supprimer leurs relations."
+      "correction": "Pour limiter les abus liés à la concentration du pouvoir. Des fonctions distinctes et des contre-pouvoirs protègent les libertés."
     },
     {
       "slug": "separation-pouvoirs-principe-vf",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "La séparation des pouvoirs impose que les pouvoirs n’aient aucun rapport entre eux.",
+      "prompt": "Séparer les pouvoirs exige que le Parlement, le Gouvernement et les juges n’aient aucun rapport entre eux.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. Ils peuvent entretenir des relations et se contrôler ; la séparation vise un équilibre qui empêche la concentration du pouvoir."
+      "correction": "Faux. Les institutions peuvent coopérer et se contrôler ; la séparation recherche un équilibre, pas une isolation complète."
     },
     {
       "slug": "separation-pouvoirs-principe-short",
       "type": "SHORT_ANSWER",
       "difficulty": 2,
-      "prompt": "Quel pouvoir est chargé de trancher les litiges selon le droit ?",
+      "prompt": "Faire les lois relève du législatif, les mettre en œuvre de l’exécutif. Quelle fonction tranche les litiges selon le droit ?",
       "solution": {
         "accepted_answers": [
           "judiciaire",
@@ -92,7 +92,7 @@
           "pouvoir judiciaire"
         ]
       },
-      "correction": "La fonction judiciaire tranche les litiges. Elle se distingue du vote des lois et de leur mise en œuvre."
+      "correction": "La fonction judiciaire. L’indépendance des juges contribue à protéger contre les abus de pouvoir."
     }
   ]
 }

@@ -23,6 +23,12 @@
       "title": "Le rôle du président et du Premier ministre dans la Ve République",
       "url": "https://www.vie-publique.fr/fiches/19422-irresponsabilite-politique-du-president-de-la-republique",
       "accessed_at": "2026-10-10"
+    },
+    {
+      "title": "Article 21 de la Constitution de 1958",
+      "publisher": "Légifrance",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006527485",
+      "accessed_at": "2026-10-10"
     }
   ],
   "interactions": [
@@ -30,7 +36,7 @@
       "slug": "chef-etat-chef-gouvernement-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Qui dirige généralement le gouvernement lorsque ce rôle est distinct de celui du chef de l’État ?",
+      "prompt": "Dans une monarchie parlementaire, le souverain est chef de l’État. Quelle fonction le Premier ministre occupe-t-il généralement ?",
       "options": [
         {
           "id": "a",
@@ -52,30 +58,32 @@
       "solution": {
         "correct_option_id": "b"
       },
-      "correction": "Réponse attendue : Chef du gouvernement. Dans certaines monarchies parlementaires ou républiques, les fonctions sont séparées ; dans d’autres systèmes présidentiels, le président dirige aussi l’exécutif. Le titre ne suffit donc pas : il faut examiner les compétences juridiques et les pratiques politiques."
+      "correction": "Chef du gouvernement. Dans ce type de système, les deux fonctions sont distinctes ; ce n’est pas le cas dans tous les régimes."
     },
     {
       "slug": "chef-etat-chef-gouvernement-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Le chef du gouvernement dirige généralement l’action gouvernementale.",
+      "prompt": "Selon l’article 21, c’est le Président de la République qui dirige l’action du Gouvernement français.",
       "solution": {
-        "correct": true
+        "correct": false
       },
-      "correction": "Vrai. Dans certaines monarchies parlementaires ou républiques, les fonctions sont séparées ; dans d’autres systèmes présidentiels, le président dirige aussi l’exécutif. Le titre ne suffit donc pas : il faut examiner les compétences juridiques et les pratiques politiques."
+      "correction": "Faux. Cette mission revient au Premier ministre. Il faut distinguer les compétences constitutionnelles des équilibres politiques en pratique."
     },
     {
       "slug": "chef-etat-chef-gouvernement-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment appelle-t-on celui qui dirige généralement le gouvernement, quand ce rôle est distinct de celui du chef de l’État ?",
+      "prompt": "En France, la direction de l’action du Gouvernement par le Premier ministre est inscrite à l’article 20 ou 21 de la Constitution ?",
       "solution": {
         "accepted_answers": [
-          "Chef du gouvernement"
+          "21",
+          "article 21",
+          "l'article 21"
         ],
-        "answer_kind": "term"
+        "answer_kind": "number"
       },
-      "correction": "Réponse attendue : Chef du gouvernement. Dans certaines monarchies parlementaires ou républiques, les fonctions sont séparées ; dans d’autres systèmes présidentiels, le président dirige aussi l’exécutif. Le titre ne suffit donc pas : il faut examiner les compétences juridiques et les pratiques politiques."
+      "correction": "L’article 21. L’article 20 définit les missions du Gouvernement dans son ensemble."
     }
   ],
   "editorial_review": {

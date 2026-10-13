@@ -30,52 +30,55 @@
       "slug": "banque-centrale-politique-monetaire-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Comment appelle-t-on les taux fixés par une banque centrale pour orienter les conditions monétaires ?",
+      "prompt": "Une banque centrale augmente ses taux directeurs. Quel effet peut-on attendre sur les nouveaux emprunts ?",
       "options": [
         {
           "id": "a",
-          "text": "Taux de chômage"
+          "text": "Le crédit devient toujours gratuit"
         },
         {
           "id": "b",
-          "text": "Taux de natalité"
+          "text": "Le coût des emprunts baisse automatiquement"
         },
         {
           "id": "c",
-          "text": "Taux directeurs"
+          "text": "Le coût des emprunts tend à augmenter"
         },
         {
           "id": "d",
-          "text": "Taux de change fixes"
+          "text": "Tous les prix restent immédiatement fixes"
         }
       ],
       "solution": {
         "correct_option_id": "c"
       },
-      "correction": "Réponse attendue : Taux directeurs. Les taux directeurs influencent le coût du crédit et les décisions d’épargne et d’investissement. La transmission à l’économie prend du temps et dépend des banques, des anticipations et de la conjoncture. Les mandats diffèrent selon les pays."
+      "correction": "En général, emprunter devient plus coûteux. Cet effet dépend toutefois des banques et des conditions économiques."
     },
     {
       "slug": "banque-centrale-politique-monetaire-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Une banque centrale peut influencer les conditions monétaires en fixant ses taux directeurs.",
+      "prompt": "Une banque centrale peut influencer le coût du crédit, mais elle ne fixe pas les prix de chaque produit en magasin.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Les taux directeurs influencent le coût du crédit et les décisions d’épargne et d’investissement. La transmission à l’économie prend du temps et dépend des banques, des anticipations et de la conjoncture. Les mandats diffèrent selon les pays."
+      "correction": "Vrai. Elle agit sur les conditions monétaires ; les prix dépendent aussi de nombreux autres facteurs."
     },
     {
       "slug": "banque-centrale-politique-monetaire-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel nom donne-t-on aux taux qu’une banque centrale fixe pour orienter les conditions monétaires ?",
+      "prompt": "Comment appelle-t-on les taux que les banques centrales ajustent pour agir sur le coût du crédit ?",
       "solution": {
         "accepted_answers": [
-          "Taux directeurs"
+          "taux directeurs",
+          "les taux directeurs",
+          "taux directeur",
+          "un taux directeur"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Taux directeurs. Les taux directeurs influencent le coût du crédit et les décisions d’épargne et d’investissement. La transmission à l’économie prend du temps et dépend des banques, des anticipations et de la conjoncture. Les mandats diffèrent selon les pays."
+      "correction": "Ce sont les taux directeurs. Leurs variations influencent progressivement les emprunts et l’épargne."
     }
   ],
   "editorial_review": {

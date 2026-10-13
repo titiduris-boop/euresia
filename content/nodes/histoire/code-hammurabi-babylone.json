@@ -31,7 +31,7 @@
       "slug": "hammurabi-babylone-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "À quelle civilisation associe-t-on le Code de Hammurabi ?",
+      "prompt": "À quelle civilisation appartient la célèbre stèle du Code de Hammurabi ?",
       "options": [
         {
           "id": "a",
@@ -39,44 +39,44 @@
         },
         {
           "id": "b",
-          "text": "La civilisation romaine"
+          "text": "La civilisation égyptienne"
         },
         {
           "id": "c",
-          "text": "La civilisation maya"
+          "text": "La civilisation grecque"
         },
         {
           "id": "d",
-          "text": "La civilisation carolingienne"
+          "text": "La civilisation romaine"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Le Code de Hammurabi est associé au royaume de Babylone en Mésopotamie. Hammurabi y règne au XVIIIe siècle avant notre ère."
+      "correction": "La civilisation babylonienne. Ce monument donne un aperçu de la justice dans la Mésopotamie antique."
     },
     {
       "slug": "hammurabi-code-moderne-vf",
       "type": "TRUE_FALSE",
       "difficulty": 3,
-      "prompt": "Le Code de Hammurabi est organisé exactement comme un code juridique moderne.",
+      "prompt": "Le Code de Hammurabi est un code de lois construit sur le même modèle que nos codes actuels.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. Malgré son nom, le texte est surtout un vaste ensemble de décisions de justice et de cas, et non un code juridique au sens moderne."
+      "correction": "Faux. Il présente des situations concrètes et les décisions ou peines qui leur correspondent."
     },
     {
       "slug": "hammurabi-roi-short",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Vers 1750 avant notre ère, quel roi de Babylone est associé à une célèbre stèle de lois ?",
+      "prompt": "Quel roi de Babylone a donné son nom à une célèbre stèle de lois, gravée vers 1750 avant notre ère ?",
       "solution": {
         "accepted_answers": [
-          "hammurabi",
-          "le roi hammurabi"
+          "Hammurabi",
+          "le roi Hammurabi"
         ]
       },
-      "correction": "Il s'agit d'Hammurabi, roi de Babylone. La stèle réalisée sous son règne est devenue l'un des monuments juridiques les plus célèbres de l'Antiquité."
+      "correction": "Hammurabi. La stèle le représente devant Shamash, dieu associé à la justice."
     }
   ],
   "key_points": [

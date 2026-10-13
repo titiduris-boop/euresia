@@ -1,0 +1,38 @@
+name: Duels V1 PostgreSQL
+
+on:
+  pull_request:
+    paths:
+      - 'scripts/test-duels*'
+      - '.github/workflows/duels-postgres-v1.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # Read-only repository token is needed for the historical PR fetch.
+          persist-credentials: true
+          # The unchanged duel tests compare protected code with old commits.
+          fetch-depth: 0
+      - name: Fetch exact historical validator preserved by the duel tests
+        run: |
+          git fetch --no-tags origin refs/pull/29/head
+          git cat-file -e 695b05db5a0190d4dab233ca18c629b8761a4e93^{commit}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Install ripgrep required by the unchanged entry-point audit
+        run: |
+          sudo apt-get update
+          sudo apt-get install --no-install-recommends -y ripgrep
+      - run: npm ci
+      # The existing harness starts disposable PostgreSQL 17 with no network.
+      # No environment, Supabase credentials, or production database is used.
+      - run: node scripts/test-duels-all-v1.mjs

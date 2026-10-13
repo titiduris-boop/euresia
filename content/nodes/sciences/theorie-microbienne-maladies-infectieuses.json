@@ -34,54 +34,59 @@
       "slug": "theorie-microbienne-maladies-infectieuses-qcm",
       "type": "QCM",
       "difficulty": 4,
-      "prompt": "Quelle idée la théorie microbienne apporte-t-elle pour expliquer les maladies infectieuses ?",
+      "prompt": "Quelle découverte a contribué à expliquer pourquoi nettoyer et stériliser le matériel médical limite certaines infections ?",
       "options": [
         {
           "id": "a",
-          "text": "Des microorganismes peuvent causer des maladies"
+          "text": "Des micro-organismes peuvent provoquer des maladies"
         },
         {
           "id": "b",
-          "text": "Toutes les maladies sont causées par le froid"
+          "text": "Toute infection vient d’un changement de température"
         },
         {
           "id": "c",
-          "text": "Les microbes n’existent que dans les hôpitaux"
+          "text": "Le manque de lumière provoque toute infection"
         },
         {
           "id": "d",
-          "text": "Les maladies apparaissent sans cause ni mécanisme"
+          "text": "Les maladies infectieuses apparaissent sans agent transmissible"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "La théorie relie certains microorganismes à des maladies et rend ces relations accessibles à l’étude expérimentale."
+      "correction": "Des micro-organismes peuvent provoquer des maladies. Leur transmission peut être réduite par des mesures d’hygiène adaptées."
     },
     {
       "slug": "theorie-microbienne-maladies-infectieuses-vf",
       "type": "TRUE_FALSE",
       "difficulty": 3,
-      "prompt": "Tous les micro-organismes présents dans l’environnement provoquent des maladies chez l’être humain.",
+      "prompt": "Tous les microbes qui vivent sur notre peau sont responsables de maladies.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. Seule une partie des microorganismes provoque des maladies ; beaucoup sont sans danger ou bénéfiques."
+      "correction": "Faux. Beaucoup font partie de notre microbiote et ne provoquent pas de maladie dans les conditions habituelles."
     },
     {
       "slug": "theorie-microbienne-maladies-infectieuses-short",
       "type": "SHORT_ANSWER",
       "difficulty": 4,
-      "prompt": "Quel type d’organismes peut causer des maladies infectieuses selon la théorie microbienne ?",
+      "prompt": "Quel mot courant désigne les agents minuscules auxquels la théorie microbienne relie certaines maladies infectieuses ?",
       "solution": {
         "accepted_answers": [
           "les microorganismes",
           "microorganismes",
           "les microbes",
-          "microbes"
+          "microbes",
+          "micro-organismes",
+          "les micro-organismes",
+          "micro-organismes pathogènes",
+          "microorganismes pathogènes",
+          "microbes pathogènes"
         ]
       },
-      "correction": "La théorie porte sur des microorganismes, dont certains peuvent être des agents infectieux."
+      "correction": "Les microbes, ou micro-organismes. Certains sont pathogènes, mais beaucoup ne le sont pas."
     }
   ],
   "editorial_review": {

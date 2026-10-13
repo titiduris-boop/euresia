@@ -23,6 +23,12 @@
       "title": "Newton’s Laws of Motion",
       "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/newtons-laws-of-motion/",
       "accessed_at": "2026-10-10"
+    },
+    {
+      "title": "Orbits and Kepler’s Laws — Newton and universal gravitation",
+      "publisher": "NASA Science",
+      "url": "https://science.nasa.gov/solar-system/orbits-and-keplers-laws/",
+      "accessed_at": "2026-10-12"
     }
   ],
   "interactions": [
@@ -30,7 +36,7 @@
       "slug": "lois-newton-mouvement-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quel physicien a formulé les trois lois classiques du mouvement ?",
+      "prompt": "Quel savant a formulé les trois lois classiques qui relient les forces au mouvement des objets ?",
       "options": [
         {
           "id": "a",
@@ -38,11 +44,11 @@
         },
         {
           "id": "b",
-          "text": "Charles Darwin"
+          "text": "Galilée"
         },
         {
           "id": "c",
-          "text": "Louis Pasteur"
+          "text": "Johannes Kepler"
         },
         {
           "id": "d",
@@ -52,31 +58,32 @@
       "solution": {
         "correct_option_id": "d"
       },
-      "correction": "Réponse attendue : Isaac Newton. Sans force résultante, un corps conserve son état de repos ou de mouvement rectiligne uniforme. Une force résultante produit une accélération proportionnelle à la force et inversement proportionnelle à la masse dans le cadre classique. Les lois sont des approximations très efficaces dans de nombreux contextes, mais ne couvrent pas tous les régimes physiques."
+      "correction": "Isaac Newton. Ces lois permettent de décrire de nombreux mouvements à notre échelle."
     },
     {
       "slug": "lois-newton-mouvement-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Les lois de Newton relient le mouvement d’un corps aux forces qui s’exercent sur lui.",
+      "prompt": "Si les forces sur un objet se compensent, il peut continuer à avancer en ligne droite à vitesse constante.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Sans force résultante, un corps conserve son état de repos ou de mouvement rectiligne uniforme. Une force résultante produit une accélération proportionnelle à la force et inversement proportionnelle à la masse dans le cadre classique. Les lois sont des approximations très efficaces dans de nombreux contextes, mais ne couvrent pas tous les régimes physiques."
+      "correction": "Vrai. Dans un référentiel inertiel, aucune force résultante n’est nécessaire pour maintenir ce mouvement."
     },
     {
       "slug": "lois-newton-mouvement-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Qui a formulé les trois lois classiques du mouvement ?",
+      "prompt": "Quel savant anglais a formulé la loi de gravitation universelle, qui relie notamment la chute des objets au mouvement des astres ?",
       "solution": {
         "accepted_answers": [
           "Isaac Newton",
-          "Newton"
+          "Newton",
+          "sir Isaac Newton"
         ],
         "answer_kind": "name"
       },
-      "correction": "Réponse attendue : Isaac Newton. Sans force résultante, un corps conserve son état de repos ou de mouvement rectiligne uniforme. Une force résultante produit une accélération proportionnelle à la force et inversement proportionnelle à la masse dans le cadre classique. Les lois sont des approximations très efficaces dans de nombreux contextes, mais ne couvrent pas tous les régimes physiques."
+      "correction": "Isaac Newton. Ses travaux réunissent la description des mouvements terrestres et célestes dans un même cadre."
     }
   ],
   "editorial_review": {

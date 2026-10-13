@@ -30,7 +30,7 @@
       "slug": "angkor-ville-temples-hydraulique-qcm",
       "type": "QCM",
       "difficulty": 3,
-      "prompt": "Quel aspect distingue le site d’Angkor d’un simple ensemble de temples ?",
+      "prompt": "Au Cambodge, qu’est-ce qui montre qu’Angkor était bien plus qu’un ensemble de temples ?",
       "options": [
         {
           "id": "a",
@@ -52,32 +52,47 @@
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "L’UNESCO décrit un ensemble de temples, d’anciennes capitales et de structures hydrauliques comme les bassins, digues et canaux."
+      "correction": "Le site comprend d’anciennes villes et de nombreux aménagements de l’eau, dont des canaux et de grands bassins."
     },
     {
       "slug": "angkor-ville-temples-hydraulique-vf",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Angkor Vat représente à lui seul toute l’étendue du site patrimonial d’Angkor.",
+      "prompt": "Le célèbre temple d’Angkor Vat représente à lui seul tout le site historique d’Angkor.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. Angkor Vat est l’un des monuments d’un vaste ensemble comprenant plusieurs capitales, temples et infrastructures."
+      "correction": "Faux. Angkor regroupe de multiples temples, cités anciennes, réservoirs et canaux sur une vaste zone."
     },
     {
       "slug": "angkor-ville-temples-hydraulique-short",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "À Angkor, quel type d’ouvrages gère l’eau, en plus des temples et des villes anciennes ?",
+      "prompt": "À Angkor, cite un type d’aménagement construit pour retenir ou faire circuler l’eau.",
       "solution": {
         "accepted_answers": [
-          "les ouvrages hydrauliques",
-          "ouvrages hydrauliques",
-          "les infrastructures hydrauliques",
-          "infrastructures hydrauliques"
+          "bassins",
+          "un bassin",
+          "des bassins",
+          "bassin",
+          "réservoir",
+          "réservoirs",
+          "un réservoir",
+          "des réservoirs",
+          "canal",
+          "canaux",
+          "un canal",
+          "des canaux",
+          "digue",
+          "digues",
+          "une digue",
+          "des digues",
+          "baray",
+          "barays",
+          "un baray"
         ]
       },
-      "correction": "Les bassins, digues et canaux forment un vaste système hydraulique intégré au paysage d’Angkor."
+      "correction": "Des bassins, des réservoirs, des canaux et des digues faisaient partie du système hydraulique d’Angkor."
     }
   ],
   "editorial_review": {

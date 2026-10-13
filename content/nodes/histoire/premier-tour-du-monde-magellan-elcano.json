@@ -47,7 +47,7 @@
       "slug": "premier-tour-monde-magellan",
       "type": "QCM",
       "difficulty": 1,
-      "prompt": "Quel explorateur commandait l'expédition partie d'Espagne en 1519 ?",
+      "prompt": "Qui dirige au départ l’expédition qui quitte l’Espagne en 1519 et accomplira le premier tour du monde ?",
       "options": [
         {
           "id": "a",
@@ -69,30 +69,34 @@
       "solution": {
         "correct_option_id": "b"
       },
-      "correction": "L'expédition partie d'Espagne en 1519 était organisée sous le commandement de Ferdinand Magellan."
+      "correction": "Ferdinand Magellan. Il lance l’expédition, mais meurt avant qu’elle ne revienne en Espagne."
     },
     {
       "slug": "premier-tour-monde-elcano",
       "type": "SHORT_ANSWER",
       "difficulty": 2,
-      "prompt": "Quel explorateur a achevé l'expédition après la mort de Magellan ?",
+      "prompt": "Quel navigateur ramène en Espagne le navire Victoria, achevant le premier tour du monde ?",
       "solution": {
         "accepted_answers": [
           "Juan Sebastián Elcano",
-          "Elcano"
+          "Elcano",
+          "Juan Sebastian de Elcano",
+          "Juan Sebastián del Cano",
+          "Juan Elcano",
+          "Sebastián Elcano"
         ]
       },
-      "correction": "Juan Sebastián Elcano a commandé la Victoria jusqu'à son arrivée à Sanlúcar de Barrameda le 6 septembre 1522."
+      "correction": "Juan Sebastián Elcano. Il termine en 1522 le voyage commencé sous le commandement de Magellan."
     },
     {
       "slug": "premier-tour-monde-magellan-mort",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Ferdinand Magellan était encore à la tête de l'expédition lorsqu'elle est arrivée en Espagne en 1522.",
+      "prompt": "Magellan est encore vivant lorsque l’expédition revient en Espagne en 1522.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. Magellan est mort à Mactán le 27 avril 1521. Elcano a commandé la Victoria lors du retour à Sanlúcar en septembre 1522."
+      "correction": "Faux. Il est tué aux Philippines en 1521, avant la fin du voyage."
     }
   ],
   "editorial_review": {

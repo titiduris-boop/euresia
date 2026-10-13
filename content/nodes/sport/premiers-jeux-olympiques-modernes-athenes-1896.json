@@ -31,7 +31,7 @@
       "slug": "jo-modernes-ville-qcm",
       "type": "QCM",
       "difficulty": 1,
-      "prompt": "Quelle ville accueille les premiers Jeux olympiques de l'ère moderne en 1896 ?",
+      "prompt": "Quelle ville a accueilli les premiers Jeux olympiques de l’ère moderne en 1896 ?",
       "options": [
         {
           "id": "a",
@@ -53,30 +53,31 @@
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Athènes accueille les premiers Jeux olympiques modernes en 1896, marquant le début des Olympiades modernes organisées sous l'égide du mouvement olympique."
+      "correction": "Athènes a accueilli les premiers Jeux olympiques modernes en 1896, en référence à leur héritage grec."
     },
     {
       "slug": "jo-modernes-1896-vf",
       "type": "TRUE_FALSE",
       "difficulty": 1,
-      "prompt": "Les premiers Jeux olympiques de l'ère moderne sont organisés en 1896.",
+      "prompt": "Les premiers Jeux olympiques modernes ont eu lieu à la fin du XIXe siècle.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Les premiers Jeux olympiques de l'ère moderne se tiennent à Athènes en avril 1896 et inaugurent la série des Olympiades modernes."
+      "correction": "Vrai. Ils ont été organisés à Athènes en 1896."
     },
     {
       "slug": "jo-modernes-annee-short",
       "type": "SHORT_ANSWER",
       "difficulty": 1,
-      "prompt": "En quelle année Athènes accueille-t-elle les premiers Jeux olympiques modernes ?",
+      "prompt": "En quelle année Athènes a-t-elle accueilli les premiers Jeux olympiques modernes ?",
       "solution": {
         "accepted_answers": [
           "1896",
-          "en 1896"
+          "en 1896",
+          "mille huit cent quatre-vingt-seize"
         ]
       },
-      "correction": "Athènes accueille les premiers Jeux olympiques modernes en 1896. Cette édition sert de point de départ aux Jeux de l'ère moderne."
+      "correction": "En 1896 : cette édition marque le départ des Jeux olympiques de l’ère moderne."
     }
   ],
   "key_points": [

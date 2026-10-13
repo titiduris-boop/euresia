@@ -31,53 +31,55 @@
       "slug": "entropie-seconde-loi-qcm",
       "type": "QCM",
       "difficulty": 5,
-      "prompt": "Selon la deuxième loi de la thermodynamique, comment évolue l’entropie totale d’un système isolé lors d’un processus spontané ?",
+      "prompt": "Un système est isolé : il n’échange ni matière ni énergie avec l’extérieur. Selon le deuxième principe, que peut faire son entropie totale ?",
       "options": [
         {
           "id": "a",
-          "text": "Elle augmente ou reste constante"
+          "text": "Augmenter ou rester constante"
         },
         {
           "id": "b",
-          "text": "Elle diminue toujours"
+          "text": "Diminuer au cours de toute transformation"
         },
         {
           "id": "c",
-          "text": "Elle devient nécessairement nulle"
+          "text": "Revenir à zéro après chaque transformation"
         },
         {
           "id": "d",
-          "text": "Elle dépend uniquement de la masse"
+          "text": "Suivre uniquement les variations de température"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Pour un système isolé, l'entropie totale ne diminue pas au cours d'un processus spontané ; elle augmente ou reste constante dans un cas réversible idéal."
+      "correction": "Augmenter ou rester constante. Elle augmente lors d’une transformation irréversible ; elle reste constante dans la limite réversible idéale."
     },
     {
       "slug": "entropie-locale-vf",
       "type": "TRUE_FALSE",
       "difficulty": 5,
-      "prompt": "La deuxième loi interdit absolument toute diminution locale d'entropie dans une partie d'un système.",
+      "prompt": "Le deuxième principe interdit à l’entropie de diminuer dans une partie du monde, même si elle augmente davantage ailleurs.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. Une entropie locale peut diminuer si l'entropie totale du système et de son environnement évolue conformément à la deuxième loi."
+      "correction": "Faux. Il faut considérer le bilan total : une diminution locale peut être compensée par une augmentation plus grande dans l’environnement."
     },
     {
       "slug": "entropie-chaleur-short",
       "type": "SHORT_ANSWER",
       "difficulty": 4,
-      "prompt": "Spontanément, la chaleur se transfère d'un corps plus chaud vers un corps plus... ?",
+      "prompt": "Sans apport de travail, la chaleur passe spontanément d’un objet chaud vers un objet plus… ?",
       "solution": {
         "accepted_answers": [
           "froid",
           "plus froid",
-          "corps froid"
+          "corps froid",
+          "un corps plus froid",
+          "un objet plus froid"
         ]
       },
-      "correction": "La chaleur se transfère spontanément d'un corps plus chaud vers un corps plus froid, jusqu'à l'équilibre thermique."
+      "correction": "Froid. Une tasse chaude réchauffe son environnement ; un réfrigérateur doit recevoir du travail pour déplacer la chaleur dans l’autre sens."
     }
   ],
   "key_points": [

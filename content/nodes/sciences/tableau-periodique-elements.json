@@ -30,52 +30,54 @@
       "slug": "tableau-periodique-elements-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Selon quelle grandeur classe-t-on les éléments dans le tableau périodique moderne ?",
+      "prompt": "Dans le tableau périodique moderne, quel nombre détermine l’ordre des éléments de gauche à droite puis d’une ligne à l’autre ?",
       "options": [
         {
           "id": "a",
-          "text": "Masse volumique"
+          "text": "La masse volumique"
         },
         {
           "id": "b",
-          "text": "Température de fusion"
+          "text": "La température de fusion"
         },
         {
           "id": "c",
-          "text": "Numéro atomique"
+          "text": "Le numéro atomique"
         },
         {
           "id": "d",
-          "text": "Abondance terrestre"
+          "text": "L’abondance sur Terre"
         }
       ],
       "solution": {
         "correct_option_id": "c"
       },
-      "correction": "Réponse attendue : Numéro atomique. Les éléments d’une même colonne partagent souvent des propriétés liées à leur configuration électronique. Les périodes reflètent l’organisation des couches électroniques. Le tableau permet de prévoir des tendances, mais les propriétés réelles dépendent de structures et contextes chimiques précis."
+      "correction": "Le numéro atomique. Il augmente d’une unité à chaque élément et correspond au nombre de protons du noyau."
     },
     {
       "slug": "tableau-periodique-elements-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Le tableau périodique moderne classe les éléments selon leur numéro atomique.",
+      "prompt": "Les éléments d’une même colonne du tableau périodique ont souvent des propriétés chimiques proches.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Les éléments d’une même colonne partagent souvent des propriétés liées à leur configuration électronique. Les périodes reflètent l’organisation des couches électroniques. Le tableau permet de prévoir des tendances, mais les propriétés réelles dépendent de structures et contextes chimiques précis."
+      "correction": "Vrai. La disposition du tableau fait ressortir des familles liées à l’organisation des électrons."
     },
     {
       "slug": "tableau-periodique-elements-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quelle grandeur détermine l’ordre des éléments dans le tableau périodique moderne ?",
+      "prompt": "Quel nom porte le nombre de protons du noyau qui identifie un élément chimique ?",
       "solution": {
         "accepted_answers": [
-          "Numéro atomique"
+          "Numéro atomique",
+          "le numéro atomique",
+          "numéro atomique Z"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Numéro atomique. Les éléments d’une même colonne partagent souvent des propriétés liées à leur configuration électronique. Les périodes reflètent l’organisation des couches électroniques. Le tableau permet de prévoir des tendances, mais les propriétés réelles dépendent de structures et contextes chimiques précis."
+      "correction": "Le numéro atomique, souvent noté Z. Il permet de distinguer les éléments, même lorsque leurs atomes possèdent des nombres de neutrons différents."
     }
   ],
   "editorial_review": {

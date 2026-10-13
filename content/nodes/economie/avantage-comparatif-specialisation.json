@@ -30,53 +30,54 @@
       "slug": "avantage-comparatif-specialisation-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Pour produire un tissu, A renonce à 2 unités de blé et B à 4. Qui a l’avantage comparatif ?",
+      "prompt": "Pour fabriquer un tissu, le pays A renonce à deux sacs de blé et le pays B à quatre. Lequel sacrifie le moins de blé ?",
       "options": [
         {
           "id": "a",
-          "text": "Pays A"
+          "text": "Le pays A"
         },
         {
           "id": "b",
-          "text": "Pays B"
+          "text": "Le pays B"
         },
         {
           "id": "c",
-          "text": "Les deux également"
+          "text": "Les deux autant"
         },
         {
           "id": "d",
-          "text": "Impossible avec ces coûts"
+          "text": "Il faut connaître leur population"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Réponse attendue : Pays A. Dans un exemple simplifié, si produire un tissu oblige le pays A à renoncer à deux unités de blé et le pays B à quatre unités, A possède l'avantage comparatif pour le tissu. La notion compare les renoncements relatifs, et non simplement les quantités produites."
+      "correction": "Le pays A. Il renonce à deux sacs contre quatre pour B : son coût relatif est plus faible."
     },
     {
       "slug": "avantage-comparatif-specialisation-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Pour produire un tissu, A renonce à 2 unités de blé et B à 4 : B a l’avantage comparatif.",
+      "prompt": "Un pays plus productif dans tous les domaines possède forcément l’avantage comparatif dans tous les produits.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. Dans un exemple simplifié, si produire un tissu oblige le pays A à renoncer à deux unités de blé et le pays B à quatre unités, A possède l'avantage comparatif pour le tissu. La notion compare les renoncements relatifs, et non simplement les quantités produites."
+      "correction": "Faux. L’avantage comparatif dépend de ce qu’il faut sacrifier pour produire chaque bien, pas seulement de la productivité absolue."
     },
     {
       "slug": "avantage-comparatif-specialisation-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Pour produire un tissu, A renonce à 2 unités de blé et B à 4. Quel pays a l’avantage comparatif ?",
+      "prompt": "Comment appelle-t-on l’avantage d’un pays qui produit un bien en renonçant à moins d’autres biens que son partenaire ?",
       "solution": {
         "accepted_answers": [
-          "Pays A",
-          "A"
+          "avantage comparatif",
+          "un avantage comparatif",
+          "l’avantage comparatif"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Pays A. Dans un exemple simplifié, si produire un tissu oblige le pays A à renoncer à deux unités de blé et le pays B à quatre unités, A possède l'avantage comparatif pour le tissu. La notion compare les renoncements relatifs, et non simplement les quantités produites."
+      "correction": "C’est l’avantage comparatif : on compare les coûts relatifs, plutôt que la seule quantité produite."
     }
   ],
   "editorial_review": {

@@ -37,6 +37,9 @@ yarn-error.log*
 # vercel
 .vercel
 
+# Local editorial database backups; never publish their contents.
+/.editorial-backups/
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts

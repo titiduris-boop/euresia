@@ -31,52 +31,52 @@
       "slug": "avantage-comparatif-relatif-qcm",
       "type": "QCM",
       "difficulty": 4,
-      "prompt": "Sur quoi repose principalement l'idée d'avantage comparatif ?",
+      "prompt": "Pourquoi deux pays peuvent-ils avoir intérêt à échanger, même si l’un est plus productif dans tous les domaines ?",
       "options": [
         {
           "id": "a",
-          "text": "Les coûts d'opportunité relatifs entre productions"
+          "text": "Le coût des autres productions auxquelles chacun doit renoncer"
         },
         {
           "id": "b",
-          "text": "Le fait d'être absolument meilleur dans toutes les productions"
+          "text": "La nécessité pour un pays d’être meilleur dans tous les domaines"
         },
         {
           "id": "c",
-          "text": "L'interdiction de tout commerce extérieur"
+          "text": "L’interdiction de tout commerce entre pays"
         },
         {
           "id": "d",
-          "text": "L'existence obligatoire d'une monnaie unique"
+          "text": "L’obligation d’utiliser la même monnaie"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "L'avantage comparatif repose sur les coûts d'opportunité relatifs. Un pays peut gagner à l'échange même s'il n'est pas le meilleur producteur en valeur absolue."
+      "correction": "Parce qu’ils peuvent se spécialiser dans ce qui leur coûte relativement le moins, puis échanger une partie de leur production."
     },
     {
       "slug": "avantage-comparatif-absolu-vf",
       "type": "TRUE_FALSE",
       "difficulty": 4,
-      "prompt": "Selon l’avantage comparatif, un pays doit avoir un avantage absolu pour bénéficier de l’échange.",
+      "prompt": "Un pays doit forcément produire mieux que tous les autres pour tirer profit du commerce international.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. Le principe d'avantage comparatif montre précisément qu'un pays peut bénéficier de l'échange même sans avantage absolu, grâce aux différences relatives."
+      "correction": "Faux. Même un pays moins productif dans l’ensemble peut avoir intérêt à se spécialiser selon ses avantages comparatifs."
     },
     {
       "slug": "avantage-comparatif-economiste-short",
       "type": "SHORT_ANSWER",
       "difficulty": 4,
-      "prompt": "Quel économiste classique est associé à la théorie de l’avantage comparatif ?",
+      "prompt": "Quel économiste britannique du XIXe siècle est surtout associé à la théorie de l’avantage comparatif ?",
       "solution": {
         "accepted_answers": [
           "david ricardo",
           "ricardo"
         ]
       },
-      "correction": "David Ricardo est historiquement associé à la formulation classique de l'avantage comparatif dans l'analyse du commerce international."
+      "correction": "David Ricardo a popularisé cette idée : les échanges peuvent être utiles même lorsqu’un pays est plus efficace dans plusieurs domaines."
     }
   ],
   "key_points": [

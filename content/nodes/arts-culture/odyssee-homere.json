@@ -31,7 +31,7 @@
       "slug": "odyssee-heros-qcm",
       "type": "QCM",
       "difficulty": 1,
-      "prompt": "Quel héros est au centre de L'Odyssée ?",
+      "prompt": "Quel héros de la mythologie grecque tente de rejoindre Ithaque après la guerre de Troie ?",
       "options": [
         {
           "id": "a",
@@ -53,30 +53,31 @@
       "solution": {
         "correct_option_id": "b"
       },
-      "correction": "Ulysse est le héros central de L'Odyssée. Le poème raconte notamment son long et difficile retour vers Ithaque après la guerre de Troie."
+      "correction": "Ulysse. Dans L’Odyssée, son voyage est semé d’épreuves et de rencontres extraordinaires."
     },
     {
       "slug": "odyssee-retour-ithaque-vf",
       "type": "TRUE_FALSE",
       "difficulty": 1,
-      "prompt": "Une grande partie de L'Odyssée est consacrée au retour d'Ulysse vers Ithaque.",
+      "prompt": "Dans L’Odyssée, la déesse Athéna aide à plusieurs reprises Ulysse et son fils Télémaque.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Le retour d'Ulysse vers son royaume d'Ithaque constitue le cœur du récit, même si le poème suit aussi Télémaque et utilise des récits rétrospectifs."
+      "correction": "Vrai. Athéna intervient en leur faveur tout au long du récit."
     },
     {
       "slug": "odyssee-auteur-short",
       "type": "SHORT_ANSWER",
       "difficulty": 1,
-      "prompt": "À quel poète grec attribue-t-on traditionnellement L’Odyssée ?",
+      "prompt": "À quel poète grec de l’Antiquité attribue-t-on traditionnellement L’Odyssée ?",
       "solution": {
         "accepted_answers": [
-          "homère",
-          "à homère"
+          "Homère",
+          "à Homère",
+          "Homere"
         ]
       },
-      "correction": "L'Odyssée est traditionnellement attribuée à Homère, auquel l'Iliade est également associée dans la tradition littéraire grecque."
+      "correction": "À Homère, auquel on attribue aussi L’Iliade. L’origine exacte de ces poèmes reste discutée."
     }
   ],
   "key_points": [

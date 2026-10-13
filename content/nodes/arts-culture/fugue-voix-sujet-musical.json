@@ -30,7 +30,7 @@
       "slug": "fugue-voix-sujet-musical-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Comment appelle-t-on l’écriture musicale qui combine plusieurs mélodies relativement indépendantes ?",
+      "prompt": "En musique, comment appelle-t-on le fait de faire entendre plusieurs mélodies indépendantes à la fois ?",
       "options": [
         {
           "id": "a",
@@ -52,30 +52,34 @@
       "solution": {
         "correct_option_id": "b"
       },
-      "correction": "Réponse attendue : Contrepoint. Le sujet peut être repris et développé; plusieurs lignes mélodiques se combinent plutôt que d'avancer systématiquement à l'unisson."
+      "correction": "Le contrepoint. Chaque voix garde sa ligne mélodique tout en s’accordant avec les autres."
     },
     {
       "slug": "fugue-voix-sujet-musical-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Dans une fugue, plusieurs voix peuvent présenter le sujet l’une après l’autre.",
+      "prompt": "Dans une fugue, plusieurs voix peuvent reprendre le même thème à tour de rôle.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Le sujet peut être repris et développé; plusieurs lignes mélodiques se combinent plutôt que d'avancer systématiquement à l'unisson."
+      "correction": "Vrai. Le thème circule d’une voix à l’autre et se combine à d’autres lignes musicales."
     },
     {
       "slug": "fugue-voix-sujet-musical-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Dans une fugue, comment s’appelle le thème principal repris par les différentes voix ?",
+      "prompt": "Dans une fugue, comment appelle-t-on le thème principal que les différentes voix reprennent ?",
       "solution": {
         "accepted_answers": [
-          "Sujet"
+          "sujet",
+          "le sujet",
+          "sujet musical",
+          "thème principal",
+          "le thème principal"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Sujet. Le sujet peut être repris et développé; plusieurs lignes mélodiques se combinent plutôt que d'avancer systématiquement à l'unisson."
+      "correction": "Le sujet. C’est le motif musical qui sert de point de départ à la construction de la fugue."
     }
   ],
   "editorial_review": {

@@ -39,52 +39,52 @@
       "slug": "parlement-francais-deux-chambres-qcm",
       "type": "QCM",
       "difficulty": 1,
-      "prompt": "Quelles sont les deux chambres du Parlement français ?",
+      "prompt": "En France, quelles deux assemblées forment ensemble le Parlement ?",
       "options": [
         {
           "id": "a",
-          "text": "Assemblée nationale et Gouvernement"
+          "text": "L’Assemblée nationale et le Gouvernement"
         },
         {
           "id": "b",
-          "text": "Sénat et Conseil constitutionnel"
+          "text": "Le Sénat et le Conseil constitutionnel"
         },
         {
           "id": "c",
-          "text": "Assemblée nationale et Sénat"
+          "text": "L’Assemblée nationale et le Sénat"
         },
         {
           "id": "d",
-          "text": "Gouvernement et présidence de la République"
+          "text": "Le Gouvernement et la présidence de la République"
         }
       ],
       "solution": {
         "correct_option_id": "c"
       },
-      "correction": "Le Parlement réunit l’Assemblée nationale et le Sénat : c’est le sens du bicamérisme français."
+      "correction": "L’Assemblée nationale et le Sénat. Le Gouvernement et le Président appartiennent à l’exécutif, pas au Parlement."
     },
     {
       "slug": "parlement-francais-deux-chambres-vf",
       "type": "TRUE_FALSE",
       "difficulty": 1,
-      "prompt": "Les deux chambres du Parlement français sont élues au suffrage universel direct.",
+      "prompt": "Les Français élisent directement à la fois les députés et les sénateurs.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. L’Assemblée nationale est élue au suffrage direct, tandis que le Sénat est élu au suffrage indirect."
+      "correction": "Faux. Les députés sont élus directement ; les sénateurs sont élus par un collège de grands électeurs."
     },
     {
       "slug": "parlement-francais-deux-chambres-short",
       "type": "SHORT_ANSWER",
       "difficulty": 1,
-      "prompt": "Quelle chambre parlementaire représente les collectivités territoriales de la République ?",
+      "prompt": "Quelle chambre du Parlement représente les collectivités territoriales, selon la Constitution française ?",
       "solution": {
         "accepted_answers": [
           "Sénat",
           "le Sénat"
         ]
       },
-      "correction": "Le Sénat représente les collectivités territoriales. Il forme avec l’Assemblée nationale les deux chambres du Parlement."
+      "correction": "Le Sénat. Son élection est indirecte, avec un collège composé majoritairement d’élus locaux."
     }
   ]
 }

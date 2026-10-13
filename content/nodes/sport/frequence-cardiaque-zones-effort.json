@@ -30,52 +30,54 @@
       "slug": "frequence-cardiaque-zones-effort-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quel indicateur mesure le nombre de battements du cœur par unité de temps pendant l’effort ?",
+      "prompt": "Quel indicateur se mesure en battements par minute et augmente souvent quand on fait un effort ?",
       "options": [
         {
           "id": "a",
-          "text": "Pression atmosphérique"
+          "text": "La température extérieure"
         },
         {
           "id": "b",
-          "text": "Vitesse de déplacement"
+          "text": "La vitesse de déplacement"
         },
         {
           "id": "c",
-          "text": "Masse corporelle"
+          "text": "La pression atmosphérique"
         },
         {
           "id": "d",
-          "text": "Fréquence cardiaque"
+          "text": "La fréquence cardiaque"
         }
       ],
       "solution": {
         "correct_option_id": "d"
       },
-      "correction": "Réponse attendue : Fréquence cardiaque. Les zones d’entraînement peuvent être définies à partir de seuils, de pourcentages de fréquence cardiaque maximale ou d’autres mesures. Les méthodes ne sont pas interchangeables et les estimations génériques peuvent être imprécises."
+      "correction": "C’est la fréquence cardiaque, c’est-à-dire le nombre de battements du cœur par minute."
     },
     {
       "slug": "frequence-cardiaque-zones-effort-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Pendant l’effort, la fréquence cardiaque peut varier avec la chaleur, le stress ou la fatigue.",
+      "prompt": "Le cœur peut battre plus vite à cause de l’effort, mais aussi de la chaleur ou du stress.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Les zones d’entraînement peuvent être définies à partir de seuils, de pourcentages de fréquence cardiaque maximale ou d’autres mesures. Les méthodes ne sont pas interchangeables et les estimations génériques peuvent être imprécises."
+      "correction": "Vrai. La fréquence cardiaque dépend de l’activité et peut aussi varier selon le stress, la fatigue ou la température."
     },
     {
       "slug": "frequence-cardiaque-zones-effort-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment appelle-t-on le nombre de battements du cœur par unité de temps ?",
+      "prompt": "Comment appelle-t-on le nombre de battements du cœur en une minute ?",
       "solution": {
         "accepted_answers": [
-          "Fréquence cardiaque"
+          "Fréquence cardiaque",
+          "la fréquence cardiaque",
+          "rythme cardiaque"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Fréquence cardiaque. Les zones d’entraînement peuvent être définies à partir de seuils, de pourcentages de fréquence cardiaque maximale ou d’autres mesures. Les méthodes ne sont pas interchangeables et les estimations génériques peuvent être imprécises."
+      "correction": "C’est la fréquence cardiaque, généralement exprimée en battements par minute."
     }
   ],
   "editorial_review": {

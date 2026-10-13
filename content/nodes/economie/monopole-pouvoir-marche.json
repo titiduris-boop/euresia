@@ -34,52 +34,54 @@
     {
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quel élément est essentiel pour déterminer si une entreprise est en situation de monopole ?",
+      "prompt": "Même quand une entreprise est seule à vendre un produit, pourquoi ne peut-elle pas fixer n’importe quel prix ?",
       "options": [
         {
           "id": "a",
-          "text": "Définir le marché pertinent et examiner les substituts proches"
+          "text": "Les clients peuvent renoncer ou choisir un autre produit"
         },
         {
           "id": "b",
-          "text": "Vérifier uniquement si son logo est connu"
+          "text": "La demande ne change jamais quand le prix monte"
         },
         {
           "id": "c",
-          "text": "Compter tous les produits qu’elle fabrique dans le monde sans distinguer les marchés"
+          "text": "Un monopole doit toujours vendre à perte"
         },
         {
           "id": "d",
-          "text": "S’assurer qu’elle ne réalise aucun bénéfice"
+          "text": "Un seul vendeur garantit un prix fixe pour toujours"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "L’analyse dépend du marché pertinent, des produits substituables et des contraintes concurrentielles.",
+      "correction": "Un prix trop élevé peut pousser les clients à acheter autre chose, à attendre ou à renoncer.",
       "slug": "monopole-pouvoir-marche-qcm"
     },
     {
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Même un monopole est limité par la demande et les produits qui peuvent remplacer le sien.",
+      "prompt": "Même seul sur son marché, un vendeur doit tenir compte du prix que les clients sont prêts à payer.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Un monopole peut avoir un pouvoir de marché important, mais il ne peut pas ignorer la réaction des consommateurs ou les alternatives.",
+      "correction": "Vrai. Le pouvoir de marché peut être important, mais la demande et les autres solutions limitent ce qu’il peut imposer.",
       "slug": "monopole-pouvoir-marche-vf"
     },
     {
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment appelle-t-on un marché avec un seul vendeur et aucun substitut proche au produit ?",
+      "prompt": "Comment appelle-t-on un marché où un seul vendeur propose un produit sans concurrent proche ?",
       "solution": {
         "accepted_answers": [
-          "Monopole"
+          "monopole",
+          "un monopole",
+          "situation de monopole"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Monopole. Le monopole se distingue de la concurrence parce que l'entreprise fait face à peu ou pas de concurrence directe. Cela ne signifie pas qu'elle peut fixer n'importe quel prix : la demande des consommateurs, les produits substituables, la réglementation et la possibilité d'une entrée future limitent son pouvoir. Certains monopoles sont liés à des droits exclusifs, comme un brevet pour une durée déterminée ; d'autres résultent de coûts fixes très élevés et d'économies d'échelle, situation parfois qualifiée de monopole naturel. Le pouvoir de marché peut réduire la quantité produite ou augmenter les prix par rapport à un marché concurrentiel, mais les effets dépendent des circonstances et de la régulation.",
+      "correction": "C’est un monopole. Le vendeur fait face à peu ou pas de concurrence directe.",
       "slug": "monopole-pouvoir-marche-reponse-courte"
     }
   ],

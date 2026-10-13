@@ -23,6 +23,12 @@
       "title": "Collectivités territoriales : catégories et compétences",
       "url": "https://www.vie-publique.fr/fiches/collectivites-territoriales",
       "accessed_at": "2026-10-10"
+    },
+    {
+      "title": "Action sociale et santé - répartition des compétences",
+      "publisher": "DGCL",
+      "url": "https://www.collectivites-locales.gouv.fr/animer-les-territoires/services-la-population/les-services-publics-locaux/action-sociale-et-sante",
+      "accessed_at": "2026-10-10"
     }
   ],
   "interactions": [
@@ -30,52 +36,55 @@
       "slug": "collectivites-territoriales-competences-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "En France, quelle collectivité joue un rôle important dans l’aide sociale ?",
+      "prompt": "En France, quel niveau de collectivité joue un rôle central dans l’aide sociale, notamment l’aide aux personnes âgées et la protection de l’enfance ?",
       "options": [
         {
           "id": "a",
-          "text": "Commune"
+          "text": "La commune"
         },
         {
           "id": "b",
-          "text": "Région"
+          "text": "La région"
         },
         {
           "id": "c",
-          "text": "État fédéré"
+          "text": "Un État fédéré"
         },
         {
           "id": "d",
-          "text": "Département"
+          "text": "Le département"
         }
       ],
       "solution": {
         "correct_option_id": "d"
       },
-      "correction": "Réponse attendue : Département. La commune gère notamment des services de proximité, les départements exercent des compétences sociales importantes et les régions interviennent notamment en développement économique, formation et transports régionaux. Les compétences évoluent selon les réformes et peuvent être partagées."
+      "correction": "Le département. D’autres acteurs interviennent aussi : les compétences sociales ne lui appartiennent pas exclusivement."
     },
     {
       "slug": "collectivites-territoriales-competences-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Les compétences des collectivités territoriales françaises sont définies par la loi.",
+      "prompt": "Puisque le département intervient dans l’aide sociale, une commune n’a jamais le droit de proposer une aide aux habitants.",
       "solution": {
-        "correct": true
+        "correct": false
       },
-      "correction": "Vrai. La commune gère notamment des services de proximité, les départements exercent des compétences sociales importantes et les régions interviennent notamment en développement économique, formation et transports régionaux. Les compétences évoluent selon les réformes et peuvent être partagées."
+      "correction": "Faux. Les communes peuvent notamment proposer des aides facultatives, par exemple par leur centre communal d’action sociale."
     },
     {
       "slug": "collectivites-territoriales-competences-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "En France, quelle collectivité exerce notamment des compétences importantes dans l’aide sociale ?",
+      "prompt": "Quel organisme, souvent désigné par quatre lettres, peut proposer des aides sociales au niveau d’une commune ?",
       "solution": {
         "accepted_answers": [
-          "Département"
+          "CCAS",
+          "le CCAS",
+          "centre communal d'action sociale",
+          "centre communal d’action sociale"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Département. La commune gère notamment des services de proximité, les départements exercent des compétences sociales importantes et les régions interviennent notamment en développement économique, formation et transports régionaux. Les compétences évoluent selon les réformes et peuvent être partagées."
+      "correction": "Le CCAS, centre communal d’action sociale. Il accompagne les habitants et peut proposer des aides facultatives."
     }
   ],
   "editorial_review": {

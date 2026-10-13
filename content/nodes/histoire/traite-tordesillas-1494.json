@@ -30,52 +30,54 @@
       "slug": "traite-tordesillas-1494-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quelles deux puissances ont conclu le traité de Tordesillas ?",
+      "prompt": "Quelles puissances s’accordent à Tordesillas pour délimiter leurs prétentions sur les terres explorées ?",
       "options": [
         {
           "id": "a",
-          "text": "France et Angleterre"
+          "text": "La France et l’Angleterre"
         },
         {
           "id": "b",
-          "text": "Castille et Portugal"
+          "text": "La Castille et le Portugal"
         },
         {
           "id": "c",
-          "text": "Portugal et Pays-Bas"
+          "text": "Le Portugal et les Pays-Bas"
         },
         {
           "id": "d",
-          "text": "Castille et Empire ottoman"
+          "text": "La Castille et l’Empire ottoman"
         }
       ],
       "solution": {
         "correct_option_id": "b"
       },
-      "correction": "Réponse attendue : Castille et Portugal. Ce partage diplomatique reflète la compétition des puissances ibériques et ne représente pas un consentement des populations concernées."
+      "correction": "La Castille et le Portugal. Ce partage négocié entre les couronnes ibériques ne tient pas compte du consentement des populations concernées."
     },
     {
       "slug": "traite-tordesillas-1494-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Le traité de Tordesillas a été conclu au XXe siècle.",
+      "prompt": "Le traité de Tordesillas attribue la zone située à l’ouest de sa ligne de partage au Portugal.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. Ce partage diplomatique reflète la compétition des puissances ibériques et ne représente pas un consentement des populations concernées."
+      "correction": "Faux. Le Portugal revendique la zone à l’est ; la Castille, celle à l’ouest."
     },
     {
       "slug": "traite-tordesillas-1494-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel traité de 1494 fixe une ligne de partage entre les prétentions de la Castille et du Portugal ?",
+      "prompt": "Quel traité de 1494 explique en partie pourquoi le Brésil a été colonisé par le Portugal ?",
       "solution": {
         "accepted_answers": [
-          "Traité de Tordesillas"
+          "traité de Tordesillas",
+          "le traité de Tordesillas",
+          "Tordesillas"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Traité de Tordesillas. Ce partage diplomatique reflète la compétition des puissances ibériques et ne représente pas un consentement des populations concernées."
+      "correction": "Le traité de Tordesillas. Une partie du territoire du futur Brésil se trouve à l’est de la ligne de partage."
     }
   ],
   "editorial_review": {

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "baseCommit": "fc70e63509d7f7898009b654d1ccbc24f583bad9",
+  "decisions": [
+    {
+      "slug": "unesco-protection-patrimoine-reponse-courte",
+      "file": "content/nodes/arts-culture/unesco-protection-patrimoine.json",
+      "field": "solution.answer_kind",
+      "before": "date",
+      "after": "name",
+      "approvedBy": "user",
+      "approvedAt": "2026-10-13",
+      "approvalText": "Corriger en name",
+      "scope": "Metadata only; unchanged prompt and accepted_answers. Not approval of the full 92-case publication."
+    }
+  ]
+}

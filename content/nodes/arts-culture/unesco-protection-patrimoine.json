@@ -34,7 +34,7 @@
     {
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "En quelle année la Convention du patrimoine mondial a-t-elle été adoptée ?",
+      "prompt": "En quelle année les États adoptent-ils la Convention de l’UNESCO sur le patrimoine mondial ?",
       "options": [
         {
           "id": "a",
@@ -56,30 +56,35 @@
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "La Convention concernant le patrimoine mondial culturel et naturel est adoptée en 1972.",
+      "correction": "En 1972. Elle prévoit la coopération internationale pour protéger des sites culturels et naturels remarquables.",
       "slug": "unesco-protection-patrimoine-qcm"
     },
     {
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "L’inscription d’un site au patrimoine mondial signifie que l’UNESCO en devient propriétaire.",
+      "prompt": "Quand un lieu entre au patrimoine mondial, il devient automatiquement la propriété de l’UNESCO.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. Les États restent responsables de la protection et de la gestion des biens inscrits sur leur territoire.",
+      "correction": "Faux. La gestion et la protection du site demeurent sous la responsabilité de l’État concerné.",
       "slug": "unesco-protection-patrimoine-vf"
     },
     {
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "En quelle année la Convention du patrimoine mondial est-elle adoptée ?",
+      "prompt": "Quelle organisation internationale tient la Liste du patrimoine mondial ?",
       "solution": {
         "accepted_answers": [
-          "1972"
+          "UNESCO",
+          "unesco",
+          "l'unesco",
+          "Organisation des Nations unies pour l’éducation, la science et la culture",
+          "l’UNESCO",
+          "Organisation des Nations unies pour l’éducation la science et la culture"
         ],
-        "answer_kind": "date"
+        "answer_kind": "name"
       },
-      "correction": "Réponse attendue : 1972. La Convention concernant la protection du patrimoine mondial, culturel et naturel est adoptée en 1972. Les biens inscrits sur la Liste du patrimoine mondial doivent répondre à des critères de valeur universelle exceptionnelle et satisfaire à des exigences de protection et de gestion. L'inscription n'implique pas que l'UNESCO possède le site ni qu'elle assure seule sa conservation : les États parties restent responsables de l'identification, de la protection et de la gestion des biens situés sur leur territoire, avec une coopération internationale. Le patrimoine culturel immatériel relève d'un autre instrument, la Convention de 2003, qui concerne notamment des pratiques, savoir-faire et traditions vivantes. Il faut donc distinguer patrimoine mondial matériel et patrimoine culturel immatériel.",
+      "correction": "L’UNESCO, une organisation des Nations unies pour l’éducation, la science et la culture.",
       "slug": "unesco-protection-patrimoine-reponse-courte"
     }
   ],

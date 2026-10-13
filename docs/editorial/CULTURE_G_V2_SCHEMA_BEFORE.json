@@ -1,0 +1,381 @@
+{
+  "mode": "READ_ONLY_SCHEMA_AUDIT",
+  "columns": [
+    {
+      "type": "uuid",
+      "table": "attempts",
+      "column": "id",
+      "nullable": "NO"
+    },
+    {
+      "type": "uuid",
+      "table": "attempts",
+      "column": "user_id",
+      "nullable": "NO"
+    },
+    {
+      "type": "uuid",
+      "table": "attempts",
+      "column": "knowledge_node_id",
+      "nullable": "NO"
+    },
+    {
+      "type": "text",
+      "table": "attempts",
+      "column": "interaction_type",
+      "nullable": "NO"
+    },
+    {
+      "type": "numeric",
+      "table": "attempts",
+      "column": "interaction_difficulty",
+      "nullable": "NO"
+    },
+    {
+      "type": "jsonb",
+      "table": "attempts",
+      "column": "answer_payload",
+      "nullable": "NO"
+    },
+    {
+      "type": "bool",
+      "table": "attempts",
+      "column": "is_correct",
+      "nullable": "NO"
+    },
+    {
+      "type": "bool",
+      "table": "attempts",
+      "column": "hint_used",
+      "nullable": "NO"
+    },
+    {
+      "type": "int2",
+      "table": "attempts",
+      "column": "attempt_number",
+      "nullable": "NO"
+    },
+    {
+      "type": "int4",
+      "table": "attempts",
+      "column": "response_time_ms",
+      "nullable": "YES"
+    },
+    {
+      "type": "timestamptz",
+      "table": "attempts",
+      "column": "created_at",
+      "nullable": "NO"
+    },
+    {
+      "type": "uuid",
+      "table": "attempts",
+      "column": "interaction_id",
+      "nullable": "NO"
+    },
+    {
+      "type": "uuid",
+      "table": "attempts",
+      "column": "mission_run_id",
+      "nullable": "YES"
+    },
+    {
+      "type": "uuid",
+      "table": "attempts",
+      "column": "mission_step_id",
+      "nullable": "YES"
+    },
+    {
+      "type": "uuid",
+      "table": "attempts",
+      "column": "diagnostic_run_id",
+      "nullable": "YES"
+    },
+    {
+      "type": "uuid",
+      "table": "attempts",
+      "column": "diagnostic_item_id",
+      "nullable": "YES"
+    },
+    {
+      "type": "uuid",
+      "table": "daily_challenges_v1",
+      "column": "id",
+      "nullable": "NO"
+    },
+    {
+      "type": "date",
+      "table": "daily_challenges_v1",
+      "column": "challenge_date",
+      "nullable": "NO"
+    },
+    {
+      "type": "timestamptz",
+      "table": "daily_challenges_v1",
+      "column": "created_at",
+      "nullable": "NO"
+    },
+    {
+      "type": "uuid",
+      "table": "diagnostic_runs",
+      "column": "id",
+      "nullable": "NO"
+    },
+    {
+      "type": "uuid",
+      "table": "diagnostic_runs",
+      "column": "user_id",
+      "nullable": "NO"
+    },
+    {
+      "type": "text",
+      "table": "diagnostic_runs",
+      "column": "status",
+      "nullable": "NO"
+    },
+    {
+      "type": "int4",
+      "table": "diagnostic_runs",
+      "column": "target_question_count",
+      "nullable": "NO"
+    },
+    {
+      "type": "text",
+      "table": "diagnostic_runs",
+      "column": "engine_version",
+      "nullable": "NO"
+    },
+    {
+      "type": "timestamptz",
+      "table": "diagnostic_runs",
+      "column": "started_at",
+      "nullable": "NO"
+    },
+    {
+      "type": "timestamptz",
+      "table": "diagnostic_runs",
+      "column": "completed_at",
+      "nullable": "YES"
+    },
+    {
+      "type": "timestamptz",
+      "table": "diagnostic_runs",
+      "column": "created_at",
+      "nullable": "NO"
+    },
+    {
+      "type": "timestamptz",
+      "table": "diagnostic_runs",
+      "column": "updated_at",
+      "nullable": "NO"
+    },
+    {
+      "type": "text",
+      "table": "diagnostic_runs",
+      "column": "analysis_kind",
+      "nullable": "NO"
+    },
+    {
+      "type": "uuid",
+      "table": "diagnostic_runs",
+      "column": "initial_run_id",
+      "nullable": "YES"
+    },
+    {
+      "type": "jsonb",
+      "table": "diagnostic_runs",
+      "column": "result_snapshot",
+      "nullable": "YES"
+    },
+    {
+      "type": "uuid",
+      "table": "duels",
+      "column": "id",
+      "nullable": "NO"
+    },
+    {
+      "type": "uuid",
+      "table": "duels",
+      "column": "challenger_id",
+      "nullable": "NO"
+    },
+    {
+      "type": "uuid",
+      "table": "duels",
+      "column": "opponent_id",
+      "nullable": "NO"
+    },
+    {
+      "type": "text",
+      "table": "duels",
+      "column": "status",
+      "nullable": "NO"
+    },
+    {
+      "type": "timestamptz",
+      "table": "duels",
+      "column": "created_at",
+      "nullable": "NO"
+    },
+    {
+      "type": "timestamptz",
+      "table": "duels",
+      "column": "responded_at",
+      "nullable": "YES"
+    },
+    {
+      "type": "timestamptz",
+      "table": "duels",
+      "column": "started_at",
+      "nullable": "YES"
+    },
+    {
+      "type": "timestamptz",
+      "table": "duels",
+      "column": "completed_at",
+      "nullable": "YES"
+    },
+    {
+      "type": "uuid",
+      "table": "learning_sessions",
+      "column": "id",
+      "nullable": "NO"
+    },
+    {
+      "type": "uuid",
+      "table": "learning_sessions",
+      "column": "user_id",
+      "nullable": "NO"
+    },
+    {
+      "type": "text",
+      "table": "learning_sessions",
+      "column": "session_type",
+      "nullable": "NO"
+    },
+    {
+      "type": "text",
+      "table": "learning_sessions",
+      "column": "status",
+      "nullable": "NO"
+    },
+    {
+      "type": "text",
+      "table": "learning_sessions",
+      "column": "engine_version",
+      "nullable": "NO"
+    },
+    {
+      "type": "timestamptz",
+      "table": "learning_sessions",
+      "column": "started_at",
+      "nullable": "YES"
+    },
+    {
+      "type": "timestamptz",
+      "table": "learning_sessions",
+      "column": "completed_at",
+      "nullable": "YES"
+    },
+    {
+      "type": "timestamptz",
+      "table": "learning_sessions",
+      "column": "created_at",
+      "nullable": "NO"
+    },
+    {
+      "type": "timestamptz",
+      "table": "learning_sessions",
+      "column": "updated_at",
+      "nullable": "NO"
+    },
+    {
+      "type": "uuid",
+      "table": "mission_runs",
+      "column": "id",
+      "nullable": "NO"
+    },
+    {
+      "type": "uuid",
+      "table": "mission_runs",
+      "column": "user_id",
+      "nullable": "NO"
+    },
+    {
+      "type": "uuid",
+      "table": "mission_runs",
+      "column": "mission_id",
+      "nullable": "NO"
+    },
+    {
+      "type": "text",
+      "table": "mission_runs",
+      "column": "status",
+      "nullable": "NO"
+    },
+    {
+      "type": "timestamptz",
+      "table": "mission_runs",
+      "column": "started_at",
+      "nullable": "NO"
+    },
+    {
+      "type": "timestamptz",
+      "table": "mission_runs",
+      "column": "completed_at",
+      "nullable": "YES"
+    },
+    {
+      "type": "int4",
+      "table": "mission_runs",
+      "column": "correct_answers",
+      "nullable": "NO"
+    },
+    {
+      "type": "int4",
+      "table": "mission_runs",
+      "column": "total_answers",
+      "nullable": "NO"
+    },
+    {
+      "type": "timestamptz",
+      "table": "mission_runs",
+      "column": "created_at",
+      "nullable": "NO"
+    },
+    {
+      "type": "timestamptz",
+      "table": "mission_runs",
+      "column": "updated_at",
+      "nullable": "NO"
+    },
+    {
+      "type": "uuid",
+      "table": "mission_runs",
+      "column": "learning_session_id",
+      "nullable": "YES"
+    },
+    {
+      "type": "uuid",
+      "table": "mission_runs",
+      "column": "session_slot_id",
+      "nullable": "YES"
+    }
+  ],
+  "project": "ishxjyxupdjooiundlfq",
+  "checkedAt": "2026-10-13T09:13:00.47698+00:00",
+  "editorialTriggers": [
+    {
+      "table": "interaction_solutions",
+      "trigger": "interaction_solutions_set_updated_at",
+      "function": "set_updated_at"
+    },
+    {
+      "table": "interactions",
+      "trigger": "interactions_set_updated_at",
+      "function": "set_updated_at"
+    }
+  ],
+  "serviceRoleBypassesRls": true,
+  "versionTablesAlreadyPresent": null
+}

@@ -30,52 +30,55 @@
       "slug": "impots-directs-indirects-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quel type d’impôt est généralement collecté quand on achète un produit ?",
+      "prompt": "Quand vous payez la TVA en achetant un produit, à quel type d’impôt avez-vous affaire ?",
       "options": [
         {
           "id": "a",
-          "text": "Impôt indirect"
+          "text": "Un impôt indirect"
         },
         {
           "id": "b",
-          "text": "Impôt direct"
+          "text": "Un impôt sur la fortune"
         },
         {
           "id": "c",
-          "text": "Cotisation patronale"
+          "text": "Une cotisation patronale"
         },
         {
           "id": "d",
-          "text": "Subvention"
+          "text": "Une subvention"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Réponse attendue : Impôt indirect. L’impôt sur le revenu est un exemple d’impôt direct ; la TVA est un impôt indirect collecté par les entreprises puis reversé. L’incidence économique finale peut différer du redevable légal, selon les réactions des prix, salaires et marges."
+      "correction": "La TVA est un impôt indirect : elle est collectée lors de l’achat, puis reversée par l’entreprise."
     },
     {
       "slug": "impots-directs-indirects-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Les impôts indirects sont généralement collectés lors d’un achat.",
+      "prompt": "En France, l’impôt sur le revenu est un exemple d’impôt direct.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. L’impôt sur le revenu est un exemple d’impôt direct ; la TVA est un impôt indirect collecté par les entreprises puis reversé. L’incidence économique finale peut différer du redevable légal, selon les réactions des prix, salaires et marges."
+      "correction": "Vrai. Il est calculé pour un contribuable identifié, contrairement à la TVA prélevée lors des achats."
     },
     {
       "slug": "impots-directs-indirects-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "À quelle catégorie d’impôts appartient la TVA ?",
+      "prompt": "Dans la distinction entre impôts directs et indirects, comment classe-t-on l’impôt sur le revenu ?",
       "solution": {
         "accepted_answers": [
-          "Impôt indirect"
+          "impôt direct",
+          "un impôt direct",
+          "impots directs",
+          "les impôts directs"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Impôt indirect. L’impôt sur le revenu est un exemple d’impôt direct ; la TVA est un impôt indirect collecté par les entreprises puis reversé. L’incidence économique finale peut différer du redevable légal, selon les réactions des prix, salaires et marges."
+      "correction": "C’est un impôt direct, calculé sur les revenus du contribuable."
     }
   ],
   "editorial_review": {

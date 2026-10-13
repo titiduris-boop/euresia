@@ -31,54 +31,56 @@
       "slug": "tiebreak-points-qcm",
       "type": "QCM",
       "difficulty": 3,
-      "prompt": "Dans un tie-break standard, quel est le minimum de points à atteindre pour gagner ?",
+      "prompt": "Au tennis, que faut-il pour remporter un tie-break classique ?",
       "options": [
         {
           "id": "a",
-          "text": "7, avec deux points d'écart"
+          "text": "Atteindre au moins 7 points avec 2 points d’avance"
         },
         {
           "id": "b",
-          "text": "4 sans condition"
+          "text": "Atteindre 6 points, quel que soit l’écart"
         },
         {
           "id": "c",
-          "text": "15 exactement"
+          "text": "Terminer exactement à 10 points"
         },
         {
           "id": "d",
-          "text": "21 exactement"
+          "text": "Gagner seulement le premier échange"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Un tie-break standard est gagné à partir de sept points, mais il faut toujours disposer de deux points d'avance sur l'adversaire."
+      "correction": "Il faut atteindre au moins 7 points et compter 2 points d’avance sur son adversaire."
     },
     {
       "slug": "tiebreak-7-6-points-vf",
       "type": "TRUE_FALSE",
       "difficulty": 3,
-      "prompt": "Un tie-break standard peut se terminer sur le score de 7 points à 6.",
+      "prompt": "Au tennis, un tie-break classique peut se terminer sur le score de 7 à 6 points.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. Le vainqueur doit avoir deux points d'écart ; à 7-6, le tie-break doit donc continuer."
+      "correction": "Faux. Il faut deux points d’écart : à 7-6, le jeu décisif continue."
     },
     {
       "slug": "tiebreak-set-score-short",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Dans un set standard avec tie-break, à quel score en jeux commence généralement le jeu décisif ?",
+      "prompt": "Au tennis, à quel score en jeux dispute-t-on généralement un tie-break dans un set classique ?",
       "solution": {
         "accepted_answers": [
           "6-6",
           "6 à 6",
           "six jeux partout",
-          "6 jeux partout"
+          "6 jeux partout",
+          "6 partout",
+          "six partout"
         ]
       },
-      "correction": "Dans le format standard, le tie-break commence généralement lorsque le score du set atteint six jeux partout."
+      "correction": "Le tie-break commence généralement à 6 jeux partout dans le set."
     }
   ],
   "key_points": [

@@ -33,53 +33,54 @@
       "slug": "catalyseur-voie-reactionnelle-alternative-qcm",
       "type": "QCM",
       "difficulty": 3,
-      "prompt": "Quel effet général un catalyseur a-t-il sur une réaction chimique ?",
+      "prompt": "En chimie, à quoi sert un catalyseur ?",
       "options": [
         {
           "id": "a",
-          "text": "Il accélère la réaction sans être consommé globalement"
+          "text": "À accélérer la réaction sans être consommé"
         },
         {
           "id": "b",
-          "text": "Il déplace toujours l’équilibre vers les produits"
+          "text": "À changer obligatoirement les produits de l’équilibre"
         },
         {
           "id": "c",
-          "text": "Il augmente l’énergie des produits"
+          "text": "À augmenter la masse totale des produits"
         },
         {
           "id": "d",
-          "text": "Il transforme nécessairement les réactifs en autres réactifs"
+          "text": "À empêcher toute réaction chimique"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Un catalyseur intervient dans une voie réactionnelle et est régénéré ; il accélère la réaction sans déplacer l’équilibre."
+      "correction": "Il accélère une réaction chimique sans être consommé globalement au cours de celle-ci."
     },
     {
       "slug": "catalyseur-voie-reactionnelle-alternative-vf",
       "type": "TRUE_FALSE",
       "difficulty": 3,
-      "prompt": "Un catalyseur accélère l’atteinte de l’équilibre, mais n’en change pas la position.",
+      "prompt": "Un catalyseur peut accélérer une réaction chimique sans modifier son état d’équilibre final.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Il agit sur la cinétique, tandis que la position de l’équilibre reste la même."
+      "correction": "Vrai. Il permet d’atteindre l’équilibre plus rapidement, sans déplacer sa position."
     },
     {
       "slug": "catalyseur-voie-reactionnelle-alternative-short",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment appelle-t-on la voie alternative qu’un catalyseur permet à une réaction d’emprunter ?",
+      "prompt": "Comment appelle-t-on une substance qui accélère une réaction chimique sans être consommée à la fin ?",
       "solution": {
         "accepted_answers": [
-          "un mécanisme réactionnel",
-          "mécanisme réactionnel alternatif",
-          "une voie réactionnelle alternative"
+          "catalyseur",
+          "un catalyseur",
+          "catalyseurs",
+          "un agent catalytique"
         ]
       },
-      "correction": "Le catalyseur accélère la réaction en proposant un mécanisme réactionnel alternatif."
+      "correction": "C’est un catalyseur : il aide la réaction à se produire plus vite et peut être réutilisé."
     }
   ],
   "editorial_review": {

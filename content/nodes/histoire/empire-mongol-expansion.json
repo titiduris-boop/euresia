@@ -30,52 +30,58 @@
       "slug": "empire-mongol-expansion-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quel chef lance les grandes conquêtes mongoles au XIIIe siècle ?",
+      "prompt": "Quel atout militaire favorise les conquêtes mongoles au XIIIe siècle ?",
       "options": [
         {
           "id": "a",
-          "text": "Alexandre le Grand"
+          "text": "Une flotte de guerre dominant les océans"
         },
         {
           "id": "b",
-          "text": "Gengis Khan"
+          "text": "Une cavalerie très mobile, avec d’habiles archers"
         },
         {
           "id": "c",
-          "text": "Charlemagne"
+          "text": "Des légions combattant comme dans la Rome antique"
         },
         {
           "id": "d",
-          "text": "Soliman"
+          "text": "Des armées équipées de fusils modernes"
         }
       ],
       "solution": {
         "correct_option_id": "b"
       },
-      "correction": "Réponse attendue : Gengis Khan. Sous Gengis Khan et ses successeurs, les armées mongoles conquièrent des territoires en Asie et en Europe orientale. Les échanges, les circulations et les communications sont facilités dans certaines zones, mais les conquêtes s’accompagnent de destructions et de violences majeures."
+      "correction": "Une cavalerie très mobile, avec d’habiles archers. L’organisation des armées contribue aussi à leurs succès."
     },
     {
       "slug": "empire-mongol-expansion-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Au XIIIe siècle, les conquêtes mongoles créent le plus vaste empire terrestre d’un seul tenant de l’histoire.",
+      "prompt": "L’Empire mongol devient le plus vaste empire terrestre d’un seul tenant de l’histoire.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Sous Gengis Khan et ses successeurs, les armées mongoles conquièrent des territoires en Asie et en Europe orientale. Les échanges, les circulations et les communications sont facilités dans certaines zones, mais les conquêtes s’accompagnent de destructions et de violences majeures."
+      "correction": "Vrai. Gengis Khan et ses successeurs étendent leur pouvoir sur une immense partie de l’Eurasie."
     },
     {
       "slug": "empire-mongol-expansion-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Qui lance les grandes conquêtes de l’Empire mongol au XIIIe siècle ?",
+      "prompt": "Quel chef unifie les tribus mongoles avant de lancer de grandes conquêtes au XIIIe siècle ?",
       "solution": {
         "accepted_answers": [
-          "Gengis Khan"
+          "Gengis Khan",
+          "Genghis Khan",
+          "Chinggis Khan",
+          "Gengis",
+          "Temüjin",
+          "Temoudjin",
+          "Temudjin"
         ],
         "answer_kind": "name"
       },
-      "correction": "Réponse attendue : Gengis Khan. Sous Gengis Khan et ses successeurs, les armées mongoles conquièrent des territoires en Asie et en Europe orientale. Les échanges, les circulations et les communications sont facilités dans certaines zones, mais les conquêtes s’accompagnent de destructions et de violences majeures."
+      "correction": "Gengis Khan. Ses successeurs poursuivent l’expansion après sa mort en 1227."
     }
   ],
   "editorial_review": {

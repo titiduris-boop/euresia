@@ -50,45 +50,45 @@
       "slug": "taux-chomage-population-active-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Par quelle population divise-t-on le nombre de chômeurs pour calculer le taux de chômage ?",
+      "prompt": "Pour calculer le taux de chômage, à quel groupe compare-t-on le nombre de personnes au chômage ?",
       "options": [
         {
           "id": "a",
-          "text": "La population active"
+          "text": "Aux personnes en emploi ou au chômage"
         },
         {
           "id": "b",
-          "text": "La population totale"
+          "text": "À tous les habitants du pays"
         },
         {
           "id": "c",
-          "text": "Les seuls salariés"
+          "text": "Uniquement aux salariés à plein temps"
         },
         {
           "id": "d",
-          "text": "Les seules personnes inactives"
+          "text": "Uniquement aux retraités"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "La population active comprend les personnes en emploi et les chômeurs. La population totale inclut aussi des personnes inactives et donne un autre indicateur."
+      "correction": "À la population active : les personnes qui travaillent ou sont au chômage, et non à tous les habitants."
     },
     {
       "slug": "taux-chomage-population-active-vf",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Le taux de chômage est la proportion de chômeurs dans toute la population.",
+      "prompt": "Le taux de chômage compare les chômeurs à l’ensemble de la population, y compris les enfants et les retraités.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. Le taux se rapporte à la population active ; la proportion dans la population totale est appelée part de chômage."
+      "correction": "Faux. Le taux se calcule parmi la population active, qui comprend les personnes en emploi et les chômeurs."
     },
     {
       "slug": "taux-chomage-population-active-short",
       "type": "SHORT_ANSWER",
       "difficulty": 2,
-      "prompt": "On compte 10 chômeurs parmi 100 actifs. Quel est le taux de chômage en pourcentage ?",
+      "prompt": "Sur 100 personnes actives, 10 sont au chômage. Quel est le taux de chômage ?",
       "solution": {
         "accepted_answers": [
           "10",
@@ -99,7 +99,7 @@
           "10 pour cent"
         ]
       },
-      "correction": "Le calcul est 10 ÷ 100 × 100 = 10 %. Les 100 actifs constituent le dénominateur, pas uniquement les personnes en emploi."
+      "correction": "Il est de 10 % : on rapporte les 10 chômeurs aux 100 personnes actives."
     }
   ],
   "editorial_review": {

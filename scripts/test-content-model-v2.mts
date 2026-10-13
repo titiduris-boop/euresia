@@ -5,6 +5,12 @@ import { loadContentCatalog, validateV2Fields, catalogErrors, normalizeText } fr
 import { validateContent } from './validate-content.mjs';
 import { isKnowledgeDiagramV1 } from '../lib/learning/knowledge-diagram-contract-v1.ts';
 import { buildLearningCardPayload } from './content/mission-factory-v1.mjs';
+import './test-history-editorial-v2.mts';
+import './test-science-editorial-v2.mts';
+import './test-geography-editorial-v2.mts';
+import './test-institutions-editorial-v2.mts';
+import './test-arts-editorial-v2.mts';
+import './test-diagnostic-catalog-editorial-v2.mts';
 const baseline = '8f5f5517a2a5cf9824e76284fcd8abfa9f62525f';
 // Historical preservation uses the normalization frozen at the 24F cleanup,
 // not today's grader. Broadening correction must never authorize content edits.
@@ -30,6 +36,112 @@ for (const change of promptChanges) {
   uniqueChanges.add(key);
   assert.notEqual(change.before, change.after, 'A manifest entry must describe an actual change');
 }
+// V2 human-centered editorial amendments remain explicit, reviewable, and strictly scoped.
+const sportV2 = JSON.parse(readFileSync(new URL('../docs/editorial/CULTURE_G_V2_HISTORICAL_SPORT_ALLOWLIST.json', import.meta.url), 'utf8'));
+const economyV2 = JSON.parse(readFileSync(new URL('../docs/editorial/CULTURE_G_V2_HISTORICAL_ECONOMY_ALLOWLIST.json', import.meta.url), 'utf8'));
+const historyV2 = JSON.parse(readFileSync(new URL('../docs/editorial/CULTURE_G_V2_HISTORICAL_HISTORY_ALLOWLIST.json', import.meta.url), 'utf8'));
+const scienceV2 = JSON.parse(readFileSync(new URL('../docs/editorial/CULTURE_G_V2_HISTORICAL_SCIENCE_ALLOWLIST.json', import.meta.url), 'utf8'));
+const artsV2 = JSON.parse(readFileSync(new URL('../docs/editorial/CULTURE_G_V2_HISTORICAL_ARTS_ALLOWLIST.json', import.meta.url), 'utf8'));
+const institutionsV2 = JSON.parse(readFileSync(new URL('../docs/editorial/CULTURE_G_V2_HISTORICAL_INSTITUTIONS_ALLOWLIST.json', import.meta.url), 'utf8'));
+assert.deepEqual(Object.keys(institutionsV2).sort(), ['baseCommit','purpose','reviewDate','revisions','schemaVersion']);
+assert.equal(institutionsV2.schemaVersion, 2);
+assert.equal(institutionsV2.baseCommit, 'bb73a44ba84e0a91b2dee4744ebfc5d4e241c992');
+assert.equal(institutionsV2.revisions.length, 6);
+for (const revision of institutionsV2.revisions) {
+  assert.deepEqual(Object.keys(revision).sort(), ['after','before','file','knowledgeSlug']);
+  const prior = JSON.parse(execFileSync('git', ['show', `${institutionsV2.baseCommit}:${revision.file}`], {encoding:'utf8'}));
+  assert.equal(revision.knowledgeSlug, prior.slug);
+  assert.deepEqual(revision.before, prior.interactions);
+}
+const geographyV2 = JSON.parse(readFileSync(new URL('../docs/editorial/CULTURE_G_V2_HISTORICAL_GEOGRAPHY_ALLOWLIST.json', import.meta.url), 'utf8'));
+assert.deepEqual(Object.keys(geographyV2).sort(), ['baseCommit','purpose','reviewDate','revisions','schemaVersion']);
+assert.equal(geographyV2.schemaVersion, 2);
+assert.equal(geographyV2.baseCommit, 'bb73a44ba84e0a91b2dee4744ebfc5d4e241c992');
+assert.equal(geographyV2.revisions.length, 8);
+for (const revision of geographyV2.revisions) {
+  assert.deepEqual(Object.keys(revision).sort(), ['after','before','file','knowledgeSlug']);
+  const prior = JSON.parse(execFileSync('git', ['show', `${geographyV2.baseCommit}:${revision.file}`], {encoding:'utf8'}));
+  assert.equal(revision.knowledgeSlug, prior.slug);
+  assert.deepEqual(revision.before, prior.interactions);
+}
+assert.deepEqual(Object.keys(artsV2).sort(), ['baseCommit', 'purpose', 'reviewDate', 'revisions', 'schemaVersion']);
+assert.equal(artsV2.schemaVersion, 2);
+assert.equal(artsV2.baseCommit, 'f8b0511853d116111e49798ee729f83aa075cd1e');
+assert.equal(artsV2.revisions.length, 8, 'All eight protected Arts cards must be explicitly revised');
+for (const revision of artsV2.revisions) {
+  assert.deepEqual(Object.keys(revision).sort(), ['after', 'before', 'file', 'knowledgeSlug']);
+  const prior = JSON.parse(execFileSync('git', ['show', `${artsV2.baseCommit}:${revision.file}`], {encoding: 'utf8'}));
+  assert.equal(revision.knowledgeSlug, prior.slug);
+  assert.deepEqual(revision.before, prior.interactions, 'Arts baseline must match frozen pre-rewrite commit');
+}
+assert.deepEqual(Object.keys(scienceV2).sort(), ['baseCommit', 'purpose', 'reviewDate', 'revisions', 'schemaVersion']);
+assert.equal(scienceV2.schemaVersion, 2);
+assert.equal(scienceV2.baseCommit, '02a4b8bae668368f8101467c788e4833dfacd710');
+assert.equal(scienceV2.revisions.length, 8, 'All eight protected Science cards are explicitly revised');
+for (const revision of scienceV2.revisions) {
+  assert.deepEqual(Object.keys(revision).sort(), ['after', 'before', 'file', 'knowledgeSlug']);
+  const prior = JSON.parse(execFileSync('git', ['show', `${scienceV2.baseCommit}:${revision.file}`], {encoding:'utf8'}));
+  assert.equal(revision.knowledgeSlug, prior.slug);
+  assert.deepEqual(revision.before, prior.interactions, 'Science before must match the exact pre-rewrite commit');
+}
+assert.deepEqual(Object.keys(historyV2).sort(), ['baseCommit', 'purpose', 'reviewDate', 'revisions', 'schemaVersion']);
+assert.equal(historyV2.schemaVersion, 2);
+assert.equal(historyV2.baseCommit, '01189076ecbaff21e1a197c06ccd9f74395d4d6a');
+assert.equal(historyV2.revisions.length, 8, 'All eight protected History cards are explicitly revised');
+for (const revision of historyV2.revisions) {
+  assert.deepEqual(Object.keys(revision).sort(), ['after', 'before', 'file', 'knowledgeSlug']);
+  const prior = JSON.parse(execFileSync('git', ['show', `${historyV2.baseCommit}:${revision.file}`], {encoding:'utf8'}));
+  assert.equal(revision.knowledgeSlug, prior.slug);
+  assert.deepEqual(revision.before, prior.interactions, 'History before must match the exact pre-rewrite commit');
+}
+assert.equal(sportV2.schemaVersion, 2);
+assert.equal(economyV2.schemaVersion, 2);
+assert.equal(economyV2.baseCommit, 'b5480c98f9df1241687cdd627b525c16a4602f2c');
+assert.equal(economyV2.revisions.length, 6, 'Six historical Economy cards are explicitly revised');
+assert.equal(sportV2.baseCommit, 'b5480c98f9df1241687cdd627b525c16a4602f2c');
+assert.equal(sportV2.revisions.length, 6, 'Six historical Sport cards are explicitly revised in this first pass');
+type HistoricalV2Interaction = {
+  slug: string;
+  options?: { id: string; text: string }[];
+  solution?: Record<string, unknown>;
+  [key: string]: unknown;
+};
+type HistoricalV2Amendment = {
+  file: string;
+  knowledgeSlug: string;
+  before: HistoricalV2Interaction[];
+  after: HistoricalV2Interaction[];
+};
+const historicalV2ByFile = new Map<string, HistoricalV2Amendment>();
+for (const [prefix, revisions] of [
+  ['content/nodes/sport/', sportV2.revisions],
+  ['content/nodes/economie/', economyV2.revisions],
+  ['content/nodes/histoire/', historyV2.revisions],
+  ['content/nodes/sciences/', scienceV2.revisions],
+  ['content/nodes/arts-culture/', artsV2.revisions],
+  ['content/nodes/geographie/', geographyV2.revisions],
+  ['content/nodes/politique-institutions/', institutionsV2.revisions],
+] as const) {
+  for (const revision of revisions) {
+    assert.ok(initialFiles.includes(revision.file), 'V2 amendments apply only to historically protected files');
+    assert.ok(revision.file.startsWith(prefix), 'Historical V2 manifest must match its domain');
+    assert.ok(!historicalV2ByFile.has(revision.file), 'No duplicate V2 historical revisions');
+    assert.equal(revision.before.length, 3);
+    assert.equal(revision.after.length, 3);
+    historicalV2ByFile.set(revision.file, revision);
+  }
+}
+const historicalV2Invariant = (source: HistoricalV2Interaction) => {
+  const copy: Record<string, unknown> = structuredClone(source);
+  delete copy.prompt;
+  delete copy.correction;
+  delete copy.options;
+  if (copy.solution && typeof copy.solution === 'object') {
+    const solution = copy.solution as Record<string, unknown>;
+    delete solution.accepted_answers;
+  }
+  return copy;
+};
 const assertHistoricalFields = (actual: Record<string, unknown>, expected: Record<string, unknown>, file: string) => {
   for (const [field, value] of Object.entries(expected)) if (field !== 'schema_version') {
     assert.deepEqual(actual[field], value, `${file}: historical ${field} preserved except frozen answer deduplication and explicitly manifested prompts`);
@@ -48,7 +160,9 @@ for (const file of initialFiles) {
     assert.equal(change.before, interaction.prompt, `${file}: exact historical prompt, not normalized`);
     const current = node.interactions.find((interaction: { slug: string }) => interaction.slug === change.interactionSlug);
     assert.ok(current);
-    assert.equal(current.prompt, change.after, `${file}: exact manifested new prompt`);
+    const sportV2Interaction = historicalV2ByFile.get(file)?.after.find((item: { slug: string }) => item.slug === change.interactionSlug);
+    assert.equal(current.prompt, sportV2Interaction?.prompt ?? change.after,
+      `${file}: latest explicitly manifested prompt`);
     interaction.prompt = change.after;
   }
   // 24F permits only removal of answers already equivalent under the frozen runtime.
@@ -60,6 +174,26 @@ for (const file of initialFiles) {
       if (seen.has(key)) return false;
       seen.add(key); return true;
     });
+  }
+  // Apply only explicitly manifested post-V1 editorial edits; all other historical
+  // content remains bit-for-bit equivalent to the protected baseline.
+  const sportRevision = historicalV2ByFile.get(file);
+  if (sportRevision) {
+    assert.equal(sportRevision.knowledgeSlug, old.slug);
+    assert.deepEqual(sportRevision.before, expected.interactions,
+      `${file}: V2 before must equal the V1-approved, historically frozen state`);
+    for (let index = 0; index < expected.interactions.length; index++) {
+      const prior = sportRevision.before[index];
+      const next = sportRevision.after[index];
+      assert.deepEqual(historicalV2Invariant(next), historicalV2Invariant(prior),
+        `${file}: no type, slug, difficulty or grading truth change is authorized`);
+      assert.deepEqual(next.options?.map((o: { id: string }) => o.id),
+        prior.options?.map((o: { id: string }) => o.id),
+        `${file}: QCM option IDs must remain stable`);
+      assert.equal(next.slug, prior.slug);
+      assert.notDeepEqual(next, prior, `${file}: amendment must change something`);
+    }
+    expected.interactions = structuredClone(sportRevision.after);
   }
   assertHistoricalFields(node, expected, file);
   // Mutation probes exercise the same strict comparator, including listed and unlisted prompts.

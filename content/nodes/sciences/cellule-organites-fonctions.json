@@ -23,6 +23,12 @@
       "title": "Deoxyribonucleic Acid (DNA) Fact Sheet — DNA in nucleus",
       "url": "https://www.genome.gov/about-genomics/fact-sheets/Deoxyribonucleic-Acid-Fact-Sheet",
       "accessed_at": "2026-10-10"
+    },
+    {
+      "title": "Eukaryotic Cells",
+      "publisher": "OpenStax — Rice University",
+      "url": "https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells",
+      "accessed_at": "2026-10-12"
     }
   ],
   "interactions": [
@@ -30,52 +36,55 @@
       "slug": "cellule-organites-fonctions-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Dans une cellule eucaryote, quel compartiment contient notamment l’ADN ?",
+      "prompt": "Dans une cellule humaine qui en possède un, quel compartiment abrite la majeure partie de l’ADN ?",
       "options": [
         {
           "id": "a",
-          "text": "Membrane plasmique"
+          "text": "La membrane plasmique"
         },
         {
           "id": "b",
-          "text": "Ribosome"
+          "text": "Un ribosome"
         },
         {
           "id": "c",
-          "text": "Noyau"
+          "text": "Le noyau"
         },
         {
           "id": "d",
-          "text": "Lysosome"
+          "text": "Un lysosome"
         }
       ],
       "solution": {
         "correct_option_id": "c"
       },
-      "correction": "Réponse attendue : Noyau. La membrane délimite la cellule, le cytoplasme accueille de nombreuses réactions et l’ADN porte l’information génétique. Les cellules eucaryotes possèdent notamment un noyau et des organites comme les mitochondries ; les cellules procaryotes ont une organisation différente."
+      "correction": "Le noyau. Une petite quantité d’ADN se trouve aussi dans les mitochondries."
     },
     {
       "slug": "cellule-organites-fonctions-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "La cellule est l’unité de base du vivant.",
+      "prompt": "Une bactérie est elle aussi constituée d’une cellule.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. La membrane délimite la cellule, le cytoplasme accueille de nombreuses réactions et l’ADN porte l’information génétique. Les cellules eucaryotes possèdent notamment un noyau et des organites comme les mitochondries ; les cellules procaryotes ont une organisation différente."
+      "correction": "Vrai. Elle est unicellulaire, alors que notre corps rassemble un très grand nombre de cellules."
     },
     {
       "slug": "cellule-organites-fonctions-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel compartiment d’une cellule eucaryote contient notamment l’ADN ?",
+      "prompt": "Quel compartiment de la cellule a une enveloppe percée de pores et contient les chromosomes chez les animaux et les plantes ?",
       "solution": {
         "accepted_answers": [
-          "Noyau"
+          "Noyau",
+          "le noyau",
+          "noyau cellulaire",
+          "le noyau cellulaire"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Noyau. La membrane délimite la cellule, le cytoplasme accueille de nombreuses réactions et l’ADN porte l’information génétique. Les cellules eucaryotes possèdent notamment un noyau et des organites comme les mitochondries ; les cellules procaryotes ont une organisation différente."
+      "correction": "Le noyau. Son enveloppe sépare ce compartiment du reste de la cellule."
     }
   ],
   "editorial_review": {

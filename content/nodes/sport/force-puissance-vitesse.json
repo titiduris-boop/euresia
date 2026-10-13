@@ -30,52 +30,54 @@
       "slug": "force-puissance-vitesse-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quelle grandeur correspond au travail effectué par unité de temps ?",
+      "prompt": "Deux sportifs soulèvent la même charge sur la même hauteur, mais l’un est plus rapide. Quelle qualité exprime-t-il davantage ?",
       "options": [
         {
           "id": "a",
-          "text": "Force"
+          "text": "La force maximale uniquement"
         },
         {
           "id": "b",
-          "text": "Vitesse"
+          "text": "La souplesse"
         },
         {
           "id": "c",
-          "text": "Puissance"
+          "text": "La puissance"
         },
         {
           "id": "d",
-          "text": "Énergie"
+          "text": "L’endurance de très longue durée"
         }
       ],
       "solution": {
         "correct_option_id": "c"
       },
-      "correction": "Réponse attendue : Puissance. Un athlète peut être très fort sans produire sa force rapidement. La puissance dépend notamment de la force et de la vitesse du mouvement. Les exigences diffèrent selon le sport, la technique et la durée de l’effort."
+      "correction": "La puissance : à travail égal, réaliser le mouvement plus rapidement demande davantage de puissance."
     },
     {
       "slug": "force-puissance-vitesse-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "La vitesse décrit le déplacement au cours du temps.",
+      "prompt": "La vitesse indique la distance parcourue pendant un temps donné.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Un athlète peut être très fort sans produire sa force rapidement. La puissance dépend notamment de la force et de la vitesse du mouvement. Les exigences diffèrent selon le sport, la technique et la durée de l’effort."
+      "correction": "Vrai. Elle permet de comparer des déplacements : par exemple, parcourir 100 mètres en moins de temps."
     },
     {
       "slug": "force-puissance-vitesse-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment appelle-t-on la grandeur qui mesure le travail effectué par unité de temps ?",
+      "prompt": "En sport, quel mot décrit la capacité à produire un effort important très rapidement ?",
       "solution": {
         "accepted_answers": [
-          "Puissance"
+          "Puissance",
+          "la puissance",
+          "puissance musculaire"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Puissance. Un athlète peut être très fort sans produire sa force rapidement. La puissance dépend notamment de la force et de la vitesse du mouvement. Les exigences diffèrent selon le sport, la technique et la durée de l’effort."
+      "correction": "La puissance associe l’effort produit et la rapidité avec laquelle il est réalisé."
     }
   ],
   "editorial_review": {

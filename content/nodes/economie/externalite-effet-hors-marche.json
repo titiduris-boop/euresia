@@ -33,52 +33,54 @@
       "slug": "externalite-effet-hors-marche-qcm",
       "type": "QCM",
       "difficulty": 3,
-      "prompt": "Quand parle-t-on d’externalité ?",
+      "prompt": "Une usine pollue l’air du quartier sans payer les dommages subis par les habitants. Qu’illustre cette situation ?",
       "options": [
         {
           "id": "a",
-          "text": "Lorsqu’un effet sur des tiers n’est pas reflété dans le prix"
+          "text": "Une conséquence subie par d’autres sans être incluse dans le prix"
         },
         {
           "id": "b",
-          "text": "Lorsqu’un prix augmente après une vente"
+          "text": "Une remise commerciale accordée aux clients"
         },
         {
           "id": "c",
-          "text": "Lorsqu’une entreprise exporte un produit"
+          "text": "Une hausse automatique des salaires"
         },
         {
           "id": "d",
-          "text": "Lorsqu’un acheteur change de fournisseur"
+          "text": "Une baisse des ventes à l’étranger"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Une externalité est un effet externe sur des tiers qui n’est pas intégré au prix de marché."
+      "correction": "C’est un effet négatif sur des personnes extérieures à l’échange, qui n’est pas intégré au prix du produit."
     },
     {
       "slug": "externalite-effet-hors-marche-vf",
       "type": "TRUE_FALSE",
       "difficulty": 3,
-      "prompt": "Une externalité peut procurer un bénéfice à des tiers, et pas seulement leur imposer un coût.",
+      "prompt": "Une activité peut aussi avoir des effets positifs sur les voisins sans qu’ils paient pour cela.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Il existe des externalités positives comme négatives."
+      "correction": "Vrai. Un jardin entretenu ou des connaissances partagées peuvent profiter à d’autres personnes."
     },
     {
       "slug": "externalite-effet-hors-marche-short",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Dans le prix de marché, quel type d’effet sur les tiers n’est pas pris en compte dans une externalité ?",
+      "prompt": "Comment appelle-t-on en économie un effet d’une activité sur d’autres personnes, sans qu’il soit pris en compte dans le prix ?",
       "solution": {
         "accepted_answers": [
+          "externalité",
+          "une externalité",
           "effet externe",
-          "les effets externes"
+          "un effet externe"
         ]
       },
-      "correction": "L’externalité correspond à un effet externe non reflété dans le prix."
+      "correction": "C’est une externalité : elle peut être positive ou négative pour des personnes extérieures à l’échange."
     }
   ],
   "editorial_review": {

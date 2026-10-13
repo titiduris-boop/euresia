@@ -1,0 +1,904 @@
+{
+  "schemaVersion": 2,
+  "baseCommit": "bb73a44ba84e0a91b2dee4744ebfc5d4e241c992",
+  "reviewDate": "2026-10-12",
+  "purpose": "Reprise explicite des huit fiches Géographie historiques ; identités, niveaux et bonnes réponses inchangés.",
+  "revisions": [
+    {
+      "file": "content/nodes/geographie/ceinture-feu-pacifique.json",
+      "knowledgeSlug": "ceinture-feu-pacifique",
+      "before": [
+        {
+          "slug": "ring-fire-ocean-qcm",
+          "type": "QCM",
+          "difficulty": 2,
+          "prompt": "Autour de quel océan se situe principalement la ceinture de feu ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Pacifique"
+            },
+            {
+              "id": "b",
+              "text": "Atlantique"
+            },
+            {
+              "id": "c",
+              "text": "Arctique"
+            },
+            {
+              "id": "d",
+              "text": "Indien uniquement"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "La ceinture de feu entoure en grande partie le bassin du Pacifique, où de nombreuses limites de plaques sont très actives."
+        },
+        {
+          "slug": "ring-fire-seismes-volcans-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "La ceinture de feu est associée à une forte concentration de séismes et d'éruptions volcaniques.",
+          "solution": {
+            "correct": true
+          },
+          "correction": "Vrai. Les limites de plaques du pourtour pacifique, notamment les zones de subduction, expliquent cette forte activité sismique et volcanique."
+        },
+        {
+          "slug": "ring-fire-processus-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 2,
+          "prompt": "Quel processus tectonique, où une plaque plonge sous une autre, est fréquent dans la ceinture de feu ?",
+          "solution": {
+            "accepted_answers": [
+              "subduction",
+              "la subduction"
+            ]
+          },
+          "correction": "La subduction est très fréquente autour du Pacifique et joue un rôle majeur dans la formation des fosses, des séismes et des arcs volcaniques."
+        }
+      ],
+      "after": [
+        {
+          "slug": "ring-fire-ocean-qcm",
+          "type": "QCM",
+          "difficulty": 2,
+          "prompt": "Du Japon au Chili, la « ceinture de feu » dessine un vaste arc autour de quel océan ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Le Pacifique"
+            },
+            {
+              "id": "b",
+              "text": "L’Atlantique"
+            },
+            {
+              "id": "c",
+              "text": "L’Arctique"
+            },
+            {
+              "id": "d",
+              "text": "L’Indien"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "Le Pacifique. Ses bordures concentrent de nombreuses limites de plaques actives."
+        },
+        {
+          "slug": "ring-fire-seismes-volcans-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Au Japon comme au Chili, la ceinture de feu aide à expliquer la fréquence des séismes et la présence de nombreux volcans.",
+          "solution": {
+            "correct": true
+          },
+          "correction": "Vrai. Les mouvements des plaques, notamment lorsqu’une plaque plonge sous une autre, alimentent cette activité."
+        },
+        {
+          "slug": "ring-fire-processus-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 2,
+          "prompt": "Autour du Pacifique, une plaque peut s’enfoncer sous une autre. Quel nom porte ce mouvement ?",
+          "solution": {
+            "accepted_answers": [
+              "subduction",
+              "la subduction"
+            ]
+          },
+          "correction": "La subduction. Elle peut former une fosse océanique et favoriser séismes et volcanisme."
+        }
+      ]
+    },
+    {
+      "file": "content/nodes/geographie/equateur-hemispheres-terre.json",
+      "knowledgeSlug": "equateur-hemispheres-terre",
+      "before": [
+        {
+          "slug": "equateur-hemispheres-qcm",
+          "type": "QCM",
+          "difficulty": 1,
+          "prompt": "Quels deux hémisphères l’équateur sépare-t-il ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "L'hémisphère Est et l'hémisphère Ouest"
+            },
+            {
+              "id": "b",
+              "text": "L'hémisphère Nord et l'hémisphère Sud"
+            },
+            {
+              "id": "c",
+              "text": "Les tropiques et les zones polaires"
+            },
+            {
+              "id": "d",
+              "text": "L'Europe et l'Afrique"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "b"
+          },
+          "correction": "L'équateur divise conventionnellement la Terre entre l'hémisphère Nord et l'hémisphère Sud. Il correspond à la latitude 0°."
+        },
+        {
+          "slug": "equateur-latitude-zero-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 1,
+          "prompt": "L'équateur correspond à la latitude 0°.",
+          "solution": {
+            "correct": true
+          },
+          "correction": "Vrai. La latitude de l'équateur est fixée à 0°, et les autres latitudes sont mesurées vers le nord ou vers le sud à partir de cette référence."
+        },
+        {
+          "slug": "equateur-nom-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 1,
+          "prompt": "Comment s'appelle la ligne imaginaire qui sépare la Terre en hémisphères Nord et Sud ?",
+          "solution": {
+            "accepted_answers": [
+              "équateur",
+              "l'équateur",
+              "l equateur"
+            ]
+          },
+          "correction": "Il s'agit de l'équateur. Cette ligne imaginaire constitue le parallèle de référence et correspond à une latitude de 0°."
+        }
+      ],
+      "after": [
+        {
+          "slug": "equateur-hemispheres-qcm",
+          "type": "QCM",
+          "difficulty": 1,
+          "prompt": "En traversant l’équateur, on passe entre quelles deux moitiés du globe ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Les hémisphères Est et Ouest"
+            },
+            {
+              "id": "b",
+              "text": "Les hémisphères Nord et Sud"
+            },
+            {
+              "id": "c",
+              "text": "Les zones tropicales et polaires"
+            },
+            {
+              "id": "d",
+              "text": "Les faces éclairée et sombre"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "b"
+          },
+          "correction": "Les hémisphères Nord et Sud. Cette ligne imaginaire fait le tour de la Terre à mi-chemin des pôles."
+        },
+        {
+          "slug": "equateur-latitude-zero-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 1,
+          "prompt": "Sur une carte, un lieu situé exactement sur l’équateur a une latitude de 0°.",
+          "solution": {
+            "correct": true
+          },
+          "correction": "Vrai. La latitude mesure la position au nord ou au sud de cette ligne de référence."
+        },
+        {
+          "slug": "equateur-nom-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 1,
+          "prompt": "À Quito, en Équateur, on peut visiter un monument dédié à la latitude zéro. Quelle ligne imaginaire célèbre-t-il ?",
+          "solution": {
+            "accepted_answers": [
+              "équateur",
+              "l'équateur",
+              "l equateur"
+            ]
+          },
+          "correction": "L’équateur. Le monument rappelle cette ligne, sans garantir que son emplacement coïncide exactement avec la latitude zéro."
+        }
+      ]
+    },
+    {
+      "file": "content/nodes/geographie/formation-himalaya-collision-plaques.json",
+      "knowledgeSlug": "formation-himalaya-collision-plaques",
+      "before": [
+        {
+          "slug": "himalaya-plaques-qcm",
+          "type": "QCM",
+          "difficulty": 2,
+          "prompt": "Quelles plaques sont entrées en collision pour former principalement l’Himalaya ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Plaque indienne et plaque eurasienne"
+            },
+            {
+              "id": "b",
+              "text": "Plaque pacifique et plaque africaine"
+            },
+            {
+              "id": "c",
+              "text": "Plaque antarctique et plaque arabique"
+            },
+            {
+              "id": "d",
+              "text": "Plaque sud-américaine et plaque nord-américaine"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "L'Himalaya résulte principalement de la collision entre la plaque indienne et la plaque eurasienne, commencée il y a des dizaines de millions d'années."
+        },
+        {
+          "slug": "himalaya-tectonique-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "La formation de l'Himalaya est un exemple de relief créé par la tectonique des plaques.",
+          "solution": {
+            "correct": true
+          },
+          "correction": "Vrai. La convergence puis la collision entre l'Inde et l'Eurasie ont comprimé et soulevé la croûte, donnant naissance à l'Himalaya."
+        },
+        {
+          "slug": "himalaya-continent-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 3,
+          "prompt": "Quel sous-continent s’est déplacé vers le nord et a heurté l’Eurasie, contribuant à former l’Himalaya ?",
+          "solution": {
+            "accepted_answers": [
+              "inde",
+              "l'inde",
+              "l inde",
+              "sous-continent indien",
+              "sous continent indien"
+            ]
+          },
+          "correction": "Il s'agit de l'Inde. Son déplacement vers le nord puis sa collision avec l'Eurasie sont à l'origine de la formation de l'Himalaya."
+        }
+      ],
+      "after": [
+        {
+          "slug": "himalaya-plaques-qcm",
+          "type": "QCM",
+          "difficulty": 2,
+          "prompt": "Quelle rencontre de plaques a fait naître l’Himalaya, la chaîne où se trouve l’Everest ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Les plaques indienne et eurasienne"
+            },
+            {
+              "id": "b",
+              "text": "Les plaques pacifique et africaine"
+            },
+            {
+              "id": "c",
+              "text": "Les plaques antarctique et arabique"
+            },
+            {
+              "id": "d",
+              "text": "Les plaques sud-américaine et nord-américaine"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "La collision des plaques indienne et eurasienne. Leur rapprochement a comprimé et épaissi la croûte terrestre."
+        },
+        {
+          "slug": "himalaya-tectonique-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "L’Himalaya continue d’être déformé par le rapprochement des plaques : sa formation n’est pas une histoire complètement terminée.",
+          "solution": {
+            "correct": true
+          },
+          "correction": "Vrai. La collision se poursuit ; les reliefs évoluent aussi sous l’effet de l’érosion."
+        },
+        {
+          "slug": "himalaya-continent-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 3,
+          "prompt": "Avant de rencontrer l’Eurasie, quel sous-continent a voyagé vers le nord jusqu’à former l’Himalaya ?",
+          "solution": {
+            "accepted_answers": [
+              "inde",
+              "l'inde",
+              "l inde",
+              "sous-continent indien",
+              "sous continent indien"
+            ]
+          },
+          "correction": "L’Inde. Ce déplacement a commencé bien avant la collision, sur des dizaines de millions d’années."
+        }
+      ]
+    },
+    {
+      "file": "content/nodes/geographie/meridien-greenwich-longitude-zero.json",
+      "knowledgeSlug": "meridien-greenwich-longitude-zero",
+      "before": [
+        {
+          "slug": "greenwich-longitude-qcm",
+          "type": "QCM",
+          "difficulty": 1,
+          "prompt": "À quelle longitude correspond le méridien de Greenwich ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "0°"
+            },
+            {
+              "id": "b",
+              "text": "45° E"
+            },
+            {
+              "id": "c",
+              "text": "90° W"
+            },
+            {
+              "id": "d",
+              "text": "180°"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "Le méridien historique de Greenwich correspond à la longitude 0° et sert de référence aux longitudes est et ouest."
+        },
+        {
+          "slug": "greenwich-est-ouest-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 1,
+          "prompt": "Le méridien de Greenwich sert de référence pour distinguer les longitudes est et ouest.",
+          "solution": {
+            "correct": true
+          },
+          "correction": "Vrai. Les longitudes sont mesurées vers l'est ou vers l'ouest à partir du méridien origine historiquement fixé à Greenwich."
+        },
+        {
+          "slug": "greenwich-ville-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 1,
+          "prompt": "Dans quel quartier de Londres se trouve le méridien origine historique ?",
+          "solution": {
+            "accepted_answers": [
+              "Greenwich"
+            ]
+          },
+          "correction": "Le méridien origine historique passe par l'Observatoire royal de Greenwich, à Londres."
+        }
+      ],
+      "after": [
+        {
+          "slug": "greenwich-longitude-qcm",
+          "type": "QCM",
+          "difficulty": 1,
+          "prompt": "Sur les cartes traditionnelles, quelle longitude sert de point de départ au méridien de Greenwich ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "0°"
+            },
+            {
+              "id": "b",
+              "text": "45° est"
+            },
+            {
+              "id": "c",
+              "text": "90° ouest"
+            },
+            {
+              "id": "d",
+              "text": "180°"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "0°. Greenwich est la référence historique des longitudes ; les systèmes géodésiques modernes utilisent un méridien légèrement décalé."
+        },
+        {
+          "slug": "greenwich-est-ouest-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 1,
+          "prompt": "Une longitude indiquée « est » ou « ouest » se repère par rapport au méridien origine, historiquement celui de Greenwich.",
+          "solution": {
+            "correct": true
+          },
+          "correction": "Vrai. La longitude situe un lieu à l’est ou à l’ouest de cette référence, tandis que la latitude le situe au nord ou au sud de l’équateur."
+        },
+        {
+          "slug": "greenwich-ville-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 1,
+          "prompt": "Quel quartier de Londres abrite l’Observatoire royal célèbre pour son méridien historique ?",
+          "solution": {
+            "accepted_answers": [
+              "Greenwich"
+            ]
+          },
+          "correction": "Greenwich. Le méridien y a été retenu comme référence internationale en 1884."
+        }
+      ]
+    },
+    {
+      "file": "content/nodes/geographie/mousson-renversement-saisonnier-vents.json",
+      "knowledgeSlug": "mousson-renversement-saisonnier-vents",
+      "before": [
+        {
+          "slug": "mousson-definition-qcm",
+          "type": "QCM",
+          "difficulty": 3,
+          "prompt": "Qu'est-ce qui définit d'abord une mousson ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Un changement saisonnier marqué des vents"
+            },
+            {
+              "id": "b",
+              "text": "Un séisme sous-marin"
+            },
+            {
+              "id": "c",
+              "text": "Une température toujours inférieure à 0 °C"
+            },
+            {
+              "id": "d",
+              "text": "Une marée exceptionnelle"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "Une mousson est d'abord un régime de circulation atmosphérique marqué par un changement saisonnier des vents, souvent accompagné d'une saison humide."
+        },
+        {
+          "slug": "mousson-pluie-seulement-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Le mot mousson désigne uniquement une période de fortes pluies, indépendamment des vents.",
+          "solution": {
+            "correct": false
+          },
+          "correction": "Faux. La mousson est d'abord liée à une circulation saisonnière des vents ; les fortes pluies sont une conséquence fréquente de la mousson d'été dans certaines régions."
+        },
+        {
+          "slug": "mousson-contraste-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 3,
+          "prompt": "Entre quelles surfaces le contraste de température selon les saisons contribue-t-il aux moussons ?",
+          "solution": {
+            "accepted_answers": [
+              "continents et océans",
+              "continent et océan",
+              "terre et mer",
+              "terres et océans"
+            ]
+          },
+          "correction": "Le contraste de réchauffement entre les terres continentales et les océans contribue à modifier les pressions et la direction saisonnière des vents."
+        }
+      ],
+      "after": [
+        {
+          "slug": "mousson-definition-qcm",
+          "type": "QCM",
+          "difficulty": 3,
+          "prompt": "En Inde, la mousson ne se résume pas aux pluies. Quel changement en est la caractéristique essentielle ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Un changement saisonnier marqué des vents"
+            },
+            {
+              "id": "b",
+              "text": "Un changement quotidien lié aux brises côtières"
+            },
+            {
+              "id": "c",
+              "text": "Un déplacement permanent des courants océaniques"
+            },
+            {
+              "id": "d",
+              "text": "Une hausse uniforme de la température toute l’année"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "Un changement saisonnier marqué des vents. En été, ils apportent souvent de l’air humide depuis l’océan."
+        },
+        {
+          "slug": "mousson-pluie-seulement-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "On peut définir la mousson uniquement par la quantité de pluie, sans tenir compte des vents.",
+          "solution": {
+            "correct": false
+          },
+          "correction": "Faux. La mousson est un régime saisonnier de vents. Les fortes pluies sont une conséquence fréquente de sa phase humide."
+        },
+        {
+          "slug": "mousson-contraste-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 3,
+          "prompt": "La mousson doit notamment son rythme au réchauffement différent de deux grandes surfaces. Lesquelles ?",
+          "solution": {
+            "accepted_answers": [
+              "continents et océans",
+              "continent et océan",
+              "terre et mer",
+              "terres et océans"
+            ]
+          },
+          "correction": "Les continents et les océans. Les terres chauffent et refroidissent plus vite, ce qui contribue aux variations de pression et de vents."
+        }
+      ]
+    },
+    {
+      "file": "content/nodes/geographie/nil-mer-mediterranee.json",
+      "knowledgeSlug": "nil-mer-mediterranee",
+      "before": [
+        {
+          "slug": "nil-mer-qcm",
+          "type": "QCM",
+          "difficulty": 1,
+          "prompt": "Dans quelle mer le Nil se jette-t-il ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "La mer Rouge"
+            },
+            {
+              "id": "b",
+              "text": "La mer Méditerranée"
+            },
+            {
+              "id": "c",
+              "text": "La mer Noire"
+            },
+            {
+              "id": "d",
+              "text": "La mer d'Arabie"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "b"
+          },
+          "correction": "Le Nil se jette dans la mer Méditerranée sur la côte égyptienne. Avant son embouchure, il se divise pour former le vaste delta du Nil."
+        },
+        {
+          "slug": "nil-direction-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Le Nil s'écoule globalement du sud vers le nord.",
+          "solution": {
+            "correct": true
+          },
+          "correction": "Vrai. Le Nil s'écoule globalement vers le nord à travers le nord-est de l'Afrique avant d'atteindre la Méditerranée en Égypte."
+        },
+        {
+          "slug": "nil-pays-embouchure-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 2,
+          "prompt": "Dans quel pays se situe l'embouchure du Nil dans la Méditerranée ?",
+          "solution": {
+            "accepted_answers": [
+              "égypte",
+              "l'égypte",
+              "l egypte"
+            ]
+          },
+          "correction": "L'embouchure du Nil se situe en Égypte. Le fleuve y forme un vaste delta avant que ses eaux ne rejoignent la mer Méditerranée."
+        }
+      ],
+      "after": [
+        {
+          "slug": "nil-mer-qcm",
+          "type": "QCM",
+          "difficulty": 1,
+          "prompt": "Après avoir traversé l’Égypte, dans quelle mer les eaux du Nil arrivent-elles ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "La mer Rouge"
+            },
+            {
+              "id": "b",
+              "text": "La mer Méditerranée"
+            },
+            {
+              "id": "c",
+              "text": "La mer Noire"
+            },
+            {
+              "id": "d",
+              "text": "La mer d’Arabie"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "b"
+          },
+          "correction": "La Méditerranée. Le fleuve se partage en plusieurs bras dans son delta avant de rejoindre la mer."
+        },
+        {
+          "slug": "nil-direction-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Sur une carte d’Afrique, suivre le Nil du Soudan vers l’Égypte revient globalement à aller vers le nord.",
+          "solution": {
+            "correct": true
+          },
+          "correction": "Vrai. Un fleuve suit la pente du terrain ; il n’est pas obligé de couler vers le sud."
+        },
+        {
+          "slug": "nil-pays-embouchure-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 2,
+          "prompt": "Dans quel pays se trouve le grand delta du Nil, visible comme un éventail vert sur les images satellites ?",
+          "solution": {
+            "accepted_answers": [
+              "égypte",
+              "l'égypte",
+              "l egypte"
+            ]
+          },
+          "correction": "L’Égypte. Les terres irriguées du delta contrastent avec les régions désertiques qui l’entourent."
+        }
+      ]
+    },
+    {
+      "file": "content/nodes/geographie/sahel-zone-transition-climatique.json",
+      "knowledgeSlug": "sahel-zone-transition-climatique",
+      "before": [
+        {
+          "slug": "sahel-position-qcm",
+          "type": "QCM",
+          "difficulty": 3,
+          "prompt": "Où se situe principalement le Sahel ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Au sud du Sahara, en zone de transition semi-aride"
+            },
+            {
+              "id": "b",
+              "text": "Au cœur de l'Antarctique"
+            },
+            {
+              "id": "c",
+              "text": "Uniquement sur les côtes méditerranéennes"
+            },
+            {
+              "id": "d",
+              "text": "Dans l'archipel japonais"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "Le Sahel s'étend au sud du Sahara et forme une grande zone de transition semi-aride vers des régions plus humides situées plus au sud."
+        },
+        {
+          "slug": "sahel-pays-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 4,
+          "prompt": "Le Sahel est un pays possédant des frontières politiques précises.",
+          "solution": {
+            "correct": false
+          },
+          "correction": "Faux. Le Sahel est une vaste région bioclimatique qui traverse plusieurs États africains ; ses limites varient selon les critères géographiques utilisés."
+        },
+        {
+          "slug": "sahel-desert-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 4,
+          "prompt": "Quel grand désert borde le Sahel au nord ?",
+          "solution": {
+            "accepted_answers": [
+              "Sahara",
+              "le Sahara"
+            ]
+          },
+          "correction": "Le Sahara se situe au nord du Sahel, qui constitue une transition vers des milieux plus humides au sud."
+        }
+      ],
+      "after": [
+        {
+          "slug": "sahel-position-qcm",
+          "type": "QCM",
+          "difficulty": 3,
+          "prompt": "Entre le Sahara et les savanes plus humides, où trouve-t-on la bande semi-aride appelée Sahel ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Au sud du Sahara"
+            },
+            {
+              "id": "b",
+              "text": "Au nord du Sahara, sur la côte méditerranéenne"
+            },
+            {
+              "id": "c",
+              "text": "Au sud du bassin du Congo"
+            },
+            {
+              "id": "d",
+              "text": "Sur les hauts plateaux d’Afrique australe"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "Au sud du Sahara. Cette vaste région africaine connaît une longue saison sèche et des pluies saisonnières variables."
+        },
+        {
+          "slug": "sahel-pays-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 4,
+          "prompt": "Le Sahel possède une capitale et des frontières fixes, comme un pays.",
+          "solution": {
+            "correct": false
+          },
+          "correction": "Faux. C’est une région qui traverse plusieurs États. Ses limites dépendent notamment du climat et de la végétation."
+        },
+        {
+          "slug": "sahel-desert-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 4,
+          "prompt": "Quel désert longe le Sahel sur son bord nord, de l’Afrique de l’Ouest vers l’est du continent ?",
+          "solution": {
+            "accepted_answers": [
+              "Sahara",
+              "le Sahara"
+            ]
+          },
+          "correction": "Le Sahara. Le Sahel assure la transition entre ce désert et des milieux plus humides vers le sud."
+        }
+      ]
+    },
+    {
+      "file": "content/nodes/geographie/transition-demographique.json",
+      "knowledgeSlug": "transition-demographique",
+      "before": [
+        {
+          "slug": "transition-demographique-definition-qcm",
+          "type": "QCM",
+          "difficulty": 3,
+          "prompt": "Que décrit principalement la transition démographique ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Le passage d'une population rurale à une population urbaine"
+            },
+            {
+              "id": "b",
+              "text": "Le passage d'une forte mortalité et fécondité à des niveaux faibles de mortalité et de fécondité"
+            },
+            {
+              "id": "c",
+              "text": "Le déplacement d'une population d'un pays vers un autre"
+            },
+            {
+              "id": "d",
+              "text": "La disparition complète de la croissance démographique"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "b"
+          },
+          "correction": "La transition démographique décrit le passage d'un régime où mortalité et fécondité sont élevées à un régime où elles sont toutes deux faibles."
+        },
+        {
+          "slug": "transition-demographique-mortalite-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 4,
+          "prompt": "Dans le schéma classique de transition démographique, la mortalité baisse généralement avant la fécondité.",
+          "solution": {
+            "correct": true
+          },
+          "correction": "Vrai. Dans le modèle classique, la mortalité diminue d'abord, puis la fécondité baisse avec un décalage, ce qui peut provoquer une période de forte croissance."
+        },
+        {
+          "slug": "transition-demographique-regime-final-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 4,
+          "prompt": "À la fin d’une transition démographique classique, mortalité et fécondité sont-elles plutôt élevées ou faibles ?",
+          "solution": {
+            "accepted_answers": [
+              "faibles",
+              "faible",
+              "toutes deux faibles",
+              "les deux sont faibles"
+            ]
+          },
+          "correction": "À l'issue de la transition, mortalité et fécondité sont généralement faibles, formant un nouveau régime démographique différent du régime traditionnel."
+        }
+      ],
+      "after": [
+        {
+          "slug": "transition-demographique-definition-qcm",
+          "type": "QCM",
+          "difficulty": 3,
+          "prompt": "Quand un pays connaît moins de décès puis moins de naissances, quelle grande transformation appelle-t-on « transition démographique » ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Le passage d’une population rurale à une population urbaine"
+            },
+            {
+              "id": "b",
+              "text": "Le passage d’une mortalité et d’une fécondité élevées à des niveaux faibles"
+            },
+            {
+              "id": "c",
+              "text": "Le déplacement d’une population vers un autre pays"
+            },
+            {
+              "id": "d",
+              "text": "L’arrêt nécessaire de toute croissance de population"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "b"
+          },
+          "correction": "Le passage de niveaux élevés de mortalité et de fécondité à des niveaux faibles. Ce modèle décrit une transformation de longue durée, avec des rythmes différents selon les pays."
+        },
+        {
+          "slug": "transition-demographique-mortalite-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 4,
+          "prompt": "Dans le modèle classique, la population peut croître rapidement lorsque la mortalité baisse avant la fécondité.",
+          "solution": {
+            "correct": true
+          },
+          "correction": "Vrai. Pendant ce décalage, les naissances restent nombreuses alors que les décès diminuent."
+        },
+        {
+          "slug": "transition-demographique-regime-final-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 4,
+          "prompt": "À la fin du modèle classique de transition démographique, mortalité et fécondité sont-elles plutôt fortes ou faibles ?",
+          "solution": {
+            "accepted_answers": [
+              "faibles",
+              "faible",
+              "toutes deux faibles",
+              "les deux sont faibles"
+            ]
+          },
+          "correction": "Faibles. Cela ne signifie pas que la population reste forcément stable : les migrations et la structure par âge comptent aussi."
+        }
+      ]
+    }
+  ]
+}

@@ -46,52 +46,55 @@
     {
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Dans le modèle de concurrence parfaite, pourquoi une entreprise est-elle dite « preneuse de prix » ?",
+      "prompt": "Si beaucoup de vendeurs proposent le même produit, pourquoi l’un d’eux a-t-il du mal à imposer un prix plus élevé ?",
       "options": [
         {
           "id": "a",
-          "text": "Parce qu’elle ne peut pas, seule, imposer le prix du marché"
+          "text": "Les acheteurs peuvent se tourner vers les autres vendeurs"
         },
         {
           "id": "b",
-          "text": "Parce qu’elle fixe toujours le prix le plus élevé"
+          "text": "Le vendeur le plus ancien fixe tous les prix"
         },
         {
           "id": "c",
-          "text": "Parce que l’État détermine chaque prix"
+          "text": "Les prix sont décidés par un tirage au sort"
         },
         {
           "id": "d",
-          "text": "Parce qu’elle vend un produit nécessairement unique"
+          "text": "Chaque vendeur possède un produit unique"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Avec de nombreux vendeurs et un produit homogène, une entreprise individuelle considère le prix de marché comme donné.",
+      "correction": "Dans ce modèle, les clients peuvent acheter le même produit ailleurs. Aucun vendeur isolé ne fixe le prix du marché.",
       "slug": "concurrence-parfaite-modele-qcm"
     },
     {
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Dans le modèle de concurrence parfaite, les entreprises peuvent entrer librement sur le marché.",
+      "prompt": "Dans le modèle de concurrence parfaite, un nouveau vendeur peut entrer sur le marché sans obstacle majeur.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Ce sont deux des hypothèses centrales du modèle théorique.",
+      "correction": "Vrai. La libre entrée sur le marché est l’une des hypothèses du modèle, rarement vérifiée parfaitement dans la réalité.",
       "slug": "concurrence-parfaite-modele-vf"
     },
     {
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Dans le modèle de concurrence parfaite, les produits échangés sont-ils homogènes ou différenciés ?",
+      "prompt": "Dans le modèle de concurrence parfaite, comment qualifie-t-on des produits considérés comme identiques entre vendeurs ?",
       "solution": {
         "accepted_answers": [
-          "Homogènes"
+          "homogènes",
+          "homogène",
+          "produits homogènes",
+          "des produits homogènes"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Homogènes. Dans le modèle de concurrence parfaite, les hypothèses usuelles comprennent un grand nombre d'acheteurs et de vendeurs, l'homogénéité du produit, une information parfaite, la libre entrée et sortie du marché et la mobilité des facteurs de production. Les entreprises sont alors « preneuses de prix » : elles considèrent le prix du marché comme donné. Ce cadre sert à analyser l'allocation des ressources et à comparer les marchés réels. Il ne décrit pas parfaitement la plupart des marchés, où existent souvent des coûts de recherche, des différences de qualité, des barrières à l'entrée ou un pouvoir de marché. Les résultats du modèle dépendent de ses hypothèses et ne prouvent pas que tout marché concurrentiel est toujours optimal dans toutes les circonstances.",
+      "correction": "On les dit homogènes : l’acheteur les considère comme équivalents, quel que soit le vendeur.",
       "slug": "concurrence-parfaite-modele-reponse-courte"
     }
   ],

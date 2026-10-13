@@ -43,7 +43,7 @@
       "slug": "climat-meteo-difference-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quelle notion décrit l’état de l’atmosphère à court terme : la météo ou le climat ?",
+      "prompt": "Quand on annonce de la pluie pour demain, parle-t-on de météo ou de climat ?",
       "options": [
         {
           "id": "a",
@@ -65,30 +65,34 @@
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Réponse attendue : Météo. Une prévision météo porte sur les prochains jours et des variables comme la température, les précipitations ou le vent. Le climat décrit les moyennes, la variabilité et les extrêmes sur de longues périodes, souvent à partir de normales de 30 ans. Un jour froid ne réfute donc pas à lui seul une tendance au réchauffement ; un épisode chaud isolé ne suffit pas non plus à démontrer un changement climatique."
+      "correction": "De météo. Elle décrit l’état de l’atmosphère à court terme ; le climat s’étudie sur de longues périodes."
     },
     {
       "slug": "climat-meteo-difference-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "La météo décrit l’état de l’atmosphère à court terme.",
+      "prompt": "Une seule journée froide suffit à prouver que la Terre ne se réchauffe pas sur plusieurs décennies.",
       "solution": {
-        "correct": true
+        "correct": false
       },
-      "correction": "Vrai. Une prévision météo porte sur les prochains jours et des variables comme la température, les précipitations ou le vent. Le climat décrit les moyennes, la variabilité et les extrêmes sur de longues périodes, souvent à partir de normales de 30 ans. Un jour froid ne réfute donc pas à lui seul une tendance au réchauffement ; un épisode chaud isolé ne suffit pas non plus à démontrer un changement climatique."
+      "correction": "Faux. La météo d’un jour ne permet pas de conclure sur l’évolution du climat à long terme."
     },
     {
       "slug": "climat-meteo-difference-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment appelle-t-on l’état de l’atmosphère à court terme, par opposition au climat ?",
+      "prompt": "Sur combien d’années calcule-t-on généralement les normales climatiques utilisées par les météorologues ?",
       "solution": {
         "accepted_answers": [
-          "Météo"
+          "30",
+          "30 ans",
+          "trente",
+          "trente ans",
+          "30 années"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Météo. Une prévision météo porte sur les prochains jours et des variables comme la température, les précipitations ou le vent. Le climat décrit les moyennes, la variabilité et les extrêmes sur de longues périodes, souvent à partir de normales de 30 ans. Un jour froid ne réfute donc pas à lui seul une tendance au réchauffement ; un épisode chaud isolé ne suffit pas non plus à démontrer un changement climatique."
+      "correction": "Sur 30 ans. Cette durée permet de comparer des tendances plutôt que des événements isolés."
     }
   ],
   "editorial_review": {

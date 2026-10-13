@@ -43,53 +43,54 @@
       "slug": "elasticite-prix-demande-qcm",
       "type": "QCM",
       "difficulty": 3,
-      "prompt": "Quelles variations compare l’élasticité-prix de la demande ?",
+      "prompt": "Le prix d’un billet de concert augmente et les ventes chutent fortement. Que montre cet exemple ?",
       "options": [
         {
           "id": "a",
-          "text": "Quantité demandée et prix, en pourcentage"
+          "text": "Les achats peuvent réagir fortement aux variations de prix"
         },
         {
           "id": "b",
-          "text": "Revenu et épargne, en euros"
+          "text": "Le prix ne joue aucun rôle dans les décisions"
         },
         {
           "id": "c",
-          "text": "Prix et coût total, en euros"
+          "text": "Les billets vendus augmentent toujours avec le prix"
         },
         {
           "id": "d",
-          "text": "Quantité offerte et nombre de producteurs"
+          "text": "L’offre et la demande ne sont jamais liées"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Elle rapporte la variation en pourcentage de la quantité demandée à celle du prix : ce sont des variations relatives."
+      "correction": "La demande peut être sensible au prix : une augmentation du tarif pousse certains acheteurs à renoncer."
     },
     {
       "slug": "elasticite-prix-demande-vf",
       "type": "TRUE_FALSE",
       "difficulty": 3,
-      "prompt": "Une demande dite inélastique ne réagit jamais à une variation du prix.",
+      "prompt": "Une demande peu sensible au prix ne change absolument jamais lorsque le prix varie.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. Une élasticité inférieure à 1 en valeur absolue traduit une réaction proportionnellement plus faible ; elle peut être non nulle."
+      "correction": "Faux. Une demande inélastique réagit peu en proportion, mais pas nécessairement pas du tout."
     },
     {
       "slug": "elasticite-prix-demande-short",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment qualifie-t-on une demande dont l’élasticité-prix vaut 2 en valeur absolue ?",
+      "prompt": "Quand les achats varient fortement en réaction à un changement de prix, comment qualifie-t-on la demande ?",
       "solution": {
         "accepted_answers": [
           "élastique",
           "demande élastique",
-          "une demande élastique"
+          "une demande élastique",
+          "très élastique"
         ]
       },
-      "correction": "Elle est élastique : une valeur absolue supérieure à 1 indique une réaction de la quantité proportionnellement plus forte que celle du prix."
+      "correction": "On dit qu’elle est élastique : la quantité demandée réagit fortement aux variations du prix."
     }
   ]
 }

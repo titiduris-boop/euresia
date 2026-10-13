@@ -31,45 +31,45 @@
       "slug": "hors-jeu-position-infraction-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Être simplement en position de hors-jeu est-il automatiquement une infraction ?",
+      "prompt": "Au football, être en position de hors-jeu suffit-il pour être sanctionné ?",
       "options": [
         {
           "id": "a",
-          "text": "Non"
+          "text": "Non, il faut aussi participer à l’action"
         },
         {
           "id": "b",
-          "text": "Oui, toujours"
+          "text": "Oui, dès qu’il dépasse la ligne médiane"
         },
         {
           "id": "c",
-          "text": "Oui, uniquement à domicile"
+          "text": "Oui, même sans participer à l’action"
         },
         {
           "id": "d",
-          "text": "Oui, uniquement en première mi-temps"
+          "text": "Non, le hors-jeu n’existe qu’au corner"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Non. La Loi 11 précise qu'être en position de hors-jeu n'est pas en soi une infraction ; le joueur doit ensuite prendre une part active au jeu."
+      "correction": "Non. Le joueur doit également intervenir dans le jeu ou tirer avantage de sa position dans les conditions prévues par la règle."
     },
     {
       "slug": "hors-jeu-touche-vf",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Un joueur peut être sanctionné pour hors-jeu s'il reçoit directement le ballon sur une rentrée de touche.",
+      "prompt": "Au football, un joueur peut être sanctionné pour hors-jeu en recevant directement une rentrée de touche.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. Il n'y a pas d'infraction de hors-jeu lorsque le ballon est reçu directement sur une rentrée de touche, un corner ou un coup de pied de but."
+      "correction": "Faux. Il n’y a pas de hors-jeu sur un ballon reçu directement d’une rentrée de touche."
     },
     {
       "slug": "hors-jeu-loi-short",
       "type": "SHORT_ANSWER",
       "difficulty": 2,
-      "prompt": "Quel numéro de loi des Lois du Jeu traite du hors-jeu ?",
+      "prompt": "Dans les règles officielles du football, quel numéro porte la loi consacrée au hors-jeu ?",
       "solution": {
         "accepted_answers": [
           "11",
@@ -77,7 +77,7 @@
           "la loi 11"
         ]
       },
-      "correction": "Le hors-jeu est défini par la Loi 11 des Lois du Jeu de l'IFAB."
+      "correction": "C’est la loi 11. Elle précise notamment qu’être en position de hors-jeu ne suffit pas à commettre une infraction."
     }
   ],
   "key_points": [

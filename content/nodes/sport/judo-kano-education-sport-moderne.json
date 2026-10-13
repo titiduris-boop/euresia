@@ -30,52 +30,54 @@
       "slug": "judo-kano-education-sport-moderne-qcm",
       "type": "QCM",
       "difficulty": 3,
-      "prompt": "Quelle ambition Jigoro Kano associe-t-il à la création du judo ?",
+      "prompt": "Pourquoi Jigoro Kano a-t-il créé le judo à la fin du XIXe siècle ?",
       "options": [
         {
           "id": "a",
-          "text": "Une méthode d’éducation physique, mentale et morale"
+          "text": "Pour éduquer le corps, l’esprit et le caractère"
         },
         {
           "id": "b",
-          "text": "Un spectacle réservé aux cérémonies royales"
+          "text": "Pour remplacer toutes les épreuves d’athlétisme"
         },
         {
           "id": "c",
-          "text": "Un système de classement des armées"
+          "text": "Pour inventer une nouvelle forme de sumo"
         },
         {
           "id": "d",
-          "text": "Une règle destinée uniquement à arbitrer le sumo"
+          "text": "Pour entraîner exclusivement les soldats"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Kano conçut le judo comme une méthode de formation qui dépasse l’autodéfense et la compétition."
+      "correction": "Kano voyait le judo comme une méthode d’éducation du corps et de l’esprit, et pas seulement comme un sport de combat."
     },
     {
       "slug": "judo-kano-education-sport-moderne-vf",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Le judo a été conçu par Jigoro Kano comme une simple collection de techniques de combat sans objectif éducatif.",
+      "prompt": "À l’origine, le judo devait seulement apprendre aux pratiquants à se battre.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. Kano a explicitement associé le judo à l’éducation et au développement du corps et du caractère."
+      "correction": "Faux. Pour Jigoro Kano, le judo devait aussi contribuer à l’éducation du corps et du caractère."
     },
     {
       "slug": "judo-kano-education-sport-moderne-short",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel éducateur japonais est à l’origine du judo moderne ?",
+      "prompt": "Quel Japonais a fondé le judo moderne ?",
       "solution": {
         "accepted_answers": [
           "Jigoro Kano",
-          "Kano Jigoro"
+          "Kano Jigoro",
+          "Jigorō Kanō",
+          "Kano"
         ]
       },
-      "correction": "Jigoro Kano a fondé le Kodokan et formulé la pratique du judo en 1882."
+      "correction": "Jigoro Kano a créé le Kodokan en 1882 et posé les bases du judo moderne."
     }
   ],
   "editorial_review": {

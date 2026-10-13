@@ -20,22 +20,10 @@
   ],
   "sources": [
     {
-      "title": "Desertification",
-      "publisher": "UNCCD",
-      "url": "https://www.unccd.int/land-and-life/desertification/overview",
-      "accessed_at": "2026-10-09"
-    },
-    {
-      "title": "Desertification",
-      "publisher": "UNEP",
-      "url": "https://www.unep.org/topics/land-restoration/desertification",
-      "accessed_at": "2026-10-09"
-    },
-    {
-      "title": "Land degradation",
-      "publisher": "FAO",
-      "url": "https://www.fao.org/land-water/land/land-governance/land-degradation-neutrality/en/",
-      "accessed_at": "2026-10-09"
+      "title": "UNCCD FAQ: desertification",
+      "publisher": "Convention des Nations unies sur la lutte contre la désertification (UNCCD)",
+      "url": "https://www.unccd.int/unccd-faq",
+      "accessed_at": "2026-10-10"
     }
   ],
   "interactions": [
@@ -43,7 +31,7 @@
       "slug": "desertification-causes-consequences-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Comment appelle-t-on la dégradation des terres dans les zones arides, semi-arides et subhumides sèches ?",
+      "prompt": "Que signifie la désertification dans les régions sèches de la planète ?",
       "options": [
         {
           "id": "a",
@@ -65,30 +53,37 @@
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Réponse attendue : Désertification. Elle ne signifie pas simplement que le désert avance. Elle concerne la dégradation des sols, de la végétation et des ressources en eau. Les causes peuvent inclure sécheresses, érosion, déboisement, surpâturage et gestion non durable de l’eau. Les effets touchent la productivité des terres et les moyens de subsistance. Les réponses doivent être adaptées aux écosystèmes locaux."
+      "correction": "La dégradation des terres, sous l’effet de facteurs climatiques et humains. Ce n’est pas seulement l’avancée du sable."
     },
     {
       "slug": "desertification-causes-consequences-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "La désertification touche les terres des zones sèches.",
+      "prompt": "La désertification se résume à l’avancée naturelle des dunes sur les terres cultivées.",
       "solution": {
-        "correct": true
+        "correct": false
       },
-      "correction": "Vrai. Elle ne signifie pas simplement que le désert avance. Elle concerne la dégradation des sols, de la végétation et des ressources en eau. Les causes peuvent inclure sécheresses, érosion, déboisement, surpâturage et gestion non durable de l’eau. Les effets touchent la productivité des terres et les moyens de subsistance. Les réponses doivent être adaptées aux écosystèmes locaux."
+      "correction": "Faux. Elle peut aussi toucher les sols et la végétation sans progression visible d’un désert de sable."
     },
     {
       "slug": "desertification-causes-consequences-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel nom désigne la dégradation des terres dans les zones arides, semi-arides et subhumides sèches ?",
+      "prompt": "Dans quels milieux climatiques la désertification peut-elle se produire ?",
       "solution": {
         "accepted_answers": [
-          "Désertification"
+          "zones sèches",
+          "les zones sèches",
+          "régions sèches",
+          "les régions sèches",
+          "zones arides",
+          "régions arides",
+          "zones semi-arides",
+          "zones arides et semi-arides"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Désertification. Elle ne signifie pas simplement que le désert avance. Elle concerne la dégradation des sols, de la végétation et des ressources en eau. Les causes peuvent inclure sécheresses, érosion, déboisement, surpâturage et gestion non durable de l’eau. Les effets touchent la productivité des terres et les moyens de subsistance. Les réponses doivent être adaptées aux écosystèmes locaux."
+      "correction": "Dans les régions sèches, notamment arides et semi-arides."
     }
   ],
   "editorial_review": {

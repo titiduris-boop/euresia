@@ -36,6 +36,12 @@
       "publisher": "Council of Europe",
       "url": "https://www.coe.int/en/web/congress/local-and-regional-democracy",
       "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Qu'est-ce que la déconcentration ?",
+      "publisher": "Vie publique",
+      "url": "https://www.vie-publique.fr/fiches/20167-quest-ce-que-la-deconcentration",
+      "accessed_at": "2026-10-10"
     }
   ],
   "interactions": [
@@ -43,52 +49,53 @@
       "slug": "decentralisation-deconcentration-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Comment s’appelle le transfert de compétences à des collectivités territoriales autonomes ?",
+      "prompt": "L’État confie une compétence à une collectivité territoriale dotée d’élus et d’une autonomie juridique. Comment appelle-t-on ce transfert ?",
       "options": [
         {
           "id": "a",
-          "text": "Déconcentration"
+          "text": "La déconcentration"
         },
         {
           "id": "b",
-          "text": "Centralisation"
+          "text": "La centralisation"
         },
         {
           "id": "c",
-          "text": "Nationalisation"
+          "text": "La nationalisation"
         },
         {
           "id": "d",
-          "text": "Décentralisation"
+          "text": "La décentralisation"
         }
       ],
       "solution": {
         "correct_option_id": "d"
       },
-      "correction": "Réponse attendue : Décentralisation. Les collectivités territoriales disposent d’organes élus et exercent les compétences que la loi leur attribue. La déconcentration permet à l’État d’agir localement par les préfets et services déconcentrés, qui restent dans sa hiérarchie. Les deux mécanismes peuvent coexister dans une même politique publique, et la répartition des compétences évolue avec les réformes."
+      "correction": "La décentralisation. La collectivité est distincte de l’État, contrairement à ses services déconcentrés."
     },
     {
       "slug": "decentralisation-deconcentration-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "La décentralisation confie des compétences à des collectivités distinctes de l’État.",
+      "prompt": "Un service déconcentré de l’État devient une collectivité autonome, indépendante de la hiérarchie de l’État.",
       "solution": {
-        "correct": true
+        "correct": false
       },
-      "correction": "Vrai. Les collectivités territoriales disposent d’organes élus et exercent les compétences que la loi leur attribue. La déconcentration permet à l’État d’agir localement par les préfets et services déconcentrés, qui restent dans sa hiérarchie. Les deux mécanismes peuvent coexister dans une même politique publique, et la répartition des compétences évolue avec les réformes."
+      "correction": "Faux. La déconcentration répartit les décisions au sein de l’État ; ses services territoriaux restent dans sa hiérarchie."
     },
     {
       "slug": "decentralisation-deconcentration-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel mécanisme donne des compétences à des collectivités territoriales autonomes ?",
+      "prompt": "Pour décider plus près du terrain, l’État donne des pouvoirs à ses préfets et à ses services locaux. Quel mécanisme utilise-t-il ?",
       "solution": {
         "accepted_answers": [
-          "Décentralisation"
+          "déconcentration",
+          "la déconcentration"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Décentralisation. Les collectivités territoriales disposent d’organes élus et exercent les compétences que la loi leur attribue. La déconcentration permet à l’État d’agir localement par les préfets et services déconcentrés, qui restent dans sa hiérarchie. Les deux mécanismes peuvent coexister dans une même politique publique, et la répartition des compétences évolue avec les réformes."
+      "correction": "La déconcentration. Les décisions restent prises au nom de l’État, et non d’une collectivité autonome."
     }
   ],
   "editorial_review": {

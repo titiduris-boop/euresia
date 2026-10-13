@@ -36,52 +36,53 @@
       "slug": "routes-transsahariennes-echanges-qcm",
       "type": "QCM",
       "difficulty": 4,
-      "prompt": "Quel rôle historique les routes transsahariennes jouaient-elles ?",
+      "prompt": "Quelles régions les caravanes transsahariennes mettaient-elles en relation ?",
       "options": [
         {
           "id": "a",
-          "text": "Relier les sociétés d’Afrique de l’Ouest aux régions du nord du Sahara"
+          "text": "L’Afrique de l’Ouest et le Maghreb"
         },
         {
           "id": "b",
-          "text": "Isoler les villes sahéliennes des échanges régionaux"
+          "text": "L’Afrique de l’Est et la péninsule Arabique"
         },
         {
           "id": "c",
-          "text": "Relier uniquement les ports de l’océan Indien"
+          "text": "La vallée du Nil et l’Inde"
         },
         {
           "id": "d",
-          "text": "Servir exclusivement à déplacer des armées romaines"
+          "text": "L’Afrique australe et Madagascar"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Ces itinéraires mettaient en relation l’Afrique de l’Ouest, le Maghreb et le monde méditerranéen."
+      "correction": "L’Afrique de l’Ouest et le Maghreb. Ces échanges reliaient aussi les villes du Sahel au monde méditerranéen."
     },
     {
       "slug": "routes-transsahariennes-echanges-vf",
       "type": "TRUE_FALSE",
       "difficulty": 3,
-      "prompt": "Les routes transsahariennes formaient un réseau de chemins, et non une seule route fixe.",
+      "prompt": "Les caravanes traversant le Sahara empruntaient plusieurs itinéraires selon les époques et les destinations.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Les itinéraires variaient selon les lieux, les périodes et les échanges."
+      "correction": "Vrai. Les échanges transsahariens reposaient sur un réseau, avec des étapes dans les oasis et les villes."
     },
     {
       "slug": "routes-transsahariennes-echanges-short",
       "type": "SHORT_ANSWER",
       "difficulty": 4,
-      "prompt": "Quelle marchandise majeure était échangée sur les routes transsahariennes ? Donne un exemple.",
+      "prompt": "Quel métal précieux venu d’Afrique de l’Ouest était une marchandise majeure du commerce transsaharien ?",
       "solution": {
         "accepted_answers": [
           "or",
-          "sel"
+          "l’or",
+          "de l’or"
         ]
       },
-      "correction": "L’or et le sel sont deux marchandises emblématiques de ces échanges."
+      "correction": "L’or. Il circulait vers le nord, tandis que le sel était notamment transporté vers le sud."
     }
   ],
   "editorial_review": {

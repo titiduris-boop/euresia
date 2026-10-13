@@ -28,13 +28,19 @@
       "publisher": "Encyclopaedia Britannica",
       "url": "https://www.britannica.com/biography/Fyodor-Dostoyevsky",
       "accessed_at": "2026-10-09"
+    },
+    {
+      "title": "Crime and Punishment - Fyodor Dostoevsky",
+      "publisher": "Penguin Random House",
+      "url": "https://www.penguinrandomhouse.com/books/42242/crime-and-punishment-by-fyodor-dostoevsky/",
+      "accessed_at": "2026-10-10"
     }
   ],
   "interactions": [
     {
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quel thème est central dans Crime et Châtiment ?",
+      "prompt": "Dans Crime et Châtiment, qu’est-ce qui tourmente particulièrement le personnage principal après son crime ?",
       "options": [
         {
           "id": "a",
@@ -56,17 +62,17 @@
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Le roman suit Raskolnikov et examine les conséquences psychologiques et morales du meurtre qu’il commet.",
+      "correction": "La culpabilité et la question de savoir s’il peut justifier moralement ce qu’il a fait.",
       "slug": "dostoievski-roman-psychologique-qcm"
     },
     {
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Les romans de Dostoïevski abordent uniquement la psychologie individuelle, sans questions sociales ni philosophiques.",
+      "prompt": "Les romans de Dostoïevski se limitent à la psychologie, sans parler de société ni de religion.",
       "solution": {
         "correct": false
       },
-      "correction": "Faux. Les conflits psychologiques sont étroitement liés à des questions sociales, religieuses, politiques et philosophiques.",
+      "correction": "Faux. Ils explorent aussi la justice, la pauvreté, la foi et les idées politiques de leur époque.",
       "slug": "dostoievski-roman-psychologique-vf"
     },
     {
@@ -76,11 +82,13 @@
       "solution": {
         "accepted_answers": [
           "Fiodor Dostoïevski",
-          "Dostoïevski"
+          "Dostoïevski",
+          "Fedor Dostoievski",
+          "Dostoevsky"
         ],
         "answer_kind": "name"
       },
-      "correction": "Réponse attendue : Fiodor Dostoïevski. Dostoïevski (1821–1881) est un écrivain russe dont les romans mettent souvent en scène des personnages en crise, des dialogues intenses et des dilemmes éthiques. Crime et Châtiment suit Raskolnikov après un meurtre qu'il tente de justifier par une théorie sur les individus exceptionnels ; Les Frères Karamazov examine notamment la foi, le doute, la famille et la responsabilité morale. Le terme « roman psychologique » désigne ici l'attention portée aux motivations intérieures, aux contradictions et aux raisonnements des personnages, sans réduire l'œuvre à une analyse clinique moderne. Les romans de Dostoïevski sont également sociaux, philosophiques et politiques.",
+      "correction": "Fiodor Dostoïevski. Il met souvent en scène des personnages confrontés à des choix moraux difficiles.",
       "slug": "dostoievski-roman-psychologique-reponse-courte"
     }
   ],

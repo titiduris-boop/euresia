@@ -30,52 +30,54 @@
       "slug": "declaration-droits-homme-1789-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "En quelle année la Déclaration des droits de l’homme et du citoyen a-t-elle été adoptée en France ?",
+      "prompt": "Quel grand principe la Déclaration des droits de l’homme et du citoyen de 1789 proclame-t-elle ?",
       "options": [
         {
           "id": "a",
-          "text": "1793"
+          "text": "La naissance dans la noblesse donne des droits supérieurs"
         },
         {
           "id": "b",
-          "text": "1789"
+          "text": "Les êtres humains sont libres et égaux en droits"
         },
         {
           "id": "c",
-          "text": "1848"
+          "text": "Seul le roi peut disposer de droits"
         },
         {
           "id": "d",
-          "text": "1948"
+          "text": "La loi n’a aucune limite ni principe à respecter"
         }
       ],
       "solution": {
         "correct_option_id": "b"
       },
-      "correction": "Réponse attendue : 1789. Le texte proclame des droits universels dans son langage, mais leur application historique a été limitée et contestée, notamment pour les femmes et les personnes esclavisées. Il devient une référence majeure du constitutionnalisme français."
+      "correction": "Elle affirme notamment que les êtres humains naissent et demeurent libres et égaux en droits."
     },
     {
       "slug": "declaration-droits-homme-1789-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "La Déclaration des droits de l’homme et du citoyen affirme le principe d’égalité juridique.",
+      "prompt": "En 1789, les droits proclamés par la Déclaration n’étaient pas appliqués de façon égale à toutes les populations.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Le texte proclame des droits universels dans son langage, mais leur application historique a été limitée et contestée, notamment pour les femmes et les personnes esclavisées. Il devient une référence majeure du constitutionnalisme français."
+      "correction": "Vrai. Les femmes et les personnes esclavisées, notamment, n’ont pas immédiatement bénéficié de tous les droits annoncés."
     },
     {
       "slug": "declaration-droits-homme-1789-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "En quelle année la France a-t-elle adopté la Déclaration des droits de l’homme et du citoyen ?",
+      "prompt": "En quelle année a été adoptée la Déclaration des droits de l’homme et du citoyen en France ?",
       "solution": {
         "accepted_answers": [
-          "1789"
+          "1789",
+          "en 1789",
+          "mille sept cent quatre-vingt-neuf"
         ],
         "answer_kind": "date"
       },
-      "correction": "Réponse attendue : 1789. Le texte proclame des droits universels dans son langage, mais leur application historique a été limitée et contestée, notamment pour les femmes et les personnes esclavisées. Il devient une référence majeure du constitutionnalisme français."
+      "correction": "En 1789, dès les premiers mois de la Révolution française, ce texte majeur a été adopté."
     }
   ],
   "editorial_review": {

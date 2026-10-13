@@ -35,52 +35,54 @@
       "slug": "croissance-extensive-intensive-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quel type de croissance repose sur une utilisation plus efficace du travail et du capital ?",
+      "prompt": "Une usine produit davantage avec les mêmes machines et le même personnel grâce à une meilleure organisation. Quelle croissance cela illustre-t-il ?",
       "options": [
         {
           "id": "a",
-          "text": "Croissance intensive"
+          "text": "La croissance intensive"
         },
         {
           "id": "b",
-          "text": "Croissance extensive"
+          "text": "La croissance extensive"
         },
         {
           "id": "c",
-          "text": "Croissance démographique"
+          "text": "Une hausse du nombre d’habitants"
         },
         {
           "id": "d",
-          "text": "Croissance nominale"
+          "text": "Une augmentation des prix uniquement"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Réponse attendue : Croissance intensive. Une économie peut produire davantage en augmentant le nombre d’heures travaillées, l’emploi ou le stock de capital : c’est une croissance extensive. Elle peut aussi améliorer la production obtenue pour une quantité donnée de travail et de capital grâce au progrès technique, à l’organisation, à la formation ou à une meilleure allocation des ressources : c’est une croissance intensive, souvent liée aux gains de productivité. Dans la réalité, les deux mécanismes peuvent se combiner. La distinction est analytique et ne signifie pas que toute hausse de productivité vient d’une seule cause identifiable."
+      "correction": "Une croissance intensive : l’usine produit davantage en utilisant plus efficacement ses moyens."
     },
     {
       "slug": "croissance-extensive-intensive-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "La croissance extensive repose sur davantage de travail ou de capital utilisé.",
+      "prompt": "Une économie peut produire davantage en employant plus de travailleurs ou en utilisant plus de machines.",
       "solution": {
         "correct": true
       },
-      "correction": "Cette affirmation correspond à l’un des points essentiels de la fiche."
+      "correction": "Vrai. C’est le principe de la croissance extensive : mobiliser davantage de moyens de production."
     },
     {
       "slug": "croissance-extensive-intensive-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment appelle-t-on la croissance fondée sur une utilisation plus efficace du travail et du capital ?",
+      "prompt": "Comment appelle-t-on une croissance obtenue surtout en utilisant davantage de travailleurs et de machines ?",
       "solution": {
         "accepted_answers": [
-          "Croissance intensive"
+          "croissance extensive",
+          "la croissance extensive",
+          "extensive"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Croissance intensive. Une économie peut produire davantage en augmentant le nombre d’heures travaillées, l’emploi ou le stock de capital : c’est une croissance extensive. Elle peut aussi améliorer la production obtenue pour une quantité donnée de travail et de capital grâce au progrès technique, à l’organisation, à la formation ou à une meilleure allocation des ressources : c’est une croissance intensive, souvent liée aux gains de productivité. Dans la réalité, les deux mécanismes peuvent se combiner. La distinction est analytique et ne signifie pas que toute hausse de productivité vient d’une seule cause identifiable."
+      "correction": "C’est la croissance extensive, à la différence de la croissance intensive fondée sur une meilleure efficacité."
     }
   ],
   "editorial_review": {

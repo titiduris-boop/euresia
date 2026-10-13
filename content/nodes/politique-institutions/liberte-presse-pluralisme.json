@@ -30,52 +30,55 @@
       "slug": "liberte-presse-pluralisme-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Comment appelle-t-on la diversité des voix et des sources d’information accessibles ?",
+      "prompt": "Sur un même sujet, plusieurs médias indépendants proposent des points de vue différents. Quel principe cette diversité favorise-t-elle ?",
       "options": [
         {
           "id": "a",
-          "text": "Censure"
+          "text": "La censure"
         },
         {
           "id": "b",
-          "text": "Monopole éditorial"
+          "text": "Le monopole éditorial"
         },
         {
           "id": "c",
-          "text": "Propagande unique"
+          "text": "La propagande unique"
         },
         {
           "id": "d",
-          "text": "Pluralisme"
+          "text": "Le pluralisme"
         }
       ],
       "solution": {
         "correct_option_id": "d"
       },
-      "correction": "Réponse attendue : Pluralisme. Le pluralisme dépend des règles juridiques, de l’indépendance éditoriale, de la concentration de propriété, de la sécurité des journalistes et de l’accès à l’information. Il n’exclut pas les règles contre la diffamation ou l’incitation illégale, mais celles-ci doivent respecter les droits fondamentaux."
+      "correction": "Le pluralisme. Les citoyens peuvent confronter des informations et des opinions plutôt que dépendre d’une seule voix."
     },
     {
       "slug": "liberte-presse-pluralisme-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "La liberté de la presse protège la possibilité d’informer et de critiquer le pouvoir.",
+      "prompt": "La liberté de la presse permet aux journalistes d’enquêter sur les gouvernants et de critiquer leur action.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Le pluralisme dépend des règles juridiques, de l’indépendance éditoriale, de la concentration de propriété, de la sécurité des journalistes et de l’accès à l’information. Il n’exclut pas les règles contre la diffamation ou l’incitation illégale, mais celles-ci doivent respecter les droits fondamentaux."
+      "correction": "Vrai. Cette liberté n’efface pas les règles protégeant les personnes, notamment contre la diffamation."
     },
     {
       "slug": "liberte-presse-pluralisme-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel terme désigne la diversité des voix et des sources d’information accessibles ?",
+      "prompt": "Quel mot désigne la diversité des opinions et des sources dans les médias ?",
       "solution": {
         "accepted_answers": [
-          "Pluralisme"
+          "Pluralisme",
+          "le pluralisme",
+          "pluralisme des médias",
+          "pluralisme médiatique"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Pluralisme. Le pluralisme dépend des règles juridiques, de l’indépendance éditoriale, de la concentration de propriété, de la sécurité des journalistes et de l’accès à l’information. Il n’exclut pas les règles contre la diffamation ou l’incitation illégale, mais celles-ci doivent respecter les droits fondamentaux."
+      "correction": "Le pluralisme. Il dépend notamment de l’indépendance des rédactions et de l’accès à des médias variés."
     }
   ],
   "editorial_review": {

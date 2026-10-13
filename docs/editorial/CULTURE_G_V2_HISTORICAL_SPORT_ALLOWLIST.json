@@ -1,0 +1,685 @@
+{
+  "schemaVersion": 2,
+  "baseCommit": "b5480c98f9df1241687cdd627b525c16a4602f2c",
+  "reviewDate": "2026-10-12",
+  "purpose": "Explicit historical editorial changes; player answers and snapshots remain untouched",
+  "revisions": [
+    {
+      "file": "content/nodes/sport/fosbury-flop-saut-hauteur.json",
+      "knowledgeSlug": "fosbury-flop-saut-hauteur",
+      "before": [
+        {
+          "slug": "fosbury-jeux-qcm",
+          "type": "QCM",
+          "difficulty": 2,
+          "prompt": "À quels Jeux olympiques Dick Fosbury a-t-il popularisé sa technique en remportant l’or au saut en hauteur ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Mexico 1968"
+            },
+            {
+              "id": "b",
+              "text": "Tokyo 1964"
+            },
+            {
+              "id": "c",
+              "text": "Munich 1972"
+            },
+            {
+              "id": "d",
+              "text": "Montréal 1976"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "Dick Fosbury remporte le saut en hauteur aux Jeux de Mexico en 1968 avec sa technique dos à la barre, qui sera ensuite appelée Fosbury Flop."
+        },
+        {
+          "slug": "fosbury-dos-barre-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Avec le Fosbury Flop, l’athlète franchit la barre en lui tournant le dos.",
+          "solution": {
+            "correct": true
+          },
+          "correction": "Vrai. Fosbury franchit la barre tête et épaules d'abord, avec le dos orienté vers la barre, une technique devenue ensuite dominante au saut en hauteur."
+        },
+        {
+          "slug": "fosbury-athlete-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 3,
+          "prompt": "Quel athlète donne son nom au Fosbury Flop ?",
+          "solution": {
+            "accepted_answers": [
+              "dick fosbury",
+              "fosbury",
+              "richard fosbury"
+            ]
+          },
+          "correction": "La technique porte le nom de Dick Fosbury, champion olympique du saut en hauteur à Mexico en 1968 avec cette méthode novatrice."
+        }
+      ],
+      "after": [
+        {
+          "slug": "fosbury-jeux-qcm",
+          "type": "QCM",
+          "difficulty": 2,
+          "prompt": "Aux Jeux de quelle ville Dick Fosbury a-t-il remporté l’or en sautant dos à la barre ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Mexico en 1968"
+            },
+            {
+              "id": "b",
+              "text": "Tokyo en 1964"
+            },
+            {
+              "id": "c",
+              "text": "Munich en 1972"
+            },
+            {
+              "id": "d",
+              "text": "Montréal en 1976"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "À Mexico en 1968. Sa technique a révolutionné le saut en hauteur."
+        },
+        {
+          "slug": "fosbury-dos-barre-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Avec le Fosbury Flop, un sauteur franchit la barre le dos tourné vers elle.",
+          "solution": {
+            "correct": true
+          },
+          "correction": "Vrai. Dick Fosbury a popularisé cette technique au saut en hauteur lors des Jeux de Mexico en 1968."
+        },
+        {
+          "slug": "fosbury-athlete-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 3,
+          "prompt": "Quel athlète a donné son nom au célèbre saut en hauteur « Fosbury Flop » ?",
+          "solution": {
+            "accepted_answers": [
+              "dick fosbury",
+              "fosbury",
+              "richard fosbury"
+            ]
+          },
+          "correction": "Dick Fosbury, champion olympique à Mexico en 1968, a donné son nom à cette technique."
+        }
+      ]
+    },
+    {
+      "file": "content/nodes/sport/maillot-jaune-tour-france.json",
+      "knowledgeSlug": "maillot-jaune-tour-france",
+      "before": [
+        {
+          "slug": "maillot-jaune-classement-qcm",
+          "type": "QCM",
+          "difficulty": 1,
+          "prompt": "Que représente le maillot jaune au Tour de France ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Le leader du classement général"
+            },
+            {
+              "id": "b",
+              "text": "Le meilleur sprinteur uniquement"
+            },
+            {
+              "id": "c",
+              "text": "Le plus jeune coureur du peloton"
+            },
+            {
+              "id": "d",
+              "text": "Le vainqueur de la dernière étape seulement"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "Le maillot jaune est porté par le leader du classement général du Tour de France, c'est-à-dire le coureur en tête au temps selon les règles de la course."
+        },
+        {
+          "slug": "maillot-jaune-1919-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Selon le Tour de France, le maillot jaune est apparu pour la première fois dans le peloton en 1919.",
+          "solution": {
+            "correct": true
+          },
+          "correction": "Vrai. Le maillot jaune apparaît dans le peloton le 19 juillet 1919 sur les épaules d'Eugène Christophe, alors leader du classement général."
+        },
+        {
+          "slug": "maillot-jaune-premier-porteur-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 2,
+          "prompt": "Selon le Tour de France, quel coureur a porté le premier maillot jaune en 1919 ?",
+          "solution": {
+            "accepted_answers": [
+              "eugène christophe",
+              "christophe"
+            ]
+          },
+          "correction": "Eugène Christophe porte le maillot jaune le 19 juillet 1919 et est présenté comme le premier porteur de ce symbole du classement général."
+        }
+      ],
+      "after": [
+        {
+          "slug": "maillot-jaune-classement-qcm",
+          "type": "QCM",
+          "difficulty": 1,
+          "prompt": "Au Tour de France, que signifie le maillot jaune porté par un coureur ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Il mène le classement général"
+            },
+            {
+              "id": "b",
+              "text": "Il a gagné le plus de sprints"
+            },
+            {
+              "id": "c",
+              "text": "Il est le plus jeune du peloton"
+            },
+            {
+              "id": "d",
+              "text": "Il a gagné l’étape de la veille"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "Le maillot jaune désigne le leader du classement général, établi principalement au temps cumulé."
+        },
+        {
+          "slug": "maillot-jaune-1919-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Le maillot jaune a fait son apparition sur le Tour de France en 1919.",
+          "solution": {
+            "correct": true
+          },
+          "correction": "Vrai. Eugène Christophe a porté le premier maillot jaune en juillet 1919."
+        },
+        {
+          "slug": "maillot-jaune-premier-porteur-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 2,
+          "prompt": "Quel coureur a porté le tout premier maillot jaune du Tour de France en 1919 ?",
+          "solution": {
+            "accepted_answers": [
+              "eugène christophe",
+              "christophe",
+              "eugene christophe"
+            ]
+          },
+          "correction": "C’était Eugène Christophe, premier porteur de ce maillot en juillet 1919."
+        }
+      ]
+    },
+    {
+      "file": "content/nodes/sport/marathon-distance-42195.json",
+      "knowledgeSlug": "marathon-distance-42195",
+      "before": [
+        {
+          "slug": "marathon-distance-qcm",
+          "type": "QCM",
+          "difficulty": 1,
+          "prompt": "Quelle est la distance officielle d'un marathon ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "42,195 km"
+            },
+            {
+              "id": "b",
+              "text": "10 km"
+            },
+            {
+              "id": "c",
+              "text": "21,0975 km"
+            },
+            {
+              "id": "d",
+              "text": "100 km exactement"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "La distance officielle du marathon est de 42,195 kilomètres, soit 26 miles et 385 yards."
+        },
+        {
+          "slug": "marathon-1896-distance-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Le marathon des premiers Jeux olympiques modernes de 1896 mesurait déjà exactement 42,195 km.",
+          "solution": {
+            "correct": false
+          },
+          "correction": "Faux. Le marathon olympique de 1896 faisait environ 40 km ; la distance de 42,195 km sera standardisée plus tard."
+        },
+        {
+          "slug": "marathon-km-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 1,
+          "prompt": "Combien de kilomètres mesure officiellement un marathon ?",
+          "solution": {
+            "accepted_answers": [
+              "42,195",
+              "42.195",
+              "42,195 km",
+              "42.195 km"
+            ]
+          },
+          "correction": "Un marathon mesure officiellement 42,195 kilomètres."
+        }
+      ],
+      "after": [
+        {
+          "slug": "marathon-distance-qcm",
+          "type": "QCM",
+          "difficulty": 1,
+          "prompt": "Quelle distance officielle un marathonien doit-il parcourir ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "42,195 kilomètres"
+            },
+            {
+              "id": "b",
+              "text": "10 kilomètres"
+            },
+            {
+              "id": "c",
+              "text": "21,0975 kilomètres"
+            },
+            {
+              "id": "d",
+              "text": "100 kilomètres"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "Un marathon mesure 42,195 kilomètres, soit un peu plus de 42 kilomètres."
+        },
+        {
+          "slug": "marathon-1896-distance-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Aux premiers Jeux olympiques modernes de 1896, le marathon mesurait déjà exactement 42,195 kilomètres.",
+          "solution": {
+            "correct": false
+          },
+          "correction": "Faux. Le parcours d’Athènes en 1896 mesurait environ 40 kilomètres. La distance actuelle a été fixée plus tard."
+        },
+        {
+          "slug": "marathon-km-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 1,
+          "prompt": "Un marathon mesure exactement combien de kilomètres ?",
+          "solution": {
+            "accepted_answers": [
+              "42,195",
+              "42.195",
+              "42,195 km",
+              "42.195 km",
+              "42 kilomètres et 195 mètres"
+            ]
+          },
+          "correction": "42,195 kilomètres : la distance officielle dépasse donc légèrement 42 kilomètres."
+        }
+      ]
+    },
+    {
+      "file": "content/nodes/sport/premiers-jeux-olympiques-modernes-athenes-1896.json",
+      "knowledgeSlug": "premiers-jeux-olympiques-modernes-athenes-1896",
+      "before": [
+        {
+          "slug": "jo-modernes-ville-qcm",
+          "type": "QCM",
+          "difficulty": 1,
+          "prompt": "Quelle ville accueille les premiers Jeux olympiques de l'ère moderne en 1896 ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Athènes"
+            },
+            {
+              "id": "b",
+              "text": "Paris"
+            },
+            {
+              "id": "c",
+              "text": "Rome"
+            },
+            {
+              "id": "d",
+              "text": "Londres"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "Athènes accueille les premiers Jeux olympiques modernes en 1896, marquant le début des Olympiades modernes organisées sous l'égide du mouvement olympique."
+        },
+        {
+          "slug": "jo-modernes-1896-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 1,
+          "prompt": "Les premiers Jeux olympiques de l'ère moderne sont organisés en 1896.",
+          "solution": {
+            "correct": true
+          },
+          "correction": "Vrai. Les premiers Jeux olympiques de l'ère moderne se tiennent à Athènes en avril 1896 et inaugurent la série des Olympiades modernes."
+        },
+        {
+          "slug": "jo-modernes-annee-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 1,
+          "prompt": "En quelle année Athènes accueille-t-elle les premiers Jeux olympiques modernes ?",
+          "solution": {
+            "accepted_answers": [
+              "1896",
+              "en 1896"
+            ]
+          },
+          "correction": "Athènes accueille les premiers Jeux olympiques modernes en 1896. Cette édition sert de point de départ aux Jeux de l'ère moderne."
+        }
+      ],
+      "after": [
+        {
+          "slug": "jo-modernes-ville-qcm",
+          "type": "QCM",
+          "difficulty": 1,
+          "prompt": "Quelle ville a accueilli les premiers Jeux olympiques de l’ère moderne en 1896 ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Athènes"
+            },
+            {
+              "id": "b",
+              "text": "Paris"
+            },
+            {
+              "id": "c",
+              "text": "Rome"
+            },
+            {
+              "id": "d",
+              "text": "Londres"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "Athènes a accueilli les premiers Jeux olympiques modernes en 1896, en référence à leur héritage grec."
+        },
+        {
+          "slug": "jo-modernes-1896-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 1,
+          "prompt": "Les premiers Jeux olympiques modernes ont eu lieu à la fin du XIXe siècle.",
+          "solution": {
+            "correct": true
+          },
+          "correction": "Vrai. Ils ont été organisés à Athènes en 1896."
+        },
+        {
+          "slug": "jo-modernes-annee-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 1,
+          "prompt": "En quelle année Athènes a-t-elle accueilli les premiers Jeux olympiques modernes ?",
+          "solution": {
+            "accepted_answers": [
+              "1896",
+              "en 1896",
+              "mille huit cent quatre-vingt-seize"
+            ]
+          },
+          "correction": "En 1896 : cette édition marque le départ des Jeux olympiques de l’ère moderne."
+        }
+      ]
+    },
+    {
+      "file": "content/nodes/sport/regle-hors-jeu-football.json",
+      "knowledgeSlug": "regle-hors-jeu-football",
+      "before": [
+        {
+          "slug": "hors-jeu-position-infraction-qcm",
+          "type": "QCM",
+          "difficulty": 2,
+          "prompt": "Être simplement en position de hors-jeu est-il automatiquement une infraction ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Non"
+            },
+            {
+              "id": "b",
+              "text": "Oui, toujours"
+            },
+            {
+              "id": "c",
+              "text": "Oui, uniquement à domicile"
+            },
+            {
+              "id": "d",
+              "text": "Oui, uniquement en première mi-temps"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "Non. La Loi 11 précise qu'être en position de hors-jeu n'est pas en soi une infraction ; le joueur doit ensuite prendre une part active au jeu."
+        },
+        {
+          "slug": "hors-jeu-touche-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Un joueur peut être sanctionné pour hors-jeu s'il reçoit directement le ballon sur une rentrée de touche.",
+          "solution": {
+            "correct": false
+          },
+          "correction": "Faux. Il n'y a pas d'infraction de hors-jeu lorsque le ballon est reçu directement sur une rentrée de touche, un corner ou un coup de pied de but."
+        },
+        {
+          "slug": "hors-jeu-loi-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 2,
+          "prompt": "Quel numéro de loi des Lois du Jeu traite du hors-jeu ?",
+          "solution": {
+            "accepted_answers": [
+              "11",
+              "loi 11",
+              "la loi 11"
+            ]
+          },
+          "correction": "Le hors-jeu est défini par la Loi 11 des Lois du Jeu de l'IFAB."
+        }
+      ],
+      "after": [
+        {
+          "slug": "hors-jeu-position-infraction-qcm",
+          "type": "QCM",
+          "difficulty": 2,
+          "prompt": "Au football, être en position de hors-jeu suffit-il pour être sanctionné ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Non, il faut aussi participer à l’action"
+            },
+            {
+              "id": "b",
+              "text": "Oui, dès qu’il dépasse la ligne médiane"
+            },
+            {
+              "id": "c",
+              "text": "Oui, même sans participer à l’action"
+            },
+            {
+              "id": "d",
+              "text": "Non, le hors-jeu n’existe qu’au corner"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "Non. Le joueur doit également intervenir dans le jeu ou tirer avantage de sa position dans les conditions prévues par la règle."
+        },
+        {
+          "slug": "hors-jeu-touche-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Au football, un joueur peut être sanctionné pour hors-jeu en recevant directement une rentrée de touche.",
+          "solution": {
+            "correct": false
+          },
+          "correction": "Faux. Il n’y a pas de hors-jeu sur un ballon reçu directement d’une rentrée de touche."
+        },
+        {
+          "slug": "hors-jeu-loi-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 2,
+          "prompt": "Dans les règles officielles du football, quel numéro porte la loi consacrée au hors-jeu ?",
+          "solution": {
+            "accepted_answers": [
+              "11",
+              "loi 11",
+              "la loi 11"
+            ]
+          },
+          "correction": "C’est la loi 11. Elle précise notamment qu’être en position de hors-jeu ne suffit pas à commettre une infraction."
+        }
+      ]
+    },
+    {
+      "file": "content/nodes/sport/tie-break-tennis.json",
+      "knowledgeSlug": "tie-break-tennis",
+      "before": [
+        {
+          "slug": "tiebreak-points-qcm",
+          "type": "QCM",
+          "difficulty": 3,
+          "prompt": "Dans un tie-break standard, quel est le minimum de points à atteindre pour gagner ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "7, avec deux points d'écart"
+            },
+            {
+              "id": "b",
+              "text": "4 sans condition"
+            },
+            {
+              "id": "c",
+              "text": "15 exactement"
+            },
+            {
+              "id": "d",
+              "text": "21 exactement"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "Un tie-break standard est gagné à partir de sept points, mais il faut toujours disposer de deux points d'avance sur l'adversaire."
+        },
+        {
+          "slug": "tiebreak-7-6-points-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Un tie-break standard peut se terminer sur le score de 7 points à 6.",
+          "solution": {
+            "correct": false
+          },
+          "correction": "Faux. Le vainqueur doit avoir deux points d'écart ; à 7-6, le tie-break doit donc continuer."
+        },
+        {
+          "slug": "tiebreak-set-score-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 3,
+          "prompt": "Dans un set standard avec tie-break, à quel score en jeux commence généralement le jeu décisif ?",
+          "solution": {
+            "accepted_answers": [
+              "6-6",
+              "6 à 6",
+              "six jeux partout",
+              "6 jeux partout"
+            ]
+          },
+          "correction": "Dans le format standard, le tie-break commence généralement lorsque le score du set atteint six jeux partout."
+        }
+      ],
+      "after": [
+        {
+          "slug": "tiebreak-points-qcm",
+          "type": "QCM",
+          "difficulty": 3,
+          "prompt": "Au tennis, que faut-il pour remporter un tie-break classique ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Atteindre au moins 7 points avec 2 points d’avance"
+            },
+            {
+              "id": "b",
+              "text": "Atteindre 6 points, quel que soit l’écart"
+            },
+            {
+              "id": "c",
+              "text": "Terminer exactement à 10 points"
+            },
+            {
+              "id": "d",
+              "text": "Gagner seulement le premier échange"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "Il faut atteindre au moins 7 points et compter 2 points d’avance sur son adversaire."
+        },
+        {
+          "slug": "tiebreak-7-6-points-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Au tennis, un tie-break classique peut se terminer sur le score de 7 à 6 points.",
+          "solution": {
+            "correct": false
+          },
+          "correction": "Faux. Il faut deux points d’écart : à 7-6, le jeu décisif continue."
+        },
+        {
+          "slug": "tiebreak-set-score-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 3,
+          "prompt": "Au tennis, à quel score en jeux dispute-t-on généralement un tie-break dans un set classique ?",
+          "solution": {
+            "accepted_answers": [
+              "6-6",
+              "6 à 6",
+              "six jeux partout",
+              "6 jeux partout",
+              "6 partout",
+              "six partout"
+            ]
+          },
+          "correction": "Le tie-break commence généralement à 6 jeux partout dans le set."
+        }
+      ]
+    }
+  ]
+}

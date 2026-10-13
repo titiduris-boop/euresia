@@ -34,52 +34,54 @@
       "slug": "origines-jeux-paralympiques-stoke-mandeville-rome-qcm",
       "type": "QCM",
       "difficulty": 3,
-      "prompt": "Où et en quelle année ont eu lieu les premiers Jeux paralympiques ?",
+      "prompt": "Dans quelle ville ont eu lieu les premiers Jeux paralympiques en 1960 ?",
       "options": [
         {
           "id": "a",
-          "text": "Stoke Mandeville 1948"
+          "text": "Stoke Mandeville en 1948"
         },
         {
           "id": "b",
-          "text": "Rome 1960"
+          "text": "Rome en 1960"
         },
         {
           "id": "c",
-          "text": "Tokyo 1964"
+          "text": "Tokyo en 1964"
         },
         {
           "id": "d",
-          "text": "Toronto 1976"
+          "text": "Toronto en 1976"
         }
       ],
       "solution": {
         "correct_option_id": "b"
       },
-      "correction": "Le Comité international paralympique situe les premiers Jeux paralympiques à Rome en 1960."
+      "correction": "Les premiers Jeux paralympiques se sont tenus à Rome en 1960. Les compétitions de Stoke Mandeville avaient ouvert la voie."
     },
     {
       "slug": "origines-jeux-paralympiques-stoke-mandeville-rome-vf",
       "type": "TRUE_FALSE",
       "difficulty": 3,
-      "prompt": "Les Jeux de Stoke Mandeville de 1948 ont précédé les premiers Jeux paralympiques de Rome en 1960.",
+      "prompt": "Les compétitions sportives de Stoke Mandeville ont précédé la naissance des Jeux paralympiques.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Stoke Mandeville est considéré comme une étape fondatrice ; les premiers Jeux paralympiques se tiennent à Rome douze ans plus tard."
+      "correction": "Vrai. Les premiers Jeux de Stoke Mandeville ont eu lieu en 1948, avant les premiers Jeux paralympiques de Rome en 1960."
     },
     {
       "slug": "origines-jeux-paralympiques-stoke-mandeville-rome-short",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Dans quelle ville ont lieu les premiers Jeux paralympiques en 1960 ?",
+      "prompt": "Dans quelle ville se sont déroulés les premiers Jeux paralympiques, en 1960 ?",
       "solution": {
         "accepted_answers": [
           "Rome",
-          "à Rome"
+          "à Rome",
+          "rome",
+          "Rome en Italie"
         ]
       },
-      "correction": "Les premiers Jeux paralympiques se déroulent à Rome en 1960."
+      "correction": "C’est à Rome, en Italie, qu’a eu lieu la première édition des Jeux paralympiques."
     }
   ],
   "schema_version": "2.0",

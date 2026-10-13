@@ -46,7 +46,7 @@
     {
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "À quoi servent principalement les arcs-boutants d’une cathédrale gothique ?",
+      "prompt": "Dans une cathédrale gothique, à quoi servent les grands arcs construits à l’extérieur des murs ?",
       "options": [
         {
           "id": "a",
@@ -68,30 +68,34 @@
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Les arcs-boutants reportent vers l'extérieur une partie des poussées exercées par les voûtes et les parties hautes.",
+      "correction": "Les arcs-boutants aident à reprendre le poids et les poussées des voûtes : l’édifice peut ainsi s’élever plus haut.",
       "slug": "architecture-gothique-caracteristiques-qcm"
     },
     {
       "type": "TRUE_FALSE",
       "difficulty": 1,
-      "prompt": "De meilleurs systèmes de soutien ont aidé à construire de grandes fenêtres dans les cathédrales gothiques.",
+      "prompt": "Les techniques de construction gothiques ont permis de laisser davantage de place aux grandes fenêtres.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Les voûtes, les supports et les arcs-boutants permettent de libérer une partie des murs pour les ouvertures.",
+      "correction": "Vrai. Les voûtes et les arcs-boutants renforcent la structure tout en libérant des espaces pour les vitraux.",
       "slug": "architecture-gothique-caracteristiques-vf"
     },
     {
       "type": "SHORT_ANSWER",
       "difficulty": 2,
-      "prompt": "Comment s’appelle le support extérieur qui reprend les poussées des voûtes d’une cathédrale gothique ?",
+      "prompt": "Comment appelle-t-on les fenêtres décorées de morceaux de verre coloré, célèbres dans les cathédrales ?",
       "solution": {
         "accepted_answers": [
-          "Arc-boutant"
+          "vitraux",
+          "les vitraux",
+          "vitrail",
+          "un vitrail",
+          "des vitraux"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Arc-boutant. Le gothique apparaît dans le nord de la France au XIIe siècle avant de se diffuser et de prendre des formes variées en Europe. L'arc brisé aide à répartir les poussées ; la voûte sur croisée d'ogives organise le plafond autour d'arcs porteurs ; les arcs-boutants reportent une partie des poussées vers des supports extérieurs. Ensemble, ces dispositifs rendent possibles des murs moins massifs et de grandes ouvertures, souvent garnies de vitraux. Le style ne se réduit donc pas à une esthétique pointue : il repose aussi sur une logique constructive.",
+      "correction": "Des vitraux. Ils diffusent une lumière colorée et représentent souvent des personnages ou des récits.",
       "slug": "architecture-gothique-caracteristiques-reponse-courte"
     }
   ],

@@ -43,7 +43,7 @@
       "slug": "mondialisation-flux-reseaux-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Comment appelle-t-on l’intensification des échanges et des relations à l’échelle mondiale ?",
+      "prompt": "Un vêtement est conçu dans un pays, fabriqué dans un autre puis vendu sur plusieurs continents. Quel phénomène cela illustre-t-il ?",
       "options": [
         {
           "id": "a",
@@ -51,7 +51,7 @@
         },
         {
           "id": "b",
-          "text": "Relocalisation"
+          "text": "Repli commercial"
         },
         {
           "id": "c",
@@ -65,30 +65,30 @@
       "solution": {
         "correct_option_id": "c"
       },
-      "correction": "Réponse attendue : Mondialisation. Les échanges s’organisent à travers des réseaux de transport, de communication, de finance et de production. Les chaînes de valeur répartissent parfois la conception, la fabrication et la distribution entre plusieurs pays. Les flux restent inégaux et dépendent des coûts, des politiques, des infrastructures et des rapports de pouvoir. L’interdépendance crée des opportunités mais aussi des vulnérabilités."
+      "correction": "La mondialisation. La conception, la production et la vente peuvent s’organiser entre plusieurs pays liés par des échanges."
     },
     {
       "slug": "mondialisation-flux-reseaux-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "La mondialisation intensifie plusieurs types d’échanges au-delà des frontières.",
+      "prompt": "La mondialisation concerne aussi les flux d’informations et de capitaux, pas seulement les marchandises.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Les échanges s’organisent à travers des réseaux de transport, de communication, de finance et de production. Les chaînes de valeur répartissent parfois la conception, la fabrication et la distribution entre plusieurs pays. Les flux restent inégaux et dépendent des coûts, des politiques, des infrastructures et des rapports de pouvoir. L’interdépendance crée des opportunités mais aussi des vulnérabilités."
+      "correction": "Vrai. Les réseaux numériques et financiers relient les pays autant que les routes maritimes et les échanges de produits."
     },
     {
       "slug": "mondialisation-flux-reseaux-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel processus intensifie les échanges et les relations à l’échelle mondiale ?",
+      "prompt": "Comment appelle-t-on l’intensification des liens économiques, humains et informationnels entre les régions du monde ?",
       "solution": {
         "accepted_answers": [
           "Mondialisation"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Mondialisation. Les échanges s’organisent à travers des réseaux de transport, de communication, de finance et de production. Les chaînes de valeur répartissent parfois la conception, la fabrication et la distribution entre plusieurs pays. Les flux restent inégaux et dépendent des coûts, des politiques, des infrastructures et des rapports de pouvoir. L’interdépendance crée des opportunités mais aussi des vulnérabilités."
+      "correction": "La mondialisation. Ces liens créent de nouvelles possibilités, mais aussi des dépendances entre territoires."
     }
   ],
   "editorial_review": {

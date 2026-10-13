@@ -30,52 +30,57 @@
       "slug": "cyclisme-dopage-histoire-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quels contrôles cherchent à détecter le dopage dans le cyclisme ?",
+      "prompt": "Quel type de contrôle permet de rechercher des substances interdites chez les coureurs cyclistes ?",
       "options": [
         {
           "id": "a",
-          "text": "Contrôles de billetterie"
+          "text": "Un contrôle du matériel uniquement"
         },
         {
           "id": "b",
-          "text": "Contrôles douaniers uniquement"
+          "text": "Un contrôle médical d’aptitude"
         },
         {
           "id": "c",
-          "text": "Contrôles météorologiques"
+          "text": "Un contrôle du poids des vélos"
         },
         {
           "id": "d",
-          "text": "Contrôles antidopage"
+          "text": "Un contrôle antidopage"
         }
       ],
       "solution": {
         "correct_option_id": "d"
       },
-      "correction": "Réponse attendue : Contrôles antidopage. Les pratiques dopantes ont des causes multiples : pression de performance, culture d’équipe, incitations économiques et contrôle insuffisant. Les programmes antidopage ont évolué, mais l’évaluation historique doit distinguer cas documentés, systèmes organisés et accusations non établies."
+      "correction": "Ce sont les contrôles antidopage. Ils se sont renforcés au fil des scandales et des évolutions du cyclisme."
     },
     {
       "slug": "cyclisme-dopage-histoire-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Les scandales de dopage dans le cyclisme ont contribué à transformer les contrôles.",
+      "prompt": "Les affaires de dopage ont entraîné un renforcement des contrôles dans le cyclisme.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Les pratiques dopantes ont des causes multiples : pression de performance, culture d’équipe, incitations économiques et contrôle insuffisant. Les programmes antidopage ont évolué, mais l’évaluation historique doit distinguer cas documentés, systèmes organisés et accusations non établies."
+      "correction": "Vrai. Les scandales ont contribué à faire évoluer les méthodes de dépistage et les règles antidopage."
     },
     {
       "slug": "cyclisme-dopage-histoire-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment s’appellent les contrôles qui cherchent à détecter le dopage dans le cyclisme ?",
+      "prompt": "Comment appelle-t-on les tests destinés à détecter le dopage chez un sportif ?",
       "solution": {
         "accepted_answers": [
-          "Contrôles antidopage"
+          "contrôles antidopage",
+          "contrôle antidopage",
+          "un contrôle antidopage",
+          "des contrôles antidopage",
+          "test antidopage",
+          "tests antidopage"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Contrôles antidopage. Les pratiques dopantes ont des causes multiples : pression de performance, culture d’équipe, incitations économiques et contrôle insuffisant. Les programmes antidopage ont évolué, mais l’évaluation historique doit distinguer cas documentés, systèmes organisés et accusations non établies."
+      "correction": "On parle de contrôles antidopage, réalisés aussi bien pendant qu’en dehors des compétitions."
     }
   ],
   "editorial_review": {

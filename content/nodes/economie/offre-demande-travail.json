@@ -35,52 +35,57 @@
       "slug": "offre-demande-travail-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Sur le marché du travail, qui représente l’offre : les travailleurs ou les employeurs ?",
+      "prompt": "Sur le marché du travail, qui offre ses compétences en échange d’un salaire ?",
       "options": [
         {
           "id": "a",
-          "text": "Employeurs"
+          "text": "Les entreprises qui embauchent"
         },
         {
           "id": "b",
-          "text": "Travailleurs"
+          "text": "Les personnes qui cherchent un emploi"
         },
         {
           "id": "c",
-          "text": "Banques centrales"
+          "text": "Les banques centrales"
         },
         {
           "id": "d",
-          "text": "Administrations fiscales"
+          "text": "Les services fiscaux"
         }
       ],
       "solution": {
         "correct_option_id": "b"
       },
-      "correction": "Réponse attendue : Travailleurs. Dans une représentation simple, les travailleurs offrent du travail en fonction notamment du salaire, de leurs préférences et de leurs possibilités ; les entreprises demandent du travail selon les besoins de production, les coûts et la productivité attendue. Le salaire joue un rôle de prix, mais le marché du travail ne fonctionne pas comme un marché parfaitement concurrentiel : compétences, contrats, institutions, négociation collective, discriminations, coûts de recherche et mobilité influencent les résultats. Le chômage peut persister même si des offres et des demandeurs coexistent, notamment lorsque les compétences, les lieux ou les conditions proposées ne correspondent pas."
+      "correction": "Ce sont les travailleurs qui proposent leur travail ; les entreprises recherchent des personnes à embaucher."
     },
     {
       "slug": "offre-demande-travail-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Sur le marché du travail, les travailleurs représentent l’offre de travail.",
+      "prompt": "Sur le marché du travail, les employeurs cherchent à recruter pour répondre à leurs besoins.",
       "solution": {
         "correct": true
       },
-      "correction": "Cette affirmation correspond à l’un des points essentiels de la fiche."
+      "correction": "Vrai. Les employeurs représentent la demande de travail, tandis que les candidats proposent leurs compétences."
     },
     {
       "slug": "offre-demande-travail-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Qui représente l’offre de travail : les travailleurs ou les employeurs ?",
+      "prompt": "Sur le marché du travail, comment appelle-t-on les organisations qui cherchent à embaucher ?",
       "solution": {
         "accepted_answers": [
-          "Travailleurs"
+          "employeurs",
+          "les employeurs",
+          "entreprises",
+          "les entreprises",
+          "recruteurs",
+          "les recruteurs"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Travailleurs. Dans une représentation simple, les travailleurs offrent du travail en fonction notamment du salaire, de leurs préférences et de leurs possibilités ; les entreprises demandent du travail selon les besoins de production, les coûts et la productivité attendue. Le salaire joue un rôle de prix, mais le marché du travail ne fonctionne pas comme un marché parfaitement concurrentiel : compétences, contrats, institutions, négociation collective, discriminations, coûts de recherche et mobilité influencent les résultats. Le chômage peut persister même si des offres et des demandeurs coexistent, notamment lorsque les compétences, les lieux ou les conditions proposées ne correspondent pas."
+      "correction": "Ce sont les employeurs : entreprises, associations ou administrations qui recrutent des salariés."
     }
   ],
   "editorial_review": {

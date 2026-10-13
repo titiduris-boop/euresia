@@ -30,52 +30,55 @@
       "slug": "inflation-mesure-pouvoir-achat-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Comment appelle-t-on une hausse générale et durable des prix ?",
+      "prompt": "Si les prix de nombreux produits augmentent durablement, comment appelle-t-on ce phénomène ?",
       "options": [
         {
           "id": "a",
-          "text": "Déflation"
+          "text": "La déflation"
         },
         {
           "id": "b",
-          "text": "Inflation"
+          "text": "L’inflation"
         },
         {
           "id": "c",
-          "text": "Désinflation"
+          "text": "La désinflation uniquement"
         },
         {
           "id": "d",
-          "text": "Stagnation"
+          "text": "La stagnation"
         }
       ],
       "solution": {
         "correct_option_id": "b"
       },
-      "correction": "Réponse attendue : Inflation. L’indice des prix mesure l’évolution d’un panier représentatif. L’inflation ne signifie pas que tous les prix augmentent au même rythme. Le pouvoir d’achat dépend aussi des revenus, des impôts et des transferts."
+      "correction": "C’est l’inflation : une hausse générale des prix, qui ne touche pas nécessairement chaque produit de la même façon."
     },
     {
       "slug": "inflation-mesure-pouvoir-achat-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Avec l’inflation, une même somme d’argent permet généralement d’acheter moins.",
+      "prompt": "Pendant une période d’inflation, tous les produits n’augmentent pas forcément au même rythme.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. L’indice des prix mesure l’évolution d’un panier représentatif. L’inflation ne signifie pas que tous les prix augmentent au même rythme. Le pouvoir d’achat dépend aussi des revenus, des impôts et des transferts."
+      "correction": "Vrai. L’inflation mesure une évolution d’ensemble : certains prix peuvent même rester stables ou baisser."
     },
     {
       "slug": "inflation-mesure-pouvoir-achat-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel nom donne-t-on à une hausse générale et durable des prix ?",
+      "prompt": "Si les prix montent mais pas votre revenu, qu’est-ce qui diminue : votre capacité à acheter des biens, autrement dit votre… ?",
       "solution": {
         "accepted_answers": [
-          "Inflation"
+          "pouvoir d’achat",
+          "le pouvoir d’achat",
+          "pouvoir d achat",
+          "capacité d’achat"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Inflation. L’indice des prix mesure l’évolution d’un panier représentatif. L’inflation ne signifie pas que tous les prix augmentent au même rythme. Le pouvoir d’achat dépend aussi des revenus, des impôts et des transferts."
+      "correction": "Votre pouvoir d’achat : avec la même somme, vous pouvez acheter moins de biens et de services."
     }
   ],
   "editorial_review": {

@@ -30,7 +30,7 @@
       "slug": "relief-erosion-sedimentation-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Comment appelle-t-on le dépôt de matériaux transportés par l’eau, le vent ou la glace ?",
+      "prompt": "À l’embouchure d’un fleuve, du sable et de la vase s’accumulent et peuvent former un delta. Quel processus est à l’œuvre ?",
       "options": [
         {
           "id": "a",
@@ -38,7 +38,7 @@
         },
         {
           "id": "b",
-          "text": "Subduction"
+          "text": "Altération"
         },
         {
           "id": "c",
@@ -46,36 +46,36 @@
         },
         {
           "id": "d",
-          "text": "Évaporation"
+          "text": "Ruissellement"
         }
       ],
       "solution": {
         "correct_option_id": "c"
       },
-      "correction": "Réponse attendue : Sédimentation. L’eau, le vent, la glace et la gravité transforment les reliefs. Les matériaux transportés peuvent se déposer dans les vallées, deltas, lacs ou océans. Les activités humaines modifient parfois fortement ces processus."
+      "correction": "La sédimentation. Les matériaux transportés se déposent lorsque les conditions du courant ne permettent plus de les emporter."
     },
     {
       "slug": "relief-erosion-sedimentation-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "La sédimentation correspond au dépôt de matériaux après leur transport.",
+      "prompt": "Des particules transportées par une rivière peuvent se déposer quand le courant ralentit.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. L’eau, le vent, la glace et la gravité transforment les reliefs. Les matériaux transportés peuvent se déposer dans les vallées, deltas, lacs ou océans. Les activités humaines modifient parfois fortement ces processus."
+      "correction": "Vrai. Un courant moins énergique peut laisser tomber une partie de sa charge de sédiments."
     },
     {
       "slug": "relief-erosion-sedimentation-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel processus désigne le dépôt de matériaux après leur transport ?",
+      "prompt": "Dans un lac, de fines particules s’accumulent progressivement au fond. Comment appelle-t-on ce dépôt de matériaux ?",
       "solution": {
         "accepted_answers": [
           "Sédimentation"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Sédimentation. L’eau, le vent, la glace et la gravité transforment les reliefs. Les matériaux transportés peuvent se déposer dans les vallées, deltas, lacs ou océans. Les activités humaines modifient parfois fortement ces processus."
+      "correction": "La sédimentation. Ces dépôts peuvent former des couches qui enregistrent l’histoire d’un milieu."
     }
   ],
   "editorial_review": {

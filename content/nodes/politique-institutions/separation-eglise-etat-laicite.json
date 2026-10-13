@@ -31,7 +31,7 @@
       "slug": "separation-eglise-etat-laicite-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "En quelle année la France a-t-elle adopté la loi de séparation des Églises et de l’État ?",
+      "prompt": "Quelle année est associée à la grande loi française de séparation des Églises et de l’État ?",
       "options": [
         {
           "id": "a",
@@ -53,30 +53,31 @@
       "solution": {
         "correct_option_id": "d"
       },
-      "correction": "Réponse attendue : 1905. La loi du 9 décembre 1905 affirme la liberté de conscience et le libre exercice des cultes sous réserve de l’ordre public, et prévoit que la République ne reconnaît, ne salarie ni ne subventionne aucun culte selon les dispositions légales. Il existe des exceptions et particularités territoriales, notamment en Alsace-Moselle. La laïcité ne signifie pas l’interdiction générale de toute expression religieuse dans l’espace public : les obligations varient selon le statut et le lieu."
+      "correction": "1905. La loi du 9 décembre affirme la liberté de conscience et pose la séparation, avec des dispositions et des particularités territoriales à prendre en compte."
     },
     {
       "slug": "separation-eglise-etat-laicite-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "La loi française de 1905 pose le principe de séparation des Églises et de l’État.",
+      "prompt": "La loi de séparation de 1905 garantit aussi la liberté de conscience et le libre exercice des cultes, sous réserve de l’ordre public.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. La loi du 9 décembre 1905 affirme la liberté de conscience et le libre exercice des cultes sous réserve de l’ordre public, et prévoit que la République ne reconnaît, ne salarie ni ne subventionne aucun culte selon les dispositions légales. Il existe des exceptions et particularités territoriales, notamment en Alsace-Moselle. La laïcité ne signifie pas l’interdiction générale de toute expression religieuse dans l’espace public : les obligations varient selon le statut et le lieu."
+      "correction": "Vrai. La séparation ne signifie pas une interdiction générale de pratiquer une religion ; les règles varient selon le lieu et le statut des personnes."
     },
     {
       "slug": "separation-eglise-etat-laicite-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quelle est l’année d’adoption de la loi française de séparation des Églises et de l’État ?",
+      "prompt": "La loi française de séparation des Églises et de l’État porte la date du 9 décembre de quelle année ?",
       "solution": {
         "accepted_answers": [
-          "1905"
+          "1905",
+          "en 1905"
         ],
         "answer_kind": "date"
       },
-      "correction": "Réponse attendue : 1905. La loi du 9 décembre 1905 affirme la liberté de conscience et le libre exercice des cultes sous réserve de l’ordre public, et prévoit que la République ne reconnaît, ne salarie ni ne subventionne aucun culte selon les dispositions légales. Il existe des exceptions et particularités territoriales, notamment en Alsace-Moselle. La laïcité ne signifie pas l’interdiction générale de toute expression religieuse dans l’espace public : les obligations varient selon le statut et le lieu."
+      "correction": "1905. Elle n’a pas instauré un régime uniforme dans tous les territoires, notamment en Alsace-Moselle."
     }
   ],
   "editorial_review": {

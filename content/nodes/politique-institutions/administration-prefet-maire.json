@@ -23,6 +23,24 @@
       "title": "Infographie — Les fonctions du préfet",
       "url": "https://www.vie-publique.fr/infographie/293368-infographie-quelles-sont-les-fonctions-du-prefet",
       "accessed_at": "2026-10-10"
+    },
+    {
+      "title": "Contrôle de légalité - procédure préfectorale",
+      "publisher": "DGCL",
+      "url": "https://www.collectivites-locales.gouv.fr/connaitre-les-acteurs-et-les-institutions/controle-de-legalite/procedure-prefectorale",
+      "accessed_at": "2026-10-10"
+    },
+    {
+      "title": "Le maire, chef de l'administration municipale",
+      "publisher": "DGCL",
+      "url": "https://www.collectivites-locales.gouv.fr/connaitre-les-acteurs-et-les-institutions/elus-locaux/le-maire/le-maire-chef-de-ladministration-municipale",
+      "accessed_at": "2026-10-10"
+    },
+    {
+      "title": "Le maire, agent de l'État",
+      "publisher": "DGCL",
+      "url": "https://www.collectivites-locales.gouv.fr/connaitre-les-acteurs-et-les-institutions/elus-locaux/le-maire/le-maire-agent-de-letat",
+      "accessed_at": "2026-10-10"
     }
   ],
   "interactions": [
@@ -30,52 +48,53 @@
       "slug": "administration-prefet-maire-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "En France, qui représente l’État et contrôle notamment la légalité des décisions locales ?",
+      "prompt": "Une commune prend un arrêté. Quel représentant de l’État peut en contrôler la légalité ?",
       "options": [
         {
           "id": "a",
-          "text": "Préfet"
+          "text": "Le préfet"
         },
         {
           "id": "b",
-          "text": "Maire"
+          "text": "Le maire"
         },
         {
           "id": "c",
-          "text": "Député"
+          "text": "Le député"
         },
         {
           "id": "d",
-          "text": "Sénateur"
+          "text": "Le sénateur"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Réponse attendue : Préfet. Le préfet veille notamment à la mise en œuvre des politiques de l’État et au contrôle de légalité prévu par la loi. Le maire exécute les décisions du conseil municipal, gère les services communaux et exerce des pouvoirs de police administrative dans les limites légales."
+      "correction": "Le préfet. Il peut saisir le juge administratif lorsqu’il estime un acte local illégal ; il ne se substitue pas systématiquement au maire."
     },
     {
       "slug": "administration-prefet-maire-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Le préfet représente l’État dans le département ou la région.",
+      "prompt": "Lorsqu’il célèbre un mariage civil, le maire agit aussi en tant qu’agent de l’État.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Le préfet veille notamment à la mise en œuvre des politiques de l’État et au contrôle de légalité prévu par la loi. Le maire exécute les décisions du conseil municipal, gère les services communaux et exerce des pouvoirs de police administrative dans les limites légales."
+      "correction": "Vrai. Le maire a une double fonction : exécutif communal et agent de l’État, notamment pour l’état civil."
     },
     {
       "slug": "administration-prefet-maire-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel représentant de l’État vérifie notamment la légalité des actes des collectivités locales en France ?",
+      "prompt": "Qui est chargé de l’administration municipale et de l’exécution des décisions du conseil municipal ?",
       "solution": {
         "accepted_answers": [
-          "Préfet"
+          "maire",
+          "le maire"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Préfet. Le préfet veille notamment à la mise en œuvre des politiques de l’État et au contrôle de légalité prévu par la loi. Le maire exécute les décisions du conseil municipal, gère les services communaux et exerce des pouvoirs de police administrative dans les limites légales."
+      "correction": "Le maire. Il gère la commune sous les contrôles prévus par la loi."
     }
   ],
   "editorial_review": {

@@ -1,0 +1,684 @@
+{
+  "schemaVersion": 2,
+  "baseCommit": "bb73a44ba84e0a91b2dee4744ebfc5d4e241c992",
+  "reviewDate": "2026-10-12",
+  "purpose": "Six fiches Institutions historiques : réécriture explicite, sans modification des vérités de notation.",
+  "revisions": [
+    {
+      "file": "content/nodes/politique-institutions/controle-constitutionnalite-article-61.json",
+      "knowledgeSlug": "controle-constitutionnalite-article-61",
+      "before": [
+        {
+          "slug": "article61-moment-qcm",
+          "type": "QCM",
+          "difficulty": 4,
+          "prompt": "Selon l’article 61 de la Constitution, à quel moment le Conseil constitutionnel examine-t-il une loi qui lui est soumise ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Avant sa promulgation"
+            },
+            {
+              "id": "b",
+              "text": "Uniquement dix ans après son entrée en vigueur"
+            },
+            {
+              "id": "c",
+              "text": "Avant son dépôt au Parlement"
+            },
+            {
+              "id": "d",
+              "text": "Après chaque élection municipale"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "Le contrôle de l'article 61 intervient avant la promulgation de la loi, d'où son caractère de contrôle a priori."
+        },
+        {
+          "slug": "article61-60-deputes-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 4,
+          "prompt": "Soixante députés ou soixante sénateurs peuvent saisir le Conseil constitutionnel d'une loi avant sa promulgation.",
+          "solution": {
+            "correct": true
+          },
+          "correction": "Vrai. L'article 61 prévoit notamment cette possibilité de saisine, aux côtés d'autres autorités constitutionnelles."
+        },
+        {
+          "slug": "article61-institution-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 4,
+          "prompt": "Quelle institution vérifie qu’une loi respecte la Constitution dans le cadre de l’article 61 ?",
+          "solution": {
+            "accepted_answers": [
+              "Conseil constitutionnel",
+              "le Conseil constitutionnel"
+            ]
+          },
+          "correction": "C'est le Conseil constitutionnel qui exerce le contrôle prévu par l'article 61."
+        }
+      ],
+      "after": [
+        {
+          "slug": "article61-moment-qcm",
+          "type": "QCM",
+          "difficulty": 4,
+          "prompt": "Une loi vient d’être votée. Dans le contrôle prévu par l’article 61, quand peut-elle être examinée par le Conseil constitutionnel ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Avant sa promulgation"
+            },
+            {
+              "id": "b",
+              "text": "Après sa promulgation, à l’occasion d’un procès"
+            },
+            {
+              "id": "c",
+              "text": "Avant son dépôt au Parlement"
+            },
+            {
+              "id": "d",
+              "text": "Uniquement après sa première application"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "Avant sa promulgation. Ce contrôle intervient avant que le Président donne à la loi son caractère exécutoire."
+        },
+        {
+          "slug": "article61-60-deputes-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 4,
+          "prompt": "Même sans être majoritaires, 60 députés ou 60 sénateurs peuvent demander le contrôle constitutionnel d’une loi avant sa promulgation.",
+          "solution": {
+            "correct": true
+          },
+          "correction": "Vrai. L’article 61 permet cette saisine, notamment pour donner à l’opposition un moyen de faire contrôler une loi."
+        },
+        {
+          "slug": "article61-institution-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 4,
+          "prompt": "Des parlementaires estiment qu’une loi votée porte atteinte à la Constitution. À quelle institution peuvent-ils la soumettre avant sa promulgation ?",
+          "solution": {
+            "accepted_answers": [
+              "Conseil constitutionnel",
+              "le Conseil constitutionnel"
+            ]
+          },
+          "correction": "Le Conseil constitutionnel. Il vérifie la conformité du texte aux normes constitutionnelles."
+        }
+      ]
+    },
+    {
+      "file": "content/nodes/politique-institutions/gouvernement-politique-nation-article-20.json",
+      "knowledgeSlug": "gouvernement-politique-nation-article-20",
+      "before": [
+        {
+          "slug": "article20-gouvernement-qcm",
+          "type": "QCM",
+          "difficulty": 2,
+          "prompt": "Selon l'article 20 de la Constitution, qui détermine et conduit la politique de la Nation ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Le Gouvernement"
+            },
+            {
+              "id": "b",
+              "text": "Le Conseil constitutionnel"
+            },
+            {
+              "id": "c",
+              "text": "La Cour de cassation"
+            },
+            {
+              "id": "d",
+              "text": "Le Conseil économique, social et environnemental"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "L'article 20 dispose que le Gouvernement détermine et conduit la politique de la Nation. Il dispose aussi de l'administration et de la force armée."
+        },
+        {
+          "slug": "article20-responsable-parlement-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Selon la Constitution française, le Gouvernement est responsable devant le Parlement dans les conditions des articles 49 et 50.",
+          "solution": {
+            "correct": true
+          },
+          "correction": "Vrai. L'article 20 prévoit explicitement la responsabilité du Gouvernement devant le Parlement selon les procédures constitutionnelles des articles 49 et 50."
+        },
+        {
+          "slug": "article20-numero-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 2,
+          "prompt": "Quel article de la Constitution affirme que le Gouvernement détermine et conduit la politique de la Nation ?",
+          "solution": {
+            "accepted_answers": [
+              "20",
+              "article 20",
+              "l'article 20",
+              "l article 20"
+            ]
+          },
+          "correction": "Il s'agit de l'article 20 de la Constitution de 1958, qui définit les principales attributions constitutionnelles du Gouvernement."
+        }
+      ],
+      "after": [
+        {
+          "slug": "article20-gouvernement-qcm",
+          "type": "QCM",
+          "difficulty": 2,
+          "prompt": "D’après la Constitution française, qui est chargé de définir et de conduire la politique nationale ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Le Gouvernement"
+            },
+            {
+              "id": "b",
+              "text": "Le Conseil constitutionnel"
+            },
+            {
+              "id": "c",
+              "text": "Le Sénat seul"
+            },
+            {
+              "id": "d",
+              "text": "Le Conseil d’État"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "Le Gouvernement. L’article 20 lui confie cette mission ; le rôle politique du Président varie notamment selon la majorité parlementaire."
+        },
+        {
+          "slug": "article20-responsable-parlement-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Le Gouvernement français doit rendre des comptes au Parlement dans les conditions fixées par la Constitution.",
+          "solution": {
+            "correct": true
+          },
+          "correction": "Vrai. Les articles 49 et 50 organisent cette responsabilité ; l’Assemblée nationale peut notamment provoquer sa démission par une motion de censure."
+        },
+        {
+          "slug": "article20-numero-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 2,
+          "prompt": "La Constitution attribue au Gouvernement la conduite de la politique nationale : est-ce l’article 20 ou l’article 21 ?",
+          "solution": {
+            "accepted_answers": [
+              "20",
+              "article 20",
+              "l'article 20",
+              "l article 20"
+            ]
+          },
+          "correction": "L’article 20. L’article 21 concerne, lui, la direction de l’action du Gouvernement par le Premier ministre."
+        }
+      ]
+    },
+    {
+      "file": "content/nodes/politique-institutions/motion-censure-assemblee-nationale.json",
+      "knowledgeSlug": "motion-censure-assemblee-nationale",
+      "before": [
+        {
+          "slug": "motion-censure-chambre-qcm",
+          "type": "QCM",
+          "difficulty": 3,
+          "prompt": "En France, quelle assemblée peut mettre en cause la responsabilité du Gouvernement en votant une motion de censure ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "L'Assemblée nationale"
+            },
+            {
+              "id": "b",
+              "text": "Le Sénat seul"
+            },
+            {
+              "id": "c",
+              "text": "Le Conseil constitutionnel"
+            },
+            {
+              "id": "d",
+              "text": "Le Conseil d'État"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "C'est l'Assemblée nationale qui peut mettre en cause la responsabilité du Gouvernement par le vote d'une motion de censure selon l'article 49."
+        },
+        {
+          "slug": "motion-censure-majorite-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 4,
+          "prompt": "Une motion de censure ordinaire est adoptée seulement si elle recueille la majorité des membres composant l'Assemblée nationale.",
+          "solution": {
+            "correct": true
+          },
+          "correction": "Vrai. L'article 49 exige la majorité des membres composant l'Assemblée nationale, et seuls les votes favorables à la motion sont recensés."
+        },
+        {
+          "slug": "motion-censure-delai-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 4,
+          "prompt": "Combien d’heures faut-il attendre au minimum entre le dépôt d’une motion de censure ordinaire et son vote ?",
+          "solution": {
+            "accepted_answers": [
+              "48",
+              "48 heures",
+              "quarante-huit heures",
+              "quarante huit heures"
+            ]
+          },
+          "correction": "Le vote ne peut avoir lieu que quarante-huit heures après le dépôt de la motion, délai prévu par l'article 49 de la Constitution."
+        }
+      ],
+      "after": [
+        {
+          "slug": "motion-censure-chambre-qcm",
+          "type": "QCM",
+          "difficulty": 3,
+          "prompt": "En France, quelle chambre du Parlement peut faire tomber le Gouvernement en adoptant une motion de censure ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "L’Assemblée nationale"
+            },
+            {
+              "id": "b",
+              "text": "Le Sénat"
+            },
+            {
+              "id": "c",
+              "text": "Le Conseil constitutionnel"
+            },
+            {
+              "id": "d",
+              "text": "Le Conseil économique, social et environnemental"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "L’Assemblée nationale. Si la motion est adoptée, le Premier ministre doit remettre la démission du Gouvernement."
+        },
+        {
+          "slug": "motion-censure-majorite-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 4,
+          "prompt": "Pour adopter une motion de censure ordinaire, il faut les voix de la majorité des membres de l’Assemblée nationale, pas simplement de la majorité des votants.",
+          "solution": {
+            "correct": true
+          },
+          "correction": "Vrai. Seuls les votes favorables à la censure sont comptés ; le seuil dépend de l’effectif composant l’Assemblée."
+        },
+        {
+          "slug": "motion-censure-delai-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 4,
+          "prompt": "Une motion de censure ordinaire est déposée. Quel délai minimal, en heures, doit s’écouler avant le vote ?",
+          "solution": {
+            "accepted_answers": [
+              "48",
+              "48 heures",
+              "quarante-huit heures",
+              "quarante huit heures"
+            ]
+          },
+          "correction": "48 heures. Ce délai est fixé par l’article 49 de la Constitution."
+        }
+      ]
+    },
+    {
+      "file": "content/nodes/politique-institutions/navette-parlementaire.json",
+      "knowledgeSlug": "navette-parlementaire",
+      "before": [
+        {
+          "slug": "navette-chambres-qcm",
+          "type": "QCM",
+          "difficulty": 3,
+          "prompt": "Entre quelles deux assemblées un texte circule-t-il lors de la navette parlementaire française ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "L'Assemblée nationale et le Sénat"
+            },
+            {
+              "id": "b",
+              "text": "Le Conseil constitutionnel et la Cour de cassation"
+            },
+            {
+              "id": "c",
+              "text": "Le Conseil d'État et la Cour des comptes"
+            },
+            {
+              "id": "d",
+              "text": "La mairie et la préfecture"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "La navette désigne les lectures successives d'un texte par l'Assemblée nationale et le Sénat jusqu'à l'adoption d'une rédaction identique ou l'utilisation d'autres mécanismes prévus."
+        },
+        {
+          "slug": "navette-texte-identique-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "La navette ordinaire prend fin quand les deux assemblées adoptent un texte identique.",
+          "solution": {
+            "correct": true
+          },
+          "correction": "Vrai. Lorsqu'un texte est adopté dans une rédaction identique par les deux chambres, il est définitivement adopté par le Parlement sous réserve des étapes ultérieures."
+        },
+        {
+          "slug": "navette-nom-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 3,
+          "prompt": "Comment appelle-t-on les allers-retours d'un texte entre l'Assemblée nationale et le Sénat ?",
+          "solution": {
+            "accepted_answers": [
+              "navette parlementaire",
+              "la navette parlementaire",
+              "navette"
+            ]
+          },
+          "correction": "Ces allers-retours sont appelés la navette parlementaire."
+        }
+      ],
+      "after": [
+        {
+          "slug": "navette-chambres-qcm",
+          "type": "QCM",
+          "difficulty": 3,
+          "prompt": "Un projet de loi fait des allers-retours dans le Parlement français. Entre quelles assemblées voyage-t-il ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "L’Assemblée nationale et le Sénat"
+            },
+            {
+              "id": "b",
+              "text": "L’Assemblée nationale et le Conseil constitutionnel"
+            },
+            {
+              "id": "c",
+              "text": "Le Sénat et le Conseil d’État"
+            },
+            {
+              "id": "d",
+              "text": "Le Parlement européen et le Sénat"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "L’Assemblée nationale et le Sénat. Chacune peut modifier le texte : ces échanges forment la navette parlementaire."
+        },
+        {
+          "slug": "navette-texte-identique-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Si l’Assemblée nationale et le Sénat votent exactement le même texte, la navette ordinaire est terminée.",
+          "solution": {
+            "correct": true
+          },
+          "correction": "Vrai. En cas de désaccord, d’autres mécanismes existent, dont la commission mixte paritaire et, sous conditions, le dernier mot de l’Assemblée nationale."
+        },
+        {
+          "slug": "navette-nom-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 3,
+          "prompt": "Comment appelle-t-on le va-et-vient d’un texte de loi entre les deux chambres françaises ?",
+          "solution": {
+            "accepted_answers": [
+              "navette parlementaire",
+              "la navette parlementaire",
+              "navette"
+            ]
+          },
+          "correction": "La navette parlementaire. Son but est de rapprocher les versions examinées par les deux assemblées."
+        }
+      ]
+    },
+    {
+      "file": "content/nodes/politique-institutions/premier-ministre-dirige-action-gouvernement.json",
+      "knowledgeSlug": "premier-ministre-dirige-action-gouvernement",
+      "before": [
+        {
+          "slug": "article21-dirige-gouvernement-qcm",
+          "type": "QCM",
+          "difficulty": 3,
+          "prompt": "Selon l'article 21 de la Constitution, qui dirige l'action du Gouvernement ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Le Premier ministre"
+            },
+            {
+              "id": "b",
+              "text": "Le président du Sénat"
+            },
+            {
+              "id": "c",
+              "text": "Le Conseil d'État"
+            },
+            {
+              "id": "d",
+              "text": "Le président de l'Assemblée nationale"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "L'article 21 prévoit que le Premier ministre dirige l'action du Gouvernement. Il assure également l'exécution des lois et exerce le pouvoir réglementaire sous certaines réserves."
+        },
+        {
+          "slug": "article21-execution-lois-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "La Constitution prévoit que le Premier ministre assure l'exécution des lois.",
+          "solution": {
+            "correct": true
+          },
+          "correction": "Vrai. L'article 21 attribue explicitement au Premier ministre la mission d'assurer l'exécution des lois, en plus de diriger l'action du Gouvernement."
+        },
+        {
+          "slug": "article21-numero-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 3,
+          "prompt": "Quel article de la Constitution française prévoit que le Premier ministre dirige l’action du Gouvernement ?",
+          "solution": {
+            "accepted_answers": [
+              "21",
+              "article 21",
+              "l'article 21",
+              "l article 21"
+            ]
+          },
+          "correction": "Il s'agit de l'article 21 de la Constitution de 1958, qui précise plusieurs fonctions essentielles du Premier ministre."
+        }
+      ],
+      "after": [
+        {
+          "slug": "article21-dirige-gouvernement-qcm",
+          "type": "QCM",
+          "difficulty": 3,
+          "prompt": "La Constitution française confie à une personne la direction de l’action du Gouvernement. Qui est-ce ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Le Premier ministre"
+            },
+            {
+              "id": "b",
+              "text": "Le Président de la République"
+            },
+            {
+              "id": "c",
+              "text": "Le président de l’Assemblée nationale"
+            },
+            {
+              "id": "d",
+              "text": "Le président du Sénat"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "Le Premier ministre. L’article 21 définit cette responsabilité, distincte des attributions du Président."
+        },
+        {
+          "slug": "article21-execution-lois-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Veiller à l’exécution des lois fait partie des responsabilités constitutionnelles du Premier ministre.",
+          "solution": {
+            "correct": true
+          },
+          "correction": "Vrai. L’article 21 lui confie cette mission et, sous réserve des compétences du Président, le pouvoir réglementaire."
+        },
+        {
+          "slug": "article21-numero-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 3,
+          "prompt": "L’article 20 décrit le rôle du Gouvernement. Quel article suivant précise que le Premier ministre dirige son action ?",
+          "solution": {
+            "accepted_answers": [
+              "21",
+              "article 21",
+              "l'article 21",
+              "l article 21"
+            ]
+          },
+          "correction": "L’article 21. Il définit plusieurs de ses responsabilités, dont l’exécution des lois."
+        }
+      ]
+    },
+    {
+      "file": "content/nodes/politique-institutions/qpc-article-61-1.json",
+      "knowledgeSlug": "qpc-article-61-1",
+      "before": [
+        {
+          "slug": "qpc-objet-qcm",
+          "type": "QCM",
+          "difficulty": 5,
+          "prompt": "Que peut-on contester avec une question prioritaire de constitutionnalité (QPC) ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Une disposition législative qui porterait atteinte aux droits et libertés garantis par la Constitution"
+            },
+            {
+              "id": "b",
+              "text": "La météo d'une commune"
+            },
+            {
+              "id": "c",
+              "text": "Le résultat d'un match sportif"
+            },
+            {
+              "id": "d",
+              "text": "Un règlement intérieur d'entreprise sans aucun lien juridique"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "La QPC permet de soutenir qu'une disposition législative applicable au litige porte atteinte aux droits et libertés garantis par la Constitution."
+        },
+        {
+          "slug": "qpc-proces-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 5,
+          "prompt": "Une QPC peut être soulevée lors d’une procédure en cours devant une juridiction.",
+          "solution": {
+            "correct": true
+          },
+          "correction": "Vrai. C'est précisément dans le cadre d'un litige que la constitutionnalité d'une disposition législative peut être contestée par la voie de la QPC."
+        },
+        {
+          "slug": "qpc-cours-filtre-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 5,
+          "prompt": "Quelles deux hautes juridictions peuvent transmettre une QPC au Conseil constitutionnel ?",
+          "solution": {
+            "accepted_answers": [
+              "Conseil d'État et Cour de cassation",
+              "Cour de cassation et Conseil d'État"
+            ]
+          },
+          "correction": "Le Conseil d'État et la Cour de cassation jouent le rôle de filtre avant un éventuel renvoi de la QPC au Conseil constitutionnel."
+        }
+      ],
+      "after": [
+        {
+          "slug": "qpc-objet-qcm",
+          "type": "QCM",
+          "difficulty": 5,
+          "prompt": "Lors d’un procès, une personne estime qu’une loi porte atteinte à ses droits constitutionnels. Que peut-elle contester par une QPC ?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Une disposition législative portant atteinte aux droits et libertés constitutionnels"
+            },
+            {
+              "id": "b",
+              "text": "Une décision de justice simplement jugée injuste"
+            },
+            {
+              "id": "c",
+              "text": "N’importe quel arrêté municipal directement devant le Conseil constitutionnel"
+            },
+            {
+              "id": "d",
+              "text": "Toute modification de la Constitution"
+            }
+          ],
+          "solution": {
+            "correct_option_id": "a"
+          },
+          "correction": "Une disposition législative portant atteinte aux droits et libertés garantis par la Constitution. La QPC permet de contrôler une loi déjà en vigueur."
+        },
+        {
+          "slug": "qpc-proces-vf",
+          "type": "TRUE_FALSE",
+          "difficulty": 5,
+          "prompt": "Une personne peut soulever une QPC dans le cadre d’une affaire en cours devant un tribunal.",
+          "solution": {
+            "correct": true
+          },
+          "correction": "Vrai. La demande passe par un filtrage avant une éventuelle transmission au Conseil constitutionnel ; ce n’est pas une saisine directe par le justiciable."
+        },
+        {
+          "slug": "qpc-cours-filtre-short",
+          "type": "SHORT_ANSWER",
+          "difficulty": 5,
+          "prompt": "Une QPC doit passer par l’une de deux hautes juridictions avant d’arriver au Conseil constitutionnel. Lesquelles ?",
+          "solution": {
+            "accepted_answers": [
+              "Conseil d'État et Cour de cassation",
+              "Cour de cassation et Conseil d'État",
+              "le Conseil d’État et la Cour de cassation",
+              "la Cour de cassation et le Conseil d’État"
+            ]
+          },
+          "correction": "Le Conseil d’État et la Cour de cassation. Ils assurent le filtrage dans leurs ordres de juridiction respectifs."
+        }
+      ]
+    }
+  ]
+}

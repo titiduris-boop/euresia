@@ -30,52 +30,54 @@
       "slug": "sport-nutrition-hydratation-effort-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "À quel groupe de nutriments appartiennent les sucres et l’amidon, sources d’énergie pendant l’effort ?",
+      "prompt": "Les pâtes, le riz et le pain apportent surtout quelle famille de nutriments utiles pendant l’effort ?",
       "options": [
         {
           "id": "a",
-          "text": "Glucides"
+          "text": "Des glucides"
         },
         {
           "id": "b",
-          "text": "Vitamines seules"
+          "text": "Des protéines"
         },
         {
           "id": "c",
-          "text": "Minéraux seuls"
+          "text": "Des lipides"
         },
         {
           "id": "d",
-          "text": "Eau seule"
+          "text": "Des vitamines"
         }
       ],
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Réponse attendue : Glucides. Les glucides contribuent à alimenter les efforts prolongés, tandis que l’hydratation vise à limiter les effets d’une déshydratation excessive. Les recommandations doivent être individualisées et éviter aussi les apports excessifs, notamment en eau ou en sodium."
+      "correction": "Ils apportent principalement des glucides, que le corps utilise comme source d’énergie."
     },
     {
       "slug": "sport-nutrition-hydratation-effort-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "Les besoins en liquides varient notamment selon la durée et l’intensité de l’effort.",
+      "prompt": "Quand on fait du sport, les besoins en eau peuvent varier avec la chaleur et la durée de l’effort.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Les glucides contribuent à alimenter les efforts prolongés, tandis que l’hydratation vise à limiter les effets d’une déshydratation excessive. Les recommandations doivent être individualisées et éviter aussi les apports excessifs, notamment en eau ou en sodium."
+      "correction": "Vrai. L’hydratation dépend notamment de la température, de l’intensité et de la durée de l’activité."
     },
     {
       "slug": "sport-nutrition-hydratation-effort-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Comment s’appelle le groupe de nutriments qui comprend les sucres et l’amidon ?",
+      "prompt": "Comment appelle-t-on la famille de nutriments à laquelle appartiennent les sucres et l’amidon ?",
       "solution": {
         "accepted_answers": [
-          "Glucides"
+          "Glucides",
+          "les glucides",
+          "hydrates de carbone"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Glucides. Les glucides contribuent à alimenter les efforts prolongés, tandis que l’hydratation vise à limiter les effets d’une déshydratation excessive. Les recommandations doivent être individualisées et éviter aussi les apports excessifs, notamment en eau ou en sodium."
+      "correction": "Ce sont les glucides, une source importante d’énergie pour les muscles."
     }
   ],
   "editorial_review": {

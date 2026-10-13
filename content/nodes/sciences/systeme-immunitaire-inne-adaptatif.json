@@ -23,6 +23,12 @@
       "title": "Molecular Biology of the Cell — Lymphocytes and Adaptive Immunity",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK26921/",
       "accessed_at": "2026-10-10"
+    },
+    {
+      "title": "Auto-immunité et maladies — immunités innée et adaptative",
+      "publisher": "Inserm — Séminaire Ketty Schwartz",
+      "url": "https://ipubli.inserm.fr/bitstream/handle/10608/10043/SKS_2009_Auto-immunite%20et%20Maladies_DossierComplet.pdf",
+      "accessed_at": "2026-10-12"
     }
   ],
   "interactions": [
@@ -30,52 +36,57 @@
       "slug": "systeme-immunitaire-inne-adaptatif-qcm",
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Quel type d’immunité utilise des lymphocytes spécifiques et peut garder une mémoire durable ?",
+      "prompt": "Quelle partie de nos défenses s’appuie sur les lymphocytes B et T, capables de reconnaître des cibles précises ?",
       "options": [
         {
           "id": "a",
-          "text": "Immunité innée"
+          "text": "L’immunité innée"
         },
         {
           "id": "b",
-          "text": "Immunité adaptative"
+          "text": "L’immunité adaptative"
         },
         {
           "id": "c",
-          "text": "Barrière cutanée seule"
+          "text": "La seule barrière de la peau"
         },
         {
           "id": "d",
-          "text": "Barrière mécanique seule"
+          "text": "La seule filtration par les reins"
         }
       ],
       "solution": {
         "correct_option_id": "b"
       },
-      "correction": "Réponse attendue : Immunité adaptative. Les barrières, cellules phagocytaires et médiateurs font partie des défenses innées. Les lymphocytes B et T jouent un rôle majeur dans l’immunité adaptative. Les deux systèmes communiquent et coordonnent leurs réponses ; la distinction n’implique pas qu’ils agissent séparément."
+      "correction": "L’immunité adaptative. Elle adapte sa réponse à des antigènes particuliers, contrairement aux mécanismes généraux de l’immunité innée."
     },
     {
       "slug": "systeme-immunitaire-inne-adaptatif-vrai-faux",
       "type": "TRUE_FALSE",
       "difficulty": 2,
-      "prompt": "L’immunité adaptative peut garder une mémoire durable.",
+      "prompt": "Après une infection ou une vaccination, certains lymphocytes peuvent persister comme cellules mémoire.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Les barrières, cellules phagocytaires et médiateurs font partie des défenses innées. Les lymphocytes B et T jouent un rôle majeur dans l’immunité adaptative. Les deux systèmes communiquent et coordonnent leurs réponses ; la distinction n’implique pas qu’ils agissent séparément."
+      "correction": "Vrai. Ils peuvent participer à une réponse plus rapide lors d’une nouvelle rencontre avec la même cible."
     },
     {
       "slug": "systeme-immunitaire-inne-adaptatif-reponse-courte",
       "type": "SHORT_ANSWER",
       "difficulty": 3,
-      "prompt": "Quel type d’immunité peut garder une mémoire durable grâce à des lymphocytes spécifiques ?",
+      "prompt": "Quel type d’immunité repose sur les lymphocytes B et T et se développe en réponse à des antigènes précis ?",
       "solution": {
         "accepted_answers": [
-          "Immunité adaptative"
+          "Immunité adaptative",
+          "l’immunité adaptative",
+          "immunité acquise",
+          "l’immunité acquise",
+          "immunité spécifique",
+          "l’immunité spécifique"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Immunité adaptative. Les barrières, cellules phagocytaires et médiateurs font partie des défenses innées. Les lymphocytes B et T jouent un rôle majeur dans l’immunité adaptative. Les deux systèmes communiquent et coordonnent leurs réponses ; la distinction n’implique pas qu’ils agissent séparément."
+      "correction": "L’immunité adaptative, aussi appelée immunité acquise. Elle coopère avec les défenses innées."
     }
   ],
   "editorial_review": {

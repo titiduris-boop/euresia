@@ -46,7 +46,7 @@
     {
       "type": "QCM",
       "difficulty": 2,
-      "prompt": "Qu’est-ce qui caractérise le travail de Léonard de Vinci ?",
+      "prompt": "Pourquoi Léonard de Vinci est-il considéré comme un grand esprit de la Renaissance ?",
       "options": [
         {
           "id": "a",
@@ -68,30 +68,32 @@
       "solution": {
         "correct_option_id": "a"
       },
-      "correction": "Ses œuvres, dessins et carnets montrent une curiosité qui relie pratique artistique et observation.",
+      "correction": "Il associait peinture, dessin, anatomie et recherches sur la nature, comme le montrent ses carnets.",
       "slug": "leonard-de-vinci-renaissance-qcm"
     },
     {
       "type": "TRUE_FALSE",
       "difficulty": 1,
-      "prompt": "Les carnets de Léonard de Vinci aident à comprendre ses recherches.",
+      "prompt": "Léonard de Vinci notait ses observations et ses idées dans de nombreux carnets.",
       "solution": {
         "correct": true
       },
-      "correction": "Vrai. Ses dessins et notes documentent de nombreuses enquêtes sur l’anatomie, la mécanique et les phénomènes naturels.",
+      "correction": "Vrai. Ces pages contiennent notamment des dessins de machines, d’anatomie et de phénomènes naturels.",
       "slug": "leonard-de-vinci-renaissance-vf"
     },
     {
       "type": "SHORT_ANSWER",
       "difficulty": 2,
-      "prompt": "Comment s’appelle la technique qui adoucit les contours dans les peintures de Léonard de Vinci ?",
+      "prompt": "Quel nom donne-t-on à la manière de Léonard de Vinci d’adoucir les contours en peinture ?",
       "solution": {
         "accepted_answers": [
-          "Sfumato"
+          "sfumato",
+          "le sfumato",
+          "technique du sfumato"
         ],
         "answer_kind": "term"
       },
-      "correction": "Réponse attendue : Sfumato. Né en 1452 et mort en 1519, Léonard travaille notamment à Florence, Milan, Rome et en France. Il est peintre, dessinateur et ingénieur, mais le nombre de peintures achevées qui lui sont attribuées est limité. Ses carnets et dessins témoignent d'une curiosité transversale : anatomie, mécanique, eau, botanique et optique. En peinture, il utilise notamment des transitions subtiles entre ombre et lumière, ainsi que le sfumato, qui adoucit les contours et les passages tonals. Il ne faut pas le présenter comme un scientifique moderne avant l'heure : ses méthodes et ses conclusions appartiennent à leur contexte historique.",
+      "correction": "Le sfumato : les formes semblent se fondre progressivement dans l’ombre, sans bord net.",
       "slug": "leonard-de-vinci-renaissance-reponse-courte"
     }
   ],
