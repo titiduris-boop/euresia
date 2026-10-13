@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { mkdirSync, writeFileSync } from 'node:fs';
+import { mkdirSync, writeFileSync, readFileSync, existsSync } from 'node:fs';
 import { setTimeout as delay } from 'node:timers/promises';
 import { chromium } from 'playwright';
 import { createClient } from '@supabase/supabase-js';
@@ -19,6 +19,21 @@ async function waitForData(read, predicate) {
   for (let n = 0; n < 100; n++) { const data = await read(); if (predicate(data)) return data; await delay(100); }
   throw new Error('Expected isolated database state unavailable');
 }
+async function acknowledgeRewards(targetPage) {
+  const response = await targetPage.request.get(origin + '/api/rewards/pending');
+  assert.ok(response.ok(), 'Reward state available');
+  const { events } = await response.json();
+  for (const event of events) {
+    const dialog = targetPage.getByRole('dialog'); await dialog.waitFor();
+    const title = await dialog.locator('#reward-title').innerText();
+    const acknowledged = targetPage.waitForResponse(r => r.url().endsWith('/api/rewards/acknowledge') && r.request().method() === 'POST');
+    await dialog.getByRole('button', { name: 'Continuer', exact: true }).click();
+    assert.ok((await acknowledged).ok());
+    await targetPage.waitForFunction(previous => document.querySelector('dialog[open] #reward-title')?.textContent !== previous, title);
+    if (event.type === 'badge_unlock') check(`Browser badge celebration: ${event.badgeKey}`);
+  }
+  return events;
+}
 for (let i = 0; ; i++) {
   try { if ((await fetch(origin)).ok) break; } catch { /* startup */ }
   if (i > 120) throw new Error('Next server did not start'); await delay(1000);
@@ -26,6 +41,14 @@ for (let i = 0; ; i++) {
 const browser = await chromium.launch(); const context = await browser.newContext();
 const page = await context.newPage(); page.setDefaultTimeout(30_000);
 const errors = []; page.on('pageerror', e => errors.push(e.message));
+const navigationResponses = [];
+page.on('response', response => {
+  const url = new URL(response.url());
+  if (url.origin === origin && !url.pathname.startsWith('/_next/')) {
+    navigationResponses.push({ path: url.pathname, status: response.status(),
+      contentType: response.headers()['content-type'] ?? null });
+  }
+});
 const email = 'culture-v2-e2e@example.test'; const password = 'Isolated-Test-2026!';
 try {
   for (const route of ['/', '/mentions-legales', '/confidentialite', '/auth/login']) {
@@ -182,7 +205,10 @@ try {
   await waitForData(async () => checked(await admin.from('duels').select('status').eq('id', duel.id).single()), d => d.status === 'completed');
   const duelAnswers = checked(await admin.from('duel_answers').select('is_correct').eq('duel_id', duel.id));
   assert.equal(duelAnswers.length, 20); assert.ok(duelAnswers.every(a => a.is_correct));
-  await page.reload(); await page.getByRole('button', { name: 'Voir la correction', exact: true }).click();
+  await page.reload();
+  const rewards = await acknowledgeRewards(page);
+  assert.ok(rewards.some(e => e.type === 'badge_unlock' && e.badgeKey === 'duel-1'), 'First duel badge celebrated');
+  await page.getByRole('button', { name: 'Voir la correction', exact: true }).click();
   await page.getByRole('heading', { name: 'Correction des 10 questions', exact: true }).waitFor();
   await otherContext.close(); check('Browser duel: invitation, acceptance, twenty graded answers and correction');
   for (const route of ['/jeu', '/jeu/profil', '/jeu/amis', '/jeu/duels']) {
@@ -196,6 +222,16 @@ try {
 } catch (error) {
   proof.status = 'FAIL'; proof.failure = error.message;
   proof.pagePath = new URL(page.url()).pathname;
+  proof.navigationResponses = navigationResponses.slice(-30);
+  proof.cookieMetadata = (await context.cookies()).map(({ name, domain, path, secure, httpOnly }) => ({ name, domain, path, secure, httpOnly }));
+  proof.localStorageKeys = await page.evaluate(() => Object.keys(localStorage));
+  if (existsSync('.editorial-backups/e2e-next.log')) {
+    let serverLog = readFileSync('.editorial-backups/e2e-next.log', 'utf8').split('\n').slice(-100).join('\n');
+    for (const key of ['SUPABASE_SECRET_KEY', 'NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY', 'VERCEL_OIDC_TOKEN'])
+      if (process.env[key]) serverLog = serverLog.split(process.env[key]).join('[REDACTED]');
+    serverLog = serverLog.replace(/eyJ[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+/g, '[REDACTED_JWT]');
+    writeFileSync(`${proofDir}/server.log`, serverLog);
+  }
   await page.screenshot({ path: `${proofDir}/failure.png`, fullPage: true });
   throw error;
 } finally {
