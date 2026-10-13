@@ -1,0 +1,496 @@
+{
+  "schema_version": "v3-proposals-1",
+  "source_release": "culture-g-v2-f67f6a8af8591ee4",
+  "status": "EDITORIAL_DRAFT_NOT_FOR_IMPORT",
+  "domain": "Sciences",
+  "entries": [
+    {
+      "domain": "Sciences",
+      "node_slug": "effet-serre-naturel-renforce",
+      "interaction_slug": "effet-serre-naturel-renforce-qcm",
+      "interaction_id": "917ac4e6-a2ee-40b1-a01c-ba7d1648dde2",
+      "type": "qcm",
+      "base": {
+        "prompt": "Quel phénomène atmosphérique naturel rend la surface de la Terre plus chaude qu’elle ne le serait sans certains gaz ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Les marées"
+            },
+            {
+              "id": "b",
+              "label": "La dérive des continents"
+            },
+            {
+              "id": "c",
+              "label": "L’érosion"
+            },
+            {
+              "id": "d",
+              "label": "L’effet de serre"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "L’effet de serre. Certains gaz absorbent et réémettent une partie du rayonnement infrarouge terrestre."
+      },
+      "proposed": {
+        "prompt": "Sans certains gaz de l'atmosphère, la Terre serait beaucoup plus froide. Quel phénomène naturel explique cet écart ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La réfraction de la lumière"
+            },
+            {
+              "id": "b",
+              "label": "Les marées océaniques"
+            },
+            {
+              "id": "c",
+              "label": "L'évaporation des sols"
+            },
+            {
+              "id": "d",
+              "label": "L'effet de serre"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "L'effet de serre retient une partie du rayonnement infrarouge émis par la Terre. Il existe naturellement et est renforcé par les émissions humaines.",
+        "player_level": "Découverte"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Part d'une conséquence concrète plutôt que d'une définition ; relecture scientifique des distracteurs souhaitée.",
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "entropie-seconde-loi-thermodynamique",
+      "interaction_slug": "entropie-seconde-loi-qcm",
+      "interaction_id": "dcadc092-f3b7-4c40-8174-f4495b0bd94f",
+      "type": "qcm",
+      "base": {
+        "prompt": "Un système est isolé : il n’échange ni matière ni énergie avec l’extérieur. Selon le deuxième principe, que peut faire son entropie totale ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Augmenter ou rester constante"
+            },
+            {
+              "id": "b",
+              "label": "Diminuer au cours de toute transformation"
+            },
+            {
+              "id": "c",
+              "label": "Revenir à zéro après chaque transformation"
+            },
+            {
+              "id": "d",
+              "label": "Suivre uniquement les variations de température"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Augmenter ou rester constante. Elle augmente lors d’une transformation irréversible ; elle reste constante dans la limite réversible idéale."
+      },
+      "proposed": {
+        "prompt": "Dans une pièce fermée, un parfum se diffuse peu à peu dans l'air. Quelle évolution observe-t-on ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Les molécules se dispersent davantage dans la pièce"
+            },
+            {
+              "id": "b",
+              "label": "Les molécules se regroupent spontanément dans un seul coin"
+            },
+            {
+              "id": "c",
+              "label": "Les molécules restent concentrées près du flacon"
+            },
+            {
+              "id": "d",
+              "label": "Les molécules se transforment en oxygène"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Le parfum se disperse progressivement. Cette tendance vers un mélange plus étendu peut illustrer une évolution vers une entropie plus élevée.",
+        "player_level": "Curiosité"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P0_RECONSIDER_TOPIC",
+        "reason": "CHANGEMENT DE CIBLE : remplace une question de thermodynamique très spécialisée par une observation concrète. Distracteurs encore faibles : sujet candidat à remplacement après test.",
+        "answer_target_changed": true,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "selection-naturelle-evolution",
+      "interaction_slug": "selection-naturelle-evolution-qcm",
+      "interaction_id": "80445382-0b81-44b1-9f28-6a5a06db310c",
+      "type": "qcm",
+      "base": {
+        "prompt": "Dans une petite population, certaines versions de gènes deviennent plus fréquentes par simple hasard. Quel phénomène est à l’œuvre ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La dérive génétique"
+            },
+            {
+              "id": "b",
+              "label": "La sélection naturelle"
+            },
+            {
+              "id": "c",
+              "label": "La sélection artificielle"
+            },
+            {
+              "id": "d",
+              "label": "La photosynthèse"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "La dérive génétique. Elle peut modifier une population sans que ces versions apportent un avantage."
+      },
+      "proposed": {
+        "prompt": "Dans une petite population, une variante génétique devient courante par hasard, sans avantage particulier. Comment nomme-t-on ce phénomène ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La dérive génétique"
+            },
+            {
+              "id": "b",
+              "label": "La sélection naturelle"
+            },
+            {
+              "id": "c",
+              "label": "Une adaptation imposée par le climat"
+            },
+            {
+              "id": "d",
+              "label": "La sélection artificielle"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "La dérive génétique modifie au hasard la fréquence de certaines variantes dans une population, notamment lorsqu'elle est petite.",
+        "player_level": "Exploration"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Différencie réellement hasard et sélection, avec contexte suffisant pour une connaissance moins connue.",
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "thermodynamique-premier-second-principe",
+      "interaction_slug": "thermodynamique-premier-second-principe-reponse-courte",
+      "interaction_id": "ad4f148c-4463-4207-b485-e5f265d15bca",
+      "type": "short_answer",
+      "base": {
+        "prompt": "Comment appelle-t-on l’énergie associée aux mouvements et aux interactions microscopiques des particules d’un gaz ?",
+        "public_payload": {},
+        "solution_payload": {
+          "answer_kind": "term",
+          "accepted_answers": [
+            "Énergie interne",
+            "L'énergie interne"
+          ]
+        },
+        "explanation": "L’énergie interne. Elle peut changer lorsque le gaz échange de la chaleur ou du travail avec l’extérieur."
+      },
+      "proposed": {
+        "prompt": "Quand on chauffe un gaz, ses particules s'agitent davantage. Comment s'appelle l'énergie liée à leurs mouvements et interactions ?",
+        "public_payload": {},
+        "solution_payload": {
+          "answer_kind": "term",
+          "accepted_answers": [
+            "Énergie interne",
+            "L'énergie interne"
+          ]
+        },
+        "explanation": "C'est l'énergie interne. Elle tient compte des mouvements et interactions microscopiques des particules du gaz.",
+        "player_level": "Exploration"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Introduit le terme technique par un phénomène observable ; vérifier que « chaleur » n'est pas considérée comme une réponse acceptable.",
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "catalyseur-voie-reactionnelle-alternative",
+      "interaction_slug": "catalyseur-voie-reactionnelle-alternative-short",
+      "interaction_id": "06334d40-23ab-4cb2-8c6c-3d585e62decf",
+      "type": "short_answer",
+      "base": {
+        "prompt": "Comment appelle-t-on une substance qui accélère une réaction chimique sans être consommée à la fin ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "catalyseur",
+            "un catalyseur",
+            "catalyseurs",
+            "un agent catalytique"
+          ]
+        },
+        "explanation": "C’est un catalyseur : il aide la réaction à se produire plus vite et peut être réutilisé."
+      },
+      "proposed": {
+        "prompt": "Une substance accélère une réaction chimique et se retrouve disponible à la fin. Comment appelle-t-on cette substance ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "catalyseur",
+            "un catalyseur",
+            "catalyseurs",
+            "un agent catalytique"
+          ]
+        },
+        "explanation": "Un catalyseur accélère la réaction sans être consommé globalement : il peut participer à des étapes intermédiaires avant d'être régénéré.",
+        "player_level": "Curiosité"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Question simple sur la fonction plutôt que sur une « voie réactionnelle » abstruse.",
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "microbiome-humain-ecosysteme",
+      "interaction_slug": "microbiome-humain-ecosysteme-reponse-courte",
+      "interaction_id": "4c9f8aed-9f3b-44b4-aedd-0f710f65db4e",
+      "type": "short_answer",
+      "base": {
+        "prompt": "Nous n’hébergeons pas des microbes uniquement dans l’intestin : la peau possède aussi sa communauté. Quel terme désigne une telle communauté de micro-organismes ?",
+        "public_payload": {},
+        "solution_payload": {
+          "answer_kind": "term",
+          "accepted_answers": [
+            "Microbiote",
+            "le microbiote",
+            "un microbiote",
+            "microbiote cutané",
+            "le microbiote cutané",
+            "flore microbienne",
+            "la flore microbienne"
+          ]
+        },
+        "explanation": "Un microbiote. Chaque milieu peut abriter sa propre communauté."
+      },
+      "proposed": {
+        "prompt": "Notre peau abrite toute une communauté de bactéries, de champignons et d'autres micro-organismes. Quel nom donne-t-on à cette communauté ?",
+        "public_payload": {},
+        "solution_payload": {
+          "answer_kind": "term",
+          "accepted_answers": [
+            "Microbiote",
+            "le microbiote",
+            "un microbiote",
+            "microbiote cutané",
+            "le microbiote cutané",
+            "flore microbienne",
+            "la flore microbienne"
+          ]
+        },
+        "explanation": "Un microbiote est un ensemble de micro-organismes vivant dans un milieu donné. Il en existe sur la peau, dans la bouche et dans l'intestin.",
+        "player_level": "Curiosité"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Explique la réalité avant de demander le terme ; supprimer l'amalgame possible microbiote/microbiome.",
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "osmose-membrane-semi-permeable",
+      "interaction_slug": "osmose-membrane-semi-permeable-reponse-courte",
+      "interaction_id": "fe022c98-474c-469b-a6ec-311dad5333e5",
+      "type": "short_answer",
+      "base": {
+        "prompt": "Une membrane laisse passer l’eau mais retient le sucre. Quel phénomène explique le transfert net d’eau entre deux solutions de concentrations différentes, à pression égale ?",
+        "public_payload": {},
+        "solution_payload": {
+          "answer_kind": "term",
+          "accepted_answers": [
+            "Osmose",
+            "l’osmose"
+          ]
+        },
+        "explanation": "L’osmose. L’eau tend à aller vers la solution la plus concentrée en sucre, jusqu’à ce que les contraintes du système équilibrent le transfert."
+      },
+      "proposed": {
+        "prompt": "Un raisin sec gonfle quand on le met dans l'eau. Quel phénomène fait entrer de l'eau à travers les membranes de ses cellules ?",
+        "public_payload": {},
+        "solution_payload": {
+          "answer_kind": "term",
+          "accepted_answers": [
+            "Osmose",
+            "l’osmose"
+          ]
+        },
+        "explanation": "L'osmose est le passage net de l'eau à travers une membrane qui ne laisse pas traverser tous les solutés, sous l'effet d'une différence de concentration.",
+        "player_level": "Curiosité"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Exemple domestique mémorable ; faire vérifier les conditions scientifiques du raisin et de ses membranes.",
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "thermodynamique-premier-second-principe",
+      "interaction_slug": "thermodynamique-premier-second-principe-vrai-faux",
+      "interaction_id": "b26aeae8-965a-41a9-90dc-23d72b85d8c9",
+      "type": "true_false",
+      "base": {
+        "prompt": "Un gaz qui pousse un piston reçoit forcément de l’énergie de ce piston.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Quand le gaz fournit du travail au piston, il lui transfère de l’énergie ; ce transfert sort du gaz."
+      },
+      "proposed": {
+        "prompt": "Quand un gaz pousse un piston vers l'extérieur, c'est le piston qui fournit le travail mécanique au gaz.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Le gaz exerce une force et fournit du travail au piston ; il lui transfère ainsi de l'énergie mécanique.",
+        "player_level": "Exploration"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Écarte le faux artificiel « forcément » : ici la direction du transfert est le savoir testé.",
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "microbiome-humain-ecosysteme",
+      "interaction_slug": "microbiome-humain-ecosysteme-vrai-faux",
+      "interaction_id": "47942d9e-ac96-4f91-b341-26ab340c9e67",
+      "type": "true_false",
+      "base": {
+        "prompt": "Dans toutes les publications, les mots « microbiote » et « microbiome » ont une définition parfaitement identique.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Le microbiote désigne la communauté de micro-organismes ; le microbiome peut désigner leurs génomes ou un ensemble plus large selon les définitions."
+      },
+      "proposed": {
+        "prompt": "La peau et l'intestin abritent des communautés de micro-organismes différentes.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Chaque milieu héberge un microbiote qui lui est propre ; le microbiote ne se limite pas à l'intestin.",
+        "player_level": "Découverte"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Test simple et utile ; verdict proposé inversé par rapport à l'ancienne distinction terminologique.",
+        "answer_target_changed": false,
+        "truth_value_changed": true,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "effet-doppler-frequence-onde",
+      "interaction_slug": "effet-doppler-frequence-onde-vrai-faux",
+      "interaction_id": "808f79f4-0565-47f4-9e7c-58442ffc5bb5",
+      "type": "true_false",
+      "base": {
+        "prompt": "Si une source sonore et un observateur restent immobiles dans l’air au repos, leur mouvement relatif produit un effet Doppler.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Dans ce cas, il n’y a pas de mouvement relatif susceptible de produire ce décalage de fréquence."
+      },
+      "proposed": {
+        "prompt": "Le son d'une sirène paraît plus aigu quand l'ambulance approche, puis plus grave quand elle s'éloigne.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. L'effet Doppler change la fréquence perçue lorsque la source sonore se déplace par rapport à l'observateur.",
+        "player_level": "Découverte"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Phénomène reconnaissable dans la vie quotidienne, au lieu d'un piège sur l'absence de mouvement.",
+        "answer_target_changed": false,
+        "truth_value_changed": true,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    }
+  ]
+}
