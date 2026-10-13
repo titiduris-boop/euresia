@@ -44,9 +44,20 @@ writeFileSync('.env.local', Object.entries(env).filter(([k]) => ['NEXT_PUBLIC_SU
   'NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY', 'SUPABASE_SECRET_KEY', 'CONTENT_VERSIONING_V2'].includes(k))
   .map(([k, v]) => `${k}=${v}`).join('\n') + '\n', { mode: 0o600 });
 command(process.execPath, ['scripts/import-all-content.mjs', '--publish-approved'], { env });
-command(process.execPath, ['scripts/sync-missions.mjs', '--sync'], { env });
 const admin = createClient(url, env.SUPABASE_SECRET_KEY, { auth: { persistSession: false } });
 const checked = async result => { if (result.error) throw result.error; return result.data; };
+// This historical data migration requires the editorial import first. Its UUID
+// is bound to the original project; substitute only the fresh fixture UUID.
+// The SQL retains all its checks and preserves the legacy node/references.
+const bastille = loadContentCatalog().find(({ content }) => content.slug === 'prise-bastille-14-juillet-1789').content;
+const canonicalBastille = await checked(await admin.from('knowledge_nodes').select('id')
+  .eq('slug', bastille.slug).eq('core_idea', bastille.core_idea).single());
+assert.match(canonicalBastille.id, /^[a-f0-9-]{36}$/);
+const consolidation = readFileSync('supabase/migrations/20260929111822_deduplicate_bastille_knowledge_node.sql', 'utf8')
+  .replace("'60356d34-61e8-47cf-b006-ac1f020f906c'", `'${canonicalBastille.id}'`);
+command('docker', ['exec', '-i', 'supabase_db_culture-g-v2-e2e', 'psql', '-U', 'postgres', '-d', 'postgres',
+  '-v', 'ON_ERROR_STOP=1'], { input: consolidation });
+command(process.execPath, ['scripts/sync-missions.mjs', '--sync'], { env });
 const interactions = await checked(await admin.from('interactions').select('*').limit(2000));
 const solutions = await checked(await admin.from('interaction_solutions').select('*').limit(2000));
 const catalogSlugs = new Set(loadContentCatalog().flatMap(({ content }) => content.interactions.map(i => i.slug)));

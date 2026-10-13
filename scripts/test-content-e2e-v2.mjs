@@ -44,6 +44,7 @@ try {
   await page.getByRole('button', { name: 'Continuer', exact: true }).click();
   await page.waitForURL('**/onboarding'); check('Browser public username claim');
   // Explicit login uses the UI, with a fresh browser cookie jar.
+  await page.evaluate(() => localStorage.clear());
   await context.clearCookies(); await page.goto(origin + '/auth/login');
   await page.locator('#email').fill(email); await page.locator('#password').fill(password);
   await page.getByRole('button', { name: 'Se connecter', exact: true }).click();
@@ -162,7 +163,9 @@ try {
   // Each browser submits ten real answers through server actions and its own cookie session.
   const duelQuestions = checked(await admin.from('duel_questions').select('*').eq('duel_id', duel.id).order('position'));
   const duelSolutions = checked(await admin.from('duel_question_solutions').select('*').in('duel_question_id', duelQuestions.map(q => q.id)));
-  for (const participant of [page, otherPage]) {
+  // The accepting player is already redirected into its timed first question.
+  // Finish that player's run first, then start the challenger's independent timer.
+  for (const participant of [otherPage, page]) {
     await participant.goto(`${origin}/jeu/duels/${duel.id}`);
     for (const q of duelQuestions) {
       await participant.getByRole('heading', { name: q.prompt_snapshot, exact: true }).waitFor();
