@@ -208,7 +208,7 @@ try {
         p_actor_id: actorId, p_duel_id: duelId, p_duel_question_id: q.questionId })).solution;
       if (q.interactionType === 'short_answer') await participant.locator('#duel-answer').fill(solution.accepted_answers[0]);
       else {
-        const label = q.interactionType === 'true_false' ? (solution.value ? 'Vrai' : 'Faux') :
+        const label = q.interactionType === 'true_false' ? (solution.value ? 'VRAI' : 'FAUX') :
           q.publicPayload.options.find(o => o.id === solution.correct_option_id).label;
         await participant.getByLabel(label, { exact: true }).check();
       }
