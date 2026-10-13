@@ -1,0 +1,27 @@
+name: Duels V1 PostgreSQL
+
+on:
+  pull_request:
+    paths:
+      - 'scripts/test-duels*'
+      - '.github/workflows/duels-postgres-v1.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci
+      # The existing harness starts disposable PostgreSQL 17 with no network.
+      # No environment, Supabase credentials, or production database is used.
+      - run: node scripts/test-duels-all-v1.mjs
