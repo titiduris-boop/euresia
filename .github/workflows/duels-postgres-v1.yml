@@ -17,9 +17,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          persist-credentials: false
+          # Read-only repository token is needed for the historical PR fetch.
+          persist-credentials: true
           # The unchanged duel tests compare protected code with old commits.
           fetch-depth: 0
+      - name: Fetch exact historical validator preserved by the duel tests
+        run: |
+          git fetch --no-tags origin refs/pull/29/head
+          git cat-file -e 695b05db5a0190d4dab233ca18c629b8761a4e93^{commit}
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
