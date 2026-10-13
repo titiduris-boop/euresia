@@ -31,6 +31,10 @@ try {
   insert into learning_sessions(user_id,engine_version) values(${actor(20)},'v1');
   insert into session_slots(learning_session_id,position,intention,mission_id,selection_reason)
    select id,1,'discovery','77777777-7777-4777-8777-777777777777','Test before activation' from learning_sessions where user_id=${actor(20)};
+  insert into attempts(user_id,interaction_id,knowledge_node_id,interaction_type,interaction_difficulty,answer_payload,is_correct)
+   select ${actor(1)},id,knowledge_node_id,interaction_type,base_difficulty,'{"selected_option":"a"}',true from interactions where id='44444444-4444-4444-8444-444444444444';
+  update profiles set username='Version_'||right(id::text,2);
+  insert into friendships(user_a_id,user_b_id) values(${actor(1)},${actor(2)}),(${actor(3)},${actor(4)});
   -- Explicit easy/hard fixtures in every domain, using real schema constraints.
   do $$declare d record;t uuid;c uuid;n uuid;i uuid;l int;k text;begin
    for d in select id from domains where is_active loop
@@ -47,6 +51,8 @@ try {
     end loop;
    end loop;
   end $$;`);
+ const oldDuel=JSON.parse(await role(`select create_duel_v1(${actor(1)},'Version_02')`)).duelId;
+ const duelSnapshot=await sql(`select jsonb_agg(jsonb_build_object('q',to_jsonb(q),'s',to_jsonb(s)) order by q.position) from duel_questions q join duel_question_solutions s on s.duel_question_id=q.id where q.duel_id='${oldDuel}'`);
  const historical=await sql(`select jsonb_build_object('missions',(select jsonb_agg(to_jsonb(r) order by id) from mission_runs r),'diagnostics',(select jsonb_agg(to_jsonb(r) order by id) from diagnostic_runs r),'attempts',(select coalesce(jsonb_agg(to_jsonb(r)),'[]') from attempts r))`);
  // Native coherent backup before migration; restore it into a different DB.
  await docker(['exec',name,'pg_dump','-U','postgres','-Fc','-f','/tmp/before.dump','postgres']);
@@ -61,6 +67,11 @@ try {
  const presentation=JSON.parse(await role(`select present_question_v2(${actor(1)},'${q}')`));
  assert.doesNotMatch(JSON.stringify(presentation),/solution|correct_option|explanation/);
  const dailyBefore=JSON.parse(await role(`select start_daily_challenge_v1(${actor(1)},'2040-01-01')`));
+ const learningTables=['attempts','user_knowledge_states','xp_events','streak_events','user_streaks','league_point_events','league_memberships','user_global_ratings','user_domain_ratings','user_rating_history'];
+ const learningSnapshot=async()=>{
+  const result={};for(const table of learningTables)result[table]=await sql(`select coalesce(jsonb_agg(to_jsonb(t) order by to_jsonb(t)::text),'[]') from public.${table} t`);return result;
+ };
+ const learningBefore=await learningSnapshot();
  await role(`select stage_content_release_v2('test-v2',repeat('a',64),(select jsonb_agg((to_jsonb(v)-'release_id')||jsonb_build_object('prompt','V2 '||v.prompt,'explanation','V2 correction',
   'solution_payload',case interaction_type when 'qcm' then jsonb_build_object('correct_option_id',case when solution_payload->>'correct_option_id'='a' then 'b' else 'a' end)
    when 'true_false' then jsonb_build_object('value',not (solution_payload->>'value')::boolean) else '{"accepted_answers":["V2"]}'::jsonb end)) from interaction_versions_v2 v where release_id='legacy-v1'))`);
@@ -69,6 +80,12 @@ try {
  await assert.rejects(role(idempotentStage.replace("repeat('a',64)","repeat('b',64)")),/manifest mismatch/);
  await role(`select activate_content_release_v2('legacy-v1','test-v2')`);
  assert.equal(await role(`select activate_content_release_v2('legacy-v1','test-v2')`),'test-v2');
+ assert.deepEqual(await learningSnapshot(),learningBefore,'Activation leaves every stored learning result unchanged');
+ assert.equal(await sql(`select jsonb_agg(jsonb_build_object('q',to_jsonb(q),'s',to_jsonb(s)) order by q.position) from duel_questions q join duel_question_solutions s on s.duel_question_id=q.id where q.duel_id='${oldDuel}'`),duelSnapshot);
+ await role(`select accept_duel_v1(${actor(2)},'${oldDuel}')`);
+ assert.equal(await sql(`select content_release_id from duels where id='${oldDuel}'`),'legacy-v1');
+ const newDuel=JSON.parse(await role(`select create_duel_v1(${actor(3)},'Version_04')`)).duelId;
+ assert.equal(await sql(`select content_release_id from duels where id='${newDuel}'`),'test-v2');
  assert.equal(await sql(`select count(*) from mission_runs where content_release_id='legacy-v1'`),'18');
  await role(`insert into mission_runs(user_id,mission_id) values(${actor(21)},'77777777-7777-4777-8777-777777777777')`);
  assert.equal(await sql(`select content_release_id from mission_runs where user_id=${actor(21)}`),'test-v2');
@@ -96,7 +113,11 @@ try {
   select ${actor(1)},interaction_id,knowledge_node_id,interaction_type,base_difficulty,'{"selected_option":"b"}',true,release_id,'${newPresentation.presentationId}' from interaction_versions_v2
    where release_id='test-v2' and interaction_id='${q}' returning id`);
  const savedAttempt=await sql(`select to_jsonb(a) from attempts a where id='${attempt}'`);
+ await assert.rejects(role(`insert into attempts(user_id,interaction_id,knowledge_node_id,interaction_type,interaction_difficulty,answer_payload,is_correct,content_release_id,presentation_id)
+  select ${actor(2)},interaction_id,knowledge_node_id,interaction_type,base_difficulty,'{}',true,release_id,'${newPresentation.presentationId}' from interaction_versions_v2 where release_id='test-v2' and interaction_id='${q}'`),/no rows/);
+ const learningAtRollback=await learningSnapshot();
  await role(`select activate_content_release_v2('test-v2','legacy-v1')`);
+ assert.deepEqual(await learningSnapshot(),learningAtRollback,'Rollback leaves scores, ratings and new activity unchanged');
  assert.equal(await sql(`select to_jsonb(a) from attempts a where id='${attempt}'`),savedAttempt,'Rollback cannot erase new activity');
  assert.equal(await sql(`select solution_payload->>'correct_option_id' from interaction_versions_v2 v join question_presentations_v2 p using(release_id,interaction_id) where p.id='${newPresentation.presentationId}'`),'b','V2 presentation survives rollback');
  // Observe a real publication wait behind a run-creation SHARE lock.

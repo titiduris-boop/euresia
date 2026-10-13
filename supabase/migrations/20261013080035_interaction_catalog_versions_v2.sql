@@ -78,6 +78,31 @@ create trigger mission_run_release_v2 before insert or update on public.mission_
  for each row execute function public.pin_content_release_v2();
 create trigger diagnostic_run_release_v2 before insert or update on public.diagnostic_runs
  for each row execute function public.pin_content_release_v2();
+create function public.pin_attempt_version_v2() returns trigger language plpgsql set search_path='' as $$
+declare v_release text:='legacy-v1';
+begin
+ if tg_op='UPDATE' then
+  if new.content_release_id is distinct from old.content_release_id or new.presentation_id is distinct from old.presentation_id then
+   raise exception 'Attempt version is immutable';
+  end if;
+  return new;
+ end if;
+ if new.mission_run_id is not null then
+  select content_release_id into strict v_release from public.mission_runs where id=new.mission_run_id and user_id=new.user_id;
+ elsif new.diagnostic_run_id is not null then
+  select content_release_id into strict v_release from public.diagnostic_runs where id=new.diagnostic_run_id and user_id=new.user_id;
+ elsif new.presentation_id is not null then
+  select release_id into strict v_release from public.question_presentations_v2
+   where id=new.presentation_id and user_id=new.user_id and interaction_id=new.interaction_id;
+ end if;
+ if new.content_release_id is not null and new.content_release_id<>v_release then raise exception 'Attempt version mismatch';end if;
+ if (new.mission_run_id is not null or new.diagnostic_run_id is not null) and new.presentation_id is not null then
+  raise exception 'Cannot combine run and standalone presentation';
+ end if;
+ new.content_release_id:=v_release;return new;
+end $$;
+create trigger attempt_version_v2 before insert or update on public.attempts for each row execute function public.pin_attempt_version_v2();
+revoke all on function public.pin_attempt_version_v2() from public,anon,authenticated;
 alter table public.content_releases_v2 enable row level security;
 alter table public.interaction_versions_v2 enable row level security;
 alter table public.content_activation_v2 enable row level security;
@@ -137,6 +162,9 @@ begin
  select release_id into strict v_active from public.content_activation_v2 where singleton for update;
  if v_active not in (p_expected,p_target) then raise exception 'Concurrent activation'; end if;
  lock table public.interactions,public.interaction_solutions in share row exclusive mode;
+ if (select count(*) from public.interaction_solutions)<>(select count(*) from public.interactions) then
+  raise exception 'Incomplete active solutions';
+ end if;
  -- Compare every editorial field, not updated_at, before projection or rollback.
  if exists(select 1 from public.interactions i join public.interaction_solutions s on s.interaction_id=i.id
   left join public.interaction_versions_v2 v on v.interaction_id=i.id and v.release_id=v_active

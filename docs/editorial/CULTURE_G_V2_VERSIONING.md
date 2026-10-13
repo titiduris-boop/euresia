@@ -1,0 +1,51 @@
+# Culture G V2 — Versionnement et conditions de publication
+
+Travail local du 13 octobre 2026. **Migration non appliquée à Supabase ; catalogue actif non modifié.**
+
+## Architecture implémentée
+
+Les UUID d’interactions et de connaissances restent identiques. `interaction_versions_v2` conserve, par catalogue, l’énoncé, les options, le type, la difficulté, la solution privée et la correction. Les versions et présentations sont protégées contre UPDATE/DELETE. Les tables privées activent RLS et ne donnent aucun accès aux rôles navigateur.
+
+La migration capture les interactions et solutions actives dans `legacy-v1`, sous verrou et dans la même transaction que l’ajout des références aux parcours. Les anciennes missions, sessions et analyses reçoivent `legacy-v1` ; les anciennes tentatives restent inchangées, avec référence de version nulle. Les nouveaux parcours choisissent le pointeur actif. Les missions d’une session déjà commencée héritent du catalogue de cette session, même si leur démarrage a lieu après la bascule.
+
+Le correcteur conserve ses règles et utilise désormais la solution du catalogue du parcours. Une présentation autonome reçoit un identifiant appartenant à son joueur. Une ancienne page autonome sans cet identifiant utilise `legacy-v1`. Une référence de version absente ou étrangère échoue ; elle n’est jamais remplacée par une solution active.
+
+Le runner recharge les questions du parcours après son démarrage, avant affichage. Cette lecture est nécessaire car le rendu de la page peut précéder une activation. Les diagnostics anciens et les nouvelles analyses affichent aussi la version du parcours. Les solutions restent exclusivement côté serveur.
+
+Les duels conservent leurs instantanés publics et privés existants ; leur création verrouille le pointeur avant la sélection. Pour les défis, l’unicité devient date/catalogue. Un joueur ayant commencé ou terminé le défi du jour retrouve toujours son parcours ; un joueur qui le commence après activation reçoit le nouvel instantané. Le verrou par joueur/date empêche deux démarrages sur des catalogues différents.
+
+`CONTENT_VERSIONING_V2=1` active ces lectures applicatives. Le réglage reste désactivé par défaut. **Ne pas activer un catalogue V2 tant que le code compatible et ce réglage ne sont pas vérifiés dans tous les environnements servant des joueurs.**
+
+## Publication et rollback
+
+`stage_content_release_v2` stocke un catalogue complet, incluant les interactions legacy. Le second appel compare le manifeste et toutes les images ; une différence est refusée. Les identifiants, types et difficultés sont vérifiés avant insertion.
+
+`activate_content_release_v2` verrouille le pointeur, compare chaque champ actif à la version attendue, puis projette énoncés et solutions et change le pointeur dans une seule transaction. Les créations de parcours utilisent un verrou partagé sur le même pointeur. Aucun parcours ne peut enregistrer un catalogue intermédiaire.
+
+Le rollback est une activation de l’ancien catalogue, après la même comparaison stricte. Il ne supprime ni les versions V2 ni les présentations, parcours ou réponses créés entre-temps. Un parcours V2 conserve ses questions V2 après rollback. Une restauration générale en production serait inappropriée : elle pourrait écraser de nouvelles activités.
+
+Le script `prepare-content-release-v2.mjs` prépare hors ligne les 923 images avant/après, dont les 900 cibles et les interactions des 20 fiches legacy. Il prépare aussi les ajouts de sources, **qui ne sont pas encore intégrés à la RPC d’activation**. Son plan reste explicitement non publiable tant que les contrôles de publication manquent. Les images complètes sont conservées hors Git.
+
+L’isolement et les verrous s’appuient sur la [documentation PostgreSQL 17](https://www.postgresql.org/docs/17/transaction-iso.html). Les droits navigateur et les solutions privées suivent les recommandations de [RLS Supabase](https://supabase.com/docs/guides/database/postgres/row-level-security).
+
+## Preuves et limites
+
+Le test HTTP utilise le véritable correcteur : même réponse à une ancienne et une nouvelle version, correction différente, reprise de mission, premier résultat conservé, refus d’une présentation étrangère et absence de solution dans la réponse publique.
+
+Le test PostgreSQL rejoue les migrations réelles dans un conteneur PostgreSQL 17 sans réseau. Il simule 18 missions et un diagnostic ouverts avant migration, les sessions parentes, les présentations, défis et duels ; contrôle les droits, immutabilité, reprises, idempotence, attente réelle de verrou, rollback et conservation des données d’apprentissage. Deux archives natives sont restaurées dans des bases distinctes avec `pg_restore`.
+
+**Ces restaurations portent sur des fixtures isolées, pas encore sur la sauvegarde cohérente réelle de publication.** La copie JSON de production du dry-run reste une lecture successive de tables. Docker est indisponible localement ; le test SQL est exécuté en CI isolée. Aucune connexion de test ne pointe vers Supabase.
+
+Les 92 décisions sont proposées dans `CULTURE_G_V2_GRADING_DECISIONS.md` et son manifeste. Les sources du catalogue sont référencées, mais ne sont pas toutes déclarées réouvertes pour cette revue. L’accord explicite sur UNESCO concerne uniquement `answer_kind: date` → `name` ; il ne vaut pas accord global de publication.
+
+## Travail requis avant toute écriture en production
+
+1. Achever et consigner la vérification factuelle des 92 décisions et obtenir la revue humaine requise.
+2. Obtenir l’identité CLI Vercel de l’équipe ciblée, vérifier le projet et un environnement V2 isolé ; effectuer la recette complète sans toucher les joueurs de production.
+3. Fournir une sauvegarde transactionnellement cohérente du périmètre réel et restaurer cette sauvegarde dans un PostgreSQL isolé. Tester le plan réel de 923 versions et ses sources.
+4. Intégrer les sources à une publication transactionnelle idempotente ; refaire dry-run et comparaison stricte avec les images approuvées.
+5. Vérifier le schéma et toutes les politiques sur les données réelles en lecture seule, puis appliquer uniquement la migration validée.
+6. Déployer le code compatible V1/V2, activer et vérifier le réglage en V1 avant toute bascule de contenu. Tenir compte des anciennes requêtes encore en vol et des instances de code antérieures.
+7. Activer la V2, contrôler 300/900 et les 20 legacy, ainsi que les résultats historiques et l’activité concurrente ; garder le rollback éditorial disponible.
+
+La PR #64 reste Draft. Ni fusion, ni écriture Supabase, ni publication de production n’a été effectuée pendant cette phase.

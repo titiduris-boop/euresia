@@ -38,6 +38,14 @@ try {
   assert.equal(body.explanation,expected?old.explanation:next.explanation);
  }
  assert.deepEqual(tables.attempts.map(a=>[a.is_correct,a.content_release_id]),[[true,'legacy-v1'],[false,'culture-g-v2']]);
+ // Mission submission and retry use the run version, even if the active
+ // solution says the opposite. The original result and attempt ID win.
+ const body={interactionId:old.interaction_id,missionRunId:'old-run',missionStepId:'step-1-1',answerPayload:{selected_option:'a'}};
+ const firstResponse=await submit(request(body));assert.equal(firstResponse.status,200);
+ const first=await firstResponse.json();assert.equal(first.isCorrect,true);assert.equal(first.explanation,old.explanation);
+ const retry=await (await submit(request({...body,answerPayload:{selected_option:'b'}}))).json();
+ assert.equal(retry.attemptId,first.attemptId);assert.equal(retry.isCorrect,true);
+ const fresh=await (await submit(request({...body,missionRunId:'new-run'}))).json();assert.equal(fresh.isCorrect,false);
  const history=structuredClone(tables.attempts);
  const foreign=await submit(request({interactionId:old.interaction_id,presentationId:'other-player',answerPayload:{selected_option:'b'}}));
  assert.notEqual(foreign.status,200);assert.deepEqual(tables.attempts,history);
