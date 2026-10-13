@@ -56,8 +56,11 @@ const fixtureCache = '.editorial-backups/e2e-catalog.dump';
 if (existsSync(fixtureCache)) {
   localSql('truncate public.domains cascade;');
   command('docker', ['cp', fixtureCache, `${database}:/tmp/editorial-fixture.dump`]);
-  command('docker', ['exec', database, 'pg_restore', '-U', 'postgres', '-d', 'postgres',
-    '--data-only', '--disable-triggers', '--exit-on-error', '/tmp/editorial-fixture.dump']);
+  // Restore parents before children, with all constraints/triggers active.
+  // Supabase's postgres role intentionally cannot disable system triggers.
+  for (const table of fixtureTables) command('docker', ['exec', database, 'pg_restore', '-U', 'postgres', '-d', 'postgres',
+    '--data-only', '--exit-on-error', '--schema=public', `--table=${table}`, '/tmp/editorial-fixture.dump']);
+  localSql('create unique index if not exists knowledge_nodes_slug_unique_idx on public.knowledge_nodes(slug);');
   console.log('Restored generated editorial fixture cache (nine tables, no accounts or auth credentials).');
 } else {
 command(process.execPath, ['scripts/import-all-content.mjs', '--publish-approved'], { env });
