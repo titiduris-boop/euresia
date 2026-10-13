@@ -1,5 +1,6 @@
 import { ensureExpressSessionLeaguePointsV1 } from "@/lib/gamification/weekly-league-v1";
 import { buildExpressMissionSummaries } from "@/lib/learning/express-session-presentation";
+import { contentVersioningEnabledV2 } from "@/lib/learning/content-version-v2";
 import { getExpressSessionRewards } from "@/lib/gamification/express-session-rewards-v1";
 import { orderedExpressGameplayAnswersV2, summarizeExpressGameplayV2 } from "@/lib/gamification/mission-gameplay-v2";
 
@@ -626,6 +627,9 @@ export async function POST(
             "mission_runs",
           )
           .insert({
+            // V2 activation rejects the default protocol 1 before a run is created.
+            // Mirror /api/mission-runs/start: this server-created run uses V2.
+            ...(contentVersioningEnabledV2() ? { content_client_protocol: 2 } : {}),
             user_id:
               user.id,
 

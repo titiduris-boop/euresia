@@ -169,6 +169,37 @@ try {
   assert.ok(attempts.length >= 13 && attempts.every(a => a.content_release_id === 'e2e-v2' && a.is_correct));
   assert.ok(checked(await admin.from('xp_events').select('id').eq('user_id', user.id)).length);
   check('Browser mission: QCM / true-false / short answer; V2 attempt pinning and XP');
+  // Production regression: the Express /next route creates the mission run on
+  // behalf of the player, and must opt into the active immutable V2 release.
+  const expressCreatedResponse = await page.request.post(origin + '/api/sessions/express-v1');
+  assert.ok(expressCreatedResponse.ok(), 'Express session creation available after Culture G V2');
+  const expressCreated = await expressCreatedResponse.json();
+  assert.match(expressCreated.sessionId, /^[0-9a-f-]{36}$/i);
+  const expressNextResponse = await page.request.post(origin + '/api/sessions/express-v1/next', {
+    data: { sessionId: expressCreated.sessionId },
+  });
+  const expressNext = await expressNextResponse.json();
+  assert.ok(expressNextResponse.ok(), `Express V2 next failed: ${expressNextResponse.status()} ${expressNext.error ?? ''}`);
+  assert.equal(expressNext.completed, false);
+  assert.equal(expressNext.sessionId, expressCreated.sessionId);
+  assert.ok(expressNext.currentSlot?.id && expressNext.missionRun?.id);
+  const expressRun = checked(await admin.from('mission_runs')
+    .select('user_id,mission_id,learning_session_id,session_slot_id,content_release_id,content_client_protocol')
+    .eq('id', expressNext.missionRun.id).single());
+  assert.equal(expressRun.user_id, user.id);
+  assert.equal(expressRun.mission_id, expressNext.mission.id);
+  assert.equal(expressRun.learning_session_id, expressCreated.sessionId);
+  assert.equal(expressRun.session_slot_id, expressNext.currentSlot.id);
+  assert.equal(expressRun.content_release_id, 'e2e-v2');
+  assert.equal(expressRun.content_client_protocol, 2);
+  const expressRetryResponse = await page.request.post(origin + '/api/sessions/express-v1/next', {
+    data: { sessionId: expressCreated.sessionId },
+  });
+  assert.ok(expressRetryResponse.ok(), 'Express retry must keep the same run');
+  const expressRetry = await expressRetryResponse.json();
+  assert.equal(expressRetry.missionRun.id, expressNext.missionRun.id);
+  assert.equal(expressRetry.missionRun.resumed, true);
+  check('Express start and next: V2 run protocol 2, pinned V2 release and idempotent retry');
   const day = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(new Date());
   await page.goto(origin + '/jeu/defi-du-jour');
   await page.getByRole('button', { name: 'Commencer le défi', exact: true }).click();
