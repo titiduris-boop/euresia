@@ -1,0 +1,486 @@
+{
+  "schema_version": "v3-proposals-1",
+  "source_release": "culture-g-v2-f67f6a8af8591ee4",
+  "status": "EDITORIAL_DRAFT_NOT_FOR_IMPORT",
+  "domain": "Économie",
+  "entries": [
+    {
+      "domain": "Économie",
+      "node_slug": "croissance-developpement-difference",
+      "interaction_slug": "croissance-developpement-difference-qcm",
+      "interaction_id": "8a1e0b39-87ae-4f45-a6f8-e9d78cd36ef7",
+      "type": "qcm",
+      "base": {
+        "prompt": "Un pays produit davantage, mais ses habitants ne vivent pas forcément mieux. Quelle distinction cela illustre-t-il ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le PIB mesure directement le bonheur des habitants"
+            },
+            {
+              "id": "b",
+              "label": "La croissance garantit toujours un meilleur accès aux soins"
+            },
+            {
+              "id": "c",
+              "label": "Le développement ne concerne que les prix"
+            },
+            {
+              "id": "d",
+              "label": "Croissance économique et développement ne sont pas synonymes"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "La croissance mesure la hausse de la production ; le développement tient aussi compte de la santé, de l’éducation et des conditions de vie."
+      },
+      "proposed": {
+        "prompt": "Le PIB d’un pays augmente, mais l’accès aux soins reste difficile. Qu’est-ce que cela montre ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La croissance ne concerne que les salaires"
+            },
+            {
+              "id": "b",
+              "label": "Le développement se mesure par la quantité produite"
+            },
+            {
+              "id": "c",
+              "label": "Les services de santé sont exclus de toute mesure du bien-être"
+            },
+            {
+              "id": "d",
+              "label": "Produire davantage ne suffit pas à améliorer les conditions de vie"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "La croissance décrit l'augmentation de la production ; le développement regarde aussi la santé, l'éducation et la qualité de vie.",
+        "player_level": "Découverte"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "reason": "Remplace l'interrogation abstraite par un décalage concret, avec des réponses complètes et comparables.",
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "concurrence-parfaite-modele",
+      "interaction_slug": "concurrence-parfaite-modele-qcm",
+      "interaction_id": "13163b8e-1c1b-40fa-9193-8e89efde2185",
+      "type": "qcm",
+      "base": {
+        "prompt": "Si beaucoup de vendeurs proposent le même produit, pourquoi l’un d’eux a-t-il du mal à imposer un prix plus élevé ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Les acheteurs peuvent se tourner vers les autres vendeurs"
+            },
+            {
+              "id": "b",
+              "label": "Le vendeur le plus ancien fixe tous les prix"
+            },
+            {
+              "id": "c",
+              "label": "Les prix sont décidés par un tirage au sort"
+            },
+            {
+              "id": "d",
+              "label": "Chaque vendeur possède un produit unique"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Dans ce modèle, les clients peuvent acheter le même produit ailleurs. Aucun vendeur isolé ne fixe le prix du marché."
+      },
+      "proposed": {
+        "prompt": "Deux boulangeries vendent le même pain dans la même rue. Qu'est-ce qui limite le prix demandé par chacune ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Les clients peuvent acheter le pain chez l'autre boulangerie"
+            },
+            {
+              "id": "b",
+              "label": "Le prix est calculé d'après l'âge du commerce"
+            },
+            {
+              "id": "c",
+              "label": "Le coût des ingrédients est nécessairement identique"
+            },
+            {
+              "id": "d",
+              "label": "Les clients n'ont pas le droit de changer de boulangerie"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "La possibilité d'acheter ailleurs limite le pouvoir de fixation des prix d'un vendeur. C'est une idée clé de la concurrence.",
+        "player_level": "Découverte"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "reason": "Contexte quotidien, mais distracteurs à revoir si des testeurs les trouvent trop caricaturaux.",
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "deficit-public-dette-publique",
+      "interaction_slug": "deficit-public-dette-publique-qcm",
+      "interaction_id": "cae1b578-9f63-45cc-969a-558e8ca98c55",
+      "type": "qcm",
+      "base": {
+        "prompt": "Si les administrations publiques dépensent plus qu’elles ne reçoivent pendant une année, comment appelle-t-on cet écart ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Une baisse automatique de la dette"
+            },
+            {
+              "id": "b",
+              "label": "Un excédent budgétaire"
+            },
+            {
+              "id": "c",
+              "label": "Un déficit public"
+            },
+            {
+              "id": "d",
+              "label": "Une hausse garantie des recettes"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "C’est un déficit public, mesuré sur une période. La dette correspond, elle, aux emprunts accumulés."
+      },
+      "proposed": {
+        "prompt": "Cette année, les administrations publiques dépensent plus qu'elles ne perçoivent. Quel mot décrit cet écart ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La dette publique"
+            },
+            {
+              "id": "b",
+              "label": "L'inflation"
+            },
+            {
+              "id": "c",
+              "label": "Le déficit public"
+            },
+            {
+              "id": "d",
+              "label": "La récession"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Un déficit public est un manque de recettes sur une période. La dette publique correspond aux emprunts encore à rembourser.",
+        "player_level": "Découverte"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "reason": "Distingue simplement un flux annuel et un stock sans définition scolaire.",
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "valeur-ajoutee-chiffre-affaires",
+      "interaction_slug": "valeur-ajoutee-chiffre-affaires-reponse-courte",
+      "interaction_id": "85734715-83fb-4a55-8323-7e15b1db105e",
+      "type": "short_answer",
+      "base": {
+        "prompt": "Comment appelle-t-on la richesse créée par une entreprise après déduction des biens et services achetés pour produire ?",
+        "public_payload": {},
+        "solution_payload": {
+          "answer_kind": "term",
+          "accepted_answers": [
+            "valeur ajoutée",
+            "la valeur ajoutée",
+            "valeur ajoutee",
+            "VA"
+          ]
+        },
+        "explanation": "C’est la valeur ajoutée : elle correspond à la valeur créée au-delà des consommations intermédiaires."
+      },
+      "proposed": {
+        "prompt": "Une entreprise vend pour 500 € et utilise 200 € de biens et services achetés. Comment appelle-t-on les 300 € de richesse créés ?",
+        "public_payload": {},
+        "solution_payload": {
+          "answer_kind": "term",
+          "accepted_answers": [
+            "valeur ajoutée",
+            "la valeur ajoutée",
+            "valeur ajoutee",
+            "VA"
+          ]
+        },
+        "explanation": "La valeur ajoutée correspond ici aux 300 € créés après déduction des consommations intermédiaires, pas au chiffre d'affaires de 500 €.",
+        "player_level": "Curiosité"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "reason": "Exemple chiffré concret ; confirmer que toutes les consommations intermédiaires sont incluses dans les 200 €.",
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "risque-diversification-portefeuille",
+      "interaction_slug": "risque-diversification-portefeuille-reponse-courte",
+      "interaction_id": "cfaab8e6-e719-4f62-804f-057ef58890ac",
+      "type": "short_answer",
+      "base": {
+        "prompt": "Comment appelle-t-on le risque de pertes qui touche les investissements lorsque l’ensemble des marchés baisse ?",
+        "public_payload": {},
+        "solution_payload": {
+          "answer_kind": "term",
+          "accepted_answers": [
+            "risque de marché",
+            "le risque de marché",
+            "risque systématique",
+            "le risque systématique"
+          ]
+        },
+        "explanation": "C’est le risque de marché : diversifier les placements peut réduire certains risques, mais pas supprimer celui-ci."
+      },
+      "proposed": {
+        "prompt": "Vous avez diversifié vos placements, mais presque toutes les Bourses chutent en même temps. Quel risque reste présent ?",
+        "public_payload": {},
+        "solution_payload": {
+          "answer_kind": "term",
+          "accepted_answers": [
+            "risque de marché",
+            "le risque de marché",
+            "risque systématique",
+            "le risque systématique"
+          ]
+        },
+        "explanation": "Le risque de marché touche les placements lorsque les marchés évoluent défavorablement ensemble. Diversifier ne l'élimine pas.",
+        "player_level": "Exploration"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "reason": "Ancre une notion financière abstraite dans un cas vécu ; terme demandé clairement.",
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "externalite-effet-hors-marche",
+      "interaction_slug": "externalite-effet-hors-marche-short",
+      "interaction_id": "0e205ed5-6f7d-4a88-a54c-2c61c043f29f",
+      "type": "short_answer",
+      "base": {
+        "prompt": "Comment appelle-t-on en économie un effet d’une activité sur d’autres personnes, sans qu’il soit pris en compte dans le prix ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "externalité",
+            "une externalité",
+            "effet externe",
+            "un effet externe"
+          ]
+        },
+        "explanation": "C’est une externalité : elle peut être positive ou négative pour des personnes extérieures à l’échange."
+      },
+      "proposed": {
+        "prompt": "Une usine pollue le quartier sans que ce coût apparaisse dans le prix de ses produits. Comment nomme-t-on cet effet en économie ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "externalité",
+            "une externalité",
+            "effet externe",
+            "un effet externe"
+          ]
+        },
+        "explanation": "C'est une externalité négative : l'activité impose un coût à d'autres personnes sans qu'il soit intégré au prix du produit.",
+        "player_level": "Curiosité"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "reason": "Contexte familier et effet concret ; préserver les variantes « externalité » et « effet externe ».",
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "avantage-comparatif-specialisation",
+      "interaction_slug": "avantage-comparatif-specialisation-reponse-courte",
+      "interaction_id": "d75c0239-5e59-4057-b189-f053292352ff",
+      "type": "short_answer",
+      "base": {
+        "prompt": "Comment appelle-t-on l’avantage d’un pays qui produit un bien en renonçant à moins d’autres biens que son partenaire ?",
+        "public_payload": {},
+        "solution_payload": {
+          "answer_kind": "term",
+          "accepted_answers": [
+            "avantage comparatif",
+            "un avantage comparatif",
+            "l’avantage comparatif"
+          ]
+        },
+        "explanation": "C’est l’avantage comparatif : on compare les coûts relatifs, plutôt que la seule quantité produite."
+      },
+      "proposed": {
+        "prompt": "Un pays renonce à moins de production que son voisin pour fabriquer du blé. Comment appelle-t-on cet avantage relatif ?",
+        "public_payload": {},
+        "solution_payload": {
+          "answer_kind": "term",
+          "accepted_answers": [
+            "avantage comparatif",
+            "un avantage comparatif",
+            "l’avantage comparatif"
+          ]
+        },
+        "explanation": "C'est l'avantage comparatif. Ce qui compte, c'est ce que chaque pays sacrifie pour produire un bien, pas seulement qui produit le plus.",
+        "player_level": "Exploration"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "reason": "Reformulation contextualisée mais concept avancé : déplacer en niveau Exploration si nécessaire.",
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "utilite-marginale-consommateur",
+      "interaction_slug": "utilite-marginale-consommateur-vf",
+      "interaction_id": "ab01f886-a91c-441e-b049-514d9ee9cdae",
+      "type": "true_false",
+      "base": {
+        "prompt": "La satisfaction apportée par chaque portion supplémentaire diminue forcément, pour tout produit et dans toute situation.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. C’est une idée fréquente en économie, mais ce n’est pas une loi absolue valable partout."
+      },
+      "proposed": {
+        "prompt": "En économie, l'utilité marginale mesure la satisfaction totale procurée par tous les achats déjà réalisés.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. L'utilité marginale concerne la satisfaction apportée par une unité supplémentaire, pas toute la satisfaction accumulée.",
+        "player_level": "Exploration"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "reason": "Remplace l'absolu « forcément » par une opposition vérifiable entre total et supplémentaire.",
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "avantage-comparatif",
+      "interaction_slug": "avantage-comparatif-absolu-vf",
+      "interaction_id": "05d4f161-9f4b-47af-89a9-73d8a99f75f7",
+      "type": "true_false",
+      "base": {
+        "prompt": "Un pays doit forcément produire mieux que tous les autres pour tirer profit du commerce international.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Même un pays moins productif dans l’ensemble peut avoir intérêt à se spécialiser selon ses avantages comparatifs."
+      },
+      "proposed": {
+        "prompt": "Un pays moins productif que son voisin dans tous les secteurs ne peut pas bénéficier d'échanges commerciaux.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. L'avantage comparatif dépend des coûts relatifs : même un pays moins productif peut tirer profit d'une spécialisation.",
+        "player_level": "Curiosité"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "reason": "Met à l'épreuve un malentendu économique réel, sans détour syntaxique.",
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "elasticite-prix-demande",
+      "interaction_slug": "elasticite-prix-demande-vf",
+      "interaction_id": "0c7e9d8c-9d1c-4ac3-be8f-732a141290af",
+      "type": "true_false",
+      "base": {
+        "prompt": "Une demande peu sensible au prix ne change absolument jamais lorsque le prix varie.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Une demande inélastique réagit peu en proportion, mais pas nécessairement pas du tout."
+      },
+      "proposed": {
+        "prompt": "Quand la demande est peu sensible au prix, les ventes varient proportionnellement moins que le prix.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Une demande dite inélastique réagit faiblement aux variations du prix, sans être nécessairement constante.",
+        "player_level": "Exploration"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "reason": "Remplace un faux reposant sur « jamais » par une affirmation utile ; verdict proposé inversé.",
+        "answer_target_changed": false,
+        "truth_value_changed": true,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    }
+  ]
+}
