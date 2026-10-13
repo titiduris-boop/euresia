@@ -32,12 +32,14 @@ type AttemptResponse = {
 
 type Props = {
   interactionId: string;
+  presentationId?: string;
   prompt: string;
   options: Option[];
 };
 
 export function PlayableQuestion({
   interactionId,
+  presentationId,
   prompt,
   options,
 }: Props) {
@@ -78,6 +80,7 @@ export function PlayableQuestion({
           },
           body: JSON.stringify({
             interactionId,
+            presentationId,
             answerPayload: {
               selected_option:
                 selectedOption,

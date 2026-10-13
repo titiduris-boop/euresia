@@ -3,6 +3,8 @@ import { redirect } from "next/navigation";
 
 import { PlayableQuestion } from "@/components/playable-question";
 import { createClient } from "@/lib/supabase/server";
+import { createAdminClient } from "@/lib/supabase/admin";
+import { contentVersioningEnabledV2 } from "@/lib/learning/content-version-v2";
 
 const TEST_INTERACTION_ID =
   "44444444-4444-4444-8444-444444444444";
@@ -55,6 +57,15 @@ async function PlayContent() {
       label: string;
     }>;
   };
+
+  if (contentVersioningEnabledV2()) {
+    const { data, error } = await createAdminClient().rpc("present_question_v2", {
+      p_actor_id: user.id, p_interaction_id: interaction.id,
+    });
+    if (error || !data) throw new Error("Question indisponible");
+    return <PlayableQuestion interactionId={data.id} presentationId={data.presentationId}
+      prompt={data.prompt} options={data.publicPayload.options ?? []} />;
+  }
 
   return (
     <PlayableQuestion

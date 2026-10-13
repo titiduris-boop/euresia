@@ -53,13 +53,21 @@ const examples:[string,string[],string[]][]=[
 assert.equal(examples.length,43,'SXSW retains two QCM and no short answer');
 assert.equal(readdirSync(root).filter(f=>f.endsWith('.json')).length,44);
 let count=0;
+const metadataApproval=JSON.parse(readFileSync('docs/editorial/CULTURE_G_V2_APPROVED_GRADING_METADATA.json','utf8'));
+assert.deepEqual(metadataApproval.decisions.map((d:{slug:string})=>d.slug),['unesco-protection-patrimoine-reponse-courte']);
 for(const file of readdirSync(root).filter(f=>f.endsWith('.json'))){
  const n=JSON.parse(readFileSync(root+file,'utf8'));
  const prior=JSON.parse(execFileSync('git',['show',base+':'+root+file],{encoding:'utf8'}));
  assert.deepEqual({...n,interactions:undefined},{...prior,interactions:undefined});
  n.interactions.forEach((q:typeof n.interactions[number],i:number)=>{
   const stable=(x:typeof q)=>({...x,prompt:undefined,correction:undefined,options:x.options?.map((o:{id:string})=>({id:o.id})),solution:{...x.solution,accepted_answers:undefined}});
-  assert.deepEqual(stable(q),stable(prior.interactions[i]));
+  if(q.slug==='unesco-protection-patrimoine-reponse-courte'){
+   const decision=metadataApproval.decisions[0];
+   assert.equal(decision.before,'date');assert.equal(decision.after,'name');assert.equal(decision.approvalText,'Corriger en name');
+   assert.equal(prior.interactions[i].solution.answer_kind,decision.before);
+   assert.equal(q.solution.answer_kind,decision.after);
+   assert.deepEqual(stable(q),stable({...prior.interactions[i],solution:{...prior.interactions[i].solution,answer_kind:decision.after}}));
+  }else assert.deepEqual(stable(q),stable(prior.interactions[i]));
   if(q.type==='SHORT_ANSWER'){
    assert.equal(q.solution.accepted_answers[0],prior.interactions[i].solution.accepted_answers[0]);
    for(const a of q.solution.accepted_answers){assert.equal(gradeShortAnswer(a,q.solution).isCorrect,true,n.slug+': '+a);count++;}

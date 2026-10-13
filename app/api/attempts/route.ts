@@ -19,6 +19,7 @@ import { createClient } from "@/lib/supabase/server";
 // =========================================================
 
 import { validateAnswer } from "@/lib/learning/answer-validation-v1";
+import { contentVersioningEnabledV2, resolveQuestionVersionV2 } from "@/lib/learning/content-version-v2";
 
 // =========================================================
 // POST /api/attempts
@@ -86,6 +87,7 @@ export async function POST(
       // Diagnostic context.
       diagnosticRunId = null,
       diagnosticItemId = null,
+      presentationId = null,
     } = body;
 
     if (
@@ -296,7 +298,7 @@ export async function POST(
 
     // These reads depend only on submitted IDs, so keep their latency off the
     // critical path of one another while preserving server-side validation.
-    const [{ data: interaction, error: interactionError }, { data: solution, error: solutionError }] = await Promise.all([
+    const [{ data: interaction, error: interactionError }, solutionResult] = await Promise.all([
       admin
       .from("interactions")
       .select(`
@@ -313,6 +315,8 @@ export async function POST(
       .single(),
       admin.from("interaction_solutions").select("solution_payload, explanation").eq("interaction_id", interactionId).single(),
     ]);
+    let { data: solution, error: solutionError } = solutionResult;
+    let contentReleaseId: string | null = null;
 
     if (
       interactionError ||
@@ -707,6 +711,17 @@ export async function POST(
     // 5. Retrieve PRIVATE solution
     // ------------------------------------------------------
 
+    if (contentVersioningEnabledV2()) {
+      if (presentationId !== null && typeof presentationId !== "string") {
+        return NextResponse.json({ error: "Invalid presentation" }, { status: 400 });
+      }
+      const version = await resolveQuestionVersionV2(admin, user.id, interactionId, {
+        missionRunId: resolvedMissionRunId, diagnosticRunId: resolvedDiagnosticRunId, presentationId,
+      });
+      contentReleaseId = version.release_id;
+      solution = { solution_payload: version.solution_payload, explanation: version.explanation };
+      solutionError = null;
+    }
     if (
       solutionError ||
       !solution
@@ -788,6 +803,7 @@ export async function POST(
       } = await admin
         .from("attempts")
         .insert({
+          ...(contentReleaseId ? { content_release_id: contentReleaseId, presentation_id: resolvedMissionRunId || resolvedDiagnosticRunId ? null : presentationId } : {}),
           ...(resolvedMissionRunId && resolvedMissionStepId ? {
             id: mutationIdV1("mission-answer", user.id, resolvedMissionRunId, resolvedMissionStepId),
           } : {}),

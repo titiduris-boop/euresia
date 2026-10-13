@@ -253,13 +253,14 @@ function SessionMissionTransition({
 
 export function MissionRunner({
   mission,
-  steps,
+  steps: initialSteps,
   sessionId = null,
   sessionContext = null,
   sessionType = "express",
   sessionGameplayPrefixAnswers = [],
   resume = null,
 }: Props) {
+  const [steps, setSteps] = useState(initialSteps);
   const [
     missionRunId,
     setMissionRunId,
@@ -439,6 +440,19 @@ export function MissionRunner({
           const startData =
             data as MissionStartResponse;
 
+          // Load the run's pinned version before showing any question. The page
+          // may have been rendered immediately before a catalogue activation.
+          const questionsResponse = await fetch("/api/mission-runs/questions", {
+            method: "POST", headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ missionRunId: startData.missionRunId }),
+          });
+          if (!questionsResponse.ok) throw new Error("Questions indisponibles");
+          const questionData = await questionsResponse.json() as { versioned: boolean; questions?: Array<{ stepId: string; interaction: Interaction }> };
+          if (questionData.versioned) {
+            const byStep = new Map(questionData.questions?.map(q => [q.stepId, q.interaction]));
+            if (initialSteps.some(s => s.interaction && !byStep.has(s.id))) throw new Error("Version incomplète");
+            setSteps(initialSteps.map(s => ({ ...s, interaction: s.interaction ? byStep.get(s.id)! : null })));
+          }
           if (resume && resume.missionRunId !== startData.missionRunId) { setCurrentIndex(0); setGameplayAnswers([]); }
           setMissionRunId(
             startData
@@ -471,6 +485,7 @@ export function MissionRunner({
     };
   }, [
     mission.id,
+    initialSteps,
     sessionId,
     startRetry,
     resume,

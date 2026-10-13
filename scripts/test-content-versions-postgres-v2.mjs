@@ -1,0 +1,122 @@
+// Isolated PostgreSQL 17 only. No Supabase credentials or remote database.
+import assert from 'node:assert/strict';
+import {execFile} from 'node:child_process';
+import {promisify} from 'node:util';
+import {readdirSync} from 'node:fs';
+const exec=promisify(execFile),name=`euresia-versions-pg-${process.pid}`;
+const migration='20261013080035_interaction_catalog_versions_v2.sql';
+const docker=async args=>(await exec('docker',args,{maxBuffer:24*1024*1024})).stdout.trim();
+const sql=(q,db='postgres')=>docker(['exec',name,'psql','-U','postgres','-d',db,'-X','-Atq','-v','ON_ERROR_STOP=1','-c',q]);
+const role=q=>sql('set role service_role; '+q);
+try {await docker(['info']);}catch(error){
+ if(process.env.CI)throw error;
+ console.log('BLOCKED_DOCKER: no PostgreSQL versioning or restore test executed locally.');process.exit(2);
+}
+const actor=n=>`'81000000-0000-4000-8000-${String(n).padStart(12,'0')}'`;
+let started=false;
+try {
+ await docker(['run','--detach','--name',name,'--network','none','-e','POSTGRES_HOST_AUTH_METHOD=trust','-v',`${process.cwd()}:/workspace:ro`,'postgres:17']);started=true;
+ for(let n=0;;n++){
+  try{assert.equal(await sql('select 1'),'1');break;}catch{if(n>100)throw new Error('PostgreSQL not ready');await new Promise(r=>setTimeout(r,100));}
+ }
+ await sql(`create role anon;create role authenticated;create role service_role bypassrls;create schema auth;
+  create table auth.users(id uuid primary key);create function auth.uid() returns uuid language sql as $$select null::uuid$$;
+  grant usage on schema public,auth to service_role,authenticated;`);
+ const args=['exec',name,'psql','-U','postgres','-v','ON_ERROR_STOP=1'];
+ for(const file of readdirSync('supabase/migrations').filter(f=>f.endsWith('.sql')&&!f.includes('deduplicate_bastille')&&f!==migration).sort())args.push('-f','/workspace/supabase/migrations/'+file);
+ await docker(args);
+ await sql(`insert into auth.users select ('81000000-0000-4000-8000-'||lpad(n::text,12,'0'))::uuid from generate_series(1,22)n;
+  insert into mission_runs(user_id,mission_id) select id,'77777777-7777-4777-8777-777777777777' from auth.users where id<=${actor(18)};
+  insert into diagnostic_runs(user_id,target_question_count,engine_version) values(${actor(19)},7,'v0');
+  insert into learning_sessions(user_id,engine_version) values(${actor(20)},'v1');
+  insert into session_slots(learning_session_id,position,intention,mission_id,selection_reason)
+   select id,1,'discovery','77777777-7777-4777-8777-777777777777','Test before activation' from learning_sessions where user_id=${actor(20)};
+  -- Explicit easy/hard fixtures in every domain, using real schema constraints.
+  do $$declare d record;t uuid;c uuid;n uuid;i uuid;l int;k text;begin
+   for d in select id from domains where is_active loop
+    insert into themes(domain_id,slug,name) values(d.id,'version-tests','Version tests') returning id into t;
+    insert into chapters(theme_id,slug,name) values(t,'version-tests','Version tests') returning id into c;
+    for l in 1..5 loop
+     insert into knowledge_nodes(chapter_id,slug,title,knowledge_type,base_difficulty,importance,validation_status)
+      values(c,'version-test-'||d.id||'-'||l,'Version test','concept',l,3,'validated') returning id into n;
+     foreach k in array array['qcm','true_false','short_answer'] loop
+      insert into interactions(knowledge_node_id,interaction_type,prompt,public_payload,base_difficulty,validation_status)
+       values(n,k,'V1 '||k,case when k='qcm' then '{"options":[{"id":"a","label":"V1"},{"id":"b","label":"V2"},{"id":"c","label":"C"},{"id":"d","label":"D"}]}'::jsonb else '{}'::jsonb end,l,'validated') returning id into i;
+      insert into interaction_solutions values(i,case k when 'qcm' then '{"correct_option_id":"a"}'::jsonb when 'true_false' then '{"value":true}'::jsonb else '{"accepted_answers":["V1"]}'::jsonb end,'V1 correction',now(),now());
+     end loop;
+    end loop;
+   end loop;
+  end $$;`);
+ const historical=await sql(`select jsonb_build_object('missions',(select jsonb_agg(to_jsonb(r) order by id) from mission_runs r),'diagnostics',(select jsonb_agg(to_jsonb(r) order by id) from diagnostic_runs r),'attempts',(select coalesce(jsonb_agg(to_jsonb(r)),'[]') from attempts r))`);
+ // Native coherent backup before migration; restore it into a different DB.
+ await docker(['exec',name,'pg_dump','-U','postgres','-Fc','-f','/tmp/before.dump','postgres']);
+ await docker(['exec',name,'createdb','-U','postgres','restored_before']);
+ await docker(['exec',name,'pg_restore','-U','postgres','-d','restored_before','/tmp/before.dump']);
+ assert.equal(await sql('select count(*) from interactions','restored_before'),await sql('select count(*) from interactions'));
+ await docker(['exec',name,'psql','-U','postgres','-v','ON_ERROR_STOP=1','-f','/workspace/supabase/migrations/'+migration]);
+ assert.equal(await sql(`select count(*) from mission_runs where content_release_id='legacy-v1'`),'18');
+ assert.equal(await sql(`select count(*) from diagnostic_runs where content_release_id='legacy-v1'`),'1');
+ assert.equal(await sql(`select jsonb_build_object('missions',(select jsonb_agg(to_jsonb(r)-'content_release_id' order by id) from mission_runs r),'diagnostics',(select jsonb_agg(to_jsonb(r)-'content_release_id' order by id) from diagnostic_runs r),'attempts',(select coalesce(jsonb_agg(to_jsonb(r)-'content_release_id'-'presentation_id'),'[]') from attempts r))`),historical);
+ const q=await sql(`select id from interactions where prompt='V1 qcm' order by id limit 1`);
+ const presentation=JSON.parse(await role(`select present_question_v2(${actor(1)},'${q}')`));
+ assert.doesNotMatch(JSON.stringify(presentation),/solution|correct_option|explanation/);
+ const dailyBefore=JSON.parse(await role(`select start_daily_challenge_v1(${actor(1)},'2040-01-01')`));
+ await role(`select stage_content_release_v2('test-v2',repeat('a',64),(select jsonb_agg((to_jsonb(v)-'release_id')||jsonb_build_object('prompt','V2 '||v.prompt,'explanation','V2 correction',
+  'solution_payload',case interaction_type when 'qcm' then jsonb_build_object('correct_option_id',case when solution_payload->>'correct_option_id'='a' then 'b' else 'a' end)
+   when 'true_false' then jsonb_build_object('value',not (solution_payload->>'value')::boolean) else '{"accepted_answers":["V2"]}'::jsonb end)) from interaction_versions_v2 v where release_id='legacy-v1'))`);
+ const idempotentStage=`select stage_content_release_v2('test-v2',repeat('a',64),(select jsonb_agg(to_jsonb(v)-'release_id') from interaction_versions_v2 v where release_id='test-v2'))`;
+ assert.equal(await role(idempotentStage),'test-v2');
+ await assert.rejects(role(idempotentStage.replace("repeat('a',64)","repeat('b',64)")),/manifest mismatch/);
+ await role(`select activate_content_release_v2('legacy-v1','test-v2')`);
+ assert.equal(await role(`select activate_content_release_v2('legacy-v1','test-v2')`),'test-v2');
+ assert.equal(await sql(`select count(*) from mission_runs where content_release_id='legacy-v1'`),'18');
+ await role(`insert into mission_runs(user_id,mission_id) values(${actor(21)},'77777777-7777-4777-8777-777777777777')`);
+ assert.equal(await sql(`select content_release_id from mission_runs where user_id=${actor(21)}`),'test-v2');
+ await role(`insert into mission_runs(user_id,mission_id,learning_session_id,session_slot_id)
+  select ${actor(20)},s.mission_id,s.learning_session_id,s.id from session_slots s join learning_sessions l on l.id=s.learning_session_id where l.user_id=${actor(20)}`);
+ assert.equal(await sql(`select content_release_id from mission_runs where user_id=${actor(20)}`),'legacy-v1');
+ assert.equal(await sql(`select solution_payload->>'correct_option_id' from interaction_versions_v2 v join question_presentations_v2 p using(release_id,interaction_id) where p.id='${presentation.presentationId}'`),'a');
+ const newPresentation=JSON.parse(await role(`select present_question_v2(${actor(1)},'${q}')`));
+ assert.equal(await sql(`select solution_payload->>'correct_option_id' from interaction_versions_v2 v join question_presentations_v2 p using(release_id,interaction_id) where p.id='${newPresentation.presentationId}'`),'b');
+ assert.equal(JSON.parse(await role(`select start_daily_challenge_v1(${actor(1)},'2040-01-01')`)).runId,dailyBefore.runId);
+ const dailyAfter=JSON.parse(await role(`select start_daily_challenge_v1(${actor(2)},'2040-01-01')`));
+ assert.notEqual(dailyAfter.runId,dailyBefore.runId);
+ assert.equal(await sql(`select c.content_release_id from daily_challenges_v1 c join daily_challenge_runs_v1 r on r.challenge_id=c.id where r.id='${dailyAfter.runId}'`),'test-v2');
+ assert.equal(JSON.parse(await role(`select get_daily_challenge_state_v1(${actor(1)},'2040-01-01')`)).runId,dailyBefore.runId);
+ assert.equal(await sql('select count(*) from interactions'),await sql('select count(*) from interactions','restored_before'),'No deletion, including legacy');
+ // Browser roles cannot select private versions or invoke publication RPCs.
+ for(const browser of ['anon','authenticated']){
+  await assert.rejects(sql(`set role ${browser};select * from interaction_versions_v2`),/permission denied/);
+  await assert.rejects(sql(`set role ${browser};select activate_content_release_v2('test-v2','legacy-v1')`),/permission denied/);
+ }
+ await assert.rejects(sql(`update interaction_versions_v2 set prompt='mutated' where interaction_id='${q}'`),/Immutable/);
+ await assert.rejects(sql(`delete from interaction_versions_v2 where interaction_id='${q}'`),/Immutable/);
+ await assert.rejects(sql(`update mission_runs set content_release_id='test-v2' where user_id=${actor(1)}`),/immutable/);
+ const attempt=await role(`insert into attempts(user_id,interaction_id,knowledge_node_id,interaction_type,interaction_difficulty,answer_payload,is_correct,content_release_id,presentation_id)
+  select ${actor(1)},interaction_id,knowledge_node_id,interaction_type,base_difficulty,'{"selected_option":"b"}',true,release_id,'${newPresentation.presentationId}' from interaction_versions_v2
+   where release_id='test-v2' and interaction_id='${q}' returning id`);
+ const savedAttempt=await sql(`select to_jsonb(a) from attempts a where id='${attempt}'`);
+ await role(`select activate_content_release_v2('test-v2','legacy-v1')`);
+ assert.equal(await sql(`select to_jsonb(a) from attempts a where id='${attempt}'`),savedAttempt,'Rollback cannot erase new activity');
+ assert.equal(await sql(`select solution_payload->>'correct_option_id' from interaction_versions_v2 v join question_presentations_v2 p using(release_id,interaction_id) where p.id='${newPresentation.presentationId}'`),'b','V2 presentation survives rollback');
+ // Observe a real publication wait behind a run-creation SHARE lock.
+ const held=sql(`begin;set local application_name='version-run-holder';set role service_role;
+  insert into mission_runs(user_id,mission_id) values(${actor(22)},'77777777-7777-4777-8777-777777777777');select pg_sleep(1.5);commit;`);
+ for(let n=0;;n++){if(await sql(`select exists(select 1 from pg_stat_activity where application_name='version-run-holder' and wait_event='PgSleep')`)==='t')break;if(n>100)throw new Error('Run holder not observed');await new Promise(r=>setTimeout(r,20));}
+ const activation=sql(`set application_name='version-activation-waiter';set role service_role;select activate_content_release_v2('legacy-v1','test-v2')`);
+ for(let n=0;;n++){if(await sql(`select exists(select 1 from pg_stat_activity where application_name='version-activation-waiter' and wait_event_type='Lock')`)==='t')break;if(n>100)throw new Error('Activation lock not observed');await new Promise(r=>setTimeout(r,20));}
+ await held;await activation;
+ assert.equal(await sql(`select content_release_id from mission_runs where user_id=${actor(22)}`),'legacy-v1');
+ // Restore the versioned database, including old/new runs and their private versions.
+ await docker(['exec',name,'pg_dump','-U','postgres','-Fc','-f','/tmp/versioned.dump','postgres']);
+ await docker(['exec',name,'createdb','-U','postgres','restored_versioned']);
+ await docker(['exec',name,'pg_restore','-U','postgres','-d','restored_versioned','/tmp/versioned.dump']);
+ for(const table of ['interactions','interaction_solutions','interaction_versions_v2','question_presentations_v2','attempts','mission_runs','diagnostic_runs','daily_challenges_v1','daily_challenge_questions_v1','daily_challenge_question_solutions_v1','daily_challenge_runs_v1']){
+  const snapshot=`select coalesce(jsonb_agg(to_jsonb(t) order by to_jsonb(t)::text),'[]') from public.${table} t`;
+  assert.equal(await sql(snapshot,'restored_versioned'),await sql(snapshot),`Exact native restore: ${table}`);
+ }
+ await sql(`update interactions set prompt='Unexpected edit' where id='${q}'`);
+ await assert.rejects(role(`select activate_content_release_v2('test-v2','legacy-v1')`),/Unexpected concurrent editorial change/);
+ console.log('PASS PostgreSQL V2: real migration chain; 18 old missions + diagnostic; sessions, standalone, daily snapshots; immutable versions; RLS/ACL; idempotence; concurrent activation; rollback preserving new attempts; two native isolated pg_dump/pg_restore restores');
+}catch(error){console.error(error.stdout??'',error.stderr??'');throw error;}
+finally{if(started)await docker(['rm','-f',name]);}

@@ -5,6 +5,7 @@ import { loadUserDiagnosticReservationsV1_6 } from "./diagnostic-history-exclusi
 import { planDistinctDiagnosticQuestionsV1_6, type DistinctDiagnosticCandidateV1_6 } from "./diagnostic-exclusions-v1-6";
 import type { DiagnosticAnswerEvidence } from "./diagnostic-engine-v0";
 import { rebuildKnowledgeRatingV0 } from './knowledge-rating-service-v0';
+import { contentVersioningEnabledV2, resolveQuestionVersionV2 } from './content-version-v2';
 
 export type AnalysisKindV1_6 = "initial" | "deep";
 type Run = { id: string; analysis_kind: string; status: string; target_question_count: number; initial_run_id: string | null };
@@ -84,9 +85,10 @@ export async function prepareAnalysisV1_6(admin: Admin, userId: string, run: Run
   }
   const {data:interaction,error}=await admin.from('interactions').select('id,interaction_type,prompt,base_difficulty').eq('id',pending.interaction_id).single();
   if(error||!interaction||interaction.interaction_type!=='short_answer')throw new DiagnosticUnavailableV1_6('Question indisponible');
+  const version = contentVersioningEnabledV2() ? await resolveQuestionVersionV2(admin,userId,pending.interaction_id,{diagnosticRunId:run.id}) : null;
   return {diagnosticRunId:run.id,targetQuestionCount:run.target_question_count,answeredCount:items.filter(i=>i.status==='answered').length,resumed:true,
     analysisKind:run.analysis_kind,item:{id:pending.id,position:pending.position,domainId:pending.domain_id,targetDifficulty:pending.target_difficulty,
-      interaction:{id:interaction.id,interactionType:'short_answer',prompt:interaction.prompt,publicPayload:{},baseDifficulty:interaction.base_difficulty}}};
+      interaction:{id:interaction.id,interactionType:'short_answer',prompt:version?.prompt ?? interaction.prompt,publicPayload:{},baseDifficulty:version?.base_difficulty ?? interaction.base_difficulty}}};
 }
 
 export async function getDeepAnalysisStateV1_6() {
