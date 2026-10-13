@@ -4,7 +4,7 @@
 
 État du **13 octobre 2026**, après reprise du commit `bb73a44ba84e0a91b2dee4744ebfc5d4e241c992`. Réécriture achevée à `6cc8b45` ; correction de métadonnée UNESCO autorisée dans `545681c`. Branche `content/culture-g-editorial-v2`, PR #64. **Catalogue entièrement couvert côté Git ; versionnement préparé et testé ; publication bloquée par la revue et la recette.**
 
-Les reprises sont préparées et vérifiées avec assistance IA. L’utilisateur a confirmé que la revue humaine n’a pas encore eu lieu. Les anciens statuts `editorial_review.approved` ne constituent pas cette revue. La PR reste Draft.
+Les reprises sont préparées et vérifiées avec assistance IA. La revue humaine V2 et les 92 comparaisons sont approuvées dans `CULTURE_G_V2_HUMAN_APPROVAL.json`. Les anciens statuts `editorial_review.approved` ne constituent pas cette nouvelle revue. La PR reste Draft pendant la recette technique.
 
 ## Sécurisation technique du 13 octobre
 
@@ -14,7 +14,7 @@ Le [versionnement](CULTURE_G_V2_VERSIONING.md) conserve les UUID, versions priv�
 
 Une sauvegarde réelle cohérente des neuf tables éditoriales a été restaurée nativement dans PostgreSQL portable 17.11 isolé, avec comparaison exacte de toutes les lignes. Le plan réel de 923 versions et ses 59 sources a été activé deux fois puis annulé localement : 320 fiches conservées et zéro doublon. [Preuve de restauration](CULTURE_G_V2_RESTORE_PROOF.json). Les tests SQL synthétiques couvrent également concurrence, immutabilité, droits et conservation de l’activité récente lors du rollback.
 
-Le contrôle réel en lecture seule relève désormais 19 missions et 2 diagnostics en cours. Les nouvelles activités ne sont ni supprimées ni recalculées. La connexion CLI Vercel, l’environnement de recette V2 isolé et la revue humaine restent nécessaires avant publication.
+Le contrôle réel en lecture seule relève 19 missions et 2 diagnostics en cours à la dernière photographie. Les nouvelles activités ne sont ni supprimées ni recalculées. La CLI Vercel et l’accès OIDC à la preview sont vérifiés ; la recette V2 isolée GitHub Actions reste nécessaire avant publication.
 
 ## Avancement
 

@@ -10,7 +10,13 @@ const root = '.editorial-backups/e2e-stack';
 const migration = '20261013080035_interaction_catalog_versions_v2.sql';
 function command(bin, args, options = {}) {
   const result = spawnSync(bin, args, { encoding: 'utf8', maxBuffer: 30_000_000, ...options });
-  if (result.status !== 0) throw new Error(`${bin} failed (${result.status}): ${String(result.stderr).slice(-3000)}`);
+  if (result.status !== 0) {
+    let details = String(result.stdout).slice(-14000) + '\n' + String(result.stderr).slice(-3000);
+    for (const [key, value] of Object.entries(options.env ?? {})) {
+      if (/KEY|TOKEN|SECRET|PASSWORD/.test(key) && value) details = details.split(value).join('[REDACTED]');
+    }
+    throw new Error(`${bin} ${args[0]} failed (${result.status}): ${details}`);
+  }
   return result.stdout;
 }
 if (process.argv.includes('--configure')) {

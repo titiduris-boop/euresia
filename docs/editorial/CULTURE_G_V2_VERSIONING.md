@@ -42,12 +42,12 @@ La sauvegarde du 13 octobre est issue d’une seule instruction SQL en lecture s
 
 Docker reste indisponible sur ce poste, mais PostgreSQL portable 17.11 a été téléchargé depuis l’archive EDB référencée par le [site PostgreSQL officiel](https://www.postgresql.org/download/windows/). Le serveur de test était limité à `127.0.0.1:55464`, sans service système, et a été arrêté après les tests. Les binaires, bases et archives restent sous `.editorial-backups`, hors Git. Aucune connexion de test ne pointe vers Supabase. La CI conserve PostgreSQL 17 éphémère avec Docker.
 
-Les 92 décisions sont proposées dans `CULTURE_G_V2_GRADING_DECISIONS.md` et son manifeste. Les sources du catalogue sont référencées, mais ne sont pas toutes déclarées réouvertes pour cette revue. L’accord explicite sur UNESCO concerne uniquement `answer_kind: date` → `name` ; il ne vaut pas accord global de publication.
+Les 92 décisions sont documentées dans `CULTURE_G_V2_GRADING_DECISIONS.md` et son manifeste. La revue générale V2 et les 92 comparaisons sont approuvées sans réserve dans `CULTURE_G_V2_HUMAN_APPROVAL.json`, avec empreintes exactes. Les sources du catalogue ne sont pas toutes déclarées réouvertes pour cette revue. L’accord UNESCO `answer_kind: date` → `name` reste tracé séparément.
 
 ## Travail requis avant toute écriture en production
 
-1. Achever et consigner la vérification factuelle des 92 décisions et obtenir la revue humaine requise.
-2. Obtenir l’identité CLI Vercel de l’équipe ciblée, vérifier le projet et un environnement V2 isolé ; effectuer la recette complète sans toucher les joueurs de production.
+1. Conserver l’accord humain et vérifier que les empreintes du plan correspondent exactement aux 92 comparaisons approuvées.
+2. Achever la recette complète GitHub Actions dans le Supabase local éphémère choisi par l’utilisateur. L’identité CLI Vercel, le projet ciblé et l’accès navigateur protégé sont vérifiés.
 3. Renouveler la sauvegarde cohérente dans la fenêtre de publication et réutiliser la procédure de restauration vérifiée ; la photographie actuelle ne prouve pas l’absence de changements ultérieurs.
 4. Refaire dry-run et comparaison stricte avec les images approuvées, incluant les sources.
 5. Vérifier le schéma et toutes les politiques sur les données réelles en lecture seule, puis appliquer uniquement la migration validée.

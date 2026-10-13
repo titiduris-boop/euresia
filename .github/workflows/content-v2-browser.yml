@@ -7,6 +7,9 @@ on:
       - '.github/workflows/content-v2-browser.yml'
 permissions:
   contents: read
+concurrency:
+  group: content-v2-browser-${{ github.ref }}
+  cancel-in-progress: true
 jobs:
   browser:
     runs-on: ubuntu-latest
