@@ -5,6 +5,9 @@ on:
     paths:
       - 'scripts/*content*e2e*'
       - '.github/workflows/content-v2-browser.yml'
+      - 'app/auth/username/**'
+      - 'components/username-form-v1.tsx'
+      - 'lib/auth/**'
 permissions:
   contents: read
 concurrency:
