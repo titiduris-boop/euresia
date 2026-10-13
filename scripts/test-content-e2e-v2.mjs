@@ -194,11 +194,14 @@ try {
   const duelId = duel[0].id;
   assert.equal(duel[0].content_release_id, 'e2e-v2');
   await otherPage.goto(origin + '/jeu/duels'); await otherPage.getByRole('button', { name: /Accepter/ }).first().click();
+  // Do not cancel the acceptance server action by navigating immediately after click.
+  // The UI navigates only once acceptance has committed.
+  await otherPage.waitForURL(`${origin}/jeu/duels/${duelId}`);
   // Each browser submits ten real answers through server actions and its own cookie session.
   // The accepting player is already redirected into its timed first question.
   // Finish that player's run first, then start the challenger's independent timer.
   for (const [participant, actorId] of [[otherPage, other.id], [page, user.id]]) {
-    await participant.goto(`${origin}/jeu/duels/${duelId}`);
+    if (participant === page) await participant.goto(`${origin}/jeu/duels/${duelId}`);
     for (let position = 1; position <= 10; position++) {
       const state = await waitForData(async () => checked(await admin.rpc('get_duel_play_state_v1', {
         p_actor_id: actorId, p_duel_id: duelId })), s => s.question?.position === position);
