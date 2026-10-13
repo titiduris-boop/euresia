@@ -1,6 +1,6 @@
 # Eurésia — Bilan final Culture G V2 et état de publication
 
-Reprise du 12 octobre 2026, depuis `bb73a44`. **300/300 fiches, 900/900 questions couvertes côté Git. Publication non effectuée.** Ce document sert de point de reprise ; les autorisations les plus récentes permettent la synchronisation et le déploiement, sous les conditions de sécurité fixées par l’utilisateur.
+Reprise des 12 et 13 octobre 2026, depuis `bb73a44`. **300/300 fiches, 900/900 questions couvertes côté Git. Publication non effectuée.** Ce document sert de point de reprise ; les autorisations les plus récentes permettent la synchronisation et le déploiement, sous les conditions de sécurité fixées par l’utilisateur.
 
 ## Travail enregistré
 
@@ -26,10 +26,12 @@ Dernier commit éditorial : **`6cc8b455a30beb2b74a04bbc323166a84cc764d0`**. Les 
 | Qualité | 0 erreur, 30 avertissements, 714 informations |
 | Suites locales | 30 réussies : contenu, correcteur, diagnostics, missions, sessions, fiches, amis, identité, duels, défis, progression, scores et badges |
 | Lint / TypeScript / build | Réussis ; 61 pages générées par le build |
-| PostgreSQL diagnostic | `SKIP`, code 0 : Docker absent |
-| PostgreSQL duels | Code 1 : `Local Docker required`, avant connexion |
+| PostgreSQL diagnostic | Local : `SKIP`, code 0 ; CI isolée : réussite |
+| PostgreSQL duels | Local : code 1, Docker absent ; CI isolée : réussite |
 
-Le [journal JSON](CULTURE_G_V2_VALIDATION.json) donne les commandes, codes de sortie et preuves. Le test de synchronisation ciblée est simulé ; le plan d’import est hors ligne. Les tests SQL n’ont pas été remplacés par des tests en production.
+Le [journal JSON](CULTURE_G_V2_VALIDATION.json) donne les commandes, codes de sortie et preuves locales. Les [contrôles de publication](CULTURE_G_V2_RELEASE_CHECKS.json) consignent les résultats CI complémentaires. Le test de synchronisation ciblée est simulé ; le plan d’import est hors ligne. Les tests SQL n’ont pas été remplacés par des tests en production.
+
+Le 13 octobre, les suites [Diagnostic PostgreSQL](https://github.com/titiduris-boop/euresia/actions/runs/38363464228) et [Duels PostgreSQL](https://github.com/titiduris-boop/euresia/actions/runs/38363464171) ont réussi sur `2d19984`, dans des conteneurs PostgreSQL 17 éphémères. La nouvelle CI Duels fournit le commit historique `695b05d` conservé dans la PR archivée #29 et ripgrep, requis par les tests existants. Elle ne change pas leurs assertions. Le journal SQL confirme l’immuabilité, les contrôles de concurrence et l’égalité exacte des données d’apprentissage avant/après les duels. Cela ne constitue pas un test de restauration du catalogue de production.
 
 Un test des badges attendait `/protected/profile`, alors que le changement d’URL `e0ab91a` utilise `/jeu/profil`. Le commit `68ab0ce` adapte les assertions à cette URL et vérifie aussi la redirection et la réécriture. Il ne supprime aucun contrôle des badges ni ne modifie l’application.
 
@@ -73,6 +75,10 @@ L’intégration GitHub/Vercel existante crée des prévisualisations de cette b
 Les endpoints de règles et protection GitHub ont également renvoyé 403 avec une restriction liée au plan du dépôt privé. Cela ne permet pas de déclarer que la branche est dépourvue de protection ; aucune règle n’a été contournée.
 
 Dernier déploiement Production repéré dans l’historique GitHub avant le push final : `b5480c98f9df1241687cdd627b525c16a4602f2c`, [URL du déploiement existant](https://euresia-6812yu7lw-titiduris-5419.vercel.app). **Ce n’est pas une nouvelle publication de la V2.** La recette authentifiée avec les nouvelles questions, le contrôle mobile et les logs Vercel restent à effectuer lorsque l’accès sera disponible et les autres prérequis satisfaits.
+
+Une prévisualisation du contenu final a été créée automatiquement : [euresia-m4p86eeo5](https://euresia-m4p86eeo5-titiduris-5419.vercel.app), commit `e04f015`. Le statut Vercel transmis à GitHub est `SUCCESS`. Les cinq requêtes GET (accueil, connexion, inscription, confidentialité et mentions légales) ont toutes renvoyé **302 vers le SSO Vercel**. Aucun identifiant CLI, jeton OIDC ou projet local lié n’est disponible ; aucune protection n’a été désactivée. Cela ne valide pas les parcours applicatifs ni l’affichage mobile. Les déploiements documentaires suivants sont consultables dans la PR.
+
+La prévisualisation associée aux contrôles SQL réussis sur `2d19984` est [euresia-1tit5bnhp](https://euresia-1tit5bnhp-titiduris-5419.vercel.app). Son statut GitHub/Vercel est réussi ; elle n’a pas fait l’objet d’une recette authentifiée. Les preuves figurent dans `CULTURE_G_V2_RELEASE_CHECKS.json`. Les derniers changements après ce SHA sont documentaires.
 
 Les URL et résultats CI du push final sont à consulter dans la PR et le compte rendu de fin de session. Aucune fusion vers `main` ni promotion de production n’a été effectuée.
 

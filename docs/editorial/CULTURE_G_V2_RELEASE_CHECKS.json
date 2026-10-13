@@ -1,0 +1,380 @@
+{
+  "schemaVersion": 1,
+  "verifiedCodeCommit": "2d19984787d1957b0615855d3dd26438661eaf5b",
+  "editorialContentCommit": "6cc8b455a30beb2b74a04bbc323166a84cc764d0",
+  "pr": {
+    "headRefOid": "2d19984787d1957b0615855d3dd26438661eaf5b",
+    "isDraft": true,
+    "statusCheckRollup": [
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-10-13T07:35:10Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/titiduris-boop/euresia/actions/runs/38363464033/job/115182905072",
+        "name": "content",
+        "startedAt": "2026-10-13T07:34:04Z",
+        "status": "COMPLETED",
+        "workflowName": "Content Mathis 300 validation"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-10-13T07:34:53Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/titiduris-boop/euresia/actions/runs/38363464228/job/115182905699",
+        "name": "regression",
+        "startedAt": "2026-10-13T07:34:04Z",
+        "status": "COMPLETED",
+        "workflowName": "Diagnostic V1.6 PostgreSQL"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-10-13T07:38:54Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/titiduris-boop/euresia/actions/runs/38363464171/job/115182905595",
+        "name": "regression",
+        "startedAt": "2026-10-13T07:34:04Z",
+        "status": "COMPLETED",
+        "workflowName": "Duels V1 PostgreSQL"
+      },
+      {
+        "__typename": "StatusContext",
+        "context": "Vercel",
+        "startedAt": "2026-10-13T07:34:20Z",
+        "state": "SUCCESS",
+        "targetUrl": "https://vercel.com/titiduris-5419/euresia/4pvGEmYpJT93Lrr6gFJmaKrjYszm"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-10-13T07:34:20Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://vercel.com/github",
+        "name": "Vercel Preview Comments",
+        "startedAt": "2026-10-13T07:34:20Z",
+        "status": "COMPLETED",
+        "workflowName": ""
+      }
+    ],
+    "title": "Culture G V2 : 300 fiches et 900 questions couvertes",
+    "url": "https://github.com/titiduris-boop/euresia/pull/64"
+  },
+  "runs": [
+    {
+      "id": 38363464033,
+      "conclusion": "success",
+      "headSha": "2d19984787d1957b0615855d3dd26438661eaf5b",
+      "jobs": [
+        {
+          "completedAt": "2026-10-13T07:35:10Z",
+          "conclusion": "success",
+          "databaseId": 115182905072,
+          "name": "content",
+          "startedAt": "2026-10-13T07:34:04Z",
+          "status": "completed",
+          "steps": [
+            {
+              "completedAt": "2026-10-13T07:34:06Z",
+              "conclusion": "success",
+              "name": "Set up job",
+              "number": 1,
+              "startedAt": "2026-10-13T07:34:05Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-10-13T07:34:10Z",
+              "conclusion": "success",
+              "name": "Run actions/checkout@v4",
+              "number": 2,
+              "startedAt": "2026-10-13T07:34:06Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-10-13T07:34:10Z",
+              "conclusion": "success",
+              "name": "Run actions/setup-node@v4",
+              "number": 3,
+              "startedAt": "2026-10-13T07:34:10Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-10-13T07:34:35Z",
+              "conclusion": "success",
+              "name": "Run npm ci",
+              "number": 4,
+              "startedAt": "2026-10-13T07:34:10Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-10-13T07:35:07Z",
+              "conclusion": "success",
+              "name": "Run node scripts/validate-all-content.mjs",
+              "number": 5,
+              "startedAt": "2026-10-13T07:34:35Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-10-13T07:35:07Z",
+              "conclusion": "skipped",
+              "name": "Check Mathis batch against base",
+              "number": 6,
+              "startedAt": "2026-10-13T07:35:07Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-10-13T07:35:07Z",
+              "conclusion": "skipped",
+              "name": "Check Mathis public source accessibility (advisory)",
+              "number": 7,
+              "startedAt": "2026-10-13T07:35:07Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-10-13T07:35:07Z",
+              "conclusion": "success",
+              "name": "Check status has no untracked catalog changes",
+              "number": 8,
+              "startedAt": "2026-10-13T07:35:07Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-10-13T07:35:07Z",
+              "conclusion": "success",
+              "name": "Post Run actions/setup-node@v4",
+              "number": 15,
+              "startedAt": "2026-10-13T07:35:07Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-10-13T07:35:08Z",
+              "conclusion": "success",
+              "name": "Post Run actions/checkout@v4",
+              "number": 16,
+              "startedAt": "2026-10-13T07:35:07Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-10-13T07:35:08Z",
+              "conclusion": "success",
+              "name": "Complete job",
+              "number": 17,
+              "startedAt": "2026-10-13T07:35:08Z",
+              "status": "completed"
+            }
+          ],
+          "url": "https://github.com/titiduris-boop/euresia/actions/runs/38363464033/job/115182905072"
+        }
+      ],
+      "status": "completed"
+    },
+    {
+      "id": 38363464228,
+      "conclusion": "success",
+      "headSha": "2d19984787d1957b0615855d3dd26438661eaf5b",
+      "jobs": [
+        {
+          "completedAt": "2026-10-13T07:34:53Z",
+          "conclusion": "success",
+          "databaseId": 115182905699,
+          "name": "regression",
+          "startedAt": "2026-10-13T07:34:04Z",
+          "status": "completed",
+          "steps": [
+            {
+              "completedAt": "2026-10-13T07:34:07Z",
+              "conclusion": "success",
+              "name": "Set up job",
+              "number": 1,
+              "startedAt": "2026-10-13T07:34:05Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-10-13T07:34:08Z",
+              "conclusion": "success",
+              "name": "Run actions/checkout@v4",
+              "number": 2,
+              "startedAt": "2026-10-13T07:34:07Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-10-13T07:34:09Z",
+              "conclusion": "success",
+              "name": "Run actions/setup-node@v4",
+              "number": 3,
+              "startedAt": "2026-10-13T07:34:08Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-10-13T07:34:34Z",
+              "conclusion": "success",
+              "name": "Run npm ci",
+              "number": 4,
+              "startedAt": "2026-10-13T07:34:09Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-10-13T07:34:37Z",
+              "conclusion": "success",
+              "name": "Run npm run test:short-answer-grading-v1-6",
+              "number": 5,
+              "startedAt": "2026-10-13T07:34:34Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-10-13T07:34:51Z",
+              "conclusion": "success",
+              "name": "Run npm run test:diagnostic-postgres-v1-6",
+              "number": 6,
+              "startedAt": "2026-10-13T07:34:37Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-10-13T07:34:51Z",
+              "conclusion": "success",
+              "name": "Post Run actions/setup-node@v4",
+              "number": 11,
+              "startedAt": "2026-10-13T07:34:51Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-10-13T07:34:51Z",
+              "conclusion": "success",
+              "name": "Post Run actions/checkout@v4",
+              "number": 12,
+              "startedAt": "2026-10-13T07:34:51Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-10-13T07:34:51Z",
+              "conclusion": "success",
+              "name": "Complete job",
+              "number": 13,
+              "startedAt": "2026-10-13T07:34:51Z",
+              "status": "completed"
+            }
+          ],
+          "url": "https://github.com/titiduris-boop/euresia/actions/runs/38363464228/job/115182905699"
+        }
+      ],
+      "status": "completed"
+    },
+    {
+      "id": 38363464171,
+      "conclusion": "success",
+      "headSha": "2d19984787d1957b0615855d3dd26438661eaf5b",
+      "jobs": [
+        {
+          "completedAt": "2026-10-13T07:38:54Z",
+          "conclusion": "success",
+          "databaseId": 115182905595,
+          "name": "regression",
+          "startedAt": "2026-10-13T07:34:04Z",
+          "status": "completed",
+          "steps": [
+            {
+              "completedAt": "2026-10-13T07:34:06Z",
+              "conclusion": "success",
+              "name": "Set up job",
+              "number": 1,
+              "startedAt": "2026-10-13T07:34:05Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-10-13T07:34:07Z",
+              "conclusion": "success",
+              "name": "Run actions/checkout@v4",
+              "number": 2,
+              "startedAt": "2026-10-13T07:34:06Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-10-13T07:34:08Z",
+              "conclusion": "success",
+              "name": "Fetch exact historical validator preserved by the duel tests",
+              "number": 3,
+              "startedAt": "2026-10-13T07:34:07Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-10-13T07:34:09Z",
+              "conclusion": "success",
+              "name": "Run actions/setup-node@v4",
+              "number": 4,
+              "startedAt": "2026-10-13T07:34:08Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-10-13T07:34:18Z",
+              "conclusion": "success",
+              "name": "Install ripgrep required by the unchanged entry-point audit",
+              "number": 5,
+              "startedAt": "2026-10-13T07:34:09Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-10-13T07:34:44Z",
+              "conclusion": "success",
+              "name": "Run npm ci",
+              "number": 6,
+              "startedAt": "2026-10-13T07:34:18Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-10-13T07:38:51Z",
+              "conclusion": "success",
+              "name": "Run node scripts/test-duels-all-v1.mjs",
+              "number": 7,
+              "startedAt": "2026-10-13T07:34:44Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-10-13T07:38:52Z",
+              "conclusion": "success",
+              "name": "Post Run actions/setup-node@v4",
+              "number": 13,
+              "startedAt": "2026-10-13T07:38:51Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-10-13T07:38:52Z",
+              "conclusion": "success",
+              "name": "Post Run actions/checkout@v4",
+              "number": 14,
+              "startedAt": "2026-10-13T07:38:52Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-10-13T07:38:52Z",
+              "conclusion": "success",
+              "name": "Complete job",
+              "number": 15,
+              "startedAt": "2026-10-13T07:38:52Z",
+              "status": "completed"
+            }
+          ],
+          "url": "https://github.com/titiduris-boop/euresia/actions/runs/38363464171/job/115182905595"
+        }
+      ],
+      "status": "completed"
+    }
+  ],
+  "preview": {
+    "deploymentId": 7032754987,
+    "url": "https://euresia-1tit5bnhp-titiduris-5419.vercel.app",
+    "state": "success"
+  },
+  "publicHttpRecipe": {
+    "testedCommit": "e04f01509583890c7449a10888b9610c603bc06e",
+    "testedUrl": "https://euresia-m4p86eeo5-titiduris-5419.vercel.app",
+    "paths": [
+      "/",
+      "/auth/login",
+      "/auth/sign-up",
+      "/confidentialite",
+      "/mentions-legales"
+    ],
+    "status": 302,
+    "redirect": "https://vercel.com/sso-api",
+    "applicationRecipeCompleted": false
+  },
+  "supabaseWrites": 0,
+  "productionPublished": false
+}

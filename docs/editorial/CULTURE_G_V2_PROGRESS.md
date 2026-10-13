@@ -1,6 +1,6 @@
 # Eurésia — Suivi Culture G V2
 
-État du **12 octobre 2026**, après reprise du commit `bb73a44ba84e0a91b2dee4744ebfc5d4e241c992`. Dernier commit de contenu : `6cc8b45`. Branche `content/culture-g-editorial-v2`, PR #64. **Catalogue entièrement couvert côté Git ; publication bloquée.**
+État du **13 octobre 2026**, après reprise du commit `bb73a44ba84e0a91b2dee4744ebfc5d4e241c992`. Dernier commit de contenu : `6cc8b45`. Branche `content/culture-g-editorial-v2`, PR #64. **Catalogue entièrement couvert côté Git ; publication bloquée.**
 
 Les reprises sont préparées et vérifiées avec assistance IA. L’utilisateur a confirmé que la revue humaine n’a pas encore eu lieu. Les anciens statuts `editorial_review.approved` ne constituent pas cette revue. La PR reste Draft.
 
@@ -44,7 +44,7 @@ Le [journal de validation](CULTURE_G_V2_VALIDATION.json) conserve chaque command
 
 Audit qualité : **0 erreur, 30 avertissements, 714 informations**. Les avertissements portent sur des variantes apparemment redondantes ; ne pas les supprimer en bloc. Certaines variantes, notamment `Joule` et `unesco`, restent nécessaires avec les catégories sensibles à la casse.
 
-Docker est absent : le test PostgreSQL diagnostic annonce `SKIP` (code 0) ; celui des duels échoue avant connexion avec `Local Docker required` (code 1). Ces tests ne sont pas réussis et restent obligatoires avant publication. Aucun test SQL n’a été exécuté sur la production.
+Docker est absent localement : le test PostgreSQL diagnostic annonce `SKIP` (code 0) ; celui des duels échoue avant connexion avec `Local Docker required` (code 1). **Les deux suites ont ensuite réussi en CI GitHub isolée le 13 octobre** : [diagnostic](https://github.com/titiduris-boop/euresia/actions/runs/38363464228), [duels](https://github.com/titiduris-boop/euresia/actions/runs/38363464171). La nouvelle CI Duels réutilise les tests existants et leur comparateur historique exact, sans retirer d’assertion. Aucun test SQL n’a été exécuté sur la production. La restauration et le versionnement du contenu restent, eux, à tester avant publication.
 
 ## Supabase et Vercel : autorisation et blocages
 

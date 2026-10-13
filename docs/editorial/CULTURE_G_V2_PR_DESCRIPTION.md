@@ -7,7 +7,7 @@ Validation locale sur le contenu `6cc8b45` :
 - 30 suites réussies, dont correcteur, diagnostics 10/30, missions, sessions, amis, duels, défis, progression et badges.
 - Lint, TypeScript et build de production réussis ; 0 erreur de contenu, 30 avertissements et 714 informations.
 - 50 historiques toujours protégés ; 157 cas Histoire, 204 Sciences, 308 Arts, 46 Géographie et 241 Institutions réussis.
-- Tests PostgreSQL non validés : Docker absent (`SKIP` diagnostic, `Local Docker required` duels).
+- Docker est absent localement (`SKIP` diagnostic, `Local Docker required` duels). Les deux suites ont ensuite réussi dans une CI GitHub PostgreSQL 17 isolée, sans aucun accès à la production. La nouvelle CI Duels fournit les prérequis des tests existants sans changer leurs assertions.
 
 **La PR reste Draft : la revue humaine V2 n’a pas encore eu lieu.** Les anciens statuts `approved` ne constituent pas cette revue. Le suivi, les cinq revues de domaine et le bilan final distinguent couverture, contrôle automatisé et approbation humaine.
 
@@ -15,4 +15,6 @@ La synchronisation Supabase et la publication sont autorisées sous conditions, 
 
 La sauvegarde éditoriale locale est relue et vérifiée par empreinte, hors Git. L’accès Vercel est indisponible (connecteur 403, CLI sans identifiants). Aucun import, migration, recalcul des scores, fusion ou déploiement de production n’a été exécuté. L’intégration GitHub/Vercel existante demeure le mécanisme prévu pour les prévisualisations et la future publication.
 
-Documents de référence : `CULTURE_G_V2_PROGRESS.md`, `CULTURE_G_V2_FINAL_REVIEW.md`, `CULTURE_G_V2_VALIDATION.json`, `CULTURE_G_V2_FINAL_AUDIT.json` et `CULTURE_G_V2_SUPABASE_DRY_RUN.json` dans `docs/editorial/`.
+Les contrôles Contenu, Diagnostic PostgreSQL, Duels PostgreSQL et la prévisualisation Vercel sont réussis sur `2d19984`, avec preuves dans `CULTURE_G_V2_RELEASE_CHECKS.json`. La prévisualisation reste protégée par le SSO Vercel : les requêtes publiques testées ne constituent pas une recette applicative authentifiée. La publication demeure bloquée par la revue humaine et les conditions de sécurité du contenu, même si ces contrôles techniques sont verts.
+
+Documents de référence : `CULTURE_G_V2_PROGRESS.md`, `CULTURE_G_V2_FINAL_REVIEW.md`, `CULTURE_G_V2_VALIDATION.json`, `CULTURE_G_V2_RELEASE_CHECKS.json`, `CULTURE_G_V2_FINAL_AUDIT.json` et `CULTURE_G_V2_SUPABASE_DRY_RUN.json` dans `docs/editorial/`.
