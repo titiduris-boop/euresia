@@ -1,0 +1,506 @@
+{
+  "schema_version": "v3-proposals-1",
+  "source_release": "culture-g-v2-f67f6a8af8591ee4",
+  "status": "EDITORIAL_DRAFT_NOT_FOR_IMPORT",
+  "domain": "Géographie",
+  "entries": [
+    {
+      "domain": "Géographie",
+      "node_slug": "courants-marins-thermohaline",
+      "interaction_slug": "courants-marins-thermohaline-qcm",
+      "interaction_id": "6380d1f4-4e10-459a-a440-a9c05cdd34b2",
+      "type": "qcm",
+      "base": {
+        "prompt": "Comment appelle-t-on un immense mouvement circulaire de courants à la surface des océans ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Gyre océanique"
+            },
+            {
+              "id": "b",
+              "label": "Bassin versant"
+            },
+            {
+              "id": "c",
+              "label": "Dorsale océanique"
+            },
+            {
+              "id": "d",
+              "label": "Marée de vive-eau"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Un gyre océanique. Plusieurs grands gyres parcourent les bassins de l’Atlantique, du Pacifique et de l’océan Indien."
+      },
+      "proposed": {
+        "prompt": "Dans certains océans, des courants de surface tournent en vastes circuits. Quel nom donne-t-on à ces ensembles ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Des gyres océaniques"
+            },
+            {
+              "id": "b",
+              "label": "Des marées de vive-eau"
+            },
+            {
+              "id": "c",
+              "label": "Des dorsales sous-marines"
+            },
+            {
+              "id": "d",
+              "label": "Des bassins versants"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Un gyre océanique est une vaste circulation de courants de surface. Plusieurs grands gyres existent dans l'Atlantique et le Pacifique.",
+        "player_level": "Exploration"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P0_RECONSIDER_TOPIC",
+        "reason": "Le terme est très spécialisé et les distracteurs restent imparfaits. Demander un retour explicite des bêta-testeurs ; sujet candidat au remplacement.",
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "scoring_note": null,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "urbanisation-etalement-urbain",
+      "interaction_slug": "urbanisation-etalement-urbain-qcm",
+      "interaction_id": "4e510b85-bc23-4941-802c-f35b9ad06038",
+      "type": "qcm",
+      "base": {
+        "prompt": "Quand les constructions d’une ville gagnent du terrain sur les espaces agricoles alentour, quel phénomène observe-t-on ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Densification urbaine"
+            },
+            {
+              "id": "b",
+              "label": "Étalement urbain"
+            },
+            {
+              "id": "c",
+              "label": "Rénovation urbaine"
+            },
+            {
+              "id": "d",
+              "label": "Verticalisation"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "L’étalement urbain. La ville s’étend dans l’espace, ce qui peut augmenter les déplacements et la consommation de terres."
+      },
+      "proposed": {
+        "prompt": "Autour d'une ville, des lotissements remplacent progressivement les champs. Quel phénomène cela illustre-t-il ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La densification urbaine"
+            },
+            {
+              "id": "b",
+              "label": "L'étalement urbain"
+            },
+            {
+              "id": "c",
+              "label": "La rénovation urbaine"
+            },
+            {
+              "id": "d",
+              "label": "La métropolisation"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "C'est l'étalement urbain : la ville s'étend sur des espaces auparavant non bâtis, ce qui peut allonger les déplacements.",
+        "player_level": "Découverte"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Exemple visuel quotidien ; distracteurs tous liés à des transformations urbaines.",
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "scoring_note": null,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "metropolisation-fonctions-commandement",
+      "interaction_slug": "metropolisation-fonctions-commandement-qcm",
+      "interaction_id": "6d6b4ba9-92f9-4ba2-8238-63e050b60dd8",
+      "type": "qcm",
+      "base": {
+        "prompt": "Quand les sièges de grandes entreprises et les centres de décision se concentrent dans quelques grandes villes, de quel phénomène parle-t-on ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Métropolisation"
+            },
+            {
+              "id": "b",
+              "label": "Périurbanisation"
+            },
+            {
+              "id": "c",
+              "label": "Exode urbain"
+            },
+            {
+              "id": "d",
+              "label": "Rurbanisation"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "De métropolisation. Certaines grandes villes concentrent les emplois de direction et exercent ainsi une influence bien au-delà de leur région."
+      },
+      "proposed": {
+        "prompt": "Les sièges de banques et de grandes entreprises se concentrent dans quelques grandes villes. Quel phénomène observe-t-on ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La métropolisation"
+            },
+            {
+              "id": "b",
+              "label": "La périurbanisation"
+            },
+            {
+              "id": "c",
+              "label": "La désertification"
+            },
+            {
+              "id": "d",
+              "label": "La suburbanisation"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "La métropolisation concentre dans les grandes villes des activités, des emplois de direction et des fonctions de décision.",
+        "player_level": "Curiosité"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Moins abstrait et lié aux villes connues ; vérifier la proximité des distracteurs géographiques.",
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "scoring_note": null,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "conteneurisation-commerce-mondial",
+      "interaction_slug": "conteneurisation-commerce-mondial-reponse-courte",
+      "interaction_id": "51da7b49-ba51-4bce-ad92-ce9d365fca83",
+      "type": "short_answer",
+      "base": {
+        "prompt": "Comment appelle-t-on le transport de marchandises passant du bateau au train ou au camion dans le même conteneur ?",
+        "public_payload": {},
+        "solution_payload": {
+          "answer_kind": "term",
+          "accepted_answers": [
+            "transport intermodal",
+            "le transport intermodal",
+            "intermodalité",
+            "l’intermodalité"
+          ]
+        },
+        "explanation": "Le transport intermodal. Le conteneur change de véhicule, mais les produits restent à l’intérieur."
+      },
+      "proposed": {
+        "prompt": "Un conteneur arrive par bateau, puis repart par train sans être vidé. Comment appelle-t-on ce type de transport ?",
+        "public_payload": {},
+        "solution_payload": {
+          "answer_kind": "term",
+          "accepted_answers": [
+            "transport intermodal",
+            "le transport intermodal",
+            "intermodalité",
+            "l’intermodalité"
+          ]
+        },
+        "explanation": "Le transport intermodal combine plusieurs modes de transport, ici bateau et train, sans changer le contenu du conteneur.",
+        "player_level": "Curiosité"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Fait voir un trajet concret avant de découvrir le mot intermodal.",
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "scoring_note": null,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "inegalites-territoriales-acces-services",
+      "interaction_slug": "inegalites-territoriales-acces-services-reponse-courte",
+      "interaction_id": "d20fcaa8-0ee0-4e73-83a5-373db57a6463",
+      "type": "short_answer",
+      "base": {
+        "prompt": "Comment appelle-t-on couramment une zone où il est particulièrement difficile de trouver un médecin ?",
+        "public_payload": {},
+        "solution_payload": {
+          "answer_kind": "term",
+          "accepted_answers": [
+            "désert médical",
+            "un désert médical",
+            "desert medical",
+            "zone sous-dotée en médecins",
+            "zone sous dotée en médecins"
+          ]
+        },
+        "explanation": "Un désert médical. L’expression désigne les territoires insuffisamment pourvus en professionnels de santé."
+      },
+      "proposed": {
+        "prompt": "Dans une zone rurale, il faut parfois parcourir des dizaines de kilomètres pour consulter un médecin. Quelle expression décrit cette situation ?",
+        "public_payload": {},
+        "solution_payload": {
+          "answer_kind": "term",
+          "accepted_answers": [
+            "désert médical",
+            "un désert médical",
+            "desert medical",
+            "zone sous-dotée en médecins",
+            "zone sous dotée en médecins"
+          ]
+        },
+        "explanation": "On parle couramment de désert médical pour désigner un territoire insuffisamment pourvu en professionnels de santé.",
+        "player_level": "Découverte"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Exemple social actuel et accessible ; expression plutôt qu'un terme administratif.",
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "scoring_note": null,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "energie-renouvelable-mix-energetique",
+      "interaction_slug": "energie-renouvelable-mix-energetique-reponse-courte",
+      "interaction_id": "ca6ca51d-4e83-4a67-a472-baeb9ce3a7d2",
+      "type": "short_answer",
+      "base": {
+        "prompt": "Comment appelle-t-on la répartition des différentes sources d’énergie utilisées par un pays ?",
+        "public_payload": {},
+        "solution_payload": {
+          "answer_kind": "term",
+          "accepted_answers": [
+            "mix énergétique",
+            "le mix énergétique",
+            "bouquet énergétique",
+            "le bouquet énergétique"
+          ]
+        },
+        "explanation": "Le mix énergétique. Il peut inclure pétrole, gaz, nucléaire, hydraulique, solaire et éolien."
+      },
+      "proposed": {
+        "prompt": "Un pays utilise du pétrole, du nucléaire, du solaire et de l'éolien. Comment appelle-t-on la répartition de ces sources d'énergie ?",
+        "public_payload": {},
+        "solution_payload": {
+          "answer_kind": "term",
+          "accepted_answers": [
+            "mix énergétique",
+            "le mix énergétique",
+            "bouquet énergétique",
+            "le bouquet énergétique"
+          ]
+        },
+        "explanation": "Le mix énergétique, ou bouquet énergétique, décrit la place de chaque source dans l'énergie utilisée par un pays.",
+        "player_level": "Curiosité"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Donne immédiatement le sens du concept avec des sources connues.",
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "scoring_note": null,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "seismes-magnitude-intensite",
+      "interaction_slug": "seismes-magnitude-intensite-reponse-courte",
+      "interaction_id": "18dc823a-9f16-4e61-8111-2c52e1c646d9",
+      "type": "short_answer",
+      "base": {
+        "prompt": "Après un tremblement de terre, une carte indique des niveaux de secousses différents selon les communes. Quel indicateur est représenté ?",
+        "public_payload": {},
+        "solution_payload": {
+          "answer_kind": "term",
+          "accepted_answers": [
+            "Intensité"
+          ]
+        },
+        "explanation": "L’intensité. Un même séisme peut produire des effets très différents selon les endroits."
+      },
+      "proposed": {
+        "prompt": "Un même séisme est à peine ressenti dans une ville, mais provoque de gros dégâts dans une autre. Quelle mesure décrit les effets observés sur place ?",
+        "public_payload": {},
+        "solution_payload": {
+          "answer_kind": "term",
+          "accepted_answers": [
+            "Intensité"
+          ]
+        },
+        "explanation": "L'intensité sismique décrit les effets et les secousses observés en un lieu donné. Elle se distingue de la magnitude du séisme.",
+        "player_level": "Exploration"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Distingue concrètement intensité et magnitude. Le correcteur doit envisager « intensité sismique » comme variante avant publication.",
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "scoring_note": "Proposer « intensité sismique » comme variante ; non encore validée par le correcteur.",
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "mousson-renversement-saisonnier-vents",
+      "interaction_slug": "mousson-pluie-seulement-vf",
+      "interaction_id": "97f154ce-5d06-4905-a9b4-086cb2087cef",
+      "type": "true_false",
+      "base": {
+        "prompt": "On peut définir la mousson uniquement par la quantité de pluie, sans tenir compte des vents.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. La mousson est un régime saisonnier de vents. Les fortes pluies sont une conséquence fréquente de sa phase humide."
+      },
+      "proposed": {
+        "prompt": "La mousson est liée à un changement saisonnier des vents, qui peut entraîner une saison très pluvieuse.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. La mousson est d'abord un régime saisonnier de vents ; ses pluies peuvent être abondantes selon les régions.",
+        "player_level": "Curiosité"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Remplace la négation artificielle par une explication simple du phénomène ; inversion du verdict.",
+        "answer_target_changed": false,
+        "truth_value_changed": true,
+        "scoring_note": null,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "fleuves-transfrontaliers-enjeux",
+      "interaction_slug": "fleuves-transfrontaliers-enjeux-vrai-faux",
+      "interaction_id": "ad85f4a8-f794-4db1-818a-7fb00cb07c2a",
+      "type": "true_false",
+      "base": {
+        "prompt": "Un pays situé à la source d’un fleuve peut toujours l’utiliser sans tenir compte des pays en aval.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. La coopération internationale prévoit notamment de prévenir les dommages importants aux autres États."
+      },
+      "proposed": {
+        "prompt": "Un barrage construit en amont d'un fleuve ne peut pas modifier la quantité d'eau reçue dans les pays en aval.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Un ouvrage en amont peut modifier les débits et les usages de l'eau en aval ; la coopération entre États est donc importante.",
+        "player_level": "Curiosité"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Mise en situation qui invite à comprendre un enjeu géopolitique réel.",
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "scoring_note": null,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "el-nino-couplage-ocean-atmosphere",
+      "interaction_slug": "el-nino-couplage-ocean-atmosphere-vf",
+      "interaction_id": "f2df0d63-aae2-42b5-a12e-827e350fa85a",
+      "type": "true_false",
+      "base": {
+        "prompt": "El Niño provoque exactement les mêmes sécheresses et pluies dans tous les pays.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Ses effets varient beaucoup selon les régions et les saisons."
+      },
+      "proposed": {
+        "prompt": "El Niño est un phénomène climatique qui prend naissance dans l'océan Atlantique.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. El Niño est lié à un réchauffement inhabituel des eaux de surface dans le Pacifique tropical, avec des effets météorologiques ailleurs.",
+        "player_level": "Découverte"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Teste un repère géographique vérifiable plutôt qu'un faux trivial fondé sur « exactement les mêmes ». CIBLE PARTIELLEMENT MODIFIÉE.",
+        "answer_target_changed": true,
+        "truth_value_changed": false,
+        "scoring_note": null,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    }
+  ]
+}
