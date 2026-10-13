@@ -16,7 +16,7 @@ const auth={getUser:async()=>({data:{user},error:network?{name:'AuthRetryableFet
  signUp:async()=>{throw Error('Unexpected second account');}, signOut:async()=>{throw Error('Unexpected session replacement');}
 } as unknown as SupabaseClient['auth'];
 let wrongIdentity=false;
-const verifier={verifyOtp:async(payload:unknown)=>{calls.push('verify');assert.deepEqual(payload,{email:'free@example.test',token:'123456',type:'email_change'});
+const verifier={verifyOtp:async(payload:unknown)=>{calls.push('verify');assert.equal((payload as {email:string}).email,'free@example.test');assert.equal((payload as {type:string}).type,'email_change');assert.match((payload as {token:string}).token,/^\d{6,8}$/);
  return{data:{user:wrongIdentity?{...user,id:'other-account'}:verified?{...user,is_anonymous:false,email:'free@example.test',email_confirmed_at:'2026-10-13T00:00:00Z'}:user,
  session:{access_token:'test-only-access',refresh_token:'test-only-refresh'}},error:null};}} as unknown as SupabaseClient['auth'];
 assert.ok((await beginAnonymousV1(auth,'admin',true)).error);assert.equal(creations,0);
@@ -44,7 +44,7 @@ assert.ok((await verifyAnonymousEmailV1(auth,'free@example.test','123456','wrong
 assert.ok((await verifyAnonymousEmailV1(auth,'free@example.test','bad','anonymous-b',verifier)).error);
 assert.ok((await verifyAnonymousEmailV1(auth,'free@example.test','123456','anonymous-b',verifier)).error,'Not secured before Auth confirms permanent identity');
 wrongIdentity=true;verified=true;assert.ok((await verifyAnonymousEmailV1(auth,'free@example.test','123456','anonymous-b',verifier)).error);assert.equal(user.id,'anonymous-b');assert.ok(!calls.includes('session'));
-wrongIdentity=false;assert.equal((await verifyAnonymousEmailV1(auth,'free@example.test','123456','anonymous-b',verifier)).verified,true);assert.equal(user.id,'anonymous-b');
+wrongIdentity=false;assert.equal((await verifyAnonymousEmailV1(auth,'free@example.test','12345678','anonymous-b',verifier)).verified,true);assert.equal(user.id,'anonymous-b');
 assert.equal((await submitAuthV1(auth,'magic',{...input,email:'free@example.test'})).sent,true);assert.equal(creations,1);
 assert.equal(await anonymousCallbackInterceptionV1(auth,new URL('https://euresia.example/auth/callback?code=existing'),false),null);
 console.log('Anonymous Auth V1 PASS: reuse permanent/anonymous UUIDs, disabled mode, network failure, repeated attempts, confirmed switches, no signUp/signOut, email collision, verified same-UUID conversion and passwordless reconnect without account creation');
