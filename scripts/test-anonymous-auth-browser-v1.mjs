@@ -10,13 +10,20 @@ import {readIsolatedEmailV1,isolatedConfirmationUrlV1} from './isolated-auth-mai
 assert.equal(process.env.GITHUB_ACTIONS,'true');process.loadEnvFile('.env.local');
 assert.equal(process.env.NEXT_PUBLIC_SUPABASE_URL,'http://127.0.0.1:54321');assert.equal(process.env.ANONYMOUS_PLAY_ENABLED,'1');
 const origin='http://localhost:3000';const proofDir='.editorial-backups/anonymous-proof';mkdirSync(proofDir,{recursive:true});
-const proof={commit:process.env.GITHUB_SHA,hostedDatabaseWrites:0,checks:[],status:'RUNNING'};
+const proof={commit:process.env.GITHUB_SHA,hostedDatabaseWrites:0,checks:[],status:'RUNNING',
+ observationTimestampExcluded:'player_reward_state_v1.updated_at (existing reward-read synchronization; all counters and immutable events still compared exactly)'};
 const check=label=>{proof.checks.push(label);console.log('PASS '+label);};
 const admin=createClient(process.env.NEXT_PUBLIC_SUPABASE_URL,process.env.SUPABASE_SECRET_KEY,{auth:{persistSession:false}});
 const checked=r=>{if(r.error)throw new Error(r.error.message);return r.data;};
 function sql(query){assert.match(query,/^select /i);const r=spawnSync('docker',['exec','supabase_db_culture-g-v2-e2e','psql','-U','postgres','-d','postgres','-Atq','-v','ON_ERROR_STOP=1','-c',query],{encoding:'utf8',maxBuffer:30_000_000});assert.equal(r.status,0,r.stderr);return r.stdout.trim();}
 const tables=JSON.parse(sql("select jsonb_agg(tablename order by tablename) from pg_tables where schemaname='public'"));
-function fingerprint(id){assert.match(id,/^[a-f0-9-]{36}$/i);const fields=tables.map(t=>`'${t}',(select coalesce(jsonb_agg(to_jsonb(t) order by to_jsonb(t)::text),'[]') from public.${t} t where to_jsonb(t)::text like '%${id}%')`);return createHash('sha256').update(sql(`select jsonb_build_object(${fields.join(',')})`)).digest('hex');}
+function fingerprint(id){assert.match(id,/^[a-f0-9-]{36}$/i);const fields=tables.map(t=>{
+ // The existing advance_player_reward_state_v1 RPC updates this observation
+ // timestamp on every reward read. Preserve exact comparison of every counter,
+ // badge/event/history field and every other table; do not disable that RPC.
+ const row=t==='player_reward_state_v1'?"to_jsonb(t)-'updated_at'":"to_jsonb(t)";
+ return `'${t}',(select coalesce(jsonb_agg(${row} order by ${row}::text),'[]') from public.${t} t where to_jsonb(t)::text like '%${id}%')`;
+});return createHash('sha256').update(sql(`select jsonb_build_object(${fields.join(',')})`)).digest('hex');}
 async function own(context){const cookies=await context.cookies();const c=createServerClient(process.env.NEXT_PUBLIC_SUPABASE_URL,process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY,{cookies:{getAll:()=>cookies,setAll:()=>{}}});const user=checked(await c.auth.getUser()).user;assert.ok(user);return {user,client:c};}
 const permanentProfile=checked(await admin.from('profiles').select('id').eq('username','CultureV2Test').single());
 const oldId=permanentProfile.id;const oldBefore=fingerprint(oldId);

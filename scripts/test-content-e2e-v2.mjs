@@ -9,7 +9,8 @@ assert.equal(process.env.GITHUB_ACTIONS, 'true', 'Isolated GitHub runner require
 process.loadEnvFile('.env.local');
 assert.equal(new URL(process.env.NEXT_PUBLIC_SUPABASE_URL).hostname, '127.0.0.1');
 assert.equal(process.env.CONTENT_VERSIONING_V2, '1');
-const origin = 'http://localhost:3000';
+const origin = process.env.CONTENT_E2E_ORIGIN ?? 'http://localhost:3000';
+assert.ok(['http://localhost:3000', 'http://localhost:3002'].includes(origin));
 const proofDir = '.editorial-backups/e2e-proof'; mkdirSync(proofDir, { recursive: true });
 const proof = { commit: process.env.GITHUB_SHA, hostedDatabaseWrites: 0, checks: [], status: 'RUNNING' };
 const check = name => { proof.checks.push(name); console.log(`PASS ${name}`); };

@@ -26,6 +26,10 @@ jobs:
       AUTH_ANONYMOUS_E2E: 'true'
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: '733861cf11121c4fe1b68b7bb75d92ebe9ecf843'
+          path: .editorial-backups/pre-anonymous-code
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
@@ -49,14 +53,20 @@ jobs:
           path: .editorial-backups/e2e-catalog.dump
           key: ${{ steps.fixture-cache.outputs.cache-primary-key }}
       - run: npx playwright install --with-deps chromium
+      - name: Build original production code against isolated stack
+        run: |
+          cp .env.local .editorial-backups/pre-anonymous-code/.env.local
+          ln -s "$GITHUB_WORKSPACE/node_modules" .editorial-backups/pre-anonymous-code/node_modules
+          npm run build --prefix .editorial-backups/pre-anonymous-code
       - run: npm run build
       - name: Existing permanent account full gameplay before anonymous scenarios
         run: |
-          npm run start -- --hostname localhost > .editorial-backups/e2e-next.log 2>&1 &
-          node scripts/test-content-e2e-v2.mjs
+          npm run start --prefix .editorial-backups/pre-anonymous-code -- --hostname localhost --port 3002 > .editorial-backups/e2e-next.log 2>&1 &
+          CONTENT_E2E_ORIGIN=http://localhost:3002 node scripts/test-content-e2e-v2.mjs
           cp .editorial-backups/e2e-proof/result.json .editorial-backups/anonymous-proof/permanent-gameplay.json
       - name: Anonymous account full V2 gameplay
         run: |
+          npm run start -- --hostname localhost > .editorial-backups/e2e-next.log 2>&1 &
           AUTH_PLAYER_ANONYMOUS=true node scripts/test-content-e2e-v2.mjs
           cp .editorial-backups/e2e-proof/result.json .editorial-backups/anonymous-proof/anonymous-gameplay.json
       - name: UUID preservation, conversion, second browser and account isolation

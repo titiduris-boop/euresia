@@ -32,11 +32,13 @@ L’audit en lecture seule de 18 tables confirme RLS activé ; les RPC sensibles
 
 La migration Culture G V2 n’est ni modifiée ni rejouée sur le projet actif. Son pointeur, `CONTENT_VERSIONING_V2`, le marqueur irréversible et la correction versionnée sont conservés. Les migrations sont rejouées uniquement dans la base éphémère neuve des tests. Aucun nettoyage automatique de profil anonyme n’est ajouté.
 
+Les comparaisons de recette conservent chaque champ des historiques, scores et relations. Elles excluent uniquement `player_reward_state_v1.updated_at` : la RPC de lecture/synchronisation des récompenses existante (`20261007140000_player_reward_events_v1.sql`, `advance_player_reward_state_v1`) actualise cet horodatage à chaque lecture, même sans nouveau résultat. Tous ses compteurs et tous les événements de badges restent comparés exactement. Cette RPC et ses protections ne sont ni modifiées ni désactivées.
+
 ## État des vérifications
 
 Les nouveaux tests unitaires passent pour la réutilisation d’identités, les collisions, les erreurs réseau, le mode désactivé, les confirmations de changement de profil, la conversion vérifiée et l’absence de seconde création. Les 32 suites locales de non-régression passent : [journal](ANONYMOUS_PSEUDO_REGRESSION_V1.json). Docker absent localement : trois suites du journal nécessitent la CI isolée. Lint et TypeScript passent ; le build et les recettes CI sont suivis séparément pendant la livraison.
 
-`anonymous-auth-v1.yml` vérifie d’abord le jeu complet d’un compte permanent, puis celui d’un anonyme : diagnostic, mission, XP, défis, amis, duels et badges. La suite dédiée compare ensuite les données publiques/privées historiques par UUID, teste un deuxième anonyme, les collisions, le changement annulé/confirmé vers l’ancien compte, le conflit e-mail, un vrai OTP, la reconnexion dans un second navigateur et le mode désactivé. Les résultats CI ne sont déclarés réussis qu’une fois exécutés.
+`anonymous-auth-v1.yml` démarre d’abord le code de production original `733861c` sur le même stack isolé, crée un compte permanent et lui fait jouer le parcours complet. Il sert ensuite le nouveau code et teste un anonyme : diagnostic, mission, XP, défis, amis, duels et badges. Le compte permanent existe donc réellement avant la mise en service de la nouvelle version dans la recette. La suite dédiée compare ensuite les données publiques/privées historiques par UUID, teste un deuxième anonyme, les collisions, le changement annulé/confirmé vers l’ancien compte, le conflit e-mail, un vrai OTP, la reconnexion dans un second navigateur et le mode désactivé. Les résultats CI ne sont déclarés réussis qu’une fois exécutés.
 
 ## Validation humaine avant production
 

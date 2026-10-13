@@ -29,6 +29,8 @@ if (process.argv.includes('--configure')) {
     'additional_redirect_urls = ["http://localhost:3000"]');
   config = config.replace(/\[db.seed\][\s\S]*?(?=\n\[)/, '[db.seed]\nenabled = false\nsql_paths = []\n');
   if (process.env.AUTH_ANONYMOUS_E2E === 'true') {
+    config = config.replace('additional_redirect_urls = ["http://localhost:3000"]',
+      'additional_redirect_urls = ["http://localhost:3000/**", "http://localhost:3001/**", "http://localhost:3002/**"]');
     config = config.replace('enable_anonymous_sign_ins = false', 'enable_anonymous_sign_ins = true')
       .replace('enable_manual_linking = false', 'enable_manual_linking = true').replace('email_sent = 2','email_sent = 100');
     config = config.replace(/(\[auth.email\][\s\S]*?)enable_confirmations = false/, '$1enable_confirmations = true');

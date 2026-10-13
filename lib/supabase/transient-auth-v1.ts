@@ -3,6 +3,6 @@ import { createClient } from "@supabase/supabase-js";
  * identity has been checked. Tokens stay in memory and use official Auth APIs. */
 export function createTransientAuthV1() {
   return createClient(process.env.NEXT_PUBLIC_SUPABASE_URL!, process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY!, {
-    auth: { persistSession: false, autoRefreshToken: false, detectSessionInUrl: false },
+    auth: { storageKey: "euresia-email-verification-v1", persistSession: false, autoRefreshToken: false, detectSessionInUrl: false },
   }).auth;
 }
