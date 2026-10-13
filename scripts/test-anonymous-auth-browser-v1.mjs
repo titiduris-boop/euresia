@@ -80,17 +80,55 @@ try{
  assert.equal((await own(secondContext)).user.id,oldId);assert.equal(fingerprint(oldId),oldBefore);assert.equal(fingerprint(collidedId),secondBefore);
  await second.goto(origin+'/start');await second.waitForURL('**/jeu');assert.equal((await own(secondContext)).user.id,oldId);
  check('Confirmed classic login restores permanent UUID, direct entry and exact historical data without transfer');
- await resumedPage.goto(origin+'/auth/secure-profile');await resumedPage.locator('#secure-email').fill('culture-v2-e2e@example.test');
- await resumedPage.getByRole('button',{name:'Recevoir le code de vérification',exact:true}).click();await resumedPage.getByRole('alert').filter({hasText:/déjà liée/}).waitFor();
+ // Premium account confirmation must escape the old max-w-sm auth layout.
+ // Exercise the authenticated route at desktop, tablet and phone widths.
+ for (const viewport of [
+   {width:1440,height:900},
+   {width:1024,height:850},
+   {width:820,height:940},
+   {width:390,height:844},
+ ]) {
+   await resumedPage.setViewportSize(viewport);
+   await resumedPage.goto(origin+'/auth/secure-profile');
+   await resumedPage.locator('#secure-email').waitFor();
+   const layout = await resumedPage.evaluate(() => {
+     const card = document.querySelector('section[aria-labelledby="secure-title"]');
+     const intro = document.querySelector('section[aria-label="Découvrir Eurésia"]');
+     if (!card || !intro) return null;
+     const c = card.getBoundingClientRect(), p = intro.getBoundingClientRect();
+     return {
+       viewport: innerWidth, scrollWidth: document.documentElement.scrollWidth,
+       cardLeft:c.left,cardRight:c.right,cardWidth:c.width,
+       introRight:p.right,introWidth:p.width,introVisible:getComputedStyle(intro).display !== 'none',
+     };
+   });
+   assert.ok(layout, 'Secure-profile premium shell must render');
+   assert.ok(layout.scrollWidth <= viewport.width+1, 'No horizontal overflow at '+viewport.width+'px: '+JSON.stringify(layout));
+   assert.ok(layout.cardLeft>=8 && layout.cardRight<=viewport.width-8, 'Confirmation form fits viewport '+viewport.width+'px');
+   if (viewport.width>=1024) {
+     assert.ok(layout.introVisible && layout.introWidth>=300, 'Desktop marketing column visible and readable');
+     assert.ok(layout.cardWidth>=360, 'Confirmation form not squeezed by old auth layout');
+     assert.ok(layout.introRight+8<layout.cardLeft, 'Desktop grid has two distinct columns');
+   } else {
+     assert.equal(layout.introVisible,false,'Tablet/mobile hides marketing column');
+     assert.ok(layout.cardWidth>=300, 'Tablet/mobile form readable');
+   }
+   if (viewport.width===1440) await resumedPage.screenshot({path:proofDir+'/secure-profile-desktop.png',fullPage:true});
+   if (viewport.width===390) await resumedPage.screenshot({path:proofDir+'/secure-profile-mobile.png',fullPage:true});
+ }
+ check('Email-security premium layout: desktop, breakpoint, tablet, mobile; no clipped form');
+ await resumedPage.setViewportSize({width:1440,height:900});
+ await resumedPage.locator('#secure-email').fill('culture-v2-e2e@example.test');
+ await resumedPage.getByRole('button',{name:'Recevoir mon code',exact:true}).click();await resumedPage.getByRole('alert').filter({hasText:/déjà liée/}).waitFor();
  assert.equal((await own(resumed)).user.id,anonId);assert.equal(fingerprint(oldId),oldBefore);assert.equal(fingerprint(anonId),anonBefore);
  check('Existing email conflict does not merge, overwrite or change either UUID');
  const freeEmail='anonymous-converted@example.test';await resumedPage.locator('#secure-email').fill(freeEmail);
- await resumedPage.getByRole('button',{name:'Recevoir le code de vérification',exact:true}).click();await resumedPage.locator('#email-code').waitFor();
+ await resumedPage.getByRole('button',{name:'Recevoir mon code',exact:true}).click();await resumedPage.locator('#email-code').waitFor();
  assert.equal((await own(resumed)).user.id,anonId);assert.ok((await own(resumed)).user.is_anonymous);
  const mail=await readIsolatedEmailV1(freeEmail,b=>/Code Eurésia/.test(b));const code=mail.replace(/<[^>]+>/g,'').match(/Code Eurésia\s*:\s*(\d{6})/)?.[1];assert.ok(code,'Real delivered OTP required');
  await resumedPage.reload();await resumedPage.locator('#email-code').waitFor();
  await resumedPage.locator('#email-code').fill(code);await resumedPage.getByRole('button',{name:'Vérifier mon e-mail',exact:true}).click();
- await resumedPage.getByRole('heading',{name:'Ta progression est sécurisée',exact:true}).waitFor();
+ await resumedPage.getByRole('heading',{name:/Ta progression est sécurisée/}).waitFor();
  const converted=await own(resumed);assert.equal(converted.user.id,anonId);assert.equal(converted.user.is_anonymous,false);assert.ok(converted.user.email_confirmed_at);
  assert.equal(fingerprint(anonId),anonBefore);assert.equal(fingerprint(oldId),oldBefore);
  check('Delivered email OTP converts same anonymous UUID, preserves all V2/social/reward history and survives interruption');
