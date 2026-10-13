@@ -6,6 +6,7 @@ on:
       - 'app/mentions-legales/**'
       - 'app/confidentialite/**'
       - 'app/auth/**'
+      - 'app/(premium-auth)/**'
       - 'components/public/**'
       - 'components/auth-form-v1.tsx'
       - 'components/app-user-menu.tsx'
