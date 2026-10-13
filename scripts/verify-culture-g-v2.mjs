@@ -11,7 +11,8 @@ const names=[
  'test-daily-challenge-leaderboard-v1-3.mts','test-daily-challenge-result-model-v1.mts','test-friends-v1.mts','test-auth-public-identity-v1.mts',
  'test-auth-routes-v1.mts','test-player-progression-v1.mts','test-rating-history-v1.mts','test-reward-events-v1.mts','test-profile-badges-v1.mts','test-player-url-routing-v1.mts',
  'test-session-engine-v1.mjs','test-review-session-v1.mts','test-mission-targeted-sync-v1.mjs',
- 'test-diagnostic-postgres-v1-6.mjs','test-duels-postgres-v1.mjs',
+ 'test-content-versions-v2.mts','test-rc1-mission-concurrency-v1.mts',
+ 'test-diagnostic-postgres-v1-6.mjs','test-duels-postgres-v1.mjs','test-content-versions-postgres-v2.mjs',
 ];
 const results=[];
 for(const name of names){
@@ -19,7 +20,7 @@ for(const name of names){
  const began=Date.now();const r=spawnSync(process.execPath,args,{encoding:'utf8',timeout:300000,maxBuffer:16*1024*1024});
  const output=(r.stdout||'')+(r.stderr||'');
  const postgres=name.includes('postgres');
- const unavailable=postgres&&/SKIP|Local Docker required|ENOENT.*docker/.test(output);
+ const unavailable=postgres&&/SKIP|BLOCKED_DOCKER|Local Docker required|ENOENT.*docker/.test(output);
  const status=unavailable?'BLOCKED_DOCKER':r.status===0?'PASS':'FAIL';
  results.push({command:['node',...args].join(' '),status,exitCode:r.status,durationMs:Date.now()-began,evidence:output.split('\n').filter(l=>/PASS|FAIL|SKIP|Error:|Quality V2:|Errors:|tests |pass |fail |Local Docker/.test(l)).slice(-12)});
  console.log(`${status}: ${name} (exit ${r.status})`);

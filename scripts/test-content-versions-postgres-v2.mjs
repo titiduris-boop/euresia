@@ -38,7 +38,7 @@ try {
     insert into chapters(theme_id,slug,name) values(t,'version-tests','Version tests') returning id into c;
     for l in 1..5 loop
      insert into knowledge_nodes(chapter_id,slug,title,knowledge_type,base_difficulty,importance,validation_status)
-      values(c,'version-test-'||d.id||'-'||l,'Version test','concept',l,3,'validated') returning id into n;
+      values(c,'version-test-'||d.id||'-'||l,'Version test','CONCEPT',l,3,'validated') returning id into n;
      foreach k in array array['qcm','true_false','short_answer'] loop
       insert into interactions(knowledge_node_id,interaction_type,prompt,public_payload,base_difficulty,validation_status)
        values(n,k,'V1 '||k,case when k='qcm' then '{"options":[{"id":"a","label":"V1"},{"id":"b","label":"V2"},{"id":"c","label":"C"},{"id":"d","label":"D"}]}'::jsonb else '{}'::jsonb end,l,'validated') returning id into i;
