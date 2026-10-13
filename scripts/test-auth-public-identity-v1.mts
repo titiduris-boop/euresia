@@ -53,7 +53,7 @@ await requirePlayerEntryV1();
 const calls: { name: string; payload?: unknown }[] = [];
 let error: { code: string } | null = null, session: object | null = {}, user: object | null = { id: "internal" };
 const auth = Object.fromEntries(["signUp", "signInWithPassword", "resetPasswordForEmail", "updateUser", "signInWithOAuth", "exchangeCodeForSession", "verifyOtp", "getUser"].map(name => [name, async (payload: unknown, options: unknown) => {
-  calls.push({ name, payload: name === "resetPasswordForEmail" ? { email: payload, options } : payload }); return { data: { session, user }, error };
+  calls.push({ name, payload: name === "resetPasswordForEmail" ? { email: payload, options } : payload }); return { data: { session, user }, error: name === "getUser" ? null : error };
 }])) as unknown as Parameters<typeof submitAuthV1>[0];
 const input = { email: "test@example.com", password: "abcdefgh", confirmation: "abcdefgh", origin: "https://dynamic-codespace.app.github.dev", next: "/jeu/ligue" };
 for (const bad of [{ password: "short", confirmation: "short" }, { confirmation: "mismatch" }, { email: "invalid" }]) {

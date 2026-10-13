@@ -12,7 +12,7 @@ function PublicHeaderGuestActions({ premium }: PublicHeaderActionsProps) {
           <Link href="/auth/continue" className={premium
             ? "inline-flex min-h-11 items-center rounded-xl px-3 text-sm font-semibold text-slate-200 transition hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-violet-400"
             : "inline-flex min-h-11 items-center rounded-xl px-3 text-sm font-semibold hover:bg-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"}>Connexion</Link>
-          <Link href="/auth/sign-up" className={premium
+          <Link href="/start" className={premium
             ? "inline-flex min-h-11 items-center justify-center rounded-xl bg-white px-4 text-sm font-bold text-[#11163d] transition hover:bg-violet-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white sm:px-5"
             : "inline-flex min-h-11 items-center justify-center rounded-xl bg-primary px-4 text-sm font-bold text-primary-foreground transition hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:px-5"}>Commencer</Link>
         </div>

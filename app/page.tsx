@@ -59,9 +59,10 @@ export default function PublicHomePage() {
                 La culture générale, version jeu. Des missions courtes, des défis qui donnent envie de revenir et des connaissances qui restent.
               </p>
               <div className="mt-9 flex flex-col items-stretch gap-3 sm:flex-row sm:items-center">
-                <Link href="/auth/sign-up" className={primaryButton}>Commencer à jouer <ArrowRight aria-hidden="true" className="size-5" /></Link>
+                <Link href="/start" className={primaryButton}>Commencer à jouer <ArrowRight aria-hidden="true" className="size-5" /></Link>
                 <Link href="#comment-ca-marche" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-2xl border border-white/20 bg-white/[0.05] px-6 py-3 text-sm font-semibold text-white transition hover:bg-white/[0.12] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-violet-400">Découvrir Eurésia <ChevronRight aria-hidden="true" className="size-4" /></Link>
               </div>
+              <Link href="/auth/login" className="mt-4 inline-flex min-h-11 items-center text-sm font-semibold text-slate-300 underline underline-offset-4">J&apos;ai déjà un compte</Link>
               <div className="mt-10 flex flex-wrap items-center gap-x-6 gap-y-4 border-t border-white/10 pt-7">
                 <div><strong className="block text-[26px] font-extrabold tracking-tight">300</strong><span className="text-xs font-medium text-slate-400">connaissances</span></div>
                 <div className="h-9 w-px bg-white/15" aria-hidden="true" />
@@ -127,7 +128,7 @@ export default function PublicHomePage() {
                 <p className="text-xs font-bold uppercase tracking-[0.2em] text-brand-link">À chacun sa façon de jouer</p>
                 <h2 className="mt-4 text-3xl font-extrabold leading-tight tracking-tight sm:text-[44px]">Se dépasser, sans se prendre au sérieux.</h2>
               </div>
-              <Link href="/auth/sign-up" className="inline-flex min-h-11 items-center gap-2 text-sm font-bold text-brand-link underline-offset-4 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring">Découvrir les défis <ArrowUpRight aria-hidden="true" className="size-4" /></Link>
+              <Link href="/start" className="inline-flex min-h-11 items-center gap-2 text-sm font-bold text-brand-link underline-offset-4 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring">Découvrir les défis <ArrowUpRight aria-hidden="true" className="size-4" /></Link>
             </div>
             <div className="mt-11 grid gap-5 lg:grid-cols-[1.1fr_0.9fr]">
               <article className="relative flex min-h-[350px] flex-col justify-between overflow-hidden rounded-[32px] bg-[#111737] p-7 text-white shadow-xl sm:p-9">
@@ -197,7 +198,7 @@ export default function PublicHomePage() {
               <p className="mt-6 text-xs font-bold uppercase tracking-[0.18em] text-violet-200">Ça commence ici</p>
               <h2 className="mx-auto mt-4 max-w-[700px] text-3xl font-extrabold leading-tight tracking-tight sm:text-5xl">Ta prochaine découverte t’attend.</h2>
               <p className="mx-auto mt-5 max-w-lg text-base leading-8 text-slate-300">Crée ton profil. Lance ta première mission. Et vois jusqu’où ta curiosité peut t’emmener.</p>
-              <Link href="/auth/sign-up" className={primaryButton + " mt-8"}>Créer mon compte <ArrowRight aria-hidden="true" className="size-5" /></Link>
+              <Link href="/start" className={primaryButton + " mt-8"}>Commencer à jouer <ArrowRight aria-hidden="true" className="size-5" /></Link>
               <p className="mt-5 flex items-center justify-center gap-2 text-xs text-slate-400"><CheckCircle2 aria-hidden="true" className="size-4" /> Quelques minutes suffisent pour commencer</p>
             </div>
           </div>
