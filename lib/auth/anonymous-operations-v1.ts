@@ -34,13 +34,19 @@ export async function attachAnonymousEmailV1(auth: Auth, email: string) {
     return { pending: true, userId: user.id, email: email.trim() };
   } catch { return { error: unavailable }; }
 }
-export async function verifyAnonymousEmailV1(auth: Auth, email: string, token: string, expectedUserId: string) {
+export async function verifyAnonymousEmailV1(auth: Auth, email: string, token: string, expectedUserId: string, verifier: Auth) {
   if (!/^\d{6}$/.test(token)) return { error: "Saisis le code à six chiffres reçu par e-mail." };
   try {
     const before = await auth.getUser();
     if (before.error || before.data.user?.id !== expectedUserId) return { error: "Ta session a changé. Retourne sur le navigateur de ton profil avant de vérifier cet e-mail." };
-    const result = await auth.verifyOtp({ email, token, type: "email_change" });
+    if (before.data.user.new_email?.toLowerCase() !== email.toLowerCase()) return { error: "Cette adresse n’est pas en attente de vérification pour ton profil. Demande un nouveau code." };
+    const result = await verifier.verifyOtp({ email, token, type: "email_change" });
     if (result.error) return { error: "Ce code est incorrect ou expiré. Vérifie-le ou demande un nouvel e-mail." };
+    const verifiedUser = result.data.user;
+    if (!result.data.session || verifiedUser?.id !== expectedUserId || verifiedUser.is_anonymous || !verifiedUser.email_confirmed_at || verifiedUser.email?.toLowerCase() !== email.toLowerCase())
+      return { error: "La vérification ne correspond pas à ton profil. Ta session actuelle a été conservée." };
+    const installed = await auth.setSession({ access_token: result.data.session.access_token, refresh_token: result.data.session.refresh_token });
+    if (installed.error) return { error: "Ton e-mail est vérifié, mais la session n’a pas pu être actualisée. Réessaie sur ce navigateur." };
     const { data: { user }, error } = await auth.getUser();
     if (error || user?.id !== expectedUserId || user.is_anonymous || !user.email_confirmed_at || user.email?.toLowerCase() !== email.toLowerCase())
       return { error: "La vérification n’a pas pu être confirmée pour ton profil. Ne ferme pas ce navigateur et réessaie." };

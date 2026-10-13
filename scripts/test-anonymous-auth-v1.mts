@@ -8,13 +8,17 @@ const calls:string[]=[];
 const missing={name:'AuthSessionMissingError'};
 const auth={getUser:async()=>({data:{user},error:network?{name:'AuthRetryableFetchError'}:user?null:missing}),
  signInAnonymously:async()=>{calls.push('anonymous');creations++;user={id:'anonymous-a',is_anonymous:true};return{data:{user,session:{}},error:null};},
- updateUser:async(payload:{email?:string})=>{calls.push('update');assert.ok(payload.email);return {data:{user},error:conflict?{code:'email_exists'}:null};},
- verifyOtp:async(payload:unknown)=>{calls.push('verify');assert.deepEqual(payload,{email:'free@example.test',token:'123456',type:'email_change'});if(verified)user={...user,is_anonymous:false,email:'free@example.test',email_confirmed_at:'2026-10-13T00:00:00Z'};return {data:{user},error:null};},
+ updateUser:async(payload:{email?:string})=>{calls.push('update');assert.ok(payload.email);if(!conflict)user={...user,new_email:payload.email};return {data:{user},error:conflict?{code:'email_exists'}:null};},
+ setSession:async()=>{calls.push('session');user={...user,is_anonymous:false,email:'free@example.test',email_confirmed_at:'2026-10-13T00:00:00Z'};return{data:{user},error:null};},
  signInWithPassword:async()=>{calls.push('password');user={id:'permanent-old',is_anonymous:false};return{data:{user},error:null};},
  signInWithOtp:async(payload:unknown)=>{calls.push('magic');assert.deepEqual(payload,{email:'free@example.test',options:{shouldCreateUser:false,emailRedirectTo:'https://euresia.example/auth/callback?next=%2Fjeu'}});return{data:{},error:null};},
  signInWithOAuth:async()=>{calls.push('google');return{data:{},error:null};},
  signUp:async()=>{throw Error('Unexpected second account');}, signOut:async()=>{throw Error('Unexpected session replacement');}
 } as unknown as SupabaseClient['auth'];
+let wrongIdentity=false;
+const verifier={verifyOtp:async(payload:unknown)=>{calls.push('verify');assert.deepEqual(payload,{email:'free@example.test',token:'123456',type:'email_change'});
+ return{data:{user:wrongIdentity?{...user,id:'other-account'}:verified?{...user,is_anonymous:false,email:'free@example.test',email_confirmed_at:'2026-10-13T00:00:00Z'}:user,
+ session:{access_token:'test-only-access',refresh_token:'test-only-refresh'}},error:null};}} as unknown as SupabaseClient['auth'];
 assert.ok((await beginAnonymousV1(auth,'admin',true)).error);assert.equal(creations,0);
 assert.ok((await beginAnonymousV1(auth,'Valid_1',false)).error);assert.equal(creations,0);
 network=true;assert.ok((await beginAnonymousV1(auth,'Valid_1',true)).error);assert.equal(creations,0);network=false;
@@ -36,10 +40,11 @@ assert.equal((await submitAuthV1(auth,'login',{...input,confirmedAnonymousId:'an
 user={id:'anonymous-b',is_anonymous:true};conflict=true;
 assert.equal((await attachAnonymousEmailV1(auth,'old@example.test')).emailConflict,true);assert.equal(user.id,'anonymous-b');conflict=false;
 const association=await attachAnonymousEmailV1(auth,'free@example.test');assert.equal(association.pending,true);assert.equal(association.userId,'anonymous-b');assert.equal(user.is_anonymous,true);
-assert.ok((await verifyAnonymousEmailV1(auth,'free@example.test','123456','wrong-id')).error);assert.ok(!calls.includes('verify'));
-assert.ok((await verifyAnonymousEmailV1(auth,'free@example.test','bad','anonymous-b')).error);
-assert.ok((await verifyAnonymousEmailV1(auth,'free@example.test','123456','anonymous-b')).error,'Not secured before Auth confirms permanent identity');
-verified=true;assert.equal((await verifyAnonymousEmailV1(auth,'free@example.test','123456','anonymous-b')).verified,true);assert.equal(user.id,'anonymous-b');
+assert.ok((await verifyAnonymousEmailV1(auth,'free@example.test','123456','wrong-id',verifier)).error);assert.ok(!calls.includes('verify'));
+assert.ok((await verifyAnonymousEmailV1(auth,'free@example.test','bad','anonymous-b',verifier)).error);
+assert.ok((await verifyAnonymousEmailV1(auth,'free@example.test','123456','anonymous-b',verifier)).error,'Not secured before Auth confirms permanent identity');
+wrongIdentity=true;verified=true;assert.ok((await verifyAnonymousEmailV1(auth,'free@example.test','123456','anonymous-b',verifier)).error);assert.equal(user.id,'anonymous-b');assert.ok(!calls.includes('session'));
+wrongIdentity=false;assert.equal((await verifyAnonymousEmailV1(auth,'free@example.test','123456','anonymous-b',verifier)).verified,true);assert.equal(user.id,'anonymous-b');
 assert.equal((await submitAuthV1(auth,'magic',{...input,email:'free@example.test'})).sent,true);assert.equal(creations,1);
 assert.equal(await anonymousCallbackInterceptionV1(auth,new URL('https://euresia.example/auth/callback?code=existing'),false),null);
 console.log('Anonymous Auth V1 PASS: reuse permanent/anonymous UUIDs, disabled mode, network failure, repeated attempts, confirmed switches, no signUp/signOut, email collision, verified same-UUID conversion and passwordless reconnect without account creation');

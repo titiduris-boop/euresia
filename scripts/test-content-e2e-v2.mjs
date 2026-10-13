@@ -139,7 +139,7 @@ try {
   const mission = checked(await admin.from('missions').select('id').eq('validation_status', 'validated')
     .eq('slug', 'externalite-effet-hors-marche').single());
   const steps = checked(await admin.from('mission_steps').select('id,interaction_id').eq('mission_id', mission.id).order('position'));
-  await page.goto(`${origin}/missions/${mission.id}`);
+  await page.goto(`${origin}/missions/${mission.id}`, { waitUntil: 'domcontentloaded' });
   // Discovery card precedes the three interactive steps.
   await page.getByRole('button', { name: 'Comprendre', exact: true }).click();
   await page.getByRole('button', { name: 'Retenir', exact: true }).click();

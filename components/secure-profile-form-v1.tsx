@@ -2,6 +2,7 @@
 import { useRef, useState } from "react";
 import Link from "next/link";
 import { createClient } from "@/lib/supabase/client";
+import { createTransientAuthV1 } from "@/lib/supabase/transient-auth-v1";
 import { attachAnonymousEmailV1, verifyAnonymousEmailV1 } from "@/lib/auth/anonymous-operations-v1";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -18,7 +19,7 @@ export function SecureProfileFormV1({ userId, pendingEmail = "", secured = false
     event.preventDefault(); if (pending.current) return;
     if (readOnly) return;
     pending.current = true; setBusy(true); setError("");
-    const result = sent ? await verifyAnonymousEmailV1(createClient().auth, email.trim(), token, userId) : await attachAnonymousEmailV1(createClient().auth, email);
+    const result = sent ? await verifyAnonymousEmailV1(createClient().auth, email.trim(), token, userId, createTransientAuthV1()) : await attachAnonymousEmailV1(createClient().auth, email);
     if (result.error) setError(result.error);
     if ("pending" in result && result.pending) setSent(true);
     if ("verified" in result && result.verified) setVerified(true);
