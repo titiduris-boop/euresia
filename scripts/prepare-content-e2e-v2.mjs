@@ -1,8 +1,9 @@
 import assert from 'node:assert/strict';
-import { readFileSync, writeFileSync, mkdirSync, readdirSync, copyFileSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, readdirSync, copyFileSync, existsSync } from 'node:fs';
 import { spawnSync } from 'node:child_process';
 import { createClient } from '@supabase/supabase-js';
 import { loadContentCatalog } from './content/catalog-v2.mjs';
+import { setTimeout as delay } from 'node:timers/promises';
 
 // Deliberately restricted to an ephemeral GitHub runner, never a hosted project.
 assert.equal(process.env.GITHUB_ACTIONS, 'true');
@@ -43,9 +44,23 @@ assert.ok(env.SUPABASE_SECRET_KEY && env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY);
 writeFileSync('.env.local', Object.entries(env).filter(([k]) => ['NEXT_PUBLIC_SUPABASE_URL',
   'NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY', 'SUPABASE_SECRET_KEY', 'CONTENT_VERSIONING_V2'].includes(k))
   .map(([k, v]) => `${k}=${v}`).join('\n') + '\n', { mode: 0o600 });
-command(process.execPath, ['scripts/import-all-content.mjs', '--publish-approved'], { env });
 const admin = createClient(url, env.SUPABASE_SECRET_KEY, { auth: { persistSession: false } });
 const checked = async result => { if (result.error) throw result.error; return result.data; };
+const database = 'supabase_db_culture-g-v2-e2e';
+const localSql = sql => command('docker', ['exec', '-i', database, 'psql', '-U', 'postgres', '-d', 'postgres',
+  '-Atq', '-v', 'ON_ERROR_STOP=1'], { input: sql });
+assert.equal(localSql('select count(*) from auth.users;').trim(), '0', 'Editorial fixture cache never contains accounts');
+const fixtureTables = ['domains', 'themes', 'chapters', 'knowledge_nodes', 'knowledge_node_sources',
+  'interactions', 'interaction_solutions', 'missions', 'mission_steps'];
+const fixtureCache = '.editorial-backups/e2e-catalog.dump';
+if (existsSync(fixtureCache)) {
+  localSql('truncate public.domains cascade;');
+  command('docker', ['cp', fixtureCache, `${database}:/tmp/editorial-fixture.dump`]);
+  command('docker', ['exec', database, 'pg_restore', '-U', 'postgres', '-d', 'postgres',
+    '--data-only', '--disable-triggers', '--exit-on-error', '/tmp/editorial-fixture.dump']);
+  console.log('Restored generated editorial fixture cache (nine tables, no accounts or auth credentials).');
+} else {
+command(process.execPath, ['scripts/import-all-content.mjs', '--publish-approved'], { env });
 // This historical data migration requires the editorial import first. Its UUID
 // is bound to the original project; substitute only the fresh fixture UUID.
 // The SQL retains all its checks and preserves the legacy node/references.
@@ -58,6 +73,11 @@ const consolidation = readFileSync('supabase/migrations/20260929111822_deduplica
 command('docker', ['exec', '-i', 'supabase_db_culture-g-v2-e2e', 'psql', '-U', 'postgres', '-d', 'postgres',
   '-v', 'ON_ERROR_STOP=1'], { input: consolidation });
 command(process.execPath, ['scripts/sync-missions.mjs', '--sync'], { env });
+command('docker', ['exec', database, 'pg_dump', '-U', 'postgres', '-d', 'postgres', '-a', '-Fc',
+  ...fixtureTables.flatMap(table => ['-t', `public.${table}`]), '-f', '/tmp/editorial-fixture.dump']);
+command('docker', ['cp', `${database}:/tmp/editorial-fixture.dump`, fixtureCache]);
+console.log('Prepared generated editorial fixture cache; auth and player tables excluded.');
+}
 const interactions = await checked(await admin.from('interactions').select('*').limit(2000));
 const solutions = await checked(await admin.from('interaction_solutions').select('*').limit(2000));
 const catalogSlugs = new Set(loadContentCatalog().flatMap(({ content }) => content.interactions.map(i => i.slug)));
@@ -77,7 +97,15 @@ for (const record of decisions.records) {
     explanation: record.before.explanation }).eq('interaction_id', row.id));
 }
 command('docker', ['exec', '-i', 'supabase_db_culture-g-v2-e2e', 'psql', '-U', 'postgres', '-d', 'postgres',
-  '-v', 'ON_ERROR_STOP=1'], { input: readFileSync(`supabase/migrations/${migration}`, 'utf8') });
+  '-v', 'ON_ERROR_STOP=1'], { input: readFileSync(`supabase/migrations/${migration}`, 'utf8') + "\nnotify pgrst, 'reload schema';\n" });
+// PostgREST reload is asynchronous. Retry only missing-schema responses, never
+// a failed constraint, permission check or publication operation.
+for (let n = 0; ; n++) {
+  const result = await admin.from('content_activation_v2').select('release_id').single();
+  if (!result.error) { assert.equal(result.data.release_id, 'legacy-v1'); break; }
+  if (!['PGRST204', 'PGRST205'].includes(result.error.code) || n >= 20) throw result.error;
+  await delay(250);
+}
 await checked(await admin.rpc('stage_content_release_v2', { p_release: 'e2e-v2',
   p_manifest_sha256: decisions.catalogSha256, p_versions: versions, p_sources: [] }));
 await checked(await admin.rpc('activate_content_release_v2', { p_expected: 'legacy-v1', p_target: 'e2e-v2' }));

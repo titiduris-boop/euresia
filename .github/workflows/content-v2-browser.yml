@@ -20,12 +20,22 @@ jobs:
         with:
           node-version: '24'
       - run: npm ci
+      - uses: actions/cache/restore@v4
+        id: fixture-cache
+        with:
+          path: .editorial-backups/e2e-catalog.dump
+          key: culture-v2-e2e-editorial-v1-${{ hashFiles('content/nodes/**/*.json', 'supabase/migrations/*.sql', 'scripts/import-content.mjs', 'scripts/sync-missions.mjs', 'scripts/content/**') }}
       - run: node scripts/prepare-content-e2e-v2.mjs --configure
       - name: Start isolated Supabase (credentials suppressed)
         run: |
           mkdir -p .editorial-backups
           npx supabase start --workdir .editorial-backups/e2e-stack --exclude studio,postgres-meta,logflare,vector,edge-runtime,imgproxy,storage-api,realtime,supavisor > .editorial-backups/e2e-start.log 2>&1
       - run: node scripts/prepare-content-e2e-v2.mjs
+      - uses: actions/cache/save@v4
+        if: steps.fixture-cache.outputs.cache-hit != 'true'
+        with:
+          path: .editorial-backups/e2e-catalog.dump
+          key: ${{ steps.fixture-cache.outputs.cache-primary-key }}
       - run: npx playwright install --with-deps chromium
       - run: npm run build
       - name: Run actual browser against isolated V2
