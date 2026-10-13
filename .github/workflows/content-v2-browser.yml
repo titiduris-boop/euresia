@@ -8,6 +8,15 @@ on:
       - 'app/auth/username/**'
       - 'components/username-form-v1.tsx'
       - 'lib/auth/**'
+      - 'supabase/migrations/**'
+      - 'app/api/**'
+      - 'app/play/**'
+      - 'components/mission-runner.tsx'
+      - 'components/playable-question.tsx'
+      - 'lib/learning/content-version-v2.ts'
+      - 'lib/learning/diagnostic-two-stage-v1-6.ts'
+      - 'package.json'
+      - 'package-lock.json'
 permissions:
   contents: read
 concurrency:

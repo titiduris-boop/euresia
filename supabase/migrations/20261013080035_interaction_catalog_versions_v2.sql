@@ -19,7 +19,8 @@ create table public.interaction_versions_v2 (
 );
 create table public.content_activation_v2 (
  singleton boolean primary key default true check(singleton),
- release_id text not null references public.content_releases_v2(id) on delete restrict
+ release_id text not null references public.content_releases_v2(id) on delete restrict,
+ requires_versioned_writes boolean not null default false
 );
 create table public.question_presentations_v2 (
  id uuid primary key default gen_random_uuid(), user_id uuid not null references auth.users(id) on delete restrict,
@@ -42,7 +43,17 @@ do $$ begin
   raise exception 'Incomplete V1 solution catalogue';
  end if;
 end $$;
-insert into public.content_activation_v2 values(true,'legacy-v1');
+insert into public.content_activation_v2(singleton,release_id) values(true,'legacy-v1');
+create function public.guard_activation_write_protocol_v2() returns trigger language plpgsql set search_path='' as $$
+begin
+ if old.requires_versioned_writes and not new.requires_versioned_writes then
+  raise exception 'Cannot disable versioned attempt enforcement';
+ end if;
+ return new;
+end $$;
+create trigger activation_write_protocol_v2 before update on public.content_activation_v2
+ for each row execute function public.guard_activation_write_protocol_v2();
+revoke all on function public.guard_activation_write_protocol_v2() from public,anon,authenticated;
 alter table public.learning_sessions add column content_release_id text not null default 'legacy-v1' references public.content_releases_v2(id);
 alter table public.mission_runs add column content_release_id text not null default 'legacy-v1' references public.content_releases_v2(id);
 alter table public.mission_runs add column content_client_protocol smallint not null default 1 check(content_client_protocol in (1,2));
@@ -90,13 +101,21 @@ create trigger mission_run_release_v2 before insert or update on public.mission_
 create trigger diagnostic_run_release_v2 before insert or update on public.diagnostic_runs
  for each row execute function public.pin_content_release_v2();
 create function public.pin_attempt_version_v2() returns trigger language plpgsql set search_path='' as $$
-declare v_release text:='legacy-v1';
+declare v_release text:='legacy-v1';v_require_version boolean;
 begin
  if tg_op='UPDATE' then
   if new.content_release_id is distinct from old.content_release_id or new.presentation_id is distinct from old.presentation_id then
    raise exception 'Attempt version is immutable';
   end if;
   return new;
+ end if;
+ -- Old browser payloads remain valid through the compatible server, which
+ -- explicitly supplies the resolved release. Old deployed servers never do.
+ -- Once V2 has been published this enforcement survives editorial rollback.
+ select requires_versioned_writes into strict v_require_version
+  from public.content_activation_v2 where singleton for share;
+ if v_require_version and new.content_release_id is null then
+  raise exception 'Reload version-aware attempt server';
  end if;
  if new.mission_run_id is not null then
   select content_release_id into strict v_release from public.mission_runs where id=new.mission_run_id and user_id=new.user_id;
@@ -214,7 +233,8 @@ begin
   from public.interaction_versions_v2 v where v.release_id=p_target and v.interaction_id=i.id;
  update public.interaction_solutions s set solution_payload=v.solution_payload,explanation=v.explanation
   from public.interaction_versions_v2 v where v.release_id=p_target and v.interaction_id=s.interaction_id;
- update public.content_activation_v2 set release_id=p_target where singleton;
+ update public.content_activation_v2 set release_id=p_target,
+  requires_versioned_writes=requires_versioned_writes or p_target<>'legacy-v1' where singleton;
  return p_target;
 end $$;
 revoke all on function public.present_question_v2(uuid,uuid),public.stage_content_release_v2(text,text,jsonb,jsonb),public.activate_content_release_v2(text,text) from public,anon,authenticated;

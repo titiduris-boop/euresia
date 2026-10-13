@@ -1,10 +1,10 @@
 {
-  "testedAt": "2026-10-13T12:51:56.750Z",
+  "testedAt": "2026-10-13T13:18:36.580Z",
   "mode": "LOCAL_ISOLATED_POSTGRES_ONLY",
   "engine": "postgres (PostgreSQL) 17.11",
   "snapshotFile": ".editorial-backups/culture-g-v2-consistent-2026-10-13T12-50-36-366Z.json",
   "catalogSha256": "f67f6a8af8591ee4984c7d799b3c64efca715439939cb8f6fd4e54f5f119204f",
-  "migrationSha256": "1ff3f7db6f499d68ced93126bdc32075ca8fd6ec74225a6fae604e1571e14feb",
+  "migrationSha256": "d9bf7e66bd6dfd0aee378c4543a864d5552bf374702c0392a909c8707ca82fc2",
   "snapshotSha256": "f78dbd8b5ab6ebbd02095228ef6c3141f327372fedeb3c6efd1eace138e029ed",
   "snapshotConsistency": "SINGLE_STATEMENT_MVCC_SNAPSHOT",
   "restoredTables": [
@@ -37,6 +37,6 @@
   "localRollback": true,
   "playerDataIncluded": false,
   "remoteWrites": 0,
-  "archive": "C:\\Users\\TitouanPETIT\\Dev\\euresia\\.editorial-backups\\pg-test-16652\\actual-editorial.dump",
-  "archiveSha256": "3769b341c1812d76a802f83bac47026416c89044ff9bc797ad9cdcd6fe470141"
+  "archive": "C:\\Users\\TitouanPETIT\\Dev\\euresia\\.editorial-backups\\pg-test-38648\\actual-editorial.dump",
+  "archiveSha256": "7756fa8e75990ae765836c88012b7583e2e8984762f068f9c300f24ff773932a"
 }

@@ -93,6 +93,11 @@ try {
  assert.equal(await sql(`select count(*) from diagnostic_runs where content_release_id='legacy-v1'`),'1');
  assert.equal(await sql(`select jsonb_build_object('missions',(select jsonb_agg(to_jsonb(r)-'content_release_id'-'content_client_protocol' order by id) from mission_runs r),'diagnostics',(select jsonb_agg(to_jsonb(r)-'content_release_id' order by id) from diagnostic_runs r),'attempts',(select coalesce(jsonb_agg(to_jsonb(r)-'content_release_id'-'presentation_id'),'[]') from attempts r))`),historical);
  const q=await sql(`select id from interactions where prompt='V1 qcm' order by id limit 1`);
+ const unversionedAttempt=`insert into attempts(user_id,interaction_id,knowledge_node_id,interaction_type,interaction_difficulty,answer_payload,is_correct)
+  select ${actor(22)},interaction_id,knowledge_node_id,interaction_type,base_difficulty,'{"selected_option":"a"}',true from interaction_versions_v2
+   where release_id='legacy-v1' and interaction_id='${q}'`;
+ await role(unversionedAttempt);
+ assert.equal(await sql(`select content_release_id from attempts where user_id=${actor(22)}`),'legacy-v1','Old backend remains compatible before first activation');
  const presentation=JSON.parse(await role(`select present_question_v2(${actor(1)},'${q}')`));
  assert.doesNotMatch(JSON.stringify(presentation),/solution|correct_option|explanation/);
  const dailyBefore=JSON.parse(await role(`select start_daily_challenge_v1(${actor(1)},'2040-01-01')`));
@@ -108,8 +113,17 @@ try {
  assert.equal(await role(idempotentStage),'test-v2');
  await assert.rejects(role(idempotentStage.replace("repeat('a',64)","repeat('b',64)")),/manifest mismatch/);
  await role(`select activate_content_release_v2('legacy-v1','test-v2')`);
+ assert.equal(await sql('select requires_versioned_writes from content_activation_v2'),'t');
+ await assert.rejects(role(unversionedAttempt),/Reload version-aware attempt server/);
+ await assert.rejects(role(`insert into attempts(user_id,interaction_id,knowledge_node_id,interaction_type,interaction_difficulty,answer_payload,is_correct,mission_run_id,mission_step_id)
+  select r.user_id,i.id,i.knowledge_node_id,i.interaction_type,i.base_difficulty,'{"selected_option":"a"}',true,r.id,s.id
+   from mission_runs r join mission_steps s on s.mission_id=r.mission_id join interactions i on i.id=s.interaction_id
+   where r.user_id=${actor(1)}`),/Reload version-aware attempt server/,'Old deployment cannot grade an old mission using active V2 solutions');
  assert.equal(await role(`select activate_content_release_v2('legacy-v1','test-v2')`),'test-v2');
  assert.deepEqual(await learningSnapshot(),learningBefore,'Activation leaves every stored learning result unchanged');
+ await role(`insert into attempts(user_id,interaction_id,knowledge_node_id,interaction_type,interaction_difficulty,answer_payload,is_correct,content_release_id)
+  select ${actor(20)},interaction_id,knowledge_node_id,interaction_type,base_difficulty,'{"selected_option":"a"}',true,'legacy-v1'
+   from interaction_versions_v2 where release_id='legacy-v1' and interaction_id='${q}'`);
  assert.equal(await sql(`select jsonb_agg(jsonb_build_object('q',to_jsonb(q),'s',to_jsonb(s)) order by q.position) from duel_questions q join duel_question_solutions s on s.duel_question_id=q.id where q.duel_id='${oldDuel}'`),duelSnapshot);
  await role(`select accept_duel_v1(${actor(2)},'${oldDuel}')`);
  assert.equal(await sql(`select content_release_id from duels where id='${oldDuel}'`),'legacy-v1');
@@ -147,6 +161,9 @@ try {
   select ${actor(2)},interaction_id,knowledge_node_id,interaction_type,base_difficulty,'{}',true,release_id,'${newPresentation.presentationId}' from interaction_versions_v2 where release_id='test-v2' and interaction_id='${q}'`),/no rows/);
  const learningAtRollback=await learningSnapshot();
  await role(`select activate_content_release_v2('test-v2','legacy-v1')`);
+ assert.equal(await sql('select requires_versioned_writes from content_activation_v2'),'t','Rollback retains safe write protocol');
+ await assert.rejects(role(unversionedAttempt),/Reload version-aware attempt server/);
+ await assert.rejects(role('update content_activation_v2 set requires_versioned_writes=false'),/Cannot disable versioned attempt enforcement/);
  assert.deepEqual(await learningSnapshot(),learningAtRollback,'Rollback leaves scores, ratings and new activity unchanged');
  assert.equal(await sql(`select to_jsonb(a) from attempts a where id='${attempt}'`),savedAttempt,'Rollback cannot erase new activity');
  assert.equal(await sql(`select solution_payload->>'correct_option_id' from interaction_versions_v2 v join question_presentations_v2 p using(release_id,interaction_id) where p.id='${newPresentation.presentationId}'`),'b','V2 presentation survives rollback');
@@ -162,7 +179,7 @@ try {
  await docker(['exec',name,'pg_dump','-U','postgres','-Fc','-f','/tmp/versioned.dump','postgres']);
  await docker(['exec',name,'createdb','-U','postgres','restored_versioned']);
  await docker(['exec',name,'pg_restore','-U','postgres','-d','restored_versioned','/tmp/versioned.dump']);
- for(const table of ['interactions','interaction_solutions','interaction_versions_v2','question_presentations_v2','attempts','mission_runs','diagnostic_runs','daily_challenges_v1','daily_challenge_questions_v1','daily_challenge_question_solutions_v1','daily_challenge_runs_v1']){
+ for(const table of ['interactions','interaction_solutions','interaction_versions_v2','content_activation_v2','question_presentations_v2','attempts','mission_runs','diagnostic_runs','daily_challenges_v1','daily_challenge_questions_v1','daily_challenge_question_solutions_v1','daily_challenge_runs_v1']){
   const snapshot=`select coalesce(jsonb_agg(to_jsonb(t) order by to_jsonb(t)::text),'[]') from public.${table} t`;
   assert.equal(await sql(snapshot,'restored_versioned'),await sql(snapshot),`Exact native restore: ${table}`);
  }
