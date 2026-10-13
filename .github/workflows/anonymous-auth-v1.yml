@@ -35,6 +35,7 @@ jobs:
           node-version: '24'
       - run: npm ci
       - run: node scripts/test-anonymous-auth-v1.mts
+      - run: node scripts/test-anonymous-premium-otp-v1.mts
       - run: node scripts/test-auth-public-identity-postgres-v1.mjs
       - uses: actions/cache/restore@v4
         id: fixture-cache
