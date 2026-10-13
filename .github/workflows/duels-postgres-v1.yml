@@ -28,6 +28,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
+      - name: Install ripgrep required by the unchanged entry-point audit
+        run: |
+          sudo apt-get update
+          sudo apt-get install --no-install-recommends -y ripgrep
       - run: npm ci
       # The existing harness starts disposable PostgreSQL 17 with no network.
       # No environment, Supabase credentials, or production database is used.
