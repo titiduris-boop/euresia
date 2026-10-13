@@ -1,0 +1,40 @@
+{
+  "checkedAt": "2026-10-13T19:27:58.897Z",
+  "preview": "https://euresia-qg9hkii9y-titiduris-5419.vercel.app",
+  "status": "PASS",
+  "target": "preview",
+  "originScopedOidc": true,
+  "protectionDisabled": false,
+  "pages": [
+    {
+      "path": "/",
+      "status": 200
+    },
+    {
+      "path": "/start",
+      "status": 200
+    },
+    {
+      "path": "/auth/login",
+      "status": 200
+    },
+    {
+      "path": "/auth/email-login",
+      "status": 200
+    },
+    {
+      "path": "/mentions-legales",
+      "status": 200
+    },
+    {
+      "path": "/confidentialite",
+      "status": 200
+    }
+  ],
+  "readonlyAnonymousCreation": true,
+  "hostedAuthWrites": 0,
+  "hostedPlayerWrites": 0,
+  "mobileWidth": 390,
+  "desktopWidth": 1280,
+  "errors": []
+}
