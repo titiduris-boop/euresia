@@ -52,11 +52,11 @@ const byId=id=>document.getElementById(id);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const filters=()=>questions.filter(q=>(!byId("domainFilter").value||q.domain===byId("domainFilter").value)&&(!byId("typeFilter").value||q.type===byId("typeFilter").value)&&(!byId("priorityFilter").value||q.review.priority===byId("priorityFilter").value)&&(!byId("searchFilter").value||[q.domain,q.proposed.prompt,q.node_slug].join(" ").toLowerCase().includes(byId("searchFilter").value.toLowerCase())));
 const getAnswer=(q,prop)=>q.type==="qcm"?(prop.public_payload.options.find(o=>o.id===prop.solution_payload.correct_option_id)?.label??"Inconnue"):q.type==="true_false"?(prop.solution_payload.value?"Vrai":"Faux"):prop.solution_payload.accepted_answers.join(" · ");
-const key=q=>q.interaction_slug;const saved={};let current=0;
+const key=q=>q.interaction_slug;const saved={};try{Object.assign(saved,JSON.parse(localStorage.getItem('euresia-v3-pilot-review')||'{}'));}catch{}let current=0,active=null;
 for(const domain of [...new Set(questions.map(q=>q.domain))]){const option=document.createElement("option");option.value=domain;option.textContent=domain;byId("domainFilter").append(option);}
 for(const id of ["clarity","interest"]){byId(id).innerHTML=[1,2,3,4,5].map(n=>'<label><input type="radio" name="'+id+'" value="'+n+'">'+n+'</label>').join("");}
 function updateCoverage(){byId("coverage").innerHTML='<b>'+Object.keys(saved).length+'</b> avis enregistrés sur <b>'+questions.length+'</b> questions';}
-function draw(){const list=filters();if(current>=list.length)current=Math.max(0,list.length-1);const q=list[current];if(!q){byId("question").textContent="Aucune question dans ce filtre";byId("choices").replaceChildren();byId("meta").textContent="";byId("position").textContent="0 / 0";return;}
+function draw(){const list=filters();if(current>=list.length)current=Math.max(0,list.length-1);const q=list[current];active=q;if(!q){byId("question").textContent="Aucune question dans ce filtre";byId("choices").replaceChildren();byId("meta").textContent="";byId("position").textContent="0 / 0";return;}
 byId("position").textContent=(current+1)+" / "+list.length;
 byId("meta").innerHTML='<span class="pill">'+esc(q.domain)+'</span><span class="pill">'+(q.type==="qcm"?"QCM":q.type==="true_false"?"Vrai/Faux":"Réponse courte")+'</span>'+(q.review.priority==="P0_RECONSIDER_TOPIC"?'<span class="pill p0">Sujet à réévaluer</span>':'')+'<span class="pill">'+esc(q.proposed.player_level)+'</span>';
 byId("question").textContent=q.proposed.prompt;
@@ -67,11 +67,13 @@ byId("prev").disabled=current===0;byId("next").disabled=current>=list.length-1;
 const s=saved[key(q)]??{};for(const type of ["clarity","interest"]){document.querySelectorAll('input[name="'+type+'"]').forEach(input=>input.checked=String(s[type])===input.value);}
 byId("decision").value=s.decision??"";byId("comment").value=s.comment??"";byId("saved").textContent="";
 updateCoverage();}
-function store(){const q=filters()[current];if(!q)return;const value=type=>document.querySelector('input[name="'+type+'"]:checked')?.value??null;
-saved[key(q)]={domain:q.domain,interaction_slug:q.interaction_slug,clarity:value("clarity")?Number(value("clarity")):null,interest:value("interest")?Number(value("interest")):null,decision:byId("decision").value,comment:byId("comment").value.trim()};
-byId("saved").textContent="Avis enregistré pour cette question.";updateCoverage();}
+function store(){const q=active;if(!q)return;const value=type=>document.querySelector('input[name="'+type+'"]:checked')?.value??null;
+const answer={domain:q.domain,interaction_slug:q.interaction_slug,clarity:value("clarity")?Number(value("clarity")):null,interest:value("interest")?Number(value("interest")):null,decision:byId("decision").value,comment:byId("comment").value.trim()};
+if(answer.clarity===null&&answer.interest===null&&!answer.decision&&!answer.comment){delete saved[key(q)];byId("saved").textContent="Avis non rempli.";}else{saved[key(q)]=answer;byId("saved").textContent="Avis enregistré pour cette question.";}
+try{localStorage.setItem('euresia-v3-pilot-review',JSON.stringify(saved));}catch{}
+updateCoverage();}
 function move(amount){store();current+=amount;draw();window.scrollTo({top:0,behavior:"auto"});}
-for(const id of ["domainFilter","typeFilter","priorityFilter","searchFilter"]){byId(id).addEventListener(id==="searchFilter"?"input":"change",()=>{current=0;draw();});}
+for(const id of ["domainFilter","typeFilter","priorityFilter","searchFilter"]){byId(id).addEventListener(id==="searchFilter"?"input":"change",()=>{store();current=0;draw();});}
 byId("prev").addEventListener("click",()=>move(-1));byId("next").addEventListener("click",()=>move(1));
 byId("reveal").addEventListener("click",()=>byId("answer").classList.toggle("hidden"));
 byId("before").addEventListener("click",()=>byId("older").classList.toggle("hidden"));
