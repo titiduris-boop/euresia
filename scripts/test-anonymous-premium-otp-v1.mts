@@ -16,9 +16,12 @@ const source = (path: string) => readFileSync(path, "utf8");
 
 // Exercise the actual TypeScript parser for each changed surface.
 for (const path of files) {
-  const kind = path.endsWith(".tsx") ? ts.ScriptKind.TSX : ts.ScriptKind.TS;
-  const ast = ts.createSourceFile(path, source(path), ts.ScriptTarget.Latest, true, kind);
-  assert.equal(ast.parseDiagnostics.length, 0, path + ": malformed TypeScript or JSX");
+  const transpiled = ts.transpileModule(source(path), {
+    fileName: path,
+    reportDiagnostics: true,
+    compilerOptions: { jsx: ts.JsxEmit.Preserve, target: ts.ScriptTarget.ES2022 },
+  });
+  assert.equal((transpiled.diagnostics ?? []).filter(d => d.category === ts.DiagnosticCategory.Error).length, 0, path + ": malformed TypeScript or JSX");
 }
 
 const ui = source("components/secure-profile-form-v1.tsx");
