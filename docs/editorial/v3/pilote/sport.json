@@ -1,0 +1,498 @@
+{
+  "schema_version": "v3-proposals-1",
+  "source_release": "culture-g-v2-f67f6a8af8591ee4",
+  "status": "EDITORIAL_DRAFT_NOT_FOR_IMPORT",
+  "domain": "Sport",
+  "entries": [
+    {
+      "domain": "Sport",
+      "node_slug": "force-puissance-vitesse",
+      "interaction_slug": "force-puissance-vitesse-qcm",
+      "interaction_id": "5e45690b-ae3d-483c-958f-d1a4c3148301",
+      "type": "qcm",
+      "base": {
+        "prompt": "Deux sportifs soulèvent la même charge sur la même hauteur, mais l’un est plus rapide. Quelle qualité exprime-t-il davantage ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La force maximale uniquement"
+            },
+            {
+              "id": "b",
+              "label": "La souplesse"
+            },
+            {
+              "id": "c",
+              "label": "La puissance"
+            },
+            {
+              "id": "d",
+              "label": "L’endurance de très longue durée"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "La puissance : à travail égal, réaliser le mouvement plus rapidement demande davantage de puissance."
+      },
+      "proposed": {
+        "prompt": "Deux haltérophiles soulèvent la même charge sur la même hauteur, mais l'un va plus vite. Quelle qualité développe-t-il davantage ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La force maximale"
+            },
+            {
+              "id": "b",
+              "label": "L'endurance musculaire"
+            },
+            {
+              "id": "c",
+              "label": "La puissance"
+            },
+            {
+              "id": "d",
+              "label": "La souplesse"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "C'est la puissance : à travail mécanique comparable, effectuer le mouvement plus rapidement signifie développer plus de puissance.",
+        "player_level": "Curiosité"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Observation simple permettant de distinguer force et puissance ; vérifier les conditions exactes du mouvement.",
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "premiers-jeux-olympiques-modernes-athenes-1896",
+      "interaction_slug": "jo-modernes-ville-qcm",
+      "interaction_id": "bc2cf2f8-b9f9-4046-9b00-0eaa66550c11",
+      "type": "qcm",
+      "base": {
+        "prompt": "Quelle ville a accueilli les premiers Jeux olympiques de l’ère moderne en 1896 ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Athènes"
+            },
+            {
+              "id": "b",
+              "label": "Paris"
+            },
+            {
+              "id": "c",
+              "label": "Rome"
+            },
+            {
+              "id": "d",
+              "label": "Londres"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Athènes a accueilli les premiers Jeux olympiques modernes en 1896, en référence à leur héritage grec."
+      },
+      "proposed": {
+        "prompt": "En 1896, dans quelle ville ont lieu les premiers Jeux olympiques de l'ère moderne ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Athènes"
+            },
+            {
+              "id": "b",
+              "label": "Paris"
+            },
+            {
+              "id": "c",
+              "label": "Rome"
+            },
+            {
+              "id": "d",
+              "label": "Londres"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Athènes accueille les premiers Jeux olympiques modernes en 1896, en référence à leur origine grecque antique.",
+        "player_level": "Découverte"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Question de repère culturel facile et agréable ; villes concurrentes plausibles.",
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "dopage-sport-controles",
+      "interaction_slug": "dopage-sport-controles-qcm",
+      "interaction_id": "9a1b193d-a648-4b0c-9915-4de92ccabb99",
+      "type": "qcm",
+      "base": {
+        "prompt": "Quelle organisation internationale tient à jour la liste des substances interdites dans le sport ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le Comité international olympique"
+            },
+            {
+              "id": "b",
+              "label": "L’Agence mondiale antidopage"
+            },
+            {
+              "id": "c",
+              "label": "La FIFA"
+            },
+            {
+              "id": "d",
+              "label": "L’Organisation mondiale de la santé"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "C’est l’Agence mondiale antidopage (AMA), qui met à jour la Liste des interdictions."
+      },
+      "proposed": {
+        "prompt": "Quelle organisation internationale actualise la liste des substances et méthodes interdites dans le sport ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le Comité international olympique"
+            },
+            {
+              "id": "b",
+              "label": "L'Agence mondiale antidopage"
+            },
+            {
+              "id": "c",
+              "label": "La FIFA"
+            },
+            {
+              "id": "d",
+              "label": "L'Organisation mondiale de la santé"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "L'Agence mondiale antidopage (AMA) publie et actualise la Liste des interdictions, utilisée dans la lutte contre le dopage.",
+        "player_level": "Curiosité"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Demande un acteur réel et conserve des distracteurs institutionnels de même famille.",
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "endurance-aerobie-anaerobie",
+      "interaction_slug": "endurance-aerobie-anaerobie-reponse-courte",
+      "interaction_id": "05c60d59-b779-4d27-a74b-38d6c15c7973",
+      "type": "short_answer",
+      "base": {
+        "prompt": "Comment appelle-t-on la filière qui utilise l’oxygène pour fournir de l’énergie lors d’un effort prolongé ?",
+        "public_payload": {},
+        "solution_payload": {
+          "answer_kind": "term",
+          "accepted_answers": [
+            "Filière aérobie",
+            "la filière aérobie",
+            "aérobie",
+            "la voie aérobie",
+            "voie aérobie"
+          ]
+        },
+        "explanation": "C’est la filière aérobie. Elle utilise l’oxygène et joue un rôle majeur dans les sports d’endurance."
+      },
+      "proposed": {
+        "prompt": "Pendant un effort long comme un marathon, quelle filière énergétique utilise l'oxygène pour alimenter les muscles ?",
+        "public_payload": {},
+        "solution_payload": {
+          "answer_kind": "term",
+          "accepted_answers": [
+            "Filière aérobie",
+            "la filière aérobie",
+            "aérobie",
+            "la voie aérobie",
+            "voie aérobie"
+          ]
+        },
+        "explanation": "La filière aérobie utilise l'oxygène pour produire de l'énergie. Elle joue un rôle essentiel dans les efforts d'endurance.",
+        "player_level": "Exploration"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Ancre le terme dans un sport connu. La question reste spécialisée : à tester hors diagnostic initial.",
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "sport-nutrition-hydratation-effort",
+      "interaction_slug": "sport-nutrition-hydratation-effort-reponse-courte",
+      "interaction_id": "138ebc28-6276-4fa4-8dfa-b25da0d20a9f",
+      "type": "short_answer",
+      "base": {
+        "prompt": "Comment appelle-t-on la famille de nutriments à laquelle appartiennent les sucres et l’amidon ?",
+        "public_payload": {},
+        "solution_payload": {
+          "answer_kind": "term",
+          "accepted_answers": [
+            "Glucides",
+            "les glucides",
+            "hydrates de carbone"
+          ]
+        },
+        "explanation": "Ce sont les glucides, une source importante d’énergie pour les muscles."
+      },
+      "proposed": {
+        "prompt": "Le pain, le riz et les pâtes sont riches en une famille de nutriments utilisée comme énergie. Laquelle ?",
+        "public_payload": {},
+        "solution_payload": {
+          "answer_kind": "term",
+          "accepted_answers": [
+            "Glucides",
+            "les glucides",
+            "hydrates de carbone"
+          ]
+        },
+        "explanation": "Les glucides fournissent une source d'énergie importante, notamment pour les muscles pendant l'effort.",
+        "player_level": "Découverte"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Remplace la classification scolaire par des aliments du quotidien.",
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "paralympiques-origines-classification",
+      "interaction_slug": "paralympiques-origines-classification-reponse-courte",
+      "interaction_id": "8faa1a0d-fa17-41d8-ad87-d3575add1248",
+      "type": "short_answer",
+      "base": {
+        "prompt": "Comment appelle-t-on le système qui répartit les athlètes en catégories aux Jeux paralympiques ?",
+        "public_payload": {},
+        "solution_payload": {
+          "answer_kind": "term",
+          "accepted_answers": [
+            "Classification sportive",
+            "la classification sportive",
+            "classification",
+            "le système de classification sportive"
+          ]
+        },
+        "explanation": "C’est la classification sportive. Elle repose sur les conséquences du handicap dans le sport pratiqué."
+      },
+      "proposed": {
+        "prompt": "Aux Jeux paralympiques, quel système répartit les athlètes selon l'impact de leur handicap sur leur sport ?",
+        "public_payload": {},
+        "solution_payload": {
+          "answer_kind": "term",
+          "accepted_answers": [
+            "Classification sportive",
+            "la classification sportive",
+            "classification",
+            "le système de classification sportive"
+          ]
+        },
+        "explanation": "La classification sportive cherche à regrouper les athlètes selon les conséquences de leur handicap dans chaque discipline.",
+        "player_level": "Exploration"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P0_RECONSIDER_TOPIC",
+        "reason": "Terme technique peu motivant en réponse libre. Si les joueurs le trouvent arbitraire, préférer un QCM explicatif ou remplacer cette interaction.",
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "frequence-cardiaque-zones-effort",
+      "interaction_slug": "frequence-cardiaque-zones-effort-reponse-courte",
+      "interaction_id": "c7eb0208-cd4f-442b-a892-6042ca908e55",
+      "type": "short_answer",
+      "base": {
+        "prompt": "Comment appelle-t-on le nombre de battements du cœur en une minute ?",
+        "public_payload": {},
+        "solution_payload": {
+          "answer_kind": "term",
+          "accepted_answers": [
+            "Fréquence cardiaque",
+            "la fréquence cardiaque",
+            "rythme cardiaque"
+          ]
+        },
+        "explanation": "C’est la fréquence cardiaque, généralement exprimée en battements par minute."
+      },
+      "proposed": {
+        "prompt": "Une montre de sport affiche 145 battements de cœur par minute. Quelle mesure indique-t-elle ?",
+        "public_payload": {},
+        "solution_payload": {
+          "answer_kind": "term",
+          "accepted_answers": [
+            "Fréquence cardiaque",
+            "la fréquence cardiaque",
+            "rythme cardiaque"
+          ]
+        },
+        "explanation": "La fréquence cardiaque est le nombre de battements du cœur par minute. Elle varie selon l'effort et les personnes.",
+        "player_level": "Découverte"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Exemple d'objet familier qui donne un sens immédiat au terme attendu.",
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "marathon-distance-42195",
+      "interaction_slug": "marathon-1896-distance-vf",
+      "interaction_id": "b2d50cc3-387f-42db-9377-08f4abaf41f4",
+      "type": "true_false",
+      "base": {
+        "prompt": "Aux premiers Jeux olympiques modernes de 1896, le marathon mesurait déjà exactement 42,195 kilomètres.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Le parcours d’Athènes en 1896 mesurait environ 40 kilomètres. La distance actuelle a été fixée plus tard."
+      },
+      "proposed": {
+        "prompt": "Aux Jeux d'Athènes en 1896, le marathon était plus court que la distance officielle d'aujourd'hui.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le marathon d'Athènes mesurait environ 40 kilomètres, contre 42,195 kilomètres pour la distance officielle actuelle.",
+        "player_level": "Curiosité"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Ancre une curiosité historique sportive dans une comparaison, sans mot-piège « exactement ».",
+        "answer_target_changed": false,
+        "truth_value_changed": true,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "natation-nages-reglementation",
+      "interaction_slug": "natation-nages-reglementation-vrai-faux",
+      "interaction_id": "faf3bf66-9c31-4654-bb26-7f92058aff5b",
+      "type": "true_false",
+      "base": {
+        "prompt": "Dans une course de nage libre, utiliser le crawl est toujours obligatoire.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Le crawl est le plus courant, mais la nage libre permet de choisir sa nage, sous réserve des règles de l’épreuve."
+      },
+      "proposed": {
+        "prompt": "En nage libre, un nageur peut choisir sa technique, même si le crawl est le plus souvent utilisé.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le crawl domine les épreuves de nage libre pour sa vitesse, mais le règlement n'impose pas cette technique pour une course de nage libre ordinaire.",
+        "player_level": "Curiosité"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Enseigne une règle contre-intuitive ; garder la précision « course de nage libre ordinaire » pour éviter le cas particulier du quatre nages.",
+        "answer_target_changed": false,
+        "truth_value_changed": true,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "fosbury-flop-saut-hauteur",
+      "interaction_slug": "fosbury-dos-barre-vf",
+      "interaction_id": "aef1fce9-cda5-4812-8cc7-bc9e9ccc3178",
+      "type": "true_false",
+      "base": {
+        "prompt": "Avec le Fosbury Flop, un sauteur franchit la barre le dos tourné vers elle.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Dick Fosbury a popularisé cette technique au saut en hauteur lors des Jeux de Mexico en 1968."
+      },
+      "proposed": {
+        "prompt": "Au saut en hauteur, la technique Fosbury consiste à franchir la barre en lui tournant le dos.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Dick Fosbury popularise cette technique spectaculaire aux Jeux olympiques de Mexico en 1968.",
+        "player_level": "Découverte"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Fait culturel visuel et mémorable, parfait avec une animation ou une image de référence.",
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    }
+  ]
+}
