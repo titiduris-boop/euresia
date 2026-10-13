@@ -180,14 +180,14 @@ export function SecureProfileFormV1({ userId, pendingEmail = "", secured = false
             <div className="mt-6 border-t border-white/10 pt-5">
               <p className="flex items-start gap-2 text-xs leading-5 text-slate-400">
                 <ShieldCheck size={17} aria-hidden="true" className="mt-0.5 shrink-0 text-emerald-300" />
-                L'association conserve ton profil actuel. Les progressions de deux comptes différents ne sont jamais fusionnées automatiquement.
+                L&apos;association conserve ton profil actuel. Les progressions de deux comptes différents ne sont jamais fusionnées automatiquement.
               </p>
               <div className="mt-5 flex flex-col items-start gap-3 sm:flex-row sm:items-center sm:justify-between">
                 <Link href="/auth/continue" className="inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-slate-200 transition hover:text-white focus-visible:outline-none focus-visible:underline">
                   <ArrowLeft size={16} aria-hidden="true" /> Continuer sans e-mail
                 </Link>
                 <Link href="/auth/login" className="text-sm font-semibold text-violet-200 underline underline-offset-4 transition hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-violet-300">
-                  J'ai déjà un compte
+                  J&apos;ai déjà un compte
                 </Link>
               </div>
             </div>
