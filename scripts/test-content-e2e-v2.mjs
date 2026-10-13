@@ -3,6 +3,7 @@ import { mkdirSync, writeFileSync, readFileSync, existsSync } from 'node:fs';
 import { setTimeout as delay } from 'node:timers/promises';
 import { chromium } from 'playwright';
 import { createClient } from '@supabase/supabase-js';
+import { spawnSync } from 'node:child_process';
 
 assert.equal(process.env.GITHUB_ACTIONS, 'true', 'Isolated GitHub runner required');
 process.loadEnvFile('.env.local');
@@ -15,6 +16,16 @@ const check = name => { proof.checks.push(name); console.log(`PASS ${name}`); };
 const admin = createClient(process.env.NEXT_PUBLIC_SUPABASE_URL, process.env.SUPABASE_SECRET_KEY,
   { auth: { persistSession: false } });
 const checked = result => { if (result.error) throw result.error; return result.data; };
+const uuidLiteral = value => {
+  assert.match(value, /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i);
+  return `'${value}'`;
+};
+function readIsolatedSql(query) {
+  assert.match(query, /^select /i);
+  const result = spawnSync('docker', ['exec', 'supabase_db_culture-g-v2-e2e', 'psql', '-U', 'postgres',
+    '-d', 'postgres', '-Atq', '-v', 'ON_ERROR_STOP=1', '-c', query], { encoding: 'utf8' });
+  assert.equal(result.status, 0, result.stderr); return result.stdout.trim();
+}
 async function waitForData(read, predicate) {
   for (let n = 0; n < 100; n++) { const data = await read(); if (predicate(data)) return data; await delay(100); }
   throw new Error('Expected isolated database state unavailable');
@@ -143,8 +154,8 @@ try {
     const state = await waitForData(async () => checked(await admin.rpc('get_daily_challenge_state_v1',
       { p_actor_id: user.id, p_date: day })), s => s.question?.position === position);
     const q = state.question; await page.getByText(q.prompt, { exact: true }).waitFor();
-    const solution = checked(await admin.from('daily_challenge_question_solutions_v1').select('*')
-      .eq('question_id', q.questionId).single()).solution_snapshot;
+    const solution = checked(await admin.rpc('get_daily_challenge_answer_context_v1', {
+      p_actor_id: user.id, p_run_id: state.runId, p_question_id: q.questionId })).solution;
     if (q.interactionType === 'qcm') {
       const option = q.publicPayload.options.find(o => o.id === solution.correct_option_id);
       await page.getByLabel(option.label, { exact: true }).check();
@@ -156,8 +167,7 @@ try {
   await waitForData(async () => checked(await admin.rpc('get_daily_challenge_state_v1',
     { p_actor_id: user.id, p_date: day })), s => s.status === 'completed');
   await page.reload(); await page.getByRole('heading', { name: 'Correction', exact: true }).waitFor();
-  const daily = checked(await admin.from('daily_challenge_runs_v1').select('challenge_id').eq('user_id', user.id).single());
-  assert.equal(checked(await admin.from('daily_challenges_v1').select('content_release_id').eq('id', daily.challenge_id).single()).content_release_id, 'e2e-v2');
+  assert.equal(readIsolatedSql(`select c.content_release_id from public.daily_challenges_v1 c join public.daily_challenge_runs_v1 r on r.challenge_id=c.id where r.user_id=${uuidLiteral(user.id)}`), 'e2e-v2');
   check('Browser daily challenge: seven answers, correction and V2 snapshot');
   // The second participant is an isolated fixture; signup/onboarding were exercised above.
   const other = checked(await admin.auth.admin.createUser({ email: 'culture-v2-friend@example.test',
@@ -176,35 +186,39 @@ try {
   await page.goto(origin + '/jeu/amis'); await page.locator('#friend-username').fill('CultureV2Friend');
   await page.getByRole('button', { name: /Ajouter/ }).first().click();
   await otherPage.goto(origin + '/jeu/amis'); await otherPage.getByRole('button', { name: /Accepter/ }).first().click();
-  await waitForData(async () => checked(await admin.from('friendships').select('*')),
-    rows => rows.some(r => [r.user_a_id, r.user_b_id].includes(user.id) && [r.user_a_id, r.user_b_id].includes(other.id)));
+  await waitForData(async () => checked(await admin.rpc('get_friends_overview_v1', { p_actor_id: user.id })),
+    overview => overview.friends.some(f => f.username === 'CultureV2Friend'));
   check('Browser friendship request and acceptance');
   await page.reload(); await page.getByRole('button', { name: 'Défier CultureV2Friend', exact: true }).first().click();
-  const duel = (await waitForData(async () => checked(await admin.from('duels').select('*').eq('challenger_id', user.id)), rows => rows.length === 1))[0];
-  assert.equal(duel.content_release_id, 'e2e-v2');
+  const duel = await waitForData(async () => JSON.parse(readIsolatedSql(`select coalesce(jsonb_agg(to_jsonb(d)),'[]') from public.duels d where challenger_id=${uuidLiteral(user.id)}`)), rows => rows.length === 1);
+  const duelId = duel[0].id;
+  assert.equal(duel[0].content_release_id, 'e2e-v2');
   await otherPage.goto(origin + '/jeu/duels'); await otherPage.getByRole('button', { name: /Accepter/ }).first().click();
   // Each browser submits ten real answers through server actions and its own cookie session.
-  const duelQuestions = checked(await admin.from('duel_questions').select('*').eq('duel_id', duel.id).order('position'));
-  const duelSolutions = checked(await admin.from('duel_question_solutions').select('*').in('duel_question_id', duelQuestions.map(q => q.id)));
   // The accepting player is already redirected into its timed first question.
   // Finish that player's run first, then start the challenger's independent timer.
-  for (const participant of [otherPage, page]) {
-    await participant.goto(`${origin}/jeu/duels/${duel.id}`);
-    for (const q of duelQuestions) {
-      await participant.getByRole('heading', { name: q.prompt_snapshot, exact: true }).waitFor();
-      const solution = duelSolutions.find(s => s.duel_question_id === q.id).solution_payload_snapshot;
-      if (q.interaction_type === 'short_answer') await participant.locator('#duel-answer').fill(solution.accepted_answers[0]);
+  for (const [participant, actorId] of [[otherPage, other.id], [page, user.id]]) {
+    await participant.goto(`${origin}/jeu/duels/${duelId}`);
+    for (let position = 1; position <= 10; position++) {
+      const state = await waitForData(async () => checked(await admin.rpc('get_duel_play_state_v1', {
+        p_actor_id: actorId, p_duel_id: duelId })), s => s.question?.position === position);
+      const q = state.question;
+      await participant.getByRole('heading', { name: q.prompt, exact: true }).waitFor();
+      const solution = checked(await admin.rpc('get_duel_answer_context_v1', {
+        p_actor_id: actorId, p_duel_id: duelId, p_duel_question_id: q.questionId })).solution;
+      if (q.interactionType === 'short_answer') await participant.locator('#duel-answer').fill(solution.accepted_answers[0]);
       else {
-        const label = q.interaction_type === 'true_false' ? (solution.value ? 'Vrai' : 'Faux') :
-          q.public_payload_snapshot.options.find(o => o.id === solution.correct_option_id).label;
+        const label = q.interactionType === 'true_false' ? (solution.value ? 'Vrai' : 'Faux') :
+          q.publicPayload.options.find(o => o.id === solution.correct_option_id).label;
         await participant.getByLabel(label, { exact: true }).check();
       }
       await participant.getByRole('button', { name: 'Valider', exact: true }).click();
     }
   }
-  await waitForData(async () => checked(await admin.from('duels').select('status').eq('id', duel.id).single()), d => d.status === 'completed');
-  const duelAnswers = checked(await admin.from('duel_answers').select('is_correct').eq('duel_id', duel.id));
-  assert.equal(duelAnswers.length, 20); assert.ok(duelAnswers.every(a => a.is_correct));
+  await waitForData(async () => checked(await admin.rpc('get_duel_play_state_v1', {
+    p_actor_id: user.id, p_duel_id: duelId })), d => d.status === 'completed');
+  const duelResult = checked(await admin.rpc('get_duel_result_v1', { p_actor_id: user.id, p_duel_id: duelId }));
+  assert.equal(duelResult.challengerScore, 10); assert.equal(duelResult.opponentScore, 10);
   await page.reload();
   const rewards = await acknowledgeRewards(page);
   assert.ok(rewards.some(e => e.type === 'badge_unlock' && e.badgeKey === 'duel-1'), 'First duel badge celebrated');
