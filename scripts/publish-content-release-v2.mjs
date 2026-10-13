@@ -64,7 +64,7 @@ if (mode === '--stage') {
   assert.equal(gates.activationAllowed, true);
   assert.equal(gates.compatibleProduction.runtimeTreeSha256, gates.runtimeTreeSha256);
   assert.equal(gates.compatibleProduction.versioningFlagVerified, true);
-  assert.equal(gates.compatibleProduction.oldBackendDrained, true);
+  assert.equal(gates.compatibleProduction.legacyBackendWriteGuardVerified, true);
   checked(await admin.rpc('activate_content_release_v2', { p_expected: 'legacy-v1', p_target: plan.releaseId }));
   console.log(JSON.stringify({ mode: 'ACTIVATED_TRANSACTIONALLY', release: plan.releaseId }));
 } else console.log(JSON.stringify({ mode: 'READ_ONLY_CHECK', release: plan.releaseId, active, versions: legacy.length }));
