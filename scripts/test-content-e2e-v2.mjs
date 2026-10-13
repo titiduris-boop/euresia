@@ -15,6 +15,10 @@ const check = name => { proof.checks.push(name); console.log(`PASS ${name}`); };
 const admin = createClient(process.env.NEXT_PUBLIC_SUPABASE_URL, process.env.SUPABASE_SECRET_KEY,
   { auth: { persistSession: false } });
 const checked = result => { if (result.error) throw result.error; return result.data; };
+async function waitForData(read, predicate) {
+  for (let n = 0; n < 100; n++) { const data = await read(); if (predicate(data)) return data; await delay(100); }
+  throw new Error('Expected isolated database state unavailable');
+}
 for (let i = 0; ; i++) {
   try { if ((await fetch(origin)).ok) break; } catch { /* startup */ }
   if (i > 120) throw new Error('Next server did not start'); await delay(1000);
@@ -35,6 +39,10 @@ try {
   await page.waitForURL(url => !url.pathname.startsWith('/auth/sign-up'));
   const users = checked(await admin.auth.admin.listUsers()).users;
   const user = users.find(u => u.email === email); assert.ok(user); check('Browser signup creates isolated auth user');
+  await page.goto(origin + '/auth/username');
+  await page.locator('#username').fill('CultureV2Test');
+  await page.getByRole('button', { name: 'Continuer', exact: true }).click();
+  await page.waitForURL('**/onboarding'); check('Browser public username claim');
   // Explicit login uses the UI, with a fresh browser cookie jar.
   await context.clearCookies(); await page.goto(origin + '/auth/login');
   await page.locator('#email').fill(email); await page.locator('#password').fill(password);
@@ -45,7 +53,7 @@ try {
   await page.getByRole('button', { name: 'Continuer', exact: true }).click();
   await page.getByRole('button', { name: /Histoire/ }).click();
   await page.getByRole('button', { name: 'Continuer', exact: true }).click();
-  await page.waitForURL('**/start');
+  await page.waitForURL(url => ['/start', '/diagnostic'].includes(url.pathname));
   assert.ok(checked(await admin.from('user_onboarding_profiles').select('completed_at').eq('user_id', user.id).single()).completed_at);
   check('Browser onboarding saved through API');
   // Watch the real start response, then answer all ten questions through UI.
@@ -72,7 +80,8 @@ try {
   const runs = checked(await admin.from('diagnostic_runs').select('status,content_release_id').eq('user_id', user.id));
   assert.ok(runs.some(r => r.status === 'completed' && r.content_release_id === 'e2e-v2'));
   check('Ten browser diagnostic questions: V2 prompts, grading, corrections, completion');
-  const mission = checked(await admin.from('missions').select('id').eq('validation_status', 'validated').limit(1).single());
+  const mission = checked(await admin.from('missions').select('id').eq('validation_status', 'validated')
+    .eq('slug', 'externalite-effet-hors-marche').single());
   const steps = checked(await admin.from('mission_steps').select('id,interaction_id').eq('mission_id', mission.id).order('position'));
   await page.goto(`${origin}/missions/${mission.id}`);
   // Discovery card precedes the three interactive steps.
@@ -103,6 +112,76 @@ try {
   assert.ok(attempts.length >= 13 && attempts.every(a => a.content_release_id === 'e2e-v2' && a.is_correct));
   assert.ok(checked(await admin.from('xp_events').select('id').eq('user_id', user.id)).length);
   check('Browser mission: QCM / true-false / short answer; V2 attempt pinning and XP');
+  const day = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(new Date());
+  await page.goto(origin + '/jeu/defi-du-jour');
+  await page.getByRole('button', { name: 'Commencer le défi', exact: true }).click();
+  for (let position = 1; position <= 7; position++) {
+    const state = await waitForData(async () => checked(await admin.rpc('get_daily_challenge_state_v1',
+      { p_actor_id: user.id, p_date: day })), s => s.question?.position === position);
+    const q = state.question; await page.getByText(q.prompt, { exact: true }).waitFor();
+    const solution = checked(await admin.from('daily_challenge_question_solutions_v1').select('*')
+      .eq('question_id', q.questionId).single()).solution_snapshot;
+    if (q.interactionType === 'qcm') {
+      const option = q.publicPayload.options.find(o => o.id === solution.correct_option_id);
+      await page.getByLabel(option.label, { exact: true }).check();
+    } else if (q.interactionType === 'true_false') {
+      await page.getByRole('button', { name: solution.value ? 'Vrai' : 'Faux', exact: true }).click();
+    } else await page.getByRole('textbox', { name: 'Ta réponse', exact: true }).fill(solution.accepted_answers[0]);
+    await page.getByRole('button', { name: 'Valider ma réponse', exact: true }).click();
+  }
+  await waitForData(async () => checked(await admin.rpc('get_daily_challenge_state_v1',
+    { p_actor_id: user.id, p_date: day })), s => s.status === 'completed');
+  await page.reload(); await page.getByRole('heading', { name: 'Correction', exact: true }).waitFor();
+  const daily = checked(await admin.from('daily_challenge_runs_v1').select('challenge_id').eq('user_id', user.id).single());
+  assert.equal(checked(await admin.from('daily_challenges_v1').select('content_release_id').eq('id', daily.challenge_id).single()).content_release_id, 'e2e-v2');
+  check('Browser daily challenge: seven answers, correction and V2 snapshot');
+  // The second participant is an isolated fixture; signup/onboarding were exercised above.
+  const other = checked(await admin.auth.admin.createUser({ email: 'culture-v2-friend@example.test',
+    password, email_confirm: true })).user;
+  await checked(await admin.from('profiles').update({ username: 'CultureV2Friend' }).eq('id', other.id));
+  const onboarding = checked(await admin.from('user_onboarding_profiles').select('*').eq('user_id', user.id).single());
+  await checked(await admin.from('user_onboarding_profiles').insert({ ...onboarding, user_id: other.id }));
+  const completed = checked(await admin.from('diagnostic_runs').select('*').eq('user_id', user.id).eq('status', 'completed').single());
+  const { id: ignoredId, ...completedFixture } = completed; void ignoredId;
+  await checked(await admin.from('diagnostic_runs').insert({ ...completedFixture, user_id: other.id }));
+  const otherContext = await browser.newContext(); const otherPage = await otherContext.newPage();
+  otherPage.setDefaultTimeout(30_000);
+  await otherPage.goto(origin + '/auth/login'); await otherPage.locator('#email').fill('culture-v2-friend@example.test');
+  await otherPage.locator('#password').fill(password); await otherPage.getByRole('button', { name: 'Se connecter', exact: true }).click();
+  await otherPage.waitForURL(url => !url.pathname.startsWith('/auth/login'));
+  await page.goto(origin + '/jeu/amis'); await page.locator('#friend-username').fill('CultureV2Friend');
+  await page.getByRole('button', { name: /Ajouter/ }).first().click();
+  await otherPage.goto(origin + '/jeu/amis'); await otherPage.getByRole('button', { name: /Accepter/ }).first().click();
+  await waitForData(async () => checked(await admin.from('friendships').select('*')),
+    rows => rows.some(r => [r.user_a_id, r.user_b_id].includes(user.id) && [r.user_a_id, r.user_b_id].includes(other.id)));
+  check('Browser friendship request and acceptance');
+  await page.reload(); await page.getByRole('button', { name: 'Défier CultureV2Friend', exact: true }).first().click();
+  const duel = (await waitForData(async () => checked(await admin.from('duels').select('*').eq('challenger_id', user.id)), rows => rows.length === 1))[0];
+  assert.equal(duel.content_release_id, 'e2e-v2');
+  await otherPage.goto(origin + '/jeu/duels'); await otherPage.getByRole('button', { name: /Accepter/ }).first().click();
+  // Each browser submits ten real answers through server actions and its own cookie session.
+  const duelQuestions = checked(await admin.from('duel_questions').select('*').eq('duel_id', duel.id).order('position'));
+  const duelSolutions = checked(await admin.from('duel_question_solutions').select('*').in('duel_question_id', duelQuestions.map(q => q.id)));
+  for (const participant of [page, otherPage]) {
+    await participant.goto(`${origin}/jeu/duels/${duel.id}`);
+    for (const q of duelQuestions) {
+      await participant.getByRole('heading', { name: q.prompt_snapshot, exact: true }).waitFor();
+      const solution = duelSolutions.find(s => s.duel_question_id === q.id).solution_payload_snapshot;
+      if (q.interaction_type === 'short_answer') await participant.locator('#duel-answer').fill(solution.accepted_answers[0]);
+      else {
+        const label = q.interaction_type === 'true_false' ? (solution.value ? 'Vrai' : 'Faux') :
+          q.public_payload_snapshot.options.find(o => o.id === solution.correct_option_id).label;
+        await participant.getByLabel(label, { exact: true }).check();
+      }
+      await participant.getByRole('button', { name: 'Valider', exact: true }).click();
+    }
+  }
+  await waitForData(async () => checked(await admin.from('duels').select('status').eq('id', duel.id).single()), d => d.status === 'completed');
+  const duelAnswers = checked(await admin.from('duel_answers').select('is_correct').eq('duel_id', duel.id));
+  assert.equal(duelAnswers.length, 20); assert.ok(duelAnswers.every(a => a.is_correct));
+  await page.reload(); await page.getByRole('button', { name: 'Voir la correction', exact: true }).click();
+  await page.getByRole('heading', { name: 'Correction des 10 questions', exact: true }).waitFor();
+  await otherContext.close(); check('Browser duel: invitation, acceptance, twenty graded answers and correction');
   for (const route of ['/jeu', '/jeu/profil', '/jeu/amis', '/jeu/duels']) {
     const response = await page.goto(origin + route); assert.ok(response.ok());
     assert.ok((await page.locator('body').innerText()).length > 40); check(`Authenticated route ${route}`);
