@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { readFileSync, existsSync } from "node:fs";
 import ts from "typescript";
 
 const files = [
@@ -7,7 +7,7 @@ const files = [
   "components/anonymous-start-form-v1.tsx",
   "components/secure-profile-form-v1.tsx",
   "app/start/page.tsx",
-  "app/auth/secure-profile/page.tsx",
+  "app/(premium-auth)/auth/secure-profile/page.tsx",
   "app/protected/profile/page.tsx",
   "lib/auth/anonymous-operations-v1.ts",
 ] as const;
@@ -40,9 +40,14 @@ assert.match(verifier, /type: "email_change"/);
 assert.match(verifier, /verifiedUser\?\.id !== expectedUserId/);
 assert.match(verifier, /user\?\.id !== expectedUserId/);
 
-for (const path of ["app/start/page.tsx", "app/auth/secure-profile/page.tsx"]) {
+for (const path of ["app/start/page.tsx", "app/(premium-auth)/auth/secure-profile/page.tsx"]) {
   assert.match(source(path), /PremiumAuthShellV1/);
 }
+// Regression: the legacy /auth layout constrains children to max-w-sm and
+// would force the desktop premium grid into a ~384px column.
+assert.equal(existsSync("app/auth/secure-profile/page.tsx"), false, "secure-profile must not inherit legacy auth/layout.tsx");
+assert.equal(existsSync("app/(premium-auth)/auth/secure-profile/page.tsx"), true, "public /auth/secure-profile route must be preserved");
+assert.match(source("app/auth/layout.tsx"), /max-w-sm/, "login and sign-up must keep their original auth layout");
 assert.match(source("components/auth/premium-auth-shell-v1.tsx"), /lg:grid-cols/);
 assert.match(source("components/anonymous-start-form-v1.tsx"), /Commencer à jouer/);
 assert.match(source("app/protected/profile/page.tsx"), /Sécuriser ma progression/);
