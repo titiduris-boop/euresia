@@ -18,6 +18,8 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+          # The unchanged duel tests compare protected code with old commits.
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
