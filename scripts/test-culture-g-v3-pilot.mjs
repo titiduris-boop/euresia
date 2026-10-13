@@ -88,6 +88,20 @@ for (const [folder, domain] of domains) {
   }
   assert.deepEqual(local, { qcm: 3, short_answer: 4, true_false: 3 }, "format balance " + folder);
 }
+// The offline reviewer is self-contained and must match the 70 proposal files.
+const html = fs.readFileSync(path.resolve("docs/editorial/v3/ATELIER_REVUE_70.html"), "utf8");
+const embedded = html.match(/<script id="catalog" type="application\/json">([\s\S]*?)<\/script>/);
+assert.ok(embedded, "offline reviewer missing its local JSON catalogue");
+const reviewEntries = JSON.parse(embedded[1]);
+assert.equal(reviewEntries.length, 70, "reviewer must show all 70 questions");
+assert.deepEqual(reviewEntries.map(x => x.interaction_slug).sort(), all.map(x => x.interaction_slug).sort(),
+  "reviewer is out of sync with source proposals");
+for (const entry of reviewEntries) {
+  const reference = all.find(x => x.interaction_slug === entry.interaction_slug);
+  assert.equal(entry.proposed.prompt, reference.proposed.prompt, "reviewer question outdated");
+  assert.deepEqual(entry.proposed.solution_payload, reference.proposed.solution_payload, "reviewer solution outdated");
+}
+assert.doesNotMatch(html, /<script\s+src=/i, "reviewer must not depend on network scripts");
 assert.equal(all.length, 70);
 assert.deepEqual(types, { qcm: 21, short_answer: 28, true_false: 21 });
 console.log(JSON.stringify({
