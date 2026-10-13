@@ -61,18 +61,38 @@ page.on('response', response => {
   }
 });
 const email = 'culture-v2-e2e@example.test'; const password = 'Isolated-Test-2026!';
+const anonymousPlayer = process.env.AUTH_PLAYER_ANONYMOUS === 'true';
+const friendName = anonymousPlayer ? 'AnonV2Friend' : 'CultureV2Friend';
+const friendEmail = anonymousPlayer ? 'anon-v2-friend@example.test' : 'culture-v2-friend@example.test';
 try {
   for (const route of ['/', '/mentions-legales', '/confidentialite', '/auth/login']) {
     const response = await page.goto(origin + route); assert.ok(response.ok(), route);
     assert.ok((await page.locator('body').innerText()).length > 40); check(`Public route ${route}`);
   }
+  let user;
+  if (anonymousPlayer) {
+    await page.goto(origin + '/start');
+    await page.locator('#username').fill('AnonV2Full');
+    await page.getByRole('button', {name:'Commencer à jouer',exact:true}).click();
+    await page.waitForURL('**/onboarding');
+    const profile=checked(await admin.from('profiles').select('id').eq('username','AnonV2Full').single());
+    user=checked(await admin.auth.admin.getUserById(profile.id)).user;
+    assert.ok(user.is_anonymous);check('Browser anonymous signup and username create one owned profile');
+    await page.reload();assert.equal(new URL(page.url()).pathname,'/onboarding');
+    check('Anonymous cookie session survives reload');
+  } else {
   await page.goto(origin + '/auth/sign-up');
   await page.locator('#email').fill(email); await page.locator('#password').fill(password);
   await page.locator('#confirmation').fill(password);
   await page.getByRole('button', { name: 'Créer mon compte', exact: true }).click();
   await page.waitForURL(url => !url.pathname.startsWith('/auth/sign-up'));
+  if (process.env.AUTH_ANONYMOUS_E2E === 'true') {
+    const {readIsolatedEmailV1,isolatedConfirmationUrlV1}=await import('./isolated-auth-mail-v1.mjs');
+    await page.goto(isolatedConfirmationUrlV1(await readIsolatedEmailV1(email)));
+    await page.waitForURL(url=>url.pathname==='/auth/username');
+  }
   const users = checked(await admin.auth.admin.listUsers()).users;
-  const user = users.find(u => u.email === email); assert.ok(user); check('Browser signup creates isolated auth user');
+  user = users.find(u => u.email === email); assert.ok(user); check('Browser signup creates isolated auth user');
   await page.goto(origin + '/auth/username');
   await page.locator('#username').fill('CultureV2Test');
   await page.getByRole('button', { name: 'Continuer', exact: true }).click();
@@ -83,6 +103,7 @@ try {
   await page.locator('#email').fill(email); await page.locator('#password').fill(password);
   await page.getByRole('button', { name: 'Se connecter', exact: true }).click();
   await page.waitForURL(url => !url.pathname.startsWith('/auth/login')); check('Browser password login');
+  }
   await page.goto(origin + '/onboarding');
   await page.getByRole('button', { name: /Développer ma culture générale/ }).click();
   await page.getByRole('button', { name: 'Continuer', exact: true }).click();
@@ -170,9 +191,9 @@ try {
   assert.equal(readIsolatedSql(`select c.content_release_id from public.daily_challenges_v1 c join public.daily_challenge_runs_v1 r on r.challenge_id=c.id where r.user_id=${uuidLiteral(user.id)}`), 'e2e-v2');
   check('Browser daily challenge: seven answers, correction and V2 snapshot');
   // The second participant is an isolated fixture; signup/onboarding were exercised above.
-  const other = checked(await admin.auth.admin.createUser({ email: 'culture-v2-friend@example.test',
+  const other = checked(await admin.auth.admin.createUser({ email: friendEmail,
     password, email_confirm: true })).user;
-  await checked(await admin.from('profiles').update({ username: 'CultureV2Friend' }).eq('id', other.id));
+  await checked(await admin.from('profiles').update({ username: friendName }).eq('id', other.id));
   const onboarding = checked(await admin.from('user_onboarding_profiles').select('*').eq('user_id', user.id).single());
   await checked(await admin.from('user_onboarding_profiles').insert({ ...onboarding, user_id: other.id }));
   const completed = checked(await admin.from('diagnostic_runs').select('*').eq('user_id', user.id).eq('status', 'completed').single());
@@ -180,16 +201,16 @@ try {
   await checked(await admin.from('diagnostic_runs').insert({ ...completedFixture, user_id: other.id }));
   const otherContext = await browser.newContext(); const otherPage = await otherContext.newPage();
   otherPage.setDefaultTimeout(30_000);
-  await otherPage.goto(origin + '/auth/login'); await otherPage.locator('#email').fill('culture-v2-friend@example.test');
+  await otherPage.goto(origin + '/auth/login'); await otherPage.locator('#email').fill(friendEmail);
   await otherPage.locator('#password').fill(password); await otherPage.getByRole('button', { name: 'Se connecter', exact: true }).click();
   await otherPage.waitForURL(url => !url.pathname.startsWith('/auth/login'));
-  await page.goto(origin + '/jeu/amis'); await page.locator('#friend-username').fill('CultureV2Friend');
+  await page.goto(origin + '/jeu/amis'); await page.locator('#friend-username').fill(friendName);
   await page.getByRole('button', { name: /Ajouter/ }).first().click();
   await otherPage.goto(origin + '/jeu/amis'); await otherPage.getByRole('button', { name: /Accepter/ }).first().click();
   await waitForData(async () => checked(await admin.rpc('get_friends_overview_v1', { p_actor_id: user.id })),
-    overview => overview.friends.some(f => f.username === 'CultureV2Friend'));
+    overview => overview.friends.some(f => f.username === friendName));
   check('Browser friendship request and acceptance');
-  await page.reload(); await page.getByRole('button', { name: 'Défier CultureV2Friend', exact: true }).first().click();
+  await page.reload(); await page.getByRole('button', { name: `Défier ${friendName}`, exact: true }).first().click();
   const duel = await waitForData(async () => JSON.parse(readIsolatedSql(`select coalesce(jsonb_agg(to_jsonb(d)),'[]') from public.duels d where challenger_id=${uuidLiteral(user.id)}`)), rows => rows.length === 1);
   const duelId = duel[0].id;
   assert.equal(duel[0].content_release_id, 'e2e-v2');
@@ -235,6 +256,7 @@ try {
   await page.setViewportSize({ width: 390, height: 844 }); await page.goto(origin + '/jeu');
   assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1));
   await page.screenshot({ path: `${proofDir}/mobile-home.png`, fullPage: true }); check('Mobile authenticated layout without horizontal overflow');
+  if (anonymousPlayer) await context.storageState({path:'.editorial-backups/anonymous-fixture-storage.json'});
   assert.deepEqual(errors, []); proof.status = 'PASS';
 } catch (error) {
   proof.status = 'FAIL'; proof.failure = error.message;

@@ -28,6 +28,14 @@ if (process.argv.includes('--configure')) {
   config = config.replace('additional_redirect_urls = ["https://127.0.0.1:3000"]',
     'additional_redirect_urls = ["http://localhost:3000"]');
   config = config.replace(/\[db.seed\][\s\S]*?(?=\n\[)/, '[db.seed]\nenabled = false\nsql_paths = []\n');
+  if (process.env.AUTH_ANONYMOUS_E2E === 'true') {
+    config = config.replace('enable_anonymous_sign_ins = false', 'enable_anonymous_sign_ins = true')
+      .replace('enable_manual_linking = false', 'enable_manual_linking = true').replace('email_sent = 2','email_sent = 100');
+    config = config.replace(/(\[auth.email\][\s\S]*?)enable_confirmations = false/, '$1enable_confirmations = true');
+    config += '\n[auth.email.template.email_change]\nsubject = "Vérifie ton e-mail Eurésia"\ncontent_path = "./supabase/templates/anonymous-email-change.html"\n';
+    mkdirSync(`${root}/supabase/templates`, { recursive: true });
+    copyFileSync('supabase/templates/anonymous-email-change.html', `${root}/supabase/templates/anonymous-email-change.html`);
+  }
   writeFileSync(`${root}/supabase/config.toml`, config);
   for (const file of readdirSync('supabase/migrations')) {
     if (file.endsWith('.sql') && file !== migration && !file.includes('deduplicate_bastille'))
@@ -42,10 +50,10 @@ assert.equal(new URL(url).hostname, '127.0.0.1');
 assert.equal(new URL(url).port, '54321');
 const env = { ...process.env, NEXT_PUBLIC_SUPABASE_URL: url,
   NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY: status.ANON_KEY,
-  SUPABASE_SECRET_KEY: status.SERVICE_ROLE_KEY, CONTENT_VERSIONING_V2: '1' };
+  SUPABASE_SECRET_KEY: status.SERVICE_ROLE_KEY, CONTENT_VERSIONING_V2: '1', ANONYMOUS_PLAY_ENABLED: process.env.AUTH_ANONYMOUS_E2E === 'true' ? '1' : '0' };
 assert.ok(env.SUPABASE_SECRET_KEY && env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY);
 writeFileSync('.env.local', Object.entries(env).filter(([k]) => ['NEXT_PUBLIC_SUPABASE_URL',
-  'NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY', 'SUPABASE_SECRET_KEY', 'CONTENT_VERSIONING_V2'].includes(k))
+  'NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY', 'SUPABASE_SECRET_KEY', 'CONTENT_VERSIONING_V2', 'ANONYMOUS_PLAY_ENABLED'].includes(k))
   .map(([k, v]) => `${k}=${v}`).join('\n') + '\n', { mode: 0o600 });
 const admin = createClient(url, env.SUPABASE_SECRET_KEY, { auth: { persistSession: false } });
 const checked = async result => { if (result.error) throw result.error; return result.data; };

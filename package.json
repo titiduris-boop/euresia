@@ -1,6 +1,7 @@
 {
   "private": true,
   "scripts": {
+    "test:anonymous-auth-v1": "node scripts/test-anonymous-auth-v1.mts",
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
