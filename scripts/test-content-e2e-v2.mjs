@@ -85,7 +85,7 @@ try {
   await page.locator('#email').fill(email); await page.locator('#password').fill(password);
   await page.locator('#confirmation').fill(password);
   await page.getByRole('button', { name: 'Créer mon compte', exact: true }).click();
-  await page.waitForURL(url => !url.pathname.startsWith('/auth/sign-up'));
+  await page.waitForURL(url => url.pathname !== '/auth/sign-up');
   if (process.env.AUTH_ANONYMOUS_E2E === 'true') {
     const {readIsolatedEmailV1,isolatedConfirmationUrlV1}=await import('./isolated-auth-mail-v1.mjs');
     await page.goto(isolatedConfirmationUrlV1(await readIsolatedEmailV1(email)));
