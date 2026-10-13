@@ -88,9 +88,10 @@ try {
  await docker(['exec',name,'pg_restore','-U','postgres','-d','restored_before','/tmp/before.dump']);
  assert.equal(await sql('select count(*) from interactions','restored_before'),await sql('select count(*) from interactions'));
  await docker(['exec',name,'psql','-U','postgres','-v','ON_ERROR_STOP=1','-f','/workspace/supabase/migrations/'+migration]);
+ assert.equal(await sql(`select manifest_sha256=encode(sha256(convert_to((select jsonb_agg(to_jsonb(v)-'release_id' order by interaction_id)::text from interaction_versions_v2 v where release_id='legacy-v1'),'UTF8')),'hex') from content_releases_v2 where id='legacy-v1'`),'t','Baseline manifest is the actual immutable catalogue digest');
  assert.equal(await sql(`select count(*) from mission_runs where content_release_id='legacy-v1'`),'18');
  assert.equal(await sql(`select count(*) from diagnostic_runs where content_release_id='legacy-v1'`),'1');
- assert.equal(await sql(`select jsonb_build_object('missions',(select jsonb_agg(to_jsonb(r)-'content_release_id' order by id) from mission_runs r),'diagnostics',(select jsonb_agg(to_jsonb(r)-'content_release_id' order by id) from diagnostic_runs r),'attempts',(select coalesce(jsonb_agg(to_jsonb(r)-'content_release_id'-'presentation_id'),'[]') from attempts r))`),historical);
+ assert.equal(await sql(`select jsonb_build_object('missions',(select jsonb_agg(to_jsonb(r)-'content_release_id'-'content_client_protocol' order by id) from mission_runs r),'diagnostics',(select jsonb_agg(to_jsonb(r)-'content_release_id' order by id) from diagnostic_runs r),'attempts',(select coalesce(jsonb_agg(to_jsonb(r)-'content_release_id'-'presentation_id'),'[]') from attempts r))`),historical);
  const q=await sql(`select id from interactions where prompt='V1 qcm' order by id limit 1`);
  const presentation=JSON.parse(await role(`select present_question_v2(${actor(1)},'${q}')`));
  assert.doesNotMatch(JSON.stringify(presentation),/solution|correct_option|explanation/);
@@ -115,7 +116,8 @@ try {
  const newDuel=JSON.parse(await role(`select create_duel_v1(${actor(3)},'Version_04')`)).duelId;
  assert.equal(await sql(`select content_release_id from duels where id='${newDuel}'`),'test-v2');
  assert.equal(await sql(`select count(*) from mission_runs where content_release_id='legacy-v1'`),'18');
- await role(`insert into mission_runs(user_id,mission_id) values(${actor(21)},'77777777-7777-4777-8777-777777777777')`);
+ await assert.rejects(role(`insert into mission_runs(user_id,mission_id) values(${actor(21)},'77777777-7777-4777-8777-777777777777')`),/Reload mission client/);
+ await role(`insert into mission_runs(user_id,mission_id,content_client_protocol) values(${actor(21)},'77777777-7777-4777-8777-777777777777',2)`);
  assert.equal(await sql(`select content_release_id from mission_runs where user_id=${actor(21)}`),'test-v2');
  await role(`insert into mission_runs(user_id,mission_id,learning_session_id,session_slot_id)
   select ${actor(20)},s.mission_id,s.learning_session_id,s.id from session_slots s join learning_sessions l on l.id=s.learning_session_id where l.user_id=${actor(20)}`);
@@ -226,9 +228,12 @@ try {
   await role("select activate_content_release_v2('actual-v2','legacy-v1')",restored);
   assert.equal(await sql('select count(*) from knowledge_node_sources',restored),'504','Rollback retains additive factual references');
   const proof={testedAt:new Date().toISOString(),mode:'LOCAL_ISOLATED_POSTGRES_ONLY',engine:await docker(['info']),snapshotFile,
+   catalogSha256:createHash('sha256').update(JSON.stringify(catalog)).digest('hex'),
+   migrationSha256:createHash('sha256').update(readFileSync('supabase/migrations/'+migration)).digest('hex'),
    snapshotSha256:createHash('sha256').update(bytes).digest('hex'),snapshotConsistency:snapshot.consistency,restoredTables:tables,
    counts:Object.fromEntries(tables.map(t=>[t,snapshot.tables[t].length])),nativeRestore:true,exactAllRows:true,actualV2StagedAndActivatedLocally:true,
-   sourceAdds:59,idempotentActualPublication:true,localRollback:true,playerDataIncluded:false,remoteWrites:0,archive:join(nativeData,'actual-editorial.dump')};
+   sourceAdds:59,idempotentActualPublication:true,localRollback:true,playerDataIncluded:false,remoteWrites:0,archive:join(nativeData,'actual-editorial.dump'),
+   archiveSha256:createHash('sha256').update(readFileSync(join(nativeData,'actual-editorial.dump'))).digest('hex')};
   writeFileSync('docs/editorial/CULTURE_G_V2_RESTORE_PROOF.json',JSON.stringify(proof,null,2)+'\n');
   console.log('PASS actual coherent snapshot: exact 9-table reconstruction and native pg_restore, 320 nodes / 923 versions; actual V2 activated only in local isolated database');
  }

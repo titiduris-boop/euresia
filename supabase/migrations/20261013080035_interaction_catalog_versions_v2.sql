@@ -28,7 +28,12 @@ create table public.question_presentations_v2 (
  foreign key(release_id,interaction_id) references public.interaction_versions_v2(release_id,interaction_id) on delete restrict
 );
 -- The baseline is captured inside the same transaction that protects legacy runs.
-insert into public.content_releases_v2(id,manifest_sha256) values('legacy-v1',repeat('0',64));
+insert into public.content_releases_v2(id,manifest_sha256)
+ select 'legacy-v1',encode(sha256(convert_to(coalesce(jsonb_agg(jsonb_build_object(
+  'interaction_id',i.id,'knowledge_node_id',i.knowledge_node_id,'interaction_type',i.interaction_type,
+  'base_difficulty',i.base_difficulty,'prompt',i.prompt,'public_payload',i.public_payload,
+  'solution_payload',s.solution_payload,'explanation',s.explanation) order by i.id),'[]'::jsonb)::text,'UTF8')),'hex')
+ from public.interactions i join public.interaction_solutions s on s.interaction_id=i.id;
 insert into public.interaction_versions_v2
  select 'legacy-v1',i.id,i.knowledge_node_id,i.interaction_type,i.base_difficulty,i.prompt,i.public_payload,s.solution_payload,s.explanation
  from public.interactions i join public.interaction_solutions s on s.interaction_id=i.id;
@@ -40,6 +45,7 @@ end $$;
 insert into public.content_activation_v2 values(true,'legacy-v1');
 alter table public.learning_sessions add column content_release_id text not null default 'legacy-v1' references public.content_releases_v2(id);
 alter table public.mission_runs add column content_release_id text not null default 'legacy-v1' references public.content_releases_v2(id);
+alter table public.mission_runs add column content_client_protocol smallint not null default 1 check(content_client_protocol in (1,2));
 alter table public.diagnostic_runs add column content_release_id text not null default 'legacy-v1' references public.content_releases_v2(id);
 -- Old attempts are deliberately untouched. A null version means pre-migration history.
 alter table public.attempts add column content_release_id text references public.content_releases_v2(id);
@@ -59,6 +65,9 @@ declare v_release text;
 begin
  if tg_op='UPDATE' then
   if new.content_release_id is distinct from old.content_release_id then raise exception 'Run content version is immutable'; end if;
+  if tg_table_name='mission_runs' then
+   if new.content_client_protocol is distinct from old.content_client_protocol then raise exception 'Run client protocol is immutable';end if;
+  end if;
   return new;
  end if;
  -- The SHARE lock remains held until run insertion commits. Publication cannot
@@ -69,6 +78,7 @@ begin
    select content_release_id into strict v_release from public.learning_sessions
     where id=new.learning_session_id and user_id=new.user_id;
   end if;
+  if v_release<>'legacy-v1' and new.content_client_protocol<2 then raise exception 'Reload mission client before starting V2';end if;
  end if;
  new.content_release_id:=v_release;
  return new;
@@ -185,12 +195,17 @@ begin
    or s.explanation is distinct from v.explanation) then raise exception 'Unexpected concurrent editorial change'; end if;
  if (select count(*) from public.interaction_versions_v2 where release_id=p_target)<>(select count(*) from public.interactions)
   or not exists(select 1 from public.content_releases_v2 where id=p_target) then raise exception 'Incomplete target release'; end if;
- if v_active=p_target then return p_target; end if;
  if exists(select 1 from public.content_releases_v2 release cross join lateral jsonb_to_recordset(release.sources)
   r(knowledge_node_id uuid,title text,publisher text,url text,accessed_at date)
   join public.knowledge_node_sources s on s.knowledge_node_id=r.knowledge_node_id and s.url=r.url
   where release.id=p_target and (s.title is distinct from r.title or s.publisher is distinct from r.publisher or s.accessed_at is distinct from r.accessed_at)) then
   raise exception 'Concurrent source reference change';end if;
+ if v_active=p_target then
+  if exists(select 1 from public.content_releases_v2 release cross join lateral jsonb_to_recordset(release.sources)
+   r(knowledge_node_id uuid,url text) where release.id=p_target and not exists(select 1 from public.knowledge_node_sources s
+    where s.knowledge_node_id=r.knowledge_node_id and s.url=r.url)) then raise exception 'Missing activated source';end if;
+  return p_target;
+ end if;
  insert into public.knowledge_node_sources(knowledge_node_id,title,publisher,url,accessed_at)
   select r.* from public.content_releases_v2 release cross join lateral jsonb_to_recordset(release.sources)
    r(knowledge_node_id uuid,title text,publisher text,url text,accessed_at date)

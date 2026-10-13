@@ -1,8 +1,18 @@
 # Eurésia — Suivi Culture G V2
 
-État du **13 octobre 2026**, après reprise du commit `bb73a44ba84e0a91b2dee4744ebfc5d4e241c992`. Dernier commit de contenu : `6cc8b45`. Branche `content/culture-g-editorial-v2`, PR #64. **Catalogue entièrement couvert côté Git ; publication bloquée.**
+État du **13 octobre 2026**, après reprise du commit `bb73a44ba84e0a91b2dee4744ebfc5d4e241c992`. Réécriture achevée à `6cc8b45` ; correction de métadonnée UNESCO autorisée dans `545681c`. Branche `content/culture-g-editorial-v2`, PR #64. **Catalogue entièrement couvert côté Git ; versionnement préparé et testé ; publication bloquée par la revue et la recette.**
 
 Les reprises sont préparées et vérifiées avec assistance IA. L’utilisateur a confirmé que la revue humaine n’a pas encore eu lieu. Les anciens statuts `editorial_review.approved` ne constituent pas cette revue. La PR reste Draft.
+
+## Sécurisation technique du 13 octobre
+
+Les 92 comparaisons de notation sont documentées avant/après dans `CULTURE_G_V2_GRADING_DECISIONS.md` et son manifeste : 75 cibles courtes changées, une reformulation équivalente (externalité), une cible QCM changée et 15 assertions vrai/faux avec vérité différente. L’utilisateur a autorisé uniquement la correction `answer_kind: date` → `name` d’UNESCO, sans changer ses variantes. Les approbations globales des 92 cas restent absentes.
+
+Le [versionnement](CULTURE_G_V2_VERSIONING.md) conserve les UUID, versions privées immuables et catalogues des parcours, y compris sessions parentes, diagnostics, duels, défis et anciens onglets. Les 59 sources s’ajoutent dans la transaction d’activation. Le réglage applicatif reste désactivé par défaut ; aucune migration ni activation Supabase n’a été exécutée.
+
+Une sauvegarde réelle cohérente des neuf tables éditoriales a été restaurée nativement dans PostgreSQL portable 17.11 isolé, avec comparaison exacte de toutes les lignes. Le plan réel de 923 versions et ses 59 sources a été activé deux fois puis annulé localement : 320 fiches conservées et zéro doublon. [Preuve de restauration](CULTURE_G_V2_RESTORE_PROOF.json). Les tests SQL synthétiques couvrent également concurrence, immutabilité, droits et conservation de l’activité récente lors du rollback.
+
+Le contrôle réel en lecture seule relève désormais 19 missions et 2 diagnostics en cours. Les nouvelles activités ne sont ni supprimées ni recalculées. La connexion CLI Vercel, l’environnement de recette V2 isolé et la revue humaine restent nécessaires avant publication.
 
 ## Avancement
 

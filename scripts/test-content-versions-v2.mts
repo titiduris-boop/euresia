@@ -7,6 +7,7 @@ import {loadContentCatalog} from './content/catalog-v2.mjs';
 const {resolveQuestionVersionV2,publicQuestionVersionV2}=await import('../lib/learning/content-version-v2.ts');
 const {POST:submit}=await import('../app/api/attempts/route.ts');
 const {POST:questions}=await import('../app/api/mission-runs/questions/route.ts');
+const {POST:start}=await import('../app/api/mission-runs/start/route.ts');
 const originalFlag=process.env.CONTENT_VERSIONING_V2;
 process.env.CONTENT_VERSIONING_V2='1';
 try {
@@ -15,7 +16,13 @@ try {
  const next={...old,release_id:'culture-g-v2',prompt:'Nouvelle question',solution_payload:{correct_option_id:'b'},explanation:'Nouvelle correction'};
  tables.interaction_versions_v2=[old,next];
  tables.question_presentations_v2=[{id:'present-old',user_id:'player',interaction_id:old.interaction_id,release_id:'legacy-v1'}, {id:'present-new',user_id:'player',interaction_id:old.interaction_id,release_id:'culture-g-v2'}, {id:'other-player',user_id:'other',interaction_id:old.interaction_id,release_id:'culture-g-v2'}];
- tables.mission_runs=[{id:'old-run',mission_id:'mission-1',user_id:'player',status:'in_progress',content_release_id:'legacy-v1'},{id:'new-run',mission_id:'mission-1',user_id:'player',status:'in_progress',content_release_id:'culture-g-v2'}];
+ tables.mission_runs=[{id:'old-run',mission_id:'mission-1',user_id:'player',status:'in_progress',started_at:'2026-10-12T10:00:00Z',content_release_id:'legacy-v1'},{id:'new-run',mission_id:'mission-1',user_id:'player',status:'abandoned',started_at:'2026-10-13T10:00:00Z',content_release_id:'culture-g-v2'}];
+ const legacy=await start(request({missionId:'mission-1'}));assert.equal(legacy.status,200,'Legacy browser can resume legacy run');
+ tables.mission_runs[0].status='abandoned';
+ tables.mission_runs[1].status='in_progress';
+ const stale=await start(request({missionId:'mission-1'}));assert.equal(stale.status,409,'Old browser cannot resume a V2 run with stale SSR questions');
+ const modern=await start(request({missionId:'mission-1',contentProtocolVersion:2}));assert.equal(modern.status,200);
+ tables.mission_runs[0].status='in_progress';
  tables.diagnostic_runs=[{id:'old-diagnostic',user_id:'player',content_release_id:'legacy-v1'}];
  Object.assign(tables.interactions[0],{...next,id:old.interaction_id,validation_status:'validated'});
  tables.interaction_solutions=[{interaction_id:old.interaction_id,solution_payload:next.solution_payload,explanation:next.explanation}];

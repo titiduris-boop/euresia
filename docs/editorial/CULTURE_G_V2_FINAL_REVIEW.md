@@ -2,6 +2,10 @@
 
 Reprise des 12 et 13 octobre 2026, depuis `bb73a44`. **300/300 fiches, 900/900 questions couvertes côté Git. Publication non effectuée.** Ce document sert de point de reprise ; les autorisations les plus récentes permettent la synchronisation et le déploiement, sous les conditions de sécurité fixées par l’utilisateur.
 
+**Complément technique du 13 octobre :** le versionnement V1/V2 est maintenant implémenté et testé localement et en CI isolée. Les 92 décisions avant/après sont dans `CULTURE_G_V2_GRADING_DECISIONS.md`. Une nouvelle sauvegarde cohérente, obtenue en une seule instruction SQL de lecture, a été restaurée réellement avec PostgreSQL portable : voir `CULTURE_G_V2_RESTORE_PROOF.json`. Le plan réel de 923 versions et 59 sources a été activé deux fois et annulé uniquement dans cette base locale. Le détail actuel et les conditions restantes figurent dans `CULTURE_G_V2_VERSIONING.md`, qui complète les limites historiques décrites plus bas.
+
+L’utilisateur a approuvé la correction du champ UNESCO `answer_kind: date` → `name`, sans nouvelle réécriture d’énoncé ou modification de variantes. Cet accord ne vaut pas approbation globale des 92 changements. Le contrôle réel le plus récent relève 19 missions et 2 diagnostics en cours ; aucun résultat n’a été modifié en production. Aucun identifiant CLI Vercel n’a encore été trouvé. La PR demeure Draft et la publication reste suspendue à la revue humaine et à la recette authentifiée.
+
 ## Travail enregistré
 
 Les dix dernières fiches Géographie et les 42 fiches Institutions sont terminées : **52 fiches, 156 énoncés et corrections supplémentaires**, en deux lots Géographie et sept lots Institutions. Les apports pédagogiques et sources Mathis sont conservés. Les types, niveaux, slugs, options correctes, booléens et réponses canoniques du commit initial de reprise sont inchangés.

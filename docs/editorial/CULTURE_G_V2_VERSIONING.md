@@ -12,6 +12,8 @@ Le correcteur conserve ses règles et utilise désormais la solution du catalogu
 
 Le runner recharge les questions du parcours après son démarrage, avant affichage. Cette lecture est nécessaire car le rendu de la page peut précéder une activation. Les diagnostics anciens et les nouvelles analyses affichent aussi la version du parcours. Les solutions restent exclusivement côté serveur.
 
+Un onglet de mission ancien qui n’a pas encore démarré peut également conserver un rendu V1. Le nouveau runner annonce le protocole 2. La base refuse la création d’un parcours V2 avec un ancien protocole ; l’API renvoie une demande de rechargement (409). Une reprise V2 depuis un ancien client est refusée de la même manière. Les parcours et sessions V1 restent reprenables. Les tests couvrent explicitement ces cas et l’immutabilité du protocole enregistré.
+
 Les duels conservent leurs instantanés publics et privés existants ; leur création verrouille le pointeur avant la sélection. Pour les défis, l’unicité devient date/catalogue. Un joueur ayant commencé ou terminé le défi du jour retrouve toujours son parcours ; un joueur qui le commence après activation reçoit le nouvel instantané. Le verrou par joueur/date empêche deux démarrages sur des catalogues différents.
 
 `CONTENT_VERSIONING_V2=1` active ces lectures applicatives. Le réglage reste désactivé par défaut. **Ne pas activer un catalogue V2 tant que le code compatible et ce réglage ne sont pas vérifiés dans tous les environnements servant des joueurs.**
@@ -50,4 +52,6 @@ Les 92 décisions sont proposées dans `CULTURE_G_V2_GRADING_DECISIONS.md` et so
 6. Déployer le code compatible V1/V2, activer et vérifier le réglage en V1 avant toute bascule de contenu. Tenir compte des anciennes requêtes encore en vol et des instances de code antérieures.
 7. Activer la V2, contrôler 300/900 et les 20 legacy, ainsi que les résultats historiques et l’activité concurrente ; garder le rollback éditorial disponible.
 
-La PR #64 reste Draft. Ni fusion, ni écriture Supabase, ni publication de production n’a été effectuée pendant cette phase.
+Le nouveau contrôle réel en lecture seule relève **19 missions et 2 diagnostics en cours**, avec zéro duel ouvert. Ces compteurs peuvent évoluer avec l’activité des joueurs ; la migration fige tous les parcours existants, sans limite de nombre. `CULTURE_G_V2_PLAYER_INTEGRITY_BEFORE.json` conserve uniquement compteurs et empreintes, sans exporter les lignes des joueurs. Il ne constitue pas une comparaison après publication ; les nouvelles activités peuvent légitimement modifier ces empreintes.
+
+La PR #64 reste Draft. Ni fusion, ni écriture Supabase, ni publication de production n’a été effectuée pendant cette phase. La connexion CLI Vercel et la revue humaine restent attendues.

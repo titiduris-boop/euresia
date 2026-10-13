@@ -407,6 +407,7 @@ export function MissionRunner({
 
               body:
                 JSON.stringify({
+                  contentProtocolVersion: 2,
                   missionId:
                     mission.id,
 

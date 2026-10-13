@@ -4,6 +4,16 @@ import { createAdminClient } from "@/lib/supabase/admin";
 import { createClient } from "@/lib/supabase/server";
 import { canonicalMissionRunV1, missionResumeCandidatesV1, missionResumeAnswersV1 } from "@/lib/learning/mission-run-resume-v1";
 import { mutationIdV1 } from "@/lib/learning/mutation-id-v1";
+import { contentVersioningEnabledV2 } from "@/lib/learning/content-version-v2";
+
+async function clientCanResumeVersion(admin: ReturnType<typeof createAdminClient>, userId: string, runId: string, protocol: unknown) {
+  if (!contentVersioningEnabledV2() || protocol === 2) return true;
+  const { data, error } = await admin.from("mission_runs").select("content_release_id")
+    .eq("id", runId).eq("user_id", userId).single();
+  if (error || !data) throw new Error("Mission version unavailable");
+  return data.content_release_id === "legacy-v1";
+}
+const refreshRequired = () => NextResponse.json({ error: "Cette mission a été actualisée. Recharge la page pour recevoir ses questions.", code: "CONTENT_CLIENT_REFRESH_REQUIRED" }, { status: 409 });
 
 function isValidTimezone(
   timezone: string,
@@ -337,6 +347,7 @@ export async function POST(
     }
 
     if (existingRun) {
+      if (!await clientCanResumeVersion(admin,user.id,existingRun.id,body.contentProtocolVersion)) return refreshRequired();
       return withServerTiming(NextResponse.json({
         missionRunId:
           existingRun.id,
@@ -388,6 +399,7 @@ export async function POST(
     } = await admin
       .from("mission_runs")
       .insert({
+        ...(contentVersioningEnabledV2() ? { content_client_protocol: body.contentProtocolVersion === 2 ? 2 : 1 } : {}),
         ...(standaloneRunId ? { id: standaloneRunId } : {}),
         user_id:
           user.id,
@@ -462,6 +474,7 @@ export async function POST(
         ), startedAt);
       }
 
+      if (!await clientCanResumeVersion(admin,user.id,racedRun.id,body.contentProtocolVersion)) return refreshRequired();
       return withServerTiming(NextResponse.json({
         missionRunId:
           racedRun.id,
@@ -487,6 +500,7 @@ export async function POST(
       missionRunError ||
       !missionRun
     ) {
+      if (missionRunError?.message.includes("Reload mission client")) return refreshRequired();
       console.error(
         "Unable to create Mission run",
         missionRunError,
