@@ -2,6 +2,8 @@
 
 Travail local du 13 octobre 2026. **Migration non appliquée à Supabase ; catalogue actif non modifié.**
 
+**Actualisation après accord utilisateur :** la revue générale V2 et les 92 comparaisons sont approuvées sans réserve (« J'ai revu les questions c'est bon tu peux valider »), avec empreintes exactes dans `CULTURE_G_V2_HUMAN_APPROVAL.json`. La CLI Vercel est connectée à `titiduris-5419` et le projet `euresia` est confirmé. L’utilisateur choisit une recette Supabase éphémère GitHub Actions, sans branche facturée. `content-v2-browser.yml` prépare ce contrôle ; sa réussite reste requise. La preview protégée redirige encore vers le SSO, sans désactivation de protection. Les mentions de revue ou de connexion attendues plus bas décrivent l’état précédent et sont remplacées par cette actualisation. La PR reste Draft jusqu’aux contrôles techniques ; aucune publication n’a été effectuée.
+
 ## Architecture implémentée
 
 Les UUID d’interactions et de connaissances restent identiques. `interaction_versions_v2` conserve, par catalogue, l’énoncé, les options, le type, la difficulté, la solution privée et la correction. Les versions et présentations sont protégées contre UPDATE/DELETE. Les tables privées activent RLS et ne donnent aucun accès aux rôles navigateur.

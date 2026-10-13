@@ -1,16 +1,18 @@
-# Culture G V2 — 92 décisions de notation proposées
+# Culture G V2 — 92 décisions de notation
 
-Comparaison hors ligne avec la sauvegarde Supabase identifiée et vérifiée par SHA-256. Aucune écriture distante, aucune nouvelle réécriture. Ce rapport prépare la revue humaine ; il ne constitue pas une approbation ni une vérification nouvelle de chaque source.
+Comparaison hors ligne avec la sauvegarde Supabase identifiée et vérifiée par SHA-256. Aucune écriture distante, aucune nouvelle réécriture. Les contrôles de sources sont distingués de la revue humaine.
 
 75 changements de cible de réponse courte, une reformulation avec variante équivalente (externalité), un changement de cible QCM et 15 changements d’assertion accompagnés de changements de vérité. Les 15 cas ne sont pas tous une simple négation mot pour mot de la V1. Aucune différence n’est neutralisée en restaurant artificiellement une réponse.
 
-Les sources et corrections ci-dessous constituent la justification éditoriale existante, à contrôler individuellement. Le manifeste contient les options, variantes, corrections intégrales, résultats du correcteur entre versions et empreintes avant/après. Les 92 approbations sont actuellement nulles. Les contrôles factuels ciblés sont explicitement distingués des références non réouvertes.
+**Revue humaine validée par l’utilisateur le 2026-10-13**, sans réserve signalée : « J'ai revu les questions c'est bon tu peux valider ». Trace et empreintes dans [la validation humaine](CULTURE_G_V2_HUMAN_APPROVAL.json). Cet accord ne remplace pas les contrôles techniques de publication.
 
-Risque commun : corriger une question V1 avec une solution V2. Décision technique proposée : conserver des versions immuables, rattacher chaque parcours à son catalogue et ne recalculer aucun résultat historique.
+Le manifeste contient les options, variantes, corrections intégrales, résultats du correcteur entre versions et empreintes avant/après. Les contrôles factuels ciblés sont explicitement distingués des références non réouvertes.
+
+Risque commun : corriger une question V1 avec une solution V2. Décision : conserver des versions immuables, rattacher chaque parcours à son catalogue et ne recalculer aucun résultat historique.
 
 ## 1. angkor-ville-temples-hydraulique-short
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : À Angkor, quel type d’ouvrages gère l’eau, en plus des temples et des villes anciennes ?
 
@@ -28,7 +30,7 @@ Contrôle ciblé : Les ouvrages hydrauliques d’Angkor comprennent bassins, can
 
 ## 2. architecture-gothique-caracteristiques-reponse-courte
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Comment s’appelle le support extérieur qui reprend les poussées des voûtes d’une cathédrale gothique ?
 
@@ -48,7 +50,7 @@ Contrôle ciblé : Les églises gothiques possèdent des fenêtres en verre colo
 
 ## 3. arcs-voutes-architecture-romaine-reponse-courte
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Comment s’appelle la voûte formée par l’intersection de deux voûtes en berceau ?
 
@@ -66,7 +68,7 @@ Justification existante : Une voûte en berceau : sa forme prolonge celle d’un
 
 ## 4. art-conceptuel-idee-oeuvre-reponse-courte
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Quel courant artistique place l’idée ou le projet au centre de l’œuvre ?
 
@@ -85,7 +87,7 @@ Contrôle ciblé : Duchamp soumet l’urinoir Fontaine sous un pseudonyme en avr
 
 ## 5. chanson-de-geste-roland-reponse-courte
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Quel empereur Roland sert-il dans La Chanson de Roland ?
 
@@ -102,7 +104,7 @@ Justification existante : Une chanson de geste : un long poème qui raconte des 
 
 ## 6. clair-obscur-peinture-baroque-reponse-courte
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Comment s’appelle la technique qui donne du volume aux formes en jouant sur la lumière et l’ombre ?
 
@@ -122,7 +124,7 @@ Contrôle ciblé : Caravage emploie des contrastes de lumière et d’ombre pour
 
 ## 7. composantes-opera-reponse-courte
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : À l’opéra, comment s’appelle le chant proche de la parole qui fait souvent avancer l’action ?
 
@@ -140,7 +142,7 @@ Justification existante : Un air, ou une aria. À la différence du récitatif, 
 
 ## 8. grande-mosquee-djenne-architecture-terre-short
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : De quel matériau sont faites les briques de la Grande Mosquée de Djenné ?
 
@@ -156,7 +158,7 @@ Justification existante : Au Mali. Cette mosquée est l’un des exemples les pl
 
 ## 9. impressionnisme-mouvement-short
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Quel mouvement pictural du XIXe siècle est notamment associé à Monet, Renoir, Morisot et Pissarro ?
 
@@ -174,7 +176,7 @@ Contrôle ciblé : Impression, soleil levant est une œuvre de Claude Monet lié
 
 ## 10. mahabharata-epopee-indienne-reponse-courte
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Comment s’appelle le dialogue entre Arjuna et Krishna intégré au Mahabharata ?
 
@@ -192,7 +194,7 @@ Justification existante : À l’Inde. Ce récit ancien occupe une place majeure
 
 ## 11. ordres-architecturaux-grecs-reponse-courte
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Quel ordre architectural grec possède un chapiteau à volutes ?
 
@@ -210,7 +212,7 @@ Justification existante : L’ordre dorique. Il est plus simple dans sa décorat
 
 ## 12. periodes-musique-classique-reponse-courte
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Les dates qui séparent les périodes de la musique classique occidentale sont-elles strictes ou conventionnelles ?
 
@@ -230,7 +232,7 @@ Contrôle ciblé : Le Metropolitan Opera identifie Mozart comme compositeur de L
 
 ## 13. racines-blues-histoire-musicale-reponse-courte
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Dans quel pays le blues s’est-il développé au sein de communautés afro-américaines du Sud ?
 
@@ -248,7 +250,7 @@ Justification existante : Le jazz. Il partage certaines racines et pratiques mus
 
 ## 14. surrealisme-inconscient-reponse-courte
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Quel mouvement artistique explore notamment les rêves et l’automatisme ?
 
@@ -266,7 +268,7 @@ Justification existante : L’automatisme, notamment l’écriture automatique, 
 
 ## 15. theatre-nogaku-noh-kyogen-short
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Quel nom désigne la forme comique et dialoguée associée au Nô dans le nôgaku ?
 
@@ -282,7 +284,7 @@ Justification existante : Au Japon. Ces traditions théâtrales y sont transmise
 
 ## 16. toy-story-animation-ordinateur
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Quel type d'animation a été utilisé pour réaliser entièrement Toy Story ?
 
@@ -300,7 +302,7 @@ Contrôle ciblé : Pixar présente Toy Story comme son long métrage de 1995 ré
 
 ## 17. unesco-protection-patrimoine-reponse-courte
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : En quelle année la Convention du patrimoine mondial est-elle adoptée ?
 
@@ -318,7 +320,7 @@ Métadonnée corrigée avec accord explicite de l’utilisateur le 13 octobre : 
 
 ## 18. wayang-theatre-ombres-indonesie-short
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Quel ensemble musical accompagne traditionnellement le théâtre wayang ?
 
@@ -334,7 +336,7 @@ Justification existante : En Indonésie, notamment sur les îles de Java et de B
 
 ## 19. actions-obligations-differences-reponse-courte
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Comment appelle-t-on un titre financier qui donne une part de propriété dans une entreprise ?
 
@@ -352,7 +354,7 @@ Justification existante : C’est une obligation. Contrairement à une action, e
 
 ## 20. avantage-comparatif-specialisation-reponse-courte
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Pour produire un tissu, A renonce à 2 unités de blé et B à 4. Quel pays a l’avantage comparatif ?
 
@@ -368,7 +370,7 @@ Justification existante : C’est l’avantage comparatif : on compare les coût
 
 ## 21. chomage-structurel-conjoncturel-reponse-courte
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Comment appelle-t-on le chômage principalement lié aux variations de l’activité économique ?
 
@@ -384,7 +386,7 @@ Justification existante : Cela peut relever du chômage structurel, lié à des 
 
 ## 22. cout-opportunite-meilleure-alternative-short
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Dans le calcul du coût d’opportunité, quelle alternative faut-il considérer ?
 
@@ -400,7 +402,7 @@ Justification existante : C’est le coût d’opportunité : choisir une possib
 
 ## 23. croissance-extensive-intensive-reponse-courte
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Comment appelle-t-on la croissance fondée sur une utilisation plus efficace du travail et du capital ?
 
@@ -416,7 +418,7 @@ Justification existante : C’est la croissance extensive, à la différence de 
 
 ## 24. cycle-economique-recession-reponse-courte
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Quel nom donne-t-on à la phase d’augmentation de l’activité dans un cycle économique ?
 
@@ -432,7 +434,7 @@ Justification existante : Une récession. Elle peut s’accompagner d’une bais
 
 ## 25. deficit-public-dette-publique-reponse-courte
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : La dette publique représente-t-elle un stock ou un flux ?
 
@@ -448,7 +450,7 @@ Justification existante : C’est la dette publique : contrairement au déficit 
 
 ## 26. externalite-effet-hors-marche-short
 
-Classification : `EQUIVALENT_VARIANT_WITH_REFRAMING`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `EQUIVALENT_VARIANT_WITH_REFRAMING`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Dans le prix de marché, quel type d’effet sur les tiers n’est pas pris en compte dans une externalité ?
 
@@ -466,7 +468,7 @@ Point à résoudre : Le terme « effet externe » reste accepté en V2, mais le 
 
 ## 27. impots-directs-indirects-reponse-courte
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : À quelle catégorie d’impôts appartient la TVA ?
 
@@ -482,7 +484,7 @@ Justification existante : C’est un impôt direct, calculé sur les revenus du 
 
 ## 28. inflation-mesure-pouvoir-achat-reponse-courte
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Quel nom donne-t-on à une hausse générale et durable des prix ?
 
@@ -498,7 +500,7 @@ Justification existante : Votre pouvoir d’achat : avec la même somme, vous po
 
 ## 29. mecanismes-panique-bancaire-reponse-courte
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Quel phénomène se produit quand de nombreux clients cherchent à retirer leur argent d’une banque en même temps ?
 
@@ -516,7 +518,7 @@ Justification existante : C’est la garantie des dépôts : elle vise à proté
 
 ## 30. monnaie-trois-fonctions-short
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Quelle fonction de la monnaie utilise-t-on quand on la conserve pour plus tard ?
 
@@ -532,7 +534,7 @@ Justification existante : C’est l’épargne : vous gardez de l’argent pour 
 
 ## 31. offre-demande-travail-reponse-courte
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Qui représente l’offre de travail : les travailleurs ou les employeurs ?
 
@@ -548,7 +550,7 @@ Justification existante : Ce sont les employeurs : entreprises, associations ou 
 
 ## 32. pret-taux-fixe-fonctionnement-reponse-courte
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Comment appelle-t-on un taux de prêt qui ne change pas pendant la période convenue ?
 
@@ -564,7 +566,7 @@ Justification existante : C’est une mensualité. Elle comprend généralement 
 
 ## 33. progres-technique-productivite-reponse-courte
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Comment appelle-t-on l’indicateur qui rapporte la production aux facteurs utilisés ?
 
@@ -582,7 +584,7 @@ Justification existante : C’est une innovation. Une nouvelle machine, un proc�
 
 ## 34. risque-diversification-portefeuille-reponse-courte
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Comment appelle-t-on la répartition des investissements entre plusieurs actifs pour limiter la dépendance à un seul ?
 
@@ -600,7 +602,7 @@ Justification existante : C’est le risque de marché : diversifier les placeme
 
 ## 35. salaire-brut-net-cout-travail-reponse-courte
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Comment appelle-t-on le salaire avant déduction des cotisations salariales ?
 
@@ -618,7 +620,7 @@ Justification existante : C’est le coût du travail : pour l’employeur, il d
 
 ## 36. agriculture-intensive-agroecologie-vrai-faux
 
-Classification : `LOGICAL_INVERSION_WITH_CHANGED_ASSERTION`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `LOGICAL_INVERSION_WITH_CHANGED_ASSERTION`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : L’agroécologie s’appuie sur les principes de l’écologie pour les appliquer à l’agriculture.
 
@@ -636,7 +638,7 @@ Contrôle ciblé : L’agroécologie intègre dimensions écologiques et sociale
 
 ## 37. agriculture-intensive-agroecologie-reponse-courte
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Comment appelle-t-on l’approche qui applique les principes de l’écologie à l’agriculture ?
 
@@ -654,7 +656,7 @@ Contrôle ciblé : L’agroécologie intègre dimensions écologiques et sociale
 
 ## 38. bassin-versant-exutoire-commun-short
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Comment appelle-t-on le territoire dont les eaux de ruissellement rejoignent le même point de sortie ?
 
@@ -670,7 +672,7 @@ Justification existante : La ligne de partage des eaux. La pluie qui tombe de ch
 
 ## 39. climat-meteo-difference-vrai-faux
 
-Classification : `LOGICAL_INVERSION_WITH_CHANGED_ASSERTION`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `LOGICAL_INVERSION_WITH_CHANGED_ASSERTION`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : La météo décrit l’état de l’atmosphère à court terme.
 
@@ -690,7 +692,7 @@ Contrôle ciblé : Le changement climatique concerne l’évolution durable des 
 
 ## 40. climat-meteo-difference-reponse-courte
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Comment appelle-t-on l’état de l’atmosphère à court terme, par opposition au climat ?
 
@@ -708,7 +710,7 @@ Justification existante : Sur 30 ans. Cette durée permet de comparer des tendan
 
 ## 41. conteneurisation-commerce-mondial-vrai-faux
 
-Classification : `LOGICAL_INVERSION_WITH_CHANGED_ASSERTION`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `LOGICAL_INVERSION_WITH_CHANGED_ASSERTION`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Un conteneur facilite le passage des marchandises d’un mode de transport à un autre.
 
@@ -726,7 +728,7 @@ Contrôle ciblé : Le conteneur débarqué peut être chargé sur un camion ou t
 
 ## 42. conteneurisation-commerce-mondial-reponse-courte
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Comment appelle-t-on l’usage d’unités de chargement standard pour transférer les marchandises entre navire, train et camion ?
 
@@ -744,7 +746,7 @@ Contrôle ciblé : Le conteneur débarqué peut être chargé sur un camion ou t
 
 ## 43. courants-marins-thermohaline-reponse-courte
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Quel nom porte un grand système de courants océaniques tournants ?
 
@@ -760,7 +762,7 @@ Justification existante : Le vent. Il pousse les eaux superficielles et contribu
 
 ## 44. desertification-causes-consequences-vrai-faux
 
-Classification : `LOGICAL_INVERSION_WITH_CHANGED_ASSERTION`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `LOGICAL_INVERSION_WITH_CHANGED_ASSERTION`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : La désertification touche les terres des zones sèches.
 
@@ -778,7 +780,7 @@ Contrôle ciblé : Dégradation des terres arides, semi-arides et subhumides sè
 
 ## 45. desertification-causes-consequences-reponse-courte
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Quel nom désigne la dégradation des terres dans les zones arides, semi-arides et subhumides sèches ?
 
@@ -796,7 +798,7 @@ Contrôle ciblé : Dégradation des terres arides, semi-arides et subhumides sè
 
 ## 46. energie-renouvelable-mix-energetique-qcm
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Comment appelle-t-on la répartition des sources d’énergie utilisées par un territoire ?
 
@@ -818,7 +820,7 @@ Contrôle ciblé : Le mix concerne l’ensemble des sources d’énergie, compre
 
 ## 47. energie-renouvelable-mix-energetique-vrai-faux
 
-Classification : `LOGICAL_INVERSION_WITH_CHANGED_ASSERTION`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `LOGICAL_INVERSION_WITH_CHANGED_ASSERTION`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Le mix énergétique décrit la répartition des sources utilisées pour répondre aux besoins énergétiques d’un territoire.
 
@@ -837,7 +839,7 @@ Contrôle ciblé : Le mix concerne l’ensemble des sources d’énergie, compre
 
 ## 48. fleuves-transfrontaliers-enjeux-vrai-faux
 
-Classification : `LOGICAL_INVERSION_WITH_CHANGED_ASSERTION`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `LOGICAL_INVERSION_WITH_CHANGED_ASSERTION`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Les aménagements en amont peuvent modifier la quantité et la qualité de l’eau en aval.
 
@@ -855,7 +857,7 @@ Justification existante : Faux. La coopération internationale prévoit notammen
 
 ## 49. forets-deforestation-fragmentation-vrai-faux
 
-Classification : `LOGICAL_INVERSION_WITH_CHANGED_ASSERTION`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `LOGICAL_INVERSION_WITH_CHANGED_ASSERTION`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : La fragmentation divise les habitats forestiers en parcelles isolées.
 
@@ -871,7 +873,7 @@ Justification existante : Faux. Des morceaux de forêt subsistent, mais ils sont
 
 ## 50. forets-deforestation-fragmentation-reponse-courte
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Comment appelle-t-on la division d’une forêt en parcelles isolées ?
 
@@ -887,7 +889,7 @@ Justification existante : La déforestation. Elle ne doit pas être confondue av
 
 ## 51. frontieres-etats-trace-fonctions-reponse-courte
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Quel nom donne-t-on à la limite entre des territoires soumis à des autorités politiques différentes ?
 
@@ -903,7 +905,7 @@ Justification existante : Un passeport. Les exigences varient selon les pays et 
 
 ## 52. inegalites-territoriales-acces-services-reponse-courte
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Quel adjectif désigne les inégalités d’accès aux services liées au lieu de vie ?
 
@@ -919,7 +921,7 @@ Justification existante : Un désert médical. L’expression désigne les terri
 
 ## 53. latitude-longitude-coordonnees-vrai-faux
 
-Classification : `LOGICAL_INVERSION_WITH_CHANGED_ASSERTION`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `LOGICAL_INVERSION_WITH_CHANGED_ASSERTION`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : La latitude est mesurée depuis l’équateur.
 
@@ -935,7 +937,7 @@ Justification existante : Faux. Il correspond à zéro degré de longitude ; la 
 
 ## 54. latitude-longitude-coordonnees-reponse-courte
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Comment s’appelle la coordonnée qui situe un point au nord ou au sud de l’équateur ?
 
@@ -951,7 +953,7 @@ Justification existante : Le méridien de Greenwich, qui correspond à 0° de lo
 
 ## 55. projection-mercator-distortions-vrai-faux
 
-Classification : `LOGICAL_INVERSION_WITH_CHANGED_ASSERTION`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `LOGICAL_INVERSION_WITH_CHANGED_ASSERTION`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : La projection de Mercator conserve les angles localement.
 
@@ -969,7 +971,7 @@ Contrôle ciblé : Mercator conserve localement les angles ; ses superficies se 
 
 ## 56. projection-mercator-distortions-reponse-courte
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Comment s’appelle la projection qui conserve localement les angles mais agrandit les surfaces près des pôles ?
 
@@ -987,7 +989,7 @@ Contrôle ciblé : Mercator conserve localement les angles ; ses superficies se 
 
 ## 57. risques-naturels-vulnerabilite-vrai-faux
 
-Classification : `LOGICAL_INVERSION_WITH_CHANGED_ASSERTION`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `LOGICAL_INVERSION_WITH_CHANGED_ASSERTION`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Dans l’analyse du risque, l’aléa est le phénomène potentiellement dangereux.
 
@@ -1007,7 +1009,7 @@ Contrôle ciblé : La vulnérabilité dépend de facteurs physiques, sociaux, é
 
 ## 58. risques-naturels-vulnerabilite-reponse-courte
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Quel terme désigne un phénomène potentiellement dangereux, comme un séisme, dans l’analyse du risque ?
 
@@ -1027,7 +1029,7 @@ Contrôle ciblé : L’exposition est la présence de personnes ou de biens dans
 
 ## 59. abolition-esclavage-atlantique-reponse-courte
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Comment appelle-t-on la révolution de Saint-Domingue qui a combattu l’esclavage ?
 
@@ -1043,7 +1045,7 @@ Justification existante : Haïti devient indépendant en 1804, au terme d’une 
 
 ## 60. alexandre-grand-conquetes-heritage-reponse-courte
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : En 336 avant notre ère, de quel royaume Alexandre le Grand devient-il roi ?
 
@@ -1061,7 +1063,7 @@ Justification existante : L’Empire perse, dont la conquête a profondément tr
 
 ## 61. chute-empire-romain-occident-reponse-courte
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Qui dépose Romulus Augustule en 476 ?
 
@@ -1079,7 +1081,7 @@ Justification existante : 476, l’année où Romulus Augustule est déposé. La
 
 ## 62. construction-europeenne-etapes-reponse-courte
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Comment s’appelle le traité qui crée l’Union européenne lors de son entrée en vigueur en 1993 ?
 
@@ -1095,7 +1097,7 @@ Justification existante : Les traités de Rome ont fondé la CEE en 1957, une é
 
 ## 63. decolonisation-independance-processus-reponse-courte
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Comment appelle-t-on le processus par lequel des territoires colonisés obtiennent leur indépendance ?
 
@@ -1112,7 +1114,7 @@ Justification existante : L’Inde. Son indépendance s’accompagne de la parti
 
 ## 64. democratie-athenienne-limites-reponse-courte
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : La démocratie athénienne classique était-elle directe ou représentative pour ses citoyens ?
 
@@ -1130,7 +1132,7 @@ Justification existante : Les femmes, les personnes esclavisées et les étrange
 
 ## 65. empire-byzantin-constantinople-reponse-courte
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Sous Constantin, quelle ville devient une capitale impériale en 330 ?
 
@@ -1148,7 +1150,7 @@ Justification existante : Constantin, ou Constantin Ier. La ville est inaugurée
 
 ## 66. guerre-froide-blocs-crises-reponse-courte
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Comment appelle-t-on le mouvement des pays cherchant leur autonomie face aux deux blocs de la guerre froide ?
 
@@ -1166,7 +1168,7 @@ Justification existante : L’Union soviétique, ou URSS. La rivalité entre ces
 
 ## 67. guerres-mediques-grece-perse-reponse-courte
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Comment s’appelle la bataille navale remportée par les Grecs contre les Perses en 480 avant notre ère ?
 
@@ -1184,7 +1186,7 @@ Justification existante : L’Empire perse. Ses souverains Darius Ier puis Xerx�
 
 ## 68. guerres-religion-france-reponse-courte
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Comment s’appelle l’édit de 1598 qui accorde des droits limités aux protestants en France ?
 
@@ -1201,7 +1203,7 @@ Justification existante : Henri IV. Ancien protestant converti au catholicisme, 
 
 ## 69. haiti-independance-1804-short
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Dans quelle ville l’indépendance d’Haïti est-elle proclamée le 1er janvier 1804 ?
 
@@ -1218,7 +1220,7 @@ Justification existante : Haïti. Son indépendance marque une victoire historiq
 
 ## 70. nalanda-transmission-savoir-asie-short
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Pendant environ combien de temps Nalanda a-t-elle assuré une transmission organisée du savoir ?
 
@@ -1234,7 +1236,7 @@ Justification existante : En Inde, dans l’État du Bihar. Ce centre d’enseig
 
 ## 71. pax-romana-empire-reponse-courte
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Comment décrit-on la Pax Romana : stabilité relative ou absence totale de violence ?
 
@@ -1253,7 +1255,7 @@ Justification existante : Auguste. Son accession au pouvoir marque la fin des gu
 
 ## 72. premiere-guerre-mondiale-guerre-totale-reponse-courte
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Quel terme désigne une guerre qui mobilise largement les armées, les civils et l’économie ?
 
@@ -1270,7 +1272,7 @@ Justification existante : Les poilus. Ce surnom reste associé aux hommes qui on
 
 ## 73. renaissance-humanisme-imprimerie-reponse-courte
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Comment s’appelle le courant de la Renaissance qui encourage l’étude critique des textes ?
 
@@ -1287,7 +1289,7 @@ Justification existante : L’Italie. Plusieurs cités italiennes jouent un rôl
 
 ## 74. republique-romaine-institutions-reponse-courte
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Quel nom portent les plus hauts magistrats ordinaires de la République romaine ?
 
@@ -1305,7 +1307,7 @@ Justification existante : Le Sénat. Son influence est considérable, même si l
 
 ## 75. revolution-industrielle-charbon-usine-reponse-courte
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Quelle machine emblématique de la première industrialisation fonctionne grâce à la vapeur ?
 
@@ -1321,7 +1323,7 @@ Justification existante : Le charbon était une source d’énergie majeure au d
 
 ## 76. routes-soie-echanges-eurasiens-short
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Pourquoi le pluriel « routes de la soie » est-il plus juste que l’idée d’une route unique ?
 
@@ -1337,7 +1339,7 @@ Justification existante : La Chine. Ce tissu précieux devient l’un des produi
 
 ## 77. traite-versailles-ordre-europeen-reponse-courte
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Quel traité fixe en 1919 les conditions de paix imposées à l’Allemagne ?
 
@@ -1355,7 +1357,7 @@ Justification existante : La Société des Nations, ou SDN. Elle cherche à orga
 
 ## 78. administration-prefet-maire-reponse-courte
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Quel représentant de l’État vérifie notamment la légalité des actes des collectivités locales en France ?
 
@@ -1374,7 +1376,7 @@ Justification existante : Le maire. Il gère la commune sous les contrôles pré
 
 ## 79. chef-etat-chef-gouvernement-vrai-faux
 
-Classification : `LOGICAL_INVERSION_WITH_CHANGED_ASSERTION`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `LOGICAL_INVERSION_WITH_CHANGED_ASSERTION`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Le chef du gouvernement dirige généralement l’action gouvernementale.
 
@@ -1393,7 +1395,7 @@ Contrôle ciblé : L’article 21 attribue la direction de l’action du Gouvern
 
 ## 80. chef-etat-chef-gouvernement-reponse-courte
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Comment appelle-t-on celui qui dirige généralement le gouvernement, quand ce rôle est distinct de celui du chef de l’État ?
 
@@ -1412,7 +1414,7 @@ Contrôle ciblé : L’article 21 attribue la direction de l’action du Gouvern
 
 ## 81. collectivites-territoriales-competences-vrai-faux
 
-Classification : `LOGICAL_INVERSION_WITH_CHANGED_ASSERTION`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `LOGICAL_INVERSION_WITH_CHANGED_ASSERTION`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Les compétences des collectivités territoriales françaises sont définies par la loi.
 
@@ -1431,7 +1433,7 @@ Contrôle ciblé : Le CCAS intervient dans l’action sociale communale, qui n�
 
 ## 82. collectivites-territoriales-competences-reponse-courte
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : En France, quelle collectivité exerce notamment des compétences importantes dans l’aide sociale ?
 
@@ -1450,7 +1452,7 @@ Contrôle ciblé : Le CCAS intervient dans l’action sociale communale, qui n�
 
 ## 83. constitution-suprematie-normes-reponse-courte
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Comment s’appelle le texte qui organise les pouvoirs publics au sommet de la hiérarchie des normes internes ?
 
@@ -1470,7 +1472,7 @@ Justification existante : La Déclaration des droits de l’homme et du citoyen.
 
 ## 84. corruption-transparence-integrite-publique-reponse-courte
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Quel nom désigne l’abus d’une fonction confiée pour obtenir un avantage auquel on n’a pas droit ?
 
@@ -1486,7 +1488,7 @@ Justification existante : Transparency International. Son indice porte sur la pe
 
 ## 85. decentralisation-deconcentration-vrai-faux
 
-Classification : `LOGICAL_INVERSION_WITH_CHANGED_ASSERTION`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `LOGICAL_INVERSION_WITH_CHANGED_ASSERTION`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : La décentralisation confie des compétences à des collectivités distinctes de l’État.
 
@@ -1505,7 +1507,7 @@ Justification existante : Faux. La déconcentration répartit les décisions au 
 
 ## 86. decentralisation-deconcentration-reponse-courte
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Quel mécanisme donne des compétences à des collectivités territoriales autonomes ?
 
@@ -1524,7 +1526,7 @@ Justification existante : La déconcentration. Les décisions restent prises au 
 
 ## 87. democratie-representative-principes-vrai-faux
 
-Classification : `LOGICAL_INVERSION_WITH_CHANGED_ASSERTION`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `LOGICAL_INVERSION_WITH_CHANGED_ASSERTION`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Dans une démocratie représentative, les citoyens élisent des représentants pour prendre les décisions publiques.
 
@@ -1541,7 +1543,7 @@ Justification existante : Faux. Ils peuvent aussi s’exprimer, se mobiliser, pa
 
 ## 88. democratie-representative-principes-reponse-courte
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Comment appelle-t-on la démocratie où les citoyens élisent des représentants pour décider en leur nom ?
 
@@ -1558,7 +1560,7 @@ Justification existante : Les élections. Le vote permet de désigner les repré
 
 ## 89. droit-international-traite-coutume-vrai-faux
 
-Classification : `LOGICAL_INVERSION_WITH_CHANGED_ASSERTION`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `LOGICAL_INVERSION_WITH_CHANGED_ASSERTION`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Les traités sont des accords écrits régis par le droit international.
 
@@ -1577,7 +1579,7 @@ Contrôle ciblé : L’article 38 vise notamment les traités et la pratique gé
 
 ## 90. droit-international-traite-coutume-reponse-courte
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Comment appelle-t-on une pratique générale acceptée comme une règle de droit international ?
 
@@ -1596,7 +1598,7 @@ Contrôle ciblé : L’article 38 vise notamment les traités et la pratique gé
 
 ## 91. etat-de-droit-principes-reponse-courte
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Comment appelle-t-on le principe qui soumet aussi les pouvoirs publics au droit ?
 
@@ -1614,7 +1616,7 @@ Justification existante : La sécurité juridique. Elle exige notamment des règ
 
 ## 92. catalyseur-voie-reactionnelle-alternative-short
 
-Classification : `INTENTIONAL_TARGET_CHANGE`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**
+Classification : `INTENTIONAL_TARGET_CHANGE`. Décision : nouvelle version uniquement. **Revue humaine validée.**
 
 V1 : Comment appelle-t-on la voie alternative qu’un catalyseur permet à une réaction d’emprunter ?
 

@@ -1,5 +1,7 @@
 # Eurésia — Suivi Culture G V2
 
+**Actualisation du 13 octobre après accord :** revue humaine générale V2 et 92 comparaisons approuvées sans réserve, liées aux empreintes dans `CULTURE_G_V2_HUMAN_APPROVAL.json`. Connexion CLI Vercel `titiduris-5419` confirmée, projet `euresia` vérifié. L’utilisateur choisit une recette isolée GitHub Actions sans branche Supabase facturée. La PR reste Draft pendant cette recette ; aucune écriture Supabase ou publication n’a eu lieu. Les mentions d’approbation ou de connexion absentes ci-dessous décrivent l’étape précédente.
+
 État du **13 octobre 2026**, après reprise du commit `bb73a44ba84e0a91b2dee4744ebfc5d4e241c992`. Réécriture achevée à `6cc8b45` ; correction de métadonnée UNESCO autorisée dans `545681c`. Branche `content/culture-g-editorial-v2`, PR #64. **Catalogue entièrement couvert côté Git ; versionnement préparé et testé ; publication bloquée par la revue et la recette.**
 
 Les reprises sont préparées et vérifiées avec assistance IA. L’utilisateur a confirmé que la revue humaine n’a pas encore eu lieu. Les anciens statuts `editorial_review.approved` ne constituent pas cette revue. La PR reste Draft.

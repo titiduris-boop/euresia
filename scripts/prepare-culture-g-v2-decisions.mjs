@@ -1,6 +1,6 @@
 // Offline evidence only. Never connects to a database or changes content.
 import assert from 'node:assert/strict';
-import {readFileSync,writeFileSync} from 'node:fs';
+import {readFileSync,writeFileSync,existsSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 import {loadContentCatalog} from './content/catalog-v2.mjs';
 import {gradeShortAnswer} from '../lib/learning/answer-validation-v1.ts';
@@ -30,12 +30,17 @@ const records=dry.conflicts.map((conflict,index)=>{
   metadataDecision:q.slug==='unesco-protection-patrimoine-reponse-courte'?read('docs/editorial/CULTURE_G_V2_APPROVED_GRADING_METADATA.json').decisions[0]:null,
   issues:q.slug==='externalite-effet-hors-marche-short'?['Le terme « effet externe » reste accepté en V2, mais le pluriel historique « les effets externes » ne l’est plus. Cas de reformulation équivalente avec une variation des réponses admises, à examiner humainement.']:[]};
 });
-const manifest={schemaVersion:1,status:'PROPOSED_REQUIRES_HUMAN_REVIEW',snapshotSha256:dry.backup.sha256,catalogSha256:hash(JSON.stringify(catalog)),counts:{total:92,shortAnswer:76,trueFalse:15,qcm:1},records};
+const comparisonSha256=hash(JSON.stringify(records.map(r=>({slug:r.slug,beforeSha256:r.beforeSha256,afterSha256:r.afterSha256})).sort((a,b)=>a.slug.localeCompare(b.slug))));
+const approvalFile='docs/editorial/CULTURE_G_V2_HUMAN_APPROVAL.json';
+const approval=existsSync(approvalFile)?read(approvalFile):null;
+const approved=approval?.approved===true&&approval.catalogSha256===hash(JSON.stringify(catalog))&&approval.comparisonSha256===comparisonSha256;
+if(approved)for(const r of records)r.humanApproval={approvedBy:approval.approvedBy,reviewDate:approval.reviewDate,reference:approvalFile};
+const manifest={schemaVersion:1,status:approved?'HUMAN_APPROVED_TECHNICAL_RELEASE_GATES_PENDING':'PROPOSED_REQUIRES_HUMAN_REVIEW',comparisonSha256,snapshotSha256:dry.backup.sha256,catalogSha256:hash(JSON.stringify(catalog)),counts:{total:92,shortAnswer:76,trueFalse:15,qcm:1},records};
 writeFileSync('docs/editorial/CULTURE_G_V2_GRADING_DECISIONS.json',JSON.stringify(manifest,null,2)+'\n');
 const answer=v=>JSON.stringify(v.solutionPayload);
-const report=['# Culture G V2 — 92 décisions de notation proposées','','Comparaison hors ligne avec la sauvegarde Supabase identifiée et vérifiée par SHA-256. Aucune écriture distante, aucune nouvelle réécriture. Ce rapport prépare la revue humaine ; il ne constitue pas une approbation ni une vérification nouvelle de chaque source.','','75 changements de cible de réponse courte, une reformulation avec variante équivalente (externalité), un changement de cible QCM et 15 changements d’assertion accompagnés de changements de vérité. Les 15 cas ne sont pas tous une simple négation mot pour mot de la V1. Aucune différence n’est neutralisée en restaurant artificiellement une réponse.','','Les sources et corrections ci-dessous constituent la justification éditoriale existante, à contrôler individuellement. Le manifeste contient les options, variantes, corrections intégrales, résultats du correcteur entre versions et empreintes avant/après. Les 92 approbations sont actuellement nulles. Les contrôles factuels ciblés sont explicitement distingués des références non réouvertes.','','Risque commun : corriger une question V1 avec une solution V2. Décision technique proposée : conserver des versions immuables, rattacher chaque parcours à son catalogue et ne recalculer aucun résultat historique.',''];
+const report=['# Culture G V2 — 92 décisions de notation','','Comparaison hors ligne avec la sauvegarde Supabase identifiée et vérifiée par SHA-256. Aucune écriture distante, aucune nouvelle réécriture. Les contrôles de sources sont distingués de la revue humaine.','','75 changements de cible de réponse courte, une reformulation avec variante équivalente (externalité), un changement de cible QCM et 15 changements d’assertion accompagnés de changements de vérité. Les 15 cas ne sont pas tous une simple négation mot pour mot de la V1. Aucune différence n’est neutralisée en restaurant artificiellement une réponse.','',approved?`**Revue humaine validée par l’utilisateur le ${approval.reviewDate}**, sans réserve signalée : « ${approval.approvalText} ». Trace et empreintes dans [la validation humaine](CULTURE_G_V2_HUMAN_APPROVAL.json). Cet accord ne remplace pas les contrôles techniques de publication.`:'**Revue humaine encore requise.** Aucune approbation inventée.','','Le manifeste contient les options, variantes, corrections intégrales, résultats du correcteur entre versions et empreintes avant/après. Les contrôles factuels ciblés sont explicitement distingués des références non réouvertes.','','Risque commun : corriger une question V1 avec une solution V2. Décision : conserver des versions immuables, rattacher chaque parcours à son catalogue et ne recalculer aucun résultat historique.',''];
 for(const r of records){
- report.push(`## ${r.number}. ${r.slug}`,'',`Classification : \`${r.category}\`. Décision proposée : nouvelle version uniquement. **Revue humaine requise.**`,'',`V1 : ${r.before.prompt}`,'',`Solution V1 : \`${answer(r.before)}\`.`,``, `V2 : ${r.after.prompt}`,'',`Solution V2 : \`${answer(r.after)}\`.`, '');
+ report.push(`## ${r.number}. ${r.slug}`,'',`Classification : \`${r.category}\`. Décision : nouvelle version uniquement. **${approved?'Revue humaine validée.':'Revue humaine requise.'}**`,'',`V1 : ${r.before.prompt}`,'',`Solution V1 : \`${answer(r.before)}\`.`,``, `V2 : ${r.after.prompt}`,'',`Solution V2 : \`${answer(r.after)}\`.`, '');
  if(r.before.type==='qcm')report.push(`Options V1 : \`${JSON.stringify(r.before.publicPayload)}\`.`,`Options V2 : \`${JSON.stringify(r.after.publicPayload)}\`.`, '');
  report.push(`Justification existante : ${r.factualRationale}`,'',...r.sources.map(s=>`- [${s.title}](${s.url})`),'');
  for(const check of r.verifiedSources)report.push(`Contrôle ciblé : ${check.finding} [Source](${check.url}). Méthode : ${check.method}.`,'');
@@ -43,4 +48,4 @@ for(const r of records){
  if(r.metadataDecision)report.push('Métadonnée corrigée avec accord explicite de l’utilisateur le 13 octobre : `answer_kind: date` → `name`, sans changement des variantes. Cet accord porte uniquement sur cette métadonnée.','');
 }
 writeFileSync('docs/editorial/CULTURE_G_V2_GRADING_DECISIONS.md',report.join('\n')+'\n');
-console.log('92 exact before/after decisions prepared; approvals absent; no content or remote mutation.');
+console.log(`92 exact before/after decisions prepared; human approvals: ${approved?92:0}; no content or remote mutation.`);

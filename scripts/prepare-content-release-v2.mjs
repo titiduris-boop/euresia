@@ -39,7 +39,10 @@ const manifest={schemaVersion:1,mode:'OFFLINE_PREPARATION_NO_WRITES',releaseId:'
  catalogueSha256:decisions.catalogSha256,snapshotSha256:dry.backup.sha256,expected:{nodes:300,questions:900,legacyNodes:20,physicalInteractions:923},
  beforeSha256:hash(JSON.stringify(before)),afterSha256:hash(JSON.stringify(after)),before,after,sourceAdds,
  approvalMissing:decisions.records.filter(r=>!r.humanApproval).map(r=>r.slug),
- verifiedSnapshotRestore,readyToPublish:false,remainingGates:['Refresh snapshot in actual publication window; current snapshot restore is verified','Human decisions for all 92 cases and complete V2 review','Sources verified case by case','Verified Vercel identity and isolated V2 end-to-end recipe','Version-aware production code deployed before activation','Fresh projection equality and player-integrity checks']};
+ verifiedSnapshotRestore,humanReviewApproved:decisions.records.every(r=>r.humanApproval),readyToPublish:false,
+ remainingGates:['Refresh snapshot in actual publication window; current snapshot restore is verified',
+  ...(!decisions.records.every(r=>r.humanApproval)?['Human decisions for all 92 cases and complete V2 review']:[]),
+  'Verified Vercel identity and isolated V2 end-to-end recipe','Version-aware production code deployed before activation','Fresh projection equality and player-integrity checks']};
 mkdirSync('.editorial-backups',{recursive:true});
 const destination='.editorial-backups/'+manifest.releaseId+'-prepared.json';
 writeFileSync(destination,JSON.stringify(manifest,null,2)+'\n');

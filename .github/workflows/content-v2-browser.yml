@@ -1,0 +1,41 @@
+name: Content V2 isolated browser
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'scripts/*content*e2e*'
+      - '.github/workflows/content-v2-browser.yml'
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci
+      - run: node scripts/prepare-content-e2e-v2.mjs --configure
+      - name: Start isolated Supabase (credentials suppressed)
+        run: |
+          mkdir -p .editorial-backups
+          npx supabase start --workdir .editorial-backups/e2e-stack --exclude studio,postgres-meta,logflare,vector,edge-runtime,imgproxy,storage-api,realtime,supavisor > .editorial-backups/e2e-start.log 2>&1
+      - run: node scripts/prepare-content-e2e-v2.mjs
+      - run: npx playwright install --with-deps chromium
+      - run: npm run build
+      - name: Run actual browser against isolated V2
+        run: |
+          npm run start -- --hostname 127.0.0.1 > .editorial-backups/e2e-next.log 2>&1 &
+          node scripts/test-content-e2e-v2.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: content-v2-browser-proof
+          path: .editorial-backups/e2e-proof/
+          if-no-files-found: ignore
+          retention-days: 7
+      - name: Stop isolated database
+        if: always()
+        run: npx supabase stop --workdir .editorial-backups/e2e-stack --no-backup
