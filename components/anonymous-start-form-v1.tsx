@@ -2,7 +2,7 @@
 
 import { useRef, useState, type FormEvent } from "react";
 import Link from "next/link";
-import { ArrowRight, Check, LockKeyhole, ShieldCheck, Sparkles, UserRound } from "lucide-react";
+import { ArrowRight, Check, LockKeyhole, Sparkles, UserRound } from "lucide-react";
 import { createClient } from "@/lib/supabase/client";
 import { beginAnonymousV1 } from "@/lib/auth/anonymous-operations-v1";
 import { claimUsernameAction } from "@/app/auth/username/actions";
