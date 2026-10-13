@@ -24,6 +24,9 @@ if (process.argv.includes('--configure')) {
   mkdirSync(`${root}/supabase/migrations`, { recursive: true });
   let config = readFileSync('supabase/config.toml', 'utf8');
   config = config.replace('project_id = "culture-point-g"', 'project_id = "culture-g-v2-e2e"');
+  config = config.replace('site_url = "http://127.0.0.1:3000"', 'site_url = "http://localhost:3000"');
+  config = config.replace('additional_redirect_urls = ["https://127.0.0.1:3000"]',
+    'additional_redirect_urls = ["http://localhost:3000"]');
   config = config.replace(/\[db.seed\][\s\S]*?(?=\n\[)/, '[db.seed]\nenabled = false\nsql_paths = []\n');
   writeFileSync(`${root}/supabase/config.toml`, config);
   for (const file of readdirSync('supabase/migrations')) {

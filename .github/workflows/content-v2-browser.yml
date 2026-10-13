@@ -43,7 +43,7 @@ jobs:
       - run: npm run build
       - name: Run actual browser against isolated V2
         run: |
-          npm run start -- --hostname 127.0.0.1 > .editorial-backups/e2e-next.log 2>&1 &
+          npm run start -- --hostname localhost > .editorial-backups/e2e-next.log 2>&1 &
           node scripts/test-content-e2e-v2.mjs
       - uses: actions/upload-artifact@v4
         if: always()
