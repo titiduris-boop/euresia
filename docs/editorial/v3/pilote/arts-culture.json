@@ -1,0 +1,494 @@
+{
+  "schema_version": "v3-proposals-1",
+  "source_release": "culture-g-v2-f67f6a8af8591ee4",
+  "status": "EDITORIAL_DRAFT_NOT_FOR_IMPORT",
+  "domain": "Arts & Culture",
+  "entries": [
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "arcs-voutes-architecture-romaine",
+      "interaction_slug": "arcs-voutes-architecture-romaine-qcm",
+      "interaction_id": "81cdde3f-5dec-4fe3-93f1-80745eb8cc9e",
+      "type": "qcm",
+      "base": {
+        "prompt": "Comment appelle-t-on la voûte obtenue quand deux voûtes en berceau se croisent ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Voûte en berceau"
+            },
+            {
+              "id": "b",
+              "label": "Coupole"
+            },
+            {
+              "id": "c",
+              "label": "Voûte d’arêtes"
+            },
+            {
+              "id": "d",
+              "label": "Plafond plat"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Une voûte d’arêtes. Les Romains l’utilisaient pour couvrir des salles tout en répartissant leur poids."
+      },
+      "proposed": {
+        "prompt": "Dans certains thermes romains, deux voûtes en berceau se croisent au-dessus d'une salle. Comment nomme-t-on cette structure ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Une voûte en berceau"
+            },
+            {
+              "id": "b",
+              "label": "Une coupole"
+            },
+            {
+              "id": "c",
+              "label": "Une voûte d'arêtes"
+            },
+            {
+              "id": "d",
+              "label": "Un arc-boutant"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Une voûte d'arêtes est formée par l'intersection de deux voûtes en berceau. Les Romains l'utilisaient notamment dans de grands bâtiments.",
+        "player_level": "Exploration"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P0_RECONSIDER_TOPIC",
+        "reason": "Terme difficile : proposer une illustration des deux voûtes. Sans visuel, reconsidérer l'intérêt grand public.",
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "impressionnisme-lumiere-instant",
+      "interaction_slug": "impressionnisme-caracteristique-qcm",
+      "interaction_id": "2e637080-8af2-4c56-b9ba-6a2b55ea030a",
+      "type": "qcm",
+      "base": {
+        "prompt": "Quelle manière de peindre associe-t-on souvent aux impressionnistes, comme Monet ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Des touches visibles et une attention aux effets de lumière"
+            },
+            {
+              "id": "b",
+              "label": "L'interdiction de peindre des paysages"
+            },
+            {
+              "id": "c",
+              "label": "L'usage exclusif du noir et blanc"
+            },
+            {
+              "id": "d",
+              "label": "La recherche systématique de contours extrêmement précis"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Des touches visibles et une attention aux effets de lumière. Les peintres cherchent notamment à saisir les variations de lumière et l’impression d’un instant."
+      },
+      "proposed": {
+        "prompt": "Monet cherche à saisir la lumière d'un instant avec des touches de peinture visibles. À quel mouvement appartient-il ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "L'impressionnisme"
+            },
+            {
+              "id": "b",
+              "label": "Le cubisme"
+            },
+            {
+              "id": "c",
+              "label": "Le surréalisme"
+            },
+            {
+              "id": "d",
+              "label": "Le néoclassicisme"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "L'impressionnisme privilégie notamment les sensations de lumière et les touches visibles. Monet en est l'une des figures majeures.",
+        "player_level": "Découverte"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "CIBLE MODIFIÉE : on reconnaît un mouvement artistique plutôt que de deviner une description face à trois absurdités. Vérification des choix nécessaire.",
+        "answer_target_changed": true,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "odyssee-homere",
+      "interaction_slug": "odyssee-heros-qcm",
+      "interaction_id": "437b2e6e-a056-454d-a86b-b2ccdc485a58",
+      "type": "qcm",
+      "base": {
+        "prompt": "Quel héros de la mythologie grecque tente de rejoindre Ithaque après la guerre de Troie ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Achille"
+            },
+            {
+              "id": "b",
+              "label": "Ulysse"
+            },
+            {
+              "id": "c",
+              "label": "Œdipe"
+            },
+            {
+              "id": "d",
+              "label": "Orphée"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Ulysse. Dans L’Odyssée, son voyage est semé d’épreuves et de rencontres extraordinaires."
+      },
+      "proposed": {
+        "prompt": "Après la guerre de Troie, quel héros met de longues années à rejoindre son île d'Ithaque ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Achille"
+            },
+            {
+              "id": "b",
+              "label": "Ulysse"
+            },
+            {
+              "id": "c",
+              "label": "Héraclès"
+            },
+            {
+              "id": "d",
+              "label": "Jason"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Ulysse est le héros de L'Odyssée, attribuée à Homère. Son retour à Ithaque est rempli d'épreuves et de rencontres.",
+        "player_level": "Découverte"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Question directe, vivante et culturelle ; distracteurs de même nature.",
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "ordres-architecturaux-grecs",
+      "interaction_slug": "ordres-architecturaux-grecs-reponse-courte",
+      "interaction_id": "33b89f3a-76bd-4949-890f-85e69cc754d6",
+      "type": "short_answer",
+      "base": {
+        "prompt": "Comment appelle-t-on l’ordre architectural grec au chapiteau généralement le plus sobre ?",
+        "public_payload": {},
+        "solution_payload": {
+          "answer_kind": "term",
+          "accepted_answers": [
+            "dorique",
+            "ordre dorique",
+            "l’ordre dorique",
+            "le dorique"
+          ]
+        },
+        "explanation": "L’ordre dorique. Il est plus simple dans sa décoration que les ordres ionique et corinthien."
+      },
+      "proposed": {
+        "prompt": "Sur un temple grec, le sommet des colonnes est très sobre, sans volutes. Quel ordre architectural reconnaît-on ?",
+        "public_payload": {},
+        "solution_payload": {
+          "answer_kind": "term",
+          "accepted_answers": [
+            "dorique",
+            "ordre dorique",
+            "l’ordre dorique",
+            "le dorique"
+          ]
+        },
+        "explanation": "L'ordre dorique se caractérise par un chapiteau sobre. Les ordres ionique et corinthien emploient des ornements plus développés.",
+        "player_level": "Exploration"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Ajoute un détail observable ; idéalement montrer une image pour rendre la question véritablement accessible.",
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "motifs-geometriques-art-islamique",
+      "interaction_slug": "motifs-geometriques-art-islamique-reponse-courte",
+      "interaction_id": "979df680-4ba6-4d1a-b79d-c230b5b86127",
+      "type": "short_answer",
+      "base": {
+        "prompt": "Comment appelle-t-on l’art de tracer les lettres de manière décorative et expressive ?",
+        "public_payload": {},
+        "solution_payload": {
+          "answer_kind": "term",
+          "accepted_answers": [
+            "calligraphie",
+            "la calligraphie",
+            "écriture calligraphique"
+          ]
+        },
+        "explanation": "La calligraphie. Elle occupe une place importante dans de nombreuses traditions artistiques, dont l’art islamique."
+      },
+      "proposed": {
+        "prompt": "Sur un manuscrit, les lettres deviennent de véritables motifs décoratifs. Comment s'appelle cet art d'écrire ?",
+        "public_payload": {},
+        "solution_payload": {
+          "answer_kind": "term",
+          "accepted_answers": [
+            "calligraphie",
+            "la calligraphie",
+            "écriture calligraphique"
+          ]
+        },
+        "explanation": "La calligraphie fait des lettres et de leur tracé un art visuel. Elle est présente dans de nombreuses cultures, dont les arts du monde islamique.",
+        "player_level": "Découverte"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Image mentale concrète au lieu d'une définition sèche.",
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "montage-langage-cinematographique",
+      "interaction_slug": "montage-langage-cinematographique-reponse-courte",
+      "interaction_id": "8466a70a-92d7-48d7-84ff-7471c33cedd0",
+      "type": "short_answer",
+      "base": {
+        "prompt": "Comment appelle-t-on l’assemblage des plans d’un film pour en construire le rythme et le récit ?",
+        "public_payload": {},
+        "solution_payload": {
+          "answer_kind": "term",
+          "accepted_answers": [
+            "montage",
+            "le montage",
+            "montage cinématographique"
+          ]
+        },
+        "explanation": "Le montage. L’ordre et la durée des plans influencent ce que comprend le spectateur."
+      },
+      "proposed": {
+        "prompt": "Au cinéma, on choisit l'ordre et la durée des plans pour construire le récit. Comment appelle-t-on ce travail ?",
+        "public_payload": {},
+        "solution_payload": {
+          "answer_kind": "term",
+          "accepted_answers": [
+            "montage",
+            "le montage",
+            "montage cinématographique"
+          ]
+        },
+        "explanation": "Le montage organise les plans pour donner du rythme au film, relier les scènes et guider ce que le spectateur comprend.",
+        "player_level": "Découverte"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Fait comprendre une action quotidienne de cinéma avant de demander son nom.",
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "chanson-de-geste-roland",
+      "interaction_slug": "chanson-de-geste-roland-reponse-courte",
+      "interaction_id": "6d0557a5-1fba-4fc5-a345-688257f90935",
+      "type": "short_answer",
+      "base": {
+        "prompt": "Comment appelle-t-on le genre de poème médiéval auquel appartient La Chanson de Roland ?",
+        "public_payload": {},
+        "solution_payload": {
+          "answer_kind": "term",
+          "accepted_answers": [
+            "chanson de geste",
+            "une chanson de geste",
+            "les chansons de geste"
+          ]
+        },
+        "explanation": "Une chanson de geste : un long poème qui raconte des exploits héroïques."
+      },
+      "proposed": {
+        "prompt": "La Chanson de Roland raconte en vers les exploits d'un héros médiéval. À quel genre de récit appartient-elle ?",
+        "public_payload": {},
+        "solution_payload": {
+          "answer_kind": "term",
+          "accepted_answers": [
+            "chanson de geste",
+            "une chanson de geste",
+            "les chansons de geste"
+          ]
+        },
+        "explanation": "C'est une chanson de geste : au Moyen Âge, ces longs poèmes transmettaient des exploits héroïques.",
+        "player_level": "Exploration"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P0_RECONSIDER_TOPIC",
+        "reason": "Le sujet reste spécialisé. À tester : si le terme n'intéresse pas, remplacer plutôt que compliquer l'énoncé.",
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "motifs-geometriques-art-islamique",
+      "interaction_slug": "motifs-geometriques-art-islamique-vf",
+      "interaction_id": "77a258f8-0f19-45ab-9bce-fb30af9e247a",
+      "type": "true_false",
+      "base": {
+        "prompt": "Dans les arts du monde islamique, toute image d’un être vivant a toujours été interdite, quel que soit le contexte.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Les pratiques varient selon les époques, les régions et les usages religieux ou profanes."
+      },
+      "proposed": {
+        "prompt": "Les arts du monde islamique se limitent à la calligraphie et aux motifs géométriques.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Selon les époques et les lieux, on trouve aussi des images figuratives, notamment dans certains manuscrits et décors profanes.",
+        "player_level": "Curiosité"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Corrige un malentendu culturel réel, avec nuance plutôt qu'interdiction présentée comme uniforme.",
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "gamelan-indonesien-rythmes-instruments",
+      "interaction_slug": "gamelan-indonesien-rythmes-instruments-vf",
+      "interaction_id": "43dc8cd2-e3a4-4c90-8aa7-9dd3b8336df2",
+      "type": "true_false",
+      "base": {
+        "prompt": "À Java et à Bali, tous les ensembles de gamelan jouent exactement avec les mêmes instruments.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Les formations et les styles musicaux varient selon les îles et les traditions."
+      },
+      "proposed": {
+        "prompt": "Les ensembles de gamelan de Java et de Bali peuvent avoir des instruments et des styles musicaux différents.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Ces ensembles indonésiens combinent notamment des gongs et des percussions, mais varient selon les traditions locales.",
+        "player_level": "Curiosité"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Remplace « tous exactement identiques » par une découverte des traditions régionales.",
+        "answer_target_changed": false,
+        "truth_value_changed": true,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "racines-blues-histoire-musicale",
+      "interaction_slug": "racines-blues-histoire-musicale-vf",
+      "interaction_id": "6a195a44-2c3e-42b7-a8c8-529c4d8e74a9",
+      "type": "true_false",
+      "base": {
+        "prompt": "Les morceaux de blues comptent tous exactement douze mesures.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. La grille de douze mesures est très connue, mais il existe aussi d’autres formes de blues."
+      },
+      "proposed": {
+        "prompt": "La célèbre grille de douze mesures est l'une des formes du blues, mais ce n'est pas la seule.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le blues est lié à de nombreuses pratiques musicales afro-américaines ; la structure en douze mesures est fréquente sans être universelle.",
+        "player_level": "Curiosité"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Évite le faux par « tous exactement douze » ; relie la forme musicale à sa tradition.",
+        "answer_target_changed": false,
+        "truth_value_changed": true,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    }
+  ]
+}
