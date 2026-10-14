@@ -1,151 +1,178 @@
-# Culture G V3 — Revue humaine du pilote (70 questions)
+# Culture G V3 — Lot pilote accessible : 70 questions
 
-> **Propositions non approuvées** : ce document ne modifie ni la production ni les réponses historiques. Les nouvelles formulations et corrections doivent être relues, sourcées et testées par des joueurs avant publication.
+> **BROUILLON ÉDITORIAL · Aucun contenu de production modifié.** Les formulations proposées, clés de QCM, verdicts de vrai/faux, variantes et explications doivent être validés avant toute publication. Les retours de la bêta fermée indiquent que **les sujets et les questions actuels sont trop complexes**.
 
-## Contexte
+## Le changement de cap
 
-Des retours convergents de bêta-testeurs indiquent que les questions sont mal formulées. Les verbatims détaillés et les taux de satisfaction par question **ne nous ont pas été transmis** ; ce lot est une **sélection de risques éditoriaux**, pas un classement des 70 questions les plus mal notées.
+- Nous avons **remplacé les sujets trop techniques**, et pas seulement raccourci les phrases. Le lot reprend 70 connaissances distinctes du catalogue V2 actuel : des lieux, des personnages, des événements, des situations de la vie quotidienne et quelques découvertes.
+- **50 QCM · 16 vrai/faux · 4 réponses courtes** : contrairement à la première version du pilote (21 / 21 / 28), les réponses libres sont réservées à des faits aux réponses naturelles et déjà connues du correcteur.
+- **39 questions Découverte et 31 Curiosité** : aucun sujet Exploration ou Expert dans ce pilote d'accueil. Ce sont des niveaux *proposés*, pas les niveaux enregistrés dans l'application.
+- **26 libellés de bonnes réponses QCM réécrits** (certains changent de cible), **5 valeurs vrai/faux inversées**. Toute modification des solutions doit être contrôlée sur le fond et dans le correcteur avant toute nouvelle release.
+- Le catalogue en production reste sur `culture-g-v2-f67f6a8af8591ee4` ; **aucun UUID, score ou contenu actif n'est touché**.
 
-- **Référence** : release active `culture-g-v2-f67f6a8af8591ee4`, catalogues Git et Supabase en lecture seule.
-- **70 propositions** : 10 par domaine, 21 QCM / 28 réponses courtes / 21 vrai-faux.
-- **6 sujets à réexaminer prioritairement**, plutôt que d'imposer une mauvaise question à un joueur.
-- **4 changements de cible** et **10 inversions vrai/faux** expressément repérés : jamais publier sans vérification des solutions.
-- **Niveaux proposés (non intégrés au jeu)** : Découverte 21 · Curiosité 31 · Exploration 18.
+## Comparatif par domaine
 
-## Décisions requises avant un test joueur
-
-| Priorité | Domaine | Interaction | Pourquoi elle mérite peut-être d'être remplacée |
-| --- | --- | --- | --- |
-| P0 | Sciences | `entropie-seconde-loi-qcm` | CHANGEMENT DE CIBLE : remplace une question de thermodynamique très spécialisée par une observation concrète. Distracteurs encore faibles : sujet candidat à remplacement après test. |
-| P0 | Politique & Institutions | `habeas-corpus-controle-detention-reponse-courte` | Encore un rappel de vocabulaire spécialisé ; **candidat à un QCM ou à une autre connaissance** si les testeurs ne le trouvent pas captivant. |
-| P0 | Arts & Culture | `arcs-voutes-architecture-romaine-qcm` | Terme difficile : proposer une illustration des deux voûtes. Sans visuel, reconsidérer l'intérêt grand public. |
-| P0 | Arts & Culture | `chanson-de-geste-roland-reponse-courte` | Le sujet reste spécialisé. À tester : si le terme n'intéresse pas, remplacer plutôt que compliquer l'énoncé. |
-| P0 | Géographie | `courants-marins-thermohaline-qcm` | Le terme est très spécialisé et les distracteurs restent imparfaits. Demander un retour explicite des bêta-testeurs ; sujet candidat au remplacement. |
-| P0 | Sport | `paralympiques-origines-classification-reponse-courte` | Terme technique peu motivant en réponse libre. Si les joueurs le trouvent arbitraire, préférer un QCM explicatif ou remplacer cette interaction. |
-
-Ces six questions sont conservées **comme contre-exemples de notre ancien réflexe « définir un terme »** : si la nouvelle formulation reste scolaire, il faudra supprimer cette interaction du lot pilote et sélectionner une autre connaissance dans le catalogue, sans changer la taille du lot.
-
-## Avant / après pour les 70 interactions
-
-Les réponses ci-dessous sont **des clés éditoriales proposées**, pas une preuve de leur acceptation par le correcteur. Les quatre propositions et les solutions privées exactes figurent dans les sept fichiers JSON.
+Les tableaux présentent **la nouvelle question et la réponse visée**. Les propositions complètes de QCM (4 choix), les solutions privées V2, les corrections avant/après et les métadonnées de revue figurent dans les sept fichiers `pilote/*.json`.
 
 ### Économie
 
-| Type | Question V2 actuellement active | Proposition V3 | Réponse cible envisagée | Revue |
+| Format | V2 actuellement active | V3 accessible proposée | Réponse envisagée | Niveau |
 | --- | --- | --- | --- | --- |
-| QCM | Un pays produit davantage, mais ses habitants ne vivent pas forcément mieux. Quelle distinction cela illustre-t-il ? | **Le PIB d’un pays augmente, mais l’accès aux soins reste difficile. Qu’est-ce que cela montre ?** | Produire davantage ne suffit pas à améliorer les conditions de vie | À valider |
-| QCM | Si beaucoup de vendeurs proposent le même produit, pourquoi l’un d’eux a-t-il du mal à imposer un prix plus élevé ? | **Deux boulangeries vendent le même pain dans la même rue. Qu'est-ce qui limite le prix demandé par chacune ?** | Les clients peuvent acheter le pain chez l'autre boulangerie | À valider |
-| QCM | Si les administrations publiques dépensent plus qu’elles ne reçoivent pendant une année, comment appelle-t-on cet écart ? | **Cette année, les administrations publiques dépensent plus qu'elles ne perçoivent. Quel mot décrit cet écart ?** | Le déficit public | À valider |
-| Réponse courte | Comment appelle-t-on la richesse créée par une entreprise après déduction des biens et services achetés pour produire ? | **Une entreprise vend pour 500 € et utilise 200 € de biens et services achetés. Comment appelle-t-on les 300 € de richesse créés ?** | valeur ajoutée | À valider |
-| Réponse courte | Comment appelle-t-on le risque de pertes qui touche les investissements lorsque l’ensemble des marchés baisse ? | **Vous avez diversifié vos placements, mais presque toutes les Bourses chutent en même temps. Quel risque reste présent ?** | risque de marché | À valider |
-| Réponse courte | Comment appelle-t-on en économie un effet d’une activité sur d’autres personnes, sans qu’il soit pris en compte dans le prix ? | **Une usine pollue le quartier sans que ce coût apparaisse dans le prix de ses produits. Comment nomme-t-on cet effet en économie ?** | externalité | À valider |
-| Réponse courte | Comment appelle-t-on l’avantage d’un pays qui produit un bien en renonçant à moins d’autres biens que son partenaire ? | **Un pays renonce à moins de production que son voisin pour fabriquer du blé. Comment appelle-t-on cet avantage relatif ?** | avantage comparatif | À valider |
-| Vrai/Faux | La satisfaction apportée par chaque portion supplémentaire diminue forcément, pour tout produit et dans toute situation. | **En économie, l'utilité marginale mesure la satisfaction totale procurée par tous les achats déjà réalisés.** | Faux | À valider |
-| Vrai/Faux | Un pays doit forcément produire mieux que tous les autres pour tirer profit du commerce international. | **Un pays moins productif que son voisin dans tous les secteurs ne peut pas bénéficier d'échanges commerciaux.** | Faux | À valider |
-| Vrai/Faux | Une demande peu sensible au prix ne change absolument jamais lorsque le prix varie. | **Quand la demande est peu sensible au prix, les ventes varient proportionnellement moins que le prix.** | Vrai | À valider |
+| QCM | Dans une boutique, tous les prix sont affichés en euros. À quoi sert ici la monnaie ? | **Une pomme coûte 1 € et un pain 2 €. À quoi sert l’euro dans cette comparaison ?** | À comparer les prix | Découverte |
+| QCM | Vous placez 100 € à 10 % d’intérêt annuel, réinvesti chaque année. Combien aurez-vous après deux ans, sans frais ni impôts ? | **Tu places 100 € à 10 % d’intérêt par an, sans retirer les gains. Combien as-tu après deux ans ?** | 121 € | Curiosité |
+| QCM | Il reste très peu de billets pour un concert très demandé. Dans un marché où les prix peuvent varier, que risque-t-il de se passer ? | **Un concert affiche presque complet alors que beaucoup de gens cherchent des billets. Que peuvent faire les prix ?** | Ils peuvent augmenter | Découverte |
+| QCM | Quel indicateur sert à mesurer la valeur de la production réalisée dans un pays sur une année ? | **Quel indicateur sert à mesurer la production réalisée dans un pays sur une année ?** | Le PIB | Curiosité |
+| QCM | Pour calculer le taux de chômage, à quel groupe compare-t-on le nombre de personnes au chômage ? | **Pour calculer le taux de chômage, à quel groupe compare-t-on les personnes au chômage ?** | Aux personnes en emploi ou au chômage | Curiosité |
+| QCM | Vous empruntez pour acheter un logement et voulez connaître à l’avance le taux prévu au contrat. Quel prêt choisissez-vous ? | **Pour son crédit immobilier, Léa veut un taux qui ne change pas. Quel prêt choisit-elle ?** | Un prêt à taux fixe | Découverte |
+| QCM | Sur une fiche de paie, quel montant correspond au salaire avant déduction des cotisations salariales ? | **Sur une fiche de paie, quel montant apparaît avant le retrait des cotisations salariales ?** | Le salaire brut | Découverte |
+| Vrai/Faux | Pendant une période d’inflation, tous les produits n’augmentent pas forcément au même rythme. | **En période d’inflation, certains produits peuvent tout de même devenir moins chers.** | Vrai | Découverte |
+| Vrai/Faux | Même seul sur son marché, un vendeur doit tenir compte du prix que les clients sont prêts à payer. | **Quand une entreprise est seule à vendre un produit, elle peut augmenter son prix sans jamais perdre de clients.** | Faux | Curiosité |
+| Vrai/Faux | Acheter une obligation revient généralement à prêter de l’argent à celui qui l’émet. | **Acheter une obligation revient généralement à prêter de l’argent à son émetteur.** | Vrai | Curiosité |
+
+**Points pédagogiques à contrôler :**
+- `monnaie-trois-fonctions-qcm` — bonne réponse réétiquetée ou cible simplifiée ; vérifier la solution et les trois distracteurs avant intégration.
+- `offre-demande-equilibre-qcm` — bonne réponse réétiquetée ou cible simplifiée ; vérifier la solution et les trois distracteurs avant intégration.
+- `pib-definition-qcm` — bonne réponse réétiquetée ou cible simplifiée ; vérifier la solution et les trois distracteurs avant intégration.
+- `monopole-pouvoir-marche-vf` — verdict vrai/faux changé ; vérifier la solution et les trois distracteurs avant intégration.
 
 ### Sciences
 
-| Type | Question V2 actuellement active | Proposition V3 | Réponse cible envisagée | Revue |
+| Format | V2 actuellement active | V3 accessible proposée | Réponse envisagée | Niveau |
 | --- | --- | --- | --- | --- |
-| QCM | Quel phénomène atmosphérique naturel rend la surface de la Terre plus chaude qu’elle ne le serait sans certains gaz ? | **Sans certains gaz de l'atmosphère, la Terre serait beaucoup plus froide. Quel phénomène naturel explique cet écart ?** | L'effet de serre | À valider |
-| QCM | Un système est isolé : il n’échange ni matière ni énergie avec l’extérieur. Selon le deuxième principe, que peut faire son entropie totale ? | **Dans une pièce fermée, un parfum se diffuse peu à peu dans l'air. Quelle évolution observe-t-on ?** | Les molécules se dispersent davantage dans la pièce | **P0 / sujet à reconsidérer** |
-| QCM | Dans une petite population, certaines versions de gènes deviennent plus fréquentes par simple hasard. Quel phénomène est à l’œuvre ? | **Dans une petite population, une variante génétique devient courante par hasard, sans avantage particulier. Comment nomme-t-on ce phénomène ?** | La dérive génétique | À valider |
-| Réponse courte | Comment appelle-t-on l’énergie associée aux mouvements et aux interactions microscopiques des particules d’un gaz ? | **Quand on chauffe un gaz, ses particules s'agitent davantage. Comment s'appelle l'énergie liée à leurs mouvements et interactions ?** | Énergie interne | À valider |
-| Réponse courte | Comment appelle-t-on une substance qui accélère une réaction chimique sans être consommée à la fin ? | **Une substance accélère une réaction chimique et se retrouve disponible à la fin. Comment appelle-t-on cette substance ?** | catalyseur | À valider |
-| Réponse courte | Nous n’hébergeons pas des microbes uniquement dans l’intestin : la peau possède aussi sa communauté. Quel terme désigne une telle communauté de micro-organismes ? | **Notre peau abrite toute une communauté de bactéries, de champignons et d'autres micro-organismes. Quel nom donne-t-on à cette communauté ?** | Microbiote | À valider |
-| Réponse courte | Une membrane laisse passer l’eau mais retient le sucre. Quel phénomène explique le transfert net d’eau entre deux solutions de concentrations différentes, à pression égale ? | **Un raisin sec gonfle quand on le met dans l'eau. Quel phénomène fait entrer de l'eau à travers les membranes de ses cellules ?** | Osmose | À valider |
-| Vrai/Faux | Un gaz qui pousse un piston reçoit forcément de l’énergie de ce piston. | **Quand un gaz pousse un piston vers l'extérieur, c'est le piston qui fournit le travail mécanique au gaz.** | Faux | À valider |
-| Vrai/Faux | Dans toutes les publications, les mots « microbiote » et « microbiome » ont une définition parfaitement identique. | **La peau et l'intestin abritent des communautés de micro-organismes différentes.** | Vrai | À valider |
-| Vrai/Faux | Si une source sonore et un observateur restent immobiles dans l’air au repos, leur mouvement relatif produit un effet Doppler. | **Le son d'une sirène paraît plus aigu quand l'ambulance approche, puis plus grave quand elle s'éloigne.** | Vrai | À valider |
+| QCM | Quand on range les planètes en partant du Soleil, laquelle vient en premier ? | **Quelle planète du Système solaire se trouve le plus près du Soleil ?** | Mercure | Découverte |
+| QCM | Quelle durée correspond à un tour de la Terre autour du Soleil ? | **Combien de temps la Terre met-elle, environ, pour faire le tour du Soleil ?** | Un an | Découverte |
+| QCM | Quel savant italien améliore une lunette et la tourne vers le ciel en 1609 ? | **Quel savant italien a observé les lunes de Jupiter avec une lunette au XVIIe siècle ?** | Galilée | Curiosité |
+| QCM | De quoi une plante verte se sert-elle pour fabriquer des sucres grâce à la photosynthèse ? | **Grâce à la lumière, les plantes fabriquent des sucres. Quels ingrédients utilisent-elles notamment ?** | De l’eau et du dioxyde de carbone | Curiosité |
+| QCM | Un virus ne peut pas produire seul de nouveaux virus. De quoi a-t-il besoin pour se multiplier ? | **Les antibiotiques servent à traiter certaines infections. Contre quoi agissent-ils ?** | Des bactéries | Découverte |
+| QCM | Quel phénomène atmosphérique naturel rend la surface de la Terre plus chaude qu’elle ne le serait sans certains gaz ? | **Quel phénomène naturel aide à maintenir la surface de la Terre suffisamment chaude ?** | L’effet de serre | Découverte |
+| QCM | Quelle molécule peut-on analyser dans un échantillon de salive pour étudier des liens de parenté ? | **Quelle molécule contient une grande partie de nos informations héréditaires ?** | L’ADN | Découverte |
+| Vrai/Faux | Une paille plongée dans l’eau peut paraître cassée à cause du changement de direction de la lumière entre l’eau et l’air. | **Une paille dans un verre d’eau peut paraître tordue à cause de la lumière.** | Vrai | Découverte |
+| Vrai/Faux | Un antibiotique peut favoriser les bactéries résistantes en éliminant des bactéries sensibles. | **Les antibiotiques permettent de soigner directement la grippe, qui est causée par un virus.** | Faux | Découverte |
+| QCM | Quel indicateur permet de comparer l’acidité d’un jus de citron et celle de l’eau ? | **Pour comparer l’acidité d’un jus de citron et de l’eau, quelle mesure utilise-t-on ?** | Le pH | Curiosité |
+
+**Points pédagogiques à contrôler :**
+- `revolution-terre-duree-qcm` — bonne réponse réétiquetée ou cible simplifiée ; vérifier la solution et les trois distracteurs avant intégration.
+- `photosynthese-reactifs-qcm` — bonne réponse réétiquetée ou cible simplifiée ; vérifier la solution et les trois distracteurs avant intégration.
+- `bacteries-virus-differences-qcm` — bonne réponse réétiquetée ou cible simplifiée ; vérifier la solution et les trois distracteurs avant intégration.
+- `antibiotiques-resistance-selection-vrai-faux` — verdict vrai/faux changé ; vérifier la solution et les trois distracteurs avant intégration.
 
 ### Politique & Institutions
 
-| Type | Question V2 actuellement active | Proposition V3 | Réponse cible envisagée | Revue |
+| Format | V2 actuellement active | V3 accessible proposée | Réponse envisagée | Niveau |
 | --- | --- | --- | --- | --- |
-| QCM | Habiter dans un pays ne signifie pas forcément en être ressortissant. Quel lien juridique unit une personne à un État ? | **Une étudiante possède un passeport espagnol, mais habite à Lyon. Quel lien juridique la rattache à l'Espagne ?** | Sa nationalité | À valider |
-| QCM | Un service public doit fonctionner régulièrement, selon sa mission et ses horaires. Quel principe répond à cette exigence ? | **Les urgences d'un hôpital public restent accessibles la nuit. Quel principe du service public cela illustre-t-il ?** | La continuité | À valider |
-| QCM | L’État confie une compétence à une collectivité territoriale dotée d’élus et d’une autonomie juridique. Comment appelle-t-on ce transfert ? | **Une région élue reçoit de l'État la gestion d'une compétence. Comment appelle-t-on ce transfert ?** | La décentralisation | À valider |
-| Réponse courte | Comment appelle-t-on le va-et-vient d’un texte de loi entre les deux chambres françaises ? | **Un projet de loi passe de l'Assemblée nationale au Sénat, puis revient à l'Assemblée. Comment appelle-t-on cet aller-retour ?** | navette parlementaire | À valider |
-| Réponse courte | Pour décider plus près du terrain, l’État donne des pouvoirs à ses préfets et à ses services locaux. Quel mécanisme utilise-t-il ? | **Un préfet prend localement des décisions au nom de l'État. Comment appelle-t-on cette organisation des services de l'État ?** | déconcentration | À valider |
-| Réponse courte | Quel recours de la tradition anglaise, au nom latin célèbre, permet de faire vérifier une détention par un juge ? | **Dans la tradition juridique anglaise, quel recours permet à un juge de contrôler rapidement la légalité d'une détention ?** | Habeas corpus | **P0 / sujet à reconsidérer** |
-| Réponse courte | Faire les lois relève du législatif, les mettre en œuvre de l’exécutif. Quelle fonction tranche les litiges selon le droit ? | **Le Parlement fait les lois, le gouvernement les applique. Quel pouvoir est chargé de juger les litiges ?** | judiciaire | À valider |
-| Vrai/Faux | Puisque le département intervient dans l’aide sociale, une commune n’a jamais le droit de proposer une aide aux habitants. | **En France, une commune peut proposer des aides sociales facultatives, même si le département agit aussi dans ce domaine.** | Vrai | À valider |
-| Vrai/Faux | Une habitude répétée entre États devient forcément une coutume juridique, même s’ils ne la considèrent pas comme une obligation. | **Un usage répété entre États suffit, à lui seul, à créer une règle obligatoire de droit international.** | Faux | À valider |
-| Vrai/Faux | Selon l’article 21, c’est le Président de la République qui dirige l’action du Gouvernement français. | **Selon la Constitution française, le président de la République dirige officiellement l'action du gouvernement.** | Faux | À valider |
+| QCM | En France, quelles deux assemblées forment ensemble le Parlement ? | **Quelles sont les deux assemblées du Parlement français ?** | L’Assemblée nationale et le Sénat | Découverte |
+| QCM | Lors des élections européennes, quelle institution les citoyens de l’Union élisent-ils directement ? | **Lors des élections européennes, pour quelle institution les citoyens votent-ils ?** | Le Parlement européen | Découverte |
+| QCM | Une commune prend un arrêté. Quel représentant de l’État peut en contrôler la légalité ? | **Qui représente l’État français dans un département ?** | Le préfet | Découverte |
+| QCM | Après les élections municipales françaises, qui choisit le maire ? | **Après les élections municipales, qui choisit le maire en France ?** | Les conseillers municipaux | Curiosité |
+| QCM | Pourquoi éviter de confier à la même autorité le soin de faire les lois, de les appliquer et de juger ? | **Pourquoi répartir les pouvoirs entre différentes institutions ?** | Pour éviter qu’une seule autorité concentre tout le pouvoir | Curiosité |
+| QCM | Les électeurs doivent approuver ou rejeter directement un texte, plutôt que choisir des représentants. Quel vote organise-t-on ? | **Comment appelle-t-on un vote où les citoyens répondent directement à une question ?** | Un référendum | Découverte |
+| QCM | D’après la Constitution française, qui est chargé de définir et de conduire la politique nationale ? | **Selon la Constitution, qui conduit la politique de la nation en France ?** | Le Gouvernement | Curiosité |
+| Vrai/Faux | La liberté de la presse permet aux journalistes d’enquêter sur les gouvernants et de critiquer leur action. | **La liberté de la presse permet de critiquer les décisions du gouvernement.** | Vrai | Découverte |
+| Vrai/Faux | La loi de séparation de 1905 garantit aussi la liberté de conscience et le libre exercice des cultes, sous réserve de l’ordre public. | **En France, la loi de 1905 interdit à tous les habitants de pratiquer une religion.** | Faux | Découverte |
+| Vrai/Faux | Pour les questions importantes, l’Assemblée générale de l’ONU doit réunir les deux tiers des membres présents et votants. | **À l’Assemblée générale des Nations unies, chaque État membre dispose d’une voix.** | Vrai | Curiosité |
+
+**Points pédagogiques à contrôler :**
+- `conseil-municipal-affaires-commune-qcm` — bonne réponse réétiquetée ou cible simplifiée ; vérifier la solution et les trois distracteurs avant intégration.
+- `separation-pouvoirs-principe-qcm` — bonne réponse réétiquetée ou cible simplifiée ; vérifier la solution et les trois distracteurs avant intégration.
+- `separation-eglise-etat-laicite-vrai-faux` — verdict vrai/faux changé ; vérifier la solution et les trois distracteurs avant intégration.
 
 ### Arts & Culture
 
-| Type | Question V2 actuellement active | Proposition V3 | Réponse cible envisagée | Revue |
+| Format | V2 actuellement active | V3 accessible proposée | Réponse envisagée | Niveau |
 | --- | --- | --- | --- | --- |
-| QCM | Comment appelle-t-on la voûte obtenue quand deux voûtes en berceau se croisent ? | **Dans certains thermes romains, deux voûtes en berceau se croisent au-dessus d'une salle. Comment nomme-t-on cette structure ?** | Une voûte d'arêtes | **P0 / sujet à reconsidérer** |
-| QCM | Quelle manière de peindre associe-t-on souvent aux impressionnistes, comme Monet ? | **Monet cherche à saisir la lumière d'un instant avec des touches de peinture visibles. À quel mouvement appartient-il ?** | L'impressionnisme | À valider |
-| QCM | Quel héros de la mythologie grecque tente de rejoindre Ithaque après la guerre de Troie ? | **Après la guerre de Troie, quel héros met de longues années à rejoindre son île d'Ithaque ?** | Ulysse | À valider |
-| Réponse courte | Comment appelle-t-on l’ordre architectural grec au chapiteau généralement le plus sobre ? | **Sur un temple grec, le sommet des colonnes est très sobre, sans volutes. Quel ordre architectural reconnaît-on ?** | dorique | À valider |
-| Réponse courte | Comment appelle-t-on l’art de tracer les lettres de manière décorative et expressive ? | **Sur un manuscrit, les lettres deviennent de véritables motifs décoratifs. Comment s'appelle cet art d'écrire ?** | calligraphie | À valider |
-| Réponse courte | Comment appelle-t-on l’assemblage des plans d’un film pour en construire le rythme et le récit ? | **Au cinéma, on choisit l'ordre et la durée des plans pour construire le récit. Comment appelle-t-on ce travail ?** | montage | À valider |
-| Réponse courte | Comment appelle-t-on le genre de poème médiéval auquel appartient La Chanson de Roland ? | **La Chanson de Roland raconte en vers les exploits d'un héros médiéval. À quel genre de récit appartient-elle ?** | chanson de geste | **P0 / sujet à reconsidérer** |
-| Vrai/Faux | Dans les arts du monde islamique, toute image d’un être vivant a toujours été interdite, quel que soit le contexte. | **Les arts du monde islamique se limitent à la calligraphie et aux motifs géométriques.** | Faux | À valider |
-| Vrai/Faux | À Java et à Bali, tous les ensembles de gamelan jouent exactement avec les mêmes instruments. | **Les ensembles de gamelan de Java et de Bali peuvent avoir des instruments et des styles musicaux différents.** | Vrai | À valider |
-| Vrai/Faux | Les morceaux de blues comptent tous exactement douze mesures. | **La célèbre grille de douze mesures est l'une des formes du blues, mais ce n'est pas la seule.** | Vrai | À valider |
+| QCM | Quel héros de la mythologie grecque tente de rejoindre Ithaque après la guerre de Troie ? | **Dans L’Odyssée, quel héros cherche à rentrer sur son île d’Ithaque ?** | Ulysse | Découverte |
+| QCM | La Grande Vague de Kanagawa n’est pas une peinture à l’huile. Avec quelle technique a-t-elle été produite ? | **La célèbre Grande Vague de Kanagawa est une œuvre venue de quel pays ?** | Du Japon | Découverte |
+| QCM | Quel film Pixar sorti en 1995 est considéré comme le premier long métrage entièrement animé par ordinateur ? | **Dans quel film d’animation rencontre-t-on Woody et Buzz l’Éclair ?** | Toy Story | Découverte |
+| QCM | En quelle année les frères Lumière organisent-ils leur célèbre séance de cinéma payante à Paris ? | **Quels frères français sont célèbres pour leurs premières projections de cinéma en 1895 ?** | Les frères Lumière | Découverte |
+| QCM | Quel peintre néerlandais a réalisé La Nuit étoilée, avec son ciel plein de tourbillons ? | **Quel peintre a réalisé La Nuit étoilée et son ciel aux grands tourbillons ?** | Vincent van Gogh | Découverte |
+| QCM | Quelle manière de peindre associe-t-on souvent aux impressionnistes, comme Monet ? | **Qu’essaient souvent de saisir les peintres impressionnistes, comme Monet ?** | Les effets changeants de la lumière | Curiosité |
+| QCM | Quel personnage de Molière est célèbre pour son obsession de l’argent ? | **Quel écrivain a créé le personnage avare d’Harpagon au théâtre ?** | Molière | Curiosité |
+| QCM | En quelle année a-t-on entendu pour la première fois la Neuvième Symphonie de Beethoven à Vienne ? | **Quel compositeur a écrit la Neuvième Symphonie, associée à l’Ode à la joie ?** | Ludwig van Beethoven | Curiosité |
+| Vrai/Faux | Quand un lieu entre au patrimoine mondial, il devient automatiquement la propriété de l’UNESCO. | **Un site inscrit au patrimoine mondial devient automatiquement la propriété de l’UNESCO.** | Faux | Découverte |
+| Vrai/Faux | Tous les films réalisés en Inde appartiennent à Bollywood. | **Bollywood désigne à lui seul tous les films produits en Inde.** | Faux | Curiosité |
+
+**Points pédagogiques à contrôler :**
+- `grande-vague-hokusai-estampe-qcm` — bonne réponse réétiquetée ou cible simplifiée ; vérifier la solution et les trois distracteurs avant intégration.
+- `lumiere-date-qcm` — bonne réponse réétiquetée ou cible simplifiée ; vérifier la solution et les trois distracteurs avant intégration.
+- `impressionnisme-caracteristique-qcm` — bonne réponse réétiquetée ou cible simplifiée ; vérifier la solution et les trois distracteurs avant intégration.
+- `moliere-comedie-caractere-qcm` — bonne réponse réétiquetée ou cible simplifiée ; vérifier la solution et les trois distracteurs avant intégration.
 
 ### Géographie
 
-| Type | Question V2 actuellement active | Proposition V3 | Réponse cible envisagée | Revue |
+| Format | V2 actuellement active | V3 accessible proposée | Réponse envisagée | Niveau |
 | --- | --- | --- | --- | --- |
-| QCM | Comment appelle-t-on un immense mouvement circulaire de courants à la surface des océans ? | **Dans certains océans, des courants de surface tournent en vastes circuits. Quel nom donne-t-on à ces ensembles ?** | Des gyres océaniques | **P0 / sujet à reconsidérer** |
-| QCM | Quand les constructions d’une ville gagnent du terrain sur les espaces agricoles alentour, quel phénomène observe-t-on ? | **Autour d'une ville, des lotissements remplacent progressivement les champs. Quel phénomène cela illustre-t-il ?** | L'étalement urbain | À valider |
-| QCM | Quand les sièges de grandes entreprises et les centres de décision se concentrent dans quelques grandes villes, de quel phénomène parle-t-on ? | **Les sièges de banques et de grandes entreprises se concentrent dans quelques grandes villes. Quel phénomène observe-t-on ?** | La métropolisation | À valider |
-| Réponse courte | Comment appelle-t-on le transport de marchandises passant du bateau au train ou au camion dans le même conteneur ? | **Un conteneur arrive par bateau, puis repart par train sans être vidé. Comment appelle-t-on ce type de transport ?** | transport intermodal | À valider |
-| Réponse courte | Comment appelle-t-on couramment une zone où il est particulièrement difficile de trouver un médecin ? | **Dans une zone rurale, il faut parfois parcourir des dizaines de kilomètres pour consulter un médecin. Quelle expression décrit cette situation ?** | désert médical | À valider |
-| Réponse courte | Comment appelle-t-on la répartition des différentes sources d’énergie utilisées par un pays ? | **Un pays utilise du pétrole, du nucléaire, du solaire et de l'éolien. Comment appelle-t-on la répartition de ces sources d'énergie ?** | mix énergétique | À valider |
-| Réponse courte | Après un tremblement de terre, une carte indique des niveaux de secousses différents selon les communes. Quel indicateur est représenté ? | **Un même séisme est à peine ressenti dans une ville, mais provoque de gros dégâts dans une autre. Quelle mesure décrit les effets observés sur place ?** | Intensité | À valider |
-| Vrai/Faux | On peut définir la mousson uniquement par la quantité de pluie, sans tenir compte des vents. | **La mousson est liée à un changement saisonnier des vents, qui peut entraîner une saison très pluvieuse.** | Vrai | À valider |
-| Vrai/Faux | Un pays situé à la source d’un fleuve peut toujours l’utiliser sans tenir compte des pays en aval. | **Un barrage construit en amont d'un fleuve ne peut pas modifier la quantité d'eau reçue dans les pays en aval.** | Faux | À valider |
-| Vrai/Faux | El Niño provoque exactement les mêmes sécheresses et pluies dans tous les pays. | **El Niño est un phénomène climatique qui prend naissance dans l'océan Atlantique.** | Faux | À valider |
+| QCM | En traversant l’équateur, on passe entre quelles deux moitiés du globe ? | **L’équateur sépare la Terre en quelles deux grandes moitiés ?** | Nord et Sud | Découverte |
+| QCM | Sur les cartes traditionnelles, quelle longitude sert de point de départ au méridien de Greenwich ? | **Sur un globe, quelle longitude correspond au méridien de Greenwich ?** | 0° | Curiosité |
+| QCM | Quelle affirmation est juste à propos de la taille de l’océan Pacifique ? | **Quel est le plus grand océan de notre planète ?** | L’océan Pacifique | Découverte |
+| QCM | Quand on annonce de la pluie pour demain, parle-t-on de météo ou de climat ? | **Quand on annonce de la pluie pour demain, parle-t-on de météo ou de climat ?** | De météo | Découverte |
+| QCM | Sur un globe terrestre, quelle coordonnée indique si vous êtes au nord ou au sud de l’équateur ? | **Quelle coordonnée indique si une ville est au nord ou au sud de l’équateur ?** | La latitude | Curiosité |
+| QCM | Les plaques tectoniques regroupent la croûte terrestre et la partie supérieure rigide du manteau. Comment s’appelle cette enveloppe ? | **Le mouvement des plaques terrestres est à l’origine de quel phénomène ?** | De nombreux séismes | Découverte |
+| Réponse courte | Dans quel pays se trouve le grand delta du Nil, visible comme un éventail vert sur les images satellites ? | **Dans quel pays le Nil termine-t-il son cours avant de se jeter dans la Méditerranée ?** | égypte / l'égypte | Découverte |
+| QCM | Lors d’une tempête, l’eau de mer recouvre temporairement la promenade d’une ville côtière. Quel phénomène se produit ? | **Pendant une tempête, la mer recouvre une rue normalement sèche. Que s’est-il passé ?** | Une inondation par la mer | Découverte |
+| Vrai/Faux | Un pays situé à la source d’un fleuve peut toujours l’utiliser sans tenir compte des pays en aval. | **Un barrage sur un fleuve peut modifier la quantité d’eau reçue dans un autre pays, en aval.** | Vrai | Curiosité |
+| Vrai/Faux | Le tourisme de masse peut créer des emplois tout en accentuant la pression sur l’eau, les transports et les logements. | **Le tourisme peut créer des emplois et, en même temps, rendre les logements plus chers pour les habitants.** | Vrai | Découverte |
+
+**Points pédagogiques à contrôler :**
+- `equateur-hemispheres-qcm` — bonne réponse réétiquetée ou cible simplifiée ; vérifier la solution et les trois distracteurs avant intégration.
+- `pacifique-plus-grand-bassin-oceanique-qcm` — bonne réponse réétiquetée ou cible simplifiée ; vérifier la solution et les trois distracteurs avant intégration.
+- `climat-meteo-difference-qcm` — bonne réponse réétiquetée ou cible simplifiée ; vérifier la solution et les trois distracteurs avant intégration.
+- `latitude-longitude-coordonnees-qcm` — bonne réponse réétiquetée ou cible simplifiée ; vérifier la solution et les trois distracteurs avant intégration.
 
 ### Histoire
 
-| Type | Question V2 actuellement active | Proposition V3 | Réponse cible envisagée | Revue |
+| Format | V2 actuellement active | V3 accessible proposée | Réponse envisagée | Niveau |
 | --- | --- | --- | --- | --- |
-| QCM | Comment appelle-t-on une guerre qui mobilise largement les usines et la population civile, en plus des armées ? | **En 1914-1918, les usines et la population civile participent massivement à l'effort militaire. Comment qualifie-t-on ce conflit ?** | Une guerre totale | À valider |
-| QCM | En quelle année des pays d’Afrique et d’Asie se réunissent-ils à Bandung pour affirmer leur place dans le monde ? | **En 1955, des pays d'Afrique et d'Asie se réunissent pour affirmer leur place dans le monde. Dans quelle ville ?** | Bandung | À valider |
-| QCM | Pendant la guerre froide, quel mouvement cherche à garder son autonomie face aux blocs américain et soviétique ? | **Pendant la guerre froide, certains États refusent de se ranger dans le bloc américain ou soviétique. Quel mouvement les rassemble ?** | Le Mouvement des non-alignés | À valider |
-| Réponse courte | Comment appelle-t-on le processus qui transforme, au fil des générations, des espèces sauvages en plantes cultivées ou en animaux d’élevage ? | **Le blé sauvage devient une plante cultivée et certains animaux sauvages sont élevés par les humains. Quel processus explique ces transformations ?** | domestication | À valider |
-| Réponse courte | Quel pays des Caraïbes est devenu indépendant en 1804 après une révolution contre l’esclavage à Saint-Domingue ? | **Quel pays devient indépendant en 1804 après la révolution menée à Saint-Domingue contre l'esclavage et la domination coloniale ?** | Haïti | À valider |
-| Réponse courte | Quel nom hébreu, couramment utilisé en français, désigne le génocide des Juifs d’Europe par les nazis et leurs collaborateurs ? | **Quel mot venu de l'hébreu désigne, en français, le génocide des Juifs d'Europe perpétré par les nazis et leurs collaborateurs ?** | Shoah | À valider |
-| Réponse courte | Quelle religion née en Inde se diffuse vers la Chine, notamment grâce aux moines voyageant sur les routes de la soie ? | **Des moines traversent l'Asie avec des textes venus d'Inde. Quelle religion contribuent-ils à diffuser jusqu'en Chine ?** | bouddhisme | À valider |
-| Vrai/Faux | Sur les routes de la soie, les marchands transportaient uniquement du tissu de soie. | **Sur les routes de la soie, on échangeait aussi des idées et des religions, pas seulement des marchandises.** | Vrai | À valider |
-| Vrai/Faux | La fin légale de l’esclavage a eu lieu à des dates différentes selon les pays et les empires. | **L'esclavage a été aboli à des moments différents selon les pays et les empires.** | Vrai | À valider |
-| Vrai/Faux | Dans l’Athènes antique, les citoyens pouvaient participer directement à l’Assemblée pour prendre des décisions. | **Dans l'Athènes antique, l'Assemblée participait directement aux décisions, mais une partie des habitants n'avait pas le droit d'y voter.** | Vrai | À valider |
+| Réponse courte | Quelle forteresse-prison parisienne est prise par la foule le 14 juillet 1789 ? | **Quel bâtiment parisien a été pris par la foule le 14 juillet 1789 ?** | la Bastille / Bastille | Découverte |
+| Réponse courte | Durant quel mois de 1989 les Berlinois peuvent-ils enfin franchir librement le mur ? | **En quel mois de 1989 le mur de Berlin a-t-il été ouvert ?** | novembre / en novembre | Curiosité |
+| QCM | Quelle technique Gutenberg perfectionne-t-il en Europe au XVe siècle ? | **Quel personnage a perfectionné l’imprimerie à caractères mobiles en Europe au XVe siècle ?** | Johannes Gutenberg | Découverte |
+| QCM | Qui dirige au départ l’expédition qui quitte l’Espagne en 1519 et accomplira le premier tour du monde ? | **Quel navigateur dirigeait au départ l’expédition qui a réalisé le premier tour du monde ?** | Ferdinand Magellan | Curiosité |
+| QCM | Pourquoi l’année 476 sert-elle de repère à la fin de l’Empire romain d’Occident ? | **Quelle partie de l’Empire romain a conventionnellement pris fin en 476 ?** | L’Empire romain d’Occident | Curiosité |
+| QCM | Qui proclame en 1804 l’indépendance de l’ancienne colonie française de Saint-Domingue ? | **Quel pays des Caraïbes a proclamé son indépendance en 1804 après une révolution contre l’esclavage ?** | Haïti | Curiosité |
+| QCM | Comment appelle-t-on une guerre qui mobilise largement les usines et la population civile, en plus des armées ? | **Pourquoi dit-on que la Première Guerre mondiale a été une « guerre totale » ?** | Car soldats, civils et usines participaient à l’effort de guerre | Curiosité |
+| QCM | De quel royaume Alexandre le Grand était-il roi avant de conquérir une grande partie de l’Empire perse ? | **De quel royaume Alexandre le Grand était-il roi ?** | De Macédoine | Curiosité |
+| Vrai/Faux | Le charbon a joué un rôle majeur dans le développement des usines pendant la première révolution industrielle. | **Le charbon a beaucoup servi à faire fonctionner les machines des premières usines industrielles.** | Vrai | Découverte |
+| Vrai/Faux | En 1789, les droits proclamés par la Déclaration n’étaient pas appliqués de façon égale à toutes les populations. | **Dès 1789, les femmes ont obtenu les mêmes droits politiques que les hommes en France.** | Faux | Curiosité |
+
+**Points pédagogiques à contrôler :**
+- `gutenberg-innovation-qcm` — bonne réponse réétiquetée ou cible simplifiée ; vérifier la solution et les trois distracteurs avant intégration.
+- `empire-romain-occident-476-qcm` — bonne réponse réétiquetée ou cible simplifiée ; vérifier la solution et les trois distracteurs avant intégration.
+- `haiti-independance-1804-qcm` — bonne réponse réétiquetée ou cible simplifiée ; vérifier la solution et les trois distracteurs avant intégration.
+- `premiere-guerre-mondiale-guerre-totale-qcm` — bonne réponse réétiquetée ou cible simplifiée ; vérifier la solution et les trois distracteurs avant intégration.
 
 ### Sport
 
-| Type | Question V2 actuellement active | Proposition V3 | Réponse cible envisagée | Revue |
+| Format | V2 actuellement active | V3 accessible proposée | Réponse envisagée | Niveau |
 | --- | --- | --- | --- | --- |
-| QCM | Deux sportifs soulèvent la même charge sur la même hauteur, mais l’un est plus rapide. Quelle qualité exprime-t-il davantage ? | **Deux haltérophiles soulèvent la même charge sur la même hauteur, mais l'un va plus vite. Quelle qualité développe-t-il davantage ?** | La puissance | À valider |
-| QCM | Quelle ville a accueilli les premiers Jeux olympiques de l’ère moderne en 1896 ? | **En 1896, dans quelle ville ont lieu les premiers Jeux olympiques de l'ère moderne ?** | Athènes | À valider |
-| QCM | Quelle organisation internationale tient à jour la liste des substances interdites dans le sport ? | **Quelle organisation internationale actualise la liste des substances et méthodes interdites dans le sport ?** | L'Agence mondiale antidopage | À valider |
-| Réponse courte | Comment appelle-t-on la filière qui utilise l’oxygène pour fournir de l’énergie lors d’un effort prolongé ? | **Pendant un effort long comme un marathon, quelle filière énergétique utilise l'oxygène pour alimenter les muscles ?** | Filière aérobie | À valider |
-| Réponse courte | Comment appelle-t-on la famille de nutriments à laquelle appartiennent les sucres et l’amidon ? | **Le pain, le riz et les pâtes sont riches en une famille de nutriments utilisée comme énergie. Laquelle ?** | Glucides | À valider |
-| Réponse courte | Comment appelle-t-on le système qui répartit les athlètes en catégories aux Jeux paralympiques ? | **Aux Jeux paralympiques, quel système répartit les athlètes selon l'impact de leur handicap sur leur sport ?** | Classification sportive | **P0 / sujet à reconsidérer** |
-| Réponse courte | Comment appelle-t-on le nombre de battements du cœur en une minute ? | **Une montre de sport affiche 145 battements de cœur par minute. Quelle mesure indique-t-elle ?** | Fréquence cardiaque | À valider |
-| Vrai/Faux | Aux premiers Jeux olympiques modernes de 1896, le marathon mesurait déjà exactement 42,195 kilomètres. | **Aux Jeux d'Athènes en 1896, le marathon était plus court que la distance officielle d'aujourd'hui.** | Vrai | À valider |
-| Vrai/Faux | Dans une course de nage libre, utiliser le crawl est toujours obligatoire. | **En nage libre, un nageur peut choisir sa technique, même si le crawl est le plus souvent utilisé.** | Vrai | À valider |
-| Vrai/Faux | Avec le Fosbury Flop, un sauteur franchit la barre le dos tourné vers elle. | **Au saut en hauteur, la technique Fosbury consiste à franchir la barre en lui tournant le dos.** | Vrai | À valider |
+| QCM | Dans quelle région du monde les règles du football moderne se sont-elles organisées au XIXe siècle ? | **Dans quel pays les règles du football moderne ont-elles été codifiées au XIXe siècle ?** | En Angleterre | Curiosité |
+| QCM | Au Tour de France, que signifie le maillot jaune porté par un coureur ? | **Au Tour de France, que signifie le maillot jaune ?** | Son porteur mène le classement général | Découverte |
+| QCM | Quelle distance officielle un marathonien doit-il parcourir ? | **Quelle est la distance officielle d’un marathon ?** | 42,195 kilomètres | Découverte |
+| QCM | Quelle ville a accueilli les premiers Jeux olympiques de l’ère moderne en 1896 ? | **Quelle ville a accueilli les premiers Jeux olympiques modernes en 1896 ?** | Athènes | Découverte |
+| QCM | Au goalball, pourquoi le ballon contient-il de petites clochettes ? | **Au goalball, comment les joueurs repèrent-ils le ballon sans le voir ?** | Grâce aux clochettes à l’intérieur du ballon | Curiosité |
+| QCM | Au basket international, combien de secondes une équipe a-t-elle normalement pour tenter un tir ? | **Au basketball, combien de secondes a-t-on normalement pour tenter un tir ?** | 24 secondes | Curiosité |
+| Réponse courte | Dans la Grèce antique, les Jeux olympiques revenaient tous les combien d’années ? | **Dans la Grèce antique, tous les combien d’années les Jeux olympiques étaient-ils organisés ?** | quatre ans / 4 ans | Découverte |
+| QCM | Que représentent les cinq anneaux du drapeau olympique ? | **Que représentent les cinq anneaux sur le drapeau olympique ?** | L’union des continents et des athlètes | Découverte |
+| Vrai/Faux | Les femmes participaient déjà aux premiers Jeux olympiques modernes, en 1896. | **Les femmes participaient déjà aux premiers Jeux olympiques modernes d’Athènes en 1896.** | Faux | Curiosité |
+| Vrai/Faux | Au football, un joueur peut être sanctionné pour hors-jeu en recevant directement une rentrée de touche. | **Au football, un joueur peut être sanctionné pour hors-jeu sur un ballon reçu directement d’une rentrée de touche.** | Faux | Curiosité |
 
-## Relecture recommandée
+**Points pédagogiques à contrôler :**
+- `histoire-football-regles-qcm` — bonne réponse réétiquetée ou cible simplifiée ; vérifier la solution et les trois distracteurs avant intégration.
+- `maillot-jaune-classement-qcm` — bonne réponse réétiquetée ou cible simplifiée ; vérifier la solution et les trois distracteurs avant intégration.
+- `goalball-ballon-sonore-masque-qcm` — bonne réponse réétiquetée ou cible simplifiée ; vérifier la solution et les trois distracteurs avant intégration.
 
-1. **Éditorial** : noter sur 5 clarté, intérêt, plaisir d'apprendre, niveau perçu. Un P0 non convaincant est remplacé, pas simplement raccourci.
-2. **Notateur** : tester les bonnes réponses et les variantes plausibles, notamment en réponse courte. Aucun nouvel alias n'est activé dans ces propositions tant qu'il n'est pas testé.
-3. **Scientifique / culturel** : vérifier la vérité, le contexte et les sources, spécialement quand la cible ou la valeur Vrai/Faux change.
-4. **Bêta qualitative** : faire lire un ensemble mixte à au moins cinq joueurs sans afficher la réponse à l'avance ; demander ce qu'ils ont compris et ce qu'ils auraient répondu spontanément.
-5. **Go/no-go** : zéro ambiguïté ou rejet injustifié résiduel, retours satisfaisants et relecture des 70 solutions avant d'envisager le chantier des 830 restantes.
+## Garde-fous du test bêta
+
+- Lire les questions **sans afficher d'abord la correction** et noter *clarté, intérêt, adéquation au niveau*. Le fait de réussir la réponse ne suffit pas à approuver la question.
+- Pour chaque QCM, vérifier que les trois distracteurs sont **plausibles mais faux** et que le choix correct correspond à l'énoncé actuel (pas à l'ancien).
+- Pour chaque vrai/faux, lire l'affirmation sans l'ancienne correction : confirmer univoquement le verdict, notamment les cinq inversions.
+- Pour les quatre réponses courtes, tester une réponse ordinaire (ex. Bastille, novembre, Égypte, « quatre ans ») avec le validateur réel, y compris les variantes accentuées.
+- Les sept domaines doivent rester variés pendant l'essai : pas de suite de dix définitions d'économie ou de thermodynamique.
+- Au moins cinq testeurs avec différents niveaux de culture générale ; conserver leurs commentaires qualitatifs et remplacer toute question ressentie comme injuste.
+- Même validé par les joueurs, ce lot **ne couvre pas les 830 autres questions**. Il ne suffit pas à autoriser la diffusion publique de tout le catalogue : révision graduelle, tests et release immuable ensuite.
 
 ## État technique
 
-- Charte : `docs/editorial/v3/CHARTE_CULTURE_G_V3.md`.
-- Données source + propositions : `docs/editorial/v3/pilote/*.json`.
-- Contrôle local/CI : `node scripts/test-culture-g-v3-pilot.mjs`.
-- **Aucun des 300 JSON de connaissances ni aucune table Supabase ne sont modifiés.**
-- Aucun import, aucune publication, aucune écriture sur l'historique du joueur.
+- Source V2 conservée dans le champ `base` de chaque fichier JSON.
+- Propositions V3 isolées dans `proposed`. Tous les éléments restent au statut `A_VALIDER` et portent `EDITORIAL_DRAFT_NOT_FOR_IMPORT`.
+- Revue hors ligne : `docs/editorial/v3/ATELIER_REVUE_70.html` — questions et réponses dans la page, sans accès à Supabase.
+- Validation automatique : `node scripts/test-culture-g-v3-pilot.mjs`. Les tests structurels ne garantissent pas à eux seuls l'exactitude factuelle.
+- Aucune migration, aucun changement de composants React ni de base de données.
