@@ -1,6 +1,6 @@
 # Culture G V3 — Rapport de chantier, première séquence
 
-14 octobre 2026. **Chantier incomplet : 840/900 interactions examinées, 60 restantes.** Ce rapport constitue un point de reprise, pas un audit final ni une validation de publication.
+14 octobre 2026. **Chantier incomplet : 871/900 interactions examinées, 29 restantes.** Ce rapport constitue un point de reprise, pas un audit final ni une validation de publication.
 
 ## Base et périmètre
 
@@ -177,11 +177,17 @@ Les trois répétitions sur la récupération de la fiche `entrainement-surcharg
 
 La mesure d’impact des grands événements distingue activité additionnelle, déplacement de visiteurs et héritage durable, d’après OCDE et comité olympique japonais. Les sources sportives, sanitaires et institutionnelles sont tracées par interaction avec leurs limites d’accès. Les 31 propositions passent le correcteur, le catalogue V3, les contrôles qualité V2 et les espaces Git. Aucun service hébergé, contenu historique ou moteur de progression n’est modifié.
 
+Le lot 029 ajoute 31 interactions : **871/900 examinées**, 29 restantes. Les symboles olympiques distinguent sens, palette et concepteur ; les premiers Jeux modernes sont complétés par Coubertin et Spiridon Louis. Le marathon ne redemande plus deux fois sa distance. Le judo distingue projet éducatif, entrée olympique et Kodokan. Charlotte Cooper est décrite comme première championne **individuelle**, sans effacer les participations en équipages mixtes.
+
+Les origines paralympiques séparent Rome, rééducation et tir à l’arc. La classification n’est pas un classement du niveau acquis par entraînement ; elle reste spécifique au sport. Les chiffres de participants divergents entre pages IPC ne sont pas repris comme questions. Les passages de natation sont vérifiés dans la version officielle FFN du règlement World Aquatics de février 2026 : nage libre seule et quatre nages, limite d’immersion, ordre individuel/relais et départ dans l’eau. Le PDF World Aquatics complet dépasse la limite de lecture de l’outil ; aucune consultation intégrale n’est revendiquée.
+
+La performance au 100 mètres distingue victoire et validité du record au vent ; la terminologie française précise d’homologation reste à étayer. Sommeil et sport distinguent mémoire, besoins individuels et décalage horaire, sans prescription uniforme. Le correcteur réel, le catalogue V3, la qualité V2 et les espaces Git passent après le lot. Aucun arbitrage initial n’est validé automatiquement.
+
 ## Reprise exacte
 
-État courant généré à partir des lots : **840/900**, 60 restantes, 95 à arbitrer. Il reste **0 interactions Histoire**, puis 60 dans les autres domaines. Les comptes des séquences historiques ci-dessus restent des photographies datées.
+État courant généré à partir des lots : **871/900**, 29 restantes, 96 à arbitrer. Il reste **0 interactions Histoire**, puis 29 dans les autres domaines. Les comptes des séquences historiques ci-dessus restent des photographies datées.
 
-Sélectionner les entrées `A_EXAMINER` dans `INVENTAIRE_REFONTE_900.json`. Ne pas recommencer les UUID ayant déjà une proposition. Prochain lot proposé dans l’ordre de mission (31 interactions encore non examinées) : `jeux-olympiques-histoire-symboles`, `judo-kano-education-sport-moderne`, `maillot-jaune-tour-france`, `marathon-distance-42195`, `natation-nages-reglementation`, `origines-jeux-paralympiques-stoke-mandeville-rome`, `paralympiques-origines-classification`, `participation-femmes-jeux-olympiques-paris-1900`, `performance-mesure-records`, `premiers-jeux-olympiques-modernes-athenes-1896`, `quatre-nages-individuel-ordre`, `recuperation-sommeil-performance`. Les sources et les originaux devront être lus avant de compter ce lot.
+Sélectionner les entrées `A_EXAMINER` dans `INVENTAIRE_REFONTE_900.json`. Ne pas recommencer les UUID ayant déjà une proposition. Prochain lot proposé dans l’ordre de mission (29 interactions encore non examinées) : `regle-hors-jeu-football`, `regles-arbitrage-var`, `rugby-essai-transformation-penalite`, `sport-feminin-professionnalisation`, `sport-handicap-inclusion`, `sport-nutrition-hydratation-effort`, `sport-sponsoring-droits-medias`, `tennis-jeu-set-match`, `tie-break-tennis`, `volleyball-trois-touches-hors-contre`. Les sources et les originaux devront être lus avant de compter ce lot.
 
 Les anciens arbitrages ne sont pas approuvés automatiquement. Les conflits de sources, réponses libres et doublons demeurent à examiner ; toute nouvelle décision doit être tracée explicitement. Résoudre les recouvrements entre les deux Gutenberg, les deux routes de la soie et les deux Réformes par des angles différents ou une correspondance de remplacement.
 
