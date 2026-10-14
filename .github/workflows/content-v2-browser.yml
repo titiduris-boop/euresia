@@ -1,6 +1,11 @@
 name: Content V2 isolated browser
 on:
   workflow_dispatch:
+    inputs:
+      v3:
+        description: 'Run accepted Culture G V3 on the isolated local stack'
+        type: boolean
+        default: false
   pull_request:
     paths:
       - 'scripts/*content*e2e*'
@@ -24,6 +29,8 @@ concurrency:
   cancel-in-progress: true
 jobs:
   browser:
+    env:
+      CULTURE_G_V3_E2E: ${{ inputs.v3 && '1' || '0' }}
     runs-on: ubuntu-latest
     timeout-minutes: 35
     steps:

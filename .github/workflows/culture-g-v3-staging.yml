@@ -5,6 +5,10 @@ on:
       - 'docs/editorial/v3/**'
       - 'scripts/*culture-g-v3*'
       - 'scripts/content/culture-g-v3-postgres-fixture.mts'
+      - 'scripts/content/culture-g-v3-application-postgres.mts'
+      - 'lib/learning/**'
+      - 'lib/progression/player-knowledge-v1.ts'
+      - 'app/api/**'
       - 'scripts/sql/culture-g-v3-staging-001.sql'
       - 'scripts/test-content-versions-postgres-v2.mjs'
       - 'lib/learning/answer-validation-v1.ts'
@@ -28,10 +32,11 @@ jobs:
       - run: npm ci
       - run: node scripts/test-culture-g-v3-catalog.mts --complete
       - run: node scripts/test-culture-g-v3-staging.mts
+      - run: node scripts/test-culture-g-v3-application.mts
       - run: node scripts/build-culture-g-v3-staging.mts
       - run: node scripts/test-content-model-v2.mts
       - run: node scripts/test-content-versions-v2.mts
-      - run: node scripts/test-content-versions-postgres-v2.mjs --v3-staging
+      - run: node scripts/test-content-versions-postgres-v2.mjs --v3-staging --v3-application
       - run: npm run lint
       - run: npx tsc --noEmit
       - run: git diff --exit-code -- content/nodes docs/editorial/v3/propositions
