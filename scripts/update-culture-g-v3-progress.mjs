@@ -69,7 +69,7 @@ Les changements de type et niveau restent des propositions : le protocole de rel
 
 ## Reprise
 
-Poursuivre d’abord les propositions pilotes restantes, puis l’Histoire et les autres domaines dans l’ordre de mission. Première interaction non examinée dans l’ordre actuel de l’inventaire : \`${next?.interaction_slug ?? 'aucune'}\` (${next?.domain ?? 'catalogue complet'}). Consulter le rapport de chantier et les fichiers de lots pour les vérifications réellement exécutées.
+Poursuivre les interactions encore non examinées dans l’ordre de mission, en conservant les 84 pilotes déjà examinés. Première interaction non examinée : \`${next?.interaction_slug ?? 'aucune'}\` (${next?.domain ?? 'catalogue complet'}). Consulter le rapport de chantier et les fichiers de lots pour les vérifications réellement exécutées.
 
 Ne modifier ni \`content/nodes\`, ni les versions V1/V2, ni le moteur de progression. Aucune migration, synchronisation, fusion ou publication n’est autorisée.
 `;
@@ -85,7 +85,7 @@ if (fs.existsSync(reportPath)) {
     if (nextNodes.includes(item.node_slug)) continue;
     nextNodes.push(item.node_slug);
     nextCount += inventory.entries.filter(e => e.node_slug === item.node_slug && !e.proposal_file).length;
-    if (nextCount >= 30 || item.domain !== next?.domain) break;
+    if (nextCount >= 30) break;
   }
   const historyRemaining = inventory.entries.filter(e => e.domain === 'Histoire' && !e.proposal_file).length;
   const resume = `## Reprise exacte

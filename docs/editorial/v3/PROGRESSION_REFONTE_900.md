@@ -40,6 +40,6 @@ Les changements de type et niveau restent des propositions : le protocole de rel
 
 ## Reprise
 
-Poursuivre d’abord les propositions pilotes restantes, puis l’Histoire et les autres domaines dans l’ordre de mission. Première interaction non examinée dans l’ordre actuel de l’inventaire : `osmose-membrane-semi-permeable-qcm` (Sciences). Consulter le rapport de chantier et les fichiers de lots pour les vérifications réellement exécutées.
+Poursuivre les interactions encore non examinées dans l’ordre de mission, en conservant les 84 pilotes déjà examinés. Première interaction non examinée : `osmose-membrane-semi-permeable-qcm` (Sciences). Consulter le rapport de chantier et les fichiers de lots pour les vérifications réellement exécutées.
 
 Ne modifier ni `content/nodes`, ni les versions V1/V2, ni le moteur de progression. Aucune migration, synchronisation, fusion ou publication n’est autorisée.
