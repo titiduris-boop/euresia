@@ -82,6 +82,20 @@ try{
   const design=JSON.parse(fs.readFileSync('docs/editorial/v3/POLITIQUE_ADAPTATIVE_PROPOSEE.json','utf8'));
   for(const [level,cycle] of Object.entries(design.cycles_by_nearest_anchor))for(let offset=0;offset<(cycle as number[]).length;offset++)
     assert.equal(targetDifficultyV3({trustedDomainRating:design.anchors[Number(level)-1],previousDifficulty:5,recentCorrect:[],offset}),(cycle as number[])[offset]);
+  // Reject corrupt, incomplete or mixed-release catalogues before any selection.
+  const cleanVersions=[...tables.interaction_versions_v2];
+  const assertRejected=async (versions:typeof cleanVersions,label:string)=>{
+    tables.interaction_versions_v2=versions;
+    await assert.rejects(()=>loadSelectionCatalogV3(admin as never,{releaseId:release}),undefined,label);
+  };
+  await assertRejected(cleanVersions.slice(0,899),'899/900 versions must fail closed');
+  await assertRejected([...cleanVersions,cleanVersions[0]],'Duplicate interaction version must fail closed');
+  await assertRejected(cleanVersions.map((v,i)=>i===0?{...v,release_id:'foreign-release'}:v),'Foreign release must fail closed');
+  await assertRejected(cleanVersions.map((v,i)=>i===0?{...v,base_difficulty:6}:v),'Out-of-range difficulty must fail closed');
+  await assertRejected(cleanVersions.map((v,i)=>i===0?{...v,knowledge_node_id:cleanVersions[1].knowledge_node_id}:v),
+    '299 distinct knowledge identities must fail closed');
+  tables.interaction_versions_v2=cleanVersions;
+  assert.equal((await loadSelectionCatalogV3(admin as never,{releaseId:release}))!.interactions.size,900);
   console.log('PASS V3 application HTTP: 900 real grader calls, four V2/V3 format transitions, private allowlists; actual candidate loader with mixed-domain expertise; gradual policy and no rating writes. Memory transport; PostgreSQL tested separately.');
 }finally{
   for(const [key,value] of [['CONTENT_VERSIONING_V2',oldFlags.version],['CONTENT_CATALOG_V3',oldFlags.catalog]]){
