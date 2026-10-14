@@ -3,7 +3,7 @@
 begin;
 do $$begin
  if current_setting('euresia.isolated_test',true) is distinct from 'on'
-    or not coalesce((current_database() like 'euresia_v3_isolated%' and inet_server_addr()='127.0.0.1'::inet
+    or not coalesce((current_database() like 'euresia_v3_isolated%' and (inet_server_addr()='127.0.0.1'::inet or inet_server_addr() is null)
       or current_database()='postgres' and current_setting('euresia.isolated_stack',true)='culture-g-v3-local-browser' and inet_server_addr() is null),false) then
   raise exception 'Isolated V3 test database required';
  end if;
