@@ -1,6 +1,6 @@
 # Culture G V3 — Rapport de chantier, première séquence
 
-14 octobre 2026. **Chantier incomplet : 168/900 interactions examinées, 732 restantes.** Ce rapport constitue un point de reprise, pas un audit final ni une validation de publication.
+14 octobre 2026. **Chantier incomplet : 207/900 interactions examinées, 693 restantes.** Ce rapport constitue un point de reprise, pas un audit final ni une validation de publication.
 
 ## Base et périmètre
 
@@ -61,11 +61,21 @@ Le contrôle `--complete` a été exécuté : il refuse explicitement 138 au lie
 
 Pas de test PostgreSQL ni de recette navigateur V3 exécuté : aucune nouvelle release jouable, logique applicative ou migration V3 n’est créée. Ces vérifications restent nécessaires sur environnement isolé lors de l’intégration ; les anciens résultats V2 ne sont pas présentés comme une recette V3.
 
+## Travail effectivement réalisé — séquence 002
+
+Les lots 006 et 007 ajoutent respectivement 30 et 39 interactions : empires et transmission des savoirs, puis révolutions, échanges et institutions. **Histoire atteint 135/135 interactions examinées**, sans modification du catalogue historique. Le chantier reste incomplet à 207/900.
+
+Les deux Réformes distinguent Luther de Calvin. Le doublon des routes de la soie reçoit une proposition complète sur Marco Polo et son récit, avec trois correspondances explicites ; aucune maîtrise historique ne devra être transférée au nouveau sujet. La République romaine conserve une question experte contextualisée sur les comices centuriates. Les réponses libres évitent de redemander des noms déjà fournis dans les autres formats.
+
+Huit nouveaux arbitrages portent notamment sur les sources accessibles seulement en extrait, la coexistence des manuscrits et imprimés, le pouvoir royal et l’étendue des routes transsahariennes. Les 20 arbitrages de départ restent inchangés. Les 28 propositions à arbitrer ne sont pas approuvées ; les autres attendent aussi une revue humaine.
+
+Après chacun de ces deux lots : contrôle du catalogue V3, qualité V2 et vérification des espaces Git réussis. Les vérifications complètes de la séquence 001 ci-dessus restent une photographie antérieure, sans prétendre qu’elles ont toutes été relancées sur ces nouveaux lots.
+
 ## Reprise exacte
 
-État courant généré à partir des lots : **168/900**, 732 restantes, 26 à arbitrer. Il reste **39 interactions Histoire**, puis 693 dans les autres domaines. Les comptes des séquences historiques ci-dessus restent des photographies datées.
+État courant généré à partir des lots : **207/900**, 693 restantes, 28 à arbitrer. Il reste **0 interactions Histoire**, puis 693 dans les autres domaines. Les comptes des séquences historiques ci-dessus restent des photographies datées.
 
-Sélectionner les entrées `A_EXAMINER` dans `INVENTAIRE_REFONTE_900.json`. Ne pas recommencer les UUID ayant déjà une proposition. Prochain lot proposé dans l’ordre de mission (30 interactions encore non examinées) : `pierre-rosette-hieroglyphes`, `prise-bastille-14-juillet-1789`, `reforme-protestante-1517-luther`, `reforme-protestante-causes`, `renaissance-humanisme-imprimerie`, `republique-romaine-institutions`, `revolution-francaise-1789-causes`, `routes-soie-echanges-eurasiens`, `routes-soie-echanges`, `routes-transsahariennes-echanges`. Les sources et les originaux devront être lus avant de compter ce lot.
+Sélectionner les entrées `A_EXAMINER` dans `INVENTAIRE_REFONTE_900.json`. Ne pas recommencer les UUID ayant déjà une proposition. Prochain lot proposé dans l’ordre de mission (31 interactions encore non examinées) : `agriculture-intensive-agroecologie`, `bassin-versant-exutoire-commun`, `ceinture-feu-pacifique`, `circulation-thermohaline-oceanique`, `climat-meteo-difference`, `conteneurisation-commerce-mondial`, `courants-marins-thermohaline`, `desertification-causes-consequences`, `dorsale-medio-atlantique-divergence-plaques`, `effet-coriolis-hemispheres`, `el-nino-couplage-ocean-atmosphere`. Les sources et les originaux devront être lus avant de compter ce lot.
 
 Les anciens arbitrages ne sont pas approuvés automatiquement. Les conflits de sources, réponses libres et doublons demeurent à examiner ; toute nouvelle décision doit être tracée explicitement. Résoudre les recouvrements entre les deux Gutenberg, les deux routes de la soie et les deux Réformes par des angles différents ou une correspondance de remplacement.
 
