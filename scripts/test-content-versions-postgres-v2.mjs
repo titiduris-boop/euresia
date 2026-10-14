@@ -6,6 +6,8 @@ import {readdirSync,mkdirSync,readFileSync,writeFileSync} from 'node:fs';
 import {resolve,join} from 'node:path';
 import {createHash} from 'node:crypto';
 import {loadContentCatalog} from './content/catalog-v2.mjs';
+import {assertIsolatedV3Environment,testV3Postgres} from './content/culture-g-v3-postgres-fixture.mts';
+if(process.argv.includes('--v3-staging'))assertIsolatedV3Environment();
 const exec=promisify(execFile),name=`euresia-versions-pg-${process.pid}`;
 const migration='20261013080035_interaction_catalog_versions_v2.sql';
 const native=process.argv.includes('--native');
@@ -183,6 +185,7 @@ try {
   const snapshot=`select coalesce(jsonb_agg(to_jsonb(t) order by to_jsonb(t)::text),'[]') from public.${table} t`;
   assert.equal(await sql(snapshot,'restored_versioned'),await sql(snapshot),`Exact native restore: ${table}`);
  }
+ if(process.argv.includes('--v3-staging'))await testV3Postgres({sql,docker,name,native,nativeData});
  await sql(`update interactions set prompt='Unexpected edit' where id='${q}'`);
  await assert.rejects(role(`select activate_content_release_v2('test-v2','legacy-v1')`),/Unexpected concurrent editorial change/);
  // Optional real coherent editorial snapshot: never uploaded to CI or Git.

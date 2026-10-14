@@ -60,7 +60,8 @@ export function buildStaging(data = loadInputs()) {
   }).sort((a,b) => a.entry.interaction_id.localeCompare(b.entry.interaction_id, 'en'));
   assert.equal(proposals.length, 900);
   assert.equal(new Set(proposals.map(p => p.entry.interaction_id)).size, 900);
-  const knowledge = new Map<string, {id: string; slug: string; domain: string; historical_id: string; historical_slug: string; replacement: boolean}>();
+  const knowledge = new Map<string, {id: string; slug: string; domain: string; historical_id: string; historical_slug: string;
+    replacement: boolean; proposed_title: string|null; replacement_reason: string|null}>();
   const seenPrompts = new Set<string>();
   const versions = proposals.map(({entry: e, file}) => {
     const old = originalById.get(e.interaction_id); assert.ok(old, 'Unknown historical UUID');
@@ -72,7 +73,8 @@ export function buildStaging(data = loadInputs()) {
     else {assert.notEqual(e.category, 'D'); assert.equal(e.replacement, undefined);}
     const node = {id: target ? identity(`knowledge:${target}`) : old.knowledge_node_id,
       slug: target ?? old.node_slug, domain: old.domain, historical_id: old.knowledge_node_id,
-      historical_slug: old.node_slug, replacement: Boolean(target)};
+      historical_slug: old.node_slug, replacement: Boolean(target),
+      proposed_title: target ? e.replacement!.title : null, replacement_reason: target ? e.replacement!.mapping_reason : null};
     if (knowledge.has(old.node_slug)) assert.deepEqual(knowledge.get(old.node_slug), node);
     knowledge.set(old.node_slug, node);
     const p = e.proposed;

@@ -1,0 +1,42 @@
+name: Culture G V3 offline and isolated SQL staging
+on:
+  pull_request:
+    paths:
+      - 'docs/editorial/v3/**'
+      - 'scripts/*culture-g-v3*'
+      - 'scripts/content/culture-g-v3-postgres-fixture.mts'
+      - 'scripts/sql/culture-g-v3-staging-001.sql'
+      - 'scripts/test-content-versions-postgres-v2.mjs'
+      - 'lib/learning/answer-validation-v1.ts'
+      - 'content/nodes/**'
+      - '.github/workflows/culture-g-v3-staging.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  staging:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci
+      - run: node scripts/test-culture-g-v3-catalog.mts --complete
+      - run: node scripts/test-culture-g-v3-staging.mts
+      - run: node scripts/build-culture-g-v3-staging.mts
+      - run: node scripts/test-content-model-v2.mts
+      - run: node scripts/test-content-versions-v2.mts
+      - run: node scripts/test-content-versions-postgres-v2.mjs --v3-staging
+      - run: npm run lint
+      - run: npx tsc --noEmit
+      - run: git diff --exit-code -- content/nodes docs/editorial/v3/propositions
+      - uses: actions/upload-artifact@v4
+        with:
+          name: culture-g-v3-private-staging-not-for-import
+          path: artifacts/culture-g-v3/*.json
+          retention-days: 7

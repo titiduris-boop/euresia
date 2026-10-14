@@ -55,3 +55,9 @@ Implémenter le constructeur/diff **hors ligne** de la porte 1, ses tests sur le
 - SQL d'intégration et rollback démontrés sur base isolée, et tests réussis.
 - Compatibilité du moteur de sélection testée par domaine.
 - Aucune opération live sans demande explicite de publication.
+
+## Suivi technique — 14 octobre 2026
+
+La porte 1 est implémentée et validée localement : constructeur hors ligne, 300 connaissances / 900 interactions, diff exhaustif, cinq remplacements et snapshot reproductible. Voir `RAPPORT_INTEGRATION_STAGING_V3.md` et `STAGING_ARTIFACTS_SHA256.json`.
+
+Les portes 2–3 disposent d'un contrat SQL expérimental versionné, testé sur PostgreSQL 17.11 portable isolé. Il reste volontairement hors de `supabase/migrations` : ses tables et son pointeur privés ne sont pas encore branchés aux API applicatives. Les historiques V2 restent protégés par leur suite réelle, sans assouplissement de leurs invariants. **Le passage de ces tests ne valide pas encore une activation V3 dans le jeu.** Les artefacts restent `NOT_FOR_IMPORT` ; portes 4–5 et publication non exécutées.
