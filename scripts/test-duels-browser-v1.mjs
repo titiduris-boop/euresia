@@ -24,7 +24,7 @@ try {
  const tables=['attempts','user_knowledge_states','xp_events','streak_events','user_streaks','league_point_events','league_memberships','league_groups','league_seasons','user_global_ratings','user_domain_ratings','user_rating_history'];
  const snapshot=async()=>{const out={};for(const t of tables)out[t]=await sql(`select coalesce(jsonb_agg(to_jsonb(t) order by to_jsonb(t)::text),'[]') from ${t} t`);return out;};
  const before=await snapshot();
- for(const path of ['components/ui','components/brand','components/friends','components/duels','components/product-navigation-v1.tsx','app/protected/friends','app/protected/duels','app/protected/layout.tsx','app/globals.css','lib/social','lib/learning/answer-validation-v1.ts','lib/utils.ts','tailwind.config.ts','postcss.config.mjs','public/brand'])copy(path);
+ for(const path of ['components/ui','components/brand','components/friends','components/duels','components/rewards','lib/profile/profile-presentation-v1.ts','components/product-navigation-v1.tsx','app/protected/friends','app/protected/duels','app/protected/layout.tsx','app/globals.css','lib/social','lib/learning/answer-validation-v1.ts','lib/utils.ts','tailwind.config.ts','postcss.config.mjs','public/brand'])copy(path);
  symlinkSync(join(root,'node_modules'),join(dir,'node_modules'),'dir');
  write('package.json',JSON.stringify({private:true}));
  write('tsconfig.json',JSON.stringify({compilerOptions:{target:'ES2017',lib:['dom','esnext'],strict:true,esModuleInterop:true,module:'esnext',moduleResolution:'bundler',jsx:'react-jsx',resolveJsonModule:true,paths:{'@/*':['./*']},plugins:[{name:'next'}]},include:['**/*.ts','**/*.tsx','.next/types/**/*.ts'],exclude:['node_modules']}));
