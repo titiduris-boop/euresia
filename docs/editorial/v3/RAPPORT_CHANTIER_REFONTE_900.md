@@ -1,6 +1,6 @@
 # Culture G V3 — Rapport de chantier, première séquence
 
-14 octobre 2026. **Chantier incomplet : 390/900 interactions examinées, 510 restantes.** Ce rapport constitue un point de reprise, pas un audit final ni une validation de publication.
+14 octobre 2026. **Chantier incomplet : 420/900 interactions examinées, 480 restantes.** Ce rapport constitue un point de reprise, pas un audit final ni une validation de publication.
 
 ## Base et périmètre
 
@@ -97,11 +97,15 @@ Le lot 013 ajoute 30 interactions Sciences : puissance et énergie, entropie, Ga
 
 Les réponses courtes évitent de refaire Newton, hypothèse, microbiote et ondes électromagnétiques : elles portent sur interaction de forces, groupe témoin, fibres et photons. Les noms d’unités, les nombres sans unité et les variantes sont exécutés avec le correcteur réel. La distinction historique microbiome/microbiote demeure documentée comme réserve de terminologie, sans présenter microbiome comme un terme toujours faux. Les trois contrôles de lot passent.
 
+Le lot 014 ajoute 30 interactions Sciences, soit 420/900. L’osmose distingue désormais la membrane, le transfert spontané sous conditions et le dessalement par osmose inverse sous pression ; cette dernière proposition est vérifiée auprès de l’USGS. Les deux photosynthèses explorent organites et dioxygène d’un côté, respiration et ATP de l’autre. Corrélation et causalité restent distinctes, comme conservation des atomes et sortie d’un gaz d’un récipient ouvert.
+
+La sélection naturelle et la dérive gardent des angles séparés ; Darwin et Lavoisier apportent des repères de découverte. L’immunité distingue réponse adaptative, mémoire et anticorps. Restent notamment à étayer le goulot d’étranglement génétique et l’exemple de caméra thermique ; la réponse courte relativiste conserve une réserve de recouvrement avec le pilote. Les contrôles V3, qualité V2 et espaces Git passent.
+
 ## Reprise exacte
 
-État courant généré à partir des lots : **390/900**, 510 restantes, 52 à arbitrer. Il reste **0 interactions Histoire**, puis 510 dans les autres domaines. Les comptes des séquences historiques ci-dessus restent des photographies datées.
+État courant généré à partir des lots : **420/900**, 480 restantes, 56 à arbitrer. Il reste **0 interactions Histoire**, puis 480 dans les autres domaines. Les comptes des séquences historiques ci-dessus restent des photographies datées.
 
-Sélectionner les entrées `A_EXAMINER` dans `INVENTAIRE_REFONTE_900.json`. Ne pas recommencer les UUID ayant déjà une proposition. Prochain lot proposé dans l’ordre de mission (30 interactions encore non examinées) : `osmose-membrane-semi-permeable`, `photosynthese-energie-lumineuse`, `photosynthese-respiration-cellulaire`, `probabilite-statistique-correlation-causation`, `reactions-chimiques-conservation-masse`, `relativite-restreinte-espace-temps`, `revolution-terre-autour-soleil`, `selection-naturelle-evolution`, `selection-naturelle-variation-hereditaire`, `spectre-electromagnetique-lumiere-visible`, `systeme-immunitaire-inne-adaptatif`. Les sources et les originaux devront être lus avant de compter ce lot.
+Sélectionner les entrées `A_EXAMINER` dans `INVENTAIRE_REFONTE_900.json`. Ne pas recommencer les UUID ayant déjà une proposition. Prochain lot proposé dans l’ordre de mission (30 interactions encore non examinées) : `tableau-periodique-elements`, `tectonique-plaques-cycle-roches`, `theorie-big-bang-expansion`, `theorie-cellulaire-unite-vie`, `theorie-microbienne-maladies-infectieuses`, `thermodynamique-premier-second-principe`, `troisieme-loi-newton-action-reaction`, `vaccins-memoire-immunitaire`, `vitesse-lumiere-vide`, `allegorie-caverne-platon`. Les sources et les originaux devront être lus avant de compter ce lot.
 
 Les anciens arbitrages ne sont pas approuvés automatiquement. Les conflits de sources, réponses libres et doublons demeurent à examiner ; toute nouvelle décision doit être tracée explicitement. Résoudre les recouvrements entre les deux Gutenberg, les deux routes de la soie et les deux Réformes par des angles différents ou une correspondance de remplacement.
 

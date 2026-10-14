@@ -6,13 +6,13 @@ Branche : `content/culture-g-v3-pilote-70` ; [PR #69](https://github.com/titidur
 
 ## Couverture réelle
 
-**390/900 interactions examinées et proposées ; 510 restantes.** Les 900 UUID sont inventoriés, mais l’inventaire seul ne vaut pas examen éditorial. Les références proviennent de Git V2 et d’une capture éditoriale locale vérifiée du 13 octobre (empreinte dans le JSON), sans connexion Supabase. Cette capture ancienne sert aux identités, jamais à publier.
+**420/900 interactions examinées et proposées ; 480 restantes.** Les 900 UUID sont inventoriés, mais l’inventaire seul ne vaut pas examen éditorial. Les références proviennent de Git V2 et d’une capture éditoriale locale vérifiée du 13 octobre (empreinte dans le JSON), sans connexion Supabase. Cette capture ancienne sert aux identités, jamais à publier.
 
 | Domaine | Examinées | Total | Restantes | Connaissances entièrement examinées |
 | --- | ---: | ---: | ---: | ---: |
 | Histoire | 135 | 135 | 0 | 45/45 |
 | Géographie | 126 | 126 | 0 | 42/42 |
-| Sciences | 81 | 138 | 57 | 26/46 |
+| Sciences | 111 | 138 | 27 | 37/46 |
 | Arts & Culture | 12 | 132 | 120 | 0/44 |
 | Politique & Institutions | 12 | 126 | 114 | 0/42 |
 | Économie | 12 | 126 | 114 | 0/42 |
@@ -24,11 +24,11 @@ Pilote d’accueil réexaminé : **70/70**. Pilote avancé lié à un UUID et r�
 
 | Difficulté | 1 | 2 | 3 | 4 | 5 |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Interactions proposées | 63 | 161 | 129 | 33 | 4 |
+| Interactions proposées | 64 | 170 | 144 | 38 | 4 |
 
-Catégories par interaction : A 174, B 150, C 60, D 6. Connaissances concernées : A 124, B 105, C 48, D 2 ; ces ensembles peuvent se recouper et ne s’additionnent pas. Une catégorie D exige une correspondance explicite vers la connaissance de remplacement.
+Catégories par interaction : A 187, B 161, C 66, D 6. Connaissances concernées : A 131, B 112, C 51, D 2 ; ces ensembles peuvent se recouper et ne s’additionnent pas. Une catégorie D exige une correspondance explicite vers la connaissance de remplacement.
 
-**52 propositions à arbitrer** ; 338 à valider humainement. Aucun résultat bêta ni accord V3 n’est enregistré. Les niveaux sont estimés éditorialement, sans imposer la distribution indicative comme quota.
+**56 propositions à arbitrer** ; 364 à valider humainement. Aucun résultat bêta ni accord V3 n’est enregistré. Les niveaux sont estimés éditorialement, sans imposer la distribution indicative comme quota.
 
 ## Vérifications et limites
 
@@ -40,6 +40,6 @@ Les changements de type et niveau restent des propositions : le protocole de rel
 
 ## Reprise
 
-Poursuivre les interactions encore non examinées dans l’ordre de mission, en conservant les 84 pilotes déjà examinés. Première interaction non examinée : `osmose-membrane-semi-permeable-qcm` (Sciences). Consulter le rapport de chantier et les fichiers de lots pour les vérifications réellement exécutées.
+Poursuivre les interactions encore non examinées dans l’ordre de mission, en conservant les 84 pilotes déjà examinés. Première interaction non examinée : `tableau-periodique-elements-qcm` (Sciences). Consulter le rapport de chantier et les fichiers de lots pour les vérifications réellement exécutées.
 
 Ne modifier ni `content/nodes`, ni les versions V1/V2, ni le moteur de progression. Aucune migration, synchronisation, fusion ou publication n’est autorisée.
