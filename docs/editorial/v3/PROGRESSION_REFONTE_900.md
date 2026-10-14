@@ -6,12 +6,12 @@ Branche : `content/culture-g-v3-pilote-70` ; [PR #69](https://github.com/titidur
 
 ## Couverture réelle
 
-**269/900 interactions examinées et proposées ; 631 restantes.** Les 900 UUID sont inventoriés, mais l’inventaire seul ne vaut pas examen éditorial. Les références proviennent de Git V2 et d’une capture éditoriale locale vérifiée du 13 octobre (empreinte dans le JSON), sans connexion Supabase. Cette capture ancienne sert aux identités, jamais à publier.
+**301/900 interactions examinées et proposées ; 599 restantes.** Les 900 UUID sont inventoriés, mais l’inventaire seul ne vaut pas examen éditorial. Les références proviennent de Git V2 et d’une capture éditoriale locale vérifiée du 13 octobre (empreinte dans le JSON), sans connexion Supabase. Cette capture ancienne sert aux identités, jamais à publier.
 
 | Domaine | Examinées | Total | Restantes | Connaissances entièrement examinées |
 | --- | ---: | ---: | ---: | ---: |
 | Histoire | 135 | 135 | 0 | 45/45 |
-| Géographie | 74 | 126 | 52 | 23/42 |
+| Géographie | 106 | 126 | 20 | 35/42 |
 | Sciences | 12 | 138 | 126 | 0/46 |
 | Arts & Culture | 12 | 132 | 120 | 0/44 |
 | Politique & Institutions | 12 | 126 | 114 | 0/42 |
@@ -24,11 +24,11 @@ Pilote d’accueil réexaminé : **70/70**. Pilote avancé lié à un UUID et r�
 
 | Difficulté | 1 | 2 | 3 | 4 | 5 |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Interactions proposées | 55 | 111 | 81 | 20 | 2 |
+| Interactions proposées | 58 | 123 | 94 | 23 | 3 |
 
-Catégories par interaction : A 115, B 110, C 38, D 6. Connaissances concernées : A 90, B 77, C 31, D 2 ; ces ensembles peuvent se recouper et ne s’additionnent pas. Une catégorie D exige une correspondance explicite vers la connaissance de remplacement.
+Catégories par interaction : A 131, B 121, C 43, D 6. Connaissances concernées : A 100, B 85, C 34, D 2 ; ces ensembles peuvent se recouper et ne s’additionnent pas. Une catégorie D exige une correspondance explicite vers la connaissance de remplacement.
 
-**35 propositions à arbitrer** ; 234 à valider humainement. Aucun résultat bêta ni accord V3 n’est enregistré. Les niveaux sont estimés éditorialement, sans imposer la distribution indicative comme quota.
+**41 propositions à arbitrer** ; 260 à valider humainement. Aucun résultat bêta ni accord V3 n’est enregistré. Les niveaux sont estimés éditorialement, sans imposer la distribution indicative comme quota.
 
 ## Vérifications et limites
 
@@ -40,6 +40,6 @@ Les changements de type et niveau restent des propositions : le protocole de rel
 
 ## Reprise
 
-Poursuivre d’abord les propositions pilotes restantes, puis l’Histoire et les autres domaines dans l’ordre de mission. Première interaction non examinée dans l’ordre actuel de l’inventaire : `mondialisation-flux-reseaux-qcm` (Géographie). Consulter le rapport de chantier et les fichiers de lots pour les vérifications réellement exécutées.
+Poursuivre d’abord les propositions pilotes restantes, puis l’Histoire et les autres domaines dans l’ordre de mission. Première interaction non examinée dans l’ordre actuel de l’inventaire : `seismes-magnitude-intensite-qcm` (Géographie). Consulter le rapport de chantier et les fichiers de lots pour les vérifications réellement exécutées.
 
 Ne modifier ni `content/nodes`, ni les versions V1/V2, ni le moteur de progression. Aucune migration, synchronisation, fusion ou publication n’est autorisée.

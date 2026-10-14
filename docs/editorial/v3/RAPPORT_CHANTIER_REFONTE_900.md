@@ -1,6 +1,6 @@
 # Culture G V3 — Rapport de chantier, première séquence
 
-14 octobre 2026. **Chantier incomplet : 269/900 interactions examinées, 631 restantes.** Ce rapport constitue un point de reprise, pas un audit final ni une validation de publication.
+14 octobre 2026. **Chantier incomplet : 301/900 interactions examinées, 599 restantes.** Ce rapport constitue un point de reprise, pas un audit final ni une validation de publication.
 
 ## Base et périmètre
 
@@ -79,11 +79,15 @@ Le lot 009 ajoute 31 interactions sur le relief, les frontières, les coordonné
 
 Des réserves sont tracées sur les sources Géoconfluences inaccessibles, l’érosion himalayenne, le concept précis de métropole et l’exemple d’accès aux soins. La fiche Équateur reste à arbitrer pour la proximité de ses angles ; son compteur ne vaut pas validation éditoriale. Les contrôles V3, qualité V2 et espaces Git réussissent sur ce lot.
 
+Le lot 010 ajoute 32 interactions : échanges mondiaux, mousson, Nil et Pacifique, indicateurs de développement, cartes, sédiments, ressources et risques. Les réponses courtes ouvrent des angles distincts : IDH, fosse des Mariannes, sédiments, lithium et Mali. Mercator conserve un sujet Expert sur la loxodromie, avec contexte et distinction explicite du trajet le plus court ; la conservation des angles locaux ne vaut pas conservation des superficies ni généralisation à Web Mercator.
+
+Les limites d’accès aux sources sont inscrites dans chaque entrée, y compris les tentatives refusées. Les définitions précises d’autarcie, de ressource renouvelable, la formation du pétrole, les métadonnées du PIB par habitant et le parcours soudanais du Nil restent à étayer avant validation. Les propositions concernées restent à arbitrer. Tests du catalogue V3, qualité V2 et espaces Git réussis ; le compteur de 301/900 ne signifie pas que ces réserves sont levées.
+
 ## Reprise exacte
 
-État courant généré à partir des lots : **269/900**, 631 restantes, 35 à arbitrer. Il reste **0 interactions Histoire**, puis 631 dans les autres domaines. Les comptes des séquences historiques ci-dessus restent des photographies datées.
+État courant généré à partir des lots : **301/900**, 599 restantes, 41 à arbitrer. Il reste **0 interactions Histoire**, puis 599 dans les autres domaines. Les comptes des séquences historiques ci-dessus restent des photographies datées.
 
-Sélectionner les entrées `A_EXAMINER` dans `INVENTAIRE_REFONTE_900.json`. Ne pas recommencer les UUID ayant déjà une proposition. Prochain lot proposé dans l’ordre de mission (32 interactions encore non examinées) : `mondialisation-flux-reseaux`, `mousson-renversement-saisonnier-vents`, `nil-mer-mediterranee`, `pacifique-plus-grand-bassin-oceanique`, `pib-par-habitant-limites`, `plaques-tectoniques-frontieres`, `projection-mercator-distortions`, `relief-erosion-sedimentation`, `ressources-minieres-enjeux-geopolitiques`, `ressources-renouvelables-non-renouvelables`, `risques-naturels-vulnerabilite`, `sahel-zone-transition-climatique`. Les sources et les originaux devront être lus avant de compter ce lot.
+Sélectionner les entrées `A_EXAMINER` dans `INVENTAIRE_REFONTE_900.json`. Ne pas recommencer les UUID ayant déjà une proposition. Prochain lot proposé dans l’ordre de mission (22 interactions encore non examinées) : `seismes-magnitude-intensite`, `tourisme-masse-impacts-territoires`, `transition-demographique`, `urbanisation-etalement-urbain`, `urbanisation-geographie-humaine`, `volcans-types-eruptions`, `zones-economiques-exclusives`, `acides-bases-ph-echelle`. Les sources et les originaux devront être lus avant de compter ce lot.
 
 Les anciens arbitrages ne sont pas approuvés automatiquement. Les conflits de sources, réponses libres et doublons demeurent à examiner ; toute nouvelle décision doit être tracée explicitement. Résoudre les recouvrements entre les deux Gutenberg, les deux routes de la soie et les deux Réformes par des angles différents ou une correspondance de remplacement.
 
