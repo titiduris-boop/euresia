@@ -14,7 +14,7 @@ const domains = new Map([
 ]);
 const catalogRoot = path.resolve("content/nodes");
 const read = file => JSON.parse(fs.readFileSync(file, "utf8"));
-const seenIds = new Set(), seenSlugs = new Set();
+const seenIds = new Set(), seenSlugs = new Set(), seenNodes = new Set();
 const all = [];
 const types = { qcm: 0, short_answer: 0, true_false: 0 };
 const review = { flags: 0, changedTargets: 0, flippedAnswers: 0 };
@@ -22,7 +22,8 @@ const review = { flags: 0, changedTargets: 0, flippedAnswers: 0 };
 for (const [folder, domain] of domains) {
   const filename = path.join(pilotRoot, folder + ".json");
   const doc = read(filename);
-  assert.equal(doc.schema_version, "v3-proposals-1", folder);
+  assert.equal(doc.schema_version, "v3-proposals-2", folder);
+  assert.equal(doc.editorial_track, "ACCUEIL_ACCESSIBLE", folder);
   assert.equal(doc.source_release, "culture-g-v2-f67f6a8af8591ee4", folder);
   assert.equal(doc.status, "EDITORIAL_DRAFT_NOT_FOR_IMPORT", folder);
   assert.equal(doc.domain, domain, folder);
@@ -37,6 +38,8 @@ for (const [folder, domain] of domains) {
     assert.ok(!seenSlugs.has(label), "duplicate slug " + label);
     seenIds.add(entry.interaction_id);
     seenSlugs.add(label);
+    assert.ok(!seenNodes.has(entry.node_slug), "same knowledge used twice " + entry.node_slug);
+    seenNodes.add(entry.node_slug);
     assert.ok(["qcm", "true_false", "short_answer"].includes(entry.type), label);
     local[entry.type]++;
     types[entry.type]++;
@@ -51,7 +54,10 @@ for (const [folder, domain] of domains) {
     assert.ok(entry.proposed.prompt?.trim(), "missing proposal " + label);
     assert.notEqual(entry.base.prompt, entry.proposed.prompt, "unchanged question " + label);
     assert.ok(entry.base.explanation?.trim() && entry.proposed.explanation?.trim(), label);
-    assert.ok(entry.proposed.player_level?.trim(), "missing difficulty review " + label);
+    assert.ok(["Découverte","Curiosité"].includes(entry.proposed.player_level), "beginner pilot contains an advanced topic " + label);
+    assert.equal(entry.review.topic_simplified, true, "topic not reviewed for accessibility " + label);
+    assert.ok(!/entropie|thermodynamique|gyre|habeas corpus|avantage comparatif|classification sportive/i.test(entry.proposed.prompt), "advanced topic still in beginner pilot " + label);
+    assert.ok(entry.proposed.prompt.length <= 165, "question too long in beginner pilot " + label);
 
     // Validate the exact public source slug against the JSON catalogue, without
     // requiring the beta draft to alter any published content.
@@ -86,7 +92,8 @@ for (const [folder, domain] of domains) {
     }
     all.push(entry);
   }
-  assert.deepEqual(local, { qcm: 3, short_answer: 4, true_false: 3 }, "format balance " + folder);
+  assert.equal(local.qcm + local.short_answer + local.true_false, 10, "ten items per domain " + folder);
+  assert.ok(local.qcm >= 5 && local.true_false >= 2, "accessible mixed formats per domain " + folder);
 }
 // The offline reviewer is self-contained and must match the 70 proposal files.
 const html = fs.readFileSync(path.resolve("docs/editorial/v3/ATELIER_REVUE_70.html"), "utf8");
@@ -103,7 +110,21 @@ for (const entry of reviewEntries) {
 }
 assert.doesNotMatch(html, /<script\s+src=/i, "reviewer must not depend on network scripts");
 assert.equal(all.length, 70);
-assert.deepEqual(types, { qcm: 21, short_answer: 28, true_false: 21 });
+assert.deepEqual(types, { qcm: 50, short_answer: 4, true_false: 16 });
+assert.equal(seenNodes.size, 70, "70 distinct knowledge topics");
+const answerExamples = new Map([
+  ["bastille-short","bastille"],
+  ["mur-berlin-mois-short","novembre"],
+  ["nil-pays-embouchure-short","égypte"],
+  ["jeux-olympiques-antiques-olympie-short","quatre ans"],
+]);
+for (const [slug, sample] of answerExamples) {
+  const found = all.find(x => x.interaction_slug === slug);
+  assert.ok(found && found.type === "short_answer", "expected straightforward free response " + slug);
+  assert.ok(found.proposed.solution_payload.accepted_answers.some(x => x.toLowerCase().includes(sample)), "ordinary answer not accepted " + slug);
+}
+assert.equal(html.includes("v3-accessible-70-review"), true, "old browser ratings must not contaminate new beta");
+assert.equal(html.includes('id="levelFilter"'), true, "viewer must filter by approachable level");
 console.log(JSON.stringify({
   status:"PILOT_VALID_DRAFT_ONLY",
   count:all.length, domains:domains.size, formats:types, editorial_flags:review,
