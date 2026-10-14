@@ -1,7 +1,7 @@
 # Eurésia — Plan de rééquilibrage des 900 questions avant ouverture publique
 
 **État au 14 octobre 2026 : PROPOSITION — non publiée.**
-**Priorité produit :** les bêta-testeurs considèrent **les sujets comme les formulations trop complexes**. L'objectif est une expérience de culture générale agréable dès la première mission, pas un concours scolaire.
+**Priorité produit :** les bêta-testeurs trouvent les sujets et formulations trop complexes **au début de leur parcours**. L'objectif est une expérience agréable dès la première mission **avec une difficulté croissante** pour les joueurs atteignant une maîtrise satisfaisante, confirmée ou experte.
 
 ## Périmètre et vérité de départ
 
@@ -13,7 +13,7 @@
 ## Étape 1 — Pilote de calibration : 70 connaissances accessibles (FAIT, non publié)
 
 - 10 connaissances distinctes par domaine (70 au total), **50 QCM, 16 vrai/faux, 4 réponses libres**.
-- 39 `Découverte`, 31 `Curiosité`, **aucune** `Exploration` / `Expert` dans ce pilote de première découverte.
+- 39 `Découverte`, 31 `Curiosité`, **aucune** `Exploration` / `Approfondissement` / `Expert` **dans ce seul pilote d'accueil**. Les connaissances avancées restent présentes dans le catalogue et seront testées séparément.
 - Les 70 propositions sont comparables aux sources V2 et consultables **hors ligne**, avec affichage optionnel de la correction et de l'ancienne version.
 - Un changement de bonne réponse ou de verdict vrai/faux est **expressément signalé** ; aucun changement de clé V2 n'est publié.
 - Les vérifications statiques CI prouvent une correspondance structurelle, **pas** que tous les faits et distracteurs sont approuvés.
@@ -46,22 +46,32 @@ Chaque connaissance doit passer par une **décision humaine**, pas un simple sco
 | --- | --- | --- |
 | A — accessible | Fait connu ou découverte amusante, question déjà claire | Conserver ou retoucher légèrement, compléter la correction |
 | B — intéressante mais trop scolaire | Sujet bon, formulation trop technique ou réponse courte arbitraire | Nouvelle question plus concrète ; choisir un format adapté ; vérifier les réponses |
-| C — spécialisée | Sujet qui suppose un cours (thermodynamique, droit rare, terminologie obscure) | Basculer en niveau expert **ou remplacer la connaissance dans le catalogue d'accueil** |
+| C — spécialisée mais intéressante | Sujet qui suppose des bases préalables (physique, droit, économie, sport) | **Conserver dans le catalogue avancé** et reclasser en niveau 3–5, avec réécriture pédagogique ; ne remplacer que si la connaissance n'est ni juste, ni intéressante, ni jouable |
 | D — ambiguë / contestable | Plusieurs bonnes réponses possibles, date implicite, source incertaine | Bloquer jusqu'à vérification des faits, révision de cible ou remplacement |
 
-**Priorité de passage** : les questions réellement rencontrées dans les premières sessions, le diagnostic, les missions du jour et les duels, puis le reste du catalogue. Les niveaux avancés doivent rester intéressants, mais ils ne doivent pas être distribués au hasard à un joueur débutant.
+**Priorité de passage** : d'abord les questions réellement rencontrées par les débutants (diagnostic, premières missions, défi du jour, duels), puis **un lot expert dédié**, puis le reste du catalogue. Les niveaux avancés doivent rester intéressants mais ne pas être distribués au hasard à un débutant. **Ne pas supprimer les questions difficiles du catalogue actif historique.**
 
 **Revue en lots** : chaque lot comprend l'énoncé, l'intérêt du sujet, les quatre options QCM ou variantes de réponse libre, le niveau, la correction, les sources et les tests automatisés. Présenter les **avant/après** à chaque jalon pour éviter de retomber dans les définitions scolaires.
 
 ## Étape 4 — Tester les nouvelles règles de distribution des questions (À CONCEVOIR)
 
-- Séparer **facilité pour commencer** et **difficulté pour progresser**.
+- Séparer **facilité pour commencer** et **difficulté pour progresser**, avec une échelle éditoriale de **1 à 5**, une maîtrise satisfaisante ouvrant progressivement l'exploration et un niveau expert donnant accès aux défis 4–5.
 - Ne pas se reposer uniquement sur `base_difficulty` pour sélectionner le premier diagnostic et les missions quotidiennes ; vérifier le **niveau éditorial validé**.
 - Étudier la variété : ne pas présenter quatre questions techniques d'économie ou de physique de suite.
-- Après observation réelle, introduire progressivement les curiosités et connaissances avancées sans infantiliser les joueurs experts.
+- Pour un joueur suffisamment évalué, privilégier la **maîtrise par domaine** plutôt que son seul KR global. Ne pas forcer un débutant en sciences à répondre à une question 5 sous prétexte qu'il excelle en histoire.
+- Après observation réelle, introduire progressivement les connaissances 3–5 sans infantiliser les joueurs experts. Conserver des questions faciles de consolidation, et envisager un **Défi expert volontaire**.
 - Vérifier les duels avec le chrono de 20 secondes : une difficulté croissante doit provenir des connaissances, jamais du temps nécessaire pour déchiffrer une phrase.
 
 **Ces règles nécessitent un futur changement de logique produit et des tests**. Aucune modification de sélection ou de distribution n'est incluse dans le pilote documentaire.
+
+## Étape 4 bis — Garder une réserve de connaissances exigeantes (À FAIRE)
+
+- **14 sujets canoniques avancés ont été vérifiés dans Git** (deux par domaine), notamment relativité restreinte, effet Doppler, habéas corpus, élasticité-prix, cubisme, Mercator, Pax Romana et physiologie sportive.
+- **Créer un pilote avancé de 14 à 28 interactions** : clarté irréprochable, sujets réellement stimulants, réponses justes, niveau 3/4/5 et explications instructives.
+- Tester séparément avec des joueurs de niveau satisfaisant et expert. Un taux de bonnes réponses plus faible est normal à ce niveau ; une formulation incompréhensible ne l'est pas.
+- Le KR actuel (0–1000, distinct de l'XP) a déjà des ancres aux difficultés 1–5. Les seuils de présentation avancée et leur confiance doivent être conçus/testés ; **le moteur de production n'a pas été modifié par cette charte**.
+
+Lire le [modèle de difficulté progressive V3](MODELE_PROGRESSIF_DIFFICULTE_V3.md) pour les choix techniques, la réserve de sujets vérifiée et les cas d'essai.
 
 ## Étape 5 — Préparer la nouvelle release V3 (BLOQUÉE JUSQU'À VALIDATION)
 
@@ -75,6 +85,7 @@ Chaque connaissance doit passer par une **décision humaine**, pas un simple sco
 ## « Fini » signifie
 
 - Les sujets proposés aux nouveaux joueurs sont **accessibles et variés**.
+- Les joueurs **satisfaisants, confirmés et experts** accèdent progressivement à des connaissances plus exigeantes dans leurs domaines forts, **sans perdre les sujets faciles de révision**.
 - La difficulté perçue et le plaisir de jeu sont confirmés par des retours qualitatifs, pas supposés.
 - Les QCM ne contiennent pas de distracteurs fantaisistes, et les réponses courtes acceptent les variantes normales.
 - Chaque erreur apprend quelque chose sans long cours magistral.
