@@ -1,6 +1,6 @@
 # Culture G V3 — Rapport de chantier, première séquence
 
-14 octobre 2026. **Chantier incomplet : 718/900 interactions examinées, 182 restantes.** Ce rapport constitue un point de reprise, pas un audit final ni une validation de publication.
+14 octobre 2026. **Chantier incomplet : 748/900 interactions examinées, 152 restantes.** Ce rapport constitue un point de reprise, pas un audit final ni une validation de publication.
 
 ## Base et périmètre
 
@@ -159,11 +159,15 @@ Le lot 024 ajoute 30 interactions : **718/900 examinées**, 182 restantes. La se
 
 Les calculs de solde, de moyenne et les propriétés du coût marginal sont relus ; un coût irrécupérable remplace une troisième définition du coût d’opportunité, avec source précise encore à compléter. Les recouvrements résiduels du passager clandestin et du PIB réel restent à arbitrer. La dimension santé du développement est recoupée avec le PNUD. Les tests V3, qualité V2 et espaces Git passent ; aucune publication n’est effectuée.
 
+Le lot 025 ajoute 30 interactions : **748/900 examinées**, 152 restantes. Les questions distinguent production accrue par les moyens ou par leur efficacité, solde annuel et stock de dette, coût privé et coût social, inflation et désinflation, taux moyen et taux marginal. Pigou complète le mécanisme d’incitation environnementale. La règle des deux trimestres de recul du PIB reste un repère pratique de récession, sans devenir une définition universelle.
+
+Les distracteurs fiscaux et monétaires sont remplacés par des notions comparables ; les calculs de taux moyen et d’intérêts capitalisés sont explicites et leurs variantes passent le correcteur. Les conditions de taux, frais, impôts et retraits sont précisées pour l’exemple d’épargne. Restent à compléter les références directes sur le capital physique, les creux de cycle et le lien stock-flux de dette ; la proximité résiduelle des deux questions sur l’externalité est tracée. Les tests du catalogue V3, qualité V2 et espaces Git passent après le lot. Aucun arbitrage humain n’est supposé.
+
 ## Reprise exacte
 
-État courant généré à partir des lots : **718/900**, 182 restantes, 84 à arbitrer. Il reste **0 interactions Histoire**, puis 182 dans les autres domaines. Les comptes des séquences historiques ci-dessus restent des photographies datées.
+État courant généré à partir des lots : **748/900**, 152 restantes, 88 à arbitrer. Il reste **0 interactions Histoire**, puis 152 dans les autres domaines. Les comptes des séquences historiques ci-dessus restent des photographies datées.
 
-Sélectionner les entrées `A_EXAMINER` dans `INVENTAIRE_REFONTE_900.json`. Ne pas recommencer les UUID ayant déjà une proposition. Prochain lot proposé dans l’ordre de mission (30 interactions encore non examinées) : `croissance-extensive-intensive`, `cycle-economique-recession`, `deficit-public-dette-publique`, `elasticite-prix-demande`, `externalite-effet-hors-marche`, `externalites-couts-sociaux`, `impot-progressif-taux-moyen-revenu`, `impots-directs-indirects`, `inflation-mesure-pouvoir-achat`, `inflation-pouvoir-achat`, `interets-composes`. Les sources et les originaux devront être lus avant de compter ce lot.
+Sélectionner les entrées `A_EXAMINER` dans `INVENTAIRE_REFONTE_900.json`. Ne pas recommencer les UUID ayant déjà une proposition. Prochain lot proposé dans l’ordre de mission (31 interactions encore non examinées) : `mecanismes-panique-bancaire`, `monnaie-fonctions-confiance`, `monnaie-trois-fonctions`, `monopole-pouvoir-marche`, `offre-demande-prix`, `offre-demande-travail`, `pib-mesure-production`, `pret-taux-fixe-fonctionnement`, `productivite-horaire-valeur-ajoutee`, `progres-technique-productivite`, `risque-diversification-portefeuille`, `role-banques-commerciales`. Les sources et les originaux devront être lus avant de compter ce lot.
 
 Les anciens arbitrages ne sont pas approuvés automatiquement. Les conflits de sources, réponses libres et doublons demeurent à examiner ; toute nouvelle décision doit être tracée explicitement. Résoudre les recouvrements entre les deux Gutenberg, les deux routes de la soie et les deux Réformes par des angles différents ou une correspondance de remplacement.
 
