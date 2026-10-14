@@ -1,6 +1,5 @@
 // Rebuild references and counts from authored proposals, never from blank cards.
 import fs from 'node:fs';
-import path from 'node:path';
 const root = 'docs/editorial/v3';
 const read = p => JSON.parse(fs.readFileSync(p, 'utf8'));
 const inventory = read(`${root}/INVENTAIRE_REFONTE_900.json`);
@@ -23,7 +22,8 @@ const entries = [...proposals.values()].map(p => p.entry);
 const levels = [1, 2, 3, 4, 5].map(n => entries.filter(e => e.proposed.difficulty === n).length);
 const categories = ['A', 'B', 'C', 'D'].map(c => entries.filter(e => e.category === c).length);
 const pilotIds = new Set(fs.readdirSync(`${root}/pilote`).filter(f => f.endsWith('.json')).flatMap(f => read(`${root}/pilote/${f}`).entries.map(e => e.interaction_id)));
-const advanced = [...fs.readFileSync(`${root}/PILOTE_AVANCE_14_BROUILLON.md`, 'utf8').matchAll(/^## \d+\..*`([^`]+)`/gm)].map(m => m[1]);
+const advanced = [...fs.readFileSync(`${root}/PILOTE_AVANCE_14_BROUILLON.md`, 'utf8').matchAll(/^## \d+\.[^\r\n]*?`([a-z0-9-]+)`/gm)].map(m => m[1]);
+if (advanced.length !== 14) throw new Error('Advanced pilot headings changed: review the mapping');
 const advancedReviewed = advanced.filter(slug => entries.some(e => e.node_slug === slug && e.origin === 'PILOTE_AVANCE_14')).length;
 const rows = domains.map(domain => {
   const total = inventory.entries.filter(e => e.domain === domain);
@@ -31,7 +31,7 @@ const rows = domains.map(domain => {
   const full = new Set(total.filter(e => total.filter(x => x.node_slug === e.node_slug).every(x => proposals.has(x.interaction_slug))).map(e => e.node_slug));
   return `| ${domain} | ${done.length} | ${total.length} | ${total.length - done.length} | ${full.size}/${new Set(total.map(e => e.node_slug)).size} |`;
 });
-const next = inventory.entries.find(e => !e.proposal_file && domains.includes(e.domain));
+const next = domains.flatMap(domain => inventory.entries.filter(e => e.domain === domain && !e.proposal_file))[0];
 const decisionNodes = c => new Set(entries.filter(e => e.category === c).map(e => e.node_slug)).size;
 const content = `# Culture G V3 — Progression de la refonte des 900 interactions
 

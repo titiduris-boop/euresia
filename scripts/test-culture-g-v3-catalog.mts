@@ -5,40 +5,58 @@ import { createHash } from 'node:crypto';
 import { gradeShortAnswer, validateAnswer } from '../lib/learning/answer-validation-v1.ts';
 
 const root = 'docs/editorial/v3';
-const read = (p: string) => JSON.parse(fs.readFileSync(p, 'utf8'));
+type Option = { id: string; label: string };
+type Solution = Record<string, unknown> & { correct_option_id?: string; value?: boolean; accepted_answers?: string[] };
+type Question = { prompt: string; public_payload: { options?: Option[] }; solution_payload: Solution; explanation: string };
+type Original = { domain: string; node_slug: string; interaction_slug: string; interaction_id: string;
+  knowledge_node_id: string; original_type: string; original_difficulty: number; base: Question;
+  proposal_file: string | null; status: string };
+type Source = { url: string; claim: string; access: string; checked_at: string };
+type Proposal = Pick<Original, 'domain' | 'node_slug' | 'interaction_slug' | 'interaction_id' | 'base'> & {
+  category: string; status: string; rationale: string; difficulty_rationale: string; risks: string[]; sources: Source[];
+  replacement?: { title: string; proposed_node_slug: string; mapping_reason: string };
+  proposed: Question & { difficulty: number; type: string }; changes: { type: boolean; solution: boolean; difficulty: boolean };
+  distractor_review?: string; grading_examples: { accept: string[]; reject: string[] };
+};
+type Batch = { status: string; entries: Proposal[] };
+type Canonical = { slug: string; domain: string; interactions: {
+  slug: string; type: string; difficulty: number; prompt: string;
+  options?: { id: string; text: string }[]; solution: Solution & { correct?: boolean }; correction: string }[] };
+const read = <T,>(p: string): T => JSON.parse(fs.readFileSync(p, 'utf8')) as T;
 const sha = (b: string | Buffer) => createHash('sha256').update(b).digest('hex');
-const inventory = read(`${root}/INVENTAIRE_REFONTE_900.json`);
+const inventory = read<{status: string; canonical_files: {file: string; sha256: string}[]; entries: Original[]}>(`${root}/INVENTAIRE_REFONTE_900.json`);
 // Freeze both source bytes and the historical identity mapping independently
 // of mutable coverage/status fields. Updating the inventory cannot bless drift.
 assert.equal(sha(JSON.stringify(inventory.canonical_files)), '63f0419074622cc48743e4c55fe5ab8822d7653110d6fbc787a0df427291efa8');
-assert.equal(sha(JSON.stringify(inventory.entries.map(({ proposal_file, status, ...e }: any) => e))),
+assert.equal(sha(JSON.stringify(inventory.entries.map(e => Object.fromEntries(Object.entries(e)
+  .filter(([key]) => key !== 'proposal_file' && key !== 'status'))))),
   'c6856b60ed62d975d99d0ac215905c47eac41e9ba5d0433b8417607c0e2f1106');
 assert.equal(inventory.status, 'EDITORIAL_DRAFT_NOT_FOR_IMPORT');
 assert.equal(inventory.entries.length, 900);
 assert.equal(inventory.canonical_files.length, 300);
 for (const field of ['interaction_id', 'interaction_slug']) {
-  assert.equal(new Set(inventory.entries.map((e: any) => e[field])).size, 900, field);
+  assert.equal(new Set(inventory.entries.map(e => e[field as 'interaction_id' | 'interaction_slug'])).size, 900, field);
 }
-assert.equal(new Set(inventory.entries.map((e: any) => e.node_slug)).size, 300);
-assert.equal(new Set(inventory.entries.map((e: any) => e.domain)).size, 7);
-const index = new Map<string, any>(inventory.entries.map((e: any) => [e.interaction_slug, e]));
+assert.equal(new Set(inventory.entries.map(e => e.node_slug)).size, 300);
+assert.equal(new Set(inventory.entries.map(e => e.domain)).size, 7);
+const index = new Map(inventory.entries.map(e => [e.interaction_slug, e]));
 const typeMap: Record<string, string> = { QCM: 'qcm', TRUE_FALSE: 'true_false', SHORT_ANSWER: 'short_answer' };
 for (const seal of inventory.canonical_files) {
   const bytes = fs.readFileSync(seal.file);
   assert.equal(sha(bytes.toString('utf8').replaceAll('\r\n', '\n')), seal.sha256, 'Published canonical file changed: ' + seal.file);
-  const node = JSON.parse(bytes.toString());
+  const node = JSON.parse(bytes.toString()) as Canonical;
   for (const q of node.interactions) {
     const e = index.get(q.slug);
     assert.ok(e); assert.equal(e.node_slug, node.slug); assert.equal(e.domain, node.domain);
     assert.match(e.interaction_id, /^[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}$/);
     assert.equal(e.original_type, typeMap[q.type]); assert.equal(e.original_difficulty, q.difficulty);
     assert.deepEqual(e.base, { prompt: q.prompt,
-      public_payload: q.type === 'QCM' ? { options: q.options.map((o: any) => ({ id: o.id, label: o.text })) } : {},
+      public_payload: q.type === 'QCM' ? { options: q.options?.map(o => ({ id: o.id, label: o.text })) } : {},
       solution_payload: q.type === 'TRUE_FALSE' ? { value: q.solution.correct } : q.solution,
       explanation: q.correction });
   }
 }
-export function checkProposal(e: any, original: any) {
+export function checkProposal(e: Proposal, original: Original) {
   assert.equal(e.interaction_id, original.interaction_id);
   assert.equal(e.interaction_slug, original.interaction_slug);
   assert.equal(e.node_slug, original.node_slug); assert.equal(e.domain, original.domain);
@@ -53,8 +71,14 @@ export function checkProposal(e: any, original: any) {
     assert.ok(['PAGE_CONSULTEE', 'EXTRAIT_RECHERCHE', 'ACCES_REFUSE'].includes(s.access));
     assert.match(s.checked_at, /^\d{4}-\d{2}-\d{2}$/);
   }
-  if (e.sources.every((s: any) => s.access === 'ACCES_REFUSE')) assert.equal(e.status, 'A_ARBITRER');
-  if (e.category === 'D') assert.ok(e.replacement?.title?.trim() && e.replacement?.mapping_reason?.trim());
+  if (e.sources.every(s => s.access === 'ACCES_REFUSE')) assert.equal(e.status, 'A_ARBITRER');
+  if (e.category === 'D') {
+    assert.ok(e.replacement?.title?.trim() && e.replacement?.mapping_reason?.trim());
+    assert.match(e.replacement.proposed_node_slug, /^[a-z0-9]+(?:-[a-z0-9]+)*$/);
+    assert.notEqual(e.replacement.proposed_node_slug, original.node_slug);
+    const replacementSlug = e.replacement.proposed_node_slug;
+    assert.ok(!inventory.entries.some(n => n.node_slug === replacementSlug), 'Replacement duplicates canonical subject');
+  }
   const p = e.proposed;
   assert.ok(p && p.prompt?.trim() && p.explanation?.trim());
   assert.ok(Number.isInteger(p.difficulty) && p.difficulty >= 1 && p.difficulty <= 5);
@@ -66,11 +90,12 @@ export function checkProposal(e: any, original: any) {
   const s = p.solution_payload;
   if (p.type === 'qcm') {
     const options = p.public_payload.options;
+    assert.ok(options);
     assert.equal(options.length, 4);
-    assert.equal(new Set(options.map((o: any) => o.id)).size, 4);
-    assert.equal(new Set(options.map((o: any) => o.label.trim().toLocaleLowerCase('fr'))).size, 4);
-    assert.ok(options.every((o: any) => typeof o.label === 'string' && o.label.trim()));
-    assert.equal(options.filter((o: any) => o.id === s.correct_option_id).length, 1);
+    assert.equal(new Set(options.map(o => o.id)).size, 4);
+    assert.equal(new Set(options.map(o => o.label.trim().toLocaleLowerCase('fr'))).size, 4);
+    assert.ok(options.every(o => typeof o.label === 'string' && o.label.trim()));
+    assert.equal(options.filter(o => o.id === s.correct_option_id).length, 1);
     assert.ok(e.distractor_review?.trim(), 'Plausibility requires an explicit editorial review');
     for (const o of options) assert.equal(validateAnswer('qcm', { selected_option: o.id }, s), o.id === s.correct_option_id);
   } else if (p.type === 'true_false') {
@@ -91,7 +116,7 @@ export function checkProposal(e: any, original: any) {
 const seen = new Set<string>(), prompts = new Set<string>(), counts = [0, 0, 0, 0, 0];
 const proposalRoot = `${root}/propositions`;
 if (fs.existsSync(proposalRoot)) for (const file of fs.readdirSync(proposalRoot).filter(f => f.endsWith('.json')).sort()) {
-  const doc = read(path.join(proposalRoot, file));
+  const doc = read<Batch>(path.join(proposalRoot, file));
   assert.equal(doc.status, 'EDITORIAL_DRAFT_NOT_FOR_IMPORT');
   for (const e of doc.entries) {
     assert.ok(!seen.has(e.interaction_slug), 'Duplicate proposal'); seen.add(e.interaction_slug);
@@ -119,10 +144,10 @@ for (const e of inventory.entries) {
 }
 if (process.argv.includes('--complete')) {
   assert.equal(seen.size, 900, 'Incomplete editorial coverage');
-  for (const domain of new Set(inventory.entries.map((e: any) => e.domain))) {
+  for (const domain of new Set(inventory.entries.map(e => e.domain))) {
     const levels = new Set<number>();
     for (const file of fs.readdirSync(proposalRoot).filter(f => f.endsWith('.json'))) {
-      for (const e of read(path.join(proposalRoot, file)).entries) if (e.domain === domain) levels.add(e.proposed.difficulty);
+      for (const e of read<Batch>(path.join(proposalRoot, file)).entries) if (e.domain === domain) levels.add(e.proposed.difficulty);
     }
     assert.equal(levels.size, 5, `Five difficulties not represented: ${domain}`);
   }

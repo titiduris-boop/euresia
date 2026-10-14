@@ -1,0 +1,2014 @@
+{
+  "schema_version": "v3-editorial-batch-1",
+  "status": "EDITORIAL_DRAFT_NOT_FOR_IMPORT",
+  "source_release": "culture-g-v2-f67f6a8af8591ee4",
+  "entries": [
+    {
+      "domain": "Histoire",
+      "node_slug": "abolition-esclavage-atlantique",
+      "interaction_slug": "abolition-esclavage-atlantique-qcm",
+      "interaction_id": "669c6a47-5438-4dbf-a310-f2e26d51d6d1",
+      "base": {
+        "prompt": "Quelle révolution menée à Saint-Domingue a conduit à la naissance d’Haïti indépendant en 1804 ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La Révolution haïtienne"
+            },
+            {
+              "id": "b",
+              "label": "La révolution industrielle"
+            },
+            {
+              "id": "c",
+              "label": "La révolution russe"
+            },
+            {
+              "id": "d",
+              "label": "La révolution de 1848 en France"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "La Révolution haïtienne, portée notamment par des personnes réduites en esclavage, a conduit à l’indépendance du pays."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "B",
+      "rationale": "La question V2 donnait Haïti dans l’énoncé et le redemandait en réponse courte ; choisir une autre étape de l’abolition.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "En 1848, quel changement le gouvernement français décrète-t-il dans ses colonies ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "L’abolition de l’esclavage"
+            },
+            {
+              "id": "b",
+              "label": "L’indépendance des colonies"
+            },
+            {
+              "id": "c",
+              "label": "L’interdiction de toute migration"
+            },
+            {
+              "id": "d",
+              "label": "Le remplacement du français par des langues locales"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "L’abolition de l’esclavage. Le décret du 27 avril 1848 concerne les colonies et possessions françaises."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://archives.senat.fr/en-2025-le-senat-fete-ses-150-ans/victor-schoelcher-et-labolition-de-lesclavage.html",
+          "claim": "Décret de 1848 dans les colonies et possessions françaises.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre propositions de même nature ; la date et le contexte distinguent la cible des alternatives."
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "abolition-esclavage-atlantique",
+      "interaction_slug": "abolition-esclavage-atlantique-vrai-faux",
+      "interaction_id": "32de29c8-0d59-44f0-8039-b314696ca0e3",
+      "base": {
+        "prompt": "La fin légale de l’esclavage a eu lieu à des dates différentes selon les pays et les empires.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les abolitions ont résulté de luttes, de révoltes et de décisions politiques à des moments différents."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "A",
+      "rationale": "Conserver une nuance mondiale essentielle plutôt qu’une date unique.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "La fin légale de l’esclavage survient à des dates différentes selon les pays.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les abolitions sont le résultat de luttes et de décisions prises dans des contextes différents."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://whc.unesco.org/fr/list/180/",
+          "claim": "La page patrimoniale d’Haïti ne suffit pas à vérifier une chronologie mondiale.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Consulter une chronologie mondiale des abolitions, pas seulement Haïti."
+      ],
+      "status": "A_ARBITRER"
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "abolition-esclavage-atlantique",
+      "interaction_slug": "abolition-esclavage-atlantique-reponse-courte",
+      "interaction_id": "99a68293-88c7-4f44-bb91-753882610939",
+      "base": {
+        "prompt": "Quel pays des Caraïbes est devenu indépendant en 1804 après une révolution contre l’esclavage à Saint-Domingue ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Haïti",
+            "Haiti",
+            "la république d’Haïti",
+            "République d’Haïti"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Haïti devient indépendant en 1804, au terme d’une révolution majeure dans l’histoire de l’abolition."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "B",
+      "rationale": "Remplacer la troisième question sur Haïti par un acteur, sans lui attribuer à lui seul l’émancipation.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel abolitionniste contribue à préparer le décret français de 1848 comme sous-secrétaire d’État aux colonies ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Victor Schœlcher",
+            "Victor Schoelcher",
+            "Schœlcher",
+            "Schoelcher"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Victor Schœlcher. Son rôle dans le décret s’inscrit dans des luttes où les personnes esclavisées ont aussi joué un rôle majeur."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://archives.senat.fr/en-2025-le-senat-fete-ses-150-ans/victor-schoelcher-et-labolition-de-lesclavage.html",
+          "claim": "Action de Schœlcher, sous-secrétaire aux colonies.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Faire relire la place respective des acteurs de l’abolition, sans récit du sauveur unique."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Schoelcher",
+          "Victor Schœlcher"
+        ],
+        "reject": [
+          "Victor Hugo",
+          "Toussaint Louverture",
+          "Napoléon"
+        ]
+      }
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "chute-constantinople-1453",
+      "interaction_slug": "constantinople-date-qcm",
+      "interaction_id": "1f6b922d-2c19-4d9b-9c0e-752a0b1c6349",
+      "base": {
+        "prompt": "En quelle année les Ottomans s’emparent-ils de Constantinople ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "1204"
+            },
+            {
+              "id": "b",
+              "label": "1453"
+            },
+            {
+              "id": "c",
+              "label": "1492"
+            },
+            {
+              "id": "d",
+              "label": "1517"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "1453. La capitale byzantine tombe après un siège mené par les Ottomans."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "A",
+      "rationale": "Conserver une date culturelle majeure ; 1204 rappelle une autre prise de la ville.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "En quelle année Constantinople tombe-t-elle aux mains des Ottomans ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "1204"
+            },
+            {
+              "id": "b",
+              "label": "1453"
+            },
+            {
+              "id": "c",
+              "label": "1492"
+            },
+            {
+              "id": "d",
+              "label": "1517"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "1453. La chute de la capitale sert de repère à la fin de l’Empire byzantin."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.metmuseum.org/fr/essays/constantinople-after-1261",
+          "claim": "Prise de la ville en 1453, conquérant Mehmet II et ville actuelle Istanbul.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre propositions de même nature ; la date et le contexte distinguent la cible des alternatives."
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "chute-constantinople-1453",
+      "interaction_slug": "constantinople-byzance-vf",
+      "interaction_id": "7bdd66a9-a4c8-415d-849e-136077a23949",
+      "base": {
+        "prompt": "La prise de Constantinople par les Ottomans marque la fin de l’Empire byzantin.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. La chute de sa capitale en 1453 est le repère habituel de la fin de cet empire."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "B",
+      "rationale": "L’ancienne assertion répétait l’événement du QCM ; relier histoire et lieu actuel.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Constantinople se trouvait à l’emplacement de l’actuelle Istanbul.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Cette ville de Turquie a été la capitale de l’Empire romain d’Orient."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.metmuseum.org/fr/essays/constantinople-after-1261",
+          "claim": "Prise de la ville en 1453, conquérant Mehmet II et ville actuelle Istanbul.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "chute-constantinople-1453",
+      "interaction_slug": "constantinople-mehmet-short",
+      "interaction_id": "aaecf2c9-3f80-4e70-8ff4-14a98d7be26e",
+      "base": {
+        "prompt": "Quel sultan mène la conquête de Constantinople au XVe siècle ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Mehmed II",
+            "Mehmed 2",
+            "Mehmet II",
+            "Mehmet 2",
+            "Mehmed le Conquérant",
+            "Mehmet le Conquérant",
+            "mehmet 2",
+            "mehmed 2"
+          ]
+        },
+        "explanation": "Mehmed II, aussi appelé Mehmet II. Cette conquête lui vaut le surnom de « Conquérant »."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "C",
+      "rationale": "Une cible précise pour le niveau avancé ; conserver les deux graphies.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel sultan ottoman conquiert Constantinople en 1453 ?",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Mehmed II",
+            "Mehmet II",
+            "Mehmed 2",
+            "Mehmet 2",
+            "Mehmed le Conquérant",
+            "Mehmet le Conquérant"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Mehmed II. Cette conquête lui vaut le surnom de « Conquérant »."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.metmuseum.org/fr/essays/constantinople-after-1261",
+          "claim": "Prise de la ville en 1453, conquérant Mehmet II et ville actuelle Istanbul.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Vérification humaine des graphies du nom et difficulté perçue encore nécessaire."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Mehmed II",
+          "Mehmet II",
+          "Mehmed 2"
+        ],
+        "reject": [
+          "Mehmed I",
+          "Mehmet 1",
+          "Soliman",
+          "Osman"
+        ]
+      }
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "chute-empire-romain-occident",
+      "interaction_slug": "chute-empire-romain-occident-qcm",
+      "interaction_id": "a6152554-dc23-4596-893c-5453586e5c88",
+      "base": {
+        "prompt": "Quel chef a déposé le dernier empereur romain d’Occident, Romulus Augustule, en 476 ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Constantin"
+            },
+            {
+              "id": "b",
+              "label": "Charlemagne"
+            },
+            {
+              "id": "c",
+              "label": "Odoacre"
+            },
+            {
+              "id": "d",
+              "label": "Alexandre le Grand"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Odoacre a déposé Romulus Augustule en 476, date qui sert de repère à la fin de l’Empire romain d’Occident."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "D",
+      "rationale": "Remplacer une deuxième fiche sur 476 par un monument et une pratique culturelle connus.",
+      "difficulty_rationale": "Repère connu ou observation quotidienne, sans prérequis.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quels combattants se produisaient dans l’arène du Colisée ?",
+        "difficulty": 1,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Les hoplites"
+            },
+            {
+              "id": "b",
+              "label": "Les chevaliers"
+            },
+            {
+              "id": "c",
+              "label": "Les gladiateurs"
+            },
+            {
+              "id": "d",
+              "label": "Les mousquetaires"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Les gladiateurs. Ils étaient entraînés au combat pour les spectacles de l’arène."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://colosseo.it/mostre_digitali/gladiatori-arena-ludus-magnus/",
+          "claim": "Gladiateurs dans l’arène, école du Ludus Magnus.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Les anachronismes sont reconnaissables : calibrer ce QCM au niveau 1 ; nouveau sujet sans transfert automatique de maîtrise."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre catégories de combattants ; seuls les gladiateurs sont les professionnels des spectacles de l’arène.",
+      "replacement": {
+        "title": "Le Colisée et les spectacles romains",
+        "proposed_node_slug": "colisee-spectacles-romains",
+        "mapping_reason": "Remplace le doublon de chute de Rome ; la fiche empire-romain-occident-476 conserve le sujet historique. L’UUID original sert seulement à la correspondance, jamais à transférer les KR vers un nouveau sujet."
+      }
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "chute-empire-romain-occident",
+      "interaction_slug": "chute-empire-romain-occident-vrai-faux",
+      "interaction_id": "f73c6c18-282f-432f-9353-17946135a319",
+      "base": {
+        "prompt": "Après 476, l’Empire romain d’Orient a continué d’exister pendant plusieurs siècles.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. L’Empire d’Orient, souvent appelé byzantin, ne disparaît qu’en 1453."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "D",
+      "rationale": "Tester la forme du monument, différente de ses combattants et de sa ville.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Le Colisée est un amphithéâtre : des gradins entourent son arène.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Un amphithéâtre entoure l’espace de spectacle, contrairement au plan en demi-cercle d’un théâtre antique."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://colosseo.it/en/area/the-colosseum/",
+          "claim": "Page officielle du monument ; description géométrique à relire.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Le texte rendu n’a pas fourni la description géométrique complète ; vérifier plan ou notice."
+      ],
+      "status": "A_ARBITRER",
+      "replacement": {
+        "title": "Le Colisée et les spectacles romains",
+        "proposed_node_slug": "colisee-spectacles-romains",
+        "mapping_reason": "Remplace le doublon de chute de Rome ; la fiche empire-romain-occident-476 conserve le sujet historique. L’UUID original sert seulement à la correspondance, jamais à transférer les KR vers un nouveau sujet."
+      }
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "chute-empire-romain-occident",
+      "interaction_slug": "chute-empire-romain-occident-reponse-courte",
+      "interaction_id": "aea05c40-79a8-4920-998a-84a5f8766472",
+      "base": {
+        "prompt": "Quelle année sert traditionnellement de repère à la fin de l’Empire romain d’Occident ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "476",
+            "en 476",
+            "quatre cent soixante-seize"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "476, l’année où Romulus Augustule est déposé. La transformation du monde romain a toutefois été progressive."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "D",
+      "rationale": "Ajouter une entrée géographique accessible ; un nouveau sujet ne doit pas hériter silencieusement du KR de chute de Rome.",
+      "difficulty_rationale": "Repère connu ou observation quotidienne, sans prérequis.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Dans quelle ville italienne peut-on visiter le Colisée ?",
+        "difficulty": 1,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Rome",
+            "Roma"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Rome. Le monument fait partie du parc archéologique qui comprend aussi le Forum romain et le Palatin."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://colosseo.it/en/area/the-colosseum/",
+          "claim": "Monument du parc archéologique du Colisée à Rome.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Rome",
+          "Roma",
+          "rome"
+        ],
+        "reject": [
+          "Milan",
+          "Athènes",
+          "Pompéi"
+        ]
+      },
+      "replacement": {
+        "title": "Le Colisée et les spectacles romains",
+        "proposed_node_slug": "colisee-spectacles-romains",
+        "mapping_reason": "Remplace le doublon de chute de Rome ; la fiche empire-romain-occident-476 conserve le sujet historique. L’UUID original sert seulement à la correspondance, jamais à transférer les KR vers un nouveau sujet."
+      }
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "code-hammurabi-babylone",
+      "interaction_slug": "hammurabi-babylone-qcm",
+      "interaction_id": "bb1c7ff5-7c7f-4d96-b80b-1fbf6579fcce",
+      "base": {
+        "prompt": "À quelle civilisation appartient la célèbre stèle du Code de Hammurabi ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La civilisation babylonienne"
+            },
+            {
+              "id": "b",
+              "label": "La civilisation égyptienne"
+            },
+            {
+              "id": "c",
+              "label": "La civilisation grecque"
+            },
+            {
+              "id": "d",
+              "label": "La civilisation romaine"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "La civilisation babylonienne. Ce monument donne un aperçu de la justice dans la Mésopotamie antique."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "A",
+      "rationale": "Remplacer civilisation par royaume et faire situer le personnage ; énoncé accessible mais repère antique précis.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Dans quel royaume mésopotamien règne Hammurabi, connu pour sa stèle de justice ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Babylone"
+            },
+            {
+              "id": "b",
+              "label": "L’Égypte"
+            },
+            {
+              "id": "c",
+              "label": "La Perse"
+            },
+            {
+              "id": "d",
+              "label": "La Macédoine"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Babylone. Sa stèle rassemble des décisions de justice gravées vers 1750 avant notre ère."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.louvre.fr/en/the-code-of-hammurabi",
+          "claim": "Hammurabi roi de Babylone et stèle vers 1750 avant notre ère.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre royaumes antiques ; seul Babylone correspond à Hammurabi."
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "code-hammurabi-babylone",
+      "interaction_slug": "hammurabi-code-moderne-vf",
+      "interaction_id": "99b8214a-85b0-4862-bff9-adda5edf13d8",
+      "base": {
+        "prompt": "Le Code de Hammurabi est un code de lois construit sur le même modèle que nos codes actuels.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Il présente des situations concrètes et les décisions ou peines qui leur correspondent."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "B",
+      "rationale": "Éviter une comparaison vague avec nos codes actuels ; décrire ce qu’on peut lire sur l’objet.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "La stèle de Hammurabi présente des cas concrets suivis d’une décision ou d’une peine.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Ses textes suivent souvent la logique « si telle situation se produit, alors telle sanction s’applique »."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.louvre.fr/en/the-code-of-hammurabi",
+          "claim": "Cas et conséquences structurés en propositions conditionnelles.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "code-hammurabi-babylone",
+      "interaction_slug": "hammurabi-roi-short",
+      "interaction_id": "ed84cde3-70c2-4484-b7a4-54486bba8706",
+      "base": {
+        "prompt": "Quel roi de Babylone a donné son nom à une célèbre stèle de lois, gravée vers 1750 avant notre ère ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Hammurabi",
+            "le roi Hammurabi"
+          ]
+        },
+        "explanation": "Hammurabi. La stèle le représente devant Shamash, dieu associé à la justice."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "C",
+      "rationale": "L’ancien énoncé décrivait Hammurabi après l’avoir nommé dans le QCM ; proposer un autre aspect de l’objet pour connaisseurs.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Sur la stèle de Hammurabi, devant quel dieu du Soleil et de la justice le roi est-il représenté ?",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Shamash",
+            "Šamaš",
+            "Shamash, dieu du Soleil"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Shamash. Le relief présente le pouvoir royal comme lié au devoir de rendre la justice."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.louvre.fr/en/the-code-of-hammurabi",
+          "claim": "Relief : Hammurabi devant Shamash, dieu du Soleil et patron de la justice.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Shamash",
+          "Šamaš"
+        ],
+        "reject": [
+          "Marduk",
+          "Ishtar",
+          "Hammurabi"
+        ]
+      }
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "conference-bandung-1955",
+      "interaction_slug": "bandung-annee-qcm",
+      "interaction_id": "54c38542-9032-4d7b-be39-2ea1c09c6ba2",
+      "base": {
+        "prompt": "En quelle année des pays d’Afrique et d’Asie se réunissent-ils à Bandung pour affirmer leur place dans le monde ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "1945"
+            },
+            {
+              "id": "b",
+              "label": "1955"
+            },
+            {
+              "id": "c",
+              "label": "1968"
+            },
+            {
+              "id": "d",
+              "label": "1989"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "1955. Cette rencontre en Indonésie est un moment marquant de l’affirmation des pays afro-asiatiques."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "C",
+      "rationale": "Conserver ce jalon de décolonisation pour les joueurs avancés ; la difficulté vient de la date.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "En quelle année la conférence de Bandung réunit-elle des délégations d’Afrique et d’Asie ?",
+        "difficulty": 4,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "1945"
+            },
+            {
+              "id": "b",
+              "label": "1955"
+            },
+            {
+              "id": "c",
+              "label": "1968"
+            },
+            {
+              "id": "d",
+              "label": "1989"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "1955. Les délégations se réunissent en Indonésie, du 18 au 24 avril."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.unesco.org/en/memory-world/asian-african-conference-archives",
+          "claim": "Conférence à Bandung du 18 au 24 avril 1955.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre propositions de même nature ; la date et le contexte distinguent la cible des alternatives."
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "conference-bandung-1955",
+      "interaction_slug": "bandung-colonialisme-vf",
+      "interaction_id": "62b908d3-fe1f-4e67-9663-4a6cd619bcca",
+      "base": {
+        "prompt": "À Bandung, les participants défendent le droit des peuples à se libérer du colonialisme.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. L’opposition au colonialisme et la coopération afro-asiatique sont au cœur de la conférence."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "C",
+      "rationale": "Le thème est moins difficile que sa date ; le niveau 5 ancien n’est pas justifié par une seule assertion.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "À Bandung, les délégations affirment leur opposition au colonialisme.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. La conférence exprime notamment une volonté de coopération afro-asiatique et d’émancipation."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.unesco.org/en/memory-world/asian-african-conference-archives",
+          "claim": "Archives de la conférence ; extrait consulté ne développe pas sa déclaration politique.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Lire le communiqué final ou une notice institutionnelle sur les principes de Bandung."
+      ],
+      "status": "A_ARBITRER"
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "conference-bandung-1955",
+      "interaction_slug": "bandung-pays-short",
+      "interaction_id": "24ed5297-2232-42d0-8776-3db172653ba5",
+      "base": {
+        "prompt": "Combien de pays sont représentés à la conférence afro-asiatique de Bandung ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "29",
+            "29 pays",
+            "vingt-neuf",
+            "vingt-neuf pays",
+            "vingt neuf",
+            "vingt neuf pays"
+          ]
+        },
+        "explanation": "29 pays. Leurs délégations se réunissent en Indonésie du 18 au 24 avril 1955."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "B",
+      "rationale": "Le comptage de 29 délégations était une récitation peu mémorable ; situer la rencontre est plus utile.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Dans quel pays se tient la conférence de Bandung en 1955 ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Indonésie",
+            "l’Indonésie",
+            "Indonesia"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "L’Indonésie. Bandung est une ville de l’île de Java."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.unesco.org/en/memory-world/asian-african-conference-archives",
+          "claim": "Bandung située en Indonésie.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Confirmer la localisation à Java dans une notice géographique dédiée."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Indonésie",
+          "indonesie",
+          "l’Indonésie"
+        ],
+        "reject": [
+          "Inde",
+          "Chine",
+          "Malaisie"
+        ]
+      }
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "construction-europeenne-etapes",
+      "interaction_slug": "construction-europeenne-etapes-qcm",
+      "interaction_id": "1d7785b2-e444-4636-a4ef-6d79e103781a",
+      "base": {
+        "prompt": "Quel traité, entré en vigueur en 1993, a donné naissance à l’Union européenne ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le traité de Versailles"
+            },
+            {
+              "id": "b",
+              "label": "Le traité de Lisbonne"
+            },
+            {
+              "id": "c",
+              "label": "Le traité de Nice"
+            },
+            {
+              "id": "d",
+              "label": "Le traité de Maastricht"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "Le traité de Maastricht a créé l’Union européenne, à la suite de plusieurs décennies de coopération."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "A",
+      "rationale": "Conserver une étape distincte de la CEE ; tous les distracteurs deviennent des traités européens pertinents.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quel traité entré en vigueur en 1993 donne naissance à l’Union européenne ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le traité de Rome"
+            },
+            {
+              "id": "b",
+              "label": "Le traité de Lisbonne"
+            },
+            {
+              "id": "c",
+              "label": "Le traité de Nice"
+            },
+            {
+              "id": "d",
+              "label": "Le traité de Maastricht"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "Le traité de Maastricht. Il entre en vigueur le 1er novembre 1993, après sa signature en 1992."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://european-union.europa.eu/principles-countries-history/principles-and-values/founding-agreements_it",
+          "claim": "Maastricht, entrée en vigueur le 1er novembre 1993.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre propositions de même nature ; la date et le contexte distinguent la cible des alternatives."
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "construction-europeenne-etapes",
+      "interaction_slug": "construction-europeenne-etapes-vrai-faux",
+      "interaction_id": "57c9e78f-958e-42c0-9459-d4d4c7611896",
+      "base": {
+        "prompt": "Après la Seconde Guerre mondiale, plusieurs pays européens ont commencé à créer des institutions communes.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. La coopération économique d’après-guerre a progressivement posé les bases de l’Union européenne."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "B",
+      "rationale": "Remplacer plusieurs pays créent institutions, trop indéterminé, par une étape concrète et intéressante.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "La première coopération européenne d’après-guerre met notamment en commun le charbon et l’acier.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. La Communauté européenne du charbon et de l’acier précède la CEE et l’Union européenne."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://european-union.europa.eu/principles-countries-history/history-eu/1945-59_fr",
+          "claim": "CECA, charbon et acier, avant traité de Rome.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "construction-europeenne-etapes",
+      "interaction_slug": "construction-europeenne-etapes-reponse-courte",
+      "interaction_id": "3470cda0-f3f5-427f-9ac5-aa97886d798b",
+      "base": {
+        "prompt": "Quels traités signés en 1957 ont notamment créé la Communauté économique européenne ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "traités de Rome",
+            "les traités de Rome",
+            "traité de Rome",
+            "le traité de Rome"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Les traités de Rome ont fondé la CEE en 1957, une étape importante de la construction européenne."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "A",
+      "rationale": "Demander la ville offre une réponse naturelle, sans exiger un intitulé exact au pluriel.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Dans quelle ville sont signés en 1957 les traités qui instituent la CEE et Euratom ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Rome",
+            "à Rome",
+            "Roma"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Rome. Deux traités y organisent une coopération économique et une coopération nucléaire."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://european-union.europa.eu/principles-countries-history/history-eu/1945-59_fr",
+          "claim": "25 mars 1957 : deux traités de Rome, CEE et Euratom.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Rome",
+          "à Rome",
+          "Roma"
+        ],
+        "reject": [
+          "Maastricht",
+          "Paris",
+          "Bruxelles"
+        ]
+      }
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "croisades-causes-consequences",
+      "interaction_slug": "croisades-causes-consequences-qcm",
+      "interaction_id": "14c07e36-b8a3-4a0b-aa9c-ff0ea6f59481",
+      "base": {
+        "prompt": "Quelle ville sainte les participants à la première croisade cherchent-ils à conquérir ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Jérusalem"
+            },
+            {
+              "id": "b",
+              "label": "Rome"
+            },
+            {
+              "id": "c",
+              "label": "Constantinople"
+            },
+            {
+              "id": "d",
+              "label": "La Mecque"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Jérusalem. Ils s’en emparent en 1099, au terme d’une expédition marquée par de nombreuses violences."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "A",
+      "rationale": "Conserver une ville identifiable, sans faire du récit une aventure romantisée.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quelle ville les participants à la première croisade cherchent-ils à prendre ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Jérusalem"
+            },
+            {
+              "id": "b",
+              "label": "Rome"
+            },
+            {
+              "id": "c",
+              "label": "Constantinople"
+            },
+            {
+              "id": "d",
+              "label": "La Mecque"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Jérusalem. Ils s’en emparent en 1099, lors d’une conquête marquée par de nombreuses violences."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.metmuseum.org/de/essays/the-crusades-1095-1291",
+          "claim": "Première croisade, Terre sainte et Jérusalem en 1099.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre propositions de même nature ; la date et le contexte distinguent la cible des alternatives."
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "croisades-causes-consequences",
+      "interaction_slug": "croisades-causes-consequences-vrai-faux",
+      "interaction_id": "653f7292-06ab-4159-a2c3-90c418040588",
+      "base": {
+        "prompt": "Les croisades mêlent des motivations religieuses à des ambitions politiques et territoriales.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Elles ne s’expliquent pas par la seule foi : les intérêts des princes et la conquête de terres comptent aussi."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "A",
+      "rationale": "Préserver une lecture historique à plusieurs causes ; une seule idée, pas trois faits à cocher.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Les croisades mêlent des motivations religieuses à des ambitions politiques et territoriales.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. La foi ne suffit pas à expliquer ces expéditions : les intérêts des princes et les rivalités de pouvoir comptent aussi."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.metmuseum.org/de/essays/the-crusades-1095-1291",
+          "claim": "Expéditions, rivalités et interactions au Levant.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "croisades-causes-consequences",
+      "interaction_slug": "croisades-causes-consequences-reponse-courte",
+      "interaction_id": "4fffebe6-4a1f-4ee5-a61c-a87299e35c1e",
+      "base": {
+        "prompt": "Quel pape appelle à la première croisade lors du concile de Clermont, en 1095 ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Urbain II",
+            "Urbain 2",
+            "pape Urbain II",
+            "le pape Urbain II",
+            "Urbain deuxième",
+            "urbain 2"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Urbain II. Son appel lance une vague d’expéditions vers la Terre sainte."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "C",
+      "rationale": "Nom précis pour niveau avancé ; II et 2 sont acceptés sans confondre les pontifes.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel pape appelle à la première croisade à Clermont en 1095 ?",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Urbain II",
+            "Urbain 2",
+            "le pape Urbain II",
+            "pape Urbain II",
+            "Urban II"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Urbain II. Son appel à Clermont contribue à lancer les expéditions vers la Terre sainte."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.metmuseum.org/de/essays/the-crusades-1095-1291",
+          "claim": "Appel de Pope Urban II à Clermont-Ferrand, novembre 1095.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Urbain II",
+          "Urbain 2",
+          "Urban II"
+        ],
+        "reject": [
+          "Urbain I",
+          "Urbain 1",
+          "Innocent III"
+        ]
+      }
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "decolonisation-independance-processus",
+      "interaction_slug": "decolonisation-independance-processus-qcm",
+      "interaction_id": "83887b18-1001-4c4c-a593-4cc0c9d305ae",
+      "base": {
+        "prompt": "Que désigne la décolonisation ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "L’annexion d’un pays voisin"
+            },
+            {
+              "id": "b",
+              "label": "Le déplacement d’une capitale"
+            },
+            {
+              "id": "c",
+              "label": "L’accès à l’indépendance de territoires colonisés"
+            },
+            {
+              "id": "d",
+              "label": "Le regroupement de plusieurs colonies sous une même administration"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "L’accès à l’indépendance de territoires colonisés. Selon les pays, ce processus passe par des négociations, des mobilisations ou des guerres."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "B",
+      "rationale": "Présenter un changement de souveraineté concret plutôt qu’une définition abstraite.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Lors de la décolonisation, quel changement connaissent les territoires concernés ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Ils rejoignent tous une même fédération"
+            },
+            {
+              "id": "b",
+              "label": "Ils changent de puissance coloniale"
+            },
+            {
+              "id": "c",
+              "label": "Ils accèdent à l’indépendance"
+            },
+            {
+              "id": "d",
+              "label": "Ils deviennent des régions de la métropole"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Ils accèdent à l’indépendance. Selon les territoires, le processus passe par des négociations, des mobilisations ou des guerres."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.un.org/dppa/decolonization/en/about",
+          "claim": "Territoires dépendants de puissances coloniales et décolonisation.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre propositions de même nature ; la date et le contexte distinguent la cible des alternatives."
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "decolonisation-independance-processus",
+      "interaction_slug": "decolonisation-independance-processus-vrai-faux",
+      "interaction_id": "83571674-ef55-4641-a2eb-cfcfc71e8c20",
+      "base": {
+        "prompt": "La décolonisation prend une ampleur nouvelle après la Seconde Guerre mondiale.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. De nombreux pays d’Asie puis d’Afrique obtiennent leur indépendance dans les décennies qui suivent."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "A",
+      "rationale": "Conserver le contexte temporel, sans prétendre que tout commence en 1945.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "La décolonisation prend une ampleur nouvelle après la Seconde Guerre mondiale.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. De nombreux territoires d’Asie et d’Afrique deviennent indépendants dans les décennies qui suivent."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.un.org/dppa/decolonization/en/about",
+          "claim": "Situation coloniale de 1945 et processus ultérieur.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "decolonisation-independance-processus",
+      "interaction_slug": "decolonisation-independance-processus-reponse-courte",
+      "interaction_id": "62f9c96f-05f2-4ba9-b298-e1bc712cd8da",
+      "base": {
+        "prompt": "Quel pays d’Asie obtient son indépendance du Royaume-Uni en 1947, après une lutte dont Gandhi est une figure majeure ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Inde",
+            "l’Inde"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "L’Inde. Son indépendance s’accompagne de la partition et de la création du Pakistan."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "A",
+      "rationale": "Nom accessible grâce à Gandhi ; accepter le pays, sans répondre Pakistan qui ne correspond pas à cette formulation.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel pays devient indépendant du Royaume-Uni en 1947, après une lutte dont Gandhi est une figure majeure ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Inde",
+            "l’Inde",
+            "India"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "L’Inde. Cette indépendance s’accompagne de la partition qui donne naissance au Pakistan."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.un.org/en/observances/non-violence-day?trk=article-ssr-frontend-pulse_little-text-block",
+          "claim": "Gandhi dirigeant de la lutte pour l’indépendance de l’Inde ; date et partition à corroborer.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Compléter la source pour la date 1947 et la partition."
+      ],
+      "status": "A_ARBITRER",
+      "grading_examples": {
+        "accept": [
+          "Inde",
+          "l’Inde",
+          "India"
+        ],
+        "reject": [
+          "Pakistan",
+          "Indonésie",
+          "Sri Lanka"
+        ]
+      }
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "democratie-athenienne-limites",
+      "interaction_slug": "democratie-athenienne-limites-qcm",
+      "interaction_id": "08e2651a-bbaf-4a0a-b7f2-b3fcfc85a15c",
+      "base": {
+        "prompt": "Dans l’Athènes antique, les citoyens votaient eux-mêmes certaines décisions. Quel type de démocratie était-ce ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Une démocratie représentative moderne"
+            },
+            {
+              "id": "b",
+              "label": "Une monarchie absolue"
+            },
+            {
+              "id": "c",
+              "label": "Une monarchie héréditaire"
+            },
+            {
+              "id": "d",
+              "label": "Une démocratie directe"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "Une démocratie directe : les citoyens participaient aux décisions, mais tous les habitants n’étaient pas citoyens."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "B",
+      "rationale": "Décrire l’action plutôt que demander un label ; quatre modes de décision.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Dans l’Athènes démocratique, comment les citoyens prennent-ils de nombreuses décisions politiques ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Ils les confient à des députés élus"
+            },
+            {
+              "id": "b",
+              "label": "Ils les délèguent à un roi"
+            },
+            {
+              "id": "c",
+              "label": "Ils les laissent à un gouverneur romain"
+            },
+            {
+              "id": "d",
+              "label": "Ils en débattent et les votent à l’Assemblée"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "Ils en débattent et les votent à l’Assemblée. Cette démocratie directe concerne une partie seulement des habitants."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.worldhistory.org/Athenian_Democracy/",
+          "claim": "Citoyens masculins, débat et vote à l’assemblée.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre propositions de même nature ; la date et le contexte distinguent la cible des alternatives."
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "democratie-athenienne-limites",
+      "interaction_slug": "democratie-athenienne-limites-vrai-faux",
+      "interaction_id": "47e14e34-91a6-4daf-ab5c-6fb3d61f4115",
+      "base": {
+        "prompt": "Dans l’Athènes antique, les citoyens pouvaient participer directement à l’Assemblée pour prendre des décisions.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Cependant, la citoyenneté politique était réservée à une partie seulement des habitants."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "B",
+      "rationale": "Remplacer l’assertion répétant le QCM par une pratique étonnante, sans dire que toutes les fonctions sont tirées au sort.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Dans l’Athènes démocratique, certaines fonctions publiques sont attribuées par tirage au sort.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Ce procédé est utilisé pour plusieurs fonctions ; toutes ne suivent pas le même mode de désignation."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.worldhistory.org/Athenian_Democracy/",
+          "claim": "Boulè et plusieurs fonctions attribuées par le sort.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "democratie-athenienne-limites",
+      "interaction_slug": "democratie-athenienne-limites-reponse-courte",
+      "interaction_id": "eed5647e-594f-4946-b432-c11b812f0776",
+      "base": {
+        "prompt": "Cite un groupe d’habitants qui était exclu des droits politiques des citoyens dans l’Athènes antique.",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "femmes",
+            "les femmes",
+            "femme",
+            "esclaves",
+            "les esclaves",
+            "personnes esclavisées",
+            "étrangers",
+            "les étrangers",
+            "étrangers résidents",
+            "métèques",
+            "les métèques",
+            "métèque"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Les femmes, les personnes esclavisées et les étrangers résidents n’avaient pas les mêmes droits politiques que les citoyens."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "B",
+      "rationale": "Convertir la réponse cite un groupe : trop de formulations correctes difficiles à énumérer ; distinguer libre et citoyen.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quel groupe peut exercer les droits politiques de citoyen dans l’Athènes démocratique ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Les hommes citoyens adultes"
+            },
+            {
+              "id": "b",
+              "label": "Tous les adultes vivant dans la cité"
+            },
+            {
+              "id": "c",
+              "label": "Tous les hommes libres résidant à Athènes"
+            },
+            {
+              "id": "d",
+              "label": "Toutes les personnes nées à Athènes"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Les hommes citoyens adultes. Les femmes, les personnes esclavisées et les étrangers résidents sont exclus de cette participation politique."
+      },
+      "changes": {
+        "type": true,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.worldhistory.org/Athenian_Democracy/",
+          "claim": "Droits politiques réservés aux citoyens masculins adultes ; exclusions.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Changement de format SHORT_ANSWER vers QCM proposé seulement ; protocole de release V3 à concevoir."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre propositions de même nature ; la date et le contexte distinguent la cible des alternatives."
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "empire-byzantin-constantinople",
+      "interaction_slug": "empire-byzantin-constantinople-qcm",
+      "interaction_id": "8843d9b0-db7b-414d-a635-f6c2a2e80597",
+      "base": {
+        "prompt": "Quelle ville Constantin choisit-il comme nouvelle capitale impériale en 330 ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Constantinople"
+            },
+            {
+              "id": "b",
+              "label": "Rome"
+            },
+            {
+              "id": "c",
+              "label": "Athènes"
+            },
+            {
+              "id": "d",
+              "label": "Alexandrie"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Constantinople. L’empereur transforme l’ancienne Byzance en une « nouvelle Rome »."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "B",
+      "rationale": "Le catalogue pose déjà plusieurs questions sur la capitale ; introduire langue et héritage culturel.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quelle langue devient dominante dans l’Empire byzantin, pourtant héritier de Rome ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le grec"
+            },
+            {
+              "id": "b",
+              "label": "Le latin"
+            },
+            {
+              "id": "c",
+              "label": "L’arabe"
+            },
+            {
+              "id": "d",
+              "label": "Le persan"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Le grec. L’Empire conserve l’héritage politique romain tout en développant une culture largement grecque."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.metmuseum.org/de/essays/byzantium-ca-330-1453",
+          "claim": "État progressivement grecophone, héritier de Rome.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre propositions de même nature ; la date et le contexte distinguent la cible des alternatives."
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "empire-byzantin-constantinople",
+      "interaction_slug": "empire-byzantin-constantinople-vrai-faux",
+      "interaction_id": "71fa40b9-1bc4-4d52-a1b7-9fe81155622a",
+      "base": {
+        "prompt": "Les habitants de l’Empire que nous appelons byzantin se considéraient comme des Romains.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le mot « byzantin » est une appellation utilisée plus tard par les historiens."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "A",
+      "rationale": "Conserver la distinction entre nom utilisé à l’époque et classification moderne.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Les habitants de l’Empire que nous appelons byzantin se considéraient comme des Romains.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. « Byzantin » est une appellation adoptée plus tard par les historiens."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.metmuseum.org/de/essays/byzantium-ca-330-1453",
+          "claim": "Rhomaioi : Romains ; appellation postérieure.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "empire-byzantin-constantinople",
+      "interaction_slug": "empire-byzantin-constantinople-reponse-courte",
+      "interaction_id": "c0cffee6-5874-417b-9721-f5ae8ae24b37",
+      "base": {
+        "prompt": "Quel empereur romain a donné son nom à Constantinople ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Constantin",
+            "Constantin Ier",
+            "Constantin I",
+            "Constantin 1er",
+            "Constantin le Grand",
+            "Constantin premier",
+            "l’empereur Constantin",
+            "constantin 1er"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Constantin, ou Constantin Ier. La ville est inaugurée comme capitale impériale sous son règne."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "A",
+      "rationale": "Conserver le personnage, sans demander une autre fois le nom de la capitale.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel empereur transforme Byzance en une nouvelle capitale appelée Constantinople ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Constantin",
+            "Constantin Ier",
+            "Constantin I",
+            "Constantin 1er",
+            "Constantin le Grand",
+            "Constantin premier"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Constantin. La ville devient sous son règne une « nouvelle Rome »."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.metmuseum.org/de/essays/byzantium-ca-330-1453",
+          "claim": "Constantin donne son nom à la ville, nouvelle Rome.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Constantin",
+          "Constantin Ier",
+          "Constantin le Grand"
+        ],
+        "reject": [
+          "Justinien",
+          "Auguste",
+          "Mehmed II"
+        ]
+      }
+    }
+  ]
+}

@@ -6,11 +6,11 @@ Branche : `content/culture-g-v3-pilote-70` ; [PR #69](https://github.com/titidur
 
 ## Couverture réelle
 
-**108/900 interactions examinées et proposées ; 792 restantes.** Les 900 UUID sont inventoriés, mais l’inventaire seul ne vaut pas examen éditorial. Les références proviennent de Git V2 et d’une capture éditoriale locale vérifiée du 13 octobre (empreinte dans le JSON), sans connexion Supabase. Cette capture ancienne sert aux identités, jamais à publier.
+**138/900 interactions examinées et proposées ; 762 restantes.** Les 900 UUID sont inventoriés, mais l’inventaire seul ne vaut pas examen éditorial. Les références proviennent de Git V2 et d’une capture éditoriale locale vérifiée du 13 octobre (empreinte dans le JSON), sans connexion Supabase. Cette capture ancienne sert aux identités, jamais à publier.
 
 | Domaine | Examinées | Total | Restantes | Connaissances entièrement examinées |
 | --- | ---: | ---: | ---: | ---: |
-| Histoire | 36 | 135 | 99 | 12/45 |
+| Histoire | 66 | 135 | 69 | 22/45 |
 | Géographie | 12 | 126 | 114 | 0/42 |
 | Sciences | 12 | 138 | 126 | 0/46 |
 | Arts & Culture | 12 | 132 | 120 | 0/44 |
@@ -18,17 +18,17 @@ Branche : `content/culture-g-v3-pilote-70` ; [PR #69](https://github.com/titidur
 | Économie | 12 | 126 | 114 | 0/42 |
 | Sport | 12 | 117 | 105 | 0/39 |
 
-Pilote d’accueil réexaminé : **70/70**. Pilote avancé lié à un UUID et réexaminé : **0/14**. Les brouillons initiaux restent préservés dans leurs fichiers ; les nouvelles décisions priment uniquement dans `propositions/`.
+Pilote d’accueil réexaminé : **70/70**. Pilote avancé lié à un UUID et réexaminé : **14/14**. Les brouillons initiaux restent préservés dans leurs fichiers ; les nouvelles décisions priment uniquement dans `propositions/`.
 
 ## Difficultés et décisions
 
 | Difficulté | 1 | 2 | 3 | 4 | 5 |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Interactions proposées | 40 | 43 | 15 | 9 | 1 |
+| Interactions proposées | 42 | 53 | 29 | 13 | 1 |
 
-Catégories par interaction : A 50, B 40, C 18, D 0. Connaissances concernées : A 46, B 32, C 14, D 0 ; ces ensembles peuvent se recouper et ne s’additionnent pas. Une catégorie D exige une correspondance explicite vers la connaissance de remplacement.
+Catégories par interaction : A 61, B 51, C 23, D 3. Connaissances concernées : A 53, B 40, C 18, D 1 ; ces ensembles peuvent se recouper et ne s’additionnent pas. Une catégorie D exige une correspondance explicite vers la connaissance de remplacement.
 
-**16 propositions à arbitrer** ; 92 à valider humainement. Aucun résultat bêta ni accord V3 n’est enregistré. Les niveaux sont estimés éditorialement, sans imposer la distribution indicative comme quota.
+**20 propositions à arbitrer** ; 118 à valider humainement. Aucun résultat bêta ni accord V3 n’est enregistré. Les niveaux sont estimés éditorialement, sans imposer la distribution indicative comme quota.
 
 ## Vérifications et limites
 
@@ -40,6 +40,6 @@ Les changements de type et niveau restent des propositions : le protocole de rel
 
 ## Reprise
 
-Poursuivre d’abord les propositions pilotes restantes, puis l’Histoire et les autres domaines dans l’ordre de mission. Première interaction non examinée dans l’ordre actuel de l’inventaire : `allegorie-caverne-platon-qcm` (Arts & Culture). Consulter le rapport de chantier et les fichiers de lots pour les vérifications réellement exécutées.
+Poursuivre d’abord les propositions pilotes restantes, puis l’Histoire et les autres domaines dans l’ordre de mission. Première interaction non examinée dans l’ordre actuel de l’inventaire : `empire-mongol-expansion-qcm` (Histoire). Consulter le rapport de chantier et les fichiers de lots pour les vérifications réellement exécutées.
 
 Ne modifier ni `content/nodes`, ni les versions V1/V2, ni le moteur de progression. Aucune migration, synchronisation, fusion ou publication n’est autorisée.

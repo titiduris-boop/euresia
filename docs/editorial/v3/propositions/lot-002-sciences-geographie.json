@@ -674,6 +674,12 @@
           "claim": "Grippe causée par des virus ; compléter avec le dossier antibiotiques.",
           "access": "EXTRAIT_RECHERCHE",
           "checked_at": "2026-10-14"
+        },
+        {
+          "url": "https://www.inserm.fr/dossier/resistance-antibiotiques/",
+          "claim": "Antibiotiques dirigés contre les bactéries, pas contre le virus grippal.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
         }
       ],
       "risks": [
@@ -1091,6 +1097,12 @@
         {
           "url": "https://www.rmg.co.uk/royal-observatory/attractions/stand-on-prime-meridian-line",
           "claim": "Origine historique zéro ; décalage GPS documenté aussi dans le guide scolaire RMG.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        },
+        {
+          "url": "https://www.rmg.co.uk/sites/default/files/Secondary%20School%20Guide.pdf",
+          "claim": "Le zéro GPS est décalé d’environ 102 mètres à l’est de la ligne historique.",
           "access": "EXTRAIT_RECHERCHE",
           "checked_at": "2026-10-14"
         }
