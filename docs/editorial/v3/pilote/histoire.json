@@ -1,9 +1,386 @@
 {
-  "schema_version": "v3-proposals-1",
+  "schema_version": "v3-proposals-2",
   "source_release": "culture-g-v2-f67f6a8af8591ee4",
   "status": "EDITORIAL_DRAFT_NOT_FOR_IMPORT",
   "domain": "Histoire",
+  "editorial_track": "ACCUEIL_ACCESSIBLE",
   "entries": [
+    {
+      "domain": "Histoire",
+      "node_slug": "prise-bastille-14-juillet-1789",
+      "interaction_slug": "bastille-short",
+      "interaction_id": "27cfe904-fed0-4785-a1ec-d1a19a180172",
+      "type": "short_answer",
+      "base": {
+        "prompt": "Quelle forteresse-prison parisienne est prise par la foule le 14 juillet 1789 ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "la Bastille",
+            "Bastille",
+            "la prison de la Bastille",
+            "la forteresse de la Bastille"
+          ]
+        },
+        "explanation": "La Bastille. Sa prise devient un symbole majeur de la Révolution française."
+      },
+      "proposed": {
+        "prompt": "Quel bâtiment parisien a été pris par la foule le 14 juillet 1789 ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "la Bastille",
+            "Bastille",
+            "la prison de la Bastille",
+            "la forteresse de la Bastille"
+          ]
+        },
+        "explanation": "La Bastille, une forteresse-prison, est devenue un symbole de la Révolution française.",
+        "player_level": "Découverte"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Un événement connu avec une réponse libre simple",
+        "topic_simplified": true,
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "chute-mur-berlin-1989",
+      "interaction_slug": "mur-berlin-mois-short",
+      "interaction_id": "6dd44fde-ad99-4845-8f2d-0847193938dd",
+      "type": "short_answer",
+      "base": {
+        "prompt": "Durant quel mois de 1989 les Berlinois peuvent-ils enfin franchir librement le mur ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "novembre",
+            "en novembre",
+            "novembre 1989",
+            "en novembre 1989"
+          ]
+        },
+        "explanation": "Novembre. Les points de passage s’ouvrent dans la soirée du 9 novembre 1989."
+      },
+      "proposed": {
+        "prompt": "En quel mois de 1989 le mur de Berlin a-t-il été ouvert ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "novembre",
+            "en novembre",
+            "novembre 1989",
+            "en novembre 1989"
+          ]
+        },
+        "explanation": "Les passages se sont ouverts dans la soirée du 9 novembre 1989.",
+        "player_level": "Curiosité"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Date historique connue, sans récit trop complexe",
+        "topic_simplified": true,
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "invention-imprimerie-gutenberg",
+      "interaction_slug": "gutenberg-innovation-qcm",
+      "interaction_id": "eb213f1a-8387-4bcf-b93e-d4da6253652a",
+      "type": "qcm",
+      "base": {
+        "prompt": "Quelle technique Gutenberg perfectionne-t-il en Europe au XVe siècle ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "L’impression avec des caractères métalliques mobiles et une presse"
+            },
+            {
+              "id": "b",
+              "label": "L’impression avec des planches de bois gravées pour chaque page"
+            },
+            {
+              "id": "c",
+              "label": "La copie des textes à la main sur du parchemin"
+            },
+            {
+              "id": "d",
+              "label": "La reproduction des textes par la photographie"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "L’impression avec des caractères métalliques mobiles et une presse. Les lettres peuvent être réutilisées pour composer d’autres pages."
+      },
+      "proposed": {
+        "prompt": "Quel personnage a perfectionné l’imprimerie à caractères mobiles en Europe au XVe siècle ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Johannes Gutenberg"
+            },
+            {
+              "id": "b",
+              "label": "Léonard de Vinci"
+            },
+            {
+              "id": "c",
+              "label": "Nicolas Copernic"
+            },
+            {
+              "id": "d",
+              "label": "Christophe Colomb"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Gutenberg a perfectionné une technique permettant de composer et réutiliser les caractères pour imprimer des livres.",
+        "player_level": "Découverte"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Inventeur connu, apprendre le mécanisme dans la correction",
+        "topic_simplified": true,
+        "answer_target_changed": true,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "premier-tour-du-monde-magellan-elcano",
+      "interaction_slug": "premier-tour-monde-magellan",
+      "interaction_id": "7f10c477-538b-42bb-8f76-cf2f5bd43e07",
+      "type": "qcm",
+      "base": {
+        "prompt": "Qui dirige au départ l’expédition qui quitte l’Espagne en 1519 et accomplira le premier tour du monde ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Christophe Colomb"
+            },
+            {
+              "id": "b",
+              "label": "Ferdinand Magellan"
+            },
+            {
+              "id": "c",
+              "label": "Vasco de Gama"
+            },
+            {
+              "id": "d",
+              "label": "Marco Polo"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Ferdinand Magellan. Il lance l’expédition, mais meurt avant qu’elle ne revienne en Espagne."
+      },
+      "proposed": {
+        "prompt": "Quel navigateur dirigeait au départ l’expédition qui a réalisé le premier tour du monde ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Christophe Colomb"
+            },
+            {
+              "id": "b",
+              "label": "Ferdinand Magellan"
+            },
+            {
+              "id": "c",
+              "label": "Vasco de Gama"
+            },
+            {
+              "id": "d",
+              "label": "Marco Polo"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Magellan a lancé l’expédition en 1519. Après sa mort, Juan Sebastián Elcano l’a conduite à son terme.",
+        "player_level": "Curiosité"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Anecdote accessible avec une découverte importante",
+        "topic_simplified": true,
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "empire-romain-occident-476",
+      "interaction_slug": "empire-romain-occident-476-qcm",
+      "interaction_id": "5a9b6887-2758-49d5-a187-e827808e9951",
+      "type": "qcm",
+      "base": {
+        "prompt": "Pourquoi l’année 476 sert-elle de repère à la fin de l’Empire romain d’Occident ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Rome est fondée par Romulus"
+            },
+            {
+              "id": "b",
+              "label": "Odoacre dépose l’empereur Romulus Augustule"
+            },
+            {
+              "id": "c",
+              "label": "Les Ottomans prennent Constantinople"
+            },
+            {
+              "id": "d",
+              "label": "Charlemagne est couronné empereur"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Odoacre dépose Romulus Augustule. Cette date résume une transformation politique qui s’étend sur plusieurs décennies."
+      },
+      "proposed": {
+        "prompt": "Quelle partie de l’Empire romain a conventionnellement pris fin en 476 ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "L’Empire romain d’Orient"
+            },
+            {
+              "id": "b",
+              "label": "L’Empire romain d’Occident"
+            },
+            {
+              "id": "c",
+              "label": "L’Empire ottoman"
+            },
+            {
+              "id": "d",
+              "label": "L’Empire mongol"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "En 476, Odoacre dépose Romulus Augustule. L’Empire romain d’Orient continue pendant des siècles.",
+        "player_level": "Curiosité"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Garder un repère historique et supprimer la récitation d'Odoacre",
+        "topic_simplified": true,
+        "answer_target_changed": true,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "haiti-independance-1804",
+      "interaction_slug": "haiti-independance-1804-qcm",
+      "interaction_id": "22a84791-5e8e-4913-9e5f-cdf11f1998df",
+      "type": "qcm",
+      "base": {
+        "prompt": "Qui proclame en 1804 l’indépendance de l’ancienne colonie française de Saint-Domingue ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Jean-Jacques Dessalines"
+            },
+            {
+              "id": "b",
+              "label": "Toussaint Louverture"
+            },
+            {
+              "id": "c",
+              "label": "Henri Christophe"
+            },
+            {
+              "id": "d",
+              "label": "Simón Bolívar"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Jean-Jacques Dessalines. Il mène les forces qui achèvent la lutte pour l’indépendance après l’arrestation de Toussaint Louverture."
+      },
+      "proposed": {
+        "prompt": "Quel pays des Caraïbes a proclamé son indépendance en 1804 après une révolution contre l’esclavage ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Haïti"
+            },
+            {
+              "id": "b",
+              "label": "Cuba"
+            },
+            {
+              "id": "c",
+              "label": "La Jamaïque"
+            },
+            {
+              "id": "d",
+              "label": "La République dominicaine"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Haïti est devenu indépendant en 1804 après une révolution contre l’esclavage et la domination coloniale française.",
+        "player_level": "Curiosité"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Fait historique marquant plutôt que nom d'un dirigeant moins connu",
+        "topic_simplified": true,
+        "answer_target_changed": true,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
     {
       "domain": "Histoire",
       "node_slug": "premiere-guerre-mondiale-guerre-totale",
@@ -38,108 +415,38 @@
         "explanation": "Une guerre totale. La Première Guerre mondiale mobilise l’ensemble de la société pour soutenir l’effort militaire."
       },
       "proposed": {
-        "prompt": "En 1914-1918, les usines et la population civile participent massivement à l'effort militaire. Comment qualifie-t-on ce conflit ?",
+        "prompt": "Pourquoi dit-on que la Première Guerre mondiale a été une « guerre totale » ?",
         "public_payload": {
           "options": [
             {
               "id": "a",
-              "label": "Une guerre de succession"
+              "label": "Car seules les armées y participaient"
             },
             {
               "id": "b",
-              "label": "Une guerre civile"
+              "label": "Car elle ne concernait que l’Europe"
             },
             {
               "id": "c",
-              "label": "Une guerre totale"
+              "label": "Car soldats, civils et usines participaient à l’effort de guerre"
             },
             {
               "id": "d",
-              "label": "Une guerre éclair"
+              "label": "Car elle s’est déroulée sans interruption de jour comme de nuit"
             }
           ]
         },
         "solution_payload": {
           "correct_option_id": "c"
         },
-        "explanation": "La Première Guerre mondiale est une guerre totale : elle mobilise l'économie, les civils et les armées pendant plusieurs années.",
+        "explanation": "La guerre mobilisait l’armée, l’économie et de nombreux civils, notamment dans les usines.",
         "player_level": "Curiosité"
       },
       "review": {
         "status": "A_VALIDER",
         "priority": "P1",
-        "reason": "Fait comprendre la notion par la mobilisation de la société plutôt qu'une définition.",
-        "answer_target_changed": false,
-        "truth_value_changed": false,
-        "source_check_required": true,
-        "scoring_check_required": true
-      }
-    },
-    {
-      "domain": "Histoire",
-      "node_slug": "conference-bandung-1955",
-      "interaction_slug": "bandung-annee-qcm",
-      "interaction_id": "54c38542-9032-4d7b-be39-2ea1c09c6ba2",
-      "type": "qcm",
-      "base": {
-        "prompt": "En quelle année des pays d’Afrique et d’Asie se réunissent-ils à Bandung pour affirmer leur place dans le monde ?",
-        "public_payload": {
-          "options": [
-            {
-              "id": "a",
-              "label": "1945"
-            },
-            {
-              "id": "b",
-              "label": "1955"
-            },
-            {
-              "id": "c",
-              "label": "1968"
-            },
-            {
-              "id": "d",
-              "label": "1989"
-            }
-          ]
-        },
-        "solution_payload": {
-          "correct_option_id": "b"
-        },
-        "explanation": "1955. Cette rencontre en Indonésie est un moment marquant de l’affirmation des pays afro-asiatiques."
-      },
-      "proposed": {
-        "prompt": "En 1955, des pays d'Afrique et d'Asie se réunissent pour affirmer leur place dans le monde. Dans quelle ville ?",
-        "public_payload": {
-          "options": [
-            {
-              "id": "a",
-              "label": "Le Caire"
-            },
-            {
-              "id": "b",
-              "label": "Bandung"
-            },
-            {
-              "id": "c",
-              "label": "New Delhi"
-            },
-            {
-              "id": "d",
-              "label": "Bangkok"
-            }
-          ]
-        },
-        "solution_payload": {
-          "correct_option_id": "b"
-        },
-        "explanation": "La conférence se tient à Bandung, en Indonésie, en 1955. Elle devient un symbole de l'affirmation politique des pays afro-asiatiques.",
-        "player_level": "Exploration"
-      },
-      "review": {
-        "status": "A_VALIDER",
-        "priority": "P1",
-        "reason": "CIBLE MODIFIÉE : le lieu raconte mieux l'événement que le seul millésime de 1955 ; options réalistes.",
+        "reason": "Faire comprendre une notion à partir de personnes et d'usines",
+        "topic_simplified": true,
         "answer_target_changed": true,
         "truth_value_changed": false,
         "source_check_required": true,
@@ -148,69 +455,70 @@
     },
     {
       "domain": "Histoire",
-      "node_slug": "guerre-froide-blocs-crises",
-      "interaction_slug": "guerre-froide-blocs-crises-qcm",
-      "interaction_id": "d20305bb-8bfa-4695-a99b-39136bf2dcb1",
+      "node_slug": "alexandre-grand-conquetes-heritage",
+      "interaction_slug": "alexandre-grand-conquetes-heritage-qcm",
+      "interaction_id": "e7028802-725a-45eb-8fcd-db930bcc20b7",
       "type": "qcm",
       "base": {
-        "prompt": "Pendant la guerre froide, quel mouvement cherche à garder son autonomie face aux blocs américain et soviétique ?",
+        "prompt": "De quel royaume Alexandre le Grand était-il roi avant de conquérir une grande partie de l’Empire perse ?",
         "public_payload": {
           "options": [
             {
               "id": "a",
-              "label": "Le pacte de Varsovie"
+              "label": "De l’Égypte"
             },
             {
               "id": "b",
-              "label": "L’OTAN"
+              "label": "De Macédoine"
             },
             {
               "id": "c",
-              "label": "Le Mouvement des non-alignés"
+              "label": "De Perse"
             },
             {
               "id": "d",
-              "label": "La Société des Nations"
+              "label": "De Rome"
             }
           ]
         },
         "solution_payload": {
-          "correct_option_id": "c"
+          "correct_option_id": "b"
         },
-        "explanation": "Le Mouvement des non-alignés. Ses membres veulent éviter de dépendre de l’un des deux blocs."
+        "explanation": "De Macédoine. Alexandre en devient roi en 336 avant notre ère et lance ensuite de vastes conquêtes."
       },
       "proposed": {
-        "prompt": "Pendant la guerre froide, certains États refusent de se ranger dans le bloc américain ou soviétique. Quel mouvement les rassemble ?",
+        "prompt": "De quel royaume Alexandre le Grand était-il roi ?",
         "public_payload": {
           "options": [
             {
               "id": "a",
-              "label": "L'OTAN"
+              "label": "D’Égypte"
             },
             {
               "id": "b",
-              "label": "Le pacte de Varsovie"
+              "label": "De Macédoine"
             },
             {
               "id": "c",
-              "label": "Le Mouvement des non-alignés"
+              "label": "De Perse"
             },
             {
               "id": "d",
-              "label": "Le Conseil de l'Europe"
+              "label": "De Rome"
             }
           ]
         },
         "solution_payload": {
-          "correct_option_id": "c"
+          "correct_option_id": "b"
         },
-        "explanation": "Le Mouvement des non-alignés défend l'idée d'une voie indépendante des deux grands blocs de la guerre froide.",
+        "explanation": "Alexandre devient roi de Macédoine en 336 avant notre ère avant de conquérir de vastes territoires.",
         "player_level": "Curiosité"
       },
       "review": {
         "status": "A_VALIDER",
         "priority": "P1",
-        "reason": "Donne le conflit central et demande un acteur historique précis.",
+        "reason": "Repère d'histoire antique compréhensible",
+        "topic_simplified": true,
         "answer_target_changed": false,
         "truth_value_changed": false,
         "source_check_required": true,
@@ -219,271 +527,68 @@
     },
     {
       "domain": "Histoire",
-      "node_slug": "neolithique-sedentarisation-agriculture",
-      "interaction_slug": "neolithique-sedentarisation-agriculture-reponse-courte",
-      "interaction_id": "cead032d-7a06-44bd-919f-d558037e5abd",
-      "type": "short_answer",
-      "base": {
-        "prompt": "Comment appelle-t-on le processus qui transforme, au fil des générations, des espèces sauvages en plantes cultivées ou en animaux d’élevage ?",
-        "public_payload": {},
-        "solution_payload": {
-          "answer_kind": "term",
-          "accepted_answers": [
-            "domestication",
-            "la domestication"
-          ]
-        },
-        "explanation": "La domestication. La sélection par les humains modifie les caractères des plantes et des animaux au fil des générations."
-      },
-      "proposed": {
-        "prompt": "Le blé sauvage devient une plante cultivée et certains animaux sauvages sont élevés par les humains. Quel processus explique ces transformations ?",
-        "public_payload": {},
-        "solution_payload": {
-          "answer_kind": "term",
-          "accepted_answers": [
-            "domestication",
-            "la domestication"
-          ]
-        },
-        "explanation": "La domestication résulte de sélections opérées au fil des générations sur les plantes et les animaux.",
-        "player_level": "Curiosité"
-      },
-      "review": {
-        "status": "A_VALIDER",
-        "priority": "P1",
-        "reason": "Met deux exemples connus côte à côte pour faire comprendre un concept historique.",
-        "answer_target_changed": false,
-        "truth_value_changed": false,
-        "source_check_required": true,
-        "scoring_check_required": true
-      }
-    },
-    {
-      "domain": "Histoire",
-      "node_slug": "abolition-esclavage-atlantique",
-      "interaction_slug": "abolition-esclavage-atlantique-reponse-courte",
-      "interaction_id": "99a68293-88c7-4f44-bb91-753882610939",
-      "type": "short_answer",
-      "base": {
-        "prompt": "Quel pays des Caraïbes est devenu indépendant en 1804 après une révolution contre l’esclavage à Saint-Domingue ?",
-        "public_payload": {},
-        "solution_payload": {
-          "answer_kind": "term",
-          "accepted_answers": [
-            "Haïti",
-            "Haiti",
-            "la république d’Haïti",
-            "République d’Haïti"
-          ]
-        },
-        "explanation": "Haïti devient indépendant en 1804, au terme d’une révolution majeure dans l’histoire de l’abolition."
-      },
-      "proposed": {
-        "prompt": "Quel pays devient indépendant en 1804 après la révolution menée à Saint-Domingue contre l'esclavage et la domination coloniale ?",
-        "public_payload": {},
-        "solution_payload": {
-          "answer_kind": "term",
-          "accepted_answers": [
-            "Haïti",
-            "Haiti",
-            "la république d’Haïti",
-            "République d’Haïti"
-          ]
-        },
-        "explanation": "Haïti obtient son indépendance en 1804 à l'issue d'une révolution majeure contre l'esclavage et la domination française.",
-        "player_level": "Curiosité"
-      },
-      "review": {
-        "status": "A_VALIDER",
-        "priority": "P1",
-        "reason": "Met en valeur un événement historique important, avec date et contexte utiles.",
-        "answer_target_changed": false,
-        "truth_value_changed": false,
-        "source_check_required": true,
-        "scoring_check_required": true
-      }
-    },
-    {
-      "domain": "Histoire",
-      "node_slug": "shoah-genocide-nazi",
-      "interaction_slug": "shoah-genocide-nazi-reponse-courte",
-      "interaction_id": "2fa735f4-9fde-40a3-a63a-27c108b5b208",
-      "type": "short_answer",
-      "base": {
-        "prompt": "Quel nom hébreu, couramment utilisé en français, désigne le génocide des Juifs d’Europe par les nazis et leurs collaborateurs ?",
-        "public_payload": {},
-        "solution_payload": {
-          "answer_kind": "term",
-          "accepted_answers": [
-            "Shoah",
-            "la Shoah",
-            "Choa",
-            "la Choa"
-          ]
-        },
-        "explanation": "La Shoah. Le mot signifie « catastrophe » en hébreu ; le terme Holocauste désigne aussi ce génocide."
-      },
-      "proposed": {
-        "prompt": "Quel mot venu de l'hébreu désigne, en français, le génocide des Juifs d'Europe perpétré par les nazis et leurs collaborateurs ?",
-        "public_payload": {},
-        "solution_payload": {
-          "answer_kind": "term",
-          "accepted_answers": [
-            "Shoah",
-            "la Shoah",
-            "Choa",
-            "la Choa"
-          ]
-        },
-        "explanation": "La Shoah désigne le génocide des Juifs d'Europe. Le mot hébreu signifie « catastrophe ».",
-        "player_level": "Curiosité"
-      },
-      "review": {
-        "status": "A_VALIDER",
-        "priority": "P1",
-        "reason": "Précise le sens exact et l'origine linguistique du terme, pour éviter une réponse raisonnable non acceptée.",
-        "answer_target_changed": false,
-        "truth_value_changed": false,
-        "source_check_required": true,
-        "scoring_check_required": true
-      }
-    },
-    {
-      "domain": "Histoire",
-      "node_slug": "routes-soie-echanges",
-      "interaction_slug": "routes-soie-echanges-reponse-courte",
-      "interaction_id": "788801e2-5805-4a86-934c-0c6e27befa5e",
-      "type": "short_answer",
-      "base": {
-        "prompt": "Quelle religion née en Inde se diffuse vers la Chine, notamment grâce aux moines voyageant sur les routes de la soie ?",
-        "public_payload": {},
-        "solution_payload": {
-          "answer_kind": "term",
-          "accepted_answers": [
-            "bouddhisme",
-            "le bouddhisme"
-          ]
-        },
-        "explanation": "Le bouddhisme. Les moines transportent des textes et contribuent à transmettre les enseignements du Bouddha."
-      },
-      "proposed": {
-        "prompt": "Des moines traversent l'Asie avec des textes venus d'Inde. Quelle religion contribuent-ils à diffuser jusqu'en Chine ?",
-        "public_payload": {},
-        "solution_payload": {
-          "answer_kind": "term",
-          "accepted_answers": [
-            "bouddhisme",
-            "le bouddhisme"
-          ]
-        },
-        "explanation": "Le bouddhisme se diffuse notamment grâce aux moines et aux échanges sur les routes de la soie.",
-        "player_level": "Curiosité"
-      },
-      "review": {
-        "status": "A_VALIDER",
-        "priority": "P1",
-        "reason": "Transforme une liste de faits en un voyage concret, sans cacher la cible.",
-        "answer_target_changed": false,
-        "truth_value_changed": false,
-        "source_check_required": true,
-        "scoring_check_required": true
-      }
-    },
-    {
-      "domain": "Histoire",
-      "node_slug": "routes-soie-echanges",
-      "interaction_slug": "routes-soie-echanges-vrai-faux",
-      "interaction_id": "7a49a56d-460e-45f5-a60e-d995141de39e",
+      "node_slug": "revolution-industrielle-charbon-usine",
+      "interaction_slug": "revolution-industrielle-charbon-usine-vrai-faux",
+      "interaction_id": "95fe515d-f8f2-4d59-b120-e9381440c3b8",
       "type": "true_false",
       "base": {
-        "prompt": "Sur les routes de la soie, les marchands transportaient uniquement du tissu de soie.",
+        "prompt": "Le charbon a joué un rôle majeur dans le développement des usines pendant la première révolution industrielle.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Il alimentait notamment des machines à vapeur utilisées dans les mines, les usines et les transports."
+      },
+      "proposed": {
+        "prompt": "Le charbon a beaucoup servi à faire fonctionner les machines des premières usines industrielles.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Le charbon alimentait notamment des machines à vapeur dans les usines, les mines et les transports.",
+        "player_level": "Découverte"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Lien simple entre énergie et industrie",
+        "topic_simplified": true,
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "declaration-droits-homme-1789",
+      "interaction_slug": "declaration-droits-homme-1789-vrai-faux",
+      "interaction_id": "917cdc0f-627b-46d1-bda2-563cb158cb70",
+      "type": "true_false",
+      "base": {
+        "prompt": "En 1789, les droits proclamés par la Déclaration n’étaient pas appliqués de façon égale à toutes les populations.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les femmes et les personnes esclavisées, notamment, n’ont pas immédiatement bénéficié de tous les droits annoncés."
+      },
+      "proposed": {
+        "prompt": "Dès 1789, les femmes ont obtenu les mêmes droits politiques que les hommes en France.",
         "public_payload": {},
         "solution_payload": {
           "value": false
         },
-        "explanation": "Faux. Ils échangeaient aussi des épices, des métaux et de nombreux autres produits."
-      },
-      "proposed": {
-        "prompt": "Sur les routes de la soie, on échangeait aussi des idées et des religions, pas seulement des marchandises.",
-        "public_payload": {},
-        "solution_payload": {
-          "value": true
-        },
-        "explanation": "Vrai. Marchands et voyageurs ont fait circuler des croyances, des techniques et des textes à travers l'Asie.",
-        "player_level": "Découverte"
-      },
-      "review": {
-        "status": "A_VALIDER",
-        "priority": "P1",
-        "reason": "Test d'une idée historique mémorable ; inverse le verdict de l'ancienne assertion sur les étoffes.",
-        "answer_target_changed": false,
-        "truth_value_changed": true,
-        "source_check_required": true,
-        "scoring_check_required": true
-      }
-    },
-    {
-      "domain": "Histoire",
-      "node_slug": "abolition-esclavage-atlantique",
-      "interaction_slug": "abolition-esclavage-atlantique-vrai-faux",
-      "interaction_id": "32de29c8-0d59-44f0-8039-b314696ca0e3",
-      "type": "true_false",
-      "base": {
-        "prompt": "La fin légale de l’esclavage a eu lieu à des dates différentes selon les pays et les empires.",
-        "public_payload": {},
-        "solution_payload": {
-          "value": true
-        },
-        "explanation": "Vrai. Les abolitions ont résulté de luttes, de révoltes et de décisions politiques à des moments différents."
-      },
-      "proposed": {
-        "prompt": "L'esclavage a été aboli à des moments différents selon les pays et les empires.",
-        "public_payload": {},
-        "solution_payload": {
-          "value": true
-        },
-        "explanation": "Vrai. Les abolitions ont résulté de luttes, de révoltes et de décisions politiques prises à des périodes différentes.",
-        "player_level": "Découverte"
-      },
-      "review": {
-        "status": "A_VALIDER",
-        "priority": "P1",
-        "reason": "Une seule idée, sans contexte manquant ni date à deviner.",
-        "answer_target_changed": false,
-        "truth_value_changed": false,
-        "source_check_required": true,
-        "scoring_check_required": true
-      }
-    },
-    {
-      "domain": "Histoire",
-      "node_slug": "democratie-athenienne-limites",
-      "interaction_slug": "democratie-athenienne-limites-vrai-faux",
-      "interaction_id": "47e14e34-91a6-4daf-ab5c-6fb3d61f4115",
-      "type": "true_false",
-      "base": {
-        "prompt": "Dans l’Athènes antique, les citoyens pouvaient participer directement à l’Assemblée pour prendre des décisions.",
-        "public_payload": {},
-        "solution_payload": {
-          "value": true
-        },
-        "explanation": "Vrai. Cependant, la citoyenneté politique était réservée à une partie seulement des habitants."
-      },
-      "proposed": {
-        "prompt": "Dans l'Athènes antique, l'Assemblée participait directement aux décisions, mais une partie des habitants n'avait pas le droit d'y voter.",
-        "public_payload": {},
-        "solution_payload": {
-          "value": true
-        },
-        "explanation": "Vrai. La démocratie athénienne était directe pour les citoyens, mais excluait notamment les femmes, les esclaves et les étrangers de la citoyenneté politique.",
+        "explanation": "La Déclaration affirmait des principes universels, mais les femmes n’ont pas obtenu à cette époque les mêmes droits politiques que les hommes.",
         "player_level": "Curiosité"
       },
       "review": {
         "status": "A_VALIDER",
         "priority": "P1",
-        "reason": "La limite de la citoyenneté est intégrée à l'idée principale, pas reléguée en piège caché.",
+        "reason": "Corriger une idée reçue, sans questions juridiques abstraites",
+        "topic_simplified": true,
         "answer_target_changed": false,
-        "truth_value_changed": false,
+        "truth_value_changed": true,
         "source_check_required": true,
         "scoring_check_required": true
       }
