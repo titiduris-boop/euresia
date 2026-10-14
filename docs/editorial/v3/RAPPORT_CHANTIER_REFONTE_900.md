@@ -1,6 +1,6 @@
 # Culture G V3 — Rapport de chantier, première séquence
 
-14 octobre 2026. **Chantier incomplet : 657/900 interactions examinées, 243 restantes.** Ce rapport constitue un point de reprise, pas un audit final ni une validation de publication.
+14 octobre 2026. **Chantier incomplet : 688/900 interactions examinées, 212 restantes.** Ce rapport constitue un point de reprise, pas un audit final ni une validation de publication.
 
 ## Base et périmètre
 
@@ -151,11 +151,15 @@ La répétition de l’article 21 est proposée au remplacement par l’OIT et l
 
 Les sources de procédure parlementaire, HATVP, UNESCO, Service-Public, Justice.fr, USAGov, OIT, Parlement européen et Conseil constitutionnel sont tracées. L’accès Légifrance sur les partis est refusé et cette proposition reste à arbitrer. Tests du catalogue V3, qualité V2 et espaces Git réussis après le lot ; aucune approbation des réserves initiales n’est présumée.
 
+Le lot 023 ajoute 31 interactions : **688/900 examinées**, 212 restantes. **Institutions atteint 126/126**. Les formats différencient exemple de référendum, quinquennat, défiance constructive allemande, questions au gouvernement, types de majorité, droit local des cultes, œuvre politique et satire de Montesquieu. Les services publics explorent continuité, adaptabilité et égalité ; les institutions européennes distinguent ministres, dirigeants et vote budgétaire. La source sur les conditions exactes des différences de traitement reste à compléter.
+
+L’Économie reprend avec sept interactions : actions et obligations, voiture d’occasion et information asymétrique, Akerlof et Ricardo. La productivité absolue n’est pas confondue avec les coûts relatifs. Les sources du Bundestag, du ministère de l’Intérieur, de la BnF, du Conseil d’État, de Consilium, du Parlement britannique, de l’AMF, du Nobel et du FMI sont tracées selon leur accès réel. Les réponses numériques et noms passent les exemples du correcteur. Tests du catalogue V3, qualité V2 et espaces Git réussis ; les 20 arbitrages initiaux restent ouverts.
+
 ## Reprise exacte
 
-État courant généré à partir des lots : **657/900**, 243 restantes, 80 à arbitrer. Il reste **0 interactions Histoire**, puis 243 dans les autres domaines. Les comptes des séquences historiques ci-dessus restent des photographies datées.
+État courant généré à partir des lots : **688/900**, 212 restantes, 81 à arbitrer. Il reste **0 interactions Histoire**, puis 212 dans les autres domaines. Les comptes des séquences historiques ci-dessus restent des photographies datées.
 
-Sélectionner les entrées `A_EXAMINER` dans `INVENTAIRE_REFONTE_900.json`. Ne pas recommencer les UUID ayant déjà une proposition. Prochain lot proposé dans l’ordre de mission (31 interactions encore non examinées) : `referendum-democratie-directe`, `responsabilite-gouvernement-motion-censure`, `scrutin-majoritaire-proportionnel`, `separation-eglise-etat-laicite`, `separation-pouvoirs-montesquieu`, `separation-pouvoirs-principe`, `separation-pouvoirs-regimes`, `service-public-principes`, `union-europeenne-commission-parlement-conseil`, `actions-obligations-differences`, `asymetrie-information-marches`, `avantage-comparatif-specialisation`. Les sources et les originaux devront être lus avant de compter ce lot.
+Sélectionner les entrées `A_EXAMINER` dans `INVENTAIRE_REFONTE_900.json`. Ne pas recommencer les UUID ayant déjà une proposition. Prochain lot proposé dans l’ordre de mission (30 interactions encore non examinées) : `avantage-comparatif`, `balance-commerciale-balance-paiements`, `banque-centrale-politique-monetaire`, `bien-public-non-rival-non-excluable`, `biens-publics-rivalite-exclusion`, `chomage-structurel-conjoncturel`, `concurrence-parfaite-modele`, `cout-marginal-unite-supplementaire`, `cout-opportunite-meilleure-alternative`, `croissance-developpement-difference`. Les sources et les originaux devront être lus avant de compter ce lot.
 
 Les anciens arbitrages ne sont pas approuvés automatiquement. Les conflits de sources, réponses libres et doublons demeurent à examiner ; toute nouvelle décision doit être tracée explicitement. Résoudre les recouvrements entre les deux Gutenberg, les deux routes de la soie et les deux Réformes par des angles différents ou une correspondance de remplacement.
 
