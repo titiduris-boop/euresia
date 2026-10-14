@@ -382,6 +382,59 @@ try {
  assert.equal(await sql('select count(*) from duel_question_solutions s left join duel_questions q on q.id=s.duel_question_id where q.id is null'),'0');
  await sql(`insert into auth.users values(${u(4)});update profiles set username='Player_4' where id=${u(4)};insert into friendships(user_a_id,user_b_id) values(${u(4)},${u(5)})`);
  const deletedOpponent=await create(4,5);await respond('accept',deletedOpponent,5);await answerNext(5,deletedOpponent);await sql(`delete from auth.users where id=${u(5)}`);assert.equal(await sql(`select count(*) from duels where id='${deletedOpponent}'`),'0');
+ // Test the actual 20s SQL migration against a live isolated PostgreSQL database,
+ // including a question already presented at 10s before the migration.
+ const answerServed = async(actor,duel,served)=>{
+  const q=served.question;
+  assert.ok(q);
+  const payload=q.interactionType==='short_answer'?{value:'École de Paris'}:
+   q.interactionType==='true_false'?{value:true}:{selected_option:'a'};
+  return submit(actor,duel,q.questionId,payload);
+ };
+ const classic=await create();await respond('accept',classic);
+ const classicFirst=await play(1,classic);
+ const dur=async(qid,actor=1)=>Number(await sql(`select extract(epoch from(expires_at-presented_at))::int from public.duel_question_presentations where duel_question_id='${qid}' and user_id=${u(actor)}`));
+ assert.equal(await dur(classicFirst.question.questionId),10);
+ await exec('docker',['exec',name,'psql','-U','postgres','-v','ON_ERROR_STOP=1','-f','/workspace/supabase/migrations/20261014110000_duels_20_second_questions_v1.sql']);
+ assert.equal(await dur(classicFirst.question.questionId),10,'Existing 10-second deadline must never be extended');
+ assert.equal(await sql(`select count(*) from pg_constraint where conrelid='public.duel_question_presentations'::regclass and conname='duel_question_presentations_check' and pg_get_constraintdef(oid) like '%00:00:20%'`),'1');
+ await answerServed(1,classic,classicFirst);
+ for(let n=1;n<10;n++)await answerServed(1,classic,await play(1,classic));
+ for(let n=0;n<10;n++)await answerServed(2,classic,await play(2,classic));
+ assert.equal((await play(1,classic)).status,'completed');
+
+ const twenty=await create();await respond('accept',twenty);
+ const first20=await play(1,twenty);
+ assert.equal(await dur(first20.question.questionId),20);
+ assert.ok(Date.parse(first20.question.expiresAt)-Date.parse(first20.serverNow)>17000);
+ await answerServed(1,twenty,first20);
+ // A test-only trigger time-travels the second presentation to 11 seconds ago.
+ // A server still configured at 10 seconds would reject this otherwise valid answer.
+ await sql(`create function public.test_duel_budget_11s() returns trigger language plpgsql as $ begin
+ new.presented_at=clock_timestamp()-interval '11 seconds';
+ new.expires_at=new.presented_at+interval '20 seconds';return new;end $;
+ create trigger zz_test_duel_budget_11s before insert on public.duel_question_presentations
+ for each row execute function public.test_duel_budget_11s();`);
+ const atEleven=await play(1,twenty);
+ assert.equal(atEleven.question.position,2);
+ assert.equal(await dur(atEleven.question.questionId),20);
+ await answerServed(1,twenty,atEleven);
+ assert.equal(await sql(`select count(*) from public.duel_answers where duel_question_id='${atEleven.question.questionId}' and user_id=${u(1)} and is_correct and response_time_ms between 11000 and 19999 and not(answer_payload?'timeout')`),'1');
+ await sql('drop trigger zz_test_duel_budget_11s on public.duel_question_presentations;drop function public.test_duel_budget_11s();');
+ // Ensure lazy expiration records 20,000ms, not the historical 10,000ms.
+ await sql(`create function public.test_duel_budget_expired() returns trigger language plpgsql as $ begin
+ new.presented_at=clock_timestamp()-interval '21 seconds';
+ new.expires_at=new.presented_at+interval '20 seconds';return new;end $;
+ create trigger zz_test_duel_budget_expired before insert on public.duel_question_presentations
+ for each row execute function public.test_duel_budget_expired();`);
+ const expired20=await play(1,twenty);
+ assert.equal(expired20.question.position,3);
+ const resumed20=await play(1,twenty);
+ assert.equal(resumed20.answeredCount,3);
+ assert.equal(resumed20.question.position,4);
+ assert.equal(await sql(`select count(*) from public.duel_answers where duel_question_id='${expired20.question.questionId}' and user_id=${u(1)} and answer_payload='{"timeout":true}'::jsonb and response_time_ms=20000 and not is_correct`),'1');
+ await sql('drop trigger zz_test_duel_budget_expired on public.duel_question_presentations;drop function public.test_duel_budget_expired();');
+ console.log('Duels 20s migration: historical 10s unchanged, new 20s, 11s answer accepted, 20,000ms timeout and first-answer integrity passed');
  assert.deepEqual(await learningSnapshot(),before);
  console.log('Duels PostgreSQL: all lifecycle, 10 snapshots/7 domains, order/resume, first-answer immutability, A/B/C isolation, scoring 8-6/6-8/7-7, public privacy, RLS/ACL, rollback and both user cascades passed');
  console.log('Real distinct connections: 8 opposite creates, 8 accept retries, 8 identical submissions; observed blocked unfriend/accept, create, second-tab answer and simultaneous final answer transactions passed');
