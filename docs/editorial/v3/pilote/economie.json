@@ -1,74 +1,77 @@
 {
-  "schema_version": "v3-proposals-1",
+  "schema_version": "v3-proposals-2",
   "source_release": "culture-g-v2-f67f6a8af8591ee4",
   "status": "EDITORIAL_DRAFT_NOT_FOR_IMPORT",
   "domain": "Économie",
+  "editorial_track": "ACCUEIL_ACCESSIBLE",
   "entries": [
     {
       "domain": "Économie",
-      "node_slug": "croissance-developpement-difference",
-      "interaction_slug": "croissance-developpement-difference-qcm",
-      "interaction_id": "8a1e0b39-87ae-4f45-a6f8-e9d78cd36ef7",
+      "node_slug": "monnaie-trois-fonctions",
+      "interaction_slug": "monnaie-trois-fonctions-qcm",
+      "interaction_id": "fdc1947e-1d8a-4cd6-935e-712f4cbee8b3",
       "type": "qcm",
       "base": {
-        "prompt": "Un pays produit davantage, mais ses habitants ne vivent pas forcément mieux. Quelle distinction cela illustre-t-il ?",
+        "prompt": "Dans une boutique, tous les prix sont affichés en euros. À quoi sert ici la monnaie ?",
         "public_payload": {
           "options": [
             {
               "id": "a",
-              "label": "Le PIB mesure directement le bonheur des habitants"
+              "label": "À garder son épargne pour plus tard"
             },
             {
               "id": "b",
-              "label": "La croissance garantit toujours un meilleur accès aux soins"
+              "label": "À exprimer et comparer les prix"
             },
             {
               "id": "c",
-              "label": "Le développement ne concerne que les prix"
+              "label": "À payer immédiatement les achats"
             },
             {
               "id": "d",
-              "label": "Croissance économique et développement ne sont pas synonymes"
+              "label": "À modifier les taux d’intérêt"
             }
           ]
         },
         "solution_payload": {
-          "correct_option_id": "d"
+          "correct_option_id": "b"
         },
-        "explanation": "La croissance mesure la hausse de la production ; le développement tient aussi compte de la santé, de l’éducation et des conditions de vie."
+        "explanation": "Elle sert d’unité de compte : un prix commun permet de comparer facilement les produits."
       },
       "proposed": {
-        "prompt": "Le PIB d’un pays augmente, mais l’accès aux soins reste difficile. Qu’est-ce que cela montre ?",
+        "prompt": "Une pomme coûte 1 € et un pain 2 €. À quoi sert l’euro dans cette comparaison ?",
         "public_payload": {
           "options": [
             {
               "id": "a",
-              "label": "La croissance ne concerne que les salaires"
+              "label": "À économiser pour les vacances"
             },
             {
               "id": "b",
-              "label": "Le développement se mesure par la quantité produite"
+              "label": "À comparer les prix"
             },
             {
               "id": "c",
-              "label": "Les services de santé sont exclus de toute mesure du bien-être"
+              "label": "À payer les courses"
             },
             {
               "id": "d",
-              "label": "Produire davantage ne suffit pas à améliorer les conditions de vie"
+              "label": "À fixer le salaire du vendeur"
             }
           ]
         },
         "solution_payload": {
-          "correct_option_id": "d"
+          "correct_option_id": "b"
         },
-        "explanation": "La croissance décrit l'augmentation de la production ; le développement regarde aussi la santé, l'éducation et la qualité de vie.",
+        "explanation": "L’euro sert d’unité commune pour comparer les prix de produits différents.",
         "player_level": "Découverte"
       },
       "review": {
         "status": "A_VALIDER",
-        "reason": "Remplace l'interrogation abstraite par un décalage concret, avec des réponses complètes et comparables.",
-        "answer_target_changed": false,
+        "priority": "P1",
+        "reason": "Une situation de la vie quotidienne",
+        "topic_simplified": true,
+        "answer_target_changed": true,
         "truth_value_changed": false,
         "source_check_required": true,
         "scoring_check_required": true
@@ -76,68 +79,70 @@
     },
     {
       "domain": "Économie",
-      "node_slug": "concurrence-parfaite-modele",
-      "interaction_slug": "concurrence-parfaite-modele-qcm",
-      "interaction_id": "13163b8e-1c1b-40fa-9193-8e89efde2185",
+      "node_slug": "interets-composes",
+      "interaction_slug": "interets-composes-definition-qcm",
+      "interaction_id": "3619ebd0-3f69-4054-9e5b-591ec22b903b",
       "type": "qcm",
       "base": {
-        "prompt": "Si beaucoup de vendeurs proposent le même produit, pourquoi l’un d’eux a-t-il du mal à imposer un prix plus élevé ?",
+        "prompt": "Vous placez 100 € à 10 % d’intérêt annuel, réinvesti chaque année. Combien aurez-vous après deux ans, sans frais ni impôts ?",
         "public_payload": {
           "options": [
             {
               "id": "a",
-              "label": "Les acheteurs peuvent se tourner vers les autres vendeurs"
+              "label": "121 €"
             },
             {
               "id": "b",
-              "label": "Le vendeur le plus ancien fixe tous les prix"
+              "label": "120 €"
             },
             {
               "id": "c",
-              "label": "Les prix sont décidés par un tirage au sort"
+              "label": "110 €"
             },
             {
               "id": "d",
-              "label": "Chaque vendeur possède un produit unique"
+              "label": "200 €"
             }
           ]
         },
         "solution_payload": {
           "correct_option_id": "a"
         },
-        "explanation": "Dans ce modèle, les clients peuvent acheter le même produit ailleurs. Aucun vendeur isolé ne fixe le prix du marché."
+        "explanation": "121 €. Après la première année, vous avez 110 € ; les 10 % de la deuxième année s’appliquent à ces 110 €."
       },
       "proposed": {
-        "prompt": "Deux boulangeries vendent le même pain dans la même rue. Qu'est-ce qui limite le prix demandé par chacune ?",
+        "prompt": "Tu places 100 € à 10 % d’intérêt par an, sans retirer les gains. Combien as-tu après deux ans ?",
         "public_payload": {
           "options": [
             {
               "id": "a",
-              "label": "Les clients peuvent acheter le pain chez l'autre boulangerie"
+              "label": "121 €"
             },
             {
               "id": "b",
-              "label": "Le prix est calculé d'après l'âge du commerce"
+              "label": "110 €"
             },
             {
               "id": "c",
-              "label": "Le coût des ingrédients est nécessairement identique"
+              "label": "120 €"
             },
             {
               "id": "d",
-              "label": "Les clients n'ont pas le droit de changer de boulangerie"
+              "label": "100 €"
             }
           ]
         },
         "solution_payload": {
           "correct_option_id": "a"
         },
-        "explanation": "La possibilité d'acheter ailleurs limite le pouvoir de fixation des prix d'un vendeur. C'est une idée clé de la concurrence.",
-        "player_level": "Découverte"
+        "explanation": "La première année apporte 10 €, puis les 10 % s’appliquent aux 110 € : on obtient 121 €.",
+        "player_level": "Curiosité"
       },
       "review": {
         "status": "A_VALIDER",
-        "reason": "Contexte quotidien, mais distracteurs à revoir si des testeurs les trouvent trop caricaturaux.",
+        "priority": "P1",
+        "reason": "Petite énigme chiffrée abordable, sans jargon",
+        "topic_simplified": true,
         "answer_target_changed": false,
         "truth_value_changed": false,
         "source_check_required": true,
@@ -146,69 +151,71 @@
     },
     {
       "domain": "Économie",
-      "node_slug": "deficit-public-dette-publique",
-      "interaction_slug": "deficit-public-dette-publique-qcm",
-      "interaction_id": "cae1b578-9f63-45cc-969a-558e8ca98c55",
+      "node_slug": "offre-demande-prix",
+      "interaction_slug": "offre-demande-equilibre-qcm",
+      "interaction_id": "862722a5-95fb-4bf1-ae7f-3e9b2464e21e",
       "type": "qcm",
       "base": {
-        "prompt": "Si les administrations publiques dépensent plus qu’elles ne reçoivent pendant une année, comment appelle-t-on cet écart ?",
+        "prompt": "Il reste très peu de billets pour un concert très demandé. Dans un marché où les prix peuvent varier, que risque-t-il de se passer ?",
         "public_payload": {
           "options": [
             {
               "id": "a",
-              "label": "Une baisse automatique de la dette"
+              "label": "Les prix peuvent monter si la demande dépasse l’offre"
             },
             {
               "id": "b",
-              "label": "Un excédent budgétaire"
+              "label": "Les places disponibles deviennent illimitées"
             },
             {
               "id": "c",
-              "label": "Un déficit public"
+              "label": "Tout billet devient forcément gratuit"
             },
             {
               "id": "d",
-              "label": "Une hausse garantie des recettes"
+              "label": "Les acheteurs disparaissent dès qu’un billet est mis en vente"
             }
           ]
         },
         "solution_payload": {
-          "correct_option_id": "c"
+          "correct_option_id": "a"
         },
-        "explanation": "C’est un déficit public, mesuré sur une période. La dette correspond, elle, aux emprunts accumulés."
+        "explanation": "Quand la demande dépasse fortement le nombre de places disponibles, les prix peuvent avoir tendance à augmenter."
       },
       "proposed": {
-        "prompt": "Cette année, les administrations publiques dépensent plus qu'elles ne perçoivent. Quel mot décrit cet écart ?",
+        "prompt": "Un concert affiche presque complet alors que beaucoup de gens cherchent des billets. Que peuvent faire les prix ?",
         "public_payload": {
           "options": [
             {
               "id": "a",
-              "label": "La dette publique"
+              "label": "Ils peuvent augmenter"
             },
             {
               "id": "b",
-              "label": "L'inflation"
+              "label": "Ils doivent obligatoirement baisser"
             },
             {
               "id": "c",
-              "label": "Le déficit public"
+              "label": "Ils ne peuvent plus changer"
             },
             {
               "id": "d",
-              "label": "La récession"
+              "label": "Ils deviennent forcément identiques partout"
             }
           ]
         },
         "solution_payload": {
-          "correct_option_id": "c"
+          "correct_option_id": "a"
         },
-        "explanation": "Un déficit public est un manque de recettes sur une période. La dette publique correspond aux emprunts encore à rembourser.",
+        "explanation": "Quand les billets sont rares et très demandés, leur prix peut monter si les vendeurs peuvent l’ajuster.",
         "player_level": "Découverte"
       },
       "review": {
         "status": "A_VALIDER",
-        "reason": "Distingue simplement un flux annuel et un stock sans définition scolaire.",
-        "answer_target_changed": false,
+        "priority": "P1",
+        "reason": "Situation familière plutôt qu'une loi économique à réciter",
+        "topic_simplified": true,
+        "answer_target_changed": true,
         "truth_value_changed": false,
         "source_check_required": true,
         "scoring_check_required": true
@@ -216,43 +223,71 @@
     },
     {
       "domain": "Économie",
-      "node_slug": "valeur-ajoutee-chiffre-affaires",
-      "interaction_slug": "valeur-ajoutee-chiffre-affaires-reponse-courte",
-      "interaction_id": "85734715-83fb-4a55-8323-7e15b1db105e",
-      "type": "short_answer",
+      "node_slug": "pib-mesure-production",
+      "interaction_slug": "pib-definition-qcm",
+      "interaction_id": "ed5ce216-c2e6-4798-a46d-34de1e2e44e3",
+      "type": "qcm",
       "base": {
-        "prompt": "Comment appelle-t-on la richesse créée par une entreprise après déduction des biens et services achetés pour produire ?",
-        "public_payload": {},
-        "solution_payload": {
-          "answer_kind": "term",
-          "accepted_answers": [
-            "valeur ajoutée",
-            "la valeur ajoutée",
-            "valeur ajoutee",
-            "VA"
+        "prompt": "Quel indicateur sert à mesurer la valeur de la production réalisée dans un pays sur une année ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le produit intérieur brut (PIB)"
+            },
+            {
+              "id": "b",
+              "label": "Le niveau de bonheur des habitants"
+            },
+            {
+              "id": "c",
+              "label": "La température moyenne annuelle"
+            },
+            {
+              "id": "d",
+              "label": "Le nombre de lois votées"
+            }
           ]
         },
-        "explanation": "C’est la valeur ajoutée : elle correspond à la valeur créée au-delà des consommations intermédiaires."
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Le PIB, ou produit intérieur brut, mesure l’activité de production sur un territoire pendant une période donnée."
       },
       "proposed": {
-        "prompt": "Une entreprise vend pour 500 € et utilise 200 € de biens et services achetés. Comment appelle-t-on les 300 € de richesse créés ?",
-        "public_payload": {},
-        "solution_payload": {
-          "answer_kind": "term",
-          "accepted_answers": [
-            "valeur ajoutée",
-            "la valeur ajoutée",
-            "valeur ajoutee",
-            "VA"
+        "prompt": "Quel indicateur sert à mesurer la production réalisée dans un pays sur une année ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le PIB"
+            },
+            {
+              "id": "b",
+              "label": "Le taux de chômage"
+            },
+            {
+              "id": "c",
+              "label": "L’indice des prix"
+            },
+            {
+              "id": "d",
+              "label": "Le taux d’intérêt"
+            }
           ]
         },
-        "explanation": "La valeur ajoutée correspond ici aux 300 € créés après déduction des consommations intermédiaires, pas au chiffre d'affaires de 500 €.",
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Le produit intérieur brut (PIB) estime la valeur créée par la production dans un pays sur une période.",
         "player_level": "Curiosité"
       },
       "review": {
         "status": "A_VALIDER",
-        "reason": "Exemple chiffré concret ; confirmer que toutes les consommations intermédiaires sont incluses dans les 200 €.",
-        "answer_target_changed": false,
+        "priority": "P1",
+        "reason": "Une notion courante expliquée sans langage technique",
+        "topic_simplified": true,
+        "answer_target_changed": true,
         "truth_value_changed": false,
         "source_check_required": true,
         "scoring_check_required": true
@@ -260,84 +295,70 @@
     },
     {
       "domain": "Économie",
-      "node_slug": "risque-diversification-portefeuille",
-      "interaction_slug": "risque-diversification-portefeuille-reponse-courte",
-      "interaction_id": "cfaab8e6-e719-4f62-804f-057ef58890ac",
-      "type": "short_answer",
+      "node_slug": "taux-chomage-population-active",
+      "interaction_slug": "taux-chomage-population-active-qcm",
+      "interaction_id": "b7129132-02d5-4ffe-b7e5-8d41af1bc7a5",
+      "type": "qcm",
       "base": {
-        "prompt": "Comment appelle-t-on le risque de pertes qui touche les investissements lorsque l’ensemble des marchés baisse ?",
-        "public_payload": {},
-        "solution_payload": {
-          "answer_kind": "term",
-          "accepted_answers": [
-            "risque de marché",
-            "le risque de marché",
-            "risque systématique",
-            "le risque systématique"
+        "prompt": "Pour calculer le taux de chômage, à quel groupe compare-t-on le nombre de personnes au chômage ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Aux personnes en emploi ou au chômage"
+            },
+            {
+              "id": "b",
+              "label": "À tous les habitants du pays"
+            },
+            {
+              "id": "c",
+              "label": "Uniquement aux salariés à plein temps"
+            },
+            {
+              "id": "d",
+              "label": "Uniquement aux retraités"
+            }
           ]
         },
-        "explanation": "C’est le risque de marché : diversifier les placements peut réduire certains risques, mais pas supprimer celui-ci."
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "À la population active : les personnes qui travaillent ou sont au chômage, et non à tous les habitants."
       },
       "proposed": {
-        "prompt": "Vous avez diversifié vos placements, mais presque toutes les Bourses chutent en même temps. Quel risque reste présent ?",
-        "public_payload": {},
-        "solution_payload": {
-          "answer_kind": "term",
-          "accepted_answers": [
-            "risque de marché",
-            "le risque de marché",
-            "risque systématique",
-            "le risque systématique"
+        "prompt": "Pour calculer le taux de chômage, à quel groupe compare-t-on les personnes au chômage ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Aux personnes en emploi ou au chômage"
+            },
+            {
+              "id": "b",
+              "label": "À tous les habitants"
+            },
+            {
+              "id": "c",
+              "label": "Aux seuls salariés à plein temps"
+            },
+            {
+              "id": "d",
+              "label": "Aux personnes retraitées"
+            }
           ]
         },
-        "explanation": "Le risque de marché touche les placements lorsque les marchés évoluent défavorablement ensemble. Diversifier ne l'élimine pas.",
-        "player_level": "Exploration"
-      },
-      "review": {
-        "status": "A_VALIDER",
-        "reason": "Ancre une notion financière abstraite dans un cas vécu ; terme demandé clairement.",
-        "answer_target_changed": false,
-        "truth_value_changed": false,
-        "source_check_required": true,
-        "scoring_check_required": true
-      }
-    },
-    {
-      "domain": "Économie",
-      "node_slug": "externalite-effet-hors-marche",
-      "interaction_slug": "externalite-effet-hors-marche-short",
-      "interaction_id": "0e205ed5-6f7d-4a88-a54c-2c61c043f29f",
-      "type": "short_answer",
-      "base": {
-        "prompt": "Comment appelle-t-on en économie un effet d’une activité sur d’autres personnes, sans qu’il soit pris en compte dans le prix ?",
-        "public_payload": {},
         "solution_payload": {
-          "accepted_answers": [
-            "externalité",
-            "une externalité",
-            "effet externe",
-            "un effet externe"
-          ]
+          "correct_option_id": "a"
         },
-        "explanation": "C’est une externalité : elle peut être positive ou négative pour des personnes extérieures à l’échange."
-      },
-      "proposed": {
-        "prompt": "Une usine pollue le quartier sans que ce coût apparaisse dans le prix de ses produits. Comment nomme-t-on cet effet en économie ?",
-        "public_payload": {},
-        "solution_payload": {
-          "accepted_answers": [
-            "externalité",
-            "une externalité",
-            "effet externe",
-            "un effet externe"
-          ]
-        },
-        "explanation": "C'est une externalité négative : l'activité impose un coût à d'autres personnes sans qu'il soit intégré au prix du produit.",
+        "explanation": "On compare le nombre de chômeurs à la population active : personnes en emploi ou au chômage.",
         "player_level": "Curiosité"
       },
       "review": {
         "status": "A_VALIDER",
-        "reason": "Contexte familier et effet concret ; préserver les variantes « externalité » et « effet externe ».",
+        "priority": "P1",
+        "reason": "Repère utile pour comprendre les chiffres de l’actualité",
+        "topic_simplified": true,
         "answer_target_changed": false,
         "truth_value_changed": false,
         "source_check_required": true,
@@ -346,40 +367,70 @@
     },
     {
       "domain": "Économie",
-      "node_slug": "avantage-comparatif-specialisation",
-      "interaction_slug": "avantage-comparatif-specialisation-reponse-courte",
-      "interaction_id": "d75c0239-5e59-4057-b189-f053292352ff",
-      "type": "short_answer",
+      "node_slug": "pret-taux-fixe-fonctionnement",
+      "interaction_slug": "pret-taux-fixe-fonctionnement-qcm",
+      "interaction_id": "740ba21b-b8c8-4492-b14f-35258bd6d281",
+      "type": "qcm",
       "base": {
-        "prompt": "Comment appelle-t-on l’avantage d’un pays qui produit un bien en renonçant à moins d’autres biens que son partenaire ?",
-        "public_payload": {},
-        "solution_payload": {
-          "answer_kind": "term",
-          "accepted_answers": [
-            "avantage comparatif",
-            "un avantage comparatif",
-            "l’avantage comparatif"
+        "prompt": "Vous empruntez pour acheter un logement et voulez connaître à l’avance le taux prévu au contrat. Quel prêt choisissez-vous ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Un prêt à taux variable"
+            },
+            {
+              "id": "b",
+              "label": "Un prêt à taux révisable"
+            },
+            {
+              "id": "c",
+              "label": "Un prêt à taux fixe"
+            },
+            {
+              "id": "d",
+              "label": "Un prêt dont le taux suit automatiquement un indice"
+            }
           ]
         },
-        "explanation": "C’est l’avantage comparatif : on compare les coûts relatifs, plutôt que la seule quantité produite."
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Un prêt à taux fixe : le taux d’intérêt prévu reste inchangé pendant la période convenue."
       },
       "proposed": {
-        "prompt": "Un pays renonce à moins de production que son voisin pour fabriquer du blé. Comment appelle-t-on cet avantage relatif ?",
-        "public_payload": {},
-        "solution_payload": {
-          "answer_kind": "term",
-          "accepted_answers": [
-            "avantage comparatif",
-            "un avantage comparatif",
-            "l’avantage comparatif"
+        "prompt": "Pour son crédit immobilier, Léa veut un taux qui ne change pas. Quel prêt choisit-elle ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Un prêt à taux variable"
+            },
+            {
+              "id": "b",
+              "label": "Un prêt à taux révisable"
+            },
+            {
+              "id": "c",
+              "label": "Un prêt à taux fixe"
+            },
+            {
+              "id": "d",
+              "label": "Un crédit dont le taux suit un indice"
+            }
           ]
         },
-        "explanation": "C'est l'avantage comparatif. Ce qui compte, c'est ce que chaque pays sacrifie pour produire un bien, pas seulement qui produit le plus.",
-        "player_level": "Exploration"
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Un taux fixe reste celui prévu au contrat pendant la période convenue.",
+        "player_level": "Découverte"
       },
       "review": {
         "status": "A_VALIDER",
-        "reason": "Reformulation contextualisée mais concept avancé : déplacer en niveau Exploration si nécessaire.",
+        "priority": "P1",
+        "reason": "Un choix concret auquel on peut être confronté",
+        "topic_simplified": true,
         "answer_target_changed": false,
         "truth_value_changed": false,
         "source_check_required": true,
@@ -388,30 +439,70 @@
     },
     {
       "domain": "Économie",
-      "node_slug": "utilite-marginale-consommateur",
-      "interaction_slug": "utilite-marginale-consommateur-vf",
-      "interaction_id": "ab01f886-a91c-441e-b049-514d9ee9cdae",
-      "type": "true_false",
+      "node_slug": "salaire-brut-net-cout-travail",
+      "interaction_slug": "salaire-brut-net-cout-travail-qcm",
+      "interaction_id": "437bc206-2653-4119-955a-88df426ec931",
+      "type": "qcm",
       "base": {
-        "prompt": "La satisfaction apportée par chaque portion supplémentaire diminue forcément, pour tout produit et dans toute situation.",
-        "public_payload": {},
-        "solution_payload": {
-          "value": false
+        "prompt": "Sur une fiche de paie, quel montant correspond au salaire avant déduction des cotisations salariales ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le salaire net"
+            },
+            {
+              "id": "b",
+              "label": "Le coût total pour l’employeur"
+            },
+            {
+              "id": "c",
+              "label": "Le revenu disponible du foyer"
+            },
+            {
+              "id": "d",
+              "label": "Le salaire brut"
+            }
+          ]
         },
-        "explanation": "Faux. C’est une idée fréquente en économie, mais ce n’est pas une loi absolue valable partout."
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "C’est le salaire brut. Le net à payer avant impôt est obtenu après certains prélèvements sociaux."
       },
       "proposed": {
-        "prompt": "En économie, l'utilité marginale mesure la satisfaction totale procurée par tous les achats déjà réalisés.",
-        "public_payload": {},
-        "solution_payload": {
-          "value": false
+        "prompt": "Sur une fiche de paie, quel montant apparaît avant le retrait des cotisations salariales ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le salaire net"
+            },
+            {
+              "id": "b",
+              "label": "Le net après impôt"
+            },
+            {
+              "id": "c",
+              "label": "Le coût total pour l’employeur"
+            },
+            {
+              "id": "d",
+              "label": "Le salaire brut"
+            }
+          ]
         },
-        "explanation": "Faux. L'utilité marginale concerne la satisfaction apportée par une unité supplémentaire, pas toute la satisfaction accumulée.",
-        "player_level": "Exploration"
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "Le salaire brut est calculé avant la déduction des cotisations salariales.",
+        "player_level": "Découverte"
       },
       "review": {
         "status": "A_VALIDER",
-        "reason": "Remplace l'absolu « forcément » par une opposition vérifiable entre total et supplémentaire.",
+        "priority": "P1",
+        "reason": "Sujet quotidien et vocabulaire utile",
+        "topic_simplified": true,
         "answer_target_changed": false,
         "truth_value_changed": false,
         "source_check_required": true,
@@ -420,64 +511,102 @@
     },
     {
       "domain": "Économie",
-      "node_slug": "avantage-comparatif",
-      "interaction_slug": "avantage-comparatif-absolu-vf",
-      "interaction_id": "05d4f161-9f4b-47af-89a9-73d8a99f75f7",
+      "node_slug": "inflation-mesure-pouvoir-achat",
+      "interaction_slug": "inflation-mesure-pouvoir-achat-vrai-faux",
+      "interaction_id": "97ef2571-c051-4ece-99c4-58e6176da1d0",
       "type": "true_false",
       "base": {
-        "prompt": "Un pays doit forcément produire mieux que tous les autres pour tirer profit du commerce international.",
-        "public_payload": {},
-        "solution_payload": {
-          "value": false
-        },
-        "explanation": "Faux. Même un pays moins productif dans l’ensemble peut avoir intérêt à se spécialiser selon ses avantages comparatifs."
-      },
-      "proposed": {
-        "prompt": "Un pays moins productif que son voisin dans tous les secteurs ne peut pas bénéficier d'échanges commerciaux.",
-        "public_payload": {},
-        "solution_payload": {
-          "value": false
-        },
-        "explanation": "Faux. L'avantage comparatif dépend des coûts relatifs : même un pays moins productif peut tirer profit d'une spécialisation.",
-        "player_level": "Curiosité"
-      },
-      "review": {
-        "status": "A_VALIDER",
-        "reason": "Met à l'épreuve un malentendu économique réel, sans détour syntaxique.",
-        "answer_target_changed": false,
-        "truth_value_changed": false,
-        "source_check_required": true,
-        "scoring_check_required": true
-      }
-    },
-    {
-      "domain": "Économie",
-      "node_slug": "elasticite-prix-demande",
-      "interaction_slug": "elasticite-prix-demande-vf",
-      "interaction_id": "0c7e9d8c-9d1c-4ac3-be8f-732a141290af",
-      "type": "true_false",
-      "base": {
-        "prompt": "Une demande peu sensible au prix ne change absolument jamais lorsque le prix varie.",
-        "public_payload": {},
-        "solution_payload": {
-          "value": false
-        },
-        "explanation": "Faux. Une demande inélastique réagit peu en proportion, mais pas nécessairement pas du tout."
-      },
-      "proposed": {
-        "prompt": "Quand la demande est peu sensible au prix, les ventes varient proportionnellement moins que le prix.",
+        "prompt": "Pendant une période d’inflation, tous les produits n’augmentent pas forcément au même rythme.",
         "public_payload": {},
         "solution_payload": {
           "value": true
         },
-        "explanation": "Vrai. Une demande dite inélastique réagit faiblement aux variations du prix, sans être nécessairement constante.",
-        "player_level": "Exploration"
+        "explanation": "Vrai. L’inflation mesure une évolution d’ensemble : certains prix peuvent même rester stables ou baisser."
+      },
+      "proposed": {
+        "prompt": "En période d’inflation, certains produits peuvent tout de même devenir moins chers.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "L’inflation concerne la hausse moyenne des prix : chaque produit n’évolue pas forcément de la même manière.",
+        "player_level": "Découverte"
       },
       "review": {
         "status": "A_VALIDER",
-        "reason": "Remplace un faux reposant sur « jamais » par une affirmation utile ; verdict proposé inversé.",
+        "priority": "P1",
+        "reason": "Comprendre ce qui se cache derrière une moyenne",
+        "topic_simplified": true,
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "monopole-pouvoir-marche",
+      "interaction_slug": "monopole-pouvoir-marche-vf",
+      "interaction_id": "0778528a-f3fb-477f-ae35-7e61ed1e5616",
+      "type": "true_false",
+      "base": {
+        "prompt": "Même seul sur son marché, un vendeur doit tenir compte du prix que les clients sont prêts à payer.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le pouvoir de marché peut être important, mais la demande et les autres solutions limitent ce qu’il peut imposer."
+      },
+      "proposed": {
+        "prompt": "Quand une entreprise est seule à vendre un produit, elle peut augmenter son prix sans jamais perdre de clients.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Même sans concurrent direct, des clients peuvent renoncer à acheter ou chercher une autre solution.",
+        "player_level": "Curiosité"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Un vrai raisonnement, pas une définition de monopole",
+        "topic_simplified": true,
         "answer_target_changed": false,
         "truth_value_changed": true,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "actions-obligations-differences",
+      "interaction_slug": "actions-obligations-differences-vrai-faux",
+      "interaction_id": "3c65750d-5086-4b0c-b703-2cdbc3754de3",
+      "type": "true_false",
+      "base": {
+        "prompt": "Acheter une obligation revient généralement à prêter de l’argent à celui qui l’émet.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Une obligation est un titre de dette ; l’émetteur doit en principe payer les intérêts prévus et rembourser selon ses engagements."
+      },
+      "proposed": {
+        "prompt": "Acheter une obligation revient généralement à prêter de l’argent à son émetteur.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Une obligation est un titre de dette : son émetteur s’engage à rembourser selon les conditions prévues.",
+        "player_level": "Curiosité"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Un fait financier accessible sans vocabulaire excessif",
+        "topic_simplified": true,
+        "answer_target_changed": false,
+        "truth_value_changed": false,
         "source_check_required": true,
         "scoring_check_required": true
       }
