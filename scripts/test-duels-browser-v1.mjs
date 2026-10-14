@@ -192,7 +192,7 @@ try {
  for(const width of [390,768,1280]){
   await a.setViewportSize({width,height:900});assert.equal(await a.evaluate(()=>document.documentElement.scrollWidth),width);await a.screenshot({path:join(dir,`result-${width}.png`),fullPage:true});
   await a.goto(base+'/protected/duels');await a.getByRole('heading',{name:/Terminés/}).first().waitFor();await a.getByText(`${scores[0]} – ${scores[1]}`,{exact:true}).waitFor();assert.equal(await a.evaluate(()=>document.documentElement.scrollWidth),width);
-  if(width<1024){await a.getByRole('button',{name:'Plus de destinations'}).click();await a.getByRole('menuitem',{name:'Duels'}).waitFor();await a.keyboard.press('Escape');}
+  if(width<1024){await a.getByRole('button',{name:'Plus de destinations'}).click();await a.getByRole('menuitem',{name:'Social'}).waitFor();await a.keyboard.press('Escape');}
   await a.screenshot({path:join(dir,`list-${width}.png`),fullPage:true});
  }
  // Authenticated non-participant sees the same unavailable state as an unknown duel.
