@@ -15,7 +15,7 @@ let server,browser;
 try {
  await exec('docker',['run','--detach','--rm','--name',name,'--network','none','-e','POSTGRES_HOST_AUTH_METHOD=trust','-v',`${root}:/workspace:ro`,'postgres:17']);
  for(let n=0;n<100;n++){if(spawnSync('docker',['exec',name,'pg_isready','-h','127.0.0.1','-U','postgres']).status===0)break;await new Promise(r=>setTimeout(r,100));}
- await exec('docker',['exec',name,'psql','-U','postgres','-v','ON_ERROR_STOP=1','-f','/workspace/scripts/test-duels-v1.sql','-f','/workspace/supabase/migrations/20261005190000_duel_question_timer_v1.sql']);
+ await exec('docker',['exec',name,'psql','-U','postgres','-v','ON_ERROR_STOP=1','-f','/workspace/scripts/test-duels-v1.sql','-f','/workspace/supabase/migrations/20261005190000_duel_question_timer_v1.sql','-f','/workspace/supabase/migrations/20261014085100_duels_20s_v2.sql']);
  // All formats, long prompt/options, 20-character public username. Learning tripwires remain active.
  await sql(`update profiles set username='LongUsername12345678' where id=test_uuid(2);
  update interactions i set prompt=i.prompt||repeat(' Une question longue pour vérifier la lecture.',12),interaction_type=case when d.sort_order in (1,4,7) then 'short_answer' when d.sort_order in (2,5) then 'true_false' else 'qcm' end from knowledge_nodes n join chapters c on c.id=n.chapter_id join themes t on t.id=c.theme_id join domains d on d.id=t.domain_id where i.knowledge_node_id=n.id;
@@ -114,10 +114,10 @@ try {
  }
  const id=await sql('select id from duels');
  // Q1 gets a future fixture deadline so compilation and refresh cannot consume it.
- // Q2 retains the real ten-second server deadline tested below.
+ // Q2 retains the real twenty-second server deadline tested below.
  if(process.env.SOCIAL_NETWORK_ONLY)await sql(`create function test_extend_first_presentation() returns trigger language plpgsql security definer set search_path='' as $$ begin
   if new.duel_id='${id}' and new.user_id=public.test_uuid(1) and exists(select 1 from public.duel_questions where id=new.duel_question_id and position=1) then
-   new.presented_at:=clock_timestamp()+interval '1 hour';new.expires_at:=new.presented_at+interval '10 seconds';end if;
+   new.presented_at:=clock_timestamp()+interval '1 hour';new.expires_at:=new.presented_at+interval '20 seconds';end if;
   return new;end $$;
   create trigger zz_test_extend_first before insert on duel_question_presentations for each row execute function test_extend_first_presentation();`);
  // B can leave with a timer running; A has an independent deadline.
@@ -127,26 +127,35 @@ try {
  const expiry=await sql(`select expires_at from duel_question_presentations where duel_question_id='${q1}' and user_id=test_uuid(1)`);
  await a.waitForTimeout(2000);await a.reload();await a.getByText('Question 1 / 10').waitFor();assert.equal(await sql(`select expires_at from duel_question_presentations where duel_question_id='${q1}' and user_id=test_uuid(1)`),expiry);
  const secondTab=await aCtx.newPage();await secondTab.goto(base+`/protected/duels/${id}`);assert.equal(await sql(`select expires_at from duel_question_presentations where duel_question_id='${q1}' and user_id=test_uuid(1)`),expiry);await secondTab.close();
- async function respond(page,keyboard=false){if(await page.locator('#duel-answer').count())await page.locator('#duel-answer').fill('Paris');else if(await page.getByLabel('Vrai',{exact:true}).count())await page.getByLabel('Vrai',{exact:true}).check();else await page.getByRole('radio').first().check();if(keyboard){if(await page.getByRole('radio').count()){const radio=page.getByRole('radio').first();await radio.focus();await radio.press('ArrowRight');await page.getByRole('radio').last().press('ArrowLeft');assert.equal(await radio.isChecked(),true);}await page.getByRole('button',{name:'Valider',exact:true}).focus();await page.keyboard.press('Enter');}else await page.getByRole('button',{name:'Valider',exact:true}).click();}
- const formats=new Set();const captureFormat=async page=>formats.add(await page.locator('#duel-answer').count()?'short_answer':await page.getByLabel('Vrai',{exact:true}).count()?'true_false':'qcm');await captureFormat(a);
+ // Deliberate click/Enter on an option submits and advances immediately.
+ async function respond(page,keyboard=false){
+  if(await page.locator('#duel-answer').count()){
+   const input=page.locator('#duel-answer');await input.fill('Paris');
+   if(keyboard)await input.press('Enter');else await page.getByRole('button',{name:'Valider ma réponse',exact:true}).click();
+  }else{
+   const option=page.locator('.duel-choice').first();
+   if(keyboard){await option.focus();await option.press('Enter');}else await option.click();
+  }
+ }
+ const formats=new Set();const captureFormat=async page=>formats.add(await page.locator('#duel-answer').count()?'short_answer':await page.getByRole('button',{name:'VRAI',exact:true}).count()?'true_false':'qcm');await captureFormat(a);
  if(process.env.SOCIAL_NETWORK_ONLY){
  const answerLoss=await loseNextAction(a,`/protected/duels/${id}`);
  await respond(a,true);await a.getByText('Ta réponse n’a pas pu être confirmée. Reprends le duel pour vérifier ta progression.',{exact:true}).waitFor();answerLoss();
  assert.equal(await sql(`select count(*) from duel_answers where duel_id='${id}' and user_id=test_uuid(1)`),'1');
  const firstAnswer=await sql(`select to_jsonb(a) from duel_answers a where duel_id='${id}' and user_id=test_uuid(1)`);
- await a.getByRole('button',{name:'Valider',exact:true}).click();await a.getByText('Question 2 / 10').waitFor();await captureFormat(a);
+ await respond(a);await a.getByText('Question 2 / 10').waitFor();await captureFormat(a);
  assert.equal(await sql(`select to_jsonb(a) from duel_answers a where duel_id='${id}' and user_id=test_uuid(1)`),firstAnswer);
  await sql('drop trigger zz_test_extend_first on duel_question_presentations;drop function test_extend_first_presentation();');
  // Deadline, actual UI timeout, next question, no browser correction.
  const timeoutLoss=await loseNextAction(a,`/protected/duels/${id}`);
- await a.getByText('Temps écoulé',{exact:true}).waitFor({timeout:15000});
+ await a.getByText('Temps écoulé',{exact:true}).waitFor({timeout:26000});
  await a.getByText('Connexion interrompue. Reprends ton duel pour synchroniser le chrono.',{exact:true}).waitFor();timeoutLoss();
  assert.equal(await sql(`select count(*) from duel_answers where duel_id='${id}' and user_id=test_uuid(1) and answer_payload='{"timeout":true}'::jsonb`),'1');
  await a.getByRole('button',{name:'Reprendre le duel',exact:true}).click();await a.getByText('Question 3 / 10').waitFor();
  assert.equal(await sql(`select count(*) from duel_answers where duel_id='${id}' and user_id=test_uuid(1)`),'2');
  }else{
   await respond(a,true);await a.getByText('Question 2 / 10').waitFor();await captureFormat(a);
-  await a.getByText('Temps écoulé',{exact:true}).waitFor({timeout:15000});await a.getByText('Question 3 / 10').waitFor();
+  await a.getByText('Temps écoulé',{exact:true}).waitFor({timeout:26000});await a.getByText('Question 3 / 10').waitFor();
  }
  assert.doesNotMatch(await a.content(),/PRIVATE_SOLUTION|PRIVATE_EXPLANATION|solution_payload_snapshot|is_correct|accepted_answers|correct_option_id/);
  if(process.env.SOCIAL_NETWORK_ONLY){
@@ -158,10 +167,10 @@ try {
  }else{
  // Real responsive pages + Plus and all gameplay formats, same canonical deadline.
  for(const width of [390,768,1280]){
-  await a.setViewportSize({width,height:900});await a.waitForTimeout(100);await a.getByRole('button',{name:'Valider',exact:true}).scrollIntoViewIfNeeded();
+  await a.setViewportSize({width,height:900});await a.waitForTimeout(100);const control=await a.locator('#duel-answer').count()?a.getByRole('button',{name:'Valider ma réponse',exact:true}):a.locator('.duel-choice').first();await control.scrollIntoViewIfNeeded();
   assert.equal(await a.evaluate(()=>document.documentElement.scrollWidth),width);
   assert.equal(await a.locator('nav[aria-label="Navigation produit"]').isVisible(),width>=1024);
-  const ct=await a.getByRole('button',{name:'Valider',exact:true}).boundingBox();assert.ok(ct.height>=44);const timerBox=await a.locator('.duel-timer').boundingBox();assert.ok(timerBox.y>=0&&timerBox.y+timerBox.height<=900,'Timer stays visible while answering a long prompt');
+  const ct=await control.boundingBox();assert.ok(ct.height>=44);const timerBox=await a.locator('.duel-timer').boundingBox();assert.ok(timerBox.y>=0&&timerBox.y+timerBox.height<=900,'Timer stays visible while answering a long prompt');
   await a.screenshot({path:join(dir,`gameplay-${width}.png`),fullPage:true});
  }
  for(let n=3;n<=10;n++){await a.getByText(`Question ${n} / 10`).waitFor();await captureFormat(a);await respond(a);}
@@ -189,16 +198,16 @@ try {
  await sql(`select accept_duel_v1(test_uuid(5),'${pausedId}')`);
  const noJs=await browser.newContext({javaScriptEnabled:false,viewport:{width:390,height:900}});await noJs.addCookies([{name:'fixture-actor',value:'5',url:base}]);const paused=await noJs.newPage();
  await paused.goto(base+`/protected/duels/${pausedId}`);assert.match(await paused.locator('.duel-focus').innerText(),/Question 1 \/ 10/);
- await paused.waitForTimeout(10100);await paused.reload();assert.match(await paused.locator('.duel-focus').innerText(),/Question 2 \/ 10/);
+ await paused.waitForTimeout(20100);await paused.reload();assert.match(await paused.locator('.duel-focus').innerText(),/Question 2 \/ 10/);
  assert.equal(await sql(`select count(*)=1 and bool_and(not is_correct and answer_payload='{"timeout":true}'::jsonb) from duel_answers where duel_id='${pausedId}' and user_id=test_uuid(5)`),'t');
  // Next Back/Forward cache must reconcile even when its old question payload is reused.
  const liveCtx=await context(4,390),live=await liveCtx.newPage();await live.goto(base+`/protected/duels/${pausedId}`);await live.getByText('Question 1 / 10').waitFor();
  const cachedExpiry=await sql(`select expires_at from duel_question_presentations where duel_id='${pausedId}' and user_id=test_uuid(4)`);
- await live.getByRole('link',{name:'Retour aux duels',exact:true}).click();await live.waitForURL('**/protected/duels');await live.waitForTimeout(10100);await live.goBack();await live.getByText('Question 2 / 10').waitFor();
+ await live.getByRole('link',{name:'Retour aux duels',exact:true}).click();await live.waitForURL('**/protected/duels');await live.waitForTimeout(20100);await live.goBack();await live.getByText('Question 2 / 10').waitFor();
  assert.equal(await sql(`select expires_at from duel_question_presentations where duel_id='${pausedId}' and user_id=test_uuid(4) order by presented_at limit 1`),cachedExpiry);
  // An inactive tab does not silently request/start the following questions.
  await live.evaluate(()=>{Object.defineProperty(document,'visibilityState',{configurable:true,get:()=> 'hidden'});document.dispatchEvent(new Event('visibilitychange'));});
- await live.waitForTimeout(10100);
+ await live.waitForTimeout(20100);
  assert.equal(await sql(`select count(*) from duel_answers where duel_id='${pausedId}' and user_id=test_uuid(4)`),'1');
  assert.equal(await sql(`select count(*) from duel_question_presentations where duel_id='${pausedId}' and user_id=test_uuid(4)`),'2');
  await live.evaluate(()=>{Object.defineProperty(document,'visibilityState',{configurable:true,get:()=> 'visible'});document.dispatchEvent(new Event('visibilitychange'));});await live.getByText('Question 3 / 10').waitFor();
