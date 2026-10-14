@@ -26,20 +26,21 @@ Le joueur est curieux, pas candidat à un concours. La difficulté doit venir de
 
 ## Positionnement par difficulté
 
-| Niveau | Attente au moment de la lecture | Exemple de type |
-| --- | --- | --- |
-| Découverte | Situation familière, indice culturel honnête, sans vocabulaire préalable | Reconnaître un lieu, phénomène, personnage |
-| Curiosité | Relier deux idées, appliquer une connaissance commune | Comprendre pourquoi un fait se produit |
-| Exploration | Fait moins connu mais contexte suffisant | Trouver un personnage ou une invention |
-| Expert | Détail technique ou historique pertinent *et annoncé comme tel* | Distinction scientifique avancée ou contexte juridique précis |
+| Difficulté interne cible | Nom éditorial proposé | Attente au moment de la lecture | Exemple de type |
+| --- | --- | --- | --- |
+| 1 | Découverte | Situation familière, sans vocabulaire préalable | Reconnaître un lieu, un phénomène ou un personnage |
+| 2 | Curiosité | Découverte accessible, fait moins évident | Comprendre une particularité ou une comparaison |
+| 3 | Exploration | Fait moins connu, avec un contexte suffisant | Situer une œuvre ou un événement |
+| 4 | Approfondissement | Relier plusieurs idées ou connaître un domaine | Comprendre les déformations d'une carte |
+| 5 | Expert | Connaissance précise, spécialisée, honnête et sourcée | Expliquer un mécanisme scientifique avancé |
 
-Le **diagnostic initial** privilégie Découverte et Curiosité. Les questions techniques du pilote sont candidates à une réaffectation de difficulté, voire à un remplacement complet ; leur acceptation n'est pas implicite.
+**La complexité doit être progressive, pas supprimée.** Les niveaux 3, 4 et 5 doivent rester présents et stimulants pour les joueurs qui acquièrent une maîtrise satisfaisante, confirmée ou experte. Le **diagnostic initial** reste centré sur les niveaux 1–2 ; le contenu avancé est conservé dans une réserve du catalogue et distribué ensuite selon la maîtrise réellement établie, idéalement **par domaine**. Voir [le modèle de progression](MODELE_PROGRESSIF_DIFFICULTE_V3.md).
 
 ## Réponse aux bêta-testeurs : la complexité est le défaut n° 1
 
 La bêta fermée signale que **les sujets eux-mêmes, et pas seulement les phrases**, paraissent excessivement complexes. Une question peut être grammaticale et rester inaccessible si elle exige une notion de thermodynamique ou un terme juridique sans contexte. L'ancien pilote (21 QCM / 28 réponses libres / 21 vrai-faux) avait encore 26 questions libres principalement fondées sur la restitution de mots techniques. Il a été **remplacé** par un pilote d'accueil de 70 nouvelles propositions.
 
-**Deux niveaux seulement dans le pilote :** `Découverte` (repère culturel accessible) et `Curiosité` (une information intéressante à apprendre). Aucun concept `Exploration` / `Expert` dans les premières cartes de validation. Dans le catalogue complet, ces niveaux resteront possibles, mais ne doivent pas dominer l'onboarding et les premières missions.
+**Deux niveaux seulement dans ce premier pilote de 70 questions :** `Découverte` et `Curiosité`. C'est un **lot d'étalonnage pour débutants**, pas la distribution cible de toutes les parties. Les niveaux `Exploration`, `Approfondissement` et `Expert` font partie intégrante du produit : les conserver, les réviser et les proposer progressivement aux joueurs plus avancés. Prévoir un **second pilote dédié aux sujets difficiles**.
 
 **Expérience de départ à tester** : les premières missions présentent surtout des questions Découverte et une minorité de Curiosité, en variant domaines et types. Ne pas filtrer uniquement avec `base_difficulty` : des connaissances spécialisées peuvent être marquées faciles dans les données. Ajouter à terme une validation humaine du niveau perçu, et n'exposer les connaissances expertes qu'au bon moment, sans casser les tentatives historiques.
 
@@ -49,7 +50,7 @@ La bêta fermée signale que **les sujets eux-mêmes, et pas seulement les phras
 
 - **10 par domaine**, sur **70 connaissances distinctes** : **50 QCM, 16 vrai/faux et 4 réponses courtes**. C'est la distribution de ce **pilote d'accueil accessible**, non un quota imposé au futur jeu. Les réponses libres sont réservées aux faits avec des variantes de correction fiables.
 - Sources : **catalogue actif Supabase** (ancien énoncé, options, bonne réponse, correction) rattaché à son **slug Git** exact. Le fichier pilote conserve la preuve de cette correspondance et les alternatives proposées.
-- Sélection orientée **accessibilité réelle** : personnages, lieux, histoire connue, phénomènes visibles, sport et situations quotidiennes. Les sujets trop techniques ont été **remplacés** au lieu d'être seulement reformulés. Ce n'est pas un échantillon représentatif des 900 questions.
+- Sélection orientée **accessibilité réelle** : personnages, lieux, histoire connue, phénomènes visibles, sport et situations quotidiennes. Les sujets techniques ont été **écartés de ce lot d'accueil**, **pas supprimés du catalogue**. Ils ont vocation à être relus dans un lot avancé. Ce n'est pas un échantillon représentatif des 900 questions.
 - Pour chaque interaction : **avant**, **après proposé**, quatre options quand QCM, réponse ou variantes envisagées, correction V3, risque résiduel et statut de revue.
 - Les **solutions nouvelles sont des PROPOSITIONS** : elles doivent être vérifiées sur sources, comparées aux mécanismes de notation et relues humainement avant publication.
 
