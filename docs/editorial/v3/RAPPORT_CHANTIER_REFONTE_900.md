@@ -1,6 +1,6 @@
 # Culture G V3 — Rapport de chantier, première séquence
 
-14 octobre 2026. **Chantier incomplet : 238/900 interactions examinées, 662 restantes.** Ce rapport constitue un point de reprise, pas un audit final ni une validation de publication.
+14 octobre 2026. **Chantier incomplet : 269/900 interactions examinées, 631 restantes.** Ce rapport constitue un point de reprise, pas un audit final ni une validation de publication.
 
 ## Base et périmètre
 
@@ -75,11 +75,15 @@ Le lot 008 ajoute 31 interactions Géographie : agriculture, eau, plaques, clima
 
 Les sources NASA et NOAA permettent de vérifier l’Islande sur la dorsale et de rectifier l’image d’une île solide de déchets. Une réserve documentaire subsiste sur la description d’ensemble de la dorsale (source USGS complète inaccessible). Le catalogue atteint 238/900, avec 29 arbitrages, dont les 20 initiaux inchangés. Les tests V3 et de qualité V2 passent après ce lot. Le modèle V2 complet a aussi été relancé après l’achèvement de l’Histoire : 300 fiches, 50 protections historiques et les cinq suites de variantes réussies.
 
+Le lot 009 ajoute 31 interactions sur le relief, les frontières, les coordonnées et les services. Les questions distinguent mix énergétique et électrique, fragmentation et déforestation, latitude et longitude, flux migratoires et bilan. Les nombres sans unité et les notations équivalentes de longitude sont acceptés et testés. Le document de voyage exclut explicitement la carte d’identité afin de cibler le passeport sans refuser une réponse légitime à un énoncé trop large.
+
+Des réserves sont tracées sur les sources Géoconfluences inaccessibles, l’érosion himalayenne, le concept précis de métropole et l’exemple d’accès aux soins. La fiche Équateur reste à arbitrer pour la proximité de ses angles ; son compteur ne vaut pas validation éditoriale. Les contrôles V3, qualité V2 et espaces Git réussissent sur ce lot.
+
 ## Reprise exacte
 
-État courant généré à partir des lots : **238/900**, 662 restantes, 29 à arbitrer. Il reste **0 interactions Histoire**, puis 662 dans les autres domaines. Les comptes des séquences historiques ci-dessus restent des photographies datées.
+État courant généré à partir des lots : **269/900**, 631 restantes, 35 à arbitrer. Il reste **0 interactions Histoire**, puis 631 dans les autres domaines. Les comptes des séquences historiques ci-dessus restent des photographies datées.
 
-Sélectionner les entrées `A_EXAMINER` dans `INVENTAIRE_REFONTE_900.json`. Ne pas recommencer les UUID ayant déjà une proposition. Prochain lot proposé dans l’ordre de mission (31 interactions encore non examinées) : `energie-renouvelable-mix-energetique`, `equateur-hemispheres-terre`, `fleuves-transfrontaliers-enjeux`, `forets-deforestation-fragmentation`, `formation-himalaya-collision-plaques`, `frontieres-etats-trace-fonctions`, `inegalites-territoriales-acces-services`, `latitude-longitude-coordonnees`, `littoral-erosion-submersion`, `meridien-greenwich-longitude-zero`, `metropolisation-fonctions-commandement`, `migration-solde-migratoire`. Les sources et les originaux devront être lus avant de compter ce lot.
+Sélectionner les entrées `A_EXAMINER` dans `INVENTAIRE_REFONTE_900.json`. Ne pas recommencer les UUID ayant déjà une proposition. Prochain lot proposé dans l’ordre de mission (32 interactions encore non examinées) : `mondialisation-flux-reseaux`, `mousson-renversement-saisonnier-vents`, `nil-mer-mediterranee`, `pacifique-plus-grand-bassin-oceanique`, `pib-par-habitant-limites`, `plaques-tectoniques-frontieres`, `projection-mercator-distortions`, `relief-erosion-sedimentation`, `ressources-minieres-enjeux-geopolitiques`, `ressources-renouvelables-non-renouvelables`, `risques-naturels-vulnerabilite`, `sahel-zone-transition-climatique`. Les sources et les originaux devront être lus avant de compter ce lot.
 
 Les anciens arbitrages ne sont pas approuvés automatiquement. Les conflits de sources, réponses libres et doublons demeurent à examiner ; toute nouvelle décision doit être tracée explicitement. Résoudre les recouvrements entre les deux Gutenberg, les deux routes de la soie et les deux Réformes par des angles différents ou une correspondance de remplacement.
 
