@@ -1,6 +1,6 @@
 # Culture G V3 — Rapport de chantier, première séquence
 
-14 octobre 2026. **Chantier incomplet : 447/900 interactions examinées, 453 restantes.** Ce rapport constitue un point de reprise, pas un audit final ni une validation de publication.
+14 octobre 2026. **Chantier incomplet : 479/900 interactions examinées, 421 restantes.** Ce rapport constitue un point de reprise, pas un audit final ni une validation de publication.
 
 ## Base et périmètre
 
@@ -109,11 +109,17 @@ Rectification de traçabilité du lot 014 : la tentative d’ouverture de la pag
 
 Tests V3, qualité V2 et espaces Git passent après ce lot. Les tests transversaux relancés au checkpoint 390 passent : lint, TypeScript, pilote V3 initial, simulation séparée de politique adaptative, correcteur 66 cas et validation des 300 fiches. Le modèle V2 complet avait également passé après l’Histoire. Ces contrôles distinguent la stabilité du catalogue V2 de l’approbation humaine des propositions V3.
 
+Le lot 016 ajoute 32 interactions Arts & Culture et porte le total à **479/900**. Les questions distinguent récit de la caverne et titre du dialogue, temple et ville à Angkor, formes architecturales et rôle des appuis, œuvre et idée, récit épique et chronique historique. Achebe est abordé par la rencontre coloniale, le point de vue et le Nigeria ; Bollywood par langue et ville. La réponse Caravage cible un tableau précisément identifié plutôt qu’un éclairage partagé par plusieurs peintres.
+
+Les sources UNESCO, V&A, MIT, ministère italien de la Culture, Stanford, MoMA, BBC, BFI, Booker Prizes, Penguin, National Gallery et Opera Philadelphia ont été consultées sur les passages concernés. Deux mécanismes d’architecture romaine restent à arbitrer faute d’accès à leur référence ; l’attribution bibliographique de Mère Courage doit aussi recevoir une notice plus directe. Les variantes sont vérifiées par le correcteur réel. Les ajouts non étayés sur l’étymologie de Bollywood et un exemple d’air ont été retirés avant commit. Les 20 arbitrages initiaux restent inchangés.
+
+Contrôles du catalogue V3, qualité V2 et espaces Git réussis après ce lot. Aucun fichier canonique, moteur de progression ou service hébergé modifié.
+
 ## Reprise exacte
 
-État courant généré à partir des lots : **447/900**, 453 restantes, 57 à arbitrer. Il reste **0 interactions Histoire**, puis 453 dans les autres domaines. Les comptes des séquences historiques ci-dessus restent des photographies datées.
+État courant généré à partir des lots : **479/900**, 421 restantes, 60 à arbitrer. Il reste **0 interactions Histoire**, puis 421 dans les autres domaines. Les comptes des séquences historiques ci-dessus restent des photographies datées.
 
-Sélectionner les entrées `A_EXAMINER` dans `INVENTAIRE_REFONTE_900.json`. Ne pas recommencer les UUID ayant déjà une proposition. Prochain lot proposé dans l’ordre de mission (32 interactions encore non examinées) : `allegorie-caverne-platon`, `angkor-ville-temples-hydraulique`, `architecture-gothique-caracteristiques`, `arcs-voutes-architecture-romaine`, `art-conceptuel-idee-oeuvre`, `brecht-distanciation-theatrale`, `chanson-de-geste-roland`, `chinua-achebe-roman-postcolonial`, `cinema-bollywood-industrie-codes`, `clair-obscur-peinture-baroque`, `composantes-opera`. Les sources et les originaux devront être lus avant de compter ce lot.
+Sélectionner les entrées `A_EXAMINER` dans `INVENTAIRE_REFONTE_900.json`. Ne pas recommencer les UUID ayant déjà une proposition. Prochain lot proposé dans l’ordre de mission (32 interactions encore non examinées) : `courant-de-conscience-litterature`, `cubisme-picasso-braque`, `dante-divine-comedie`, `dostoievski-roman-psychologique`, `estampe-japonaise-ukiyo-e`, `fugue-voix-sujet-musical`, `gamelan-indonesien-rythmes-instruments`, `grande-mosquee-djenne-architecture-terre`, `grande-vague-hokusai-estampe`, `impressionnisme-lumiere-instant`, `leonard-de-vinci-renaissance`, `mahabharata-epopee-indienne`. Les sources et les originaux devront être lus avant de compter ce lot.
 
 Les anciens arbitrages ne sont pas approuvés automatiquement. Les conflits de sources, réponses libres et doublons demeurent à examiner ; toute nouvelle décision doit être tracée explicitement. Résoudre les recouvrements entre les deux Gutenberg, les deux routes de la soie et les deux Réformes par des angles différents ou une correspondance de remplacement.
 
