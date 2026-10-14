@@ -4,6 +4,10 @@ on:
   pull_request:
     paths:
       - 'scripts/test-duels*'
+      - 'components/duels/**'
+      - 'lib/social/duel-timing-v1.ts'
+      - 'lib/social/duels-v1.ts'
+      - 'supabase/migrations/20261014085100_duels_20s_v2.sql'
       - '.github/workflows/duels-postgres-v1.yml'
   workflow_dispatch:
 
@@ -36,3 +40,27 @@ jobs:
       # The existing harness starts disposable PostgreSQL 17 with no network.
       # No environment, Supabase credentials, or production database is used.
       - run: node scripts/test-duels-all-v1.mjs
+
+      - name: Verify dual-timeout migration, UI and shortcuts
+        run: node scripts/test-duels-ui-v1.mts
+      - name: Check TypeScript and lint
+        run: |
+          npx tsc --noEmit
+          npm run lint
+
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: 'npm'
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - name: Test real duels on isolated PostgreSQL (mobile, double clicks, keyboard, 20s)
+        run: node scripts/test-duels-browser-v1.mjs
+

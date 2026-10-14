@@ -32,13 +32,17 @@ assert.match(render(DuelsOverview as never,{overview:empty}),/Mes duels/);
 assert.match(render(DuelsOverview as never,{overview:null}),/Réessayer/);
 const challenge=render(ChallengeDuelV1 as never,{username:'Friend_1'});assert.match(challenge,/Défier/);assert.doesNotMatch(challenge,/<button[^>]* disabled=""|Bientôt/);
 for(const type of ['qcm','true_false','short_answer']) {
- const state={duelId,opponentUsername:'Friend_1',status:'active',answeredCount:4,nextPosition:5,serverNow:new Date().toISOString(),question:{questionId,position:5,interactionType:type,prompt:'Long prompt '.repeat(40),publicPayload:{options:[{id:'a',label:'Long option '.repeat(30)},{id:'b',label:'Beta'}]},expiresAt:new Date(Date.now()+10000).toISOString()}};
+ const state={duelId,opponentUsername:'Friend_1',status:'active',answeredCount:4,nextPosition:5,serverNow:new Date().toISOString(),question:{questionId,position:5,interactionType:type,prompt:'Long prompt '.repeat(40),publicPayload:{options:[{id:'a',label:'Long option '.repeat(30)},{id:'b',label:'Beta'}]},expiresAt:new Date(Date.now()+20000).toISOString(),timeLimitSeconds:20}};
  const markup=render(DuelPlayer as never,{initialState:state});
- assert.match(markup,/Question 5 \/ 10/);assert.match(markup,/Chronomètre : 10 secondes/);assert.match(markup,/<progress/);
+ assert.match(markup,/Question 5 \/ 10/);assert.match(markup,/Chronomètre : 20 secondes/);assert.match(markup,/<progress/);
  assert.doesNotMatch(markup,/isCorrect|correct_option|accepted_answers|explanation|Bonne réponse|Mauvaise réponse|score adverse|email|auth UUID/);
- if(type==='short_answer'){assert.match(markup,/name="duel-answer"/);assert.match(markup,/autoComplete="off"|autocomplete="off"/);}
- else {assert.match(markup,/<fieldset/);assert.match(markup,/type="radio"/);if(type==='true_false'){assert.match(markup,/VRAI/);assert.match(markup,/FAUX/);}}
+ if(type==='short_answer'){assert.match(markup,/name="duel-answer"/);assert.match(markup,/autoComplete="off"|autocomplete="off"/);assert.match(markup,/type="submit"/);assert.match(readFileSync("components/duels/duel-player.tsx","utf8"),/Valider ma réponse/);}
+ else {assert.match(markup,/<fieldset/);assert.match(markup,/duel-choice/);assert.doesNotMatch(markup,/type="radio"|Valider ma réponse/);if(type==='true_false'){assert.match(markup,/VRAI/);assert.match(markup,/FAUX/);}}
 }
+// Sessions presented before the 20s migration keep their original 10s expiry.
+const legacy=render(DuelPlayer as never,{initialState:{duelId,opponentUsername:'Friend_1',status:'active',answeredCount:0,nextPosition:1,serverNow:new Date().toISOString(),question:{questionId,position:1,interactionType:'qcm',prompt:'Legacy question',publicPayload:{options:[{id:'a',label:'Alpha'}]},expiresAt:new Date(Date.now()+10000).toISOString(),timeLimitSeconds:10}}});
+assert.match(legacy,/Chronomètre : 10 secondes/);
+assert.match(legacy,/duel-choice/);
 const waiting=render(DuelPlayer as never,{initialState:{duelId,status:'active',question:null,answeredCount:10,opponentUsername:'Friend_1',serverNow:new Date().toISOString()}});
 assert.match(waiting,/tu as terminé/i);assert.match(waiting,/En attente de/);assert.match(waiting,/Friend_1/);assert.doesNotMatch(waiting,/score|correction|solution/i);
 for(const status of ['cancelled','declined'])assert.match(render(DuelPlayer as never,{initialState:{status,question:null}}),/Ce duel n’est plus disponible/);
@@ -49,7 +53,10 @@ const read=(p:string)=>readFileSync(p,'utf8');
 for(const path of ['app/protected/duels/page.tsx','app/protected/duels/[duelId]/page.tsx'])assert.ok(existsSync(path));
 const player=read('components/duels/duel-player.tsx'),page=read('app/protected/duels/[duelId]/page.tsx'),actions=read('app/protected/duels/actions.ts');
 assert.match(player,/Date.parse\(q.expiresAt\) - Date.parse\(state.serverNow\)/);assert.doesNotMatch(player,/remainingSeconds:\s*10|\/api\/attempts|isCorrect|explanation/);
-assert.match(player,/syncDuelActionV1/);assert.match(player,/visibilitychange/);assert.match(player,/pageshow/);assert.match(player,/Temps écoulé/);assert.match(player,/heading.current\?\.focus/);assert.match(player,/aria-hidden="true"/);
+assert.match(player,/syncDuelActionV1/);
+assert.match(player,/onClick=\{\(\) => void submitAnswer\(option.id\)\}/);
+assert.match(player,/lock.current = true; setBusy\(true\)/);
+assert.match(read('lib/social/duel-timing-v1.ts'),/QUESTION_TIME_LIMIT_SECONDS = 20/);assert.match(player,/visibilitychange/);assert.match(player,/pageshow/);assert.match(player,/Temps écoulé/);assert.match(player,/heading.current\?\.focus/);assert.match(player,/aria-hidden="true"/);
 assert.match(page,/state.status !== "completed"/);assert.match(page,/getDuelResultV1/);assert.match(page,/DuelResult/);
 for(const outcome of ['Victoire','Défaite','Égalité'])assert.ok(page.includes(outcome));
 assert.doesNotMatch(actions,/actorId|isCorrect|solution|\.rpc\(|\/api\/attempts/);

@@ -43,7 +43,7 @@ try {
  await sql('drop role anon; drop role authenticated; drop role service_role;');
  console.log('Empty PostgreSQL database: necessary sorted migration chain replayed before any fixture (editorial Bastille dedup excluded)');
  try{await exec('docker',['exec',name,'psql','-U','postgres','-v','ON_ERROR_STOP=1','-f','/workspace/scripts/test-duels-v1.sql'],{maxBuffer:8*1024*1024});}catch(e){console.error(e.stdout,e.stderr);throw e;}
- await exec('docker',['exec',name,'psql','-U','postgres','-v','ON_ERROR_STOP=1','-f','/workspace/supabase/migrations/20261005190000_duel_question_timer_v1.sql']);
+ await exec('docker',['exec',name,'psql','-U','postgres','-v','ON_ERROR_STOP=1','-f','/workspace/supabase/migrations/20261005190000_duel_question_timer_v1.sql','-f','/workspace/supabase/migrations/20261014085100_duels_20s_v2.sql']);
  const before=await learningSnapshot();
  await sql(`create table public.test_race_gate(label text primary key,released boolean not null default false);
  create function public.test_wait_gate(p_label text) returns void language plpgsql security definer set search_path='' as $$
@@ -85,7 +85,7 @@ try {
  const accepted=await Promise.all(Array.from({length:8},()=>respond('accept',id)));assert.ok(accepted.every(v=>v==='active'));
  const started=await sql(`select started_at from duels where id='${id}'`);await respond('accept',id);assert.equal(await sql(`select started_at from duels where id='${id}'`),started);
  await rpc('remove_friend',`${u(2)},'Player_1'`);assert.equal((await play(1,id)).status,'active');
- const aq=(await play(1,id)).question;const bq=JSON.parse(await sql(`select jsonb_build_object('questionId',id,'position',position,'interactionType',interaction_type,'prompt',prompt_snapshot,'publicPayload',public_payload_snapshot) from duel_questions where duel_id='${id}' and position=1`));assert.deepEqual({...aq,expiresAt:null},{...bq,expiresAt:null});
+ const aq=(await play(1,id)).question;const bq=JSON.parse(await sql(`select jsonb_build_object('questionId',id,'position',position,'interactionType',interaction_type,'prompt',prompt_snapshot,'publicPayload',public_payload_snapshot) from duel_questions where duel_id='${id}' and position=1`));assert.equal(aq.timeLimitSeconds,20);assert.deepEqual({...aq,expiresAt:null,timeLimitSeconds:null},{...bq,expiresAt:null,timeLimitSeconds:null});
  const qs=JSON.parse(await sql(`select jsonb_agg(jsonb_build_object('id',id,'position',position) order by position) from duel_questions where duel_id='${id}'`));
  for(const actor of [1,2])await assert.rejects(submit(actor,id,qs[1].id,{selected_option:'a'}),/Expected (presented )?next question/);
  await assert.rejects(submitRaw(3,id,qs[0].id,{},true),/Forbidden/);
@@ -155,7 +155,7 @@ try {
  if exists(select 1 from public.test_expire_final where duel_id=new.duel_id and user_id=new.user_id) then
  new.presented_at:=clock_timestamp()-interval '1 day';
  else new.presented_at:=clock_timestamp()+interval '1 hour';end if;
- new.expires_at:=new.presented_at+interval '10 seconds';
+ new.expires_at:=new.presented_at+interval '20 seconds';
  return new;end $$;
  create trigger zz_test_expire_final before insert on duel_question_presentations for each row execute function test_expire_final_presentation();`);
  const finalCases=[
@@ -210,8 +210,8 @@ try {
  // Timer: real wall-clock expiry, independent clocks, immutable refresh, and distinct connections.
  const timed=await create();await respond('accept',timed);
  assert.equal(await sql(`select count(*) from duel_question_presentations where duel_id='${timed}'`),'0');
- const first=await play(1,timed),expiry=first.question.expiresAt;
- assert.ok(Date.parse(expiry)-Date.parse(first.serverNow)>9000);
+ const first=await play(1,timed),expiry=first.question.expiresAt;assert.equal(first.question.timeLimitSeconds,20);
+ assert.ok(Date.parse(expiry)-Date.parse(first.serverNow)>19000);
  const timerStart=await sql(`select presented_at from duel_question_presentations where duel_id='${timed}'`);
  await sql('select pg_sleep(4)');
  assert.equal((await play(1,timed)).question.expiresAt,expiry);
@@ -221,10 +221,10 @@ try {
  assert.equal(await sql(`select count(*) from duel_question_presentations where duel_id='${timed}' and user_id=${u(1)}`),'1');
  await assert.rejects(sql(`set role service_role;update duel_question_presentations set expires_at=now()+interval '1 hour'`),/permission denied/);
  await assert.rejects(sql(`update duel_question_presentations set presented_at=now()`),/Immutable duel fact/);
- await sql('select pg_sleep(6.1)');
+ await sql('select pg_sleep(16.1)');
  // No browser callback ran. Late answer and lazy read race for exactly one timeout.
  const timeoutRace=await Promise.all([submit(1,timed,first.question.questionId,{selected_option:'a'},0),...Array.from({length:8},()=>play(1,timed))]);
- assert.equal(await sql(`select count(*)=1 and bool_and(not is_correct and answer_payload='{"timeout":true}'::jsonb and response_time_ms=10000) from duel_answers where duel_question_id='${first.question.questionId}' and user_id=${u(1)}`),'t');
+ assert.equal(await sql(`select count(*)=1 and bool_and(not is_correct and answer_payload='{"timeout":true}'::jsonb and response_time_ms=20000) from duel_answers where duel_question_id='${first.question.questionId}' and user_id=${u(1)}`),'t');
  const next=await play(1,timed);assert.equal(next.answeredCount,1);assert.equal(next.nextPosition,2);assert.notEqual(next.question.questionId,first.question.questionId);
  assert.doesNotMatch(JSON.stringify(timeoutRace),/solution|explanation|is_correct|Score/);
  // Hold duel lock past expiry: queued submits must use clock_timestamp AFTER lock.
@@ -236,14 +236,14 @@ try {
  await timerHold;await late;
  assert.equal(await sql(`select count(*)=1 and bool_and(not is_correct and answer_payload='{"timeout":true}'::jsonb) from duel_answers where duel_question_id='${edgeQ}' and user_id=${u(2)}`),'t');
  // 8 lazy timeout readers; then consume questions 2..10 without client timers.
- await sql('select pg_sleep(10.1)');
+ await sql('select pg_sleep(20.1)');
  await Promise.all(Array.from({length:8},()=>play(1,timed)));
  assert.equal((await play(1,timed)).answeredCount,2);
- // Test-only trigger sets newly presented deadlines into the past, preserving the exact 10s interval.
- await sql(`create function test_expired_presentation() returns trigger language plpgsql as $$ begin new.presented_at:=clock_timestamp()-interval '20 years';new.expires_at:=new.presented_at+interval '10 seconds';return new;end $$;
+ // Test-only trigger sets newly presented deadlines into the past, preserving the exact 20s interval.
+ await sql(`create function test_expired_presentation() returns trigger language plpgsql as $$ begin new.presented_at:=clock_timestamp()-interval '20 years';new.expires_at:=new.presented_at+interval '20 seconds';return new;end $$;
  create trigger zz_test_expired before insert on duel_question_presentations for each row execute function test_expired_presentation();`);
  // Existing Q3 was already served: wait for its original authoritative deadline.
- await sql('select pg_sleep(10.1)');
+ await sql('select pg_sleep(20.1)');
  for(let n=0;n<9;n++)await play(1,timed);
  assert.equal((await play(1,timed)).answeredCount,10);assert.equal((await play(1,timed)).question,null);
  // B's current question had no callback; resume resolves it as well.
@@ -266,7 +266,7 @@ try {
  for(let n=1;n<10;n++)await answerNext(1,early);await fill(2,early,10);
  assert.equal((await result(1,early)).winner,'draw');
  assert.deepEqual(await learningSnapshot(),before);
- console.log('Timer PASS: actual 4s refresh/second tab, individual 10s clocks, late answer vs 8 timeout reads, 8 blocked boundary submits, 8 lazy reads, Q10 completion, forged time ignored, no callback, immutable presentation, 0 learning changes');
+ console.log('Timer PASS: actual 4s refresh/second tab, individual 20s clocks, late answer vs 8 timeout reads, 8 blocked boundary submits, 8 lazy reads, Q10 completion, forged time ignored, no callback, immutable presentation, 0 learning changes');
  // Rollback if catalog cannot supply all 7 domains; no partial duel or solutions.
  const counts=await sql('select (select count(*) from duels)||\',\'||(select count(*) from duel_questions)||\',\'||(select count(*) from duel_question_solutions)');
  await sql(`update interactions set validation_status='draft' where knowledge_node_id in(select n.id from knowledge_nodes n join chapters c on c.id=n.chapter_id join themes t on t.id=c.theme_id join domains d on d.id=t.domain_id where d.sort_order=7)`);

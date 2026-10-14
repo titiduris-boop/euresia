@@ -4,7 +4,7 @@ import { createAdminClient } from "@/lib/supabase/admin";
 import { validateAnswer } from "@/lib/learning/answer-validation-v1";
 
 export const QUESTION_COUNT = 10;
-export const QUESTION_TIME_LIMIT_SECONDS = 10;
+export { QUESTION_TIME_LIMIT_SECONDS } from "./duel-timing-v1.ts";
 function timestamp(value: unknown): string { const text = string(value); if (!Number.isFinite(Date.parse(text))) throw failure(); return text; }
 export type DuelStatusV1 = "pending" | "active" | "completed" | "declined" | "cancelled";
 type JsonObject = Record<string, unknown>;
@@ -89,7 +89,7 @@ export async function getDuelPlayStateV1(duelId: string) {
     const q = object(row.question);
     const type = interactionType(q.interactionType);
     if (integer(q.position, 1, QUESTION_COUNT) !== nextPosition || row.nextPosition !== nextPosition) throw failure();
-    question = { questionId: id(q.questionId), position: nextPosition, interactionType: type, prompt: string(q.prompt), publicPayload: publicPayload(q.publicPayload, type), expiresAt: timestamp(q.expiresAt) };
+    question = { questionId: id(q.questionId), position: nextPosition, interactionType: type, prompt: string(q.prompt), publicPayload: publicPayload(q.publicPayload, type), expiresAt: timestamp(q.expiresAt), timeLimitSeconds: q.timeLimitSeconds == null ? 10 : integer(q.timeLimitSeconds, 10, 20) };
   }
   return { duelId: id(row.duelId), opponentUsername: name(row.opponentUsername), status: duelStatus, answeredCount, nextPosition, question, serverNow: timestamp(row.serverNow) };
 }
