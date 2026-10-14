@@ -122,7 +122,7 @@ Les tableaux présentent **la nouvelle question et la réponse visée**. Les pro
 
 | Format | V2 actuellement active | V3 accessible proposée | Réponse envisagée | Niveau |
 | --- | --- | --- | --- | --- |
-| Réponse courte | Quelle forteresse-prison parisienne est prise par la foule le 14 juillet 1789 ? | **Quel bâtiment parisien a été pris par la foule le 14 juillet 1789 ?** | la Bastille / Bastille | Découverte |
+| Réponse courte | Quel fleuve coule en Mésopotamie aux côtés de l’Euphrate ? | **La Mésopotamie se situe entre l’Euphrate et un autre grand fleuve. Lequel ?** | Tigre / le Tigre | Curiosité |
 | Réponse courte | Durant quel mois de 1989 les Berlinois peuvent-ils enfin franchir librement le mur ? | **En quel mois de 1989 le mur de Berlin a-t-il été ouvert ?** | novembre / en novembre | Curiosité |
 | QCM | Quelle technique Gutenberg perfectionne-t-il en Europe au XVe siècle ? | **Quel personnage a perfectionné l’imprimerie à caractères mobiles en Europe au XVe siècle ?** | Johannes Gutenberg | Découverte |
 | QCM | Qui dirige au départ l’expédition qui quitte l’Espagne en 1519 et accomplira le premier tour du monde ? | **Quel navigateur dirigeait au départ l’expédition qui a réalisé le premier tour du monde ?** | Ferdinand Magellan | Curiosité |
@@ -164,7 +164,7 @@ Les tableaux présentent **la nouvelle question et la réponse visée**. Les pro
 - Lire les questions **sans afficher d'abord la correction** et noter *clarté, intérêt, adéquation au niveau*. Le fait de réussir la réponse ne suffit pas à approuver la question.
 - Pour chaque QCM, vérifier que les trois distracteurs sont **plausibles mais faux** et que le choix correct correspond à l'énoncé actuel (pas à l'ancien).
 - Pour chaque vrai/faux, lire l'affirmation sans l'ancienne correction : confirmer univoquement le verdict, notamment les cinq inversions.
-- Pour les quatre réponses courtes, tester une réponse ordinaire (ex. Bastille, novembre, Égypte, « quatre ans ») avec le validateur réel, y compris les variantes accentuées.
+- Pour les quatre réponses courtes, tester une réponse ordinaire (ex. Tigre, novembre, Égypte, « quatre ans ») avec le validateur réel, y compris les variantes accentuées.
 - Les sept domaines doivent rester variés pendant l'essai : pas de suite de dix définitions d'économie ou de thermodynamique.
 - Au moins cinq testeurs avec différents niveaux de culture générale ; conserver leurs commentaires qualitatifs et remplacer toute question ressentie comme injuste.
 - Même validé par les joueurs, ce lot **ne couvre pas les 830 autres questions**. Il ne suffit pas à autoriser la diffusion publique de tout le catalogue : révision graduelle, tests et release immuable ensuite.
