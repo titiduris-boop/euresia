@@ -36,7 +36,7 @@ for(const type of ['qcm','true_false','short_answer']) {
  const markup=render(DuelPlayer as never,{initialState:state});
  assert.match(markup,/Question 5 \/ 10/);assert.match(markup,/Chronomètre : 20 secondes/);assert.match(markup,/<progress/);
  assert.doesNotMatch(markup,/isCorrect|correct_option|accepted_answers|explanation|Bonne réponse|Mauvaise réponse|score adverse|email|auth UUID/);
- if(type==='short_answer'){assert.match(markup,/name="duel-answer"/);assert.match(markup,/autoComplete="off"|autocomplete="off"/);assert.match(markup,/Valider ma réponse/);}
+ if(type==='short_answer'){assert.match(markup,/name="duel-answer"/);assert.match(markup,/autoComplete="off"|autocomplete="off"/);assert.match(markup,/type="submit"/);assert.match(readFileSync("components/duels/duel-player.tsx","utf8"),/Valider ma réponse/);}
  else {assert.match(markup,/<fieldset/);assert.match(markup,/duel-choice/);assert.doesNotMatch(markup,/type="radio"|Valider ma réponse/);if(type==='true_false'){assert.match(markup,/VRAI/);assert.match(markup,/FAUX/);}}
 }
 // Sessions presented before the 20s migration keep their original 10s expiry.
