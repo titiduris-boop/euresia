@@ -6,9 +6,12 @@ on:
       - 'docs/editorial/v3/**'
       - 'scripts/test-culture-g-v3-pilot.mjs'
       - 'scripts/test-culture-g-v3-catalog.mts'
+      - 'scripts/test-culture-g-v3-progression-proposal.mts'
       - 'scripts/update-culture-g-v3-progress.mjs'
       - 'content/nodes/**'
       - 'lib/learning/answer-validation-v1.ts'
+      - 'lib/learning/domain-rating-trust-v1.ts'
+      - 'lib/learning/session-planner-v1.ts'
       - '.github/workflows/culture-g-v3-editorial.yml'
   workflow_dispatch:
 
@@ -30,5 +33,7 @@ jobs:
         run: node scripts/test-culture-g-v3-pilot.mjs
       - name: Verify full historical inventory and reviewed V3 proposals
         run: node scripts/test-culture-g-v3-catalog.mts
+      - name: Verify isolated adaptive design and current trust boundaries
+        run: node scripts/test-culture-g-v3-progression-proposal.mts
       - name: Check whitespace
         run: git diff --check

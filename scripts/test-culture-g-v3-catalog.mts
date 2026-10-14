@@ -114,6 +114,7 @@ export function checkProposal(e: Proposal, original: Original) {
   }
 }
 const seen = new Set<string>(), prompts = new Set<string>(), counts = [0, 0, 0, 0, 0];
+const reviewed: Proposal[] = [];
 const proposalRoot = `${root}/propositions`;
 if (fs.existsSync(proposalRoot)) for (const file of fs.readdirSync(proposalRoot).filter(f => f.endsWith('.json')).sort()) {
   const doc = read<Batch>(path.join(proposalRoot, file));
@@ -122,6 +123,7 @@ if (fs.existsSync(proposalRoot)) for (const file of fs.readdirSync(proposalRoot)
     assert.ok(!seen.has(e.interaction_slug), 'Duplicate proposal'); seen.add(e.interaction_slug);
     const original = index.get(e.interaction_slug); assert.ok(original);
     checkProposal(e, original);
+    reviewed.push(e);
     assert.equal(original.proposal_file, `${proposalRoot}/${file}`);
     assert.equal(original.status, e.status);
     const prompt = e.proposed.prompt.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
@@ -141,6 +143,29 @@ if (fs.existsSync(proposalRoot)) for (const file of fs.readdirSync(proposalRoot)
 for (const e of inventory.entries) {
   assert.equal(Boolean(e.proposal_file), seen.has(e.interaction_slug));
   if (!seen.has(e.interaction_slug)) assert.equal(e.status, 'A_EXAMINER');
+}
+const accessible = fs.readdirSync(`${root}/pilote`).filter(f => f.endsWith('.json')).flatMap(file =>
+  read<{ entries: { interaction_slug: string; interaction_id: string; base: Question }[] }>(`${root}/pilote/${file}`).entries);
+assert.equal(accessible.length, 70);
+for (const entry of accessible) {
+  const original = index.get(entry.interaction_slug); assert.ok(original);
+  assert.equal(entry.interaction_id, original.interaction_id);
+  assert.deepEqual(entry.base, original.base, 'Initial pilot no longer matches V2');
+}
+const advancedSubjects = [...fs.readFileSync(`${root}/PILOTE_AVANCE_14_BROUILLON.md`, 'utf8')
+  .matchAll(/^## \d+\.[^\r\n]*?`([a-z0-9-]+)`/gm)].map(m => m[1]);
+assert.equal(advancedSubjects.length, 14);
+const advancedCount = advancedSubjects.filter(slug => reviewed.some(e => e.node_slug === slug)).length;
+const pilotCount = accessible.filter(e => seen.has(e.interaction_slug)).length;
+const progress = fs.readFileSync(`${root}/PROGRESSION_REFONTE_900.md`, 'utf8');
+assert.ok(progress.includes(`**${seen.size}/900 interactions examinées`), 'Coverage document stale');
+assert.ok(progress.includes(`**${pilotCount}/70**`), 'Accessible pilot coverage stale');
+assert.ok(progress.includes(`**${advancedCount}/14**`), 'Advanced pilot coverage stale');
+for (const node of new Set(reviewed.filter(e => e.category === 'D').map(e => e.node_slug))) {
+  const mapping = reviewed.filter(e => e.node_slug === node);
+  assert.equal(mapping.length, inventory.entries.filter(e => e.node_slug === node).length, 'Incomplete subject replacement');
+  assert.ok(mapping.every(e => e.category === 'D'), 'Mixed old and replacement knowledge');
+  assert.equal(new Set(mapping.map(e => JSON.stringify(e.replacement))).size, 1, 'Inconsistent replacement mapping');
 }
 if (process.argv.includes('--complete')) {
   assert.equal(seen.size, 900, 'Incomplete editorial coverage');
