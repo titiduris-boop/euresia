@@ -6,7 +6,7 @@
 
 - Nous avons **remplacé les sujets trop techniques**, et pas seulement raccourci les phrases. Le lot reprend 70 connaissances distinctes du catalogue V2 actuel : des lieux, des personnages, des événements, des situations de la vie quotidienne et quelques découvertes.
 - **50 QCM · 16 vrai/faux · 4 réponses courtes** : contrairement à la première version du pilote (21 / 21 / 28), les réponses libres sont réservées à des faits aux réponses naturelles et déjà connues du correcteur.
-- **39 questions Découverte et 31 Curiosité** : aucun sujet Exploration ou Expert dans ce pilote d'accueil. Ce sont des niveaux *proposés*, pas les niveaux enregistrés dans l'application.
+- **39 questions Découverte et 31 Curiosité** dans **ce pilote d'accueil uniquement**. Les niveaux 3–5 et **14 sujets avancés vérifiés** sont maintenus pour les joueurs de maîtrise satisfaisante à experte : voir [le parcours progressif](MODELE_PROGRESSIF_DIFFICULTE_V3.md). Les niveaux de ce lot sont *proposés*, non enregistrés dans l'application.
 - **26 libellés de bonnes réponses QCM réécrits** (certains changent de cible), **5 valeurs vrai/faux inversées**. Toute modification des solutions doit être contrôlée sur le fond et dans le correcteur avant toute nouvelle release.
 - Le catalogue en production reste sur `culture-g-v2-f67f6a8af8591ee4` ; **aucun UUID, score ou contenu actif n'est touché**.
 
