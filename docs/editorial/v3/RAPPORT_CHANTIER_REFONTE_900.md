@@ -1,6 +1,6 @@
 # Culture G V3 — Rapport de chantier, première séquence
 
-14 octobre 2026. **Chantier incomplet : 511/900 interactions examinées, 389 restantes.** Ce rapport constitue un point de reprise, pas un audit final ni une validation de publication.
+14 octobre 2026. **Chantier incomplet : 542/900 interactions examinées, 358 restantes.** Ce rapport constitue un point de reprise, pas un audit final ni une validation de publication.
 
 ## Base et périmètre
 
@@ -121,11 +121,17 @@ Le gamelan distingue ensemble, variété instrumentale et origine ; Djenné dist
 
 Tests V3, qualité V2 et espaces Git réussis après ce lot. La CI éditoriale a également réussi sur le checkpoint précédent `2fdb8d2`, avec PR #69 toujours Draft ; ce résultat ne vaut pas validation humaine des nouvelles propositions.
 
+Le lot 018 ajoute 31 interactions : **542/900 examinées**. Les masques sont abordés par performance, exemple Sande et cérémonie dogon ; aucun rôle unique n’est attribué à l’ensemble du continent. Le montage traite association d’images, ellipse et assemblage ; Ciclic signale que l’expérience originelle de Koulechov est discutée, nuance conservée dans la justification. L’art islamique distingue décor non figuratif, présence de figures en contexte profane et calligraphie tracée à la main.
+
+La Nuit étoilée explore désormais le cyprès et le contexte de création plutôt qu’une année isolée. Le jazz distingue foyer, influences et improvisation ; les périodes musicales ne sont pas présentées comme des blocs étanches. La perspective conserve Brunelleschi et les lignes fuyantes, sans affirmer que tout système de représentation possède un point unique. La relation Plaute/Molière remplace une question de synonyme arbitraire sur le petit coffre d’Harpagon ; les distracteurs du jazz sont quatre villes de Louisiane.
+
+La source précise sur l’ellipse et l’histoire de la formation des poèmes homériques restent à compléter avant validation. Les exemples de réponses libres passent avec le correcteur ; tests V3, qualité V2 et espaces Git réussis. Aucun changement du catalogue historique ni de son moteur de progression.
+
 ## Reprise exacte
 
-État courant généré à partir des lots : **511/900**, 389 restantes, 64 à arbitrer. Il reste **0 interactions Histoire**, puis 389 dans les autres domaines. Les comptes des séquences historiques ci-dessus restent des photographies datées.
+État courant généré à partir des lots : **542/900**, 358 restantes, 66 à arbitrer. Il reste **0 interactions Histoire**, puis 358 dans les autres domaines. Les comptes des séquences historiques ci-dessus restent des photographies datées.
 
-Sélectionner les entrées `A_EXAMINER` dans `INVENTAIRE_REFONTE_900.json`. Ne pas recommencer les UUID ayant déjà une proposition. Prochain lot proposé dans l’ordre de mission (31 interactions encore non examinées) : `masques-fonctions-societes-africaines`, `moliere-comedie-caractere`, `montage-langage-cinematographique`, `motifs-geometriques-art-islamique`, `neuvieme-symphonie-beethoven`, `nuit-etoilee-van-gogh`, `odyssee-homere`, `ordres-architecturaux-grecs`, `origines-jazz-nouvelle-orleans`, `periodes-musique-classique`, `perspective-lineaire-renaissance`, `premieres-projections-lumiere-1895`. Les sources et les originaux devront être lus avant de compter ce lot.
+Sélectionner les entrées `A_EXAMINER` dans `INVENTAIRE_REFONTE_900.json`. Ne pas recommencer les UUID ayant déjà une proposition. Prochain lot proposé dans l’ordre de mission (32 interactions encore non examinées) : `racines-blues-histoire-musicale`, `renaissance-humanisme-redecouverte-antiquite`, `surrealisme-inconscient`, `sxsw-festival`, `theatre-nogaku-noh-kyogen`, `toy-story-animation-ordinateur`, `tragedie-grecque-conventions`, `unesco-protection-patrimoine`, `wayang-theatre-ombres-indonesie`, `administration-prefet-maire`, `assemblee-generale-onu-une-voix`, `chef-etat-chef-gouvernement`. Les sources et les originaux devront être lus avant de compter ce lot.
 
 Les anciens arbitrages ne sont pas approuvés automatiquement. Les conflits de sources, réponses libres et doublons demeurent à examiner ; toute nouvelle décision doit être tracée explicitement. Résoudre les recouvrements entre les deux Gutenberg, les deux routes de la soie et les deux Réformes par des angles différents ou une correspondance de remplacement.
 
