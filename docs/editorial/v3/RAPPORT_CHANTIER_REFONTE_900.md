@@ -1,6 +1,6 @@
 # Culture G V3 — Rapport de chantier, première séquence
 
-14 octobre 2026. **Chantier incomplet : 328/900 interactions examinées, 572 restantes.** Ce rapport constitue un point de reprise, pas un audit final ni une validation de publication.
+14 octobre 2026. **Chantier incomplet : 360/900 interactions examinées, 540 restantes.** Ce rapport constitue un point de reprise, pas un audit final ni une validation de publication.
 
 ## Base et périmètre
 
@@ -89,11 +89,15 @@ Les premiers compléments Sciences préservent la dépendance du pH neutre à la
 
 Les réserves sur le surtourisme, les comparaisons internationales de l’urbain et certaines étapes du modèle démographique sont maintenues. Couverture complète en Géographie ne signifie pas validation de toutes ses propositions. Tests du catalogue V3, qualité V2 et espaces Git réussis sur ce lot.
 
+Le lot 012 ajoute 32 interactions Sciences, soit 360/900 au total. Les angles des formats sont différenciés : antibiorésistance puis sélection ; identité atomique puis charge des électrons ; catalyse, équilibre puis enzymes ; noyau puis mitochondries ; photosynthèse, stockage puis combustion. Les cellules bactériennes restent distinctes des virus et l’énergie interne de la chaleur transférée. Les exemples de réponses courtes passent avec le correcteur réel.
+
+Les précautions du pH sont explicites : activité des ions, facteur dix, température et notation H+. L’accès IUPAC complet ayant échoué, les trois propositions avancées de cette fiche restent à arbitrer. Les références de virologie, le système isolé et la définition complète de CO2e restent aussi à compléter. Les références atomiques OpenStax ont été ouvertes et contrôlées avant le commit. Tests V3, qualité V2 et espaces Git réussis sur ce lot ; aucun contenu canonique n’a été modifié.
+
 ## Reprise exacte
 
-État courant généré à partir des lots : **328/900**, 572 restantes, 46 à arbitrer. Il reste **0 interactions Histoire**, puis 572 dans les autres domaines. Les comptes des séquences historiques ci-dessus restent des photographies datées.
+État courant généré à partir des lots : **360/900**, 540 restantes, 52 à arbitrer. Il reste **0 interactions Histoire**, puis 540 dans les autres domaines. Les comptes des séquences historiques ci-dessus restent des photographies datées.
 
-Sélectionner les entrées `A_EXAMINER` dans `INVENTAIRE_REFONTE_900.json`. Ne pas recommencer les UUID ayant déjà une proposition. Prochain lot proposé dans l’ordre de mission (32 interactions encore non examinées) : `antibiotiques-resistance-selection`, `atome-noyau-electrons`, `bacteries-virus-differences`, `biodiversite-especes-ecosystemes`, `catalyseur-voie-reactionnelle-alternative`, `cellule-organites-fonctions`, `conservation-energie-transformation`, `cycle-carbone-reservoirs-terre`, `echelle-ph-logarithmique`, `effet-doppler-frequence-onde`, `effet-serre-naturel-renforce`, `empreinte-carbone-cycle-vie`. Les sources et les originaux devront être lus avant de compter ce lot.
+Sélectionner les entrées `A_EXAMINER` dans `INVENTAIRE_REFONTE_900.json`. Ne pas recommencer les UUID ayant déjà une proposition. Prochain lot proposé dans l’ordre de mission (30 interactions encore non examinées) : `energie-puissance-difference`, `entropie-seconde-loi-thermodynamique`, `galilee-lunette-astronomique`, `genes-alleles-heredite`, `lois-newton-mouvement`, `lumiere-refraction-reflexion`, `mercure-planete-plus-proche-soleil`, `methode-scientifique-hypothese-reproductibilite`, `microbiome-humain-ecosysteme`, `mitose-repartition-chromosomes`, `ondes-electromagnetiques-spectre`. Les sources et les originaux devront être lus avant de compter ce lot.
 
 Les anciens arbitrages ne sont pas approuvés automatiquement. Les conflits de sources, réponses libres et doublons demeurent à examiner ; toute nouvelle décision doit être tracée explicitement. Résoudre les recouvrements entre les deux Gutenberg, les deux routes de la soie et les deux Réformes par des angles différents ou une correspondance de remplacement.
 
