@@ -78,10 +78,10 @@ assert.equal((emptyHtml.match(/home-domain-card/g) ?? []).length, 7);
 assert.match(emptyHtml, /Aucune révision en attente/);
 assert.doesNotMatch(emptyHtml, /connaissances à revoir|depuis la dernière estimation/);
 assert.equal((emptyHtml.match(/<button/g) ?? []).length, 1, "Only the session action in Home content");
-assert.match(emptyHtml, /href="\/protected\/progression"/);
+assert.match(emptyHtml, /href="\/jeu\/progression"/);
 assert.match(emptyHtml, /home-quick-stats/);
 assert.equal((emptyHtml.match(/href=/g) ?? []).length, 12, "Daily Challenge, four secondary links plus seven direct domain links");
-assert.match(emptyHtml, /href="\/protected\/daily-challenge"/);
+assert.match(emptyHtml, /href="\/jeu\/defi-du-jour"/);
 const combinedHtml = renderToStaticMarkup(React.createElement(HomeOverview, {
  progression: emptyModel, dailyChallenge: { status: "completed", score: 850, medal: "Or" },
  yesterdayPodium: React.createElement("section", { "aria-label": "Podium de la veille" }, "PODIUM_FIXTURE"),
