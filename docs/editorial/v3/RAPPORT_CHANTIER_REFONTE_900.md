@@ -1,6 +1,6 @@
 # Culture G V3 — Rapport de chantier, première séquence
 
-14 octobre 2026. **Chantier incomplet : 688/900 interactions examinées, 212 restantes.** Ce rapport constitue un point de reprise, pas un audit final ni une validation de publication.
+14 octobre 2026. **Chantier incomplet : 718/900 interactions examinées, 182 restantes.** Ce rapport constitue un point de reprise, pas un audit final ni une validation de publication.
 
 ## Base et périmètre
 
@@ -155,11 +155,15 @@ Le lot 023 ajoute 31 interactions : **688/900 examinées**, 212 restantes. **Ins
 
 L’Économie reprend avec sept interactions : actions et obligations, voiture d’occasion et information asymétrique, Akerlof et Ricardo. La productivité absolue n’est pas confondue avec les coûts relatifs. Les sources du Bundestag, du ministère de l’Intérieur, de la BnF, du Conseil d’État, de Consilium, du Parlement britannique, de l’AMF, du Nobel et du FMI sont tracées selon leur accès réel. Les réponses numériques et noms passent les exemples du correcteur. Tests du catalogue V3, qualité V2 et espaces Git réussis ; les 20 arbitrages initiaux restent ouverts.
 
+Le lot 024 ajoute 30 interactions : **718/900 examinées**, 182 restantes. La seconde fiche avantage comparatif reçoit un exemple acier/chemises et la répartition des gains ; les communs distinguent rivalité, règles collectives et Ostrom. Les biens publics traitent les propriétés d’usage et le financement, sans les définir par la propriété publique. La politique monétaire précise le caractère progressif de sa transmission. Le niveau Expert sur la concurrence distingue profit économique nul et rémunération normale du capital, avec hypothèses explicites et passage CORE Econ vérifié.
+
+Les calculs de solde, de moyenne et les propriétés du coût marginal sont relus ; un coût irrécupérable remplace une troisième définition du coût d’opportunité, avec source précise encore à compléter. Les recouvrements résiduels du passager clandestin et du PIB réel restent à arbitrer. La dimension santé du développement est recoupée avec le PNUD. Les tests V3, qualité V2 et espaces Git passent ; aucune publication n’est effectuée.
+
 ## Reprise exacte
 
-État courant généré à partir des lots : **688/900**, 212 restantes, 81 à arbitrer. Il reste **0 interactions Histoire**, puis 212 dans les autres domaines. Les comptes des séquences historiques ci-dessus restent des photographies datées.
+État courant généré à partir des lots : **718/900**, 182 restantes, 84 à arbitrer. Il reste **0 interactions Histoire**, puis 182 dans les autres domaines. Les comptes des séquences historiques ci-dessus restent des photographies datées.
 
-Sélectionner les entrées `A_EXAMINER` dans `INVENTAIRE_REFONTE_900.json`. Ne pas recommencer les UUID ayant déjà une proposition. Prochain lot proposé dans l’ordre de mission (30 interactions encore non examinées) : `avantage-comparatif`, `balance-commerciale-balance-paiements`, `banque-centrale-politique-monetaire`, `bien-public-non-rival-non-excluable`, `biens-publics-rivalite-exclusion`, `chomage-structurel-conjoncturel`, `concurrence-parfaite-modele`, `cout-marginal-unite-supplementaire`, `cout-opportunite-meilleure-alternative`, `croissance-developpement-difference`. Les sources et les originaux devront être lus avant de compter ce lot.
+Sélectionner les entrées `A_EXAMINER` dans `INVENTAIRE_REFONTE_900.json`. Ne pas recommencer les UUID ayant déjà une proposition. Prochain lot proposé dans l’ordre de mission (30 interactions encore non examinées) : `croissance-extensive-intensive`, `cycle-economique-recession`, `deficit-public-dette-publique`, `elasticite-prix-demande`, `externalite-effet-hors-marche`, `externalites-couts-sociaux`, `impot-progressif-taux-moyen-revenu`, `impots-directs-indirects`, `inflation-mesure-pouvoir-achat`, `inflation-pouvoir-achat`, `interets-composes`. Les sources et les originaux devront être lus avant de compter ce lot.
 
 Les anciens arbitrages ne sont pas approuvés automatiquement. Les conflits de sources, réponses libres et doublons demeurent à examiner ; toute nouvelle décision doit être tracée explicitement. Résoudre les recouvrements entre les deux Gutenberg, les deux routes de la soie et les deux Réformes par des angles différents ou une correspondance de remplacement.
 
