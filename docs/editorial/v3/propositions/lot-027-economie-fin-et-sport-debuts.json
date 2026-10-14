@@ -1,0 +1,1923 @@
+{
+  "schema_version": "v3-editorial-batch-1",
+  "status": "EDITORIAL_DRAFT_NOT_FOR_IMPORT",
+  "source_release": "culture-g-v2-f67f6a8af8591ee4",
+  "entries": [
+    {
+      "domain": "Économie",
+      "node_slug": "salaire-brut-net-cout-travail",
+      "interaction_slug": "salaire-brut-net-cout-travail-vrai-faux",
+      "interaction_id": "298d2a51-c000-4d68-b314-c626ee7f2412",
+      "base": {
+        "prompt": "Le salaire net à payer avant impôt est calculé après la déduction des cotisations salariales du salaire brut.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le montant effectivement versé peut ensuite varier avec le prélèvement à la source et d’autres éléments."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "A",
+      "rationale": "Conserver la lecture pratique de la fiche de paie, sans formule prétendant couvrir tous les cas.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Pour passer du salaire brut au net avant impôt, on déduit notamment les cotisations et contributions salariales.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le prélèvement à la source de l’impôt intervient ensuite ; le montant versé peut aussi intégrer d’autres éléments."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.insee.fr/fr/statistiques/fichier/1380926/G2012-12.pdf",
+          "claim": "Du salaire brut au net, cotisations et contributions salariales.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "salaire-brut-net-cout-travail",
+      "interaction_slug": "salaire-brut-net-cout-travail-reponse-courte",
+      "interaction_id": "b057e7d3-19a9-4648-ad55-03de19a07206",
+      "base": {
+        "prompt": "Comment appelle-t-on la dépense totale d’un employeur qui comprend le salaire et les cotisations patronales ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "coût du travail",
+            "le coût du travail",
+            "coût employeur",
+            "coût total employeur",
+            "coût total du travail"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "C’est le coût du travail : pour l’employeur, il dépasse généralement le salaire brut seul."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "A",
+      "rationale": "Conserver le périmètre employeur sans le réduire exactement à brut plus cotisations.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel nom donne-t-on à la dépense de l’employeur pour employer un salarié, comprenant sa rémunération et les cotisations patronales ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "coût du travail",
+            "le coût du travail",
+            "coût employeur",
+            "coût total employeur",
+            "coût total du travail"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Le coût du travail. Il peut inclure d’autres dépenses liées à l’emploi ; il dépasse généralement le salaire brut seul."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.insee.fr/fr/statistiques/fichier/7681078/ENTFRA23.pdf",
+          "claim": "Coût du travail : rémunérations, cotisations et autres coûts, nets de subventions.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "coût du travail",
+          "coût employeur"
+        ],
+        "reject": [
+          "salaire net",
+          "salaire brut",
+          "revenu disponible"
+        ]
+      }
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "taux-chomage-population-active",
+      "interaction_slug": "taux-chomage-population-active-vf",
+      "interaction_id": "0a7d09d2-68b3-466a-b8eb-4395f793b708",
+      "base": {
+        "prompt": "Le taux de chômage compare les chômeurs à l’ensemble de la population, y compris les enfants et les retraités.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Le taux se calcule parmi la population active, qui comprend les personnes en emploi et les chômeurs."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Remplacer une comparaison caricaturale aux enfants par un périmètre souvent mal compris.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Les personnes au chômage font partie de la population active utilisée pour calculer le taux de chômage.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. La population active comprend les personnes en emploi et les chômeurs."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.insee.fr/fr/metadonnees/definition/c1687",
+          "claim": "Population active : actifs occupés et chômeurs.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "taux-chomage-population-active",
+      "interaction_slug": "taux-chomage-population-active-short",
+      "interaction_id": "b7b60082-c715-4f04-b9cd-2e585dc28ed0",
+      "base": {
+        "prompt": "Sur 100 personnes actives, 10 sont au chômage. Quel est le taux de chômage ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "10",
+            "10%",
+            "10 %",
+            "dix",
+            "dix pour cent",
+            "10 pour cent"
+          ]
+        },
+        "explanation": "Il est de 10 % : on rapporte les 10 chômeurs aux 100 personnes actives."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Conserver un calcul accessible en rendant le dénominateur explicite.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Dans un exemple, 90 personnes travaillent et 10 sont au chômage. Quel est le taux de chômage parmi ces 100 actifs, en pourcentage ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "10",
+            "10 %",
+            "10%",
+            "10 pour cent",
+            "dix",
+            "dix pour cent"
+          ],
+          "answer_kind": "number"
+        },
+        "explanation": "10 %. Les 10 chômeurs sont rapportés aux 100 actifs, et non aux seuls 90 en emploi."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.insee.fr/fr/metadonnees/definition/c1687",
+          "claim": "Taux de chômage : chômeurs divisés par actifs.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "10",
+          "10 %",
+          "dix pour cent"
+        ],
+        "reject": [
+          "11,1",
+          "90",
+          "10 personnes"
+        ]
+      }
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "taux-directeurs-banque-centrale",
+      "interaction_slug": "taux-directeurs-effet-qcm",
+      "interaction_id": "3165e3ff-1ddd-4ed0-825b-4b8abac5ace3",
+      "base": {
+        "prompt": "Une banque centrale augmente ses taux directeurs. Que peut-il arriver au coût des nouveaux crédits ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Les crédits deviennent généralement plus chers"
+            },
+            {
+              "id": "b",
+              "label": "Le prix de chaque produit est fixé par la banque centrale"
+            },
+            {
+              "id": "c",
+              "label": "Les impôts disparaissent automatiquement"
+            },
+            {
+              "id": "d",
+              "label": "Les prix de l’immobilier sont garantis à la baisse"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Emprunter devient généralement plus coûteux, ce qui peut ralentir certaines dépenses et investissements."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "L’effet sur le crédit est déjà traité dans l’autre fiche ; proposer l’objectif de politique monétaire.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "La BCE utilise notamment les taux directeurs pour viser la stabilité des prix. Quel taux d’inflation cible-t-elle à moyen terme pour la zone euro ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "2 %"
+            },
+            {
+              "id": "b",
+              "label": "0 %"
+            },
+            {
+              "id": "c",
+              "label": "5 %"
+            },
+            {
+              "id": "d",
+              "label": "10 %"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "2 % à moyen terme. L’objectif concerne la zone euro dans son ensemble."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.ecb.europa.eu/mopo/strategy/pricestab/html/index.en.html",
+          "claim": "Cible d’inflation de 2 % à moyen terme.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre taux possibles ; 0 confond stabilité et absence de hausse, 5 et 10 dépassent la cible."
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "taux-directeurs-banque-centrale",
+      "interaction_slug": "taux-directeurs-directs-vf",
+      "interaction_id": "46e5922d-eac5-4267-993a-089da2a133c0",
+      "base": {
+        "prompt": "La Banque centrale européenne décide directement du taux de chaque prêt immobilier proposé par les banques.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Ses taux directeurs influencent les conditions de financement, mais chaque prêt est fixé par la banque selon son contexte."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "La portée géographique et temporelle complète la valeur cible au lieu de répéter les taux des prêts.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "La cible de la BCE impose que l’inflation de chaque pays de la zone euro soit exactement de 2 % chaque mois.",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. La cible porte sur l’ensemble de la zone euro et sur le moyen terme, avec des écarts possibles à court terme."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.ecb.europa.eu/mopo/strategy/pricestab/html/index.en.html",
+          "claim": "Cible pour la zone euro entière et horizon de moyen terme.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "taux-directeurs-banque-centrale",
+      "interaction_slug": "taux-directeurs-institution-short",
+      "interaction_id": "682d210d-e14c-4b48-a0fa-2d3a94cda8c7",
+      "base": {
+        "prompt": "Dans la zone euro, quelle institution fixe les principaux taux de politique monétaire ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "BCE",
+            "la BCE",
+            "Banque centrale européenne",
+            "la Banque centrale européenne"
+          ]
+        },
+        "explanation": "C’est la Banque centrale européenne (BCE), par les décisions de son Conseil des gouverneurs."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "A",
+      "rationale": "Conserver l’identification d’une institution utile dans l’actualité.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quelle institution, souvent désignée par le sigle BCE, décide des principaux taux de politique monétaire de la zone euro ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Banque centrale européenne",
+            "la Banque centrale européenne",
+            "BCE",
+            "la BCE"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "La Banque centrale européenne. Les décisions sont prises par son Conseil des gouverneurs."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.ecb.europa.eu/mopo/strategy/pricestab/html/index.en.html",
+          "claim": "Conseil des gouverneurs et stratégie de la BCE.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Banque centrale européenne",
+          "BCE"
+        ],
+        "reject": [
+          "Commission européenne",
+          "Banque mondiale",
+          "FMI"
+        ]
+      }
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "taux-interet-nominal-reel",
+      "interaction_slug": "taux-interet-nominal-reel-qcm",
+      "interaction_id": "2f75207e-d325-4247-9f71-82a6c3f58b4c",
+      "base": {
+        "prompt": "Votre épargne rapporte 3 % sur un an, mais les prix augmentent d’environ 2 %. De combien votre pouvoir d’achat a-t-il approximativement progressé ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "D’environ 1 %"
+            },
+            {
+              "id": "b",
+              "label": "D’environ 5 %"
+            },
+            {
+              "id": "c",
+              "label": "De 3 % exactement en pouvoir d’achat"
+            },
+            {
+              "id": "d",
+              "label": "De 0 % quelle que soit la hausse des prix"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "D’environ 1 % : on retire approximativement l’inflation du rendement affiché."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Remplacer des options absolues par des erreurs de calcul plausibles, avec approximation explicite.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Une épargne rapporte 3 % sur un an et les prix augmentent d’environ 2 %. Hors frais et impôts, quel est son gain approximatif de pouvoir d’achat ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "1 %"
+            },
+            {
+              "id": "b",
+              "label": "5 %"
+            },
+            {
+              "id": "c",
+              "label": "3 %"
+            },
+            {
+              "id": "d",
+              "label": "−2 %"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Environ 1 %. Pour une approximation à faibles taux, on retranche l’inflation du rendement nominal."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me/html/nominal_and_real_interest_rates.en.html",
+          "claim": "Taux réel approximatif : taux nominal moins inflation.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "5 additionne ; 3 ignore les prix ; −2 ignore le rendement."
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "taux-interet-nominal-reel",
+      "interaction_slug": "taux-interet-nominal-reel-vrai-faux",
+      "interaction_id": "43a1ed31-3c44-4557-acad-a68836b74bfc",
+      "base": {
+        "prompt": "Un placement peut afficher un taux d’intérêt positif tout en faisant perdre du pouvoir d’achat si l’inflation est plus élevée.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le rendement réel dépend aussi de l’évolution des prix, pas seulement du taux annoncé."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "A",
+      "rationale": "Conserver la distinction entre montant et pouvoir d’achat.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Un taux d’intérêt positif peut s’accompagner d’une perte de pouvoir d’achat si l’inflation est plus élevée.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Un gain en euros n’est pas nécessairement un gain en biens et services achetables."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me/html/nominal_and_real_interest_rates.en.html",
+          "claim": "Exemple de rendement nominal positif et rendement réel négatif.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "taux-interet-nominal-reel",
+      "interaction_slug": "taux-interet-nominal-reel-reponse-courte",
+      "interaction_id": "e0d67ee7-992b-4f05-8e6d-c575dec31e24",
+      "base": {
+        "prompt": "Pour estimer ce que rapporte réellement une épargne, quel taux faut-il retrancher du taux d’intérêt affiché ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "taux d’inflation attendu",
+            "le taux d’inflation attendu",
+            "taux d’inflation",
+            "inflation",
+            "l’inflation",
+            "taux d inflation"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Il faut tenir compte du taux d’inflation. Le taux réel est approximativement le taux nominal moins l’inflation."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Identifier l’autre mesure plutôt que demander une soustraction déjà faite dans le QCM.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Comment appelle-t-on le taux d’intérêt convenu dans un contrat avant correction de l’inflation : nominal ou réel ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "nominal",
+            "taux nominal",
+            "le taux nominal",
+            "taux d’intérêt nominal"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Le taux nominal. Le taux réel tient compte de l’évolution des prix."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me/html/nominal_and_real_interest_rates.en.html",
+          "claim": "Taux nominal : taux convenu et payé.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "nominal",
+          "taux nominal"
+        ],
+        "reject": [
+          "réel",
+          "taux réel",
+          "inflation"
+        ]
+      }
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "utilite-marginale-consommateur",
+      "interaction_slug": "utilite-marginale-consommateur-qcm",
+      "interaction_id": "a1420573-62b0-4e34-996e-7e06d716c363",
+      "base": {
+        "prompt": "La première part de gâteau vous plaît beaucoup ; la cinquième vous apporte moins de plaisir. Quelle idée cela illustre-t-il ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le plaisir apporté par chaque part supplémentaire peut diminuer"
+            },
+            {
+              "id": "b",
+              "label": "Chaque part doit coûter exactement le même prix"
+            },
+            {
+              "id": "c",
+              "label": "Le plaisir augmente toujours autant"
+            },
+            {
+              "id": "d",
+              "label": "Le gâteau devient automatiquement gratuit"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Le plaisir supplémentaire peut diminuer à mesure qu’on consomme davantage d’un même produit."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Conserver l’intuition quotidienne, sans confondre total et supplément.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "La première part de gâteau vous apporte plus de plaisir que la cinquième. Quelle comparaison décrit cet exemple ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La satisfaction supplémentaire diminue"
+            },
+            {
+              "id": "b",
+              "label": "La satisfaction totale devient nécessairement négative"
+            },
+            {
+              "id": "c",
+              "label": "Le prix des parts diminue forcément"
+            },
+            {
+              "id": "d",
+              "label": "Le gâteau devient plus rare à chaque achat"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "La satisfaction supplémentaire diminue. Chaque part peut encore plaire, tout en ajoutant moins de plaisir que la précédente."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://openstax.org/books/principles-economics-2e/pages/6-key-concepts-and-summary",
+          "claim": "Utilité totale croissante et suppléments généralement décroissants ; distinction total/marge.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "B confond total et supplément ; C et D parlent de prix ou rareté non indiqués."
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "utilite-marginale-consommateur",
+      "interaction_slug": "utilite-marginale-consommateur-vf",
+      "interaction_id": "ab01f886-a91c-441e-b049-514d9ee9cdae",
+      "base": {
+        "prompt": "La satisfaction apportée par chaque portion supplémentaire diminue forcément, pour tout produit et dans toute situation.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. C’est une idée fréquente en économie, mais ce n’est pas une loi absolue valable partout."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Distinguer total et marge au lieu d’une généralisation forcément valable partout.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Si chaque portion supplémentaire apporte encore un plaisir positif, la satisfaction totale peut augmenter alors que ce plaisir supplémentaire diminue.",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Des suppléments de plus en plus petits peuvent encore s’ajouter à un total croissant."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://openstax.org/books/principles-economics-2e/pages/6-key-concepts-and-summary",
+          "claim": "Utilité totale croissante et suppléments généralement décroissants ; distinction total/marge.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "utilite-marginale-consommateur",
+      "interaction_slug": "utilite-marginale-consommateur-reponse-courte",
+      "interaction_id": "2954bd11-8cb3-4ce6-a3b1-18925c6824a9",
+      "base": {
+        "prompt": "Comment appelle-t-on le supplément de satisfaction apporté par une portion consommée en plus ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "utilité marginale",
+            "l’utilité marginale",
+            "utilite marginale"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "C’est l’utilité marginale : le changement de satisfaction lié à une unité supplémentaire."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "A",
+      "rationale": "Conserver la notion de marge avec une cible compréhensible.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel terme économique désigne la satisfaction supplémentaire associée à une unité consommée en plus ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "utilité marginale",
+            "l’utilité marginale",
+            "utilite marginale"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "L’utilité marginale. Elle décrit le supplément, pas la satisfaction totale de toute la consommation."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://openstax.org/books/principles-economics-2e/pages/6-key-concepts-and-summary",
+          "claim": "Utilité totale croissante et suppléments généralement décroissants ; distinction total/marge.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "utilité marginale"
+        ],
+        "reject": [
+          "utilité totale",
+          "coût marginal",
+          "prix"
+        ]
+      }
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "valeur-ajoutee-chiffre-affaires",
+      "interaction_slug": "valeur-ajoutee-chiffre-affaires-qcm",
+      "interaction_id": "e520999c-268b-4d0a-9d4b-6d7f29de8d5c",
+      "base": {
+        "prompt": "Un boulanger vend pour 100 € de pain et a utilisé 40 € de farine, d’énergie et d’autres achats intermédiaires. Quelle valeur a-t-il ajoutée ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "100 €"
+            },
+            {
+              "id": "b",
+              "label": "40 €"
+            },
+            {
+              "id": "c",
+              "label": "60 €"
+            },
+            {
+              "id": "d",
+              "label": "140 €"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Il a créé 60 € de valeur ajoutée : 100 € de production vendue moins 40 € de consommations intermédiaires."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "A",
+      "rationale": "Préciser production entièrement vendue pour ne pas confondre automatiquement chiffre d’affaires et production.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Un boulanger vend toute sa production pour 100 € et utilise 40 € de farine, énergie et autres consommations intermédiaires. Quelle valeur ajoutée crée-t-il dans cet exemple ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "100 €"
+            },
+            {
+              "id": "b",
+              "label": "40 €"
+            },
+            {
+              "id": "c",
+              "label": "60 €"
+            },
+            {
+              "id": "d",
+              "label": "140 €"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "60 €. On retranche les consommations intermédiaires à la valeur de la production : 100 − 40."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://blog.insee.fr/la-croissance-economique-sera-t-elle-fortement-revue/",
+          "claim": "Valeur ajoutée : production moins consommations intermédiaires.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "100 est la production vendue ; 40 les consommations ; 140 les additionne."
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "valeur-ajoutee-chiffre-affaires",
+      "interaction_slug": "valeur-ajoutee-chiffre-affaires-vrai-faux",
+      "interaction_id": "ec65cc5d-9cba-4235-992e-8b6ef1b010fb",
+      "base": {
+        "prompt": "Le chiffre d’affaires mesure les ventes d’une entreprise sur une période, pas directement sa richesse créée.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Pour calculer la valeur ajoutée, on déduit les achats intermédiaires de la valeur de la production."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Différencier richesse créée et bénéfice plutôt que répéter chiffre d’affaires égale ventes.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "La valeur ajoutée n’est pas le bénéfice : elle sert notamment à rémunérer le travail avant que le résultat final soit établi.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les salaires ne sont pas des consommations intermédiaires soustraites pour calculer la valeur ajoutée."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.insee.fr/fr/statistiques/4255733",
+          "claim": "Partage de la valeur ajoutée et rémunération des salariés.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "valeur-ajoutee-chiffre-affaires",
+      "interaction_slug": "valeur-ajoutee-chiffre-affaires-reponse-courte",
+      "interaction_id": "85734715-83fb-4a55-8323-7e15b1db105e",
+      "base": {
+        "prompt": "Comment appelle-t-on la richesse créée par une entreprise après déduction des biens et services achetés pour produire ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "valeur ajoutée",
+            "la valeur ajoutée",
+            "valeur ajoutee",
+            "VA"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "C’est la valeur ajoutée : elle correspond à la valeur créée au-delà des consommations intermédiaires."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "L’autre indicateur complète le calcul et la répartition de la valeur ajoutée.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel indicateur mesure le montant des ventes d’une entreprise sur une période, avant d’en déduire ses charges ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "chiffre d’affaires",
+            "le chiffre d’affaires",
+            "chiffre d affaires",
+            "CA"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Le chiffre d’affaires. Il mesure les ventes, alors que valeur ajoutée et bénéfice reposent sur d’autres calculs."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.insee.fr/fr/statistiques/fichier/1291166/dossier11.pdf",
+          "claim": "Chiffre d’affaires : montant hors taxes des affaires réalisées.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "chiffre d’affaires",
+          "CA"
+        ],
+        "reject": [
+          "valeur ajoutée",
+          "bénéfice",
+          "profit"
+        ]
+      }
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "athletisme-distances-pistes",
+      "interaction_slug": "athletisme-distances-pistes-qcm",
+      "interaction_id": "cbb8a9c5-da2c-4fed-a567-e8549b24470f",
+      "base": {
+        "prompt": "Sur une piste d’athlétisme en plein air, combien de mètres fait un tour complet ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "100 mètres"
+            },
+            {
+              "id": "b",
+              "label": "200 mètres"
+            },
+            {
+              "id": "c",
+              "label": "800 mètres"
+            },
+            {
+              "id": "d",
+              "label": "400 mètres"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "Un tour de piste extérieure standard mesure 400 mètres, dans le premier couloir."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "A",
+      "rationale": "Conserver un repère Découverte, en précisant standard et couloir.",
+      "difficulty_rationale": "Repère connu ou observation quotidienne, sans prérequis.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Sur une piste d’athlétisme extérieure standard, quelle distance mesure un tour dans le premier couloir ?",
+        "difficulty": 1,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "100 m"
+            },
+            {
+              "id": "b",
+              "label": "200 m"
+            },
+            {
+              "id": "c",
+              "label": "800 m"
+            },
+            {
+              "id": "d",
+              "label": "400 m"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "400 mètres. C’est la longueur standard de la piste de plein air, mesurée dans le premier couloir."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://worldathletics.org/disciplines/track/10000-metres",
+          "claim": "Piste standard de 400 m.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Distances usuelles d’athlétisme ; 200 est notamment la piste courte classique."
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "athletisme-distances-pistes",
+      "interaction_slug": "athletisme-distances-pistes-vrai-faux",
+      "interaction_id": "fc601197-fc84-43b4-bd64-179c3bf29a48",
+      "base": {
+        "prompt": "L’athlétisme réunit des courses, des sauts et des lancers.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Ce sport propose aussi des haies, des relais et des épreuves combinées."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "Une épreuve de fond complète le repère de distance et les familles d’épreuves.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Un 10 000 mètres sur une piste standard de 400 mètres représente 25 tours.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Vingt-cinq tours de 400 mètres font 10 kilomètres."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://worldathletics.org/disciplines/track/10000-metres",
+          "claim": "10 000 mètres : 25 tours de piste de 400 m.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "athletisme-distances-pistes",
+      "interaction_slug": "athletisme-distances-pistes-reponse-courte",
+      "interaction_id": "e3f2184c-9e3d-45d9-bb09-25a32121f608",
+      "base": {
+        "prompt": "Sur une piste d’athlétisme extérieure standard, combien de mètres parcourt-on en un tour ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "400",
+            "400 mètres",
+            "400 m"
+          ],
+          "answer_kind": "number"
+        },
+        "explanation": "400 mètres : c’est la longueur officielle d’un tour dans le premier couloir."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "Remplacer la deuxième demande de 400 mètres par un geste emblématique du stade.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel objet les équipiers se transmettent-ils dans une course de relais en athlétisme ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "témoin",
+            "le témoin",
+            "un témoin",
+            "bâton de relais",
+            "le bâton de relais"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Le témoin. Sa transmission fait partie intégrante de la course de relais."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://worldathletics.org/disciplines/relays/4x100-metres-relay",
+          "claim": "Relais 4 × 100 m et transmission du témoin.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "témoin",
+          "bâton de relais"
+        ],
+        "reject": [
+          "ballon",
+          "drapeau",
+          "chronomètre"
+        ]
+      }
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "basketball-24-secondes-possession",
+      "interaction_slug": "basketball-24-secondes-possession-vf",
+      "interaction_id": "16071d63-e47d-4384-b8c1-103e9a8fefb9",
+      "base": {
+        "prompt": "Au basket, un tir doit entrer dans le panier avant la sirène des 24 secondes pour être valable.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Le ballon doit quitter les mains à temps, puis toucher l’anneau ou entrer dans le panier."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "A",
+      "rationale": "Conserver la distinction entre départ du tir et résultat, avec édition explicitée.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Selon les règles FIBA 2024, un tir doit déjà être entré dans le panier avant le signal des 24 secondes pour respecter ce délai.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Le ballon doit quitter les mains avant le signal, puis entrer dans le panier ou toucher l’anneau."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://assets.fiba.basketball/image/upload/documents-corporate-fiba-official-rules-2024-v10a.pdf",
+          "claim": "Article 29.1.1 : ballon quitté les mains avant signal, puis panier ou anneau.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "basketball-24-secondes-possession",
+      "interaction_slug": "basketball-24-secondes-possession-short",
+      "interaction_id": "3dd1ab46-5e23-4975-bdef-8f9a83cd8eda",
+      "base": {
+        "prompt": "Au basket FIBA, un tir touche l’anneau et la même équipe récupère le ballon. À combien de secondes repart le chronomètre ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "14",
+            "14 secondes",
+            "quatorze",
+            "quatorze secondes"
+          ]
+        },
+        "explanation": "Il repart à 14 secondes lorsque l’équipe en attaque récupère le ballon après un tir qui a touché l’anneau."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "A",
+      "rationale": "Conserver une règle avancée et précise, en acceptant le nombre sans unité.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Selon les règles FIBA 2024, l’équipe qui vient de tirer reprend le contrôle après que le ballon a touché l’anneau adverse. À combien de secondes le chronomètre de tir repart-il ?",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "14",
+            "14 secondes",
+            "quatorze",
+            "quatorze secondes"
+          ],
+          "answer_kind": "number"
+        },
+        "explanation": "14 secondes. Après contact avec l’anneau, le contrôle retrouvé par la même équipe donne ce délai."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://assets.fiba.basketball/image/upload/documents-corporate-fiba-official-rules-2024-v10a.pdf",
+          "claim": "Article 29.2.7 : 14 secondes si la même équipe reprend le contrôle.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "14",
+          "quatorze secondes"
+        ],
+        "reject": [
+          "24",
+          "8",
+          "14 minutes"
+        ]
+      }
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "basketball-origines-nba-fiba",
+      "interaction_slug": "basketball-origines-nba-fiba-qcm",
+      "interaction_id": "14bd7fdb-509c-4542-8cfc-7d26ec2e4b22",
+      "base": {
+        "prompt": "Qui a inventé le basket-ball en 1891 ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "James Naismith"
+            },
+            {
+              "id": "b",
+              "label": "Jigoro Kano"
+            },
+            {
+              "id": "c",
+              "label": "Pierre de Coubertin"
+            },
+            {
+              "id": "d",
+              "label": "William Webb Ellis"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "James Naismith a imaginé ce sport en 1891 pour proposer une activité d’intérieur."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "A",
+      "rationale": "Conserver une figure fondatrice du sport.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quel professeur a imaginé le basket-ball en 1891 ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "James Naismith"
+            },
+            {
+              "id": "b",
+              "label": "Jigoro Kano"
+            },
+            {
+              "id": "c",
+              "label": "Pierre de Coubertin"
+            },
+            {
+              "id": "d",
+              "label": "William Webb Ellis"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "James Naismith. Il cherchait un jeu d’intérieur pour ses élèves à Springfield, aux États-Unis."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.fiba.basketball/en/news/basketballs-first-game-was-125-years-ago-today",
+          "claim": "Naismith, professeur à Springfield et créateur du jeu en 1891.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Personnalités associées au judo, aux Jeux modernes ou au récit des origines du rugby, aucune créatrice du basket."
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "basketball-origines-nba-fiba",
+      "interaction_slug": "basketball-origines-nba-fiba-vrai-faux",
+      "interaction_id": "550a359a-e9de-410f-948e-dd284bbac039",
+      "base": {
+        "prompt": "Le basket-ball a été inventé aux États-Unis à la fin du XIXe siècle.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. James Naismith l’a créé en 1891 ; le sport s’est ensuite diffusé bien au-delà des États-Unis."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "Explorer l’invention concrète au lieu de répéter date et pays.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Lors du premier match de basket, les joueurs utilisaient un ballon de football et des paniers à pêches.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le matériel d’origine était bien différent des anneaux ouverts et du ballon de basket actuels."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.fiba.basketball/en/news/basketballs-first-game-was-125-years-ago-today",
+          "claim": "Premier match avec soccer ball et peach baskets.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "basketball-origines-nba-fiba",
+      "interaction_slug": "basketball-origines-nba-fiba-reponse-courte",
+      "interaction_id": "75e11122-b0ea-44f0-98a5-6c748e85064b",
+      "base": {
+        "prompt": "Quel est le nom de l’homme qui a inventé le basket-ball ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "James Naismith",
+            "Naismith"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Il s’agit de James Naismith, un professeur d’éducation physique qui a créé ce jeu en 1891."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "Le lieu complète inventeur et matériel, sans redemander Naismith.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Dans quelle ville du Massachusetts le premier match de basket a-t-il été joué en 1891 ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Springfield",
+            "Springfield Massachusetts",
+            "Springfield, Massachusetts"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Springfield. Le jeu y a été conçu dans un établissement de formation lié au YMCA."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.fiba.basketball/en/news/basketballs-first-game-was-125-years-ago-today",
+          "claim": "Premier match à Springfield, Massachusetts.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Springfield",
+          "Springfield, Massachusetts"
+        ],
+        "reject": [
+          "Boston",
+          "Chicago",
+          "New York"
+        ]
+      }
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "blessure-sport-prevention-charge",
+      "interaction_slug": "blessure-sport-prevention-charge-qcm",
+      "interaction_id": "d4e4632e-dccd-464d-8668-372fb657e5b1",
+      "base": {
+        "prompt": "Quand on reprend le sport, quelle habitude aide à limiter le risque de blessure ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Augmenter immédiatement la vitesse de toutes les séances"
+            },
+            {
+              "id": "b",
+              "label": "Multiplier les entraînements sans récupérer"
+            },
+            {
+              "id": "c",
+              "label": "Augmenter progressivement la charge d’entraînement"
+            },
+            {
+              "id": "d",
+              "label": "Ne modifier que ses chaussures"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Mieux vaut augmenter progressivement la charge d’entraînement : fréquence, durée et intensité des séances."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "Conserver un principe général sans garantir l’absence de blessure ni prescrire de programme individuel.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "À la reprise du sport, quelle organisation de l’entraînement aide à éviter une augmentation brutale de la charge ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Augmenter ensemble durée, fréquence et intensité dès la première séance"
+            },
+            {
+              "id": "b",
+              "label": "Rattraper les séances manquées en une journée"
+            },
+            {
+              "id": "c",
+              "label": "Augmenter les efforts progressivement avec de la récupération"
+            },
+            {
+              "id": "d",
+              "label": "Conserver les chaussures comme seul critère de progression"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Augmenter progressivement avec de la récupération. La gestion de la charge compte parmi plusieurs facteurs du risque de blessure."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://doi.org/10.1136/bjsports-2016-096581",
+          "claim": "Consensus du CIO : gestion de charge et équilibre charge/récupération.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Deux choix concentrent brutalement l’effort ; le matériel seul ne règle pas sa progression."
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "blessure-sport-prevention-charge",
+      "interaction_slug": "blessure-sport-prevention-charge-vrai-faux",
+      "interaction_id": "fac553dd-49d0-4136-8ba4-3713bc609552",
+      "base": {
+        "prompt": "Pour progresser sans se blesser, la récupération compte autant que la progression des séances.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Alterner progression et repos aide le corps à s’adapter, même si aucun programme ne supprime tous les risques."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "Retirer autant que, comparaison quantitative non justifiée par la source.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "L’entraînement et la récupération doivent être pensés ensemble pour permettre l’adaptation du corps.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Une charge mal gérée et une récupération insuffisante peuvent augmenter le risque de fatigue et de blessure."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://doi.org/10.1136/bjsports-2016-096581",
+          "claim": "Déséquilibre charge/récupération, fatigue prolongée et risque accru.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "blessure-sport-prevention-charge",
+      "interaction_slug": "blessure-sport-prevention-charge-reponse-courte",
+      "interaction_id": "9872181b-86b5-402c-94e3-7dccbeefde7c",
+      "base": {
+        "prompt": "En sport, comment appelle-t-on l’ensemble des efforts imposés au corps par les séances ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "charge d’entraînement",
+            "la charge d’entraînement",
+            "charge",
+            "charge d entrainement"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "C’est la charge d’entraînement : elle tient compte notamment de la fréquence, de la durée et de l’intensité des exercices."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "Une composante concrète remplace la définition technique de charge d’entraînement.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Un coureur garde la même durée de séance mais court plus vite. Quelle composante de l’entraînement augmente : la fréquence ou l’intensité ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "intensité",
+            "l’intensité",
+            "intensité de l’effort",
+            "l’intensité de l’effort"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "L’intensité. La fréquence décrit le nombre de séances ; la durée décrit leur temps."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5013087/",
+          "claim": "Consensus CIO, composantes de la charge : durée, fréquence et intensité.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "intensité",
+          "intensité de l’effort"
+        ],
+        "reject": [
+          "fréquence",
+          "durée",
+          "repos"
+        ]
+      }
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "cyclisme-dopage-histoire",
+      "interaction_slug": "cyclisme-dopage-histoire-qcm",
+      "interaction_id": "c3a949f6-7f53-45fc-93e4-c9e946488de0",
+      "base": {
+        "prompt": "Quel type de contrôle permet de rechercher des substances interdites chez les coureurs cyclistes ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Un contrôle du matériel uniquement"
+            },
+            {
+              "id": "b",
+              "label": "Un contrôle médical d’aptitude"
+            },
+            {
+              "id": "c",
+              "label": "Un contrôle du poids des vélos"
+            },
+            {
+              "id": "d",
+              "label": "Un contrôle antidopage"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "Ce sont les contrôles antidopage. Ils se sont renforcés au fil des scandales et des évolutions du cyclisme."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "La fiche générale voisine traite les contrôles ; ici, explorer une évolution de méthode.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Le passeport biologique, utilisé notamment en cyclisme, recherche surtout quel type d’indice ?",
+        "difficulty": 4,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "L’évolution de paramètres biologiques d’un sportif dans le temps"
+            },
+            {
+              "id": "b",
+              "label": "Le nombre de victoires de son équipe"
+            },
+            {
+              "id": "c",
+              "label": "Le poids de son vélo à chaque étape"
+            },
+            {
+              "id": "d",
+              "label": "La seule présence d’une substance à un test unique"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "L’évolution de ses paramètres biologiques. Le suivi peut révéler indirectement des effets du dopage."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.usada.org/spirit-of-sport/closer-look-athlete-biological-passport/",
+          "claim": "Suivi longitudinal et indices indirects du dopage.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Victoires et poids du vélo ne sont pas des paramètres biologiques ; D décrit la recherche directe distincte."
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "cyclisme-dopage-histoire",
+      "interaction_slug": "cyclisme-dopage-histoire-vrai-faux",
+      "interaction_id": "a0ec8624-0b4d-44a1-80a8-f7658e9e8d8a",
+      "base": {
+        "prompt": "Les affaires de dopage ont entraîné un renforcement des contrôles dans le cyclisme.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les scandales ont contribué à faire évoluer les méthodes de dépistage et les règles antidopage."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "Distinguer preuve indirecte et recherche directe sans prétendre qu’une anomalie suffit toujours à condamner.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Le passeport biologique peut apporter des indices de dopage sans que son principe soit de retrouver directement une substance interdite.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Il suit des variations biologiques et complète les tests de détection directe."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.usada.org/spirit-of-sport/closer-look-athlete-biological-passport/",
+          "claim": "Principe indirect du passeport biologique.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "cyclisme-dopage-histoire",
+      "interaction_slug": "cyclisme-dopage-histoire-reponse-courte",
+      "interaction_id": "53189072-2a83-4f1c-b3f1-d60201ba91c4",
+      "base": {
+        "prompt": "Comment appelle-t-on les tests destinés à détecter le dopage chez un sportif ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "contrôles antidopage",
+            "contrôle antidopage",
+            "un contrôle antidopage",
+            "des contrôles antidopage",
+            "test antidopage",
+            "tests antidopage"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "On parle de contrôles antidopage, réalisés aussi bien pendant qu’en dehors des compétitions."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "Un acteur du sport complète l’outil et son principe, au lieu d’un troisième contrôle antidopage.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quelle fédération internationale, désignée par le sigle UCI, encadre le cyclisme mondial ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Union cycliste internationale",
+            "l’Union cycliste internationale",
+            "UCI"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "L’Union cycliste internationale. Elle porte notamment la responsabilité du programme antidopage du cyclisme international."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.uci.org/anti-doping/192SPNKHvmPJkgVl6M6eNq",
+          "claim": "UCI et programme antidopage international.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Union cycliste internationale",
+          "UCI"
+        ],
+        "reject": [
+          "Union cycliste européenne",
+          "FIFA",
+          "AMA"
+        ]
+      }
+    }
+  ]
+}

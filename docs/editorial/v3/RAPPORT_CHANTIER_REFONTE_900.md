@@ -1,6 +1,6 @@
 # Culture G V3 — Rapport de chantier, première séquence
 
-14 octobre 2026. **Chantier incomplet : 779/900 interactions examinées, 121 restantes.** Ce rapport constitue un point de reprise, pas un audit final ni une validation de publication.
+14 octobre 2026. **Chantier incomplet : 809/900 interactions examinées, 91 restantes.** Ce rapport constitue un point de reprise, pas un audit final ni une validation de publication.
 
 ## Base et périmètre
 
@@ -167,11 +167,15 @@ Le lot 026 ajoute 31 interactions : **779/900 examinées**, 121 restantes. La mo
 
 La productivité horaire reste fondée sur la valeur ajoutée en volume ; la mesure par tête apporte un autre dénominateur. Innovation de produit, de procédé et organisation sont distinguées d’après l’Insee. Les prêts à taux fixe n’évoluent pas automatiquement avec le marché ; la diversification n’est pas une garantie de gain. La confusion offre de travail/offre d’emploi est explicitée, mais sa répétition et les exemples d’employeurs non marchands restent à arbitrer. Tests du catalogue V3, qualité V2 et espaces Git réussis après le lot ; aucun contenu publié n’est modifié.
 
+Le lot 027 ajoute 30 interactions : **809/900 examinées**, 91 restantes. **Économie atteint 126/126**. La fin du domaine distingue salaire net et coût employeur, population active et emploi, cible monétaire et horizon, nominal et réel, satisfaction totale et marginale, valeur ajoutée et bénéfice. OpenStax apporte la référence directe manquante sur l’utilité marginale. La cible de 2 % concerne la zone euro à moyen terme et ne promet pas ce taux chaque mois dans chaque pays.
+
+Le Sport commence avec 14 interactions : tour de piste, relais, tir avant la sirène, rebond offensif, invention du basket et passeport biologique. L’édition FIBA 2024 est explicitement citée ; les articles 29.1.1 et 29.2.7 sont vérifiés dans le règlement. Les questions sur la charge ne prescrivent pas de programme individuel et ne promettent pas de supprimer le risque de blessure. La formule initiale « récupération compte autant » est retirée, faute de comparaison quantitative justifiable. Les composantes de la charge sont recoupées dans le consensus CIO. Tests V3, qualité V2 et espaces Git passent après le lot ; les arbitrages initiaux restent ouverts.
+
 ## Reprise exacte
 
-État courant généré à partir des lots : **779/900**, 121 restantes, 92 à arbitrer. Il reste **0 interactions Histoire**, puis 121 dans les autres domaines. Les comptes des séquences historiques ci-dessus restent des photographies datées.
+État courant généré à partir des lots : **809/900**, 91 restantes, 92 à arbitrer. Il reste **0 interactions Histoire**, puis 91 dans les autres domaines. Les comptes des séquences historiques ci-dessus restent des photographies datées.
 
-Sélectionner les entrées `A_EXAMINER` dans `INVENTAIRE_REFONTE_900.json`. Ne pas recommencer les UUID ayant déjà une proposition. Prochain lot proposé dans l’ordre de mission (30 interactions encore non examinées) : `salaire-brut-net-cout-travail`, `taux-chomage-population-active`, `taux-directeurs-banque-centrale`, `taux-interet-nominal-reel`, `utilite-marginale-consommateur`, `valeur-ajoutee-chiffre-affaires`, `athletisme-distances-pistes`, `basketball-24-secondes-possession`, `basketball-origines-nba-fiba`, `blessure-sport-prevention-charge`, `cyclisme-dopage-histoire`. Les sources et les originaux devront être lus avant de compter ce lot.
+Sélectionner les entrées `A_EXAMINER` dans `INVENTAIRE_REFONTE_900.json`. Ne pas recommencer les UUID ayant déjà une proposition. Prochain lot proposé dans l’ordre de mission (31 interactions encore non examinées) : `cyclisme-tour-etapes-maillot`, `dopage-sport-controles`, `endurance-aerobie-anaerobie`, `entrainement-surcharge-recuperation`, `esport-definition-structures`, `force-puissance-vitesse`, `fosbury-flop-saut-hauteur`, `frequence-cardiaque-zones-effort`, `goalball-ballon-sonore-masque`, `grands-evenements-sport-impact`, `histoire-football-regles`, `jeux-olympiques-antiques-olympie`. Les sources et les originaux devront être lus avant de compter ce lot.
 
 Les anciens arbitrages ne sont pas approuvés automatiquement. Les conflits de sources, réponses libres et doublons demeurent à examiner ; toute nouvelle décision doit être tracée explicitement. Résoudre les recouvrements entre les deux Gutenberg, les deux routes de la soie et les deux Réformes par des angles différents ou une correspondance de remplacement.
 
