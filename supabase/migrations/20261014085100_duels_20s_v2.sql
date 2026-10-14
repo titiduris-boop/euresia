@@ -1,5 +1,5 @@
 -- Duels V2: 20-second server-authoritative deadlines, preserving existing 10-second presentations.
--- Supabase production: apply separately BEFORE deploying the matching Next.js client.
+-- Supabase production: first deploy the backward-compatible Next.js client, then apply this migration.
 -- No player profile, answer, score, duel snapshot or immutable presentation is rewritten.
 begin;
 
