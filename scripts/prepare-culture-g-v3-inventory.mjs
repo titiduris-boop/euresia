@@ -18,7 +18,7 @@ const entries = [], files = [];
 for (const file of fs.readdirSync('content/nodes', { recursive: true }).filter(f => f.endsWith('.json')).sort()) {
   const filename = path.join('content/nodes', file);
   const raw = fs.readFileSync(filename), node = JSON.parse(raw);
-  files.push({ file: filename.replaceAll('\\', '/'), sha256: sha(raw) });
+  files.push({ file: filename.replaceAll('\\', '/'), sha256: sha(raw.toString('utf8').replaceAll('\r\n', '\n')) });
   const identity = nodes.get(node.slug);
   assert.ok(identity, node.slug);
   for (const interaction of node.interactions) {

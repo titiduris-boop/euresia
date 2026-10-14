@@ -8,6 +8,11 @@ const root = 'docs/editorial/v3';
 const read = (p: string) => JSON.parse(fs.readFileSync(p, 'utf8'));
 const sha = (b: string | Buffer) => createHash('sha256').update(b).digest('hex');
 const inventory = read(`${root}/INVENTAIRE_REFONTE_900.json`);
+// Freeze both source bytes and the historical identity mapping independently
+// of mutable coverage/status fields. Updating the inventory cannot bless drift.
+assert.equal(sha(JSON.stringify(inventory.canonical_files)), '63f0419074622cc48743e4c55fe5ab8822d7653110d6fbc787a0df427291efa8');
+assert.equal(sha(JSON.stringify(inventory.entries.map(({ proposal_file, status, ...e }: any) => e))),
+  'c6856b60ed62d975d99d0ac215905c47eac41e9ba5d0433b8417607c0e2f1106');
 assert.equal(inventory.status, 'EDITORIAL_DRAFT_NOT_FOR_IMPORT');
 assert.equal(inventory.entries.length, 900);
 assert.equal(inventory.canonical_files.length, 300);
@@ -20,7 +25,7 @@ const index = new Map<string, any>(inventory.entries.map((e: any) => [e.interact
 const typeMap: Record<string, string> = { QCM: 'qcm', TRUE_FALSE: 'true_false', SHORT_ANSWER: 'short_answer' };
 for (const seal of inventory.canonical_files) {
   const bytes = fs.readFileSync(seal.file);
-  assert.equal(sha(bytes), seal.sha256, 'Published canonical file changed: ' + seal.file);
+  assert.equal(sha(bytes.toString('utf8').replaceAll('\r\n', '\n')), seal.sha256, 'Published canonical file changed: ' + seal.file);
   const node = JSON.parse(bytes.toString());
   for (const q of node.interactions) {
     const e = index.get(q.slug);

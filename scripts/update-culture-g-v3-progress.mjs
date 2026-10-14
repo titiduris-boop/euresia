@@ -61,7 +61,7 @@ Catégories par interaction : A ${categories[0]}, B ${categories[1]}, C ${catego
 
 ## Vérifications et limites
 
-Le test \`node scripts/test-culture-g-v3-catalog.mts\` vérifie 900 références, l’intégrité byte à byte des 300 fichiers publiés, les UUID/slugs, les solutions, les options, les changements de type/niveau/notation, les sources et les exemples du correcteur réel. Des sondes de mutation vérifient le refus des références et clés invalides. \`--complete\` exige 900 propositions et cinq niveaux par domaine : le chantier partiel ne peut pas passer ce contrôle final.
+Le test \`node scripts/test-culture-g-v3-catalog.mts\` vérifie 900 références, l’intégrité des 300 fichiers publiés (fins de ligne CRLF/LF neutralisées pour Windows/Linux), les UUID/slugs, les solutions, les options, les changements de type/niveau/notation, les sources et les exemples du correcteur réel. Des sondes de mutation vérifient le refus des références et clés invalides. \`--complete\` exige 900 propositions et cinq niveaux par domaine : le chantier partiel ne peut pas passer ce contrôle final.
 
 Les accès aux sources sont décrits par question : page consultée, extrait de recherche ou accès refusé. Un extrait ne prouve pas la consultation intégrale. Les QCM restent soumis à une revue humaine sémantique. Les tests ne prouvent ni l’intérêt, ni la difficulté ressentie, ni l’absence de toute réponse défendable.
 

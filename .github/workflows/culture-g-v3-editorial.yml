@@ -5,6 +5,10 @@ on:
     paths:
       - 'docs/editorial/v3/**'
       - 'scripts/test-culture-g-v3-pilot.mjs'
+      - 'scripts/test-culture-g-v3-catalog.mts'
+      - 'scripts/update-culture-g-v3-progress.mjs'
+      - 'content/nodes/**'
+      - 'lib/learning/answer-validation-v1.ts'
       - '.github/workflows/culture-g-v3-editorial.yml'
   workflow_dispatch:
 
@@ -24,5 +28,7 @@ jobs:
           node-version: '24'
       - name: Verify 70 proposals are scoped and mapped to source content
         run: node scripts/test-culture-g-v3-pilot.mjs
+      - name: Verify full historical inventory and reviewed V3 proposals
+        run: node scripts/test-culture-g-v3-catalog.mts
       - name: Check whitespace
         run: git diff --check
