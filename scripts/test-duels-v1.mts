@@ -32,9 +32,9 @@ registerHooks({resolve(specifier,context,next) {
 }});
 const d=await import('../lib/social/duels-v1.ts');
 const secret = {auth_uuid:actorId,email:'PRIVATE',solution_payload_snapshot:{secret:'PRIVATE'},explanation:'PRIVATE',opponentAnswer:'PRIVATE',is_correct:true};
-state.data={duelId,opponentUsername:'Player_2',serverNow:new Date().toISOString(),status:'active',answeredCount:4,nextPosition:5,...secret,question:{questionId,expiresAt:new Date(Date.now()+10000).toISOString(),position:5,interactionType:'qcm',prompt:'Question',...secret,publicPayload:{...secret,options:[{id:'a',label:'Alpha',...secret}]}}};
+state.data={duelId,opponentUsername:'Player_2',serverNow:new Date().toISOString(),status:'active',answeredCount:4,nextPosition:5,...secret,question:{questionId,expiresAt:new Date(Date.now()+20000).toISOString(),timeLimitSeconds:20,position:5,interactionType:'qcm',prompt:'Question',...secret,publicPayload:{...secret,options:[{id:'a',label:'Alpha',...secret}]}}};
 const play=await d.getDuelPlayStateV1(duelId);
-assert.equal(play.nextPosition,5); assert.doesNotMatch(JSON.stringify(play),/PRIVATE|00000000-0000-0000-0000-000000000001|solution|explanation|is_correct|opponentAnswer/);
+assert.equal(play.nextPosition,5); assert.equal(play.question?.timeLimitSeconds,20); assert.doesNotMatch(JSON.stringify(play),/PRIVATE|00000000-0000-0000-0000-000000000001|solution|explanation|is_correct|opponentAnswer/);
 state.data={recorded:true,...secret};
 assert.deepEqual(await d.submitDuelAnswerV1(duelId,questionId,{selected_option:'a',p_actor_id:'forged',isCorrect:false}),{recorded:true});
 assert.equal(state.calls.at(-1)?.args.p_is_correct,true); assert.equal(state.calls.at(-1)?.args.p_actor_id,actorId);
