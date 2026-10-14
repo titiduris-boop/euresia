@@ -28,9 +28,15 @@ try {
  symlinkSync(join(root,'node_modules'),join(dir,'node_modules'),'dir');
  write('package.json',JSON.stringify({private:true}));
  write('tsconfig.json',JSON.stringify({compilerOptions:{target:'ES2017',lib:['dom','esnext'],strict:true,esModuleInterop:true,module:'esnext',moduleResolution:'bundler',jsx:'react-jsx',resolveJsonModule:true,paths:{'@/*':['./*']},plugins:[{name:'next'}]},include:['**/*.ts','**/*.tsx','.next/types/**/*.ts'],exclude:['node_modules']}));
- write('next.config.mjs',`export default {images:{unoptimized:true},devIndicators:false,allowedDevOrigins:['127.0.0.1'],agentRules:false};`);
+ write('next.config.mjs',`export default {images:{unoptimized:true},devIndicators:false,allowedDevOrigins:['127.0.0.1'],agentRules:false,async rewrites(){return [{source:'/jeu/duels/:path*',destination:'/protected/duels/:path*'},{source:'/jeu/communaute/:path*',destination:'/protected/friends/:path*'}]}};`);
  write('app/layout.tsx','import "./globals.css";export default function Layout({children}:{children:React.ReactNode}){return <html lang="fr" className="dark"><body>{children}</body></html>}');
  write('lib/progression/require-player-entry-v1.ts','export async function requirePlayerEntryV1(){}');
+ // Compatibility fixture only: the real app consolidated Friends and Duels
+ // under Social, and these two old list routes became redirects.
+ // Keep testing real present-day components/actions without copying redirects.
+ write('app/protected/friends/page.tsx',`import {getFriendsOverviewV1} from '@/lib/social/friends-v1';import {getDuelsOverviewV1} from '@/lib/social/duels-v1';import {FriendsOverview} from '@/components/friends/friends-overview';export default async function Page(){const friends=await getFriendsOverviewV1().catch(()=>null);const duels=await getDuelsOverviewV1().catch(()=>null);return <FriendsOverview initialOverview={friends} duelsOverview={duels}/>}`);
+ write('app/protected/duels/page.tsx',`import {getDuelsOverviewV1} from '@/lib/social/duels-v1';import {DuelsOverview,ReceivedDuelsSection} from '@/components/duels/duels-overview';export default async function Page(){const overview=await getDuelsOverviewV1().catch(()=>null);return <main className="mx-auto max-w-4xl px-4 pt-12"><ReceivedDuelsSection overview={overview}/><DuelsOverview overview={overview}/></main>}`);
+
  write('lib/auth/request-user-v1.ts',`import {cookies} from 'next/headers';export async function getRequestUserV1(){const actor=(await cookies()).get('fixture-actor')?.value;return {data:{user:actor?{id:'00000000-0000-0000-0000-'+actor.padStart(12,'0')}:null},error:null}}`);
  write('components/navigation/sidebar-player-summary-v1.tsx','export function SidebarPlayerSummaryV1(){return <p>Profil</p>}export function SidebarPlayerSummarySkeletonV1(){return <p>Chargement…</p>}');
  write('components/app-user-menu.tsx','export function AppUserMenu(){return null}');write('components/theme-switcher.tsx','export function ThemeSwitcher(){return null}');
@@ -94,10 +100,10 @@ try {
  assert.equal(await sql('select count(*) from duels'),'1');
  await a.getByRole('button',{name:'Défier LongUsername12345678',exact:true}).click();
  await a.getByText('Ce défi n’est plus disponible ou un duel est déjà en cours. Actualise tes duels.',{exact:true}).waitFor();
- await a.goto(base+'/protected/duels');await a.getByRole('button',{name:'En attente',exact:true}).click();await a.getByText('Invitation envoyée',{exact:true}).waitFor();
+ await a.goto(base+'/protected/duels');await a.getByText('Invitation envoyée',{exact:true}).waitFor();
  }else{
   await a.getByRole('button',{name:'Défier LongUsername12345678',exact:true}).dblclick();
-  await a.waitForURL('**/protected/duels?created=1');
+  await a.getByText('Invitation envoyée !',{exact:true}).waitFor();
  }
  assert.equal(await sql("select count(*) from duels"),'1');assert.equal(await sql('select count(*) from duel_question_presentations'),'0');
  await b.goto(base+'/protected/duels');
@@ -107,10 +113,10 @@ try {
  await b.getByText('Impossible pour le moment. Réessaie.',{exact:true}).waitFor();acceptLoss();
  assert.equal(await sql("select count(*) from duels where status='active'"),'1');
  const acceptedAt=await sql('select started_at from duels');
- await b.getByRole('button',{name:'Accepter',exact:true}).click();await b.waitForURL('**/protected/duels/*');
+ await b.getByRole('button',{name:'Accepter',exact:true}).click();await b.waitForURL('**/jeu/duels/*');
  assert.equal(await sql('select started_at from duels'),acceptedAt);
  }else{
-  await b.getByRole('button',{name:'Accepter',exact:true}).click();await b.waitForURL('**/protected/duels/*');
+  await b.getByRole('button',{name:'Accepter',exact:true}).click();await b.waitForURL('**/jeu/duels/*');
  }
  const id=await sql('select id from duels');
  // Q1 gets a future fixture deadline so compilation and refresh cannot consume it.
