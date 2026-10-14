@@ -1,9 +1,370 @@
 {
-  "schema_version": "v3-proposals-1",
+  "schema_version": "v3-proposals-2",
   "source_release": "culture-g-v2-f67f6a8af8591ee4",
   "status": "EDITORIAL_DRAFT_NOT_FOR_IMPORT",
   "domain": "Sciences",
+  "editorial_track": "ACCUEIL_ACCESSIBLE",
   "entries": [
+    {
+      "domain": "Sciences",
+      "node_slug": "mercure-planete-plus-proche-soleil",
+      "interaction_slug": "mercure-planete-plus-proche-soleil-qcm",
+      "interaction_id": "0abba2e6-381e-4477-9150-3495746df6ea",
+      "type": "qcm",
+      "base": {
+        "prompt": "Quand on range les planètes en partant du Soleil, laquelle vient en premier ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Vénus"
+            },
+            {
+              "id": "b",
+              "label": "La Terre"
+            },
+            {
+              "id": "c",
+              "label": "Mercure"
+            },
+            {
+              "id": "d",
+              "label": "Mars"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Mercure. C’est la planète dont l’orbite est la plus proche du Soleil."
+      },
+      "proposed": {
+        "prompt": "Quelle planète du Système solaire se trouve le plus près du Soleil ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Vénus"
+            },
+            {
+              "id": "b",
+              "label": "La Terre"
+            },
+            {
+              "id": "c",
+              "label": "Mercure"
+            },
+            {
+              "id": "d",
+              "label": "Mars"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Mercure est la planète la plus proche du Soleil. Elle fait le tour de notre étoile en environ 88 jours.",
+        "player_level": "Découverte"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Planète familière, question immédiatement compréhensible",
+        "topic_simplified": true,
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "revolution-terre-autour-soleil",
+      "interaction_slug": "revolution-terre-duree-qcm",
+      "interaction_id": "f9592bcb-050f-4841-ab87-6718cb10db0b",
+      "type": "qcm",
+      "base": {
+        "prompt": "Quelle durée correspond à un tour de la Terre autour du Soleil ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Environ 24 heures"
+            },
+            {
+              "id": "b",
+              "label": "Environ 30 jours"
+            },
+            {
+              "id": "c",
+              "label": "Environ 365,25 jours"
+            },
+            {
+              "id": "d",
+              "label": "Environ 10 ans"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Environ 365,25 jours, soit un an. Cette durée est distincte de la rotation quotidienne de la Terre sur elle-même."
+      },
+      "proposed": {
+        "prompt": "Combien de temps la Terre met-elle, environ, pour faire le tour du Soleil ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Une journée"
+            },
+            {
+              "id": "b",
+              "label": "Un mois"
+            },
+            {
+              "id": "c",
+              "label": "Un an"
+            },
+            {
+              "id": "d",
+              "label": "Dix ans"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "La Terre accomplit une révolution autour du Soleil en un peu plus de 365 jours.",
+        "player_level": "Découverte"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Repère de la vie quotidienne",
+        "topic_simplified": true,
+        "answer_target_changed": true,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "galilee-lunette-astronomique",
+      "interaction_slug": "galilee-lunette-1609",
+      "interaction_id": "9bafed4c-5b04-4110-8087-fc85e205263a",
+      "type": "qcm",
+      "base": {
+        "prompt": "Quel savant italien améliore une lunette et la tourne vers le ciel en 1609 ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Galilée"
+            },
+            {
+              "id": "b",
+              "label": "Newton"
+            },
+            {
+              "id": "c",
+              "label": "Copernic"
+            },
+            {
+              "id": "d",
+              "label": "Kepler"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Galilée. Il construit des modèles plus performants et les utilise pour étudier les astres."
+      },
+      "proposed": {
+        "prompt": "Quel savant italien a observé les lunes de Jupiter avec une lunette au XVIIe siècle ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Galilée"
+            },
+            {
+              "id": "b",
+              "label": "Isaac Newton"
+            },
+            {
+              "id": "c",
+              "label": "Nicolas Copernic"
+            },
+            {
+              "id": "d",
+              "label": "Johannes Kepler"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Galilée a observé quatre grandes lunes de Jupiter, montrant que tout ne tourne pas autour de la Terre.",
+        "player_level": "Curiosité"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Personnage historique plutôt que définition astronomique",
+        "topic_simplified": true,
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "photosynthese-energie-lumineuse",
+      "interaction_slug": "photosynthese-reactifs-qcm",
+      "interaction_id": "101c14bd-f0fc-48ca-8629-7089c658cd05",
+      "type": "qcm",
+      "base": {
+        "prompt": "De quoi une plante verte se sert-elle pour fabriquer des sucres grâce à la photosynthèse ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "De lumière, de dioxyde de carbone et d’eau"
+            },
+            {
+              "id": "b",
+              "label": "De lumière, d’oxygène et de sel"
+            },
+            {
+              "id": "c",
+              "label": "De chaleur, de dioxyde de carbone et de sable"
+            },
+            {
+              "id": "d",
+              "label": "D’eau, d’oxygène et de chaleur"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "De lumière, de dioxyde de carbone et d’eau. L’énergie lumineuse permet de produire de la matière organique."
+      },
+      "proposed": {
+        "prompt": "Grâce à la lumière, les plantes fabriquent des sucres. Quels ingrédients utilisent-elles notamment ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "De l’eau et du dioxyde de carbone"
+            },
+            {
+              "id": "b",
+              "label": "De l’eau et de l’oxygène"
+            },
+            {
+              "id": "c",
+              "label": "De l’oxygène et de l’azote"
+            },
+            {
+              "id": "d",
+              "label": "De l’eau et du sel uniquement"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "La photosynthèse utilise l’eau, le dioxyde de carbone et l’énergie lumineuse pour fabriquer de la matière organique.",
+        "player_level": "Curiosité"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Relie une connaissance scolaire à la vie des plantes",
+        "topic_simplified": true,
+        "answer_target_changed": true,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "bacteries-virus-differences",
+      "interaction_slug": "bacteries-virus-differences-qcm",
+      "interaction_id": "feb4c17e-f357-47ff-8c03-2e024fa8f32d",
+      "type": "qcm",
+      "base": {
+        "prompt": "Un virus ne peut pas produire seul de nouveaux virus. De quoi a-t-il besoin pour se multiplier ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "D’une cellule hôte"
+            },
+            {
+              "id": "b",
+              "label": "D’une cellule morte sans activité"
+            },
+            {
+              "id": "c",
+              "label": "D’un globule rouge pour tous les virus"
+            },
+            {
+              "id": "d",
+              "label": "D’une autre particule virale seule"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "D’une cellule hôte. Il utilise les ressources et la machinerie de la cellule qu’il infecte."
+      },
+      "proposed": {
+        "prompt": "Les antibiotiques servent à traiter certaines infections. Contre quoi agissent-ils ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Des bactéries"
+            },
+            {
+              "id": "b",
+              "label": "Des virus"
+            },
+            {
+              "id": "c",
+              "label": "Des allergies"
+            },
+            {
+              "id": "d",
+              "label": "Des cellules humaines saines"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Les antibiotiques agissent sur les bactéries. Ils ne soignent pas les infections virales comme la grippe.",
+        "player_level": "Découverte"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Repère de santé courante, cible changée sans conseil individuel",
+        "topic_simplified": true,
+        "answer_target_changed": true,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
     {
       "domain": "Sciences",
       "node_slug": "effet-serre-naturel-renforce",
@@ -38,37 +399,38 @@
         "explanation": "L’effet de serre. Certains gaz absorbent et réémettent une partie du rayonnement infrarouge terrestre."
       },
       "proposed": {
-        "prompt": "Sans certains gaz de l'atmosphère, la Terre serait beaucoup plus froide. Quel phénomène naturel explique cet écart ?",
+        "prompt": "Quel phénomène naturel aide à maintenir la surface de la Terre suffisamment chaude ?",
         "public_payload": {
           "options": [
             {
               "id": "a",
-              "label": "La réfraction de la lumière"
+              "label": "La couche d’ozone"
             },
             {
               "id": "b",
-              "label": "Les marées océaniques"
+              "label": "Les marées"
             },
             {
               "id": "c",
-              "label": "L'évaporation des sols"
+              "label": "Le champ magnétique terrestre"
             },
             {
               "id": "d",
-              "label": "L'effet de serre"
+              "label": "L’effet de serre"
             }
           ]
         },
         "solution_payload": {
           "correct_option_id": "d"
         },
-        "explanation": "L'effet de serre retient une partie du rayonnement infrarouge émis par la Terre. Il existe naturellement et est renforcé par les émissions humaines.",
+        "explanation": "Certains gaz de l’atmosphère retiennent une partie du rayonnement infrarouge : c’est l’effet de serre naturel.",
         "player_level": "Découverte"
       },
       "review": {
         "status": "A_VALIDER",
         "priority": "P1",
-        "reason": "Part d'une conséquence concrète plutôt que d'une définition ; relecture scientifique des distracteurs souhaitée.",
+        "reason": "Notion climatique essentielle sans mécanisme compliqué",
+        "topic_simplified": true,
         "answer_target_changed": false,
         "truth_value_changed": false,
         "source_check_required": true,
@@ -77,140 +439,70 @@
     },
     {
       "domain": "Sciences",
-      "node_slug": "entropie-seconde-loi-thermodynamique",
-      "interaction_slug": "entropie-seconde-loi-qcm",
-      "interaction_id": "dcadc092-f3b7-4c40-8174-f4495b0bd94f",
+      "node_slug": "adn-genes-chromosomes",
+      "interaction_slug": "adn-genes-chromosomes-qcm",
+      "interaction_id": "16d9c9a6-73f9-4504-8004-5dfff9b2aac3",
       "type": "qcm",
       "base": {
-        "prompt": "Un système est isolé : il n’échange ni matière ni énergie avec l’extérieur. Selon le deuxième principe, que peut faire son entropie totale ?",
+        "prompt": "Quelle molécule peut-on analyser dans un échantillon de salive pour étudier des liens de parenté ?",
         "public_payload": {
           "options": [
             {
               "id": "a",
-              "label": "Augmenter ou rester constante"
+              "label": "L’ATP"
             },
             {
               "id": "b",
-              "label": "Diminuer au cours de toute transformation"
+              "label": "L’ADN"
             },
             {
               "id": "c",
-              "label": "Revenir à zéro après chaque transformation"
+              "label": "Le glucose"
             },
             {
               "id": "d",
-              "label": "Suivre uniquement les variations de température"
+              "label": "La chlorophylle"
             }
           ]
         },
         "solution_payload": {
-          "correct_option_id": "a"
+          "correct_option_id": "b"
         },
-        "explanation": "Augmenter ou rester constante. Elle augmente lors d’une transformation irréversible ; elle reste constante dans la limite réversible idéale."
+        "explanation": "L’ADN. Ses séquences portent des informations génétiques transmises entre générations."
       },
       "proposed": {
-        "prompt": "Dans une pièce fermée, un parfum se diffuse peu à peu dans l'air. Quelle évolution observe-t-on ?",
+        "prompt": "Quelle molécule contient une grande partie de nos informations héréditaires ?",
         "public_payload": {
           "options": [
             {
               "id": "a",
-              "label": "Les molécules se dispersent davantage dans la pièce"
+              "label": "La chlorophylle"
             },
             {
               "id": "b",
-              "label": "Les molécules se regroupent spontanément dans un seul coin"
+              "label": "L’ADN"
             },
             {
               "id": "c",
-              "label": "Les molécules restent concentrées près du flacon"
+              "label": "Le glucose"
             },
             {
               "id": "d",
-              "label": "Les molécules se transforment en oxygène"
+              "label": "L’adrénaline"
             }
           ]
         },
         "solution_payload": {
-          "correct_option_id": "a"
+          "correct_option_id": "b"
         },
-        "explanation": "Le parfum se disperse progressivement. Cette tendance vers un mélange plus étendu peut illustrer une évolution vers une entropie plus élevée.",
-        "player_level": "Curiosité"
-      },
-      "review": {
-        "status": "A_VALIDER",
-        "priority": "P0_RECONSIDER_TOPIC",
-        "reason": "CHANGEMENT DE CIBLE : remplace une question de thermodynamique très spécialisée par une observation concrète. Distracteurs encore faibles : sujet candidat à remplacement après test.",
-        "answer_target_changed": true,
-        "truth_value_changed": false,
-        "source_check_required": true,
-        "scoring_check_required": true
-      }
-    },
-    {
-      "domain": "Sciences",
-      "node_slug": "selection-naturelle-evolution",
-      "interaction_slug": "selection-naturelle-evolution-qcm",
-      "interaction_id": "80445382-0b81-44b1-9f28-6a5a06db310c",
-      "type": "qcm",
-      "base": {
-        "prompt": "Dans une petite population, certaines versions de gènes deviennent plus fréquentes par simple hasard. Quel phénomène est à l’œuvre ?",
-        "public_payload": {
-          "options": [
-            {
-              "id": "a",
-              "label": "La dérive génétique"
-            },
-            {
-              "id": "b",
-              "label": "La sélection naturelle"
-            },
-            {
-              "id": "c",
-              "label": "La sélection artificielle"
-            },
-            {
-              "id": "d",
-              "label": "La photosynthèse"
-            }
-          ]
-        },
-        "solution_payload": {
-          "correct_option_id": "a"
-        },
-        "explanation": "La dérive génétique. Elle peut modifier une population sans que ces versions apportent un avantage."
-      },
-      "proposed": {
-        "prompt": "Dans une petite population, une variante génétique devient courante par hasard, sans avantage particulier. Comment nomme-t-on ce phénomène ?",
-        "public_payload": {
-          "options": [
-            {
-              "id": "a",
-              "label": "La dérive génétique"
-            },
-            {
-              "id": "b",
-              "label": "La sélection naturelle"
-            },
-            {
-              "id": "c",
-              "label": "Une adaptation imposée par le climat"
-            },
-            {
-              "id": "d",
-              "label": "La sélection artificielle"
-            }
-          ]
-        },
-        "solution_payload": {
-          "correct_option_id": "a"
-        },
-        "explanation": "La dérive génétique modifie au hasard la fréquence de certaines variantes dans une population, notamment lorsqu'elle est petite.",
-        "player_level": "Exploration"
+        "explanation": "L’ADN porte l’information génétique. On peut notamment l’étudier pour établir des liens de parenté.",
+        "player_level": "Découverte"
       },
       "review": {
         "status": "A_VALIDER",
         "priority": "P1",
-        "reason": "Différencie réellement hasard et sélection, avec contexte suffisant pour une connaissance moins connue.",
+        "reason": "Terme connu et correction utile",
+        "topic_simplified": true,
         "answer_target_changed": false,
         "truth_value_changed": false,
         "source_check_required": true,
@@ -219,240 +511,66 @@
     },
     {
       "domain": "Sciences",
-      "node_slug": "thermodynamique-premier-second-principe",
-      "interaction_slug": "thermodynamique-premier-second-principe-reponse-courte",
-      "interaction_id": "ad4f148c-4463-4207-b485-e5f265d15bca",
-      "type": "short_answer",
-      "base": {
-        "prompt": "Comment appelle-t-on l’énergie associée aux mouvements et aux interactions microscopiques des particules d’un gaz ?",
-        "public_payload": {},
-        "solution_payload": {
-          "answer_kind": "term",
-          "accepted_answers": [
-            "Énergie interne",
-            "L'énergie interne"
-          ]
-        },
-        "explanation": "L’énergie interne. Elle peut changer lorsque le gaz échange de la chaleur ou du travail avec l’extérieur."
-      },
-      "proposed": {
-        "prompt": "Quand on chauffe un gaz, ses particules s'agitent davantage. Comment s'appelle l'énergie liée à leurs mouvements et interactions ?",
-        "public_payload": {},
-        "solution_payload": {
-          "answer_kind": "term",
-          "accepted_answers": [
-            "Énergie interne",
-            "L'énergie interne"
-          ]
-        },
-        "explanation": "C'est l'énergie interne. Elle tient compte des mouvements et interactions microscopiques des particules du gaz.",
-        "player_level": "Exploration"
-      },
-      "review": {
-        "status": "A_VALIDER",
-        "priority": "P1",
-        "reason": "Introduit le terme technique par un phénomène observable ; vérifier que « chaleur » n'est pas considérée comme une réponse acceptable.",
-        "answer_target_changed": false,
-        "truth_value_changed": false,
-        "source_check_required": true,
-        "scoring_check_required": true
-      }
-    },
-    {
-      "domain": "Sciences",
-      "node_slug": "catalyseur-voie-reactionnelle-alternative",
-      "interaction_slug": "catalyseur-voie-reactionnelle-alternative-short",
-      "interaction_id": "06334d40-23ab-4cb2-8c6c-3d585e62decf",
-      "type": "short_answer",
-      "base": {
-        "prompt": "Comment appelle-t-on une substance qui accélère une réaction chimique sans être consommée à la fin ?",
-        "public_payload": {},
-        "solution_payload": {
-          "accepted_answers": [
-            "catalyseur",
-            "un catalyseur",
-            "catalyseurs",
-            "un agent catalytique"
-          ]
-        },
-        "explanation": "C’est un catalyseur : il aide la réaction à se produire plus vite et peut être réutilisé."
-      },
-      "proposed": {
-        "prompt": "Une substance accélère une réaction chimique et se retrouve disponible à la fin. Comment appelle-t-on cette substance ?",
-        "public_payload": {},
-        "solution_payload": {
-          "accepted_answers": [
-            "catalyseur",
-            "un catalyseur",
-            "catalyseurs",
-            "un agent catalytique"
-          ]
-        },
-        "explanation": "Un catalyseur accélère la réaction sans être consommé globalement : il peut participer à des étapes intermédiaires avant d'être régénéré.",
-        "player_level": "Curiosité"
-      },
-      "review": {
-        "status": "A_VALIDER",
-        "priority": "P1",
-        "reason": "Question simple sur la fonction plutôt que sur une « voie réactionnelle » abstruse.",
-        "answer_target_changed": false,
-        "truth_value_changed": false,
-        "source_check_required": true,
-        "scoring_check_required": true
-      }
-    },
-    {
-      "domain": "Sciences",
-      "node_slug": "microbiome-humain-ecosysteme",
-      "interaction_slug": "microbiome-humain-ecosysteme-reponse-courte",
-      "interaction_id": "4c9f8aed-9f3b-44b4-aedd-0f710f65db4e",
-      "type": "short_answer",
-      "base": {
-        "prompt": "Nous n’hébergeons pas des microbes uniquement dans l’intestin : la peau possède aussi sa communauté. Quel terme désigne une telle communauté de micro-organismes ?",
-        "public_payload": {},
-        "solution_payload": {
-          "answer_kind": "term",
-          "accepted_answers": [
-            "Microbiote",
-            "le microbiote",
-            "un microbiote",
-            "microbiote cutané",
-            "le microbiote cutané",
-            "flore microbienne",
-            "la flore microbienne"
-          ]
-        },
-        "explanation": "Un microbiote. Chaque milieu peut abriter sa propre communauté."
-      },
-      "proposed": {
-        "prompt": "Notre peau abrite toute une communauté de bactéries, de champignons et d'autres micro-organismes. Quel nom donne-t-on à cette communauté ?",
-        "public_payload": {},
-        "solution_payload": {
-          "answer_kind": "term",
-          "accepted_answers": [
-            "Microbiote",
-            "le microbiote",
-            "un microbiote",
-            "microbiote cutané",
-            "le microbiote cutané",
-            "flore microbienne",
-            "la flore microbienne"
-          ]
-        },
-        "explanation": "Un microbiote est un ensemble de micro-organismes vivant dans un milieu donné. Il en existe sur la peau, dans la bouche et dans l'intestin.",
-        "player_level": "Curiosité"
-      },
-      "review": {
-        "status": "A_VALIDER",
-        "priority": "P1",
-        "reason": "Explique la réalité avant de demander le terme ; supprimer l'amalgame possible microbiote/microbiome.",
-        "answer_target_changed": false,
-        "truth_value_changed": false,
-        "source_check_required": true,
-        "scoring_check_required": true
-      }
-    },
-    {
-      "domain": "Sciences",
-      "node_slug": "osmose-membrane-semi-permeable",
-      "interaction_slug": "osmose-membrane-semi-permeable-reponse-courte",
-      "interaction_id": "fe022c98-474c-469b-a6ec-311dad5333e5",
-      "type": "short_answer",
-      "base": {
-        "prompt": "Une membrane laisse passer l’eau mais retient le sucre. Quel phénomène explique le transfert net d’eau entre deux solutions de concentrations différentes, à pression égale ?",
-        "public_payload": {},
-        "solution_payload": {
-          "answer_kind": "term",
-          "accepted_answers": [
-            "Osmose",
-            "l’osmose"
-          ]
-        },
-        "explanation": "L’osmose. L’eau tend à aller vers la solution la plus concentrée en sucre, jusqu’à ce que les contraintes du système équilibrent le transfert."
-      },
-      "proposed": {
-        "prompt": "Un raisin sec gonfle quand on le met dans l'eau. Quel phénomène fait entrer de l'eau à travers les membranes de ses cellules ?",
-        "public_payload": {},
-        "solution_payload": {
-          "answer_kind": "term",
-          "accepted_answers": [
-            "Osmose",
-            "l’osmose"
-          ]
-        },
-        "explanation": "L'osmose est le passage net de l'eau à travers une membrane qui ne laisse pas traverser tous les solutés, sous l'effet d'une différence de concentration.",
-        "player_level": "Curiosité"
-      },
-      "review": {
-        "status": "A_VALIDER",
-        "priority": "P1",
-        "reason": "Exemple domestique mémorable ; faire vérifier les conditions scientifiques du raisin et de ses membranes.",
-        "answer_target_changed": false,
-        "truth_value_changed": false,
-        "source_check_required": true,
-        "scoring_check_required": true
-      }
-    },
-    {
-      "domain": "Sciences",
-      "node_slug": "thermodynamique-premier-second-principe",
-      "interaction_slug": "thermodynamique-premier-second-principe-vrai-faux",
-      "interaction_id": "b26aeae8-965a-41a9-90dc-23d72b85d8c9",
+      "node_slug": "lumiere-refraction-reflexion",
+      "interaction_slug": "lumiere-refraction-reflexion-vrai-faux",
+      "interaction_id": "958d7679-0a01-4c91-acad-dc48727bb730",
       "type": "true_false",
       "base": {
-        "prompt": "Un gaz qui pousse un piston reçoit forcément de l’énergie de ce piston.",
-        "public_payload": {},
-        "solution_payload": {
-          "value": false
-        },
-        "explanation": "Faux. Quand le gaz fournit du travail au piston, il lui transfère de l’énergie ; ce transfert sort du gaz."
-      },
-      "proposed": {
-        "prompt": "Quand un gaz pousse un piston vers l'extérieur, c'est le piston qui fournit le travail mécanique au gaz.",
-        "public_payload": {},
-        "solution_payload": {
-          "value": false
-        },
-        "explanation": "Faux. Le gaz exerce une force et fournit du travail au piston ; il lui transfère ainsi de l'énergie mécanique.",
-        "player_level": "Exploration"
-      },
-      "review": {
-        "status": "A_VALIDER",
-        "priority": "P1",
-        "reason": "Écarte le faux artificiel « forcément » : ici la direction du transfert est le savoir testé.",
-        "answer_target_changed": false,
-        "truth_value_changed": false,
-        "source_check_required": true,
-        "scoring_check_required": true
-      }
-    },
-    {
-      "domain": "Sciences",
-      "node_slug": "microbiome-humain-ecosysteme",
-      "interaction_slug": "microbiome-humain-ecosysteme-vrai-faux",
-      "interaction_id": "47942d9e-ac96-4f91-b341-26ab340c9e67",
-      "type": "true_false",
-      "base": {
-        "prompt": "Dans toutes les publications, les mots « microbiote » et « microbiome » ont une définition parfaitement identique.",
-        "public_payload": {},
-        "solution_payload": {
-          "value": false
-        },
-        "explanation": "Faux. Le microbiote désigne la communauté de micro-organismes ; le microbiome peut désigner leurs génomes ou un ensemble plus large selon les définitions."
-      },
-      "proposed": {
-        "prompt": "La peau et l'intestin abritent des communautés de micro-organismes différentes.",
+        "prompt": "Une paille plongée dans l’eau peut paraître cassée à cause du changement de direction de la lumière entre l’eau et l’air.",
         "public_payload": {},
         "solution_payload": {
           "value": true
         },
-        "explanation": "Vrai. Chaque milieu héberge un microbiote qui lui est propre ; le microbiote ne se limite pas à l'intestin.",
+        "explanation": "Vrai. Ce changement de direction s’appelle la réfraction."
+      },
+      "proposed": {
+        "prompt": "Une paille dans un verre d’eau peut paraître tordue à cause de la lumière.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "La lumière change de direction entre l’eau et l’air : c’est la réfraction.",
         "player_level": "Découverte"
       },
       "review": {
         "status": "A_VALIDER",
         "priority": "P1",
-        "reason": "Test simple et utile ; verdict proposé inversé par rapport à l'ancienne distinction terminologique.",
+        "reason": "Observation du quotidien plutôt qu'une définition",
+        "topic_simplified": true,
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "antibiotiques-resistance-selection",
+      "interaction_slug": "antibiotiques-resistance-selection-vrai-faux",
+      "interaction_id": "201a01f5-65b7-4401-8e7a-7106b4da4666",
+      "type": "true_false",
+      "base": {
+        "prompt": "Un antibiotique peut favoriser les bactéries résistantes en éliminant des bactéries sensibles.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Il exerce une pression de sélection : les bactéries résistantes peuvent alors prendre davantage de place."
+      },
+      "proposed": {
+        "prompt": "Les antibiotiques permettent de soigner directement la grippe, qui est causée par un virus.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "La grippe est une infection virale. Les antibiotiques traitent certaines infections bactériennes, pas les virus.",
+        "player_level": "Découverte"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Fait concret qui distingue bactéries et virus",
+        "topic_simplified": true,
         "answer_target_changed": false,
         "truth_value_changed": true,
         "source_check_required": true,
@@ -461,33 +579,72 @@
     },
     {
       "domain": "Sciences",
-      "node_slug": "effet-doppler-frequence-onde",
-      "interaction_slug": "effet-doppler-frequence-onde-vrai-faux",
-      "interaction_id": "808f79f4-0565-47f4-9e7c-58442ffc5bb5",
-      "type": "true_false",
+      "node_slug": "acides-bases-ph-echelle",
+      "interaction_slug": "acides-bases-ph-echelle-qcm",
+      "interaction_id": "591931a8-2bef-4dda-a5b6-6cfae9982db8",
+      "type": "qcm",
       "base": {
-        "prompt": "Si une source sonore et un observateur restent immobiles dans l’air au repos, leur mouvement relatif produit un effet Doppler.",
-        "public_payload": {},
-        "solution_payload": {
-          "value": false
+        "prompt": "Quel indicateur permet de comparer l’acidité d’un jus de citron et celle de l’eau ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le pH"
+            },
+            {
+              "id": "b",
+              "label": "La masse volumique"
+            },
+            {
+              "id": "c",
+              "label": "La température"
+            },
+            {
+              "id": "d",
+              "label": "La conductivité seule"
+            }
+          ]
         },
-        "explanation": "Faux. Dans ce cas, il n’y a pas de mouvement relatif susceptible de produire ce décalage de fréquence."
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Le pH. À température identique, un pH plus bas correspond à une solution plus acide."
       },
       "proposed": {
-        "prompt": "Le son d'une sirène paraît plus aigu quand l'ambulance approche, puis plus grave quand elle s'éloigne.",
-        "public_payload": {},
-        "solution_payload": {
-          "value": true
+        "prompt": "Pour comparer l’acidité d’un jus de citron et de l’eau, quelle mesure utilise-t-on ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le pH"
+            },
+            {
+              "id": "b",
+              "label": "La température"
+            },
+            {
+              "id": "c",
+              "label": "La salinité"
+            },
+            {
+              "id": "d",
+              "label": "La masse volumique"
+            }
+          ]
         },
-        "explanation": "Vrai. L'effet Doppler change la fréquence perçue lorsque la source sonore se déplace par rapport à l'observateur.",
-        "player_level": "Découverte"
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Le pH aide à comparer l’acidité : plus il est bas, plus une solution aqueuse est acide.",
+        "player_level": "Curiosité"
       },
       "review": {
         "status": "A_VALIDER",
         "priority": "P1",
-        "reason": "Phénomène reconnaissable dans la vie quotidienne, au lieu d'un piège sur l'absence de mouvement.",
+        "reason": "Un exemple alimentaire pour introduire une mesure simple",
+        "topic_simplified": true,
         "answer_target_changed": false,
-        "truth_value_changed": true,
+        "truth_value_changed": false,
         "source_check_required": true,
         "scoring_check_required": true
       }
