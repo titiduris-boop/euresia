@@ -115,7 +115,7 @@ assert.equal(all.length, 70);
 assert.deepEqual(types, { qcm: 50, short_answer: 4, true_false: 16 });
 assert.equal(seenNodes.size, 70, "70 distinct knowledge topics");
 const answerExamples = new Map([
-  ["bastille-short","bastille"],
+  ["premieres-villes-ecriture-mesopotamie-reponse-courte","tigre"],
   ["mur-berlin-mois-short","novembre"],
   ["nil-pays-embouchure-short","égypte"],
   ["jeux-olympiques-antiques-olympie-short","quatre ans"],
