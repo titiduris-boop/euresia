@@ -1,6 +1,6 @@
 # Culture G V3 — Rapport de chantier, première séquence
 
-14 octobre 2026. **Chantier incomplet : 597/900 interactions examinées, 303 restantes.** Ce rapport constitue un point de reprise, pas un audit final ni une validation de publication.
+14 octobre 2026. **Chantier incomplet : 627/900 interactions examinées, 273 restantes.** Ce rapport constitue un point de reprise, pas un audit final ni une validation de publication.
 
 ## Base et périmètre
 
@@ -139,11 +139,17 @@ La réponse libre exigeant deux institutions européennes reçoit une propositio
 
 Tests V3, qualité V2 et espaces Git réussis après le lot. Les 20 arbitrages initiaux ne sont pas modifiés et aucun service hébergé n’est utilisé.
 
+Le lot 021 ajoute 30 interactions : **627/900 examinées**, 273 restantes. Il distingue corruption et argent seul, déconcentration et transfert aux collectivités, représentation et participation entre les élections, coutume juridique et simple courtoisie, jugement de culpabilité et légalité de la détention. Paris remplace une nouvelle demande de l’ONU déjà citée ; la CIJ remplace un numéro d’article ; les Länder et la primauté du droit fédéral complètent l’exemple allemand. Le droit de contester un permis est replacé parmi des juridictions françaises réelles.
+
+Une proposition de remplacement complet vise `droits-fondamentaux-conventions`, qui répétait 1948 dans deux formats et doublonnait la fiche DUDH. Les trois interactions proposent désormais la Convention relative aux droits de l’enfant, avec correspondance vers `convention-droits-enfant-1989` : intérêt supérieur, parole de l’enfant capable de discernement, limite de 18 ans avec exception légale explicite. Les trois entrées restent `A_ARBITRER`. Aucun acquis ne doit être transféré vers cette connaissance nouvelle et aucun UUID historique n’est modifié.
+
+UNICEF, Transparency International, Conseil de l’Europe, Cornell, ONU, Bundestag et Assemblée nationale documentent les passages concernés ; les accès partiels ou refusés sont distingués. Restent notamment à étayer le statut détaillé de la DUDH et le cas précis du refus de permis ; l’angle électoral de la réponse courte sur la démocratie conserve une réserve de recouvrement. Les variantes, dont les âges avec ou sans unité, passent le correcteur réel. Tests V3, qualité V2 et espaces Git réussis après ce lot ; les 20 arbitrages initiaux restent ouverts.
+
 ## Reprise exacte
 
-État courant généré à partir des lots : **597/900**, 303 restantes, 70 à arbitrer. Il reste **0 interactions Histoire**, puis 303 dans les autres domaines. Les comptes des séquences historiques ci-dessus restent des photographies datées.
+État courant généré à partir des lots : **627/900**, 273 restantes, 76 à arbitrer. Il reste **0 interactions Histoire**, puis 273 dans les autres domaines. Les comptes des séquences historiques ci-dessus restent des photographies datées.
 
-Sélectionner les entrées `A_EXAMINER` dans `INVENTAIRE_REFONTE_900.json`. Ne pas recommencer les UUID ayant déjà une proposition. Prochain lot proposé dans l’ordre de mission (30 interactions encore non examinées) : `corruption-transparence-integrite-publique`, `decentralisation-deconcentration`, `declaration-universelle-droits-homme`, `democratie-representative-principes`, `droit-international-traite-coutume`, `droits-fondamentaux-conventions`, `etat-de-droit-principes`, `etat-unitaire-etat-federal`, `gouvernement-politique-nation-article-20`, `habeas-corpus-controle-detention`, `justice-judiciaire-administrative`. Les sources et les originaux devront être lus avant de compter ce lot.
+Sélectionner les entrées `A_EXAMINER` dans `INVENTAIRE_REFONTE_900.json`. Ne pas recommencer les UUID ayant déjà une proposition. Prochain lot proposé dans l’ordre de mission (30 interactions encore non examinées) : `liberte-presse-pluralisme`, `lobbying-representation-interets`, `mediation-arbitrage-justice`, `motion-censure-assemblee-nationale`, `navette-parlementaire`, `parlement-bicamerisme`, `parlement-europeen-election-directe`, `parlement-francais-deux-chambres`, `partis-politiques-fonctions`, `premier-ministre-dirige-action-gouvernement`, `qpc-article-61-1`. Les sources et les originaux devront être lus avant de compter ce lot.
 
 Les anciens arbitrages ne sont pas approuvés automatiquement. Les conflits de sources, réponses libres et doublons demeurent à examiner ; toute nouvelle décision doit être tracée explicitement. Résoudre les recouvrements entre les deux Gutenberg, les deux routes de la soie et les deux Réformes par des angles différents ou une correspondance de remplacement.
 
