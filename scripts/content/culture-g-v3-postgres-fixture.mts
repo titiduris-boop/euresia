@@ -46,6 +46,46 @@ export async function testV3Postgres(h:Harness) {
     insert into public.interaction_solutions(interaction_id,solution_payload,explanation)
       select r.interaction_id,r.base->'solution_payload',r.base->>'explanation'
       from jsonb_to_recordset(${quote(inventory.entries)}) as r(interaction_id uuid,base jsonb);`);
+  // Exercise the exact production-candidate DDL against a separate PostgreSQL clone
+  // populated with the 900 canonical V2 fixture interactions. No hosted credentials.
+  const productionClone = `euresia_v3_prod_clone_${process.pid}`;
+  await h.docker(['exec',h.name,'createdb','-U','postgres','-T',db,productionClone]);
+  const originalRelease='culture-g-v2-f67f6a8af8591ee4';
+  const seedClone = `
+    insert into public.content_releases_v2(id,manifest_sha256)
+      values ('${originalRelease}',repeat('a',64)),('v3-production-clone-history',repeat('b',64));
+    insert into public.interaction_versions_v2
+      (release_id,interaction_id,knowledge_node_id,interaction_type,base_difficulty,prompt,public_payload,solution_payload,explanation)
+      select rel.id,i.id,i.knowledge_node_id,i.interaction_type,i.base_difficulty,i.prompt,i.public_payload,s.solution_payload,s.explanation
+      from public.interactions i join public.interaction_solutions s on s.interaction_id=i.id
+        join public.knowledge_nodes n on n.id=i.knowledge_node_id
+        join public.chapters c on c.id=n.chapter_id
+        cross join (values ('${originalRelease}'),('v3-production-clone-history')) rel(id)
+      where c.slug='v3-canonical-fixture';
+    update public.content_activation_v2 set release_id='${originalRelease}',requires_versioned_writes=true where singleton;
+  `;
+  await h.sql(seedClone,productionClone);
+  const cloneCount=await h.sql('select count(*) from public.interaction_versions_v2',productionClone);
+  assert.ok(Number(cloneCount)>=1800,'Production-candidate fixture must contain at least 1800 immutable versions');
+  const cloneHistory=await h.sql(`select md5(jsonb_agg(to_jsonb(x) order by release_id,interaction_id)::text)
+    from public.interaction_versions_v2 x`,productionClone);
+  const cloneAttempts=await h.sql(`select coalesce(md5(jsonb_agg(to_jsonb(x) order by id)::text),'empty')
+    from public.attempts x`,productionClone);
+  await h.docker(['exec',h.name,'psql','-U','postgres','-d',productionClone,'-X','-v','ON_ERROR_STOP=1',
+    '-f','/workspace/scripts/sql/culture-g-v3-production-candidate.sql']);
+  assert.equal(await h.sql("select to_regnamespace('culture_g_v3_staging') is not null",productionClone),'t');
+  assert.equal(await h.sql('select count(*) from culture_g_v3_staging.releases',productionClone),'0',
+    'Production DDL must not import or activate content');
+  assert.equal(await h.sql("select release_id from public.content_activation_v2 where singleton",productionClone),
+    originalRelease,'Production DDL must leave V2 active');
+  assert.equal(await h.sql(`select md5(jsonb_agg(to_jsonb(x) order by release_id,interaction_id)::text)
+    from public.interaction_versions_v2 x`,productionClone),cloneHistory,'All historical versions remain unchanged');
+  assert.equal(await h.sql(`select coalesce(md5(jsonb_agg(to_jsonb(x) order by id)::text),'empty')
+    from public.attempts x`,productionClone),cloneAttempts,'All historical attempts remain unchanged');
+  assert.equal(await h.sql("select count(*) from public.selection_interactions_v3",productionClone),'900');
+  for(const browser of ['anon','authenticated'])
+    await assert.rejects(h.sql(`set role ${browser}; select * from public.selection_solutions_v3`,productionClone),/permission denied/);
+  console.log('PASS V3 production-candidate DDL on isolated PostgreSQL clone: 1800+ versions, V2 active, private solutions denied, histories unchanged.');
   // Every public table, including scoring/history/session/social tables, must remain byte-equivalent.
   const snapshot=()=>sql(`select jsonb_object_agg(table_name,digest) from (
     select tablename table_name,(xpath('/row/d/text()',query_to_xml(format(
