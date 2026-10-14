@@ -1,6 +1,6 @@
 # Culture G V3 — Rapport de chantier, première séquence
 
-14 octobre 2026. **Chantier incomplet : 809/900 interactions examinées, 91 restantes.** Ce rapport constitue un point de reprise, pas un audit final ni une validation de publication.
+14 octobre 2026. **Chantier incomplet : 840/900 interactions examinées, 60 restantes.** Ce rapport constitue un point de reprise, pas un audit final ni une validation de publication.
 
 ## Base et périmètre
 
@@ -171,11 +171,17 @@ Le lot 027 ajoute 30 interactions : **809/900 examinées**, 91 restantes. **Éco
 
 Le Sport commence avec 14 interactions : tour de piste, relais, tir avant la sirène, rebond offensif, invention du basket et passeport biologique. L’édition FIBA 2024 est explicitement citée ; les articles 29.1.1 et 29.2.7 sont vérifiés dans le règlement. Les questions sur la charge ne prescrivent pas de programme individuel et ne promettent pas de supprimer le risque de blessure. La formule initiale « récupération compte autant » est retirée, faute de comparaison quantitative justifiable. Les composantes de la charge sont recoupées dans le consensus CIO. Tests V3, qualité V2 et espaces Git passent après le lot ; les arbitrages initiaux restent ouverts.
 
+Le lot 028 ajoute 31 interactions : **840/900 examinées**, 60 restantes, toutes en Sport. Les classements du Tour distinguent temps, points et grimpeur ; l’antidopage distingue organisme, contrôles hors compétition et autorisation thérapeutique. Les filières énergétiques restent simultanées, et puissance, travail et durée ne sont pas confondus. Le nom de Fosbury n’est plus à recopier depuis l’énoncé du Fosbury Flop. Le goalball explore ballon sonore, équité des masques et effectif.
+
+Les trois répétitions sur la récupération de la fiche `entrainement-surcharge-recuperation` sont proposées au remplacement par `jeux-hiver-chamonix-disciplines-glace` : Chamonix, calendrier de 1924 et curling. Les trois correspondances restent `A_ARBITRER` et n’autorisent aucun transfert d’acquis. La prévention de charge et le sommeil continuent à porter la récupération ailleurs dans le catalogue.
+
+La mesure d’impact des grands événements distingue activité additionnelle, déplacement de visiteurs et héritage durable, d’après OCDE et comité olympique japonais. Les sources sportives, sanitaires et institutionnelles sont tracées par interaction avec leurs limites d’accès. Les 31 propositions passent le correcteur, le catalogue V3, les contrôles qualité V2 et les espaces Git. Aucun service hébergé, contenu historique ou moteur de progression n’est modifié.
+
 ## Reprise exacte
 
-État courant généré à partir des lots : **809/900**, 91 restantes, 92 à arbitrer. Il reste **0 interactions Histoire**, puis 91 dans les autres domaines. Les comptes des séquences historiques ci-dessus restent des photographies datées.
+État courant généré à partir des lots : **840/900**, 60 restantes, 95 à arbitrer. Il reste **0 interactions Histoire**, puis 60 dans les autres domaines. Les comptes des séquences historiques ci-dessus restent des photographies datées.
 
-Sélectionner les entrées `A_EXAMINER` dans `INVENTAIRE_REFONTE_900.json`. Ne pas recommencer les UUID ayant déjà une proposition. Prochain lot proposé dans l’ordre de mission (31 interactions encore non examinées) : `cyclisme-tour-etapes-maillot`, `dopage-sport-controles`, `endurance-aerobie-anaerobie`, `entrainement-surcharge-recuperation`, `esport-definition-structures`, `force-puissance-vitesse`, `fosbury-flop-saut-hauteur`, `frequence-cardiaque-zones-effort`, `goalball-ballon-sonore-masque`, `grands-evenements-sport-impact`, `histoire-football-regles`, `jeux-olympiques-antiques-olympie`. Les sources et les originaux devront être lus avant de compter ce lot.
+Sélectionner les entrées `A_EXAMINER` dans `INVENTAIRE_REFONTE_900.json`. Ne pas recommencer les UUID ayant déjà une proposition. Prochain lot proposé dans l’ordre de mission (31 interactions encore non examinées) : `jeux-olympiques-histoire-symboles`, `judo-kano-education-sport-moderne`, `maillot-jaune-tour-france`, `marathon-distance-42195`, `natation-nages-reglementation`, `origines-jeux-paralympiques-stoke-mandeville-rome`, `paralympiques-origines-classification`, `participation-femmes-jeux-olympiques-paris-1900`, `performance-mesure-records`, `premiers-jeux-olympiques-modernes-athenes-1896`, `quatre-nages-individuel-ordre`, `recuperation-sommeil-performance`. Les sources et les originaux devront être lus avant de compter ce lot.
 
 Les anciens arbitrages ne sont pas approuvés automatiquement. Les conflits de sources, réponses libres et doublons demeurent à examiner ; toute nouvelle décision doit être tracée explicitement. Résoudre les recouvrements entre les deux Gutenberg, les deux routes de la soie et les deux Réformes par des angles différents ou une correspondance de remplacement.
 
