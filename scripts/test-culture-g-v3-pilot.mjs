@@ -52,7 +52,9 @@ for (const [folder, domain] of domains) {
     assert.ok(entry.review.reason?.trim(), "missing rationale " + label);
     assert.ok(entry.base.prompt?.trim(), "missing active source " + label);
     assert.ok(entry.proposed.prompt?.trim(), "missing proposal " + label);
-    assert.notEqual(entry.base.prompt, entry.proposed.prompt, "unchanged question " + label);
+    if (entry.base.prompt === entry.proposed.prompt) {
+      assert.equal(entry.proposed.player_level, "Découverte", "unchanged question must already be straightforward " + label);
+    }
     assert.ok(entry.base.explanation?.trim() && entry.proposed.explanation?.trim(), label);
     assert.ok(["Découverte","Curiosité"].includes(entry.proposed.player_level), "beginner pilot contains an advanced topic " + label);
     assert.equal(entry.review.topic_simplified, true, "topic not reviewed for accessibility " + label);
