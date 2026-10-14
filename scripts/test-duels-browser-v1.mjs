@@ -183,15 +183,15 @@ try {
  await a.getByRole('heading',{name:'Tu as terminé !'}).waitFor();assert.match(await a.evaluate(()=>document.activeElement.textContent),/Tu as terminé !/);assert.doesNotMatch(await a.content(),/PRIVATE_SOLUTION|PRIVATE_EXPLANATION|correct_option_id|accepted_answers/);
  await b.bringToFront();await b.goto(base+`/protected/duels/${id}`);
  for(let n=2;n<=10;n++){await b.getByText(`Question ${n} / 10`).waitFor();await respond(b);}
- await b.getByRole('heading',{name:'Duel terminé'}).waitFor();await a.reload();await a.getByRole('heading',{name:'Duel terminé'}).waitFor();
- await a.getByRole('button',{name:'Voir la correction',exact:true}).click();assert.ok((await a.getByText('Ta réponse : Temps écoulé').count())>=1);
+ await b.getByRole('heading',{name:'Résultat'}).waitFor();await a.reload();await a.getByRole('heading',{name:'Résultat'}).waitFor();
+ await a.getByRole('button',{name:'Voir la correction',exact:true}).click();assert.ok((await a.getByText('⏱ Temps écoulé',{exact:false}).count())>=1);
  const scores=JSON.parse(await sql(`select jsonb_build_array(count(*) filter(where user_id=test_uuid(1) and is_correct),count(*) filter(where user_id=test_uuid(2) and is_correct)) from duel_answers where duel_id='${id}'`));
  assert.ok(scores[0]>0 && scores[1]>0);assert.equal(await sql(`select bool_and(case when answer_payload ? 'timeout' then not is_correct else is_correct end) from duel_answers where duel_id='${id}'`),'t');
  const outcome=scores[0]===scores[1]?'Égalité':scores[0]>scores[1]?'Victoire':'Défaite';await a.getByText(outcome,{exact:true}).waitFor();
- for(const score of scores)assert.ok((await a.getByText(`${score} / 10`,{exact:true}).count())>=1);
+ for(const score of scores)assert.ok((await a.locator('main strong.tabular-nums').filter({hasText:String(score)}).count())>=1);
  for(const width of [390,768,1280]){
   await a.setViewportSize({width,height:900});assert.equal(await a.evaluate(()=>document.documentElement.scrollWidth),width);await a.screenshot({path:join(dir,`result-${width}.png`),fullPage:true});
-  await a.goto(base+'/protected/duels');await a.getByText('Terminés',{exact:true}).first().waitFor();await a.getByText(`${scores[0]} – ${scores[1]}`,{exact:true}).waitFor();assert.equal(await a.evaluate(()=>document.documentElement.scrollWidth),width);
+  await a.goto(base+'/protected/duels');await a.getByRole('heading',{name:/Terminés/}).first().waitFor();await a.getByText(`${scores[0]} – ${scores[1]}`,{exact:true}).waitFor();assert.equal(await a.evaluate(()=>document.documentElement.scrollWidth),width);
   if(width<1024){await a.getByRole('button',{name:'Plus de destinations'}).click();await a.getByRole('menuitem',{name:'Duels'}).waitFor();await a.keyboard.press('Escape');}
   await a.screenshot({path:join(dir,`list-${width}.png`),fullPage:true});
  }
@@ -209,7 +209,7 @@ try {
  // Next Back/Forward cache must reconcile even when its old question payload is reused.
  const liveCtx=await context(4,390),live=await liveCtx.newPage();await live.goto(base+`/protected/duels/${pausedId}`);await live.getByText('Question 1 / 10').waitFor();
  const cachedExpiry=await sql(`select expires_at from duel_question_presentations where duel_id='${pausedId}' and user_id=test_uuid(4)`);
- await live.getByRole('link',{name:'Retour Social',exact:false}).click();await live.waitForURL('**/protected/duels');await live.waitForTimeout(20100);await live.goBack();await live.getByText('Question 2 / 10').waitFor();
+ await live.getByRole('link',{name:'Retour Social',exact:false}).click();await live.waitForURL('**/jeu/communaute');await live.waitForTimeout(20100);await live.goBack();await live.getByText('Question 2 / 10').waitFor();
  assert.equal(await sql(`select expires_at from duel_question_presentations where duel_id='${pausedId}' and user_id=test_uuid(4) order by presented_at limit 1`),cachedExpiry);
  // An inactive tab does not silently request/start the following questions.
  await live.evaluate(()=>{Object.defineProperty(document,'visibilityState',{configurable:true,get:()=> 'hidden'});document.dispatchEvent(new Event('visibilitychange'));});
