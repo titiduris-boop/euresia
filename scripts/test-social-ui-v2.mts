@@ -15,10 +15,10 @@ for (const heading of ["Demandes d’amis", "Défis reçus", "Mes amis", "À jou
 for (const phrase of ["Trouver un joueur", "Rechercher", "Défier"]) assert.ok(friends.includes(phrase), phrase);
 assert.doesNotMatch(duels, /useState<"toPlay"|aria-label="Catégories de duels"/);
 assert.match(duels, /Question \{item\.answeredCount \+ 1\} \/ 10/); assert.match(duels, /Voir le résultat/);
-assert.match(read("app/protected/friends/page.tsx"), /redirect\("\/protected\/social"\)/);
-assert.match(read("app/protected/duels/page.tsx"), /redirect\("\/protected\/social"\)/);
-assert.match(navigation, /href: "\/protected\/social", label: "Social"/); assert.doesNotMatch(navigation, /label: "Amis"|label: "Duels"|grid-cols-7/);
-assert.match(navigation, /grid-cols-5/); assert.match(navigation, /\/protected\/duels\//);
+assert.match(read("app/protected/friends/page.tsx"), /redirect\("\/jeu\/communaute"\)/);
+assert.match(read("app/protected/duels/page.tsx"), /redirect\("\/jeu\/communaute"\)/);
+assert.match(navigation, /href: "\/jeu\/communaute", label: "Social"/); assert.doesNotMatch(navigation, /label: "Amis"|label: "Duels"|grid-cols-7/);
+assert.match(navigation, /grid-cols-5/); assert.match(navigation, /\/jeu\/duels\//);
 assert.match(player, /Date\.parse\(q\.expiresAt\) - Date\.parse\(state\.serverNow\)/); assert.match(player, /Question \{q\.position\} \/ 10/); assert.match(player, /<progress/);
 assert.match(player, /Retour Social/); assert.match(player, /Temps écoulé/); assert.match(player, /name="duel-answer"/); assert.match(player, /type="radio"/);
 assert.match(detail, /state\.status !== "completed"/); assert.match(detail, /getDuelResultV1/);
