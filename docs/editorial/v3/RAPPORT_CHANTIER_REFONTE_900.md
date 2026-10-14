@@ -1,6 +1,6 @@
 # Culture G V3 — Rapport de chantier, première séquence
 
-14 octobre 2026. **Chantier incomplet : 479/900 interactions examinées, 421 restantes.** Ce rapport constitue un point de reprise, pas un audit final ni une validation de publication.
+14 octobre 2026. **Chantier incomplet : 511/900 interactions examinées, 389 restantes.** Ce rapport constitue un point de reprise, pas un audit final ni une validation de publication.
 
 ## Base et périmètre
 
@@ -115,11 +115,17 @@ Les sources UNESCO, V&A, MIT, ministère italien de la Culture, Stanford, MoMA, 
 
 Contrôles du catalogue V3, qualité V2 et espaces Git réussis après ce lot. Aucun fichier canonique, moteur de progression ou service hébergé modifié.
 
+Le lot 017 ajoute 32 interactions et porte le total à **511/900**. Les trois formats explorent technique narrative, époque et autrice pour le courant de conscience ; parcours, langue et exil pour Dante ; morale, société et auteur pour Dostoïevski. L’ukiyo-e est présenté par ses sujets, son travail collectif et ses matrices de bois. Le cubisme reçoit des angles fabrication et foyer parisien ; Monet est complété par Le Havre, pour éviter les auteurs déjà donnés dans les pilotes. Léonard conserve un repère Découverte (La Joconde) et un terme avancé contextualisé (sfumato).
+
+Le gamelan distingue ensemble, variété instrumentale et origine ; Djenné distingue matériau, entretien et localisation. Les sources UNESCO sur le gamelan opposent un contrôle automatisé : les extraits indexés sont identifiés comme tels, et la répartition Java/Bali reste à étayer. La caractérisation moderniste, le recouvrement résiduel du sujet de fugue et les liens familiaux de l’épopée indienne restent également signalés. Aucune consultation complète n’est déduite de ces extraits. La formulation comparative « autant » entre thèmes de Dostoïevski a été retirée à la relecture.
+
+Tests V3, qualité V2 et espaces Git réussis après ce lot. La CI éditoriale a également réussi sur le checkpoint précédent `2fdb8d2`, avec PR #69 toujours Draft ; ce résultat ne vaut pas validation humaine des nouvelles propositions.
+
 ## Reprise exacte
 
-État courant généré à partir des lots : **479/900**, 421 restantes, 60 à arbitrer. Il reste **0 interactions Histoire**, puis 421 dans les autres domaines. Les comptes des séquences historiques ci-dessus restent des photographies datées.
+État courant généré à partir des lots : **511/900**, 389 restantes, 64 à arbitrer. Il reste **0 interactions Histoire**, puis 389 dans les autres domaines. Les comptes des séquences historiques ci-dessus restent des photographies datées.
 
-Sélectionner les entrées `A_EXAMINER` dans `INVENTAIRE_REFONTE_900.json`. Ne pas recommencer les UUID ayant déjà une proposition. Prochain lot proposé dans l’ordre de mission (32 interactions encore non examinées) : `courant-de-conscience-litterature`, `cubisme-picasso-braque`, `dante-divine-comedie`, `dostoievski-roman-psychologique`, `estampe-japonaise-ukiyo-e`, `fugue-voix-sujet-musical`, `gamelan-indonesien-rythmes-instruments`, `grande-mosquee-djenne-architecture-terre`, `grande-vague-hokusai-estampe`, `impressionnisme-lumiere-instant`, `leonard-de-vinci-renaissance`, `mahabharata-epopee-indienne`. Les sources et les originaux devront être lus avant de compter ce lot.
+Sélectionner les entrées `A_EXAMINER` dans `INVENTAIRE_REFONTE_900.json`. Ne pas recommencer les UUID ayant déjà une proposition. Prochain lot proposé dans l’ordre de mission (31 interactions encore non examinées) : `masques-fonctions-societes-africaines`, `moliere-comedie-caractere`, `montage-langage-cinematographique`, `motifs-geometriques-art-islamique`, `neuvieme-symphonie-beethoven`, `nuit-etoilee-van-gogh`, `odyssee-homere`, `ordres-architecturaux-grecs`, `origines-jazz-nouvelle-orleans`, `periodes-musique-classique`, `perspective-lineaire-renaissance`, `premieres-projections-lumiere-1895`. Les sources et les originaux devront être lus avant de compter ce lot.
 
 Les anciens arbitrages ne sont pas approuvés automatiquement. Les conflits de sources, réponses libres et doublons demeurent à examiner ; toute nouvelle décision doit être tracée explicitement. Résoudre les recouvrements entre les deux Gutenberg, les deux routes de la soie et les deux Réformes par des angles différents ou une correspondance de remplacement.
 
