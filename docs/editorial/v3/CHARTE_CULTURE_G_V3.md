@@ -35,11 +35,21 @@ Le joueur est curieux, pas candidat à un concours. La difficulté doit venir de
 
 Le **diagnostic initial** privilégie Découverte et Curiosité. Les questions techniques du pilote sont candidates à une réaffectation de difficulté, voire à un remplacement complet ; leur acceptation n'est pas implicite.
 
+## Réponse aux bêta-testeurs : la complexité est le défaut n° 1
+
+La bêta fermée signale que **les sujets eux-mêmes, et pas seulement les phrases**, paraissent excessivement complexes. Une question peut être grammaticale et rester inaccessible si elle exige une notion de thermodynamique ou un terme juridique sans contexte. L'ancien pilote (21 QCM / 28 réponses libres / 21 vrai-faux) avait encore 26 questions libres principalement fondées sur la restitution de mots techniques. Il a été **remplacé** par un pilote d'accueil de 70 nouvelles propositions.
+
+**Deux niveaux seulement dans le pilote :** `Découverte` (repère culturel accessible) et `Curiosité` (une information intéressante à apprendre). Aucun concept `Exploration` / `Expert` dans les premières cartes de validation. Dans le catalogue complet, ces niveaux resteront possibles, mais ne doivent pas dominer l'onboarding et les premières missions.
+
+**Expérience de départ à tester** : les premières missions présentent surtout des questions Découverte et une minorité de Curiosité, en variant domaines et types. Ne pas filtrer uniquement avec `base_difficulty` : des connaissances spécialisées peuvent être marquées faciles dans les données. Ajouter à terme une validation humaine du niveau perçu, et n'exposer les connaissances expertes qu'au bon moment, sans casser les tentatives historiques.
+
+**Important :** rendre les sujets accessibles n'autorise ni distracteurs absurdes, ni questions contenant la réponse par accident. Le plaisir repose sur le petit défi *et* sur la correction.
+
 ## Lot pilote : 70 questions réelles
 
-- **10 par domaine**, réparties en **3 QCM, 4 réponses courtes, 3 vrai/faux**. Ce choix assure une couverture de formats ; il n'anticipe pas la distribution définitive du jeu.
+- **10 par domaine**, sur **70 connaissances distinctes** : **50 QCM, 16 vrai/faux et 4 réponses courtes**. C'est la distribution de ce **pilote d'accueil accessible**, non un quota imposé au futur jeu. Les réponses libres sont réservées aux faits avec des variantes de correction fiables.
 - Sources : **catalogue actif Supabase** (ancien énoncé, options, bonne réponse, correction) rattaché à son **slug Git** exact. Le fichier pilote conserve la preuve de cette correspondance et les alternatives proposées.
-- Sélection orientée risques : jargon, question-définition, trop de mots, réponse courte restrictive, distracteurs caricaturaux, faux « évident » par mot absolu. Pas un échantillon représentatif statistiquement.
+- Sélection orientée **accessibilité réelle** : personnages, lieux, histoire connue, phénomènes visibles, sport et situations quotidiennes. Les sujets trop techniques ont été **remplacés** au lieu d'être seulement reformulés. Ce n'est pas un échantillon représentatif des 900 questions.
 - Pour chaque interaction : **avant**, **après proposé**, quatre options quand QCM, réponse ou variantes envisagées, correction V3, risque résiduel et statut de revue.
 - Les **solutions nouvelles sont des PROPOSITIONS** : elles doivent être vérifiées sur sources, comparées aux mécanismes de notation et relues humainement avant publication.
 
