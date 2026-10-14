@@ -85,7 +85,7 @@ try {
  const accepted=await Promise.all(Array.from({length:8},()=>respond('accept',id)));assert.ok(accepted.every(v=>v==='active'));
  const started=await sql(`select started_at from duels where id='${id}'`);await respond('accept',id);assert.equal(await sql(`select started_at from duels where id='${id}'`),started);
  await rpc('remove_friend',`${u(2)},'Player_1'`);assert.equal((await play(1,id)).status,'active');
- const aq=(await play(1,id)).question;const bq=JSON.parse(await sql(`select jsonb_build_object('questionId',id,'position',position,'interactionType',interaction_type,'prompt',prompt_snapshot,'publicPayload',public_payload_snapshot) from duel_questions where duel_id='${id}' and position=1`));assert.deepEqual({...aq,expiresAt:null},{...bq,expiresAt:null});
+ const aq=(await play(1,id)).question;const bq=JSON.parse(await sql(`select jsonb_build_object('questionId',id,'position',position,'interactionType',interaction_type,'prompt',prompt_snapshot,'publicPayload',public_payload_snapshot) from duel_questions where duel_id='${id}' and position=1`));assert.equal(aq.timeLimitSeconds,20);assert.deepEqual({...aq,expiresAt:null,timeLimitSeconds:null},{...bq,expiresAt:null,timeLimitSeconds:null});
  const qs=JSON.parse(await sql(`select jsonb_agg(jsonb_build_object('id',id,'position',position) order by position) from duel_questions where duel_id='${id}'`));
  for(const actor of [1,2])await assert.rejects(submit(actor,id,qs[1].id,{selected_option:'a'}),/Expected (presented )?next question/);
  await assert.rejects(submitRaw(3,id,qs[0].id,{},true),/Forbidden/);
