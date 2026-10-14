@@ -80,7 +80,7 @@ assert.doesNotMatch(emptyHtml, /connaissances à revoir|depuis la dernière esti
 assert.equal((emptyHtml.match(/<button/g) ?? []).length, 1, "Only the session action in Home content");
 assert.match(emptyHtml, /href="\/jeu\/progression"/);
 assert.match(emptyHtml, /home-quick-stats/);
-assert.equal((emptyHtml.match(/href=/g) ?? []).length, 12, "Daily Challenge, four secondary links plus seven direct domain links");
+assert.equal((emptyHtml.match(/href=/g) ?? []).length, 13, "Daily Challenge, navigation shortcuts and seven direct domain links");
 assert.match(emptyHtml, /href="\/jeu\/defi-du-jour"/);
 const combinedHtml = renderToStaticMarkup(React.createElement(HomeOverview, {
  progression: emptyModel, dailyChallenge: { status: "completed", score: 850, medal: "Or" },
