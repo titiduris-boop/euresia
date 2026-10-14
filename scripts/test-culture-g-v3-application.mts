@@ -92,7 +92,7 @@ try{
   await assertRejected([...cleanVersions,cleanVersions[0]],'Duplicate interaction version must fail closed');
   await assertRejected(cleanVersions.map((v,i)=>i===0?{...v,release_id:'foreign-release'}:v),'Foreign release must fail closed');
   await assertRejected(cleanVersions.map((v,i)=>i===0?{...v,base_difficulty:6}:v),'Out-of-range difficulty must fail closed');
-  await assertRejected(cleanVersions.map((v,i)=>i===0?{...v,knowledge_node_id:cleanVersions[1].knowledge_node_id}:v),
+  await assertRejected(cleanVersions.map(v=>v.knowledge_node_id===cleanVersions[0].knowledge_node_id?{...v,knowledge_node_id:cleanVersions.find(other=>other.knowledge_node_id!==cleanVersions[0].knowledge_node_id)!.knowledge_node_id}:v),
     '299 distinct knowledge identities must fail closed');
   tables.interaction_versions_v2=cleanVersions;
   assert.equal((await loadSelectionCatalogV3(admin as never,{releaseId:release}))!.interactions.size,900);
