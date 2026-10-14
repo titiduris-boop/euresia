@@ -410,9 +410,9 @@ try {
  await answerServed(1,twenty,first20);
  // A test-only trigger time-travels the second presentation to 11 seconds ago.
  // A server still configured at 10 seconds would reject this otherwise valid answer.
- await sql(`create function public.test_duel_budget_11s() returns trigger language plpgsql as $ begin
+ await sql(`create function public.test_duel_budget_11s() returns trigger language plpgsql as $duel11$ begin
  new.presented_at=clock_timestamp()-interval '11 seconds';
- new.expires_at=new.presented_at+interval '20 seconds';return new;end $;
+ new.expires_at=new.presented_at+interval '20 seconds';return new;end $duel11$;
  create trigger zz_test_duel_budget_11s before insert on public.duel_question_presentations
  for each row execute function public.test_duel_budget_11s();`);
  const atEleven=await play(1,twenty);
@@ -422,9 +422,9 @@ try {
  assert.equal(await sql(`select count(*) from public.duel_answers where duel_question_id='${atEleven.question.questionId}' and user_id=${u(1)} and is_correct and response_time_ms between 11000 and 19999 and not(answer_payload?'timeout')`),'1');
  await sql('drop trigger zz_test_duel_budget_11s on public.duel_question_presentations;drop function public.test_duel_budget_11s();');
  // Ensure lazy expiration records 20,000ms, not the historical 10,000ms.
- await sql(`create function public.test_duel_budget_expired() returns trigger language plpgsql as $ begin
+ await sql(`create function public.test_duel_budget_expired() returns trigger language plpgsql as $duel21$ begin
  new.presented_at=clock_timestamp()-interval '21 seconds';
- new.expires_at=new.presented_at+interval '20 seconds';return new;end $;
+ new.expires_at=new.presented_at+interval '20 seconds';return new;end $duel21$;
  create trigger zz_test_duel_budget_expired before insert on public.duel_question_presentations
  for each row execute function public.test_duel_budget_expired();`);
  const expired20=await play(1,twenty);
