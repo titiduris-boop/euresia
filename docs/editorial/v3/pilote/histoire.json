@@ -7,41 +7,39 @@
   "entries": [
     {
       "domain": "Histoire",
-      "node_slug": "prise-bastille-14-juillet-1789",
-      "interaction_slug": "bastille-short",
-      "interaction_id": "27cfe904-fed0-4785-a1ec-d1a19a180172",
+      "node_slug": "premieres-villes-ecriture-mesopotamie",
+      "interaction_slug": "premieres-villes-ecriture-mesopotamie-reponse-courte",
+      "interaction_id": "45cd3e6c-0074-420b-b8a1-b2c15f73babf",
       "type": "short_answer",
       "base": {
-        "prompt": "Quelle forteresse-prison parisienne est prise par la foule le 14 juillet 1789 ?",
+        "prompt": "Quel fleuve coule en Mésopotamie aux côtés de l’Euphrate ?",
         "public_payload": {},
         "solution_payload": {
+          "answer_kind": "name",
           "accepted_answers": [
-            "la Bastille",
-            "Bastille",
-            "la prison de la Bastille",
-            "la forteresse de la Bastille"
+            "Tigre",
+            "le Tigre"
           ]
         },
-        "explanation": "La Bastille. Sa prise devient un symbole majeur de la Révolution française."
+        "explanation": "Le Tigre. Le nom Mésopotamie signifie « entre les fleuves »."
       },
       "proposed": {
-        "prompt": "Quel bâtiment parisien a été pris par la foule le 14 juillet 1789 ?",
+        "prompt": "La Mésopotamie se situe entre l’Euphrate et un autre grand fleuve. Lequel ?",
         "public_payload": {},
         "solution_payload": {
+          "answer_kind": "name",
           "accepted_answers": [
-            "la Bastille",
-            "Bastille",
-            "la prison de la Bastille",
-            "la forteresse de la Bastille"
+            "Tigre",
+            "le Tigre"
           ]
         },
-        "explanation": "La Bastille, une forteresse-prison, est devenue un symbole de la Révolution française.",
-        "player_level": "Découverte"
+        "explanation": "Le Tigre et l’Euphrate irriguaient une région où sont apparues plusieurs grandes villes anciennes.",
+        "player_level": "Curiosité"
       },
       "review": {
         "status": "A_VALIDER",
         "priority": "P1",
-        "reason": "Un événement connu avec une réponse libre simple",
+        "reason": "Deux fleuves célèbres et une réponse courte naturelle, sans définition technique",
         "topic_simplified": true,
         "answer_target_changed": false,
         "truth_value_changed": false,
