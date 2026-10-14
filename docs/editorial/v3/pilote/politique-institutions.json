@@ -1,74 +1,76 @@
 {
-  "schema_version": "v3-proposals-1",
+  "schema_version": "v3-proposals-2",
   "source_release": "culture-g-v2-f67f6a8af8591ee4",
   "status": "EDITORIAL_DRAFT_NOT_FOR_IMPORT",
   "domain": "Politique & Institutions",
+  "editorial_track": "ACCUEIL_ACCESSIBLE",
   "entries": [
     {
       "domain": "Politique & Institutions",
-      "node_slug": "citoyennete-nationalite-droits",
-      "interaction_slug": "citoyennete-nationalite-droits-qcm",
-      "interaction_id": "67b11688-f9e9-4249-86b2-6a5aed800fb3",
+      "node_slug": "parlement-francais-deux-chambres",
+      "interaction_slug": "parlement-francais-deux-chambres-qcm",
+      "interaction_id": "bfc616d0-ae83-4773-af85-667901abcf68",
       "type": "qcm",
       "base": {
-        "prompt": "Habiter dans un pays ne signifie pas forcément en être ressortissant. Quel lien juridique unit une personne à un État ?",
+        "prompt": "En France, quelles deux assemblées forment ensemble le Parlement ?",
         "public_payload": {
           "options": [
             {
               "id": "a",
-              "label": "Le domicile"
+              "label": "L’Assemblée nationale et le Gouvernement"
             },
             {
               "id": "b",
-              "label": "La profession"
+              "label": "Le Sénat et le Conseil constitutionnel"
             },
             {
               "id": "c",
-              "label": "La nationalité"
+              "label": "L’Assemblée nationale et le Sénat"
             },
             {
               "id": "d",
-              "label": "La résidence temporaire"
+              "label": "Le Gouvernement et la présidence de la République"
             }
           ]
         },
         "solution_payload": {
           "correct_option_id": "c"
         },
-        "explanation": "La nationalité. Elle se distingue du lieu de résidence et peut donner accès à certains droits politiques."
+        "explanation": "L’Assemblée nationale et le Sénat. Le Gouvernement et le Président appartiennent à l’exécutif, pas au Parlement."
       },
       "proposed": {
-        "prompt": "Une étudiante possède un passeport espagnol, mais habite à Lyon. Quel lien juridique la rattache à l'Espagne ?",
+        "prompt": "Quelles sont les deux assemblées du Parlement français ?",
         "public_payload": {
           "options": [
             {
               "id": "a",
-              "label": "Son domicile"
+              "label": "L’Assemblée nationale et le Gouvernement"
             },
             {
               "id": "b",
-              "label": "Son lieu de résidence"
+              "label": "Le Sénat et le Conseil constitutionnel"
             },
             {
               "id": "c",
-              "label": "Sa nationalité"
+              "label": "L’Assemblée nationale et le Sénat"
             },
             {
               "id": "d",
-              "label": "Son inscription dans une commune"
+              "label": "La présidence et le Gouvernement"
             }
           ]
         },
         "solution_payload": {
           "correct_option_id": "c"
         },
-        "explanation": "Sa nationalité la rattache juridiquement à un État. On peut vivre dans un autre pays sans en acquérir automatiquement la nationalité.",
+        "explanation": "Le Parlement français est formé de l’Assemblée nationale et du Sénat.",
         "player_level": "Découverte"
       },
       "review": {
         "status": "A_VALIDER",
         "priority": "P1",
-        "reason": "Le passeport et le lieu de vie rendent tangible la différence entre nationalité et résidence, sans utiliser de mot-piège.",
+        "reason": "Institution que l'on entend chaque semaine dans l'actualité",
+        "topic_simplified": true,
         "answer_target_changed": false,
         "truth_value_changed": false,
         "source_check_required": true,
@@ -77,69 +79,70 @@
     },
     {
       "domain": "Politique & Institutions",
-      "node_slug": "service-public-principes",
-      "interaction_slug": "service-public-principes-qcm",
-      "interaction_id": "96be3e98-6733-4e07-a55e-4ab08a997246",
+      "node_slug": "parlement-europeen-election-directe",
+      "interaction_slug": "parlement-europeen-election-directe-qcm",
+      "interaction_id": "399275cc-53f1-4eb9-bdec-539566be13db",
       "type": "qcm",
       "base": {
-        "prompt": "Un service public doit fonctionner régulièrement, selon sa mission et ses horaires. Quel principe répond à cette exigence ?",
+        "prompt": "Lors des élections européennes, quelle institution les citoyens de l’Union élisent-ils directement ?",
         "public_payload": {
           "options": [
             {
               "id": "a",
-              "label": "L’adaptabilité"
+              "label": "La Commission européenne"
             },
             {
               "id": "b",
-              "label": "L’égalité"
+              "label": "Le Conseil européen"
             },
             {
               "id": "c",
-              "label": "La continuité"
+              "label": "Le Parlement européen"
             },
             {
               "id": "d",
-              "label": "La privatisation"
+              "label": "La Cour de justice de l’Union européenne"
             }
           ]
         },
         "solution_payload": {
           "correct_option_id": "c"
         },
-        "explanation": "La continuité. Elle ne signifie pas que chaque guichet doit ouvrir jour et nuit ; les exigences dépendent du service."
+        "explanation": "Le Parlement européen. Les députés européens représentent les citoyens ; les gouvernements siègent au Conseil de l’Union européenne."
       },
       "proposed": {
-        "prompt": "Les urgences d'un hôpital public restent accessibles la nuit. Quel principe du service public cela illustre-t-il ?",
+        "prompt": "Lors des élections européennes, pour quelle institution les citoyens votent-ils ?",
         "public_payload": {
           "options": [
             {
               "id": "a",
-              "label": "L'adaptabilité"
+              "label": "La Commission européenne"
             },
             {
               "id": "b",
-              "label": "L'égalité"
+              "label": "La Banque centrale européenne"
             },
             {
               "id": "c",
-              "label": "La continuité"
+              "label": "Le Parlement européen"
             },
             {
               "id": "d",
-              "label": "La neutralité"
+              "label": "La Cour de justice de l’Union européenne"
             }
           ]
         },
         "solution_payload": {
           "correct_option_id": "c"
         },
-        "explanation": "La continuité du service public doit être adaptée à sa mission : les urgences sont organisées pour fonctionner en permanence.",
-        "player_level": "Curiosité"
+        "explanation": "Les citoyens élisent leurs députés au Parlement européen.",
+        "player_level": "Découverte"
       },
       "review": {
         "status": "A_VALIDER",
         "priority": "P1",
-        "reason": "Fait rencontrer quatre vrais principes plutôt que des distracteurs sans rapport.",
+        "reason": "Repère simple des élections",
+        "topic_simplified": true,
         "answer_target_changed": false,
         "truth_value_changed": false,
         "source_check_required": true,
@@ -148,193 +151,143 @@
     },
     {
       "domain": "Politique & Institutions",
-      "node_slug": "decentralisation-deconcentration",
-      "interaction_slug": "decentralisation-deconcentration-qcm",
-      "interaction_id": "f0b7441b-98e9-46fe-a6a2-c451caff2dcd",
+      "node_slug": "administration-prefet-maire",
+      "interaction_slug": "administration-prefet-maire-qcm",
+      "interaction_id": "fdcf244b-db34-4530-9db6-505b45e8d051",
       "type": "qcm",
       "base": {
-        "prompt": "L’État confie une compétence à une collectivité territoriale dotée d’élus et d’une autonomie juridique. Comment appelle-t-on ce transfert ?",
+        "prompt": "Une commune prend un arrêté. Quel représentant de l’État peut en contrôler la légalité ?",
         "public_payload": {
           "options": [
             {
               "id": "a",
-              "label": "La déconcentration"
+              "label": "Le préfet"
             },
             {
               "id": "b",
-              "label": "La centralisation"
+              "label": "Le maire"
             },
             {
               "id": "c",
-              "label": "La nationalisation"
+              "label": "Le député"
             },
             {
               "id": "d",
-              "label": "La décentralisation"
+              "label": "Le sénateur"
             }
           ]
         },
         "solution_payload": {
-          "correct_option_id": "d"
+          "correct_option_id": "a"
         },
-        "explanation": "La décentralisation. La collectivité est distincte de l’État, contrairement à ses services déconcentrés."
+        "explanation": "Le préfet. Il peut saisir le juge administratif lorsqu’il estime un acte local illégal ; il ne se substitue pas systématiquement au maire."
       },
       "proposed": {
-        "prompt": "Une région élue reçoit de l'État la gestion d'une compétence. Comment appelle-t-on ce transfert ?",
+        "prompt": "Qui représente l’État français dans un département ?",
         "public_payload": {
           "options": [
             {
               "id": "a",
-              "label": "La déconcentration"
+              "label": "Le préfet"
             },
             {
               "id": "b",
-              "label": "La centralisation"
+              "label": "Le maire"
             },
             {
               "id": "c",
-              "label": "La coopération intercommunale"
+              "label": "Le député"
             },
             {
               "id": "d",
-              "label": "La décentralisation"
+              "label": "Le président du conseil départemental"
             }
           ]
         },
         "solution_payload": {
-          "correct_option_id": "d"
+          "correct_option_id": "a"
         },
-        "explanation": "La décentralisation transfère des responsabilités à des collectivités dotées d'élus et d'une autonomie juridique. Ce n'est pas la délégation à un préfet.",
+        "explanation": "Le préfet représente l’État dans le département. Le maire dirige la commune.",
+        "player_level": "Découverte"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Différence concrète entre des fonctions connues",
+        "topic_simplified": true,
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "conseil-municipal-affaires-commune",
+      "interaction_slug": "conseil-municipal-affaires-commune-qcm",
+      "interaction_id": "40855336-925f-4d6a-bab9-670029fc58d3",
+      "type": "qcm",
+      "base": {
+        "prompt": "Après les élections municipales françaises, qui choisit le maire ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le conseil municipal parmi ses membres"
+            },
+            {
+              "id": "b",
+              "label": "Le préfet du département"
+            },
+            {
+              "id": "c",
+              "label": "Le conseil départemental"
+            },
+            {
+              "id": "d",
+              "label": "Les habitants par un vote séparé pour le maire"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Le conseil municipal, parmi ses membres. Les habitants élisent les conseillers ; ceux-ci élisent ensuite le maire."
+      },
+      "proposed": {
+        "prompt": "Après les élections municipales, qui choisit le maire en France ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Les conseillers municipaux"
+            },
+            {
+              "id": "b",
+              "label": "Les députés"
+            },
+            {
+              "id": "c",
+              "label": "Le préfet"
+            },
+            {
+              "id": "d",
+              "label": "Les habitants lors d’un vote distinct pour le maire"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Les habitants élisent les conseillers municipaux, qui élisent ensuite le maire.",
         "player_level": "Curiosité"
       },
       "review": {
         "status": "A_VALIDER",
         "priority": "P1",
-        "reason": "Mise en situation courte pour une distinction difficile mais utile.",
-        "answer_target_changed": false,
-        "truth_value_changed": false,
-        "source_check_required": true,
-        "scoring_check_required": true
-      }
-    },
-    {
-      "domain": "Politique & Institutions",
-      "node_slug": "navette-parlementaire",
-      "interaction_slug": "navette-nom-short",
-      "interaction_id": "b3bef7a4-89ec-4752-9192-195885264d02",
-      "type": "short_answer",
-      "base": {
-        "prompt": "Comment appelle-t-on le va-et-vient d’un texte de loi entre les deux chambres françaises ?",
-        "public_payload": {},
-        "solution_payload": {
-          "accepted_answers": [
-            "navette parlementaire",
-            "la navette parlementaire",
-            "navette"
-          ]
-        },
-        "explanation": "La navette parlementaire. Son but est de rapprocher les versions examinées par les deux assemblées."
-      },
-      "proposed": {
-        "prompt": "Un projet de loi passe de l'Assemblée nationale au Sénat, puis revient à l'Assemblée. Comment appelle-t-on cet aller-retour ?",
-        "public_payload": {},
-        "solution_payload": {
-          "accepted_answers": [
-            "navette parlementaire",
-            "la navette parlementaire",
-            "navette"
-          ]
-        },
-        "explanation": "C'est la navette parlementaire : les deux chambres examinent successivement un texte pour tenter de s'accorder sur sa rédaction.",
-        "player_level": "Curiosité"
-      },
-      "review": {
-        "status": "A_VALIDER",
-        "priority": "P1",
-        "reason": "Fait visualiser les étapes avant de demander un terme.",
-        "answer_target_changed": false,
-        "truth_value_changed": false,
-        "source_check_required": true,
-        "scoring_check_required": true
-      }
-    },
-    {
-      "domain": "Politique & Institutions",
-      "node_slug": "decentralisation-deconcentration",
-      "interaction_slug": "decentralisation-deconcentration-reponse-courte",
-      "interaction_id": "a6ef0516-c895-4d87-880c-2d0a00b150ac",
-      "type": "short_answer",
-      "base": {
-        "prompt": "Pour décider plus près du terrain, l’État donne des pouvoirs à ses préfets et à ses services locaux. Quel mécanisme utilise-t-il ?",
-        "public_payload": {},
-        "solution_payload": {
-          "answer_kind": "term",
-          "accepted_answers": [
-            "déconcentration",
-            "la déconcentration"
-          ]
-        },
-        "explanation": "La déconcentration. Les décisions restent prises au nom de l’État, et non d’une collectivité autonome."
-      },
-      "proposed": {
-        "prompt": "Un préfet prend localement des décisions au nom de l'État. Comment appelle-t-on cette organisation des services de l'État ?",
-        "public_payload": {},
-        "solution_payload": {
-          "answer_kind": "term",
-          "accepted_answers": [
-            "déconcentration",
-            "la déconcentration"
-          ]
-        },
-        "explanation": "La déconcentration : l'État reste responsable, mais ses représentants peuvent agir plus près du terrain.",
-        "player_level": "Exploration"
-      },
-      "review": {
-        "status": "A_VALIDER",
-        "priority": "P1",
-        "reason": "Distingue le préfet des élus d'une collectivité, sans demander un mécanisme non contextualisé.",
-        "answer_target_changed": false,
-        "truth_value_changed": false,
-        "source_check_required": true,
-        "scoring_check_required": true
-      }
-    },
-    {
-      "domain": "Politique & Institutions",
-      "node_slug": "habeas-corpus-controle-detention",
-      "interaction_slug": "habeas-corpus-controle-detention-reponse-courte",
-      "interaction_id": "8f56aba2-baa9-4b2a-90af-28825528b2db",
-      "type": "short_answer",
-      "base": {
-        "prompt": "Quel recours de la tradition anglaise, au nom latin célèbre, permet de faire vérifier une détention par un juge ?",
-        "public_payload": {},
-        "solution_payload": {
-          "answer_kind": "term",
-          "accepted_answers": [
-            "Habeas corpus",
-            "l’habeas corpus"
-          ]
-        },
-        "explanation": "L’habeas corpus. Ses modalités dépendent du système juridique ; une détention illégale peut conduire à une remise en liberté."
-      },
-      "proposed": {
-        "prompt": "Dans la tradition juridique anglaise, quel recours permet à un juge de contrôler rapidement la légalité d'une détention ?",
-        "public_payload": {},
-        "solution_payload": {
-          "answer_kind": "term",
-          "accepted_answers": [
-            "Habeas corpus",
-            "l’habeas corpus"
-          ]
-        },
-        "explanation": "L'habeas corpus est une garantie contre la détention arbitraire ; ses modalités dépendent du système juridique concerné.",
-        "player_level": "Exploration"
-      },
-      "review": {
-        "status": "A_VALIDER",
-        "priority": "P0_RECONSIDER_TOPIC",
-        "reason": "Encore un rappel de vocabulaire spécialisé ; **candidat à un QCM ou à une autre connaissance** si les testeurs ne le trouvent pas captivant.",
-        "answer_target_changed": false,
+        "reason": "Une particularité simple du fonctionnement local",
+        "topic_simplified": true,
+        "answer_target_changed": true,
         "truth_value_changed": false,
         "source_check_required": true,
         "scoring_check_required": true
@@ -343,42 +296,141 @@
     {
       "domain": "Politique & Institutions",
       "node_slug": "separation-pouvoirs-principe",
-      "interaction_slug": "separation-pouvoirs-principe-short",
-      "interaction_id": "fc2212f1-4152-4f3a-b2e4-47390dac85b7",
-      "type": "short_answer",
+      "interaction_slug": "separation-pouvoirs-principe-qcm",
+      "interaction_id": "8a87128d-5e0f-44b6-9294-80a5cd5c27ac",
+      "type": "qcm",
       "base": {
-        "prompt": "Faire les lois relève du législatif, les mettre en œuvre de l’exécutif. Quelle fonction tranche les litiges selon le droit ?",
-        "public_payload": {},
-        "solution_payload": {
-          "accepted_answers": [
-            "judiciaire",
-            "la fonction judiciaire",
-            "fonction judiciaire",
-            "le pouvoir judiciaire",
-            "pouvoir judiciaire"
+        "prompt": "Pourquoi éviter de confier à la même autorité le soin de faire les lois, de les appliquer et de juger ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Pour confier toutes les décisions à une seule autorité"
+            },
+            {
+              "id": "b",
+              "label": "Pour limiter les abus liés à la concentration du pouvoir"
+            },
+            {
+              "id": "c",
+              "label": "Pour supprimer la fonction judiciaire"
+            },
+            {
+              "id": "d",
+              "label": "Pour interdire toute relation entre les institutions"
+            }
           ]
         },
-        "explanation": "La fonction judiciaire. L’indépendance des juges contribue à protéger contre les abus de pouvoir."
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Pour limiter les abus liés à la concentration du pouvoir. Des fonctions distinctes et des contre-pouvoirs protègent les libertés."
       },
       "proposed": {
-        "prompt": "Le Parlement fait les lois, le gouvernement les applique. Quel pouvoir est chargé de juger les litiges ?",
-        "public_payload": {},
-        "solution_payload": {
-          "accepted_answers": [
-            "judiciaire",
-            "la fonction judiciaire",
-            "fonction judiciaire",
-            "le pouvoir judiciaire",
-            "pouvoir judiciaire"
+        "prompt": "Pourquoi répartir les pouvoirs entre différentes institutions ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Pour supprimer les élections"
+            },
+            {
+              "id": "b",
+              "label": "Pour éviter qu’une seule autorité concentre tout le pouvoir"
+            },
+            {
+              "id": "c",
+              "label": "Pour confier toutes les lois aux juges"
+            },
+            {
+              "id": "d",
+              "label": "Pour permettre au gouvernement de juger seul"
+            }
           ]
         },
-        "explanation": "Le pouvoir judiciaire tranche les litiges et veille à l'application du droit. Son indépendance protège les justiciables.",
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "La séparation des pouvoirs cherche à limiter les abus et à créer des contre-pouvoirs.",
+        "player_level": "Curiosité"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Question sur une idée, sans récitation de philosophe",
+        "topic_simplified": true,
+        "answer_target_changed": true,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "referendum-democratie-directe",
+      "interaction_slug": "referendum-democratie-directe-qcm",
+      "interaction_id": "26093275-60bb-4e69-972c-75f08972cdcb",
+      "type": "qcm",
+      "base": {
+        "prompt": "Les électeurs doivent approuver ou rejeter directement un texte, plutôt que choisir des représentants. Quel vote organise-t-on ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Un référendum"
+            },
+            {
+              "id": "b",
+              "label": "Une motion de censure"
+            },
+            {
+              "id": "c",
+              "label": "Une nomination ministérielle"
+            },
+            {
+              "id": "d",
+              "label": "Un décret"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Un référendum. Les citoyens se prononcent eux-mêmes sur la question soumise au vote."
+      },
+      "proposed": {
+        "prompt": "Comment appelle-t-on un vote où les citoyens répondent directement à une question ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Un référendum"
+            },
+            {
+              "id": "b",
+              "label": "Une motion de censure"
+            },
+            {
+              "id": "c",
+              "label": "Une élection législative"
+            },
+            {
+              "id": "d",
+              "label": "Une nomination ministérielle"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Un référendum permet aux électeurs de se prononcer directement sur une question ou un texte.",
         "player_level": "Découverte"
       },
       "review": {
         "status": "A_VALIDER",
         "priority": "P1",
-        "reason": "Utilise des rôles compréhensibles plutôt qu'une question scolaire sur « la fonction ».",
+        "reason": "Mécanisme familier et formulation claire",
+        "topic_simplified": true,
         "answer_target_changed": false,
         "truth_value_changed": false,
         "source_check_required": true,
@@ -387,31 +439,138 @@
     },
     {
       "domain": "Politique & Institutions",
-      "node_slug": "collectivites-territoriales-competences",
-      "interaction_slug": "collectivites-territoriales-competences-vrai-faux",
-      "interaction_id": "5e4cafcf-95f8-42ba-83b7-07fa1a1bf5b2",
-      "type": "true_false",
+      "node_slug": "gouvernement-politique-nation-article-20",
+      "interaction_slug": "article20-gouvernement-qcm",
+      "interaction_id": "b44912dd-fc8b-4ae4-b834-47643cc3f22f",
+      "type": "qcm",
       "base": {
-        "prompt": "Puisque le département intervient dans l’aide sociale, une commune n’a jamais le droit de proposer une aide aux habitants.",
-        "public_payload": {},
-        "solution_payload": {
-          "value": false
+        "prompt": "D’après la Constitution française, qui est chargé de définir et de conduire la politique nationale ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le Gouvernement"
+            },
+            {
+              "id": "b",
+              "label": "Le Conseil constitutionnel"
+            },
+            {
+              "id": "c",
+              "label": "Le Sénat seul"
+            },
+            {
+              "id": "d",
+              "label": "Le Conseil d’État"
+            }
+          ]
         },
-        "explanation": "Faux. Les communes peuvent notamment proposer des aides facultatives, par exemple par leur centre communal d’action sociale."
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Le Gouvernement. L’article 20 lui confie cette mission ; le rôle politique du Président varie notamment selon la majorité parlementaire."
       },
       "proposed": {
-        "prompt": "En France, une commune peut proposer des aides sociales facultatives, même si le département agit aussi dans ce domaine.",
-        "public_payload": {},
-        "solution_payload": {
-          "value": true
+        "prompt": "Selon la Constitution, qui conduit la politique de la nation en France ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le Gouvernement"
+            },
+            {
+              "id": "b",
+              "label": "Le Sénat seul"
+            },
+            {
+              "id": "c",
+              "label": "Le Conseil constitutionnel"
+            },
+            {
+              "id": "d",
+              "label": "Le Conseil d’État"
+            }
+          ]
         },
-        "explanation": "Vrai. Une commune peut notamment accorder des aides complémentaires par son centre communal d'action sociale.",
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "L’article 20 de la Constitution confie cette mission au Gouvernement.",
         "player_level": "Curiosité"
       },
       "review": {
         "status": "A_VALIDER",
         "priority": "P1",
-        "reason": "Remplace un faux artificiel en « jamais » par un fait positif et utile ; inversion de verdict proposée.",
+        "reason": "Clarifie un rôle institutionnel courant",
+        "topic_simplified": true,
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "liberte-presse-pluralisme",
+      "interaction_slug": "liberte-presse-pluralisme-vrai-faux",
+      "interaction_id": "3a7f0d97-2788-4aaf-8704-c0b57c0edbd0",
+      "type": "true_false",
+      "base": {
+        "prompt": "La liberté de la presse permet aux journalistes d’enquêter sur les gouvernants et de critiquer leur action.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Cette liberté n’efface pas les règles protégeant les personnes, notamment contre la diffamation."
+      },
+      "proposed": {
+        "prompt": "La liberté de la presse permet de critiquer les décisions du gouvernement.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Les journalistes peuvent enquêter et critiquer les pouvoirs publics dans les limites fixées par le droit.",
+        "player_level": "Découverte"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Affirmation brève et directe",
+        "topic_simplified": true,
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "separation-eglise-etat-laicite",
+      "interaction_slug": "separation-eglise-etat-laicite-vrai-faux",
+      "interaction_id": "3bbd7629-9c50-4a3d-90ae-7e7cde0d876e",
+      "type": "true_false",
+      "base": {
+        "prompt": "La loi de séparation de 1905 garantit aussi la liberté de conscience et le libre exercice des cultes, sous réserve de l’ordre public.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. La séparation ne signifie pas une interdiction générale de pratiquer une religion ; les règles varient selon le lieu et le statut des personnes."
+      },
+      "proposed": {
+        "prompt": "En France, la loi de 1905 interdit à tous les habitants de pratiquer une religion.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "La loi garantit la liberté de conscience et le libre exercice des cultes, sous réserve de l’ordre public.",
+        "player_level": "Découverte"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Corrige une confusion fréquente sur la laïcité",
+        "topic_simplified": true,
         "answer_target_changed": false,
         "truth_value_changed": true,
         "source_check_required": true,
@@ -420,64 +579,32 @@
     },
     {
       "domain": "Politique & Institutions",
-      "node_slug": "droit-international-traite-coutume",
-      "interaction_slug": "droit-international-traite-coutume-vrai-faux",
-      "interaction_id": "2d92e303-907d-493d-b570-dcb58d75ea2d",
+      "node_slug": "assemblee-generale-onu-une-voix",
+      "interaction_slug": "assemblee-generale-onu-une-voix-vf",
+      "interaction_id": "a92d6c2f-1003-4500-b19e-3aa5b5961e12",
       "type": "true_false",
       "base": {
-        "prompt": "Une habitude répétée entre États devient forcément une coutume juridique, même s’ils ne la considèrent pas comme une obligation.",
+        "prompt": "Pour les questions importantes, l’Assemblée générale de l’ONU doit réunir les deux tiers des membres présents et votants.",
         "public_payload": {},
         "solution_payload": {
-          "value": false
+          "value": true
         },
-        "explanation": "Faux. La pratique doit aussi être acceptée comme du droit : la répétition seule ne suffit pas."
+        "explanation": "Vrai. C’est notamment le cas pour certaines décisions concernant la paix, le budget ou l’admission de membres ; les abstentions ne comptent pas comme votes exprimés."
       },
       "proposed": {
-        "prompt": "Un usage répété entre États suffit, à lui seul, à créer une règle obligatoire de droit international.",
+        "prompt": "À l’Assemblée générale des Nations unies, chaque État membre dispose d’une voix.",
         "public_payload": {},
         "solution_payload": {
-          "value": false
+          "value": true
         },
-        "explanation": "Faux. Pour constituer une coutume juridique, la pratique doit aussi être acceptée comme une obligation de droit.",
-        "player_level": "Exploration"
-      },
-      "review": {
-        "status": "A_VALIDER",
-        "priority": "P1",
-        "reason": "La condition juridique manquante est la connaissance, pas un mot-piège.",
-        "answer_target_changed": false,
-        "truth_value_changed": false,
-        "source_check_required": true,
-        "scoring_check_required": true
-      }
-    },
-    {
-      "domain": "Politique & Institutions",
-      "node_slug": "chef-etat-chef-gouvernement",
-      "interaction_slug": "chef-etat-chef-gouvernement-vrai-faux",
-      "interaction_id": "7ff8c2ba-3034-47f6-9200-dc86f51e9d97",
-      "type": "true_false",
-      "base": {
-        "prompt": "Selon l’article 21, c’est le Président de la République qui dirige l’action du Gouvernement français.",
-        "public_payload": {},
-        "solution_payload": {
-          "value": false
-        },
-        "explanation": "Faux. Cette mission revient au Premier ministre. Il faut distinguer les compétences constitutionnelles des équilibres politiques en pratique."
-      },
-      "proposed": {
-        "prompt": "Selon la Constitution française, le président de la République dirige officiellement l'action du gouvernement.",
-        "public_payload": {},
-        "solution_payload": {
-          "value": false
-        },
-        "explanation": "Faux. L'article 21 confie cette mission au Premier ministre, même si le rôle politique du président varie selon les majorités.",
+        "explanation": "Chaque État membre a une voix à l’Assemblée générale, même si les règles de majorité varient selon le vote.",
         "player_level": "Curiosité"
       },
       "review": {
         "status": "A_VALIDER",
         "priority": "P1",
-        "reason": "Fait découvrir une distinction souvent mal connue entre textes et pratique, sans numéro d'article dans la question.",
+        "reason": "Remplace la règle technique des deux tiers par un principe accessible",
+        "topic_simplified": true,
         "answer_target_changed": false,
         "truth_value_changed": false,
         "source_check_required": true,
