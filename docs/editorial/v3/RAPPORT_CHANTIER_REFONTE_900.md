@@ -1,6 +1,6 @@
 # Culture G V3 — Rapport de chantier, première séquence
 
-14 octobre 2026. **Chantier incomplet : 748/900 interactions examinées, 152 restantes.** Ce rapport constitue un point de reprise, pas un audit final ni une validation de publication.
+14 octobre 2026. **Chantier incomplet : 779/900 interactions examinées, 121 restantes.** Ce rapport constitue un point de reprise, pas un audit final ni une validation de publication.
 
 ## Base et périmètre
 
@@ -163,11 +163,15 @@ Le lot 025 ajoute 30 interactions : **748/900 examinées**, 152 restantes. Les q
 
 Les distracteurs fiscaux et monétaires sont remplacés par des notions comparables ; les calculs de taux moyen et d’intérêts capitalisés sont explicites et leurs variantes passent le correcteur. Les conditions de taux, frais, impôts et retraits sont précisées pour l’exemple d’épargne. Restent à compléter les références directes sur le capital physique, les creux de cycle et le lien stock-flux de dette ; la proximité résiduelle des deux questions sur l’externalité est tracée. Les tests du catalogue V3, qualité V2 et espaces Git passent après le lot. Aucun arbitrage humain n’est supposé.
 
+Le lot 026 ajoute 31 interactions : **779/900 examinées**, 121 restantes. La monnaie distingue confiance, absence de conversion en or, formes fiduciaire/scripturale et fonctions d’usage. Les crédits sont présentés comme pouvant créer un dépôt ; le remboursement du capital est distingué des intérêts. Le récit initial de banque prêtant simplement les dépôts n’est pas repris, conformément à la Banque d’Angleterre. La distinction liquidité/solvabilité et la définition directe de panique bancaire nécessitent encore des références plus précises.
+
+La productivité horaire reste fondée sur la valeur ajoutée en volume ; la mesure par tête apporte un autre dénominateur. Innovation de produit, de procédé et organisation sont distinguées d’après l’Insee. Les prêts à taux fixe n’évoluent pas automatiquement avec le marché ; la diversification n’est pas une garantie de gain. La confusion offre de travail/offre d’emploi est explicitée, mais sa répétition et les exemples d’employeurs non marchands restent à arbitrer. Tests du catalogue V3, qualité V2 et espaces Git réussis après le lot ; aucun contenu publié n’est modifié.
+
 ## Reprise exacte
 
-État courant généré à partir des lots : **748/900**, 152 restantes, 88 à arbitrer. Il reste **0 interactions Histoire**, puis 152 dans les autres domaines. Les comptes des séquences historiques ci-dessus restent des photographies datées.
+État courant généré à partir des lots : **779/900**, 121 restantes, 92 à arbitrer. Il reste **0 interactions Histoire**, puis 121 dans les autres domaines. Les comptes des séquences historiques ci-dessus restent des photographies datées.
 
-Sélectionner les entrées `A_EXAMINER` dans `INVENTAIRE_REFONTE_900.json`. Ne pas recommencer les UUID ayant déjà une proposition. Prochain lot proposé dans l’ordre de mission (31 interactions encore non examinées) : `mecanismes-panique-bancaire`, `monnaie-fonctions-confiance`, `monnaie-trois-fonctions`, `monopole-pouvoir-marche`, `offre-demande-prix`, `offre-demande-travail`, `pib-mesure-production`, `pret-taux-fixe-fonctionnement`, `productivite-horaire-valeur-ajoutee`, `progres-technique-productivite`, `risque-diversification-portefeuille`, `role-banques-commerciales`. Les sources et les originaux devront être lus avant de compter ce lot.
+Sélectionner les entrées `A_EXAMINER` dans `INVENTAIRE_REFONTE_900.json`. Ne pas recommencer les UUID ayant déjà une proposition. Prochain lot proposé dans l’ordre de mission (30 interactions encore non examinées) : `salaire-brut-net-cout-travail`, `taux-chomage-population-active`, `taux-directeurs-banque-centrale`, `taux-interet-nominal-reel`, `utilite-marginale-consommateur`, `valeur-ajoutee-chiffre-affaires`, `athletisme-distances-pistes`, `basketball-24-secondes-possession`, `basketball-origines-nba-fiba`, `blessure-sport-prevention-charge`, `cyclisme-dopage-histoire`. Les sources et les originaux devront être lus avant de compter ce lot.
 
 Les anciens arbitrages ne sont pas approuvés automatiquement. Les conflits de sources, réponses libres et doublons demeurent à examiner ; toute nouvelle décision doit être tracée explicitement. Résoudre les recouvrements entre les deux Gutenberg, les deux routes de la soie et les deux Réformes par des angles différents ou une correspondance de remplacement.
 

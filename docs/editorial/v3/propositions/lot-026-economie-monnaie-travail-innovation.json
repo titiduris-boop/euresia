@@ -1,0 +1,1987 @@
+{
+  "schema_version": "v3-editorial-batch-1",
+  "status": "EDITORIAL_DRAFT_NOT_FOR_IMPORT",
+  "source_release": "culture-g-v2-f67f6a8af8591ee4",
+  "entries": [
+    {
+      "domain": "Économie",
+      "node_slug": "mecanismes-panique-bancaire",
+      "interaction_slug": "mecanismes-panique-bancaire-qcm",
+      "interaction_id": "b037d687-2a8b-4105-a83f-a10fc6dde938",
+      "base": {
+        "prompt": "Une rumeur inquiète les clients d’une banque, qui veulent tous retirer leur argent au même moment. Comment appelle-t-on ce phénomène ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Une diversification du portefeuille"
+            },
+            {
+              "id": "b",
+              "label": "Un remboursement anticipé de tous les crédits"
+            },
+            {
+              "id": "c",
+              "label": "Une panique bancaire"
+            },
+            {
+              "id": "d",
+              "label": "Une hausse générale des prix"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "C’est une panique bancaire. Les retraits massifs peuvent mettre la banque en difficulté, même si elle possède des actifs."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Quatre événements bancaires ou monétaires remplacent des distracteurs éloignés.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Une rumeur inquiète les clients d’une banque, qui veulent retirer leurs dépôts au même moment. Quel phénomène décrit ces retraits massifs ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Une recapitalisation"
+            },
+            {
+              "id": "b",
+              "label": "Une dévaluation"
+            },
+            {
+              "id": "c",
+              "label": "Une panique bancaire"
+            },
+            {
+              "id": "d",
+              "label": "Une fusion bancaire"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Une panique bancaire. La précipitation des retraits peut créer une crise de liquidité."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.bankofengland.co.uk/explainers/what-do-banks-do",
+          "claim": "Fonction bancaire et protection des dépôts.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Ajouter le passage précis définissant bank run dans une référence institutionnelle."
+      ],
+      "status": "A_ARBITRER",
+      "distractor_review": "Recapitalisation apporte du capital ; dévaluation concerne une monnaie ; fusion réunit des banques."
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "mecanismes-panique-bancaire",
+      "interaction_slug": "mecanismes-panique-bancaire-vrai-faux",
+      "interaction_id": "0205ba25-2587-43dc-9eca-67b26352f7fe",
+      "base": {
+        "prompt": "Les banques prêtent une partie de l’argent déposé : elles ne gardent généralement pas tous les dépôts sous forme de billets disponibles.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Des retraits très nombreux et simultanés peuvent donc créer des tensions de liquidité."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Remplacer la présentation des crédits comme simple prêt des dépôts par une distinction de bilan exacte.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Une banque peut posséder des actifs de valeur mais manquer de moyens de paiement immédiatement disponibles pour faire face à des retraits massifs.",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Disposer d’actifs et pouvoir payer tout de suite sont deux choses différentes : c’est la distinction entre solvabilité et liquidité."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy",
+          "claim": "Création de dépôts par crédit ; les banques ne sont pas de simples intermédiaires de dépôts.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "La source corrige la présentation des crédits ; compléter par une référence directe à la distinction liquidité/solvabilité."
+      ],
+      "status": "A_ARBITRER"
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "mecanismes-panique-bancaire",
+      "interaction_slug": "mecanismes-panique-bancaire-reponse-courte",
+      "interaction_id": "afa01cc6-f72c-449c-b578-b21917de8d9b",
+      "base": {
+        "prompt": "Dans beaucoup de pays, quel dispositif protège les dépôts des clients jusqu’à un certain montant si leur banque fait faillite ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "garantie des dépôts",
+            "la garantie des dépôts",
+            "assurance des dépôts",
+            "garantie bancaire des dépôts"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "C’est la garantie des dépôts : elle vise à protéger les épargnants dans les limites prévues par la réglementation."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "A",
+      "rationale": "Conserver le mécanisme utile, sans promettre la couverture de chaque produit financier.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel dispositif protège les sommes éligibles déposées dans une banque, dans les limites prévues, si celle-ci fait faillite ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "garantie des dépôts",
+            "la garantie des dépôts",
+            "assurance des dépôts",
+            "garantie bancaire des dépôts"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "La garantie des dépôts. Les plafonds et conditions sont définis par le dispositif applicable."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.garantiedesdepots.fr/fr/questions-frequentes",
+          "claim": "Garantie des dépôts par client et établissement.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "garantie des dépôts",
+          "assurance des dépôts"
+        ],
+        "reject": [
+          "assurance-vie",
+          "garantie de rendement",
+          "diversification"
+        ]
+      }
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "monnaie-fonctions-confiance",
+      "interaction_slug": "monnaie-fonctions-confiance-qcm",
+      "interaction_id": "0b988f9c-10dc-4fa2-96f5-a3b6c2ca49be",
+      "base": {
+        "prompt": "Pourquoi un billet de 20 € peut-il acheter bien plus que ne vaut son papier ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Parce que son papier contient beaucoup d’or"
+            },
+            {
+              "id": "b",
+              "label": "Parce que la monnaie est acceptée et inspire confiance"
+            },
+            {
+              "id": "c",
+              "label": "Parce qu’il peut être échangé contre une quantité fixe d’or"
+            },
+            {
+              "id": "d",
+              "label": "Parce qu’il est interdit de l’utiliser pour acheter"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Parce que chacun s’attend à ce qu’il soit accepté pour payer : sa valeur dépend notamment de la confiance dans la monnaie."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Conserver la confiance, avec quatre explications monétaires plausibles.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Pourquoi accepte-t-on un billet de 20 €, dont le papier vaut bien moins que 20 € ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Sa valeur vient de son poids de métal précieux"
+            },
+            {
+              "id": "b",
+              "label": "On s’attend à pouvoir l’utiliser à nouveau pour payer"
+            },
+            {
+              "id": "c",
+              "label": "Il donne droit à une quantité fixe d’or"
+            },
+            {
+              "id": "d",
+              "label": "Il représente une part du capital de la BCE"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "On s’attend à pouvoir l’utiliser pour payer. L’acceptation de la monnaie et la confiance soutiennent sa valeur."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me-more/html/what_is_money.en.html",
+          "claim": "Monnaie fiduciaire moderne, acceptation et absence de conversion en or.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Métal et conversion décrivent d’autres systèmes ; billet n’est pas une action de banque centrale."
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "monnaie-fonctions-confiance",
+      "interaction_slug": "monnaie-fonctions-confiance-vrai-faux",
+      "interaction_id": "143a78d3-9a40-4bef-be9d-58a6e907ba6f",
+      "base": {
+        "prompt": "Aujourd’hui, la valeur d’un billet en euros dépend du droit de l’échanger à tout moment contre de l’or.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. L’euro n’est pas convertible en une quantité fixe d’or : il repose notamment sur son acceptation et la confiance."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "A",
+      "rationale": "Conserver une idée reçue sur le système monétaire, distincte de la forme des paiements.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Un billet en euros donne aujourd’hui le droit d’obtenir une quantité fixe d’or auprès de la banque centrale.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. L’euro n’est pas convertible en une quantité fixe d’or."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me-more/html/what_is_money.en.html",
+          "claim": "Euro non directement convertible en or.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "monnaie-fonctions-confiance",
+      "interaction_slug": "monnaie-fonctions-confiance-reponse-courte",
+      "interaction_id": "1082dcd9-b8dc-436f-b3af-53d5e7d7a3fb",
+      "base": {
+        "prompt": "Quel élément partagé par les commerçants et les clients fait qu’un billet est volontiers accepté comme paiement ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "confiance",
+            "la confiance",
+            "confiance dans la monnaie",
+            "la confiance dans la monnaie"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "C’est la confiance : nous acceptons un billet parce que nous pensons que d’autres l’accepteront à leur tour."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Une forme de monnaie remplace la seconde demande abstraite de confiance.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel adjectif qualifie la monnaie composée de pièces et de billets : fiduciaire ou scripturale ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "fiduciaire",
+            "monnaie fiduciaire",
+            "la monnaie fiduciaire"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Fiduciaire. La monnaie scripturale est inscrite sur des comptes et circule notamment par virement."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.banque-france.fr/en/node/25716",
+          "claim": "Distinction des formes fiduciaire et scripturale.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "fiduciaire",
+          "monnaie fiduciaire"
+        ],
+        "reject": [
+          "scripturale",
+          "électronique",
+          "bitcoin"
+        ]
+      }
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "monnaie-trois-fonctions",
+      "interaction_slug": "monnaie-trois-fonctions-vf",
+      "interaction_id": "fdbb570e-e9d1-407c-acee-072f7e178711",
+      "base": {
+        "prompt": "Lorsque vous payez vos courses avec de la monnaie, elle sert de moyen d’échange.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. La monnaie permet de régler un achat ; elle sert aussi à exprimer les prix et à conserver de la valeur."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "A",
+      "rationale": "Conserver une fonction Découverte, complémentaire de la comparaison des prix du pilote.",
+      "difficulty_rationale": "Repère connu ou observation quotidienne, sans prérequis.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Lorsque vous payez vos courses en monnaie, elle sert de moyen d’échange.",
+        "difficulty": 1,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Elle permet de régler l’achat sans échanger directement un produit contre un autre."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me-more/html/what_is_money.en.html",
+          "claim": "Fonction de moyen d’échange.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "monnaie-trois-fonctions",
+      "interaction_slug": "monnaie-trois-fonctions-short",
+      "interaction_id": "99b851d5-63df-40d9-8360-6e70e776537b",
+      "base": {
+        "prompt": "Vous mettez une partie de votre argent de côté pour un futur achat. Comment appelle-t-on cette pratique ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "épargne",
+            "l’épargne",
+            "epargne",
+            "épargner",
+            "mettre de côté",
+            "mettre de l’argent de côté"
+          ]
+        },
+        "explanation": "C’est l’épargne : vous gardez de l’argent pour plus tard. Dans ce cas, la monnaie joue son rôle de réserve de valeur."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Cibler la troisième fonction économique, au lieu du seul verbe épargner.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quelle fonction de la monnaie utilisez-vous en conservant de l’argent pour un achat futur, plutôt qu’en le dépensant immédiatement ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "réserve de valeur",
+            "la réserve de valeur",
+            "fonction de réserve de valeur"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "La réserve de valeur. La monnaie permet de reporter un achat, même si l’inflation peut réduire son pouvoir d’achat."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me-more/html/what_is_money.en.html",
+          "claim": "Fonction de réserve de valeur.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "réserve de valeur"
+        ],
+        "reject": [
+          "unité de compte",
+          "moyen d’échange",
+          "troc"
+        ]
+      }
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "monopole-pouvoir-marche",
+      "interaction_slug": "monopole-pouvoir-marche-qcm",
+      "interaction_id": "553f77df-9b7c-461a-b59c-8674a311c2e1",
+      "base": {
+        "prompt": "Même quand une entreprise est seule à vendre un produit, pourquoi ne peut-elle pas fixer n’importe quel prix ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Les clients peuvent renoncer ou choisir un autre produit"
+            },
+            {
+              "id": "b",
+              "label": "La demande ne change jamais quand le prix monte"
+            },
+            {
+              "id": "c",
+              "label": "Un monopole doit toujours vendre à perte"
+            },
+            {
+              "id": "d",
+              "label": "Un seul vendeur garantit un prix fixe pour toujours"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Un prix trop élevé peut pousser les clients à acheter autre chose, à attendre ou à renoncer."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Conserver le lien avec le comportement des clients, sans jamais ni toujours.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Une entreprise est seule sur son marché. Qu’est-ce qui limite encore le prix qu’elle peut pratiquer ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Les clients peuvent réduire leurs achats ou renoncer"
+            },
+            {
+              "id": "b",
+              "label": "Sa part de marché devient automatiquement nulle"
+            },
+            {
+              "id": "c",
+              "label": "Elle doit vendre au coût de production"
+            },
+            {
+              "id": "d",
+              "label": "Son prix est nécessairement fixé par ses salariés"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Les clients peuvent réduire leurs achats. Un vendeur unique fait encore face à une demande et à ses contraintes."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://books.core-econ.org/the-economy-v1/book/text/07.html",
+          "claim": "Demande, choix du prix et pouvoir de marché.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Part nulle contredit le monopole ; vente au coût et fixation par salariés ne sont pas des conséquences nécessaires."
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "monopole-pouvoir-marche",
+      "interaction_slug": "monopole-pouvoir-marche-reponse-courte",
+      "interaction_id": "a19d9406-a172-4fc9-8677-b80697178825",
+      "base": {
+        "prompt": "Comment appelle-t-on un marché où un seul vendeur propose un produit sans concurrent proche ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "monopole",
+            "un monopole",
+            "situation de monopole"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "C’est un monopole. Le vendeur fait face à peu ou pas de concurrence directe."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "A",
+      "rationale": "Conserver un mot courant du débat économique.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel nom donne-t-on à une situation où un seul vendeur sert un marché sans concurrent proche ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "monopole",
+            "un monopole",
+            "situation de monopole"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Un monopole. Son pouvoir dépend aussi des produits de remplacement et des règles applicables."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://books.core-econ.org/the-economy-v1/book/text/07.html",
+          "claim": "Monopole et absence de concurrence proche.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "monopole",
+          "situation de monopole"
+        ],
+        "reject": [
+          "oligopole",
+          "monopsone",
+          "concurrence parfaite"
+        ]
+      }
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "offre-demande-prix",
+      "interaction_slug": "offre-demande-prix-vf",
+      "interaction_id": "b53f9890-bee7-48d1-8815-daabbd9d568a",
+      "base": {
+        "prompt": "À conditions identiques, un prix plus élevé pousse généralement certains acheteurs à réduire leurs achats.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. La demande d’un bien tend souvent à diminuer quand son prix augmente, toutes choses égales par ailleurs."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "A",
+      "rationale": "Conserver le sens courant de la demande, avec les autres conditions précisées.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Pour un bien ordinaire, une hausse du prix tend à réduire la quantité demandée, si les autres conditions restent identiques.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Cette relation décrit un déplacement le long de la demande, sans changer par exemple le revenu des acheteurs."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://books.core-econ.org/the-economy-v1/book/text/08.html",
+          "claim": "Courbe de demande et quantité selon le prix.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "offre-demande-prix",
+      "interaction_slug": "offre-demande-vendeurs-short",
+      "interaction_id": "0530374f-4510-4546-95cb-49fdef96a23e",
+      "base": {
+        "prompt": "Comment appelle-t-on l’ensemble des produits que les vendeurs proposent sur un marché ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "offre",
+            "l'offre",
+            "l offre"
+          ]
+        },
+        "explanation": "C’est l’offre : la quantité de biens ou de services proposée par les vendeurs."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "A",
+      "rationale": "Une distinction de vocabulaire accessible complète la variation du prix.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel mot désigne le côté des vendeurs sur un marché : l’offre ou la demande ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "offre",
+            "l’offre",
+            "l offre"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "L’offre. Elle décrit les quantités que les vendeurs proposent aux différents prix."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://books.core-econ.org/the-economy-v1/book/text/08.html",
+          "claim": "Offre et vendeurs.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "offre",
+          "l’offre"
+        ],
+        "reject": [
+          "demande",
+          "consommation",
+          "besoin"
+        ]
+      }
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "offre-demande-travail",
+      "interaction_slug": "offre-demande-travail-qcm",
+      "interaction_id": "ee5a4034-cb3a-4f00-a716-d03619773845",
+      "base": {
+        "prompt": "Sur le marché du travail, qui offre ses compétences en échange d’un salaire ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Les entreprises qui embauchent"
+            },
+            {
+              "id": "b",
+              "label": "Les personnes qui cherchent un emploi"
+            },
+            {
+              "id": "c",
+              "label": "Les banques centrales"
+            },
+            {
+              "id": "d",
+              "label": "Les services fiscaux"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Ce sont les travailleurs qui proposent leur travail ; les entreprises recherchent des personnes à embaucher."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Lever une confusion fréquente entre offre de travail et offre d’emploi.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Dans le vocabulaire économique du marché du travail, qui représente l’offre de travail ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Les employeurs qui recrutent"
+            },
+            {
+              "id": "b",
+              "label": "Les personnes qui proposent leur travail"
+            },
+            {
+              "id": "c",
+              "label": "Les clients qui achètent les produits"
+            },
+            {
+              "id": "d",
+              "label": "Les organismes qui collectent l’impôt"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Les personnes qui proposent leur travail. Les employeurs constituent la demande de travail, même s’ils publient des « offres d’emploi »."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://books.core-econ.org/the-economy-v1/book/text/09.html",
+          "claim": "Offre de travail : personnes recherchant un emploi ; demande : postes proposés.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Employeurs demandent du travail ; clients et services fiscaux ne constituent pas ce côté du marché."
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "offre-demande-travail",
+      "interaction_slug": "offre-demande-travail-vrai-faux",
+      "interaction_id": "1e52ba74-5074-48ac-aaed-343e92c38444",
+      "base": {
+        "prompt": "Sur le marché du travail, les employeurs cherchent à recruter pour répondre à leurs besoins.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les employeurs représentent la demande de travail, tandis que les candidats proposent leurs compétences."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Rendre explicite la distinction terminologique au lieu d’un truisme sur les besoins des employeurs.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Une entreprise peut publier une « offre d’emploi » tout en représentant, au sens économique, la demande de travail.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Elle cherche à acheter un service de travail ; le vocabulaire des annonces et celui du modèle diffèrent."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://books.core-econ.org/the-economy-v1/book/text/09.html",
+          "claim": "Employeurs demandeurs de travail.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Recouvrement avec le QCM à relire ; le contre-exemple lexical reste utile mais ne doit pas devenir une répétition."
+      ],
+      "status": "A_ARBITRER"
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "offre-demande-travail",
+      "interaction_slug": "offre-demande-travail-reponse-courte",
+      "interaction_id": "fed30649-ff0e-4d3c-aca3-aed837e4951a",
+      "base": {
+        "prompt": "Sur le marché du travail, comment appelle-t-on les organisations qui cherchent à embaucher ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "employeurs",
+            "les employeurs",
+            "entreprises",
+            "les entreprises",
+            "recruteurs",
+            "les recruteurs"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Ce sont les employeurs : entreprises, associations ou administrations qui recrutent des salariés."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Élargir les organisations concernées ; ne plus accepter recruteur comme synonyme automatique de l’employeur.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Une association qui recrute des salariés est-elle, comme une entreprise ou une administration, un employeur ou un salarié ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "employeur",
+            "un employeur",
+            "l’employeur"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Un employeur. La demande de travail ne vient pas uniquement des entreprises privées."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://books.core-econ.org/the-economy-v1/book/text/09.html",
+          "claim": "Demande de travail et organisations qui embauchent.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Ajouter une source française donnant explicitement l’exemple des associations et administrations employeuses."
+      ],
+      "status": "A_ARBITRER",
+      "grading_examples": {
+        "accept": [
+          "employeur",
+          "un employeur"
+        ],
+        "reject": [
+          "salarié",
+          "travailleur",
+          "recruteur"
+        ]
+      }
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "pib-mesure-production",
+      "interaction_slug": "pib-bien-etre-vf",
+      "interaction_id": "2068b251-6d1e-4612-b9bc-d58ab1d62a39",
+      "base": {
+        "prompt": "Le PIB suffit à lui seul pour connaître le bonheur des habitants et l’état de l’environnement.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Il décrit l’activité économique, mais ne mesure directement ni le bien-être ni la qualité de l’environnement."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Illustrer une limite concrète au lieu d’une prétention manifestement excessive sur le bonheur.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Préparer gratuitement le repas de son propre foyer et acheter un repas équivalent au restaurant ne sont pas comptabilisés de la même façon dans le PIB.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les services domestiques non rémunérés pour soi-même sont largement hors du périmètre de cet indicateur."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.insee.fr/fr/statistiques/2123967",
+          "claim": "Travail domestique et mesure au-delà du PIB.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "pib-mesure-production",
+      "interaction_slug": "pib-sigle-short",
+      "interaction_id": "88acaa2e-8e2c-415e-9df4-93a0255b3c6a",
+      "base": {
+        "prompt": "Que signifient les trois lettres de l’indicateur économique « PIB » ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "produit intérieur brut",
+            "le produit intérieur brut"
+          ]
+        },
+        "explanation": "PIB signifie « produit intérieur brut », un indicateur de la production réalisée sur un territoire."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "A",
+      "rationale": "Conserver un sigle de culture économique courante.",
+      "difficulty_rationale": "Repère connu ou observation quotidienne, sans prérequis.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Que signifient les lettres PIB, souvent utilisées pour parler de la production d’un pays ?",
+        "difficulty": 1,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "produit intérieur brut",
+            "le produit intérieur brut"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Produit intérieur brut. Il mesure la production réalisée sur un territoire pendant une période."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/gross-domestic-product-gdp",
+          "claim": "Gross domestic product : production sur un territoire.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "produit intérieur brut"
+        ],
+        "reject": [
+          "produit international brut",
+          "produit intérieur bancaire",
+          "produit national brut"
+        ]
+      }
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "pret-taux-fixe-fonctionnement",
+      "interaction_slug": "pret-taux-fixe-fonctionnement-vrai-faux",
+      "interaction_id": "93e8db54-da96-46e2-adf8-451812673585",
+      "base": {
+        "prompt": "Si les taux du marché baissent, le taux fixé dans votre contrat de prêt reste inchangé sans modification du contrat.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Un taux fixe ne suit pas automatiquement les variations du marché ; une renégociation est une démarche distincte."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "A",
+      "rationale": "Conserver la portée du contrat, sans donner de conseil financier personnalisé.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "La baisse des taux du marché ne réduit pas automatiquement le taux d’un prêt à taux fixe déjà signé.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Une renégociation ou un rachat de crédit est une démarche distincte, qui peut modifier les conditions du prêt."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16123?successfulShare=true",
+          "claim": "Taux fixe inchangé sauf renégociation ou rachat.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "pret-taux-fixe-fonctionnement",
+      "interaction_slug": "pret-taux-fixe-fonctionnement-reponse-courte",
+      "interaction_id": "5125f6b9-85bd-4c0e-b419-52ff5091604c",
+      "base": {
+        "prompt": "Comment appelle-t-on la somme versée chaque mois pour rembourser un prêt ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "mensualité",
+            "une mensualité",
+            "la mensualité",
+            "échéance mensuelle",
+            "une échéance mensuelle"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "C’est une mensualité. Elle comprend généralement une part de capital et des intérêts dans un prêt amortissable."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "A",
+      "rationale": "Conserver un terme utile de contrat, distinct de la nature du taux.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Comment appelle-t-on la somme prévue chaque mois pour rembourser un prêt ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "mensualité",
+            "une mensualité",
+            "la mensualité",
+            "échéance mensuelle",
+            "une échéance mensuelle"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Une mensualité. Dans un prêt amortissable, elle comprend une part de capital et une part d’intérêts."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16123?successfulShare=true",
+          "claim": "Tableau d’amortissement : part de capital et part d’intérêts par mensualité.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "mensualité",
+          "échéance mensuelle"
+        ],
+        "reject": [
+          "annuité",
+          "capital initial",
+          "taux directeur"
+        ]
+      }
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "productivite-horaire-valeur-ajoutee",
+      "interaction_slug": "productivite-horaire-valeur-ajoutee-qcm",
+      "interaction_id": "b8a69ad3-2f6e-49d3-8e31-e3ad3bc116fd",
+      "base": {
+        "prompt": "Quel rapport définit la productivité horaire apparente du travail ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Chiffre d’affaires ÷ nombre d’habitants"
+            },
+            {
+              "id": "b",
+              "label": "Valeur ajoutée en volume ÷ heures travaillées"
+            },
+            {
+              "id": "c",
+              "label": "Salaires versés ÷ heures travaillées"
+            },
+            {
+              "id": "d",
+              "label": "Heures travaillées ÷ nombre de salariés"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "La productivité horaire rapporte la valeur ajoutée en volume aux heures travaillées. Le dénominateur mesure ici le travail en heures."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Conserver une mesure exigeante mais contextualisée, avec quatre ratios plausibles.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Un atelier veut suivre sa productivité horaire apparente. Quel rapport doit-il mesurer ?",
+        "difficulty": 4,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Chiffre d’affaires / nombre d’habitants"
+            },
+            {
+              "id": "b",
+              "label": "Valeur ajoutée en volume / heures travaillées"
+            },
+            {
+              "id": "c",
+              "label": "Salaires / heures travaillées"
+            },
+            {
+              "id": "d",
+              "label": "Heures travaillées / salariés"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Valeur ajoutée en volume divisée par les heures travaillées. La mesure en volume écarte l’effet des prix."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.insee.fr/fr/metadonnees/definition/c1977",
+          "claim": "Valeur ajoutée en volume et volume de travail en heures.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "A ne mesure pas le travail ; C rémunération horaire ; D durée moyenne par salarié."
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "productivite-horaire-valeur-ajoutee",
+      "interaction_slug": "productivite-horaire-valeur-ajoutee-vf",
+      "interaction_id": "b3272060-854f-4de1-a4f5-0035afe5881e",
+      "base": {
+        "prompt": "La productivité d’un atelier dépend uniquement des efforts individuels de ses salariés.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Elle dépend aussi des machines, des outils, de l’organisation et des méthodes de production."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Supprimer uniquement et expliquer le terme sans culpabiliser les salariés.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Une hausse de la productivité apparente du travail peut venir de meilleurs équipements ou d’une meilleure organisation.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le mot « apparente » rappelle que le résultat dépend de l’ensemble des facteurs, pas seulement de l’effort individuel."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.insee.fr/fr/metadonnees/definition/c1977",
+          "claim": "Apparente : influence de tous les facteurs et de leur combinaison.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "productivite-horaire-valeur-ajoutee",
+      "interaction_slug": "productivite-horaire-valeur-ajoutee-short",
+      "interaction_id": "d4fa2e65-3108-4545-b30e-0e333dfb9277",
+      "base": {
+        "prompt": "Pour calculer la productivité horaire apparente, par quoi divise-t-on la valeur ajoutée en volume ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "heures",
+            "les heures",
+            "heures travaillées",
+            "les heures travaillées",
+            "nombre d’heures travaillées",
+            "nombre d'heures travaillées",
+            "le nombre d’heures travaillées",
+            "le nombre d'heures travaillées",
+            "nombre d’heures",
+            "nombre d'heures"
+          ]
+        },
+        "explanation": "On divise par le nombre d’heures travaillées. Diviser par le nombre de personnes en emploi correspondrait à une mesure par tête."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Explorer l’autre dénominateur plutôt que redemander les heures déjà données dans le QCM.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Si la valeur ajoutée en volume est divisée par le nombre de personnes en emploi plutôt que par leurs heures, quelle productivité obtient-on ?",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "productivité par tête",
+            "la productivité par tête",
+            "par tête",
+            "productivité par personne en emploi"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "La productivité par tête. Elle n’est pas la même mesure que la productivité horaire."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.insee.fr/fr/metadonnees/definition/c1977",
+          "claim": "Productivité par tête : nombre de personnes en emploi.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "productivité par tête",
+          "par tête"
+        ],
+        "reject": [
+          "productivité horaire",
+          "salaire moyen",
+          "durée du travail"
+        ]
+      }
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "progres-technique-productivite",
+      "interaction_slug": "progres-technique-productivite-qcm",
+      "interaction_id": "6bb336cc-ce65-4804-8594-fd97e46a59fb",
+      "base": {
+        "prompt": "Une usine fabrique davantage d’objets grâce à une machine plus efficace, sans augmenter les heures travaillées. Qu’est-ce qui progresse ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Sa productivité"
+            },
+            {
+              "id": "b",
+              "label": "Forcément l’inflation"
+            },
+            {
+              "id": "c",
+              "label": "Automatiquement le chômage"
+            },
+            {
+              "id": "d",
+              "label": "Le déficit public"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Sa productivité : elle obtient davantage de production avec les mêmes moyens."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "La productivité est déjà couverte ; distinguer procédé et produit apporte une nouvelle connaissance.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Une entreprise met en service une nouvelle méthode de fabrication, nettement améliorée. De quelle innovation s’agit-il ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Une innovation de procédé"
+            },
+            {
+              "id": "b",
+              "label": "Une innovation de produit"
+            },
+            {
+              "id": "c",
+              "label": "Une hausse du prix de vente"
+            },
+            {
+              "id": "d",
+              "label": "Un changement de propriétaire"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Une innovation de procédé. Elle porte sur la façon de produire, plutôt que sur le produit vendu."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.insee.fr/fr/metadonnees/definition/c1182",
+          "claim": "Deux catégories : produit et procédés d’entreprise.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Produit concerne le bien ou service introduit ; prix et propriété ne décrivent pas à eux seuls une méthode nouvelle."
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "progres-technique-productivite",
+      "interaction_slug": "progres-technique-productivite-vrai-faux",
+      "interaction_id": "d4ed75ee-7638-4dfa-9753-00d7048baa66",
+      "base": {
+        "prompt": "Une meilleure organisation du travail peut aider une entreprise à produire davantage sans allonger les journées.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les nouvelles méthodes et technologies peuvent augmenter la productivité."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Conserver les innovations non matérielles sans assimiler n’importe quel changement à un progrès.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Une innovation peut concerner l’organisation du travail, sans se limiter à une nouvelle machine.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Des procédés nouveaux ou améliorés peuvent transformer la logistique, les décisions ou l’organisation."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.insee.fr/fr/metadonnees/definition/c1182",
+          "claim": "Procédés incluant organisation, logistique et processus de décision.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "progres-technique-productivite",
+      "interaction_slug": "progres-technique-productivite-reponse-courte",
+      "interaction_id": "efc4bcc1-3458-4581-abf0-8eb312373d9e",
+      "base": {
+        "prompt": "Comment appelle-t-on l’arrivée d’une nouvelle méthode ou d’une nouvelle technologie qui améliore la production ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "innovation",
+            "une innovation",
+            "innovation technique",
+            "innovation technologique",
+            "progrès technique",
+            "le progrès technique"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "C’est une innovation. Une nouvelle machine, un procédé ou une meilleure organisation peuvent transformer la production."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Compléter les catégories plutôt que redemander innovation de manière vague.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Dans le vocabulaire de l’innovation, comment nomme-t-on celle qui porte sur un bien ou un service nouveau ou nettement amélioré : de produit ou de procédé ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "innovation de produit",
+            "une innovation de produit",
+            "de produit",
+            "produit"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Une innovation de produit. Elle concerne ce qui est proposé aux utilisateurs, plutôt que la seule méthode de fabrication."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.insee.fr/fr/metadonnees/definition/c1182",
+          "claim": "Innovation de produit : bien ou service nouveau ou amélioré.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "innovation de produit",
+          "produit"
+        ],
+        "reject": [
+          "innovation de procédé",
+          "procédé",
+          "invention"
+        ]
+      }
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "risque-diversification-portefeuille",
+      "interaction_slug": "risque-diversification-portefeuille-qcm",
+      "interaction_id": "8da00ff1-61ed-4655-95a3-d720fee98615",
+      "base": {
+        "prompt": "Quelle stratégie répartit les investissements entre plusieurs actifs pour limiter la dépendance à un seul ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Concentration"
+            },
+            {
+              "id": "b",
+              "label": "Diversification"
+            },
+            {
+              "id": "c",
+              "label": "Spéculation sur un titre unique"
+            },
+            {
+              "id": "d",
+              "label": "Endettement"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "La diversification. Répartir les placements entre des actifs qui ne réagissent pas tous de la même façon réduit la dépendance à un seul investissement, sans garantir l’absence de pertes."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "A",
+      "rationale": "Conserver un principe courant de lecture des placements, sans promesse de sécurité totale.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quelle stratégie consiste à répartir un portefeuille entre plusieurs actifs plutôt qu’à dépendre d’un seul ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La concentration"
+            },
+            {
+              "id": "b",
+              "label": "La diversification"
+            },
+            {
+              "id": "c",
+              "label": "La vente à découvert"
+            },
+            {
+              "id": "d",
+              "label": "L’endettement"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "La diversification. Elle réduit la dépendance à un seul investissement, sans garantir un gain."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.amf-france.org/fr/diversification",
+          "claim": "Répartition entre types de titres, secteurs et régions.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Concentration fait l’inverse ; vente à découvert et endettement ne répartissent pas nécessairement les actifs."
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "risque-diversification-portefeuille",
+      "interaction_slug": "risque-diversification-portefeuille-vrai-faux",
+      "interaction_id": "981e6c2e-93d9-4add-850d-18ca3b5f4ad3",
+      "base": {
+        "prompt": "Diversifier les investissements réduit surtout le risque lié à certains actifs, sans éliminer tout le risque de marché.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. La diversification peut réduire les risques propres à certains actifs, mais une baisse générale des marchés peut toucher de nombreux placements à la fois."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "A",
+      "rationale": "Conserver la limite de diversification, pour éviter toute promesse de rendement.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Un portefeuille diversifié peut quand même perdre de la valeur lors d’une baisse générale des marchés.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Répartir les placements ne supprime pas les risques communs à de nombreux actifs."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.amf-france.org/fr/espace-epargnants/savoir-bien-investir/conseils-pratiques/diversifier-ses-placements",
+          "claim": "Diversification et risque des investissements.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "risque-diversification-portefeuille",
+      "interaction_slug": "risque-diversification-portefeuille-reponse-courte",
+      "interaction_id": "cfaab8e6-e719-4f62-804f-057ef58890ac",
+      "base": {
+        "prompt": "Comment appelle-t-on le risque de pertes qui touche les investissements lorsque l’ensemble des marchés baisse ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "risque de marché",
+            "le risque de marché",
+            "risque systématique",
+            "le risque systématique"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "C’est le risque de marché : diversifier les placements peut réduire certains risques, mais pas supprimer celui-ci."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Le contenant complète stratégie et limite, au lieu de redemander le risque déjà décrit dans le vrai/faux.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel nom donne-t-on à l’ensemble des placements financiers détenus par une personne ou un fonds ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "portefeuille",
+            "un portefeuille",
+            "portefeuille financier",
+            "un portefeuille financier",
+            "portefeuille de placements"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Un portefeuille. Sa composition peut être répartie entre plusieurs actifs, secteurs ou régions."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.amf-france.org/fr/diversification",
+          "claim": "Portefeuille et répartition des placements.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "portefeuille",
+          "portefeuille financier"
+        ],
+        "reject": [
+          "dividende",
+          "capitalisation boursière",
+          "indice boursier"
+        ]
+      }
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "role-banques-commerciales",
+      "interaction_slug": "role-banques-commerciales-qcm",
+      "interaction_id": "518113bc-87d6-4309-9c71-b56ceca1b1e5",
+      "base": {
+        "prompt": "Quand une banque accorde un prêt pour acheter une voiture, que se passe-t-il généralement sur les comptes ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Elle enregistre un prêt et crédite un compte du montant accordé"
+            },
+            {
+              "id": "b",
+              "label": "Elle imprime directement des billets dans ses bureaux"
+            },
+            {
+              "id": "c",
+              "label": "Elle efface automatiquement la dette du client"
+            },
+            {
+              "id": "d",
+              "label": "Elle doit nécessairement vendre une action à chaque prêt"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "La banque enregistre une créance et crée un dépôt correspondant au prêt. Elle ne fabrique pas elle-même des billets."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Conserver la création par crédit, avec quatre écritures ou opérations distinctes.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Lorsqu’une banque accorde un nouveau prêt et verse son montant sur un compte, quelle écriture accompagne normalement la dette de l’emprunteur ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Un dépôt crédité sur le compte"
+            },
+            {
+              "id": "b",
+              "label": "Une suppression du capital de la banque"
+            },
+            {
+              "id": "c",
+              "label": "Une annulation du prêt"
+            },
+            {
+              "id": "d",
+              "label": "Un dividende versé aux actionnaires"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Un dépôt crédité. Le crédit bancaire peut ainsi créer de la monnaie inscrite sur un compte."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy",
+          "claim": "Crédit bancaire et création de dépôt.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Aucune des autres opérations ne correspond à l’inscription du montant prêté sur le compte de l’emprunteur."
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "role-banques-commerciales",
+      "interaction_slug": "role-banques-commerciales-vf",
+      "interaction_id": "b0591fc8-c3b3-4917-b5f9-5c09b7c1ff5f",
+      "base": {
+        "prompt": "Une banque peut accorder autant de crédits qu’elle le souhaite, sans limite financière ni réglementaire.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Les risques, les fonds propres, la liquidité et la réglementation limitent les prêts."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Remplacer une absence de limite caricaturale par le mouvement inverse du crédit.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Le remboursement du capital d’un crédit bancaire peut détruire la monnaie qui avait été créée lors de son octroi.",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le mécanisme de création par crédit a son pendant lors du remboursement du capital ; les intérêts sont distincts."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.bankofengland.co.uk/explainers/how-is-money-created",
+          "claim": "Remboursement et suppression de la monnaie créée.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "role-banques-commerciales",
+      "interaction_slug": "role-banques-commerciales-reponse-courte",
+      "interaction_id": "aaa41939-dfa2-46d2-b47c-16775dda8485",
+      "base": {
+        "prompt": "Comment appelle-t-on la création de monnaie qui peut accompagner l’octroi d’un prêt bancaire ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "création monétaire",
+            "la création monétaire",
+            "création de monnaie",
+            "création monétaire bancaire"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "C’est la création monétaire. Un crédit peut faire apparaître un dépôt utilisable pour les paiements."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Le support complète création et remboursement, sans redemander création monétaire.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel adjectif qualifie la monnaie inscrite sur les comptes, transférée par exemple par virement ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "scripturale",
+            "monnaie scripturale",
+            "la monnaie scripturale"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Scripturale. Le virement déplace cette monnaie entre comptes ; il ne transporte pas des billets."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.banque-france.fr/system/files/2023-01/bdf_234-2_monnaie_contreparties.pdf",
+          "claim": "Monnaie scripturale, paiements par virement ou carte.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "scripturale",
+          "monnaie scripturale"
+        ],
+        "reject": [
+          "fiduciaire",
+          "métallique",
+          "carte bancaire"
+        ]
+      }
+    }
+  ]
+}
