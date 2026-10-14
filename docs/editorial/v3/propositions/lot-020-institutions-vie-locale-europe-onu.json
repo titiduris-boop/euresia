@@ -1,0 +1,1965 @@
+{
+  "schema_version": "v3-editorial-batch-1",
+  "status": "EDITORIAL_DRAFT_NOT_FOR_IMPORT",
+  "source_release": "culture-g-v2-f67f6a8af8591ee4",
+  "entries": [
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "administration-prefet-maire",
+      "interaction_slug": "administration-prefet-maire-vrai-faux",
+      "interaction_id": "7d2171d8-dc56-4578-af7d-6c300da2e12f",
+      "base": {
+        "prompt": "Lorsqu’il célèbre un mariage civil, le maire agit aussi en tant qu’agent de l’État.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le maire a une double fonction : exécutif communal et agent de l’État, notamment pour l’état civil."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "A",
+      "rationale": "Conserver une double fonction concrète, distincte du préfet ciblé par le pilote.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "En France, le maire agit aussi au nom de l’État lorsqu’il exerce ses fonctions d’officier d’état civil.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le maire cumule des fonctions communales et certaines missions exercées pour l’État."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.collectivites-locales.gouv.fr/connaitre-les-acteurs-et-les-institutions/elus-locaux/le-maire/le-maire-agent-de-letat",
+          "claim": "Maire agent de l’État et officier d’état civil.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "administration-prefet-maire",
+      "interaction_slug": "administration-prefet-maire-reponse-courte",
+      "interaction_id": "a2b36d54-8b6f-48b8-8425-74e3ad7d7a13",
+      "base": {
+        "prompt": "Qui est chargé de l’administration municipale et de l’exécution des décisions du conseil municipal ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "maire",
+            "le maire"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Le maire. Il gère la commune sous les contrôles prévus par la loi."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "B",
+      "rationale": "Le maire est déjà cité ; introduire un acte que les habitants rencontrent dans leur commune.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel type d’acte un maire prend-il, par exemple, pour réglementer localement le stationnement ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "arrêté municipal",
+            "un arrêté municipal",
+            "arrêté",
+            "un arrêté",
+            "arrêté du maire"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Un arrêté municipal. Cet acte fixe une décision prise par le maire dans le cadre de ses pouvoirs."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.collectivites-locales.gouv.fr/connaitre-les-acteurs-et-les-institutions/elus-locaux/le-maire/le-maire-chef-de-ladministration-municipale",
+          "claim": "Décisions du maire formalisées notamment par arrêtés.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "La nature de l’acte est vérifiée ; joindre le texte précis sur la police du stationnement avant validation de cet exemple."
+      ],
+      "status": "A_ARBITRER",
+      "grading_examples": {
+        "accept": [
+          "arrêté municipal",
+          "un arrêté",
+          "arrêté du maire"
+        ],
+        "reject": [
+          "loi",
+          "décret présidentiel",
+          "circulaire ministérielle"
+        ]
+      }
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "assemblee-generale-onu-une-voix",
+      "interaction_slug": "assemblee-generale-onu-une-voix-qcm",
+      "interaction_id": "67d30c5d-ff0e-46f2-b0cf-81a3a4d332b3",
+      "base": {
+        "prompt": "À l’Assemblée générale de l’ONU, quel poids a le vote d’un petit pays par rapport à celui d’un grand pays ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Il dépend de sa population"
+            },
+            {
+              "id": "b",
+              "label": "Il dépend de son PIB"
+            },
+            {
+              "id": "c",
+              "label": "Il dépend de sa contribution financière"
+            },
+            {
+              "id": "d",
+              "label": "Une voix, comme chaque autre membre"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "Chaque membre a une voix. Ni sa population ni sa contribution financière ne donnent de voix supplémentaires."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "B",
+      "rationale": "Le pilote vérifie déjà une voix par État ; une localisation connue complète les règles de vote.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Dans quelle ville se tient habituellement le débat général annuel de l’Assemblée générale de l’ONU ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Genève"
+            },
+            {
+              "id": "b",
+              "label": "Vienne"
+            },
+            {
+              "id": "c",
+              "label": "New York"
+            },
+            {
+              "id": "d",
+              "label": "La Haye"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "New York. L’Assemblée générale y réunit les représentants des États membres."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://static.un.org/fr/ga/",
+          "claim": "Sessions ordinaires de l’Assemblée générale à New York.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Trois villes d’institutions internationales ; aucune n’accueille ce débat général habituel."
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "assemblee-generale-onu-une-voix",
+      "interaction_slug": "assemblee-generale-onu-une-voix-short",
+      "interaction_id": "c3208d97-a6ce-4234-816a-64f6e61e01a0",
+      "base": {
+        "prompt": "Pour une décision ordinaire à l’Assemblée générale de l’ONU, hors questions importantes, quelle majorité des présents et votants suffit ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "majorité",
+            "la majorité",
+            "majorité simple",
+            "la majorité simple",
+            "une majorité simple",
+            "plus de la moitié",
+            "majorité des présents et votants",
+            "la majorité des présents et votants"
+          ]
+        },
+        "explanation": "La majorité simple. Les voix favorables doivent dépasser la moitié des votes exprimés."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "B",
+      "rationale": "Conserver une distinction institutionnelle avancée plutôt qu’une majorité simple redemandée sans contexte.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "À l’Assemblée générale de l’ONU, quelle fraction des présents et votants est requise pour les décisions sur les questions importantes ?",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "deux tiers",
+            "les deux tiers",
+            "2/3",
+            "majorité des deux tiers",
+            "une majorité des deux tiers",
+            "deux-tiers"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Les deux tiers des présents et votants. D’autres décisions relèvent de la majorité prévue pour les questions ordinaires."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://legal.un.org/repertory/art18.shtml",
+          "claim": "Article 18 : deux tiers pour questions importantes, majorité des présents et votants pour les autres.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "deux tiers",
+          "2/3",
+          "majorité des deux tiers"
+        ],
+        "reject": [
+          "unanimité",
+          "1/2",
+          "trois quarts"
+        ]
+      }
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "chef-etat-chef-gouvernement",
+      "interaction_slug": "chef-etat-chef-gouvernement-qcm",
+      "interaction_id": "d6d47cd5-4ead-4fe8-9250-bdad9ab5628b",
+      "base": {
+        "prompt": "Dans une monarchie parlementaire, le souverain est chef de l’État. Quelle fonction le Premier ministre occupe-t-il généralement ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Chef de l’État"
+            },
+            {
+              "id": "b",
+              "label": "Chef du gouvernement"
+            },
+            {
+              "id": "c",
+              "label": "Président du Parlement"
+            },
+            {
+              "id": "d",
+              "label": "Président de la cour constitutionnelle"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Chef du gouvernement. Dans ce type de système, les deux fonctions sont distinctes ; ce n’est pas le cas dans tous les régimes."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "B",
+      "rationale": "Préciser un pays plutôt que généraliser à toutes les monarchies parlementaires.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Au Royaume-Uni, le souverain est chef de l’État. Quelle fonction revient au Premier ministre ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Chef du gouvernement"
+            },
+            {
+              "id": "b",
+              "label": "Président de la Chambre des communes"
+            },
+            {
+              "id": "c",
+              "label": "Chef de l’État"
+            },
+            {
+              "id": "d",
+              "label": "Président de la Cour suprême"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Chef du gouvernement. Les fonctions de chef de l’État et de chef du gouvernement y sont distinctes."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.gov.uk/government/ministers/prime-minister",
+          "claim": "Prime Minister : leader of His Majesty’s Government.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Trois autres fonctions institutionnelles, distinctes de la direction du gouvernement."
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "chef-etat-chef-gouvernement",
+      "interaction_slug": "chef-etat-chef-gouvernement-vrai-faux",
+      "interaction_id": "7ff8c2ba-3034-47f6-9200-dc86f51e9d97",
+      "base": {
+        "prompt": "Selon l’article 21, c’est le Président de la République qui dirige l’action du Gouvernement français.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Cette mission revient au Premier ministre. Il faut distinguer les compétences constitutionnelles des équilibres politiques en pratique."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "A",
+      "rationale": "Conserver la règle constitutionnelle, sans l’assimiler aux rapports de force politiques du moment.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Selon la Constitution française, le Premier ministre dirige l’action du Gouvernement.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. L’article 21 lui attribue cette mission ; elle se distingue des pouvoirs propres du Président."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://qpc360.conseil-constitutionnel.fr/constitution-4-octobre-1958",
+          "claim": "Article 21 : direction de l’action du Gouvernement par le Premier ministre.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "chef-etat-chef-gouvernement",
+      "interaction_slug": "chef-etat-chef-gouvernement-reponse-courte",
+      "interaction_id": "729bbabb-c373-4b0e-ab44-7ef20af95e70",
+      "base": {
+        "prompt": "En France, la direction de l’action du Gouvernement par le Premier ministre est inscrite à l’article 20 ou 21 de la Constitution ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "21",
+            "article 21",
+            "l'article 21"
+          ],
+          "answer_kind": "number"
+        },
+        "explanation": "L’article 21. L’article 20 définit les missions du Gouvernement dans son ensemble."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "B",
+      "rationale": "Remplacer un numéro d’article par une situation politique utile à comprendre.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "En France, quel nom donne-t-on à la coexistence d’un Président et d’une majorité à l’Assemblée nationale qui lui est politiquement opposée ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "cohabitation",
+            "la cohabitation",
+            "une cohabitation"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "La cohabitation. Le Premier ministre s’appuie alors sur une majorité différente de celle du Président."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.vie-publique.fr/parole-dexpert/270319-les-cohabitations",
+          "claim": "Définition : coexistence du Président et d’une majorité opposée à l’Assemblée nationale.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "cohabitation",
+          "la cohabitation"
+        ],
+        "reject": [
+          "coalition",
+          "dissolution",
+          "alternance seule"
+        ]
+      }
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "citoyennete-nationalite-droits",
+      "interaction_slug": "citoyennete-nationalite-droits-qcm",
+      "interaction_id": "67b11688-f9e9-4249-86b2-6a5aed800fb3",
+      "base": {
+        "prompt": "Habiter dans un pays ne signifie pas forcément en être ressortissant. Quel lien juridique unit une personne à un État ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le domicile"
+            },
+            {
+              "id": "b",
+              "label": "La profession"
+            },
+            {
+              "id": "c",
+              "label": "La nationalité"
+            },
+            {
+              "id": "d",
+              "label": "La résidence temporaire"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "La nationalité. Elle se distingue du lieu de résidence et peut donner accès à certains droits politiques."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "A",
+      "rationale": "Conserver une distinction quotidienne entre appartenance juridique et lieu de vie.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quel lien juridique rattache une personne à un État, indépendamment de son adresse de résidence ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le domicile"
+            },
+            {
+              "id": "b",
+              "label": "La nationalité"
+            },
+            {
+              "id": "c",
+              "label": "La profession"
+            },
+            {
+              "id": "d",
+              "label": "Le visa touristique"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "La nationalité. Résider dans un pays et en être ressortissant sont deux choses différentes."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.unhcr.org/fr-fr/apatrides.html",
+          "claim": "Présentation de la nationalité et de l’apatridie par le HCR.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Adresse, activité et autorisation de séjour n’établissent pas à eux seuls la nationalité."
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "citoyennete-nationalite-droits",
+      "interaction_slug": "citoyennete-nationalite-droits-vrai-faux",
+      "interaction_id": "1bbab626-8b11-4f48-bd1b-91e3503321d9",
+      "base": {
+        "prompt": "Une personne peut garder sa nationalité même lorsqu’elle vit durablement à l’étranger.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. La nationalité est un lien juridique avec l’État ; elle ne se confond pas avec le pays de résidence."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "B",
+      "rationale": "Un exemple documenté évite de refaire exactement le lien résidence/nationalité du QCM.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Une personne sans nationalité peut avoir vécu toute sa vie dans le même pays.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. L’apatridie ne signifie pas nécessairement avoir migré ou n’avoir aucun lieu de résidence."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://help.unhcr.org/global/fr/apatridie/",
+          "claim": "Les personnes apatrides sont pour la majorité nées dans le pays où elles ont vécu toute leur vie.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "citoyennete-nationalite-droits",
+      "interaction_slug": "citoyennete-nationalite-droits-reponse-courte",
+      "interaction_id": "3b8ee6a0-5198-4ff8-a56d-c27ce45294aa",
+      "base": {
+        "prompt": "Un passeport français identifie son titulaire comme ressortissant français. Quel lien juridique avec la France indique-t-il ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Nationalité",
+            "la nationalité"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "La nationalité. Les droits liés à cette qualité dépendent aussi d’autres conditions, comme l’âge pour voter."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "B",
+      "rationale": "Un cas humain important remplace la troisième demande de nationalité.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Comment qualifie-t-on une personne qu’aucun État ne reconnaît comme son ressortissant selon sa législation ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "apatride",
+            "une personne apatride",
+            "un apatride",
+            "une apatride"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Apatride. Elle ne possède la nationalité d’aucun pays ; cela ne se confond pas avec le statut de réfugié."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.unhcr.org/fr-fr/apatrides.html",
+          "claim": "Définition juridique internationale d’une personne apatride.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "apatride",
+          "une personne apatride"
+        ],
+        "reject": [
+          "réfugié",
+          "expatrié",
+          "étranger"
+        ]
+      }
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "collectivites-territoriales-competences",
+      "interaction_slug": "collectivites-territoriales-competences-qcm",
+      "interaction_id": "cb86df97-e89c-41db-b949-e685e64cfd54",
+      "base": {
+        "prompt": "En France, quel niveau de collectivité joue un rôle central dans l’aide sociale, notamment l’aide aux personnes âgées et la protection de l’enfance ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La commune"
+            },
+            {
+              "id": "b",
+              "label": "La région"
+            },
+            {
+              "id": "c",
+              "label": "Un État fédéré"
+            },
+            {
+              "id": "d",
+              "label": "Le département"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "Le département. D’autres acteurs interviennent aussi : les compétences sociales ne lui appartiennent pas exclusivement."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "B",
+      "rationale": "Conserver le rôle central sans présenter l’aide sociale comme une exclusivité.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "En France, quel échelon territorial a une compétence de droit commun en matière d’aide sociale ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La région"
+            },
+            {
+              "id": "b",
+              "label": "La commune"
+            },
+            {
+              "id": "c",
+              "label": "Le département"
+            },
+            {
+              "id": "d",
+              "label": "L’intercommunalité"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Le département. Les communes conservent aussi des attributions sociales, notamment facultatives."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.collectivites-locales.gouv.fr/animer-les-territoires/services-la-population/les-services-publics-locaux/action-sociale-et-sante",
+          "claim": "Compétence de droit commun du département et attributions conservées par la commune.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre échelons locaux intervenant dans la vie des habitants ; le département détient la compétence de droit commun visée."
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "collectivites-territoriales-competences",
+      "interaction_slug": "collectivites-territoriales-competences-vrai-faux",
+      "interaction_id": "5e4cafcf-95f8-42ba-83b7-07fa1a1bf5b2",
+      "base": {
+        "prompt": "Puisque le département intervient dans l’aide sociale, une commune n’a jamais le droit de proposer une aide aux habitants.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Les communes peuvent notamment proposer des aides facultatives, par exemple par leur centre communal d’action sociale."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "B",
+      "rationale": "Remplacer une double négation avec jamais par une possibilité concrète.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Une commune peut proposer des aides sociales facultatives à ses habitants.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le rôle du département n’empêche pas les interventions sociales communales prévues par la loi."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.collectivites-locales.gouv.fr/animer-les-territoires/services-la-population/les-services-publics-locaux/action-sociale-et-sante",
+          "claim": "Aide sociale facultative de la commune et du CCAS.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "collectivites-territoriales-competences",
+      "interaction_slug": "collectivites-territoriales-competences-reponse-courte",
+      "interaction_id": "71db78f2-f47d-4c27-8741-829973cce630",
+      "base": {
+        "prompt": "Quel organisme, souvent désigné par quatre lettres, peut proposer des aides sociales au niveau d’une commune ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "CCAS",
+            "le CCAS",
+            "centre communal d'action sociale",
+            "centre communal d’action sociale"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Le CCAS, centre communal d’action sociale. Il accompagne les habitants et peut proposer des aides facultatives."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "A",
+      "rationale": "Demander le développement du sigle pour que le nom de l’organisme soit réellement appris.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel organisme communal d’aide sociale désigne le sigle CCAS ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "centre communal d’action sociale",
+            "centre communal d'action sociale",
+            "le centre communal d’action sociale",
+            "centre communal action sociale"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Le centre communal d’action sociale. Il intervient auprès des habitants et dans l’accès aux aides."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.collectivites-locales.gouv.fr/animer-les-territoires/services-la-population/les-services-publics-locaux/action-sociale-et-sante",
+          "claim": "Centre communal d’action sociale, organisation et missions.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "centre communal d’action sociale",
+          "centre communal action sociale"
+        ],
+        "reject": [
+          "caisse centrale d’assurance sociale",
+          "CAF",
+          "conseil communal d’action sociale",
+          "CCAS"
+        ]
+      }
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "commission-europeenne-propose-lois",
+      "interaction_slug": "commission-europeenne-propose-lois-qcm",
+      "interaction_id": "0cfaee5c-ad69-4916-b835-8d55387ef41f",
+      "base": {
+        "prompt": "L’Union européenne veut préparer une nouvelle législation. Quelle institution présente généralement la proposition de départ ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La Commission européenne"
+            },
+            {
+              "id": "b",
+              "label": "Le Conseil européen"
+            },
+            {
+              "id": "c",
+              "label": "La Banque centrale européenne"
+            },
+            {
+              "id": "d",
+              "label": "La Cour de justice de l’Union européenne"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "La Commission européenne. Elle dispose en général du droit d’initiative ; proposer le texte ne signifie pas l’adopter seule."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "A",
+      "rationale": "Conserver généralement et le cadre de la procédure ordinaire, avec ses exceptions.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Dans la procédure législative ordinaire de l’Union européenne, quelle institution présente généralement la proposition initiale ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le Conseil européen"
+            },
+            {
+              "id": "b",
+              "label": "La Commission européenne"
+            },
+            {
+              "id": "c",
+              "label": "La Banque centrale européenne"
+            },
+            {
+              "id": "d",
+              "label": "La Cour de justice de l’Union européenne"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "La Commission européenne. Le droit d’initiative ne lui permet pas d’adopter ensuite le texte à elle seule."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.consilium.europa.eu/fr/council-eu/decision-making/ordinary-legislative-procedure/",
+          "claim": "Proposition par la Commission, droit d’initiative et exceptions.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Trois autres institutions de l’Union, aux fonctions différentes."
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "commission-europeenne-propose-lois",
+      "interaction_slug": "commission-europeenne-propose-lois-vf",
+      "interaction_id": "8f9f1679-fab9-4566-a503-c3e7da4019f6",
+      "base": {
+        "prompt": "Dans la procédure législative ordinaire, une proposition de la Commission devient une loi européenne dès que la Commission l’approuve.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Le Parlement européen et le Conseil de l’Union européenne doivent adopter le texte ; ils peuvent aussi le modifier."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "B",
+      "rationale": "Explorer la participation citoyenne plutôt que répéter les institutions d’adoption.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Une initiative citoyenne européenne peut demander à la Commission de présenter une proposition législative.",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. La Commission doit motiver sa décision, mais la demande ne l’oblige pas à proposer le texte souhaité."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.consilium.europa.eu/fr/council-eu/decision-making/ordinary-legislative-procedure/",
+          "claim": "Initiative citoyenne : demande à la Commission, qui décide et motive sa décision.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "commission-europeenne-propose-lois",
+      "interaction_slug": "commission-europeenne-propose-lois-short",
+      "interaction_id": "264fa5db-34d5-4f39-94ed-4d357988b4d6",
+      "base": {
+        "prompt": "Dans la procédure ordinaire de l’Union, quels deux acteurs doivent s’accorder pour adopter un texte proposé par la Commission ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "le Parlement européen et le Conseil de l’Union européenne",
+            "Parlement européen et Conseil de l’Union européenne",
+            "le Parlement et le Conseil de l’Union européenne",
+            "Parlement européen et Conseil de l’UE",
+            "Conseil de l’Union européenne et Parlement européen",
+            "le Conseil de l’Union européenne et le Parlement européen"
+          ]
+        },
+        "explanation": "Le Parlement européen et le Conseil de l’Union européenne. Le Conseil réunit les ministres des États membres, et non leurs chefs d’État ou de gouvernement."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "B",
+      "rationale": "Proposer un QCM à la place d’une réponse libre à deux institutions, fragile face aux abréviations et à l’ordre des mots.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Dans la procédure législative ordinaire de l’UE, qui doit s’accorder sur le même texte pour l’adopter ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La Commission et la Banque centrale européenne"
+            },
+            {
+              "id": "b",
+              "label": "Le Conseil européen et la Cour de justice"
+            },
+            {
+              "id": "c",
+              "label": "Le Parlement européen et le Conseil de l’Union européenne"
+            },
+            {
+              "id": "d",
+              "label": "La Commission et le Conseil de l’Europe"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Le Parlement européen et le Conseil de l’Union européenne. Ce sont les deux colégislateurs de cette procédure."
+      },
+      "changes": {
+        "type": true,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.consilium.europa.eu/fr/council-eu/decision-making/ordinary-legislative-procedure/",
+          "claim": "Accord du Conseil de l’UE et du Parlement européen sur un même texte.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Changement de format proposé seulement dans le brouillon V3 ; validation humaine et intégration future dans un catalogue versionné nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Trois couples d’institutions confondant initiative, chefs d’État, justice ou Conseil de l’Europe."
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "conseil-municipal-affaires-commune",
+      "interaction_slug": "conseil-municipal-affaires-commune-vf",
+      "interaction_id": "a2c660ad-af1c-496a-9933-5dbe3d4e7ee8",
+      "base": {
+        "prompt": "Le budget d’une commune doit être voté par son conseil municipal.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Ce vote autorise les recettes et dépenses prévues ; le maire exécute ensuite le budget."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "A",
+      "rationale": "Conserver une décision de vie locale distincte de l’élection du maire dans le pilote.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "En France, le conseil municipal vote le budget de la commune.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Il délibère sur les finances communales ; le maire assure ensuite l’exécution du budget."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.collectivites-locales.gouv.fr/connaitre-les-acteurs-et-les-institutions/structures-territoriales/les-communes/le-conseil-municipal",
+          "claim": "Conseil municipal : vote du budget et affaires communales.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "conseil-municipal-affaires-commune",
+      "interaction_slug": "conseil-municipal-affaires-commune-short",
+      "interaction_id": "135fe845-7a33-485c-b27e-914eb63e5711",
+      "base": {
+        "prompt": "Le conseil municipal se réunit et vote sur les affaires de la commune. Par quel type de décisions les règle-t-il ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "par des délibérations",
+            "par délibération",
+            "par ses délibérations",
+            "délibérations",
+            "délibération",
+            "des délibérations",
+            "les délibérations"
+          ]
+        },
+        "explanation": "Par des délibérations. Le maire est ensuite chargé d’exécuter les décisions relevant de ses attributions."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "A",
+      "rationale": "Conserver un mot présent dans les informations municipales, avec une situation précise.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel nom donne-t-on aux décisions votées par le conseil municipal pour régler les affaires de la commune ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "délibérations",
+            "des délibérations",
+            "les délibérations",
+            "délibération",
+            "une délibération",
+            "délibérations municipales"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Des délibérations. Elles formalisent les décisions du conseil dans ses domaines de compétence."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.collectivites-locales.gouv.fr/connaitre-les-acteurs-et-les-institutions/structures-territoriales/les-communes/le-conseil-municipal",
+          "claim": "Le conseil règle les affaires de la commune par ses délibérations.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "délibérations",
+          "une délibération",
+          "délibérations municipales"
+        ],
+        "reject": [
+          "décrets",
+          "lois",
+          "ordonnances"
+        ]
+      }
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "conseil-securite-onu-droit-veto",
+      "interaction_slug": "conseil-securite-onu-droit-veto-qcm",
+      "interaction_id": "622e8738-dba9-40dd-b631-42376188a394",
+      "base": {
+        "prompt": "Au Conseil de sécurité de l’ONU, une résolution de fond reçoit assez de voix favorables, mais un membre permanent vote contre. Quel effet son veto peut-il avoir ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Empêcher l’adoption de la résolution"
+            },
+            {
+              "id": "b",
+              "label": "Déclencher automatiquement un vote de l’Assemblée générale"
+            },
+            {
+              "id": "c",
+              "label": "Imposer un second vote sans droit de veto"
+            },
+            {
+              "id": "d",
+              "label": "Suspendre seulement l’application pendant un mois"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Empêcher l’adoption de la résolution. Le veto porte sur les décisions de fond, pas sur les questions procédurales."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "B",
+      "rationale": "Préciser décision de fond pour ne pas étendre le veto aux questions procédurales.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Au Conseil de sécurité de l’ONU, quel effet peut avoir le veto d’un membre permanent sur une résolution de fond ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "En bloquer l’adoption"
+            },
+            {
+              "id": "b",
+              "label": "En imposer le renvoi à l’Assemblée générale"
+            },
+            {
+              "id": "c",
+              "label": "Obliger à revoter le même texte un mois plus tard"
+            },
+            {
+              "id": "d",
+              "label": "En reporter seulement l’entrée en vigueur"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "En bloquer l’adoption. Même assez de voix favorables ne suffisent pas dans ce cas."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://main.un.org/securitycouncil/en/content/voting-system",
+          "claim": "Vote négatif d’un membre permanent et blocage sur les questions non procédurales.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Blocage, renvoi, nouveau vote imposé et report : quatre effets de procédure distincts ; seul le blocage de l’adoption décrit le veto."
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "conseil-securite-onu-droit-veto",
+      "interaction_slug": "conseil-securite-onu-droit-veto-vf",
+      "interaction_id": "b30f29f5-5dae-4732-83ad-78bb54f18ec0",
+      "base": {
+        "prompt": "Pour une résolution de fond, l’abstention d’un membre permanent équivaut à un veto.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Une abstention ne bloque pas à elle seule l’adoption, contrairement à un vote négatif ; les autres conditions de vote doivent être remplies."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "A",
+      "rationale": "Conserver la distinction technique entre abstention et vote négatif, avec conditions de majorité.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "L’abstention d’un membre permanent du Conseil de sécurité constitue un veto.",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Elle n’empêche pas à elle seule l’adoption si le nombre de voix favorables requis est atteint."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://main.un.org/securitycouncil/en/content/voting-system",
+          "claim": "Un permanent peut s’abstenir sans opposer de veto ; neuf voix favorables requises.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "conseil-securite-onu-droit-veto",
+      "interaction_slug": "conseil-securite-onu-droit-veto-short",
+      "interaction_id": "fa0b50cb-0a8b-4e8f-af64-95598aa985a5",
+      "base": {
+        "prompt": "Le Conseil de sécurité compte quinze membres. Combien ont un siège permanent ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "cinq",
+            "5",
+            "cinq membres"
+          ]
+        },
+        "explanation": "Cinq. Les dix autres sont élus pour deux ans."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "A",
+      "rationale": "Conserver un nombre institutionnel connu ; accepter chiffres et lettres.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Combien de membres du Conseil de sécurité de l’ONU disposent d’un siège permanent ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "5",
+            "cinq",
+            "cinq membres",
+            "5 membres"
+          ],
+          "answer_kind": "number"
+        },
+        "explanation": "Cinq. Ils disposent d’un statut différent de celui des dix membres élus."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://main.un.org/securitycouncil/en/content/voting-system",
+          "claim": "Cinq membres permanents sur quinze membres du Conseil.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "5",
+          "cinq",
+          "5 membres"
+        ],
+        "reject": [
+          "10",
+          "15",
+          "6"
+        ]
+      }
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "constitution-suprematie-normes",
+      "interaction_slug": "constitution-suprematie-normes-qcm",
+      "interaction_id": "96b4e245-305b-4220-9c84-2ea68fa40bcc",
+      "base": {
+        "prompt": "En France, quel texte organise les pouvoirs publics et se trouve au sommet de l’ordre juridique interne ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La Constitution"
+            },
+            {
+              "id": "b",
+              "label": "Un décret"
+            },
+            {
+              "id": "c",
+              "label": "Un arrêté municipal"
+            },
+            {
+              "id": "d",
+              "label": "Une circulaire"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "La Constitution. Avec les textes du bloc de constitutionnalité, elle encadre les pouvoirs et protège des droits fondamentaux."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "A",
+      "rationale": "Conserver interne pour ne pas simplifier abusivement les rapports avec les droits européen et international.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "En France, quel texte organise les pouvoirs publics au sommet de l’ordre juridique interne ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Une circulaire"
+            },
+            {
+              "id": "b",
+              "label": "Un décret"
+            },
+            {
+              "id": "c",
+              "label": "Un arrêté municipal"
+            },
+            {
+              "id": "d",
+              "label": "La Constitution"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "La Constitution. Avec les autres normes constitutionnelles, elle encadre les pouvoirs publics et les lois."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://qpc360.conseil-constitutionnel.fr/bloc-constitutionnalite",
+          "claim": "Constitution et ensemble des normes du bloc de constitutionnalité.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Trois actes de rang inférieur à la Constitution dans l’ordre interne."
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "constitution-suprematie-normes",
+      "interaction_slug": "constitution-suprematie-normes-vrai-faux",
+      "interaction_id": "32b2fe2f-858f-4efa-916c-809bb2887f32",
+      "base": {
+        "prompt": "Pour contrôler une loi française, le Conseil constitutionnel peut s’appuyer sur la Déclaration des droits de l’homme et du citoyen de 1789.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Cette Déclaration appartient au bloc de constitutionnalité auquel les lois doivent être conformes."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "A",
+      "rationale": "Conserver la portée actuelle sans donner dans l’énoncé l’année demandée ensuite.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "La Déclaration des droits de l’homme et du citoyen peut servir de référence au contrôle d’une loi française.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Elle fait partie des normes constitutionnelles qui protègent les droits et libertés."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://qpc360.conseil-constitutionnel.fr/bloc-constitutionnalite",
+          "claim": "Déclaration des droits de l’homme et du citoyen dans le bloc de constitutionnalité.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "constitution-suprematie-normes",
+      "interaction_slug": "constitution-suprematie-normes-reponse-courte",
+      "interaction_id": "09cb4f8f-9e11-4403-bbb5-446e02d77f46",
+      "base": {
+        "prompt": "Quel texte adopté pendant la Révolution française, souvent abrégé DDHC, fait encore partie des normes constitutionnelles ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Déclaration des droits de l'homme et du citoyen",
+            "Déclaration des droits de l’homme et du citoyen",
+            "DDHC"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "La Déclaration des droits de l’homme et du citoyen. Adoptée en 1789, elle proclame notamment la liberté et l’égalité en droits."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "B",
+      "rationale": "Le titre est déjà donné dans le vrai/faux ; un repère historique majeur complète la portée juridique.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "En quelle année de la Révolution française est adoptée la Déclaration des droits de l’homme et du citoyen ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "1789",
+            "en 1789"
+          ],
+          "answer_kind": "date"
+        },
+        "explanation": "1789. Ce texte proclame notamment la liberté et l’égalité en droits."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://qpc360.conseil-constitutionnel.fr/bloc-constitutionnalite",
+          "claim": "Déclaration de 1789, titre et texte dans le bloc.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "1789",
+          "en 1789"
+        ],
+        "reject": [
+          "1792",
+          "1948",
+          "1958"
+        ]
+      }
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "controle-constitutionnalite-article-61",
+      "interaction_slug": "article61-moment-qcm",
+      "interaction_id": "01862da2-bfae-46ed-81b3-f1d32a2c9f39",
+      "base": {
+        "prompt": "Une loi vient d’être votée. Dans le contrôle prévu par l’article 61, quand peut-elle être examinée par le Conseil constitutionnel ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Avant sa promulgation"
+            },
+            {
+              "id": "b",
+              "label": "Après sa promulgation, à l’occasion d’un procès"
+            },
+            {
+              "id": "c",
+              "label": "Avant son dépôt au Parlement"
+            },
+            {
+              "id": "d",
+              "label": "Uniquement après sa première application"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Avant sa promulgation. Ce contrôle intervient avant que le Président donne à la loi son caractère exécutoire."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "A",
+      "rationale": "Conserver le moment exact et la distinction des deux voies de contrôle.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Une loi est votée au Parlement. Quand intervient son contrôle de constitutionnalité prévu par l’article 61 ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Avant son dépôt au Parlement"
+            },
+            {
+              "id": "b",
+              "label": "Avant sa promulgation"
+            },
+            {
+              "id": "c",
+              "label": "Au cours d’un procès après sa promulgation"
+            },
+            {
+              "id": "d",
+              "label": "Après son abrogation seulement"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Avant sa promulgation. Ce contrôle a priori se distingue de la question prioritaire de constitutionnalité soulevée dans un litige."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://qpc360.conseil-constitutionnel.fr/constitution-4-octobre-1958",
+          "claim": "Article 61 : loi déférée au Conseil avant promulgation.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Dépôt, procès et abrogation correspondent à des moments différents ; le contrôle visé est préalable à la promulgation."
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "controle-constitutionnalite-article-61",
+      "interaction_slug": "article61-60-deputes-vf",
+      "interaction_id": "1426efe5-d9dd-4bab-886b-880e5b0168d3",
+      "base": {
+        "prompt": "Même sans être majoritaires, 60 députés ou 60 sénateurs peuvent demander le contrôle constitutionnel d’une loi avant sa promulgation.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. L’article 61 permet cette saisine, notamment pour donner à l’opposition un moyen de faire contrôler une loi."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "A",
+      "rationale": "Conserver le seuil exact, sans additionner trente députés et trente sénateurs.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Soixante députés ou soixante sénateurs peuvent saisir le Conseil constitutionnel d’une loi avant sa promulgation.",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Cette saisine n’exige donc pas le soutien de la majorité de leur assemblée."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://qpc360.conseil-constitutionnel.fr/constitution-4-octobre-1958",
+          "claim": "Article 61 : saisine par soixante députés ou soixante sénateurs.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "controle-constitutionnalite-article-61",
+      "interaction_slug": "article61-institution-short",
+      "interaction_id": "bbcbb868-1122-479c-be6f-5b91fe2be689",
+      "base": {
+        "prompt": "Des parlementaires estiment qu’une loi votée porte atteinte à la Constitution. À quelle institution peuvent-ils la soumettre avant sa promulgation ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Conseil constitutionnel",
+            "le Conseil constitutionnel"
+          ]
+        },
+        "explanation": "Le Conseil constitutionnel. Il vérifie la conformité du texte aux normes constitutionnelles."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "A",
+      "rationale": "Conserver un nom institutionnel plutôt qu’ajouter un autre numéro d’article, avec réserve de recouvrement.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quelle institution française contrôle une loi à la demande de parlementaires avant sa promulgation ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Conseil constitutionnel",
+            "le Conseil constitutionnel"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Le Conseil constitutionnel. Il vérifie la conformité de la loi aux normes constitutionnelles."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://qpc360.conseil-constitutionnel.fr/constitution-4-octobre-1958",
+          "claim": "Institution et contrôle de l’article 61.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Le vrai/faux nomme déjà le Conseil constitutionnel. Choisir un autre angle avant validation finale de cette fiche, sans réécrire la proposition pilote."
+      ],
+      "status": "A_ARBITRER",
+      "grading_examples": {
+        "accept": [
+          "Conseil constitutionnel",
+          "le Conseil constitutionnel"
+        ],
+        "reject": [
+          "Conseil d’État",
+          "Cour de cassation",
+          "Conseil supérieur de la magistrature"
+        ]
+      }
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "convention-europeenne-droits-homme",
+      "interaction_slug": "convention-europeenne-droits-homme-qcm",
+      "interaction_id": "ad91ba77-dd9e-4a4b-af61-fa2b7e4e3da4",
+      "base": {
+        "prompt": "La Convention européenne des droits de l’homme vient d’une organisation distincte de l’Union européenne. Laquelle ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le Conseil de l’Europe"
+            },
+            {
+              "id": "b",
+              "label": "L’Union européenne"
+            },
+            {
+              "id": "c",
+              "label": "L’Organisation mondiale du commerce"
+            },
+            {
+              "id": "d",
+              "label": "Les Nations unies"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Le Conseil de l’Europe. Il rassemble des États engagés dans la protection des droits humains, de la démocratie et de l’État de droit."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "B",
+      "rationale": "Retirer l’indice donnant que la bonne réponse ne peut être l’UE ; quatre organisations européennes comparables.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quelle organisation est à l’origine de la Convention européenne des droits de l’homme ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "L’Union européenne"
+            },
+            {
+              "id": "b",
+              "label": "Le Conseil de l’Europe"
+            },
+            {
+              "id": "c",
+              "label": "L’OSCE"
+            },
+            {
+              "id": "d",
+              "label": "L’OTAN"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Le Conseil de l’Europe. Cette organisation est distincte de l’Union européenne."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.coe.int/en/web/human-rights-convention",
+          "claim": "Convention première du Conseil de l’Europe, adoptée en 1950.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Trois organisations distinctes ; le Conseil de l’Europe est le cadre de cette convention."
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "convention-europeenne-droits-homme",
+      "interaction_slug": "convention-europeenne-droits-homme-vf",
+      "interaction_id": "f80fbde6-25ff-4c00-80cb-41225bee5032",
+      "base": {
+        "prompt": "Un État qui ratifie la Convention européenne des droits de l’homme s’engage à respecter les droits qu’elle garantit.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. La Convention crée des obligations juridiques pour ses États parties, sous le contrôle de la Cour européenne des droits de l’homme."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "A",
+      "rationale": "Conserver la force juridique du traité, sans confondre engagement et respect effectif automatique.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Ratifier la Convention européenne des droits de l’homme crée des obligations juridiques pour l’État partie.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le respect des droits garantis est soumis au contrôle de la Cour européenne des droits de l’homme."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.coe.int/en/web/human-rights-convention",
+          "claim": "Mise en œuvre et contrôle par la Cour, Convention comme fondement des droits.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "convention-europeenne-droits-homme",
+      "interaction_slug": "convention-europeenne-droits-homme-short",
+      "interaction_id": "54a5ee31-9da7-430a-a494-1c6766b41bf5",
+      "base": {
+        "prompt": "À Strasbourg, quelle cour peut examiner une requête contre un État pour violation de la Convention européenne des droits de l’homme ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Cour européenne des droits de l’homme",
+            "la Cour européenne des droits de l’homme",
+            "CEDH"
+          ]
+        },
+        "explanation": "La Cour européenne des droits de l’homme, ou CEDH. Une requête doit respecter les conditions de recevabilité, notamment l’épuisement des recours internes."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "A",
+      "rationale": "Accepter le nom et les désignations usuelles de cette cour, sans la confondre avec la justice de l’UE.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quelle cour de Strasbourg examine des requêtes pour violation de la Convention européenne des droits de l’homme ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Cour européenne des droits de l’homme",
+            "la Cour européenne des droits de l’homme",
+            "Cour européenne des droits de l'homme",
+            "CEDH",
+            "Cour de Strasbourg",
+            "la Cour de Strasbourg"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "La Cour européenne des droits de l’homme, ou CEDH. Une requête doit remplir les conditions de recevabilité, dont l’épuisement des recours internes pertinents."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.coe.int/en/web/human-rights-convention",
+          "claim": "Cour de Strasbourg et épuisement des voies de recours dans l’État concerné.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "CEDH",
+          "Cour européenne des droits de l’homme",
+          "Cour de Strasbourg"
+        ],
+        "reject": [
+          "Cour de justice de l’Union européenne",
+          "Cour internationale de justice",
+          "Cour pénale internationale"
+        ]
+      }
+    }
+  ]
+}

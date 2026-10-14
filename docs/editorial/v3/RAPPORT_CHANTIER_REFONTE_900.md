@@ -1,6 +1,6 @@
 # Culture G V3 — Rapport de chantier, première séquence
 
-14 octobre 2026. **Chantier incomplet : 567/900 interactions examinées, 333 restantes.** Ce rapport constitue un point de reprise, pas un audit final ni une validation de publication.
+14 octobre 2026. **Chantier incomplet : 597/900 interactions examinées, 303 restantes.** Ce rapport constitue un point de reprise, pas un audit final ni une validation de publication.
 
 ## Base et périmètre
 
@@ -133,11 +133,17 @@ Le Japan Arts Council documente un défi Expert sur le mugen-nô, avec contexte 
 
 Les réserves sur d’autres longueurs de blues et sur les détails du contraste nô/kyôgen restent ouvertes ; les extraits UNESCO ne sont pas présentés comme des pages intégralement consultées. Les tests V3 et qualité V2 passent. Au checkpoint 567, lint, TypeScript et le modèle V2 complet passent aussi : 300 fiches, 50 protections historiques et sondes de mutation, Histoire 157, Sciences 204, Géographie 46, Institutions 241 et Arts 308 cas de notation. Ces résultats n’approuvent pas humainement les propositions V3. Le prochain domaine est Politique & Institutions, conformément à la reprise générée.
 
+Le lot 020 ajoute 30 interactions Institutions : **597/900 examinées**. Les questions distinguent État et commune, nationalité et résidence, département et aide communale, initiative et adoption législative de l’UE, veto et abstention à l’ONU, Convention européenne et Union européenne. La cohabitation et l’apatridie remplacent des répétitions de numéros d’article ou de nationalité ; New York complète le vote égal déjà examiné dans le pilote. Les fractions, chiffres et variantes de noms sont vérifiés par le correcteur.
+
+La réponse libre exigeant deux institutions européennes reçoit une proposition QCM explicite : seule la version de travail change de format, sans toucher à l’interaction canonique. Le vrai/faux associé traite désormais l’initiative citoyenne. DGCL, ONU, Conseil de l’UE, HCR, Conseil de l’Europe et GOV.UK documentent les passages concernés. Les pages constitutionnelles complètes refusant l’accès automatisé, les extraits officiels lus sont identifiés comme tels ; aucune consultation complète n’est revendiquée. L’exemple d’arrêté de stationnement et le recouvrement du nom du Conseil constitutionnel restent à arbitrer.
+
+Tests V3, qualité V2 et espaces Git réussis après le lot. Les 20 arbitrages initiaux ne sont pas modifiés et aucun service hébergé n’est utilisé.
+
 ## Reprise exacte
 
-État courant généré à partir des lots : **567/900**, 333 restantes, 68 à arbitrer. Il reste **0 interactions Histoire**, puis 333 dans les autres domaines. Les comptes des séquences historiques ci-dessus restent des photographies datées.
+État courant généré à partir des lots : **597/900**, 303 restantes, 70 à arbitrer. Il reste **0 interactions Histoire**, puis 303 dans les autres domaines. Les comptes des séquences historiques ci-dessus restent des photographies datées.
 
-Sélectionner les entrées `A_EXAMINER` dans `INVENTAIRE_REFONTE_900.json`. Ne pas recommencer les UUID ayant déjà une proposition. Prochain lot proposé dans l’ordre de mission (30 interactions encore non examinées) : `administration-prefet-maire`, `assemblee-generale-onu-une-voix`, `chef-etat-chef-gouvernement`, `citoyennete-nationalite-droits`, `collectivites-territoriales-competences`, `commission-europeenne-propose-lois`, `conseil-municipal-affaires-commune`, `conseil-securite-onu-droit-veto`, `constitution-suprematie-normes`, `controle-constitutionnalite-article-61`, `convention-europeenne-droits-homme`. Les sources et les originaux devront être lus avant de compter ce lot.
+Sélectionner les entrées `A_EXAMINER` dans `INVENTAIRE_REFONTE_900.json`. Ne pas recommencer les UUID ayant déjà une proposition. Prochain lot proposé dans l’ordre de mission (30 interactions encore non examinées) : `corruption-transparence-integrite-publique`, `decentralisation-deconcentration`, `declaration-universelle-droits-homme`, `democratie-representative-principes`, `droit-international-traite-coutume`, `droits-fondamentaux-conventions`, `etat-de-droit-principes`, `etat-unitaire-etat-federal`, `gouvernement-politique-nation-article-20`, `habeas-corpus-controle-detention`, `justice-judiciaire-administrative`. Les sources et les originaux devront être lus avant de compter ce lot.
 
 Les anciens arbitrages ne sont pas approuvés automatiquement. Les conflits de sources, réponses libres et doublons demeurent à examiner ; toute nouvelle décision doit être tracée explicitement. Résoudre les recouvrements entre les deux Gutenberg, les deux routes de la soie et les deux Réformes par des angles différents ou une correspondance de remplacement.
 
