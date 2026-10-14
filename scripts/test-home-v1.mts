@@ -119,7 +119,7 @@ initial.knowledge.fragileCount = 0;
 const initialHtml = render(initial);
 assert.match(initialHtml, /Première estimation/);
 assert.match(initialHtml, /home-quick-stats/);
-assert.match(initialHtml, /href="\/protected\/progression"/);
+assert.match(initialHtml, /href="\/jeu\/progression"/);
 assert.doesNotMatch(initialHtml, /encore fragile/);
 console.log("✅ Established and initial estimate, due/fragile attention and transversal review explanation");
 
@@ -178,7 +178,7 @@ const historicalBefore = structuredClone(example);
 const loadedHomeHtml = renderToStaticMarkup(await loadHome());
 assert.match(loadedHomeHtml, /Fais monter ton niveau\./);
 assert.match(loadedHomeHtml, /DÉFI DU JOUR/);
-assert.match(loadedHomeHtml, /href="\/protected\/daily-challenge"/);
+assert.match(loadedHomeHtml, /href="\/jeu\/defi-du-jour"/);
 assert.deepEqual(example, historicalBefore, "21A read model remains unchanged");
 assert.equal(serverState.knowledgeCalls, 1);
 assert.equal(serverState.progressionCalls, 1);
