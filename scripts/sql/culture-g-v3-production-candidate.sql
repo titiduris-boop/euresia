@@ -19,9 +19,7 @@ begin
  then raise exception 'V3 schema already exists; inspect before retry'; end if;
 end
 $preflight$;
--- No production API, no public pointer, no historical UPDATE/DELETE.
-begin;
-create schema culture_g_v3_staging;
+-- No production API, no public pointer, no historical UPDATE/DELETE.create schema culture_g_v3_staging;
 revoke all on schema culture_g_v3_staging from public,anon,authenticated;
 grant usage on schema culture_g_v3_staging to service_role;
 
