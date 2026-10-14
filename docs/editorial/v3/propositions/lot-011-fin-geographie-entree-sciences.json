@@ -1,0 +1,1746 @@
+{
+  "schema_version": "v3-editorial-batch-1",
+  "status": "EDITORIAL_DRAFT_NOT_FOR_IMPORT",
+  "source_release": "culture-g-v2-f67f6a8af8591ee4",
+  "entries": [
+    {
+      "domain": "Géographie",
+      "node_slug": "seismes-magnitude-intensite",
+      "interaction_slug": "seismes-magnitude-intensite-qcm",
+      "interaction_id": "e1964b70-8fb0-416d-b6c4-de2db8fd9a16",
+      "base": {
+        "prompt": "Après un même séisme, les secousses sont ressenties différemment dans deux villes. Quelle mesure décrit leurs effets en chaque lieu ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Magnitude"
+            },
+            {
+              "id": "b",
+              "label": "Profondeur du foyer"
+            },
+            {
+              "id": "c",
+              "label": "Intensité"
+            },
+            {
+              "id": "d",
+              "label": "Distance entre les plaques"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "L’intensité. Elle décrit les secousses ou dommages observés localement, contrairement à la magnitude qui caractérise le séisme lui-même."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "A",
+      "rationale": "Conserver la distinction avec contexte ; les deux termes sont souvent confondus.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Après un même séisme, quelle mesure décrit les secousses et les effets observés dans chaque localité ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La magnitude"
+            },
+            {
+              "id": "b",
+              "label": "La profondeur du foyer"
+            },
+            {
+              "id": "c",
+              "label": "L’intensité"
+            },
+            {
+              "id": "d",
+              "label": "La vitesse des plaques"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "L’intensité. Elle varie d’un lieu à l’autre, tandis que la magnitude caractérise la taille du séisme."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.usgs.gov/programs/earthquake-hazards/earthquake-magnitude-energy-release-and-shaking-intensity",
+          "claim": "Magnitude globale et intensités locales.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Magnitude, profondeur et vitesse ne mesurent pas les effets locaux ressentis."
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "seismes-magnitude-intensite",
+      "interaction_slug": "seismes-magnitude-intensite-vrai-faux",
+      "interaction_id": "da4133a3-ee6f-4c5c-a420-a3fe1b1f1262",
+      "base": {
+        "prompt": "Un séisme possède une magnitude, mais les intensités observées peuvent varier d’un lieu à l’autre.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. La distance, le sous-sol et les caractéristiques des constructions modifient les effets ressentis."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "B",
+      "rationale": "Éviter la répétition magnitude/intensité ; expliquer une cause physique concrète.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Deux endroits à la même distance d’un séisme peuvent ressentir des secousses différentes selon leur sous-sol.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Des sols meubles peuvent amplifier les mouvements par rapport à un terrain rocheux."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.usgs.gov/programs/earthquake-hazards/earthquake-magnitude-energy-release-and-shaking-intensity",
+          "claim": "Exemple de stations à même distance et de sous-sols modifiant les secousses.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "seismes-magnitude-intensite",
+      "interaction_slug": "seismes-magnitude-intensite-reponse-courte",
+      "interaction_id": "18dc823a-9f16-4e61-8111-2c52e1c646d9",
+      "base": {
+        "prompt": "Après un tremblement de terre, une carte indique des niveaux de secousses différents selon les communes. Quel indicateur est représenté ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Intensité"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "L’intensité. Un même séisme peut produire des effets très différents selon les endroits."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "B",
+      "rationale": "Remplacer la troisième demande d’intensité par l’observation scientifique ; accepter le dispositif usuel.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel instrument enregistre les vibrations du sol provoquées par un séisme ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "sismomètre",
+            "un sismomètre",
+            "le sismomètre",
+            "sismographe",
+            "un sismographe",
+            "le sismographe"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Un sismomètre, souvent appelé sismographe lorsqu’on parle du dispositif d’enregistrement. Ses mesures contribuent à localiser le séisme et à calculer sa magnitude."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.usgs.gov/programs/earthquake-hazards/earthquake-magnitude-energy-release-and-shaking-intensity",
+          "claim": "Les sismomètres enregistrent les vibrations et permettent de déterminer localisation et magnitude.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "sismomètre",
+          "sismographe",
+          "un sismographe"
+        ],
+        "reject": [
+          "baromètre",
+          "thermomètre",
+          "anémomètre"
+        ]
+      }
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "tourisme-masse-impacts-territoires",
+      "interaction_slug": "tourisme-masse-impacts-territoires-qcm",
+      "interaction_id": "1c00a780-46e6-44f6-bd28-e6ef20df2bb3",
+      "base": {
+        "prompt": "Chaque été, une station balnéaire accueille une foule de visiteurs concentrés dans les mêmes lieux. De quel type de tourisme parle-t-on ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Tourisme d’affaires"
+            },
+            {
+              "id": "b",
+              "label": "Tourisme itinérant"
+            },
+            {
+              "id": "c",
+              "label": "Tourisme hors saison"
+            },
+            {
+              "id": "d",
+              "label": "Tourisme de masse"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "Du tourisme de masse. Une forte concentration de visiteurs peut soutenir l’activité locale, mais aussi saturer certains équipements."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "A",
+      "rationale": "Une situation de vacances familière ; ne pas supposer tous les effets négatifs.",
+      "difficulty_rationale": "Repère connu ou observation quotidienne, sans prérequis.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Une station balnéaire reçoit de très nombreux visiteurs aux mêmes périodes. De quel type de tourisme parle-t-on ?",
+        "difficulty": 1,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Tourisme d’affaires"
+            },
+            {
+              "id": "b",
+              "label": "Tourisme itinérant"
+            },
+            {
+              "id": "c",
+              "label": "Tourisme hors saison"
+            },
+            {
+              "id": "d",
+              "label": "Tourisme de masse"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "Du tourisme de masse. La concentration des visiteurs peut soutenir l’économie locale et mettre certains équipements sous pression."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.unwto.org/fr/press-release/2018-09-17/un-nouveau-rapport-de-l-omt-pour-maitriser-l-impact-du-tourisme-dans-les-vi",
+          "claim": "Référence ONU Tourisme sur la gestion des fortes fréquentations ; accès refusé.",
+          "access": "ACCES_REFUSE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Page institutionnelle inaccessible ; confirmer le périmètre exact de tourisme de masse."
+      ],
+      "status": "A_ARBITRER",
+      "distractor_review": "Affaires indique un motif, itinérant un déplacement, hors saison une autre période ; masse vise la forte concentration."
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "tourisme-masse-impacts-territoires",
+      "interaction_slug": "tourisme-masse-impacts-territoires-reponse-courte",
+      "interaction_id": "3edfb292-5130-452f-b156-982bc3123a1a",
+      "base": {
+        "prompt": "Quel nom donne-t-on à une fréquentation touristique très importante, rassemblée dans les mêmes lieux et aux mêmes périodes ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Tourisme de masse"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Le tourisme de masse. Les défis locaux portent souvent sur les logements, les ressources et la gestion des flux."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "B",
+      "rationale": "Distinguer concentration de masse et dépassement des capacités locales ; un angle différent.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel mot désigne une fréquentation touristique excessive qui dégrade la vie des habitants ou l’expérience des visiteurs ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "surtourisme",
+            "le surtourisme",
+            "sur-tourisme",
+            "overtourism"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Le surtourisme. Il décrit une pression excessive, pas simplement un nombre élevé de visiteurs."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.unwto.org/fr/press-release/2018-09-17/un-nouveau-rapport-de-l-omt-pour-maitriser-l-impact-du-tourisme-dans-les-vi",
+          "claim": "Définition du surtourisme à confirmer dans le rapport associé.",
+          "access": "ACCES_REFUSE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Définition ONU Tourisme non accessible ici ; vérifier la distinction avant validation."
+      ],
+      "status": "A_ARBITRER",
+      "grading_examples": {
+        "accept": [
+          "surtourisme",
+          "overtourism"
+        ],
+        "reject": [
+          "écotourisme",
+          "tourisme de masse",
+          "tourisme durable"
+        ]
+      }
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "transition-demographique",
+      "interaction_slug": "transition-demographique-definition-qcm",
+      "interaction_id": "a09c77eb-a4b7-4d98-b3db-8b14c765874b",
+      "base": {
+        "prompt": "Quand un pays connaît moins de décès puis moins de naissances, quelle grande transformation appelle-t-on « transition démographique » ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le passage d’une population rurale à une population urbaine"
+            },
+            {
+              "id": "b",
+              "label": "Le passage d’une mortalité et d’une fécondité élevées à des niveaux faibles"
+            },
+            {
+              "id": "c",
+              "label": "Le déplacement d’une population vers un autre pays"
+            },
+            {
+              "id": "d",
+              "label": "L’arrêt nécessaire de toute croissance de population"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Le passage de niveaux élevés de mortalité et de fécondité à des niveaux faibles. Ce modèle décrit une transformation de longue durée, avec des rythmes différents selon les pays."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "A",
+      "rationale": "Retirer la réponse presque donnée dans l’énoncé et distinguer trois autres transformations.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quel passage décrit le modèle classique de transition démographique ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "D’une majorité rurale à une majorité urbaine"
+            },
+            {
+              "id": "b",
+              "label": "D’une mortalité et d’une fécondité élevées à des niveaux faibles"
+            },
+            {
+              "id": "c",
+              "label": "D’un pays à un autre par migration"
+            },
+            {
+              "id": "d",
+              "label": "D’une population jeune à une population uniquement âgée"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "De niveaux élevés à des niveaux faibles de mortalité et de fécondité. Les rythmes et les trajectoires varient selon les sociétés."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.ined.fr/fr/lexique/transition-demographique",
+          "claim": "Définition du passage entre deux régimes démographiques.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Urbanisation, migration et caricature du vieillissement ne définissent pas cette transition."
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "transition-demographique",
+      "interaction_slug": "transition-demographique-mortalite-vf",
+      "interaction_id": "c7b3e8ba-045c-4682-8751-c32c533d0893",
+      "base": {
+        "prompt": "Dans le modèle classique, la population peut croître rapidement lorsque la mortalité baisse avant la fécondité.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Pendant ce décalage, les naissances restent nombreuses alors que les décès diminuent."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "A",
+      "rationale": "Garder l’explication du décalage en mots courants, sans universaliser l’ordre à tous les pays.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Dans le modèle classique, la population peut augmenter vite lorsque les décès diminuent avant les naissances.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Ce décalage crée un excédent de naissances sur les décès."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.ined.fr/fr/lexique/transition-demographique",
+          "claim": "Évolution entre régimes à forte et faible mortalité/fécondité ; détail du décalage à relire.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Le lexique consulté donne les régimes de départ et d’arrivée ; compléter la source sur le décalage classique."
+      ],
+      "status": "A_ARBITRER"
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "transition-demographique",
+      "interaction_slug": "transition-demographique-regime-final-short",
+      "interaction_id": "e329e42b-8f15-4291-bc11-baeaef192932",
+      "base": {
+        "prompt": "À la fin du modèle classique de transition démographique, mortalité et fécondité sont-elles plutôt fortes ou faibles ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "faibles",
+            "faible",
+            "toutes deux faibles",
+            "les deux sont faibles"
+          ]
+        },
+        "explanation": "Faibles. Cela ne signifie pas que la population reste forcément stable : les migrations et la structure par âge comptent aussi."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "B",
+      "rationale": "Éviter faibles déjà donné dans le QCM ; relier le modèle à un indicateur observable.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Comment appelle-t-on la différence entre les naissances et les décès sur un territoire, sans tenir compte des migrations ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "solde naturel",
+            "le solde naturel",
+            "accroissement naturel",
+            "l’accroissement naturel"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Le solde naturel. Il peut rester positif ou devenir négatif selon le nombre des naissances et des décès."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.insee.fr/fr/metadonnees/definition/c1110",
+          "claim": "Solde naturel : différence entre naissances et décès sur une période.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "L’appellation accroissement naturel est un équivalent usuel ; ne pas confondre avec le taux de croissance total."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "solde naturel",
+          "accroissement naturel"
+        ],
+        "reject": [
+          "solde migratoire",
+          "natalité",
+          "mortalité"
+        ]
+      }
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "urbanisation-etalement-urbain",
+      "interaction_slug": "urbanisation-etalement-urbain-qcm",
+      "interaction_id": "4e510b85-bc23-4941-802c-f35b9ad06038",
+      "base": {
+        "prompt": "Quand les constructions d’une ville gagnent du terrain sur les espaces agricoles alentour, quel phénomène observe-t-on ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Densification urbaine"
+            },
+            {
+              "id": "b",
+              "label": "Étalement urbain"
+            },
+            {
+              "id": "c",
+              "label": "Rénovation urbaine"
+            },
+            {
+              "id": "d",
+              "label": "Verticalisation"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "L’étalement urbain. La ville s’étend dans l’espace, ce qui peut augmenter les déplacements et la consommation de terres."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "A",
+      "rationale": "Garder une scène concrète et des formes urbaines comparables.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Une ville étend ses lotissements sur les terres agricoles voisines. Quel phénomène observe-t-on ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La densification"
+            },
+            {
+              "id": "b",
+              "label": "L’étalement urbain"
+            },
+            {
+              "id": "c",
+              "label": "La rénovation du centre"
+            },
+            {
+              "id": "d",
+              "label": "La construction en hauteur"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "L’étalement urbain. Les surfaces bâties gagnent sur les espaces qui entourent la ville."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.insee.fr/fr/statistiques/1280970",
+          "claim": "Extension des surfaces urbanisées et habitat pavillonnaire.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Densification et hauteur renforcent le bâti existant ; rénovation transforme les quartiers ; seule l’extension décrit la scène."
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "urbanisation-etalement-urbain",
+      "interaction_slug": "urbanisation-etalement-urbain-vrai-faux",
+      "interaction_id": "fb776bd1-45a5-4de0-a82d-66d94eb20071",
+      "base": {
+        "prompt": "Une ville peut gagner des habitants sans s’étendre autant dans l’espace si elle densifie ses quartiers existants.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. La croissance urbaine ne se traduit pas toujours par un étalement : elle peut aussi passer par la construction dans les espaces déjà urbanisés."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "A",
+      "rationale": "Préserver une alternative concrète, sans affirmer densification toujours sans impact.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Une ville peut accueillir davantage d’habitants en densifiant ses quartiers, sans étendre autant ses surfaces bâties.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. La croissance de population et l’extension de la ville ne sont pas synonymes."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.insee.fr/fr/statistiques/1280970",
+          "claim": "Comparaison entre extension spatiale et densification démographique.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "urbanisation-etalement-urbain",
+      "interaction_slug": "urbanisation-etalement-urbain-reponse-courte",
+      "interaction_id": "f92c8368-fbe8-44fe-819e-c36932c5b2fa",
+      "base": {
+        "prompt": "Des lotissements et des zones commerciales apparaissent toujours plus loin du centre-ville. Comment appelle-t-on cette extension des espaces bâtis ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Étalement urbain"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "L’étalement urbain. Il modifie les périphéries des villes et peut accroître les distances à parcourir."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "B",
+      "rationale": "Ne pas redemander étalement ; comprendre le contraste montré par le vrai/faux.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Comment nomme-t-on l’augmentation du nombre d’habitants ou de constructions dans un espace déjà urbanisé ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "densification",
+            "la densification",
+            "densification urbaine",
+            "la densification urbaine"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "La densification urbaine. Elle se distingue de l’étalement, qui étend les surfaces urbanisées."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.insee.fr/fr/statistiques/1280970",
+          "claim": "Densification et extension distinguées dans l’analyse des unités urbaines.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "densification",
+          "densification urbaine"
+        ],
+        "reject": [
+          "étalement urbain",
+          "déforestation",
+          "exode rural"
+        ]
+      }
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "urbanisation-geographie-humaine",
+      "interaction_slug": "urbanisation-geographie-humaine-qcm",
+      "interaction_id": "36324d60-1f03-4f0d-b1cb-a5c2834faa69",
+      "base": {
+        "prompt": "Dans un pays, quel indicateur permet de mesurer la proportion de la population vivant en ville ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La part de la population vivant dans des villes et localités urbaines"
+            },
+            {
+              "id": "b",
+              "label": "La superficie totale des forêts"
+            },
+            {
+              "id": "c",
+              "label": "Le nombre de frontières"
+            },
+            {
+              "id": "d",
+              "label": "Le nombre de sommets montagneux"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "La part de population urbaine. Sa progression traduit l’urbanisation, même si les critères définissant une ville varient selon les pays."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "B",
+      "rationale": "Remplacer trois distracteurs sans rapport et une réponse qui paraphrasait l’énoncé par de vrais indicateurs.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quel indicateur mesure la part des habitants d’un pays qui vivent dans des espaces urbains ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le taux d’urbanisation"
+            },
+            {
+              "id": "b",
+              "label": "La densité de population"
+            },
+            {
+              "id": "c",
+              "label": "Le taux de croissance démographique"
+            },
+            {
+              "id": "d",
+              "label": "La part des surfaces bâties"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Le taux d’urbanisation. Il rapporte la population urbaine à la population totale."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.insee.fr/fr/statistiques/1280970",
+          "claim": "Taux d’urbanisation défini comme population urbaine rapportée à population totale.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Densité, croissance et surface mesurent d’autres dimensions que cette proportion."
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "urbanisation-geographie-humaine",
+      "interaction_slug": "urbanisation-geographie-humaine-vf",
+      "interaction_id": "5daa4b57-5116-4f79-a2a0-5447217ccdb0",
+      "base": {
+        "prompt": "Tous les pays utilisent exactement le même seuil de population pour définir une ville.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Les définitions de l’urbain diffèrent selon les pays : elles peuvent faire intervenir population, densité ou statut administratif."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "A",
+      "rationale": "Garder une limite importante des comparaisons internationales.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Les pays n’utilisent pas tous les mêmes critères pour définir une ville.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les critères peuvent combiner population, densité, continuité du bâti ou statut administratif."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://unhabitat.org/applying-the-degree-of-urbanisation-a-methodological-manual-to-define-cities-towns-and-rural-areas",
+          "claim": "Méthode internationale pour comparer les espaces ; source non accessible dans ce lot.",
+          "access": "ACCES_REFUSE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Consulter le manuel sur une plateforme institutionnelle accessible avant validation."
+      ],
+      "status": "A_ARBITRER"
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "urbanisation-geographie-humaine",
+      "interaction_slug": "urbanisation-geographie-humaine-short",
+      "interaction_id": "5dbcf6e2-e631-4f50-9036-d306c5799beb",
+      "base": {
+        "prompt": "Comment nomme-t-on le processus par lequel une part croissante de la population habite dans des espaces urbains ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "urbanisation"
+          ]
+        },
+        "explanation": "L’urbanisation. Elle transforme les villes et les relations entre territoires urbains et ruraux."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "B",
+      "rationale": "Un mouvement humain distinct du taux et des critères de définition.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel terme désigne le départ durable d’habitants des campagnes vers les villes ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "exode rural",
+            "l’exode rural",
+            "un exode rural"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "L’exode rural. Il peut contribuer à l’urbanisation, mais celle-ci a aussi d’autres causes."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.ined.fr/fichier/s_rubrique/211/chronicmondef.en.pdf",
+          "claim": "Section Urbanisation et exode rural : migrations des campagnes vers les villes ; autres causes de croissance urbaine.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Document consulté en extrait indexé ; lecture complète souhaitée avant validation humaine."
+      ],
+      "status": "A_ARBITRER",
+      "grading_examples": {
+        "accept": [
+          "exode rural",
+          "l’exode rural"
+        ],
+        "reject": [
+          "exode urbain",
+          "périurbanisation",
+          "migration internationale"
+        ]
+      }
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "volcans-types-eruptions",
+      "interaction_slug": "volcans-types-eruptions-qcm",
+      "interaction_id": "32f88f0f-0781-4a95-87ad-51ff229bd8a7",
+      "base": {
+        "prompt": "Quelle propriété explique qu’une lave épaisse s’écoule moins facilement qu’une lave très fluide ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Salinité"
+            },
+            {
+              "id": "b",
+              "label": "Transparence"
+            },
+            {
+              "id": "c",
+              "label": "Viscosité"
+            },
+            {
+              "id": "d",
+              "label": "Densité de population"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "La viscosité. Plus elle est élevée, plus la lave résiste à l’écoulement."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "C",
+      "rationale": "Conserver une propriété utile avec un énoncé court ; supprimer densité de population sans rapport.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quelle propriété d’une lave mesure sa résistance à l’écoulement ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Sa salinité"
+            },
+            {
+              "id": "b",
+              "label": "Sa transparence"
+            },
+            {
+              "id": "c",
+              "label": "Sa viscosité"
+            },
+            {
+              "id": "d",
+              "label": "Sa luminosité"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Sa viscosité. Une lave très visqueuse s’écoule moins facilement qu’une lave fluide."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://volcanoes.usgs.gov/volcanic_ash/eruption_styles.html",
+          "claim": "Viscosité et styles éruptifs.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Propriétés physiques distinctes ; seule la viscosité décrit la résistance à l’écoulement."
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "volcans-types-eruptions",
+      "interaction_slug": "volcans-types-eruptions-vrai-faux",
+      "interaction_id": "b540cea8-8828-4773-a787-80af2ff0bc12",
+      "base": {
+        "prompt": "La quantité de gaz et la viscosité du magma peuvent influencer le caractère explosif d’une éruption.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Un magma visqueux peut retenir davantage de gaz et favoriser certaines éruptions explosives."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "A",
+      "rationale": "Conserver peut pour éviter une prédiction automatique de l’explosivité.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Un magma visqueux et riche en gaz peut favoriser une éruption explosive.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Si les gaz s’échappent difficilement, la pression peut s’accumuler ; d’autres paramètres interviennent aussi."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://volcanoes.usgs.gov/volcanic_ash/eruption_styles.html",
+          "claim": "Magmas visqueux riches en gaz typiques d’éruptions très explosives.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "volcans-types-eruptions",
+      "interaction_slug": "volcans-types-eruptions-reponse-courte",
+      "interaction_id": "f099df05-dbe1-4169-a578-cbaee94fc2b7",
+      "base": {
+        "prompt": "Un magma résiste fortement à l’écoulement et forme une matière épaisse. Quel nom donne-t-on à cette propriété ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Viscosité"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "La viscosité. Elle aide à comprendre pourquoi certaines laves coulent facilement et d’autres sont beaucoup plus épaisses."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "B",
+      "rationale": "Varier avec un mot courant et une distinction magma/lave, pas une troisième demande de viscosité.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Comment appelle-t-on le magma lorsqu’il atteint la surface de la Terre ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "lave",
+            "la lave",
+            "de la lave"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "La lave. Le nom change lorsqu’elle sort ; une partie des gaz du magma peut alors s’échapper."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.usgs.gov/faqs/what-difference-between-magma-and-lava",
+          "claim": "Magma : roche fondue en sous-sol ; lave : roche fondue qui atteint la surface.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Le basalte est un type de roche, pas le terme général demandé."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "lave",
+          "la lave"
+        ],
+        "reject": [
+          "cendre",
+          "magma",
+          "basalte"
+        ]
+      }
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "zones-economiques-exclusives",
+      "interaction_slug": "zones-economiques-exclusives-qcm",
+      "interaction_id": "338fe19a-2f8c-49cd-8ca9-25802f5b7880",
+      "base": {
+        "prompt": "En droit de la mer, à quelle distance maximale générale des lignes de base d’un État côtier s’étend sa zone économique exclusive ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "12"
+            },
+            {
+              "id": "b",
+              "label": "24"
+            },
+            {
+              "id": "c",
+              "label": "350"
+            },
+            {
+              "id": "d",
+              "label": "200"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "Jusqu’à 200 milles marins. L’État côtier y possède des droits sur certaines ressources, mais pas une souveraineté territoriale complète."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "C",
+      "rationale": "Donner l’unité dans les quatre options et conserver lignes de base, nécessaire à la précision.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quelle limite extérieure maximale générale une ZEE peut-elle atteindre depuis les lignes de base d’un État côtier ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "12 milles marins"
+            },
+            {
+              "id": "b",
+              "label": "24 milles marins"
+            },
+            {
+              "id": "c",
+              "label": "350 milles marins"
+            },
+            {
+              "id": "d",
+              "label": "200 milles marins"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "200 milles marins. La ZEE concerne notamment les ressources ; elle ne donne pas une souveraineté territoriale complète."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://oceanservice.noaa.gov/facts/eez.html",
+          "claim": "ZEE limitée à 200 milles depuis les lignes de base.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "12 et 24 concernent d’autres zones ; 350 peut intervenir pour le plateau continental, sans étendre la ZEE."
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "zones-economiques-exclusives",
+      "interaction_slug": "zones-economiques-exclusives-vrai-faux",
+      "interaction_id": "1923e31e-0118-4fb1-a96f-fe0e67b8f0ad",
+      "base": {
+        "prompt": "Dans une zone économique exclusive, les autres États conservent notamment la liberté de navigation.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Une ZEE confère des droits économiques à l’État côtier, sans en faire une mer territoriale."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "A",
+      "rationale": "Garder la distinction droits économiques/souveraineté sans prétendre liberté sans aucune règle.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "La création d’une ZEE supprime la liberté de navigation des navires étrangers.",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Les droits économiques de l’État côtier coexistent notamment avec la liberté de navigation des autres États."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.archives.gov/federal-register/codification/proclamations/05030.html",
+          "claim": "Proclamation de ZEE et maintien des libertés internationales à relire dans le texte.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "zones-economiques-exclusives",
+      "interaction_slug": "zones-economiques-exclusives-reponse-courte",
+      "interaction_id": "77163a90-e12a-4675-bb94-ef53be5f7c5a",
+      "base": {
+        "prompt": "Un pays côtier déclare une ZEE selon la règle générale de la Convention sur le droit de la mer. Quelle distance maximale, en milles marins, peut-elle atteindre depuis ses lignes de base ? Donne le nombre.",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "200"
+          ],
+          "answer_kind": "number"
+        },
+        "explanation": "200 milles marins. En cas de côtes proches ou opposées, les limites entre États peuvent nécessiter une délimitation."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "B",
+      "rationale": "Remplacer 200 répété par le lien entre sigle et régime juridique ; difficulté provisoire à revoir.",
+      "difficulty_rationale": "Reconnaissance d’un sigle courant avec son contexte ; cela ne justifie pas un niveau avancé.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel sigle français désigne la zone maritime où un État côtier dispose de droits particuliers sur les ressources jusqu’à 200 milles marins en règle générale ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "ZEE",
+            "la ZEE",
+            "zone économique exclusive",
+            "la zone économique exclusive"
+          ],
+          "answer_kind": "acronym"
+        },
+        "explanation": "ZEE, pour zone économique exclusive. Ces droits portent sur des usages précis, sans annexer la mer comme un territoire national."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://oceanservice.noaa.gov/facts/eez.html",
+          "claim": "Nom et droits sur les ressources dans la zone économique exclusive.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Ne pas assimiler ZEE et souveraineté complète ; calibration bêta requise."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "ZEE",
+          "zone économique exclusive"
+        ],
+        "reject": [
+          "mer territoriale",
+          "plateau continental",
+          "eaux internationales"
+        ]
+      }
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "acides-bases-ph-echelle",
+      "interaction_slug": "acides-bases-ph-echelle-vrai-faux",
+      "interaction_id": "104f7c72-9c04-40ef-b390-a2a41a9aad27",
+      "base": {
+        "prompt": "À 25 °C, une solution aqueuse de pH 7 est neutre.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. À cette température, une solution acide a un pH inférieur à 7 et une solution basique, supérieur à 7."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "C",
+      "rationale": "Préserver la nuance scientifique et distinguer acidité de température, sans imposer de calcul.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Une eau pure peut rester neutre tout en ayant un pH différent de 7 si sa température change.",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le pH de neutralité dépend de la température ; la valeur 7 correspond à environ 25 °C."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://openstax.org/books/chemistry-2e/pages/14-2-ph-and-poh",
+          "claim": "Neutralité définie par égalité des ions et pH neutre variable avec température.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "acides-bases-ph-echelle",
+      "interaction_slug": "acides-bases-ph-echelle-reponse-courte",
+      "interaction_id": "a9d8271c-3b5e-4200-890f-558d5aa87af5",
+      "base": {
+        "prompt": "Quel sigle figure sur les bandelettes et les appareils utilisés pour mesurer l’acidité d’une solution aqueuse ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "pH",
+            "le pH",
+            "potentiel hydrogène",
+            "ph"
+          ],
+          "answer_kind": "acronym"
+        },
+        "explanation": "pH. Cet indicateur se rapporte aux ions hydrogène présents en solution."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "A",
+      "rationale": "Un objet quotidien ; abaisser le niveau 3 plutôt que traiter un sigle courant comme connaissance experte.",
+      "difficulty_rationale": "Repère connu ou observation quotidienne, sans prérequis.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel indicateur à deux lettres lit-on sur les bandelettes qui renseignent sur l’acidité de l’eau ?",
+        "difficulty": 1,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "pH",
+            "ph",
+            "le pH",
+            "potentiel hydrogène"
+          ],
+          "answer_kind": "acronym"
+        },
+        "explanation": "Le pH. Il permet de situer une solution aqueuse sur une échelle d’acidité et de basicité."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://openstax.org/books/chemistry-2e/pages/14-2-ph-and-poh",
+          "claim": "Échelle pH pour solutions aqueuses.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "pH",
+          "ph",
+          "potentiel hydrogène"
+        ],
+        "reject": [
+          "pOH",
+          "TH",
+          "CO2"
+        ]
+      }
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "adn-genes-chromosomes",
+      "interaction_slug": "adn-genes-chromosomes-vrai-faux",
+      "interaction_id": "e4379857-399e-4f14-9524-c9ee065dfe98",
+      "base": {
+        "prompt": "Dans l’ADN, l’ordre des bases compte pour l’information génétique.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Comme l’ordre des lettres d’un texte, la succession des bases porte une information."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "C",
+      "rationale": "Remplacer la répétition de l’alphabet génétique par une nuance exacte et compréhensible.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Tous les gènes servent directement à coder une protéine.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Certains gènes produisent des ARN qui ont une fonction sans être traduits en protéines."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.genome.gov/genetics-glossary/Gene",
+          "claim": "Définition élargie comprenant des segments d’ADN codant des ARN fonctionnels.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "adn-genes-chromosomes",
+      "interaction_slug": "adn-genes-chromosomes-reponse-courte",
+      "interaction_id": "f3e12cc6-c2ef-4385-82cc-e975a1575bc3",
+      "base": {
+        "prompt": "Dans les chromosomes humains, quelle molécule porte les gènes ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "ADN",
+            "DNA",
+            "acide désoxyribonucléique",
+            "l’ADN"
+          ],
+          "answer_kind": "acronym"
+        },
+        "explanation": "ADN. Des portions de cette molécule constituent les gènes, et l’ADN est organisé en chromosomes."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "A",
+      "rationale": "Conserver le repère fondamental et les deux sigles réellement équivalents.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Dans les chromosomes humains, quelle molécule porte les gènes ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "ADN",
+            "l’ADN",
+            "DNA",
+            "acide désoxyribonucléique"
+          ],
+          "answer_kind": "acronym"
+        },
+        "explanation": "L’ADN. Les gènes en sont des portions, et tous ne correspondent pas à la fabrication d’une protéine."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.genome.gov/genetics-glossary/Gene",
+          "claim": "Les gènes sont des segments d’ADN.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "ADN",
+          "DNA",
+          "acide désoxyribonucléique"
+        ],
+        "reject": [
+          "ARN",
+          "protéine",
+          "lipide"
+        ]
+      }
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "adn-structure-double-helice",
+      "interaction_slug": "adn-paires-bases-qcm",
+      "interaction_id": "f9b1b1ff-0264-472e-bb82-3c8461e632aa",
+      "base": {
+        "prompt": "Les lettres A, T, C et G composent l’alphabet de l’ADN. Avec quelle lettre le A forme-t-il normalement une paire ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "T, la thymine"
+            },
+            {
+              "id": "b",
+              "label": "G, la guanine"
+            },
+            {
+              "id": "c",
+              "label": "C, la cytosine"
+            },
+            {
+              "id": "d",
+              "label": "U, l’uracile"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Avec T, la thymine. Dans l’ADN, l’adénine s’apparie avec la thymine, et la cytosine avec la guanine."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "C",
+      "rationale": "Conserver les appariements au niveau du domaine ; quatre bases plausibles et contexte suffisant.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Dans l’appariement habituel des bases de l’ADN, quelle base fait face à l’adénine, notée A ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La thymine, T"
+            },
+            {
+              "id": "b",
+              "label": "La guanine, G"
+            },
+            {
+              "id": "c",
+              "label": "La cytosine, C"
+            },
+            {
+              "id": "d",
+              "label": "L’uracile, U"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "La thymine, T. Les paires habituelles sont A–T et C–G."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.genome.gov/genetics-glossary/Double-Helix",
+          "claim": "Adénine liée à thymine et cytosine à guanine.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "G et C forment l’autre paire ; U est surtout associé à l’ARN, pas à l’appariement habituel de l’ADN."
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "adn-structure-double-helice",
+      "interaction_slug": "adn-deux-brins-vf",
+      "interaction_id": "c63c2ac2-952c-4ccc-b98d-2eca46f96468",
+      "base": {
+        "prompt": "Une molécule d’ADN peut être décrite comme deux brins enroulés l’un autour de l’autre.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. C’est la structure habituelle de l’ADN dans nos chromosomes."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "A",
+      "rationale": "Garder la composition, avec nos chromosomes pour ne pas universaliser à tous les virus.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "L’ADN de nos chromosomes comporte habituellement deux brins associés.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les bases de chaque brin s’apparient avec celles de l’autre, ce qui relie les deux brins."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.genome.gov/genetics-glossary/Double-Helix",
+          "claim": "Structure à deux brins reliés par les bases.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "adn-structure-double-helice",
+      "interaction_slug": "adn-forme-short",
+      "interaction_id": "f18f6f88-fe68-4cfa-be2f-1f03dd1e27f3",
+      "base": {
+        "prompt": "Quel nom donne-t-on à la forme de l’ADN, qui ressemble à une échelle torsadée à deux montants ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "double hélice",
+            "la double hélice",
+            "une double hélice",
+            "double hélice d’ADN"
+          ]
+        },
+        "explanation": "La double hélice. Les deux brins en forment les montants et les paires de bases, les barreaux."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "A",
+      "rationale": "Une image culturelle accessible, abaissée depuis le niveau 3 ; ne pas la convertir en récitation chimique.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel nom donne-t-on à la forme de l’ADN qui ressemble à une échelle torsadée ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "double hélice",
+            "la double hélice",
+            "une double hélice",
+            "double hélice d’ADN"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "La double hélice. Les deux montants s’enroulent l’un autour de l’autre ; les paires de bases forment les barreaux."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.genome.gov/genetics-glossary/Double-Helix",
+          "claim": "Deux brins enroulés comme une échelle torsadée.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "double hélice",
+          "la double hélice"
+        ],
+        "reject": [
+          "simple hélice",
+          "cercle",
+          "triple hélice"
+        ]
+      }
+    }
+  ]
+}

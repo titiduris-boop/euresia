@@ -1,6 +1,6 @@
 # Culture G V3 — Rapport de chantier, première séquence
 
-14 octobre 2026. **Chantier incomplet : 301/900 interactions examinées, 599 restantes.** Ce rapport constitue un point de reprise, pas un audit final ni une validation de publication.
+14 octobre 2026. **Chantier incomplet : 328/900 interactions examinées, 572 restantes.** Ce rapport constitue un point de reprise, pas un audit final ni une validation de publication.
 
 ## Base et périmètre
 
@@ -83,11 +83,17 @@ Le lot 010 ajoute 32 interactions : échanges mondiaux, mousson, Nil et Pacifiqu
 
 Les limites d’accès aux sources sont inscrites dans chaque entrée, y compris les tentatives refusées. Les définitions précises d’autarcie, de ressource renouvelable, la formation du pétrole, les métadonnées du PIB par habitant et le parcours soudanais du Nil restent à étayer avant validation. Les propositions concernées restent à arbitrer. Tests du catalogue V3, qualité V2 et espaces Git réussis ; le compteur de 301/900 ne signifie pas que ces réserves sont levées.
 
+Le lot 011 examine les 20 dernières interactions Géographie et sept compléments Sciences pour former un lot de 27. **Géographie atteint 126/126 interactions examinées** ; le chantier atteint 328/900. Les questions distinguent intensité locale et mesure instrumentale, urbanisation et étalement, viscosité et lave, droits économiques maritimes et liberté de navigation. La reconnaissance du sigle ZEE est ramenée au niveau 2, sans fabriquer une difficulté avancée.
+
+Les premiers compléments Sciences préservent la dépendance du pH neutre à la température et distinguent gènes codant des protéines et ARN fonctionnels. ADN, chromosomes et double hélice sont contextualisés ; les variantes sont testées avec le correcteur réel. Les sources NHGRI et OpenStax ont été consultées. La recherche documentaire a corrigé une référence Insee erronée : le solde naturel renvoie à `c1110`, pas à `c1775`.
+
+Les réserves sur le surtourisme, les comparaisons internationales de l’urbain et certaines étapes du modèle démographique sont maintenues. Couverture complète en Géographie ne signifie pas validation de toutes ses propositions. Tests du catalogue V3, qualité V2 et espaces Git réussis sur ce lot.
+
 ## Reprise exacte
 
-État courant généré à partir des lots : **301/900**, 599 restantes, 41 à arbitrer. Il reste **0 interactions Histoire**, puis 599 dans les autres domaines. Les comptes des séquences historiques ci-dessus restent des photographies datées.
+État courant généré à partir des lots : **328/900**, 572 restantes, 46 à arbitrer. Il reste **0 interactions Histoire**, puis 572 dans les autres domaines. Les comptes des séquences historiques ci-dessus restent des photographies datées.
 
-Sélectionner les entrées `A_EXAMINER` dans `INVENTAIRE_REFONTE_900.json`. Ne pas recommencer les UUID ayant déjà une proposition. Prochain lot proposé dans l’ordre de mission (22 interactions encore non examinées) : `seismes-magnitude-intensite`, `tourisme-masse-impacts-territoires`, `transition-demographique`, `urbanisation-etalement-urbain`, `urbanisation-geographie-humaine`, `volcans-types-eruptions`, `zones-economiques-exclusives`, `acides-bases-ph-echelle`. Les sources et les originaux devront être lus avant de compter ce lot.
+Sélectionner les entrées `A_EXAMINER` dans `INVENTAIRE_REFONTE_900.json`. Ne pas recommencer les UUID ayant déjà une proposition. Prochain lot proposé dans l’ordre de mission (32 interactions encore non examinées) : `antibiotiques-resistance-selection`, `atome-noyau-electrons`, `bacteries-virus-differences`, `biodiversite-especes-ecosystemes`, `catalyseur-voie-reactionnelle-alternative`, `cellule-organites-fonctions`, `conservation-energie-transformation`, `cycle-carbone-reservoirs-terre`, `echelle-ph-logarithmique`, `effet-doppler-frequence-onde`, `effet-serre-naturel-renforce`, `empreinte-carbone-cycle-vie`. Les sources et les originaux devront être lus avant de compter ce lot.
 
 Les anciens arbitrages ne sont pas approuvés automatiquement. Les conflits de sources, réponses libres et doublons demeurent à examiner ; toute nouvelle décision doit être tracée explicitement. Résoudre les recouvrements entre les deux Gutenberg, les deux routes de la soie et les deux Réformes par des angles différents ou une correspondance de remplacement.
 
