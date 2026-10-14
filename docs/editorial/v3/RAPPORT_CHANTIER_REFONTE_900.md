@@ -1,6 +1,6 @@
 # Culture G V3 — Rapport de chantier, première séquence
 
-14 octobre 2026. **Chantier incomplet : 420/900 interactions examinées, 480 restantes.** Ce rapport constitue un point de reprise, pas un audit final ni une validation de publication.
+14 octobre 2026. **Chantier incomplet : 447/900 interactions examinées, 453 restantes.** Ce rapport constitue un point de reprise, pas un audit final ni une validation de publication.
 
 ## Base et périmètre
 
@@ -101,11 +101,19 @@ Le lot 014 ajoute 30 interactions Sciences, soit 420/900. L’osmose distingue d
 
 La sélection naturelle et la dérive gardent des angles séparés ; Darwin et Lavoisier apportent des repères de découverte. L’immunité distingue réponse adaptative, mémoire et anticorps. Restent notamment à étayer le goulot d’étranglement génétique et l’exemple de caméra thermique ; la réponse courte relativiste conserve une réserve de recouvrement avec le pilote. Les contrôles V3, qualité V2 et espaces Git passent.
 
+Le lot 015 ajoute les 27 dernières interactions Sciences : tableau périodique, roches, cosmologie, cellules, microbes, thermodynamique, action-réaction, vaccins et métrologie. **Sciences atteint 138/138 interactions examinées** ; total **447/900**, avec 453 interactions toujours non examinées. Mendeleïev, Pasteur et le microscope apportent des repères de découverte ; le fond diffus cosmologique remplace une répétition du nom Big Bang. L’exemple camion/voiture distingue forces réciproques et accélérations différentes ; le piston précise les entrées et sorties d’énergie.
+
+La source BIPM vérifie le mètre et la vitesse fixée de la lumière ; RSC documente le tableau et les prédictions de Mendeleïev. La question de rappel vaccinal reste à arbitrer : le texte OMS lu décrit plusieurs doses, sans définir précisément rappel par opposition à primovaccination. Les limites scientifiques et variantes des lots restent visibles par entrée.
+
+Rectification de traçabilité du lot 014 : la tentative d’ouverture de la page USGS sur l’osmose inverse a échoué ; son contenu pertinent était disponible dans l’extrait indexé. Le champ de source est donc `EXTRAIT_RECHERCHE`, sans revendiquer de consultation complète. Cette correction n’altère aucune interaction historique.
+
+Tests V3, qualité V2 et espaces Git passent après ce lot. Les tests transversaux relancés au checkpoint 390 passent : lint, TypeScript, pilote V3 initial, simulation séparée de politique adaptative, correcteur 66 cas et validation des 300 fiches. Le modèle V2 complet avait également passé après l’Histoire. Ces contrôles distinguent la stabilité du catalogue V2 de l’approbation humaine des propositions V3.
+
 ## Reprise exacte
 
-État courant généré à partir des lots : **420/900**, 480 restantes, 56 à arbitrer. Il reste **0 interactions Histoire**, puis 480 dans les autres domaines. Les comptes des séquences historiques ci-dessus restent des photographies datées.
+État courant généré à partir des lots : **447/900**, 453 restantes, 57 à arbitrer. Il reste **0 interactions Histoire**, puis 453 dans les autres domaines. Les comptes des séquences historiques ci-dessus restent des photographies datées.
 
-Sélectionner les entrées `A_EXAMINER` dans `INVENTAIRE_REFONTE_900.json`. Ne pas recommencer les UUID ayant déjà une proposition. Prochain lot proposé dans l’ordre de mission (30 interactions encore non examinées) : `tableau-periodique-elements`, `tectonique-plaques-cycle-roches`, `theorie-big-bang-expansion`, `theorie-cellulaire-unite-vie`, `theorie-microbienne-maladies-infectieuses`, `thermodynamique-premier-second-principe`, `troisieme-loi-newton-action-reaction`, `vaccins-memoire-immunitaire`, `vitesse-lumiere-vide`, `allegorie-caverne-platon`. Les sources et les originaux devront être lus avant de compter ce lot.
+Sélectionner les entrées `A_EXAMINER` dans `INVENTAIRE_REFONTE_900.json`. Ne pas recommencer les UUID ayant déjà une proposition. Prochain lot proposé dans l’ordre de mission (32 interactions encore non examinées) : `allegorie-caverne-platon`, `angkor-ville-temples-hydraulique`, `architecture-gothique-caracteristiques`, `arcs-voutes-architecture-romaine`, `art-conceptuel-idee-oeuvre`, `brecht-distanciation-theatrale`, `chanson-de-geste-roland`, `chinua-achebe-roman-postcolonial`, `cinema-bollywood-industrie-codes`, `clair-obscur-peinture-baroque`, `composantes-opera`. Les sources et les originaux devront être lus avant de compter ce lot.
 
 Les anciens arbitrages ne sont pas approuvés automatiquement. Les conflits de sources, réponses libres et doublons demeurent à examiner ; toute nouvelle décision doit être tracée explicitement. Résoudre les recouvrements entre les deux Gutenberg, les deux routes de la soie et les deux Réformes par des angles différents ou une correspondance de remplacement.
 
