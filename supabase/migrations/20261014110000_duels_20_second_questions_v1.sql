@@ -34,7 +34,7 @@ begin
  t:=clock_timestamp();
  if found and t>=p.expires_at then
  insert into public.duel_answers(duel_id,duel_question_id,user_id,answer_payload,is_correct,response_time_ms,answered_at)
- values(p_duel_id,p.duel_question_id,p_actor_id,'{"timeout":true}',false,20000,t);
+ values(p_duel_id,p.duel_question_id,p_actor_id,'{"timeout":true}',false,(extract(epoch from (p.expires_at-p.presented_at))*1000)::integer,t);
  if (select count(*) from public.duel_answers where duel_id=p_duel_id)=20 then
  update public.duels set status='completed',completed_at=clock_timestamp() where id=p_duel_id;
  end if;
@@ -61,7 +61,7 @@ begin
  insert into public.duel_answers(duel_id,duel_question_id,user_id,answer_payload,is_correct,response_time_ms,answered_at)
  values(d.id,p_duel_question_id,p_actor_id,case when t>=p.expires_at then '{"timeout":true}'::jsonb else p_answer_payload end,
  case when t>=p.expires_at then false else p_is_correct end,
- least(20000,greatest(0,floor(extract(epoch from(t-p.presented_at))*1000)))::integer,t);
+ least((extract(epoch from (p.expires_at-p.presented_at))*1000)::integer,greatest(0,floor(extract(epoch from(t-p.presented_at))*1000)))::integer,t);
  if (select count(*) from public.duel_answers where duel_id=d.id)=20 then update public.duels set status='completed',completed_at=clock_timestamp() where id=d.id; end if;
  return jsonb_build_object('recorded',true);
 end $function$
