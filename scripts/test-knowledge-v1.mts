@@ -36,13 +36,13 @@ assert.equal(model.nodes[0].reviewDue, true);
 assert.equal(model.nodes[1].reviewDue, false);
 for (const [filter, count] of [["review", 1], ["fragile", 1], ["learning", 1], ["mastered", 2], ["all", 4]] as const) {
   assert.equal(filterKnowledge(model.nodes, filter).length, count);
-  assert.match(render(facts, filter), new RegExp(`<a[^>]*aria-current="page"[^>]*href="/protected/knowledge\\?filter=${filter}"`));
+  assert.match(render(facts, filter), new RegExp(`<a[^>]*aria-current="page"[^>]*href="/jeu/savoirs\\?filter=${filter}"`));
 }
 assert.equal(parseKnowledgeFilter(["review"]), "all");
 assert.equal(parseKnowledgeFilter("unknown"), "all");
 assert.equal(model.nodes[0].domain.name, "Histoire");
 assert.equal(model.nodes[0].theme.name, "Histoire de France");
-assert.equal(knowledgeTrainingPath(model.nodes[0]), "/protected/knowledge/train/history/france/religion/b");
+assert.equal(knowledgeTrainingPath(model.nodes[0]), "/jeu/savoirs/entrainement/history/france/religion/b");
 const html = render();
 const reviewCtaHtml = renderToStaticMarkup(React.createElement(KnowledgeOverview, {knowledge: model, filter: "all", reviewEligibleCount: 3}));
 assert.match(reviewCtaHtml, /3 notions méritent ton attention/);
