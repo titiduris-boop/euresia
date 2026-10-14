@@ -21,6 +21,7 @@ const domains = ['Histoire', 'Géographie', 'Sciences', 'Arts & Culture', 'Polit
 const entries = [...proposals.values()].map(p => p.entry);
 const levels = [1, 2, 3, 4, 5].map(n => entries.filter(e => e.proposed.difficulty === n).length);
 const categories = ['A', 'B', 'C', 'D'].map(c => entries.filter(e => e.category === c).length);
+const complete = entries.length === 900;
 const pilotIds = new Set(fs.readdirSync(`${root}/pilote`).filter(f => f.endsWith('.json')).flatMap(f => read(`${root}/pilote/${f}`).entries.map(e => e.interaction_id)));
 const advanced = [...fs.readFileSync(`${root}/PILOTE_AVANCE_14_BROUILLON.md`, 'utf8').matchAll(/^## \d+\.[^\r\n]*?`([a-z0-9-]+)`/gm)].map(m => m[1]);
 if (advanced.length !== 14) throw new Error('Advanced pilot headings changed: review the mapping');
@@ -69,7 +70,7 @@ Les changements de type et niveau restent des propositions : le protocole de rel
 
 ## Reprise
 
-Poursuivre les interactions encore non examinées dans l’ordre de mission, en conservant les 84 pilotes déjà examinés. Première interaction non examinée : \`${next?.interaction_slug ?? 'aucune'}\` (${next?.domain ?? 'catalogue complet'}). Consulter le rapport de chantier et les fichiers de lots pour les vérifications réellement exécutées.
+${complete ? 'Les 900 interactions ont été examinées. Il ne reste aucun lot de découverte à parcourir. La suite est la revue humaine des propositions et des arbitrages, puis une bêta pour mesurer les difficultés ressenties. Consulter `ARBITRAGES_REFONTE_900.md` et le rapport de chantier ; ne pas assimiler couverture complète et approbation.' : `Poursuivre les interactions encore non examinées dans l’ordre de mission, en conservant les 84 pilotes déjà examinés. Première interaction non examinée : \`${next?.interaction_slug ?? 'aucune'}\` (${next?.domain ?? 'catalogue complet'}). Consulter le rapport de chantier et les fichiers de lots pour les vérifications réellement exécutées.`}
 
 Ne modifier ni \`content/nodes\`, ni les versions V1/V2, ni le moteur de progression. Aucune migration, synchronisation, fusion ou publication n’est autorisée.
 `;
@@ -77,8 +78,8 @@ fs.writeFileSync(`${root}/PROGRESSION_REFONTE_900.md`, content);
 const reportPath = `${root}/RAPPORT_CHANTIER_REFONTE_900.md`;
 if (fs.existsSync(reportPath)) {
   let report = fs.readFileSync(reportPath, 'utf8');
-  report = report.replace(/\*\*Chantier incomplet : \d+\/900 interactions examinées, \d+ restantes\.\*\*/,
-    `**Chantier incomplet : ${entries.length}/900 interactions examinées, ${900 - entries.length} restantes.**`);
+  report = report.replace(/\*\*(?:Chantier incomplet|Couverture éditoriale complète) : \d+\/900 interactions examinées, \d+ restantes\.\*\*/,
+    `**${complete ? 'Couverture éditoriale complète' : 'Chantier incomplet'} : ${entries.length}/900 interactions examinées, ${900 - entries.length} restantes.**`);
   const nextNodes = [];
   let nextCount = 0;
   for (const item of domains.flatMap(domain => inventory.entries.filter(e => e.domain === domain && !e.proposal_file))) {
@@ -88,7 +89,16 @@ if (fs.existsSync(reportPath)) {
     if (nextCount >= 30) break;
   }
   const historyRemaining = inventory.entries.filter(e => e.domain === 'Histoire' && !e.proposal_file).length;
-  const resume = `## Reprise exacte
+  const resume = complete ? `## Reprise exacte
+
+**900/900 interactions examinées, aucune interaction à découvrir.** Les 84 propositions pilotes et les compléments sont tous référencés. ${entries.filter(e => e.status === 'A_ARBITRER').length} propositions restent à arbitrer ; les autres restent à valider humainement. La couverture complète n’est ni une approbation humaine ni une recette bêta.
+
+La prochaine étape est la revue des décisions dans \`ARBITRAGES_REFONTE_900.md\` et son JSON, puis la validation du style, des distracteurs et des difficultés ressenties. Les recouvrements Histoire des deux Gutenberg, routes de la soie et Réformes ont reçu des angles distincts ou une correspondance explicite dans les lots 006/007 ; leurs éventuelles réserves restent celles des entrées, sans recommencer leur audit.
+
+Relancer \`node scripts/test-culture-g-v3-catalog.mts --complete\` après tout changement de proposition. Les cinq remplacements de connaissances et les changements de type, cible ou niveau restent des propositions séparées. Aucun acquis historique ne doit être transféré automatiquement.
+
+PR #69 à conserver Draft. Aucun accès à Supabase ou Vercel, aucune migration, fusion, modification du moteur de progression ou publication n’est autorisé à cette étape.
+` : `## Reprise exacte
 
 État courant généré à partir des lots : **${entries.length}/900**, ${900 - entries.length} restantes, ${entries.filter(e => e.status === 'A_ARBITRER').length} à arbitrer. Il reste **${historyRemaining} interactions Histoire**, puis ${inventory.entries.filter(e => e.domain !== 'Histoire' && !e.proposal_file).length} dans les autres domaines. Les comptes des séquences historiques ci-dessus restent des photographies datées.
 

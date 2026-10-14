@@ -8,6 +8,7 @@ on:
       - 'scripts/test-culture-g-v3-catalog.mts'
       - 'scripts/test-culture-g-v3-progression-proposal.mts'
       - 'scripts/update-culture-g-v3-progress.mjs'
+      - 'scripts/build-culture-g-v3-review.mjs'
       - 'content/nodes/**'
       - 'lib/learning/answer-validation-v1.ts'
       - 'lib/learning/domain-rating-trust-v1.ts'
@@ -26,13 +27,19 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
       - name: Verify 70 proposals are scoped and mapped to source content
         run: node scripts/test-culture-g-v3-pilot.mjs
-      - name: Verify full historical inventory and reviewed V3 proposals
-        run: node scripts/test-culture-g-v3-catalog.mts
+      - name: Verify all 900 proposals and five levels per domain
+        run: node scripts/test-culture-g-v3-catalog.mts --complete
+      - name: Verify pending decisions and unchanged initial arbitrations
+        run: |
+          node scripts/update-culture-g-v3-progress.mjs
+          node scripts/build-culture-g-v3-review.mjs
+          git diff --exit-code -- docs/editorial/v3/INVENTAIRE_REFONTE_900.json docs/editorial/v3/PROGRESSION_REFONTE_900.md docs/editorial/v3/RAPPORT_CHANTIER_REFONTE_900.md docs/editorial/v3/ARBITRAGES_REFONTE_900.md docs/editorial/v3/ARBITRAGES_REFONTE_900.json
       - name: Verify isolated adaptive design and current trust boundaries
         run: node scripts/test-culture-g-v3-progression-proposal.mts
       - name: Check whitespace

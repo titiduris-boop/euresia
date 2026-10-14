@@ -1,6 +1,6 @@
-# Culture G V3 — Rapport de chantier, première séquence
+# Culture G V3 — Rapport de chantier et couverture complète
 
-14 octobre 2026. **Chantier incomplet : 871/900 interactions examinées, 29 restantes.** Ce rapport constitue un point de reprise, pas un audit final ni une validation de publication.
+14 octobre 2026. **Couverture éditoriale complète : 900/900 interactions examinées, 0 restantes.** Les séquences ci-dessous conservent les photographies successives ; le bilan final précise les réserves encore ouvertes. Aucune validation humaine V3 ni autorisation de publication n’en découle.
 
 ## Base et périmètre
 
@@ -183,12 +183,16 @@ Les origines paralympiques séparent Rome, rééducation et tir à l’arc. La c
 
 La performance au 100 mètres distingue victoire et validité du record au vent ; la terminologie française précise d’homologation reste à étayer. Sommeil et sport distinguent mémoire, besoins individuels et décalage horaire, sans prescription uniforme. Le correcteur réel, le catalogue V3, la qualité V2 et les espaces Git passent après le lot. Aucun arbitrage initial n’est validé automatiquement.
 
+Le lot 030 examine les 29 dernières interactions : **900/900 examinées**, aucune restante. Il distingue hors-jeu passif et participation, ainsi que sauvetage et jeu délibéré dans un scénario Expert conforme à l’exemple IFAB. La question qui demandait un numéro de loi devient une proposition QCM explicitement signalée ; aucun type canonique ne change. La VAR conserve décision finale de l’arbitre et contrôle à distance, sans figer une ancienne liste de cas révisables.
+
+Rugby, tennis et volley précisent les formats concernés, les barèmes, les séquences de service et l’exception du contre. La professionnalisation n’est pas une garantie de revenu suffisant : contrats et protections de maternité complètent le vocabulaire. L’inclusion est illustrée par l’accueil réel et le HandiGuide ; l’énergie par le glycogène ; les recettes par diffusion, sponsoring et billetterie. Le contrôle `--complete` passe sur les 900 propositions, avec les cinq niveaux présents dans chacun des sept domaines. Les validations transversales finales sont consignées séparément après leur exécution.
+
 ## Reprise exacte
 
-État courant généré à partir des lots : **871/900**, 29 restantes, 96 à arbitrer. Il reste **0 interactions Histoire**, puis 29 dans les autres domaines. Les comptes des séquences historiques ci-dessus restent des photographies datées.
+**900/900 interactions examinées, aucune interaction à découvrir.** Les 84 propositions pilotes et les compléments sont tous référencés. 96 propositions restent à arbitrer ; les autres restent à valider humainement. La couverture complète n’est ni une approbation humaine ni une recette bêta.
 
-Sélectionner les entrées `A_EXAMINER` dans `INVENTAIRE_REFONTE_900.json`. Ne pas recommencer les UUID ayant déjà une proposition. Prochain lot proposé dans l’ordre de mission (29 interactions encore non examinées) : `regle-hors-jeu-football`, `regles-arbitrage-var`, `rugby-essai-transformation-penalite`, `sport-feminin-professionnalisation`, `sport-handicap-inclusion`, `sport-nutrition-hydratation-effort`, `sport-sponsoring-droits-medias`, `tennis-jeu-set-match`, `tie-break-tennis`, `volleyball-trois-touches-hors-contre`. Les sources et les originaux devront être lus avant de compter ce lot.
+La prochaine étape est la revue des décisions dans `ARBITRAGES_REFONTE_900.md` et son JSON, puis la validation du style, des distracteurs et des difficultés ressenties. Les recouvrements Histoire des deux Gutenberg, routes de la soie et Réformes ont reçu des angles distincts ou une correspondance explicite dans les lots 006/007 ; leurs éventuelles réserves restent celles des entrées, sans recommencer leur audit.
 
-Les anciens arbitrages ne sont pas approuvés automatiquement. Les conflits de sources, réponses libres et doublons demeurent à examiner ; toute nouvelle décision doit être tracée explicitement. Résoudre les recouvrements entre les deux Gutenberg, les deux routes de la soie et les deux Réformes par des angles différents ou une correspondance de remplacement.
+Relancer `node scripts/test-culture-g-v3-catalog.mts --complete` après tout changement de proposition. Les cinq remplacements de connaissances et les changements de type, cible ou niveau restent des propositions séparées. Aucun acquis historique ne doit être transféré automatiquement.
 
-À 900/900 seulement, préparer le rapport final et exécuter `node scripts/test-culture-g-v3-catalog.mts --complete`. La couverture complète ne vaudra pas approbation humaine ni recette bêta. Aucun accès à Supabase ou Vercel, aucune migration, fusion ou publication n’est autorisé à cette étape.
+PR #69 à conserver Draft. Aucun accès à Supabase ou Vercel, aucune migration, fusion, modification du moteur de progression ou publication n’est autorisé à cette étape.

@@ -6,7 +6,7 @@ Branche : `content/culture-g-v3-pilote-70` ; [PR #69](https://github.com/titidur
 
 ## Couverture réelle
 
-**871/900 interactions examinées et proposées ; 29 restantes.** Les 900 UUID sont inventoriés, mais l’inventaire seul ne vaut pas examen éditorial. Les références proviennent de Git V2 et d’une capture éditoriale locale vérifiée du 13 octobre (empreinte dans le JSON), sans connexion Supabase. Cette capture ancienne sert aux identités, jamais à publier.
+**900/900 interactions examinées et proposées ; 0 restantes.** Les 900 UUID sont inventoriés, mais l’inventaire seul ne vaut pas examen éditorial. Les références proviennent de Git V2 et d’une capture éditoriale locale vérifiée du 13 octobre (empreinte dans le JSON), sans connexion Supabase. Cette capture ancienne sert aux identités, jamais à publier.
 
 | Domaine | Examinées | Total | Restantes | Connaissances entièrement examinées |
 | --- | ---: | ---: | ---: | ---: |
@@ -16,7 +16,7 @@ Branche : `content/culture-g-v3-pilote-70` ; [PR #69](https://github.com/titidur
 | Arts & Culture | 132 | 132 | 0 | 44/44 |
 | Politique & Institutions | 126 | 126 | 0 | 42/42 |
 | Économie | 126 | 126 | 0 | 42/42 |
-| Sport | 88 | 117 | 29 | 29/39 |
+| Sport | 117 | 117 | 0 | 39/39 |
 
 Pilote d’accueil réexaminé : **70/70**. Pilote avancé lié à un UUID et réexaminé : **14/14**. Les brouillons initiaux restent préservés dans leurs fichiers ; les nouvelles décisions priment uniquement dans `propositions/`.
 
@@ -24,11 +24,11 @@ Pilote d’accueil réexaminé : **70/70**. Pilote avancé lié à un UUID et r�
 
 | Difficulté | 1 | 2 | 3 | 4 | 5 |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Interactions proposées | 76 | 315 | 379 | 94 | 7 |
+| Interactions proposées | 78 | 329 | 388 | 97 | 8 |
 
-Catégories par interaction : A 345, B 430, C 81, D 15. Connaissances concernées : A 227, B 247, C 62, D 5 ; ces ensembles peuvent se recouper et ne s’additionnent pas. Une catégorie D exige une correspondance explicite vers la connaissance de remplacement.
+Catégories par interaction : A 356, B 447, C 82, D 15. Connaissances concernées : A 235, B 257, C 63, D 5 ; ces ensembles peuvent se recouper et ne s’additionnent pas. Une catégorie D exige une correspondance explicite vers la connaissance de remplacement.
 
-**96 propositions à arbitrer** ; 775 à valider humainement. Aucun résultat bêta ni accord V3 n’est enregistré. Les niveaux sont estimés éditorialement, sans imposer la distribution indicative comme quota.
+**96 propositions à arbitrer** ; 804 à valider humainement. Aucun résultat bêta ni accord V3 n’est enregistré. Les niveaux sont estimés éditorialement, sans imposer la distribution indicative comme quota.
 
 ## Vérifications et limites
 
@@ -40,6 +40,6 @@ Les changements de type et niveau restent des propositions : le protocole de rel
 
 ## Reprise
 
-Poursuivre les interactions encore non examinées dans l’ordre de mission, en conservant les 84 pilotes déjà examinés. Première interaction non examinée : `hors-jeu-position-infraction-qcm` (Sport). Consulter le rapport de chantier et les fichiers de lots pour les vérifications réellement exécutées.
+Les 900 interactions ont été examinées. Il ne reste aucun lot de découverte à parcourir. La suite est la revue humaine des propositions et des arbitrages, puis une bêta pour mesurer les difficultés ressenties. Consulter `ARBITRAGES_REFONTE_900.md` et le rapport de chantier ; ne pas assimiler couverture complète et approbation.
 
 Ne modifier ni `content/nodes`, ni les versions V1/V2, ni le moteur de progression. Aucune migration, synchronisation, fusion ou publication n’est autorisée.

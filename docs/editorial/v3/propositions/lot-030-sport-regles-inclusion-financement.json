@@ -1,0 +1,1938 @@
+{
+  "schema_version": "v3-editorial-batch-1",
+  "status": "EDITORIAL_DRAFT_NOT_FOR_IMPORT",
+  "source_release": "culture-g-v2-f67f6a8af8591ee4",
+  "entries": [
+    {
+      "domain": "Sport",
+      "node_slug": "regle-hors-jeu-football",
+      "interaction_slug": "hors-jeu-position-infraction-qcm",
+      "interaction_id": "411da0ef-8275-434c-9d60-bfd5b5c5f0c6",
+      "base": {
+        "prompt": "Au football, être en position de hors-jeu suffit-il pour être sanctionné ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Non, il faut aussi participer à l’action"
+            },
+            {
+              "id": "b",
+              "label": "Oui, dès qu’il dépasse la ligne médiane"
+            },
+            {
+              "id": "c",
+              "label": "Oui, même sans participer à l’action"
+            },
+            {
+              "id": "d",
+              "label": "Non, le hors-jeu n’existe qu’au corner"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Non. Le joueur doit également intervenir dans le jeu ou tirer avantage de sa position dans les conditions prévues par la règle."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "Conserver la distinction essentielle avec un scénario, sans associer le hors-jeu au seul corner.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Au football, un attaquant en position de hors-jeu au départ de la passe reste à l’écart sans intervenir ni gêner un adversaire. Que doit faire l’arbitre au titre du hors-jeu ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Laisser jouer"
+            },
+            {
+              "id": "b",
+              "label": "Siffler dès qu’il voit cette position"
+            },
+            {
+              "id": "c",
+              "label": "Accorder un penalty à la défense"
+            },
+            {
+              "id": "d",
+              "label": "Exclure automatiquement l’attaquant"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Laisser jouer. Une position de hors-jeu ne constitue pas à elle seule une infraction."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.theifab.com/laws/latest/offside/",
+          "claim": "Position seule non sanctionnable ; participation active nécessaire.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Siffler la seule position est l’erreur principale ; penalty et exclusion ne sanctionnent pas cette situation."
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "regle-hors-jeu-football",
+      "interaction_slug": "hors-jeu-loi-short",
+      "interaction_id": "f2b3c092-ba82-4aeb-af9e-7b3ba7827f3a",
+      "base": {
+        "prompt": "Dans les règles officielles du football, quel numéro porte la loi consacrée au hors-jeu ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "11",
+            "loi 11",
+            "la loi 11"
+          ]
+        },
+        "explanation": "C’est la loi 11. Elle précise notamment qu’être en position de hors-jeu ne suffit pas à commettre une infraction."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "C",
+      "rationale": "Remplacer le numéro de loi à réciter par un cas Expert de sauvetage, explicitement distinct de la déviation et du jeu délibéré ordinaire.",
+      "difficulty_rationale": "Cas d’arbitrage spécialisé : distinguer sauvetage délibéré, jeu délibéré ordinaire et reprise du ballon ; l’énoncé fournit toutes les circonstances pertinentes.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Un attaquant est en position de hors-jeu quand son coéquipier tire. Un défenseur sauve délibérément le ballon qui allait entrer dans le but. L’attaquant reprend ce ballon et marque. Quelle décision correspond à la règle ?",
+        "difficulty": 5,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "But refusé et coup franc indirect pour la défense"
+            },
+            {
+              "id": "b",
+              "label": "But validé car le défenseur a joué volontairement"
+            },
+            {
+              "id": "c",
+              "label": "But refusé et coup franc direct pour la défense"
+            },
+            {
+              "id": "d",
+              "label": "But validé dès lors que le sauveteur n’est pas le gardien"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "But refusé, coup franc indirect. Un sauvetage délibéré ne remet pas l’attaquant en jeu comme pourrait le faire une autre action de jeu délibérée d’un adversaire."
+      },
+      "changes": {
+        "type": true,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.theifab.com/laws/latest/offside/",
+          "claim": "Loi 11 et exemple du défenseur sauvant le but : hors-jeu, coup franc indirect.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Proposition de changement SHORT_ANSWER vers QCM pour un scénario d’arbitrage ; validation humaine requise avant toute future release."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "B applique à tort la règle du jeu délibéré au sauvetage ; C se trompe de reprise ; D limite à tort le sauvetage au gardien."
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "regles-arbitrage-var",
+      "interaction_slug": "regles-arbitrage-var-qcm",
+      "interaction_id": "171ca1cf-779d-49aa-9b75-ee460f81e10d",
+      "base": {
+        "prompt": "Au football, dans quel cas l’assistance vidéo à l’arbitrage (VAR) peut-elle intervenir ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Pour vérifier certaines décisions importantes, comme un penalty"
+            },
+            {
+              "id": "b",
+              "label": "Pour revoir automatiquement chaque touche"
+            },
+            {
+              "id": "c",
+              "label": "Pour remplacer l’arbitre durant tout le match"
+            },
+            {
+              "id": "d",
+              "label": "Pour choisir les joueurs remplaçants"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "La VAR peut aider à vérifier certaines décisions importantes, comme un but, un penalty ou un carton rouge direct."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "Expliquer le seuil d’intervention, sans prétendre énumérer toutes les catégories qui peuvent évoluer.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Pour une décision relevant du protocole VAR, quel motif peut justifier de corriger la décision initiale de l’arbitre ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Une erreur claire et évidente établie par les images"
+            },
+            {
+              "id": "b",
+              "label": "La seule protestation du public"
+            },
+            {
+              "id": "c",
+              "label": "Le seul désaccord de l’entraîneur"
+            },
+            {
+              "id": "d",
+              "label": "Le seul avis du commentateur télévisé"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Une erreur claire et évidente. Le protocole traite aussi certains incidents graves manqués ; une simple contestation ne suffit pas."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.theifab.com/laws/latest/video-assistant-referee-var-protocol/",
+          "claim": "Principes : clear and obvious error ou serious missed incident.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Les trois autres propositions sont des désaccords externes, sans preuve d’erreur dans le protocole."
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "regles-arbitrage-var",
+      "interaction_slug": "regles-arbitrage-var-vrai-faux",
+      "interaction_id": "397cb88c-05e1-4bb3-a582-033d3c385bd2",
+      "base": {
+        "prompt": "Au football, la VAR intervient seulement dans des situations prévues par le règlement.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. L’assistance vidéo ne vérifie pas chaque action : elle intervient dans des catégories précises de décisions."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "Distinguer contrôle à distance et revue au bord du terrain, au lieu d’une restriction vague de cas autorisés.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Après un contrôle VAR, l’arbitre peut prendre sa décision finale sans aller lui-même regarder l’écran au bord du terrain.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Selon le type de décision, il peut s’appuyer sur les informations de l’assistance vidéo ; il reste le décideur final."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.theifab.com/laws/latest/video-assistant-referee-var-protocol/",
+          "claim": "Décision finale par arbitre, VAR-only review possible.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "regles-arbitrage-var",
+      "interaction_slug": "regles-arbitrage-var-reponse-courte",
+      "interaction_id": "a1848ebf-b391-41bf-bd3f-05efcaf81232",
+      "base": {
+        "prompt": "Au football, quel sigle de trois lettres désigne l’assistance vidéo à l’arbitrage ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "VAR",
+            "var",
+            "V.A.R."
+          ],
+          "answer_kind": "acronym"
+        },
+        "explanation": "C’est la VAR, pour « Video Assistant Referee », utilisée pour vérifier certaines décisions importantes."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "A",
+      "rationale": "Conserver un sigle courant, complémentaire du seuil et de la procédure.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel sigle de trois lettres désigne l’assistance vidéo à l’arbitrage au football ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "VAR",
+            "var",
+            "V.A.R."
+          ],
+          "answer_kind": "acronym"
+        },
+        "explanation": "La VAR, pour Video Assistant Referee. Elle assiste les officiels sans se substituer à la décision finale de l’arbitre."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.theifab.com/laws/latest/video-assistant-referee-var-protocol/",
+          "claim": "Video Assistant Referee.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "VAR",
+          "V.A.R."
+        ],
+        "reject": [
+          "TMO",
+          "GLT",
+          "FIFA"
+        ]
+      }
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "rugby-essai-transformation-penalite",
+      "interaction_slug": "rugby-essai-transformation-penalite-qcm",
+      "interaction_id": "c8750310-1872-46f7-b7df-81cb89808d24",
+      "base": {
+        "prompt": "Au rugby à XV, combien de points rapporte un essai ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "2 points"
+            },
+            {
+              "id": "b",
+              "label": "5 points"
+            },
+            {
+              "id": "c",
+              "label": "3 points"
+            },
+            {
+              "id": "d",
+              "label": "7 points"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Un essai vaut 5 points. L’équipe peut ensuite tenter une transformation qui ajoute 2 points."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "A",
+      "rationale": "Conserver un repère Découverte pour suivre un match, en excluant l’essai de pénalité.",
+      "difficulty_rationale": "Repère connu ou observation quotidienne, sans prérequis.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Au rugby à XV, combien de points rapporte un essai ordinaire avant une éventuelle transformation ?",
+        "difficulty": 1,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "2"
+            },
+            {
+              "id": "b",
+              "label": "5"
+            },
+            {
+              "id": "c",
+              "label": "3"
+            },
+            {
+              "id": "d",
+              "label": "7"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "5 points. La transformation réussie peut ajouter 2 points."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://passport.world.rugby/laws-of-the-game/laws-by-number/8-scoring/",
+          "claim": "Loi 8.1 : essai cinq, transformation deux.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "2 correspond à transformation ; 3 pénalité réussie ou drop ; 7 total essai transformé."
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "rugby-essai-transformation-penalite",
+      "interaction_slug": "rugby-essai-transformation-penalite-vrai-faux",
+      "interaction_id": "40a8fe53-226f-40bb-b795-df56eabd0c20",
+      "base": {
+        "prompt": "Après avoir marqué un essai au rugby à XV, une équipe peut tenter une transformation.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Une transformation réussie rapporte 2 points supplémentaires aux 5 points de l’essai."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "Explorer l’exception plutôt que redire la possibilité de transformation déjà expliquée.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Au rugby à XV, un essai de pénalité vaut sept points et n’est pas suivi d’une tentative de transformation.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les sept points sont accordés directement dans ce cas particulier."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://passport.world.rugby/laws-of-the-game/laws-by-number/8-scoring/",
+          "claim": "Loi 8.3 : essai de pénalité, sept points sans transformation.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "rugby-essai-transformation-penalite",
+      "interaction_slug": "rugby-essai-transformation-penalite-reponse-courte",
+      "interaction_id": "655925c5-505a-4733-9640-480d2c28813b",
+      "base": {
+        "prompt": "Combien de points vaut un essai au rugby à XV, avant la transformation ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "5",
+            "5 points",
+            "cinq",
+            "cinq points"
+          ],
+          "answer_kind": "number"
+        },
+        "explanation": "Un essai rapporte 5 points ; la transformation réussie peut ajouter 2 points."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "La pénalité complète l’essai ordinaire et l’exception, sans redemander cinq.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Au rugby à XV, combien de points rapporte un coup de pied de pénalité réussi entre les poteaux ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "3",
+            "trois",
+            "3 points",
+            "trois points"
+          ],
+          "answer_kind": "number"
+        },
+        "explanation": "3 points. Le barème distingue ce coup de pied de la transformation, qui en rapporte deux."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://passport.world.rugby/laws-of-the-game/laws-by-number/8-scoring/",
+          "claim": "Loi 8.1 : penalty goal trois points.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "3",
+          "trois points"
+        ],
+        "reject": [
+          "2",
+          "5",
+          "7"
+        ]
+      }
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "sport-feminin-professionnalisation",
+      "interaction_slug": "sport-feminin-professionnalisation-qcm",
+      "interaction_id": "45b7d406-cf71-49f8-a3d8-38589d98bb13",
+      "base": {
+        "prompt": "Lorsqu’un sport permet à ses athlètes d’en faire leur métier, comment appelle-t-on cette évolution ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "L’amateurisme"
+            },
+            {
+              "id": "b",
+              "label": "Le bénévolat"
+            },
+            {
+              "id": "c",
+              "label": "La professionnalisation"
+            },
+            {
+              "id": "d",
+              "label": "Le loisir occasionnel"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "C’est la professionnalisation, qui s’accompagne notamment d’emplois rémunérés et d’un cadre de compétition structuré."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "Concrétiser le statut et éviter de promettre que tout professionnel vit confortablement de son activité.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Dans le football, quel élément correspond au statut professionnel d’une joueuse selon le cadre FIFA ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Un contrat écrit et une rémunération supérieure aux frais engagés"
+            },
+            {
+              "id": "b",
+              "label": "La seule participation à une compétition internationale"
+            },
+            {
+              "id": "c",
+              "label": "Le seul nombre d’abonnés sur les réseaux sociaux"
+            },
+            {
+              "id": "d",
+              "label": "Le seul fait de jouer dans un grand stade"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Un contrat écrit et une rémunération supérieure aux frais. La visibilité seule ne définit pas le statut professionnel."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://ipt.fifa.com/en/womens-football/fifa-benchmarking-report/3rd-edition/players",
+          "claim": "Définition professionnelle : contrat écrit et rémunération dépassant frais.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Compétition, audience et stade ne suffisent pas à établir une relation professionnelle."
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "sport-feminin-professionnalisation",
+      "interaction_slug": "sport-feminin-professionnalisation-vrai-faux",
+      "interaction_id": "97204ce8-029b-47bc-acfc-2f04d4c563d5",
+      "base": {
+        "prompt": "La professionnalisation du sport féminin progresse à des rythmes différents selon les pays et les disciplines.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les moyens, les revenus et les structures varient beaucoup selon les sports et les pays."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "A",
+      "rationale": "Conserver les écarts sans figer des chiffres ni un classement mondial.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Les conditions de professionnalisation du football féminin diffèrent entre pays, ligues et clubs.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les enquêtes de la FIFA montrent des écarts de contrats, de salaires et de structures."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://vod.fifa.com/womens-football/fifa-benchmarking-report",
+          "claim": "Rapport comparatif avec niveaux de professionnalisation différents.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "sport-feminin-professionnalisation",
+      "interaction_slug": "sport-feminin-professionnalisation-reponse-courte",
+      "interaction_id": "335058e5-d879-4b08-a8ea-c4366d640c5a",
+      "base": {
+        "prompt": "Comment appelle-t-on le passage d’une pratique sportive amateur à un métier rémunéré ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Professionnalisation",
+            "la professionnalisation",
+            "passage au professionnalisme",
+            "professionnalisme"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "La professionnalisation permet à des athlètes de vivre de leur pratique, même si les conditions diffèrent selon les disciplines."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "Un droit concret complète statut et écarts de revenus, sans redemander professionnalisation.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel congé lié à la grossesse et à la naissance fait partie des protections minimales introduites par la FIFA pour les joueuses ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "congé maternité",
+            "le congé maternité",
+            "congé de maternité",
+            "le congé de maternité"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Le congé de maternité. La professionnalisation concerne aussi les protections et les conditions de travail."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://inside.fifa.com/en/legal/news/fifa-steps-up-protection-of-female-players-and-football-coaches",
+          "claim": "Normes minimales FIFA en matière de maternité.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "congé maternité",
+          "congé de maternité"
+        ],
+        "reject": [
+          "congé paternité",
+          "congé sabbatique",
+          "congé maladie"
+        ]
+      }
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "sport-handicap-inclusion",
+      "interaction_slug": "sport-handicap-inclusion-qcm",
+      "interaction_id": "137eb1ca-e35b-4a56-8aeb-9fe4d94141ef",
+      "base": {
+        "prompt": "Un club accueille ensemble des sportifs avec et sans handicap en adaptant ses activités. Quel objectif poursuit-il ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La séparation systématique des pratiquants"
+            },
+            {
+              "id": "b",
+              "label": "Le classement uniquement selon le handicap"
+            },
+            {
+              "id": "c",
+              "label": "L’exclusion des débutants"
+            },
+            {
+              "id": "d",
+              "label": "L’inclusion"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "Il cherche l’inclusion : permettre à chacun de pratiquer une activité sportive dans de bonnes conditions."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "Conserver l’accès au sport avec des objectifs de club comparables, sans parler de séparer systématiquement.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Un club adapte son accueil pour que des personnes avec et sans handicap puissent pratiquer ensemble. Quel objectif décrit le mieux cette démarche ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Sélectionner les seuls sportifs de haut niveau"
+            },
+            {
+              "id": "b",
+              "label": "Organiser un classement de performance"
+            },
+            {
+              "id": "c",
+              "label": "Réserver les séances aux anciens adhérents"
+            },
+            {
+              "id": "d",
+              "label": "Favoriser l’inclusion"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "Favoriser l’inclusion. Les adaptations cherchent à permettre une participation effective."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.sports.gouv.fr/sport-et-handicap-33",
+          "claim": "Inclusion : possibilité d’accès et de pratique sportive.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Sélection, classement et ancienneté sont d’autres objectifs ; ils ne décrivent pas l’accueil adapté à tous."
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "sport-handicap-inclusion",
+      "interaction_slug": "sport-handicap-inclusion-vrai-faux",
+      "interaction_id": "12156f89-8d52-45d8-9f0b-d2e807c0d15e",
+      "base": {
+        "prompt": "En sport, adapter les équipements ou les règles peut aider davantage de personnes à participer.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Une activité inclusive peut nécessiter du matériel, des aménagements ou un accompagnement adapté."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "Distinguer accès bâti et participation réelle, au lieu de redire que les adaptations aident.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Rendre un club accessible ne concerne pas seulement l’entrée du bâtiment : l’encadrement et l’activité doivent aussi pouvoir répondre aux besoins des pratiquants.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. L’inclusion peut demander des adaptations matérielles, humaines et pédagogiques."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.handiguide.sports.gouv.fr/charte-engagement",
+          "claim": "Accessibilité et accueil, partage de matériel et encadrants.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "sport-handicap-inclusion",
+      "interaction_slug": "sport-handicap-inclusion-reponse-courte",
+      "interaction_id": "4d08da61-cc16-476b-b5a5-f99727c9f335",
+      "base": {
+        "prompt": "Quel mot désigne le fait de rendre une pratique sportive ouverte à tous, avec des adaptations si nécessaire ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Inclusion",
+            "l’inclusion",
+            "inclusion sportive",
+            "l’inclusion sportive"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "L’inclusion vise à permettre à chacun de participer, quels que soient ses besoins ou son handicap."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "Un outil concret complète principe et conditions d’accueil, sans redemander inclusion.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel annuaire public français, dont le nom commence par « Handi », aide à trouver une structure sportive accueillant des personnes en situation de handicap ?",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "HandiGuide",
+            "Handiguide des sports",
+            "le HandiGuide des sports",
+            "Handi Guide"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Le HandiGuide des sports. Il recense des structures déclarant accueillir ou pouvoir accueillir ces pratiquants."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.handiguide.sports.gouv.fr/",
+          "claim": "Annuaire interactif public des structures accueillantes.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "HandiGuide",
+          "Handiguide des sports",
+          "Handi Guide"
+        ],
+        "reject": [
+          "Handisport",
+          "Parcoursup",
+          "Doctolib"
+        ]
+      }
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "sport-nutrition-hydratation-effort",
+      "interaction_slug": "sport-nutrition-hydratation-effort-qcm",
+      "interaction_id": "48170572-1e35-44c5-9d64-5845b5492242",
+      "base": {
+        "prompt": "Les pâtes, le riz et le pain apportent surtout quelle famille de nutriments utiles pendant l’effort ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Des glucides"
+            },
+            {
+              "id": "b",
+              "label": "Des protéines"
+            },
+            {
+              "id": "c",
+              "label": "Des lipides"
+            },
+            {
+              "id": "d",
+              "label": "Des vitamines"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Ils apportent principalement des glucides, que le corps utilise comme source d’énergie."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "A",
+      "rationale": "Conserver un repère alimentaire sans proposer de régime, quantité ou horaire individualisé.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quelle famille de nutriments énergétiques est particulièrement apportée par le pain, les pâtes et le riz ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Les glucides"
+            },
+            {
+              "id": "b",
+              "label": "Les protéines"
+            },
+            {
+              "id": "c",
+              "label": "Les lipides"
+            },
+            {
+              "id": "d",
+              "label": "Les vitamines"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Les glucides. L’amidon de ces aliments contribue aux apports énergétiques."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.insep.fr/sites/default/files/media/downloads/fiches_nutrition_-_tome_1_-_insep.pdf",
+          "claim": "Fiches nutrition, apports glucidiques.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Protéines et lipides sont d’autres nutriments énergétiques ; vitamines ne fournissent pas directement de calories."
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "sport-nutrition-hydratation-effort",
+      "interaction_slug": "sport-nutrition-hydratation-effort-vrai-faux",
+      "interaction_id": "a90cc04c-fe49-4503-b3f4-ca2854519d9e",
+      "base": {
+        "prompt": "Quand on fait du sport, les besoins en eau peuvent varier avec la chaleur et la durée de l’effort.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. L’hydratation dépend notamment de la température, de l’intensité et de la durée de l’activité."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "A",
+      "rationale": "Conserver une variabilité utile sans recommander un volume universel.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Les besoins en eau pendant le sport peuvent varier avec la chaleur, la durée et l’intensité de l’effort.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les pertes et les besoins diffèrent selon les conditions et les personnes."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.insep.fr/sites/default/files/media/downloads/fiches_nutrition_-_tome_1_-_insep.pdf",
+          "claim": "Hydratation et conditions de pratique.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "sport-nutrition-hydratation-effort",
+      "interaction_slug": "sport-nutrition-hydratation-effort-reponse-courte",
+      "interaction_id": "138ebc28-6276-4fa4-8dfa-b25da0d20a9f",
+      "base": {
+        "prompt": "Comment appelle-t-on la famille de nutriments à laquelle appartiennent les sucres et l’amidon ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Glucides",
+            "les glucides",
+            "hydrates de carbone"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Ce sont les glucides, une source importante d’énergie pour les muscles."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "Une réserve d’énergie complète famille alimentaire et hydratation, au lieu de redemander glucides.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Sous quel nom le glucose est-il stocké en réserve dans les muscles et le foie ?",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "glycogène",
+            "le glycogène"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Le glycogène. Il constitue une réserve de glucides mobilisable selon les besoins du corps."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.insep.fr/sites/default/files/2020-04/these_marquet.pdf",
+          "claim": "Glucose stocké sous forme de glycogène hépatique et musculaire.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "glycogène"
+        ],
+        "reject": [
+          "glucagon",
+          "amidon",
+          "lactate"
+        ]
+      }
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "sport-sponsoring-droits-medias",
+      "interaction_slug": "sport-sponsoring-droits-medias-qcm",
+      "interaction_id": "5bd80dd9-3262-4a9c-b6f2-07be92653d60",
+      "base": {
+        "prompt": "Quand une chaîne paie pour retransmettre un match ou une compétition, qu’achète-t-elle ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Un contrat de sponsoring"
+            },
+            {
+              "id": "b",
+              "label": "Des droits médias"
+            },
+            {
+              "id": "c",
+              "label": "Des billets pour les spectateurs"
+            },
+            {
+              "id": "d",
+              "label": "Des licences de pratique sportive"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Elle achète des droits médias, aussi appelés droits de diffusion, pour pouvoir retransmettre les images."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "A",
+      "rationale": "Conserver la distinction de recettes entre image diffusée et marque affichée.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Une chaîne paie pour retransmettre une compétition sportive. Qu’acquiert-elle principalement ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Un contrat de sponsoring"
+            },
+            {
+              "id": "b",
+              "label": "Des droits de diffusion"
+            },
+            {
+              "id": "c",
+              "label": "Des places pour ses téléspectateurs"
+            },
+            {
+              "id": "d",
+              "label": "Des licences de pratique sportive"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Des droits de diffusion, ou droits médias. Ils permettent d’exploiter la retransmission dans les conditions du contrat."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.sports.gouv.fr/droits-de-retransmissions-audiovisuelles-des-competitions-785",
+          "claim": "Droits d’exploitation audiovisuelle des compétitions.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Sponsoring achète visibilité ; places donnent accès au stade ; licences concernent la pratique."
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "sport-sponsoring-droits-medias",
+      "interaction_slug": "sport-sponsoring-droits-medias-vrai-faux",
+      "interaction_id": "98ec08f3-0178-434b-968f-5fc13c2b356e",
+      "base": {
+        "prompt": "En échange d’une visibilité sur un maillot ou dans un stade, une marque peut financer un club sportif.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le sponsoring repose sur un partenariat qui apporte des ressources au club et de la visibilité à la marque."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "A",
+      "rationale": "Conserver la contrepartie de visibilité sans assimiler tout financement au mécénat.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Une marque peut apporter de l’argent ou des services à un événement sportif en contrepartie de visibilité.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Ce parrainage, ou sponsoring, est distinct de l’achat des droits de retransmission."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.economie.gouv.fr/files/files/directions_services/dgccrf/boccrf/03_07/a0070006.htm",
+          "claim": "Contrats de parrainage du tournoi de tennis, financements et services.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "sport-sponsoring-droits-medias",
+      "interaction_slug": "sport-sponsoring-droits-medias-reponse-courte",
+      "interaction_id": "246ec749-5b58-4fff-b5b6-2200a62b6260",
+      "base": {
+        "prompt": "Comment appelle-t-on les droits qu’une chaîne achète pour diffuser une compétition sportive ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Droits médias",
+            "les droits médias",
+            "droits de diffusion",
+            "les droits de diffusion",
+            "droits TV",
+            "droits télévisuels",
+            "droits audiovisuels"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Ce sont les droits médias, souvent appelés droits TV ou droits de diffusion."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "Une troisième ressource complète le financement au lieu de redemander droits médias.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Comment appelle-t-on l’activité de vente des places aux spectateurs, source de recettes pour un événement sportif ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "billetterie",
+            "la billetterie"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "La billetterie. Elle constitue une recette distincte du sponsoring et des droits de diffusion."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.ccomptes.fr/sites/default/files/2025-09/20240929-rapport-JOP-2024_0.pdf",
+          "claim": "Recettes de billetterie et hospitalités dans les comptes de l’événement.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "billetterie"
+        ],
+        "reject": [
+          "sponsoring",
+          "droits TV",
+          "mécénat"
+        ]
+      }
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "tennis-jeu-set-match",
+      "interaction_slug": "tennis-jeu-set-match-qcm",
+      "interaction_id": "7fe733bc-d250-4795-8cb0-3898b6ed2dee",
+      "base": {
+        "prompt": "Au tennis, comment appelle-t-on un ensemble de plusieurs jeux ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Un point"
+            },
+            {
+              "id": "b",
+              "label": "Un échange"
+            },
+            {
+              "id": "c",
+              "label": "Un set"
+            },
+            {
+              "id": "d",
+              "label": "Un service"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Un set est composé de plusieurs jeux. Il faut généralement en gagner au moins six, avec un écart suffisant."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "A",
+      "rationale": "Conserver le vocabulaire de lecture du score au niveau Découverte.",
+      "difficulty_rationale": "Repère connu ou observation quotidienne, sans prérequis.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Au tennis, quel mot désigne une manche composée de plusieurs jeux ?",
+        "difficulty": 1,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Un point"
+            },
+            {
+              "id": "b",
+              "label": "Un échange"
+            },
+            {
+              "id": "c",
+              "label": "Un set"
+            },
+            {
+              "id": "d",
+              "label": "Un service"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Un set. Les points forment les jeux, puis les jeux composent les sets du match."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.itftennis.com/media/7221/2026-rules-of-tennis-english.pdf",
+          "claim": "Règles 5 à 7 : points, jeux, sets et match.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Point et échange sont plus petits ; service commence l’échange."
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "tennis-jeu-set-match",
+      "interaction_slug": "tennis-jeu-set-match-vrai-faux",
+      "interaction_id": "7597d882-f961-467f-b3e6-8437d284a1b6",
+      "base": {
+        "prompt": "Au tennis, plusieurs jeux forment un set.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Un match se joue en plusieurs sets, eux-mêmes composés de jeux et de points."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "Le seuil de gain complète le mot set plutôt que le définir une deuxième fois.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Dans un set classique avec jeu décisif à 6-6, mener 6 jeux à 5 suffit déjà pour remporter le set.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Il faut encore deux jeux d’écart ou gagner le jeu décisif prévu à 6-6."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.itftennis.com/media/7221/2026-rules-of-tennis-english.pdf",
+          "claim": "Règle 6 : six jeux avec deux jeux d’avance, tie-break à six partout.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "tennis-jeu-set-match",
+      "interaction_slug": "tennis-jeu-set-match-reponse-courte",
+      "interaction_id": "1527a9f5-079a-4f86-98ac-56088c6475f3",
+      "base": {
+        "prompt": "Quel mot désigne la partie d’un match de tennis composée de plusieurs jeux ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Set",
+            "un set",
+            "le set",
+            "manche",
+            "une manche"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "C’est un set : une partie du match qui se dispute en plusieurs jeux."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "La lecture d’un jeu complète le set, sans redemander manche.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Dans un jeu de tennis classique, quel mot français annonce le score de 40 partout ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "égalité",
+            "égalité à 40",
+            "quarante partout",
+            "40 partout",
+            "deuce"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Égalité, ou deuce en anglais. Il faut alors deux points consécutifs pour gagner ce jeu, dans ce format."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.itftennis.com/media/7221/2026-rules-of-tennis-english.pdf",
+          "claim": "Règle 5 : deuce après trois points gagnés chacun.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "égalité",
+          "deuce",
+          "40 partout"
+        ],
+        "reject": [
+          "avantage",
+          "jeu",
+          "set"
+        ]
+      }
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "tie-break-tennis",
+      "interaction_slug": "tiebreak-points-qcm",
+      "interaction_id": "d4d35c11-0418-49fa-b32c-21a9a75b3d32",
+      "base": {
+        "prompt": "Au tennis, que faut-il pour remporter un tie-break classique ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Atteindre au moins 7 points avec 2 points d’avance"
+            },
+            {
+              "id": "b",
+              "label": "Atteindre 6 points, quel que soit l’écart"
+            },
+            {
+              "id": "c",
+              "label": "Terminer exactement à 10 points"
+            },
+            {
+              "id": "d",
+              "label": "Gagner seulement le premier échange"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Il faut atteindre au moins 7 points et compter 2 points d’avance sur son adversaire."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "Quatre seuils plausibles, en distinguant le jeu décisif classique des formats à dix.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Dans un jeu décisif classique à 7 points au tennis, quelle condition permet de gagner ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Au moins 7 points avec 2 points d’avance"
+            },
+            {
+              "id": "b",
+              "label": "6 points avec 2 points d’avance"
+            },
+            {
+              "id": "c",
+              "label": "7 points même avec un seul point d’avance"
+            },
+            {
+              "id": "d",
+              "label": "Au moins 10 points dans tous les cas"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Au moins 7 points avec deux points d’avance. Le jeu continue si l’écart requis n’est pas atteint."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.itftennis.com/media/7221/2026-rules-of-tennis-english.pdf",
+          "claim": "Règle 5 : sept points avec marge de deux.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "B mauvais seuil ; C mauvaise marge ; D confond avec un autre format."
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "tie-break-tennis",
+      "interaction_slug": "tiebreak-7-6-points-vf",
+      "interaction_id": "50a8301e-b1c9-4708-b7e4-96fc5992f13e",
+      "base": {
+        "prompt": "Au tennis, un tie-break classique peut se terminer sur le score de 7 à 6 points.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Il faut deux points d’écart : à 7-6, le jeu décisif continue."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "La séquence de service remplace une seconde question sur les deux points d’écart.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Dans un tie-break classique en simple, le premier serveur sert un point, puis les joueurs alternent deux services chacun.",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le changement de serveur ne suit donc pas le rythme d’un jeu ordinaire."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.itftennis.com/media/7221/2026-rules-of-tennis-english.pdf",
+          "claim": "Règle 5 : premier point puis séquences alternées de deux.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "tie-break-tennis",
+      "interaction_slug": "tiebreak-set-score-short",
+      "interaction_id": "193e6393-77f4-4736-832f-8a1ac325d41e",
+      "base": {
+        "prompt": "Au tennis, à quel score en jeux dispute-t-on généralement un tie-break dans un set classique ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "6-6",
+            "6 à 6",
+            "six jeux partout",
+            "6 jeux partout",
+            "6 partout",
+            "six partout"
+          ]
+        },
+        "explanation": "Le tie-break commence généralement à 6 jeux partout dans le set."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "A",
+      "rationale": "Conserver le déclenchement en jeux, distinct du score en points dans le tie-break.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "À quel score en jeux commence le tie-break d’un set classique avec jeu décisif ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "6-6",
+            "6 à 6",
+            "six jeux partout",
+            "6 jeux partout",
+            "6 partout",
+            "six partout"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Six jeux partout. Le jeu décisif départage alors les joueurs pour ce set."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.itftennis.com/media/7221/2026-rules-of-tennis-english.pdf",
+          "claim": "Règle 6 : jeu décisif à six jeux partout.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "6-6",
+          "six jeux partout",
+          "6 partout"
+        ],
+        "reject": [
+          "7-7",
+          "5-5",
+          "7-6"
+        ]
+      }
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "volleyball-trois-touches-hors-contre",
+      "interaction_slug": "volleyball-trois-touches-hors-contre-qcm",
+      "interaction_id": "95b68ead-6a29-45b9-9e94-fd252c477be5",
+      "base": {
+        "prompt": "Au volley, après avoir contré un ballon, qui peut le toucher en premier dans la même équipe ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Seulement un coéquipier qui n’a pas contré"
+            },
+            {
+              "id": "b",
+              "label": "Seulement le joueur qui vient de contrer"
+            },
+            {
+              "id": "c",
+              "label": "Le contreur ou l’un de ses coéquipiers"
+            },
+            {
+              "id": "d",
+              "label": "Personne : le ballon doit être renvoyé directement"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Le joueur qui vient de contrer peut rejouer le ballon, comme n’importe lequel de ses coéquipiers."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "A",
+      "rationale": "Conserver une exception utile pour comprendre l’action, avec contexte salle.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Au volley en salle, après un contre, qui peut effectuer la première touche suivante de l’équipe ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Seulement un joueur qui n’a pas contré"
+            },
+            {
+              "id": "b",
+              "label": "Seulement le contreur"
+            },
+            {
+              "id": "c",
+              "label": "Le contreur ou un autre coéquipier"
+            },
+            {
+              "id": "d",
+              "label": "Personne : le ballon doit déjà repartir chez l’adversaire"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Le contreur ou un autre coéquipier. Le contact de contre ne compte pas comme l’une des trois touches d’équipe."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.fivb.com/wp-content/uploads/2025/01/FIVB-Volleyball_Rules2025_2028-EN.pdf",
+          "claim": "Règle 14.4.2 : tout joueur y compris contreur.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "A exclut à tort le contreur ; B lui réserve à tort la touche ; D supprime les touches restantes."
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "volleyball-trois-touches-hors-contre",
+      "interaction_slug": "volleyball-trois-touches-hors-contre-vf",
+      "interaction_id": "f9926f49-7032-41a1-ae8d-5962abd62abe",
+      "base": {
+        "prompt": "Au volley, une équipe doit obligatoirement toucher le ballon trois fois avant de le renvoyer.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Trois touches constituent un maximum, pas un minimum obligatoire."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "A",
+      "rationale": "Conserver maximum contre obligation, en précisant la discipline.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Au volley en salle, une équipe doit toucher le ballon exactement trois fois avant de le renvoyer.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Trois touches sont un maximum hors contre ; l’équipe peut renvoyer plus tôt."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.fivb.com/wp-content/uploads/2025/01/FIVB-Volleyball_Rules2025_2028-EN.pdf",
+          "claim": "Trois touches d’équipe au maximum, hors contact de contre.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "volleyball-trois-touches-hors-contre",
+      "interaction_slug": "volleyball-trois-touches-hors-contre-short",
+      "interaction_id": "b7e4125d-ce39-4927-acb8-11ed228e784f",
+      "base": {
+        "prompt": "Au volley, quel geste ne compte pas parmi les trois touches d’équipe autorisées ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "contre",
+            "le contre",
+            "un contre",
+            "bloc",
+            "le bloc",
+            "un bloc",
+            "contact de contre",
+            "le contact de contre"
+          ]
+        },
+        "explanation": "Le contre ne compte pas dans les trois touches ; le contreur peut même rejouer le ballon juste après."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "L’effectif complète le contre et les touches, sans redemander le geste déjà nommé dans le QCM.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Au volley en salle classique, combien de joueurs d’une équipe sont sur le terrain en même temps ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "6",
+            "six",
+            "6 joueurs",
+            "six joueurs"
+          ],
+          "answer_kind": "number"
+        },
+        "explanation": "Six. Ce format se distingue du beach-volley joué à deux."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.fivb.com/wp-content/uploads/2025/01/FIVB-Volleyball_Rules2025_2028-EN.pdf",
+          "claim": "Règle 7.3.1 : six joueurs en jeu par équipe.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "6",
+          "six joueurs"
+        ],
+        "reject": [
+          "2",
+          "5",
+          "7"
+        ]
+      }
+    }
+  ]
+}
