@@ -21,6 +21,7 @@ import { loadUserDiagnosticReservationsV1_6 } from "@/lib/learning/diagnostic-hi
 import { KNOWLEDGE_EQUIVALENCE_VERSION } from "@/lib/learning/knowledge-equivalence-registry-v1-6";
 import { prepareAnalysisV1_6, DiagnosticUnavailableV1_6, repairDiagnosticCompletionV1_6 } from "@/lib/learning/diagnostic-two-stage-v1-6";
 import { contentVersioningEnabledV2, resolveQuestionVersionV2 } from "@/lib/learning/content-version-v2";
+import {loadSelectionCatalogV3,loadActiveReleaseIdV3} from '@/lib/learning/selection-catalog-v3';
 
 
 function withServerTiming(response: NextResponse, startedAt: number) {
@@ -283,10 +284,13 @@ async function legacyPOST() {
     ]);
     const { data: preferences, error: preferencesError } = preferencesResult;
     const { data: domains, error: domainsError } = domainsResult;
-    const { data: interactions, error: interactionsError } = interactionsResult;
+    const { data: physicalInteractions, error: interactionsError } = interactionsResult;
     if (preferencesError || !preferences) throw preferencesError ?? new Error("Unable to load Domain preferences");
     if (domainsError || !domains) throw domainsError ?? new Error("Unable to load Domains");
-    if (interactionsError || !interactions) throw interactionsError ?? new Error("Unable to load Diagnostic interactions");
+    if (interactionsError || !physicalInteractions) throw interactionsError ?? new Error("Unable to load Diagnostic interactions");
+    const selection=await loadSelectionCatalogV3(admin,{diagnosticRunId:diagnosticRun.id});
+    const interactions=selection?physicalInteractions.filter(i=>selection.interactions.has(i.id))
+      .map(i=>({...i,...selection.interactions.get(i.id)!})):physicalInteractions;
 
     const preferenceMap =
       new Map(
@@ -715,7 +719,9 @@ export async function POST(request?: Request) {
       .eq('user_id', user.id).eq('status', 'in_progress').maybeSingle();
     if (activeError) throw new DiagnosticUnavailableV1_6('Migration nécessaire');
     if (kind === 'initial' && active && (!active.analysis_kind || active.analysis_kind === 'legacy_initial')) return legacyPOST();
-    const { data: run, error } = await admin.rpc('ensure_diagnostic_run_v1_6', { p_actor_id: user.id, p_kind: kind });
+    const expectedRelease=await loadActiveReleaseIdV3(admin);
+    const { data: run, error } = await admin.rpc(expectedRelease?'ensure_diagnostic_run_v3':'ensure_diagnostic_run_v1_6', {
+      p_actor_id: user.id, p_kind: kind,...(expectedRelease?{p_expected_release:expectedRelease}:{}) });
     if (error || !run) throw new DiagnosticUnavailableV1_6('Analyse indisponible');
     if (run.status === 'completed') return NextResponse.json({ completed: true, resultPath: kind === 'deep' ? '/jeu/profil/analyse/resultat' : '/diagnostic/result' });
     if (run.status !== 'in_progress') throw new DiagnosticUnavailableV1_6('Analyse indisponible');

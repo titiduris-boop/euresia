@@ -29,6 +29,12 @@ try{
     assert.equal(tables.attempts[0].interaction_difficulty,q.base_difficulty);
     assert.equal(tables.attempts[0].content_release_id,release);
     assert.doesNotMatch(JSON.stringify(publicQuestionVersionV2(v)),/solution_payload|accepted_answers|correct_option_id|explanation/);
+    if(q.interaction_type==='qcm'){
+      const malicious=structuredClone(v);
+      Object.assign(malicious.public_payload,{solution_payload:s.solution_payload});
+      Object.assign(malicious.public_payload.options![0],{accepted_answers:['private-canary']});
+      assert.doesNotMatch(JSON.stringify(publicQuestionVersionV2(malicious)),/solution_payload|accepted_answers|private-canary/);
+    }
     if(old.original_type!==q.interaction_type){
       tables.interactions[0].interaction_type=q.interaction_type;
       tables.interaction_versions_v2.push({release_id:'fixture-v2',interaction_id:q.interaction_id,knowledge_node_id:old.knowledge_node_id,

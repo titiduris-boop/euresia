@@ -205,6 +205,11 @@ try {
   assert.equal(expressRetry.missionRun.id, expressNext.missionRun.id);
   assert.equal(expressRetry.missionRun.resumed, true);
   check('Express start and next: V2 run protocol 2, pinned V2 release and idempotent retry');
+  if(process.env.CULTURE_G_V3_E2E==='1'){
+    const {extraV3Recipe}=await import('./test-content-v3-browser-extra.mjs');
+    await extraV3Recipe({page,admin,origin,release:contentRelease,userId:user.id,missionId:mission.id,expressRunId:expressRun.id??expressNext.missionRun.id,check});
+    await page.reload();await acknowledgeRewards(page);
+  }
   const day = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(new Date());
   await page.goto(origin + '/jeu/defi-du-jour');
   await page.getByRole('button', { name: 'Commencer le défi', exact: true }).click();
@@ -233,7 +238,7 @@ try {
   await checked(await admin.from('profiles').update({ username: friendName }).eq('id', other.id));
   const onboarding = checked(await admin.from('user_onboarding_profiles').select('*').eq('user_id', user.id).single());
   await checked(await admin.from('user_onboarding_profiles').insert({ ...onboarding, user_id: other.id }));
-  const completed = checked(await admin.from('diagnostic_runs').select('*').eq('user_id', user.id).eq('status', 'completed').single());
+  const completed = checked(await admin.from('diagnostic_runs').select('*').eq('user_id', user.id).eq('status', 'completed').eq('analysis_kind','initial').single());
   const { id: ignoredId, ...completedFixture } = completed; void ignoredId;
   await checked(await admin.from('diagnostic_runs').insert({ ...completedFixture, user_id: other.id }));
   const otherContext = await browser.newContext(); const otherPage = await otherContext.newPage();
@@ -248,7 +253,14 @@ try {
     overview => overview.friends.some(f => f.username === friendName));
   check('Browser friendship request and acceptance');
   await page.reload(); await page.getByRole('button', { name: `Défier ${friendName}`, exact: true }).first().click();
-  const duel = await waitForData(async () => JSON.parse(readIsolatedSql(`select coalesce(jsonb_agg(to_jsonb(d)),'[]') from public.duels d where challenger_id=${uuidLiteral(user.id)}`)), rows => rows.length === 1);
+  let duel;
+  try {
+    duel=await waitForData(async () => JSON.parse(readIsolatedSql(`select coalesce(jsonb_agg(to_jsonb(d)),'[]') from public.duels d where challenger_id=${uuidLiteral(user.id)}`)), rows => rows.length === 1);
+  } catch(error) {
+    // Diagnostic only on the disposable stack, never mask a failed UI action.
+    const probe=await admin.rpc('create_duel_v1',{p_actor_id:user.id,p_username:friendName});
+    throw new Error(`${error.message}; isolated RPC diagnostic: ${probe.error?.code??'RPC_OK'} ${probe.error?.message??'UI action did not create its duel'}`);
+  }
   const duelId = duel[0].id;
   assert.equal(duel[0].content_release_id, contentRelease);
   await otherPage.goto(origin + '/jeu/duels'); await otherPage.getByRole('button', { name: /Accepter/ }).first().click();

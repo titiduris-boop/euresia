@@ -98,23 +98,28 @@ end $$;
 -- Acquire the same SHARE lock as run pinning before checking the client plan.
 alter table public.learning_sessions add column selection_release_expected_v3 text references public.content_releases_v2(id);
 alter table public.mission_runs add column selection_release_expected_v3 text references public.content_releases_v2(id);
+alter table public.diagnostic_runs add column selection_release_expected_v3 text references public.content_releases_v2(id);
 create function culture_g_v3_staging.guard_session_expectation() returns trigger language plpgsql set search_path='' as $$
 declare active text;
 begin
  if tg_op='UPDATE' then
   if new.selection_release_expected_v3 is distinct from old.selection_release_expected_v3 then raise exception 'Immutable session expectation';end if;
- elsif new.selection_release_expected_v3 is not null then
+ else
   select release_id into strict active from public.content_activation_v2 where singleton for share;
+  if tg_table_name='diagnostic_runs' and new.selection_release_expected_v3 is null then
+   new.selection_release_expected_v3:=nullif(current_setting('euresia.v3_expected_release',true),'');
+  end if;
   if tg_table_name='mission_runs' then
    if new.learning_session_id is not null then
     select content_release_id into strict active from public.learning_sessions where id=new.learning_session_id and user_id=new.user_id;
    end if;
-   if exists(select 1 from public.mission_steps s where s.mission_id=new.mission_id and s.interaction_id is not null
+   if new.selection_release_expected_v3 is not null and exists(select 1 from public.mission_steps s where s.mission_id=new.mission_id and s.interaction_id is not null
      and not exists(select 1 from public.interaction_versions_v2 v where v.release_id=active and v.interaction_id=s.interaction_id)) then
     raise exception 'Mission unavailable in selected release';
    end if;
   end if;
-  if new.selection_release_expected_v3<>active then raise exception 'Selection release changed; retry session';end if;
+  if active like 'culture-g-v3-%' and new.selection_release_expected_v3 is null then raise exception 'V3 selection protocol required';end if;
+  if new.selection_release_expected_v3 is not null and new.selection_release_expected_v3<>active then raise exception 'Selection release changed; retry session';end if;
  end if;
  return new;
 end $$;
@@ -122,7 +127,21 @@ create trigger a_v3_session_expectation before insert or update on public.learni
  for each row execute function culture_g_v3_staging.guard_session_expectation();
 create trigger a_v3_mission_expectation before insert or update on public.mission_runs
  for each row execute function culture_g_v3_staging.guard_session_expectation();
+create trigger a_v3_diagnostic_expectation before insert or update on public.diagnostic_runs
+ for each row execute function culture_g_v3_staging.guard_session_expectation();
 revoke all on function culture_g_v3_staging.guard_session_expectation() from public,anon,authenticated;
+
+create function public.ensure_diagnostic_run_v3(p_actor_id uuid,p_kind text,p_expected_release text) returns jsonb
+language plpgsql security invoker set search_path='' as $$
+declare active text;
+begin
+ select release_id into strict active from public.content_activation_v2 where singleton for share;
+ if active is distinct from p_expected_release then raise exception 'Selection release changed; retry diagnostic';end if;
+ perform set_config('euresia.v3_expected_release',active,true);
+ return public.ensure_diagnostic_run_v1_6(p_actor_id,p_kind);
+end $$;
+revoke all on function public.ensure_diagnostic_run_v3(uuid,text,text) from public,anon,authenticated;
+grant execute on function public.ensure_diagnostic_run_v3(uuid,text,text) to service_role;
 revoke all on function culture_g_v3_staging.install_application(text),culture_g_v3_staging.activate_application(text,text) from public,anon,authenticated;
 grant execute on function culture_g_v3_staging.install_application(text),culture_g_v3_staging.activate_application(text,text) to service_role;
 grant select,insert on public.missions,public.mission_steps,public.interactions,public.interaction_solutions,public.knowledge_nodes to service_role;
