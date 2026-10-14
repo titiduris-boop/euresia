@@ -1,6 +1,6 @@
 # Culture G V3 — Rapport de chantier, première séquence
 
-14 octobre 2026. **Chantier incomplet : 207/900 interactions examinées, 693 restantes.** Ce rapport constitue un point de reprise, pas un audit final ni une validation de publication.
+14 octobre 2026. **Chantier incomplet : 238/900 interactions examinées, 662 restantes.** Ce rapport constitue un point de reprise, pas un audit final ni une validation de publication.
 
 ## Base et périmètre
 
@@ -71,11 +71,15 @@ Huit nouveaux arbitrages portent notamment sur les sources accessibles seulement
 
 Après chacun de ces deux lots : contrôle du catalogue V3, qualité V2 et vérification des espaces Git réussis. Les vérifications complètes de la séquence 001 ci-dessus restent une photographie antérieure, sans prétendre qu’elles ont toutes été relancées sur ces nouveaux lots.
 
+Le lot 008 ajoute 31 interactions Géographie : agriculture, eau, plaques, climat et transport. Le QCM circulaire sur la désertification est réparé ; la réponse courte distingue désormais sécheresse et dégradation des terres. Les courants profonds et les gyres gardent leurs sujets distincts. Le conteneur est introduit concrètement avant le terme intermodal ; Coriolis est replacé dans le repère terrestre. Le phénomène El Niño est distingué de sa phase opposée La Niña.
+
+Les sources NASA et NOAA permettent de vérifier l’Islande sur la dorsale et de rectifier l’image d’une île solide de déchets. Une réserve documentaire subsiste sur la description d’ensemble de la dorsale (source USGS complète inaccessible). Le catalogue atteint 238/900, avec 29 arbitrages, dont les 20 initiaux inchangés. Les tests V3 et de qualité V2 passent après ce lot. Le modèle V2 complet a aussi été relancé après l’achèvement de l’Histoire : 300 fiches, 50 protections historiques et les cinq suites de variantes réussies.
+
 ## Reprise exacte
 
-État courant généré à partir des lots : **207/900**, 693 restantes, 28 à arbitrer. Il reste **0 interactions Histoire**, puis 693 dans les autres domaines. Les comptes des séquences historiques ci-dessus restent des photographies datées.
+État courant généré à partir des lots : **238/900**, 662 restantes, 29 à arbitrer. Il reste **0 interactions Histoire**, puis 662 dans les autres domaines. Les comptes des séquences historiques ci-dessus restent des photographies datées.
 
-Sélectionner les entrées `A_EXAMINER` dans `INVENTAIRE_REFONTE_900.json`. Ne pas recommencer les UUID ayant déjà une proposition. Prochain lot proposé dans l’ordre de mission (31 interactions encore non examinées) : `agriculture-intensive-agroecologie`, `bassin-versant-exutoire-commun`, `ceinture-feu-pacifique`, `circulation-thermohaline-oceanique`, `climat-meteo-difference`, `conteneurisation-commerce-mondial`, `courants-marins-thermohaline`, `desertification-causes-consequences`, `dorsale-medio-atlantique-divergence-plaques`, `effet-coriolis-hemispheres`, `el-nino-couplage-ocean-atmosphere`. Les sources et les originaux devront être lus avant de compter ce lot.
+Sélectionner les entrées `A_EXAMINER` dans `INVENTAIRE_REFONTE_900.json`. Ne pas recommencer les UUID ayant déjà une proposition. Prochain lot proposé dans l’ordre de mission (31 interactions encore non examinées) : `energie-renouvelable-mix-energetique`, `equateur-hemispheres-terre`, `fleuves-transfrontaliers-enjeux`, `forets-deforestation-fragmentation`, `formation-himalaya-collision-plaques`, `frontieres-etats-trace-fonctions`, `inegalites-territoriales-acces-services`, `latitude-longitude-coordonnees`, `littoral-erosion-submersion`, `meridien-greenwich-longitude-zero`, `metropolisation-fonctions-commandement`, `migration-solde-migratoire`. Les sources et les originaux devront être lus avant de compter ce lot.
 
 Les anciens arbitrages ne sont pas approuvés automatiquement. Les conflits de sources, réponses libres et doublons demeurent à examiner ; toute nouvelle décision doit être tracée explicitement. Résoudre les recouvrements entre les deux Gutenberg, les deux routes de la soie et les deux Réformes par des angles différents ou une correspondance de remplacement.
 
