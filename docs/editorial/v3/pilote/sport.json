@@ -1,74 +1,220 @@
 {
-  "schema_version": "v3-proposals-1",
+  "schema_version": "v3-proposals-2",
   "source_release": "culture-g-v2-f67f6a8af8591ee4",
   "status": "EDITORIAL_DRAFT_NOT_FOR_IMPORT",
   "domain": "Sport",
+  "editorial_track": "ACCUEIL_ACCESSIBLE",
   "entries": [
     {
       "domain": "Sport",
-      "node_slug": "force-puissance-vitesse",
-      "interaction_slug": "force-puissance-vitesse-qcm",
-      "interaction_id": "5e45690b-ae3d-483c-958f-d1a4c3148301",
+      "node_slug": "histoire-football-regles",
+      "interaction_slug": "histoire-football-regles-qcm",
+      "interaction_id": "3957e5f1-b675-4480-a2c1-942c57b09deb",
       "type": "qcm",
       "base": {
-        "prompt": "Deux sportifs soulèvent la même charge sur la même hauteur, mais l’un est plus rapide. Quelle qualité exprime-t-il davantage ?",
+        "prompt": "Dans quelle région du monde les règles du football moderne se sont-elles organisées au XIXe siècle ?",
         "public_payload": {
           "options": [
             {
               "id": "a",
-              "label": "La force maximale uniquement"
+              "label": "En Amérique du Sud"
             },
             {
               "id": "b",
-              "label": "La souplesse"
+              "label": "En Grande-Bretagne"
             },
             {
               "id": "c",
-              "label": "La puissance"
+              "label": "En Afrique du Nord"
             },
             {
               "id": "d",
-              "label": "L’endurance de très longue durée"
+              "label": "En Asie de l’Est"
             }
           ]
         },
         "solution_payload": {
-          "correct_option_id": "c"
+          "correct_option_id": "b"
         },
-        "explanation": "La puissance : à travail égal, réaliser le mouvement plus rapidement demande davantage de puissance."
+        "explanation": "En Grande-Bretagne, surtout en Angleterre, les règles modernes du football ont été codifiées au XIXe siècle."
       },
       "proposed": {
-        "prompt": "Deux haltérophiles soulèvent la même charge sur la même hauteur, mais l'un va plus vite. Quelle qualité développe-t-il davantage ?",
+        "prompt": "Dans quel pays les règles du football moderne ont-elles été codifiées au XIXe siècle ?",
         "public_payload": {
           "options": [
             {
               "id": "a",
-              "label": "La force maximale"
+              "label": "Au Brésil"
             },
             {
               "id": "b",
-              "label": "L'endurance musculaire"
+              "label": "En Angleterre"
             },
             {
               "id": "c",
-              "label": "La puissance"
+              "label": "En France"
             },
             {
               "id": "d",
-              "label": "La souplesse"
+              "label": "En Italie"
             }
           ]
         },
         "solution_payload": {
-          "correct_option_id": "c"
+          "correct_option_id": "b"
         },
-        "explanation": "C'est la puissance : à travail mécanique comparable, effectuer le mouvement plus rapidement signifie développer plus de puissance.",
+        "explanation": "Les règles modernes du football ont été codifiées en Angleterre au XIXe siècle.",
         "player_level": "Curiosité"
       },
       "review": {
         "status": "A_VALIDER",
         "priority": "P1",
-        "reason": "Observation simple permettant de distinguer force et puissance ; vérifier les conditions exactes du mouvement.",
+        "reason": "Origine historique d'un sport connu",
+        "topic_simplified": true,
+        "answer_target_changed": true,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "maillot-jaune-tour-france",
+      "interaction_slug": "maillot-jaune-classement-qcm",
+      "interaction_id": "c7281453-10ec-4982-b5a7-c3c53f8eff1e",
+      "type": "qcm",
+      "base": {
+        "prompt": "Au Tour de France, que signifie le maillot jaune porté par un coureur ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Il mène le classement général"
+            },
+            {
+              "id": "b",
+              "label": "Il a gagné le plus de sprints"
+            },
+            {
+              "id": "c",
+              "label": "Il est le plus jeune du peloton"
+            },
+            {
+              "id": "d",
+              "label": "Il a gagné l’étape de la veille"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Le maillot jaune désigne le leader du classement général, établi principalement au temps cumulé."
+      },
+      "proposed": {
+        "prompt": "Au Tour de France, que signifie le maillot jaune ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Son porteur mène le classement général"
+            },
+            {
+              "id": "b",
+              "label": "Son porteur mène le classement de la montagne"
+            },
+            {
+              "id": "c",
+              "label": "Son porteur a gagné la dernière étape"
+            },
+            {
+              "id": "d",
+              "label": "Son porteur mène le classement par points"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Le maillot jaune revient au leader du classement général, calculé principalement au temps cumulé.",
+        "player_level": "Découverte"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Code familier du Tour, alternatives crédibles",
+        "topic_simplified": true,
+        "answer_target_changed": true,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "marathon-distance-42195",
+      "interaction_slug": "marathon-distance-qcm",
+      "interaction_id": "957f8534-f064-49ad-aab9-cc51ade0d5c8",
+      "type": "qcm",
+      "base": {
+        "prompt": "Quelle distance officielle un marathonien doit-il parcourir ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "42,195 kilomètres"
+            },
+            {
+              "id": "b",
+              "label": "10 kilomètres"
+            },
+            {
+              "id": "c",
+              "label": "21,0975 kilomètres"
+            },
+            {
+              "id": "d",
+              "label": "100 kilomètres"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Un marathon mesure 42,195 kilomètres, soit un peu plus de 42 kilomètres."
+      },
+      "proposed": {
+        "prompt": "Quelle est la distance officielle d’un marathon ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "42,195 kilomètres"
+            },
+            {
+              "id": "b",
+              "label": "21,0975 kilomètres"
+            },
+            {
+              "id": "c",
+              "label": "40 kilomètres"
+            },
+            {
+              "id": "d",
+              "label": "50 kilomètres"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Le marathon mesure précisément 42,195 kilomètres, soit un peu plus de 42 kilomètres.",
+        "player_level": "Découverte"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Record sportif connu et distinction avec le semi-marathon",
+        "topic_simplified": true,
         "answer_target_changed": false,
         "truth_value_changed": false,
         "source_check_required": true,
@@ -109,7 +255,7 @@
         "explanation": "Athènes a accueilli les premiers Jeux olympiques modernes en 1896, en référence à leur héritage grec."
       },
       "proposed": {
-        "prompt": "En 1896, dans quelle ville ont lieu les premiers Jeux olympiques de l'ère moderne ?",
+        "prompt": "Quelle ville a accueilli les premiers Jeux olympiques modernes en 1896 ?",
         "public_payload": {
           "options": [
             {
@@ -122,24 +268,25 @@
             },
             {
               "id": "c",
-              "label": "Rome"
+              "label": "Londres"
             },
             {
               "id": "d",
-              "label": "Londres"
+              "label": "Rome"
             }
           ]
         },
         "solution_payload": {
           "correct_option_id": "a"
         },
-        "explanation": "Athènes accueille les premiers Jeux olympiques modernes en 1896, en référence à leur origine grecque antique.",
+        "explanation": "Athènes accueille les premiers Jeux modernes en 1896, en référence à leur héritage antique grec.",
         "player_level": "Découverte"
       },
       "review": {
         "status": "A_VALIDER",
         "priority": "P1",
-        "reason": "Question de repère culturel facile et agréable ; villes concurrentes plausibles.",
+        "reason": "Repère historique culturel",
+        "topic_simplified": true,
         "answer_target_changed": false,
         "truth_value_changed": false,
         "source_check_required": true,
@@ -148,159 +295,262 @@
     },
     {
       "domain": "Sport",
-      "node_slug": "dopage-sport-controles",
-      "interaction_slug": "dopage-sport-controles-qcm",
-      "interaction_id": "9a1b193d-a648-4b0c-9915-4de92ccabb99",
+      "node_slug": "goalball-ballon-sonore-masque",
+      "interaction_slug": "goalball-ballon-sonore-masque-qcm",
+      "interaction_id": "78a45c12-c53c-42dd-b9c1-73df68f7182e",
       "type": "qcm",
       "base": {
-        "prompt": "Quelle organisation internationale tient à jour la liste des substances interdites dans le sport ?",
+        "prompt": "Au goalball, pourquoi le ballon contient-il de petites clochettes ?",
         "public_payload": {
           "options": [
             {
               "id": "a",
-              "label": "Le Comité international olympique"
+              "label": "Pour annoncer les points"
             },
             {
               "id": "b",
-              "label": "L’Agence mondiale antidopage"
+              "label": "Pour aider l’arbitre à mesurer les tirs"
             },
             {
               "id": "c",
-              "label": "La FIFA"
+              "label": "Pour indiquer la fin d’une période"
             },
             {
               "id": "d",
-              "label": "L’Organisation mondiale de la santé"
+              "label": "Pour repérer le ballon grâce au son"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "Le son des clochettes permet aux joueurs de suivre le ballon à l’oreille. Tous portent un masque occultant."
+      },
+      "proposed": {
+        "prompt": "Au goalball, comment les joueurs repèrent-ils le ballon sans le voir ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Grâce à des lumières sur le ballon"
+            },
+            {
+              "id": "b",
+              "label": "Grâce à un signal sonore de l’arbitre"
+            },
+            {
+              "id": "c",
+              "label": "Grâce aux annonces des spectateurs"
+            },
+            {
+              "id": "d",
+              "label": "Grâce aux clochettes à l’intérieur du ballon"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "Le ballon contient des clochettes. Tous les joueurs portent un masque occultant pour jouer dans les mêmes conditions.",
+        "player_level": "Curiosité"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Sport à découvrir à travers une particularité concrète",
+        "topic_simplified": true,
+        "answer_target_changed": true,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "basketball-24-secondes-possession",
+      "interaction_slug": "basketball-24-secondes-possession-qcm",
+      "interaction_id": "fff3fdd1-5d45-47d3-b73a-00b01594c0cf",
+      "type": "qcm",
+      "base": {
+        "prompt": "Au basket international, combien de secondes une équipe a-t-elle normalement pour tenter un tir ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "8 secondes"
+            },
+            {
+              "id": "b",
+              "label": "14 secondes"
+            },
+            {
+              "id": "c",
+              "label": "24 secondes"
+            },
+            {
+              "id": "d",
+              "label": "30 secondes"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Une équipe dispose normalement de 24 secondes pour tirer selon les règles FIBA. Le chronomètre peut être remis à 14 secondes dans certains cas."
+      },
+      "proposed": {
+        "prompt": "Au basketball, combien de secondes a-t-on normalement pour tenter un tir ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "8 secondes"
+            },
+            {
+              "id": "b",
+              "label": "14 secondes"
+            },
+            {
+              "id": "c",
+              "label": "24 secondes"
+            },
+            {
+              "id": "d",
+              "label": "30 secondes"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "La règle des 24 secondes limite le temps de possession avant une tentative de tir ; le compte peut être remis à 14 secondes dans certains cas.",
+        "player_level": "Curiosité"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Règle simple avec chiffres plausibles",
+        "topic_simplified": true,
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "jeux-olympiques-antiques-olympie",
+      "interaction_slug": "jeux-olympiques-antiques-olympie-short",
+      "interaction_id": "c71ba362-9fbb-4504-8335-b5bd9fa6edca",
+      "type": "short_answer",
+      "base": {
+        "prompt": "Dans la Grèce antique, les Jeux olympiques revenaient tous les combien d’années ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "quatre ans",
+            "4 ans",
+            "tous les quatre ans",
+            "4",
+            "quatre",
+            "tous les 4 ans"
+          ]
+        },
+        "explanation": "Tous les quatre ans : cet intervalle était appelé une olympiade."
+      },
+      "proposed": {
+        "prompt": "Dans la Grèce antique, tous les combien d’années les Jeux olympiques étaient-ils organisés ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "quatre ans",
+            "4 ans",
+            "tous les quatre ans",
+            "4",
+            "quatre",
+            "tous les 4 ans"
+          ]
+        },
+        "explanation": "Les Jeux d’Olympie avaient lieu tous les quatre ans : cet intervalle est appelé une olympiade.",
+        "player_level": "Découverte"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Réponse libre courte et évidente sans piège lexical",
+        "topic_simplified": true,
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "jeux-olympiques-histoire-symboles",
+      "interaction_slug": "jeux-olympiques-histoire-symboles-qcm",
+      "interaction_id": "029fde12-9e0f-4e12-870e-c85e3ac1f570",
+      "type": "qcm",
+      "base": {
+        "prompt": "Que représentent les cinq anneaux du drapeau olympique ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Les cinq sports des premiers Jeux modernes"
+            },
+            {
+              "id": "b",
+              "label": "L’union des continents et des athlètes"
+            },
+            {
+              "id": "c",
+              "label": "Les cinq médailles des vainqueurs"
+            },
+            {
+              "id": "d",
+              "label": "Les cinq premières villes olympiques"
             }
           ]
         },
         "solution_payload": {
           "correct_option_id": "b"
         },
-        "explanation": "C’est l’Agence mondiale antidopage (AMA), qui met à jour la Liste des interdictions."
+        "explanation": "Ils symbolisent l’union des continents et la rencontre des athlètes du monde entier."
       },
       "proposed": {
-        "prompt": "Quelle organisation internationale actualise la liste des substances et méthodes interdites dans le sport ?",
+        "prompt": "Que représentent les cinq anneaux sur le drapeau olympique ?",
         "public_payload": {
           "options": [
             {
               "id": "a",
-              "label": "Le Comité international olympique"
+              "label": "Les cinq sports des premiers Jeux modernes"
             },
             {
               "id": "b",
-              "label": "L'Agence mondiale antidopage"
+              "label": "L’union des continents et des athlètes"
             },
             {
               "id": "c",
-              "label": "La FIFA"
+              "label": "Les cinq premières villes olympiques"
             },
             {
               "id": "d",
-              "label": "L'Organisation mondiale de la santé"
+              "label": "Les cinq médailles des champions"
             }
           ]
         },
         "solution_payload": {
           "correct_option_id": "b"
         },
-        "explanation": "L'Agence mondiale antidopage (AMA) publie et actualise la Liste des interdictions, utilisée dans la lutte contre le dopage.",
-        "player_level": "Curiosité"
-      },
-      "review": {
-        "status": "A_VALIDER",
-        "priority": "P1",
-        "reason": "Demande un acteur réel et conserve des distracteurs institutionnels de même famille.",
-        "answer_target_changed": false,
-        "truth_value_changed": false,
-        "source_check_required": true,
-        "scoring_check_required": true
-      }
-    },
-    {
-      "domain": "Sport",
-      "node_slug": "endurance-aerobie-anaerobie",
-      "interaction_slug": "endurance-aerobie-anaerobie-reponse-courte",
-      "interaction_id": "05c60d59-b779-4d27-a74b-38d6c15c7973",
-      "type": "short_answer",
-      "base": {
-        "prompt": "Comment appelle-t-on la filière qui utilise l’oxygène pour fournir de l’énergie lors d’un effort prolongé ?",
-        "public_payload": {},
-        "solution_payload": {
-          "answer_kind": "term",
-          "accepted_answers": [
-            "Filière aérobie",
-            "la filière aérobie",
-            "aérobie",
-            "la voie aérobie",
-            "voie aérobie"
-          ]
-        },
-        "explanation": "C’est la filière aérobie. Elle utilise l’oxygène et joue un rôle majeur dans les sports d’endurance."
-      },
-      "proposed": {
-        "prompt": "Pendant un effort long comme un marathon, quelle filière énergétique utilise l'oxygène pour alimenter les muscles ?",
-        "public_payload": {},
-        "solution_payload": {
-          "answer_kind": "term",
-          "accepted_answers": [
-            "Filière aérobie",
-            "la filière aérobie",
-            "aérobie",
-            "la voie aérobie",
-            "voie aérobie"
-          ]
-        },
-        "explanation": "La filière aérobie utilise l'oxygène pour produire de l'énergie. Elle joue un rôle essentiel dans les efforts d'endurance.",
-        "player_level": "Exploration"
-      },
-      "review": {
-        "status": "A_VALIDER",
-        "priority": "P1",
-        "reason": "Ancre le terme dans un sport connu. La question reste spécialisée : à tester hors diagnostic initial.",
-        "answer_target_changed": false,
-        "truth_value_changed": false,
-        "source_check_required": true,
-        "scoring_check_required": true
-      }
-    },
-    {
-      "domain": "Sport",
-      "node_slug": "sport-nutrition-hydratation-effort",
-      "interaction_slug": "sport-nutrition-hydratation-effort-reponse-courte",
-      "interaction_id": "138ebc28-6276-4fa4-8dfa-b25da0d20a9f",
-      "type": "short_answer",
-      "base": {
-        "prompt": "Comment appelle-t-on la famille de nutriments à laquelle appartiennent les sucres et l’amidon ?",
-        "public_payload": {},
-        "solution_payload": {
-          "answer_kind": "term",
-          "accepted_answers": [
-            "Glucides",
-            "les glucides",
-            "hydrates de carbone"
-          ]
-        },
-        "explanation": "Ce sont les glucides, une source importante d’énergie pour les muscles."
-      },
-      "proposed": {
-        "prompt": "Le pain, le riz et les pâtes sont riches en une famille de nutriments utilisée comme énergie. Laquelle ?",
-        "public_payload": {},
-        "solution_payload": {
-          "answer_kind": "term",
-          "accepted_answers": [
-            "Glucides",
-            "les glucides",
-            "hydrates de carbone"
-          ]
-        },
-        "explanation": "Les glucides fournissent une source d'énergie importante, notamment pour les muscles pendant l'effort.",
+        "explanation": "Les anneaux symbolisent l’union des continents et la rencontre des athlètes du monde entier.",
         "player_level": "Découverte"
       },
       "review": {
         "status": "A_VALIDER",
         "priority": "P1",
-        "reason": "Remplace la classification scolaire par des aliments du quotidien.",
+        "reason": "Symbole visible et commun",
+        "topic_simplified": true,
         "answer_target_changed": false,
         "truth_value_changed": false,
         "source_check_required": true,
@@ -309,185 +559,66 @@
     },
     {
       "domain": "Sport",
-      "node_slug": "paralympiques-origines-classification",
-      "interaction_slug": "paralympiques-origines-classification-reponse-courte",
-      "interaction_id": "8faa1a0d-fa17-41d8-ad87-d3575add1248",
-      "type": "short_answer",
-      "base": {
-        "prompt": "Comment appelle-t-on le système qui répartit les athlètes en catégories aux Jeux paralympiques ?",
-        "public_payload": {},
-        "solution_payload": {
-          "answer_kind": "term",
-          "accepted_answers": [
-            "Classification sportive",
-            "la classification sportive",
-            "classification",
-            "le système de classification sportive"
-          ]
-        },
-        "explanation": "C’est la classification sportive. Elle repose sur les conséquences du handicap dans le sport pratiqué."
-      },
-      "proposed": {
-        "prompt": "Aux Jeux paralympiques, quel système répartit les athlètes selon l'impact de leur handicap sur leur sport ?",
-        "public_payload": {},
-        "solution_payload": {
-          "answer_kind": "term",
-          "accepted_answers": [
-            "Classification sportive",
-            "la classification sportive",
-            "classification",
-            "le système de classification sportive"
-          ]
-        },
-        "explanation": "La classification sportive cherche à regrouper les athlètes selon les conséquences de leur handicap dans chaque discipline.",
-        "player_level": "Exploration"
-      },
-      "review": {
-        "status": "A_VALIDER",
-        "priority": "P0_RECONSIDER_TOPIC",
-        "reason": "Terme technique peu motivant en réponse libre. Si les joueurs le trouvent arbitraire, préférer un QCM explicatif ou remplacer cette interaction.",
-        "answer_target_changed": false,
-        "truth_value_changed": false,
-        "source_check_required": true,
-        "scoring_check_required": true
-      }
-    },
-    {
-      "domain": "Sport",
-      "node_slug": "frequence-cardiaque-zones-effort",
-      "interaction_slug": "frequence-cardiaque-zones-effort-reponse-courte",
-      "interaction_id": "c7eb0208-cd4f-442b-a892-6042ca908e55",
-      "type": "short_answer",
-      "base": {
-        "prompt": "Comment appelle-t-on le nombre de battements du cœur en une minute ?",
-        "public_payload": {},
-        "solution_payload": {
-          "answer_kind": "term",
-          "accepted_answers": [
-            "Fréquence cardiaque",
-            "la fréquence cardiaque",
-            "rythme cardiaque"
-          ]
-        },
-        "explanation": "C’est la fréquence cardiaque, généralement exprimée en battements par minute."
-      },
-      "proposed": {
-        "prompt": "Une montre de sport affiche 145 battements de cœur par minute. Quelle mesure indique-t-elle ?",
-        "public_payload": {},
-        "solution_payload": {
-          "answer_kind": "term",
-          "accepted_answers": [
-            "Fréquence cardiaque",
-            "la fréquence cardiaque",
-            "rythme cardiaque"
-          ]
-        },
-        "explanation": "La fréquence cardiaque est le nombre de battements du cœur par minute. Elle varie selon l'effort et les personnes.",
-        "player_level": "Découverte"
-      },
-      "review": {
-        "status": "A_VALIDER",
-        "priority": "P1",
-        "reason": "Exemple d'objet familier qui donne un sens immédiat au terme attendu.",
-        "answer_target_changed": false,
-        "truth_value_changed": false,
-        "source_check_required": true,
-        "scoring_check_required": true
-      }
-    },
-    {
-      "domain": "Sport",
-      "node_slug": "marathon-distance-42195",
-      "interaction_slug": "marathon-1896-distance-vf",
-      "interaction_id": "b2d50cc3-387f-42db-9377-08f4abaf41f4",
+      "node_slug": "participation-femmes-jeux-olympiques-paris-1900",
+      "interaction_slug": "participation-femmes-jeux-olympiques-paris-1900-vf",
+      "interaction_id": "85285599-1650-42b8-bb9d-896df2de4de3",
       "type": "true_false",
       "base": {
-        "prompt": "Aux premiers Jeux olympiques modernes de 1896, le marathon mesurait déjà exactement 42,195 kilomètres.",
+        "prompt": "Les femmes participaient déjà aux premiers Jeux olympiques modernes, en 1896.",
         "public_payload": {},
         "solution_payload": {
           "value": false
         },
-        "explanation": "Faux. Le parcours d’Athènes en 1896 mesurait environ 40 kilomètres. La distance actuelle a été fixée plus tard."
+        "explanation": "Faux. Leur première participation aux Jeux olympiques modernes date de Paris 1900."
       },
       "proposed": {
-        "prompt": "Aux Jeux d'Athènes en 1896, le marathon était plus court que la distance officielle d'aujourd'hui.",
-        "public_payload": {},
-        "solution_payload": {
-          "value": true
-        },
-        "explanation": "Vrai. Le marathon d'Athènes mesurait environ 40 kilomètres, contre 42,195 kilomètres pour la distance officielle actuelle.",
-        "player_level": "Curiosité"
-      },
-      "review": {
-        "status": "A_VALIDER",
-        "priority": "P1",
-        "reason": "Ancre une curiosité historique sportive dans une comparaison, sans mot-piège « exactement ».",
-        "answer_target_changed": false,
-        "truth_value_changed": true,
-        "source_check_required": true,
-        "scoring_check_required": true
-      }
-    },
-    {
-      "domain": "Sport",
-      "node_slug": "natation-nages-reglementation",
-      "interaction_slug": "natation-nages-reglementation-vrai-faux",
-      "interaction_id": "faf3bf66-9c31-4654-bb26-7f92058aff5b",
-      "type": "true_false",
-      "base": {
-        "prompt": "Dans une course de nage libre, utiliser le crawl est toujours obligatoire.",
+        "prompt": "Les femmes participaient déjà aux premiers Jeux olympiques modernes d’Athènes en 1896.",
         "public_payload": {},
         "solution_payload": {
           "value": false
         },
-        "explanation": "Faux. Le crawl est le plus courant, mais la nage libre permet de choisir sa nage, sous réserve des règles de l’épreuve."
-      },
-      "proposed": {
-        "prompt": "En nage libre, un nageur peut choisir sa technique, même si le crawl est le plus souvent utilisé.",
-        "public_payload": {},
-        "solution_payload": {
-          "value": true
-        },
-        "explanation": "Vrai. Le crawl domine les épreuves de nage libre pour sa vitesse, mais le règlement n'impose pas cette technique pour une course de nage libre ordinaire.",
+        "explanation": "Les premières femmes ont participé aux Jeux modernes à Paris, en 1900.",
         "player_level": "Curiosité"
       },
       "review": {
         "status": "A_VALIDER",
         "priority": "P1",
-        "reason": "Enseigne une règle contre-intuitive ; garder la précision « course de nage libre ordinaire » pour éviter le cas particulier du quatre nages.",
+        "reason": "Fait historique peu connu mais sans termes compliqués",
+        "topic_simplified": true,
         "answer_target_changed": false,
-        "truth_value_changed": true,
+        "truth_value_changed": false,
         "source_check_required": true,
         "scoring_check_required": true
       }
     },
     {
       "domain": "Sport",
-      "node_slug": "fosbury-flop-saut-hauteur",
-      "interaction_slug": "fosbury-dos-barre-vf",
-      "interaction_id": "aef1fce9-cda5-4812-8cc7-bc9e9ccc3178",
+      "node_slug": "regle-hors-jeu-football",
+      "interaction_slug": "hors-jeu-touche-vf",
+      "interaction_id": "019399ce-32c2-4f4f-b4de-43af8d845339",
       "type": "true_false",
       "base": {
-        "prompt": "Avec le Fosbury Flop, un sauteur franchit la barre le dos tourné vers elle.",
+        "prompt": "Au football, un joueur peut être sanctionné pour hors-jeu en recevant directement une rentrée de touche.",
         "public_payload": {},
         "solution_payload": {
-          "value": true
+          "value": false
         },
-        "explanation": "Vrai. Dick Fosbury a popularisé cette technique au saut en hauteur lors des Jeux de Mexico en 1968."
+        "explanation": "Faux. Il n’y a pas de hors-jeu sur un ballon reçu directement d’une rentrée de touche."
       },
       "proposed": {
-        "prompt": "Au saut en hauteur, la technique Fosbury consiste à franchir la barre en lui tournant le dos.",
+        "prompt": "Au football, un joueur peut être sanctionné pour hors-jeu sur un ballon reçu directement d’une rentrée de touche.",
         "public_payload": {},
         "solution_payload": {
-          "value": true
+          "value": false
         },
-        "explanation": "Vrai. Dick Fosbury popularise cette technique spectaculaire aux Jeux olympiques de Mexico en 1968.",
-        "player_level": "Découverte"
+        "explanation": "Le règlement ne prévoit pas de hors-jeu sur un ballon reçu directement d’une rentrée de touche.",
+        "player_level": "Curiosité"
       },
       "review": {
         "status": "A_VALIDER",
         "priority": "P1",
-        "reason": "Fait culturel visuel et mémorable, parfait avec une animation ou une image de référence.",
+        "reason": "Petite règle surprenante pour un joueur averti",
+        "topic_simplified": true,
         "answer_target_changed": false,
         "truth_value_changed": false,
         "source_check_required": true,
