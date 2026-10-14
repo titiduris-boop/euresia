@@ -1,0 +1,1848 @@
+{
+  "schema_version": "v3-editorial-batch-1",
+  "status": "EDITORIAL_DRAFT_NOT_FOR_IMPORT",
+  "source_release": "culture-g-v2-f67f6a8af8591ee4",
+  "entries": [
+    {
+      "domain": "Sciences",
+      "node_slug": "mercure-planete-plus-proche-soleil",
+      "interaction_slug": "mercure-planete-plus-proche-soleil-qcm",
+      "interaction_id": "0abba2e6-381e-4477-9150-3495746df6ea",
+      "base": {
+        "prompt": "Quand on range les planètes en partant du Soleil, laquelle vient en premier ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Vénus"
+            },
+            {
+              "id": "b",
+              "label": "La Terre"
+            },
+            {
+              "id": "c",
+              "label": "Mercure"
+            },
+            {
+              "id": "d",
+              "label": "Mars"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Mercure. C’est la planète dont l’orbite est la plus proche du Soleil."
+      },
+      "origin": "PILOTE_ACCUEIL_70",
+      "category": "A",
+      "rationale": "Question immédiatement compréhensible ; quatre planètes, aucune précision inutile.",
+      "difficulty_rationale": "Repère connu ou observation quotidienne, sans prérequis.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quelle planète du Système solaire se trouve le plus près du Soleil ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Vénus"
+            },
+            {
+              "id": "b",
+              "label": "La Terre"
+            },
+            {
+              "id": "c",
+              "label": "Mercure"
+            },
+            {
+              "id": "d",
+              "label": "Mars"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Mercure est la planète la plus proche du Soleil. Elle fait le tour de notre étoile en environ 88 jours.",
+        "difficulty": 1
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://science.nasa.gov/Mercury/",
+          "claim": "Mercure, première planète et révolution de 88 jours.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Vénus, Terre et Mars sont des planètes plus éloignées du Soleil."
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "revolution-terre-autour-soleil",
+      "interaction_slug": "revolution-terre-duree-qcm",
+      "interaction_id": "f9592bcb-050f-4841-ab87-6718cb10db0b",
+      "base": {
+        "prompt": "Quelle durée correspond à un tour de la Terre autour du Soleil ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Environ 24 heures"
+            },
+            {
+              "id": "b",
+              "label": "Environ 30 jours"
+            },
+            {
+              "id": "c",
+              "label": "Environ 365,25 jours"
+            },
+            {
+              "id": "d",
+              "label": "Environ 10 ans"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Environ 365,25 jours, soit un an. Cette durée est distincte de la rotation quotidienne de la Terre sur elle-même."
+      },
+      "origin": "PILOTE_ACCUEIL_70",
+      "category": "A",
+      "rationale": "Maintenir le repère quotidien un an et distinguer jour et année dans la correction.",
+      "difficulty_rationale": "Repère connu ou observation quotidienne, sans prérequis.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Combien de temps la Terre met-elle, environ, pour faire le tour du Soleil ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Une journée"
+            },
+            {
+              "id": "b",
+              "label": "Un mois"
+            },
+            {
+              "id": "c",
+              "label": "Un an"
+            },
+            {
+              "id": "d",
+              "label": "Dix ans"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Un an, soit environ 365 jours. La révolution autour du Soleil est distincte de la rotation de la Terre sur elle-même.",
+        "difficulty": 1
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/mercuryfact.html?level=1",
+          "claim": "Tableau comparatif : période orbitale terrestre 365,256 jours.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre durées ; jour et mois confondent rotation et autres cycles."
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "galilee-lunette-astronomique",
+      "interaction_slug": "galilee-lunette-1609",
+      "interaction_id": "9bafed4c-5b04-4110-8087-fc85e205263a",
+      "base": {
+        "prompt": "Quel savant italien améliore une lunette et la tourne vers le ciel en 1609 ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Galilée"
+            },
+            {
+              "id": "b",
+              "label": "Newton"
+            },
+            {
+              "id": "c",
+              "label": "Copernic"
+            },
+            {
+              "id": "d",
+              "label": "Kepler"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Galilée. Il construit des modèles plus performants et les utilise pour étudier les astres."
+      },
+      "origin": "PILOTE_ACCUEIL_70",
+      "category": "A",
+      "rationale": "Retirer « italien » qui élimine les trois autres astronomes ; préciser 1610, distinct des observations de 1609.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quel astronome observe quatre grandes lunes de Jupiter avec une lunette en 1610 ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Galilée"
+            },
+            {
+              "id": "b",
+              "label": "Isaac Newton"
+            },
+            {
+              "id": "c",
+              "label": "Nicolas Copernic"
+            },
+            {
+              "id": "d",
+              "label": "Johannes Kepler"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Galilée. Ces lunes montrent qu’il existe des astres qui tournent autour d’un autre corps que la Terre.",
+        "difficulty": 2
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://science.nasa.gov/jupiter/jupiter-facts/",
+          "claim": "Quatre lunes observées par Galileo Galilei en 1610.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre astronomes ; aucun indice de nationalité dans la question."
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "photosynthese-energie-lumineuse",
+      "interaction_slug": "photosynthese-reactifs-qcm",
+      "interaction_id": "101c14bd-f0fc-48ca-8629-7089c658cd05",
+      "base": {
+        "prompt": "De quoi une plante verte se sert-elle pour fabriquer des sucres grâce à la photosynthèse ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "De lumière, de dioxyde de carbone et d’eau"
+            },
+            {
+              "id": "b",
+              "label": "De lumière, d’oxygène et de sel"
+            },
+            {
+              "id": "c",
+              "label": "De chaleur, de dioxyde de carbone et de sable"
+            },
+            {
+              "id": "d",
+              "label": "D’eau, d’oxygène et de chaleur"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "De lumière, de dioxyde de carbone et d’eau. L’énergie lumineuse permet de produire de la matière organique."
+      },
+      "origin": "PILOTE_ACCUEIL_70",
+      "category": "B",
+      "rationale": "Supprimer le sel uniquement et garder quatre couples de substances, sans confondre énergie et ingrédients.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Grâce à la lumière, les plantes fabriquent des sucres. Quels ingrédients utilisent-elles notamment ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "De l’eau et du dioxyde de carbone"
+            },
+            {
+              "id": "b",
+              "label": "De l’eau et de l’oxygène"
+            },
+            {
+              "id": "c",
+              "label": "De l’oxygène et de l’azote"
+            },
+            {
+              "id": "d",
+              "label": "Du dioxyde de carbone et de l’azote"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "De l’eau et du dioxyde de carbone. L’énergie lumineuse permet de fabriquer des sucres ; de l’oxygène est libéré.",
+        "difficulty": 2
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://lejournal.cnrs.fr/nos-blogs/focus-sciences/la-photosynthese-une-reaction-largement-meconnue",
+          "claim": "Eau oxydée, CO2 réduit et production de glucides grâce à l’énergie lumineuse.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre couples comparables ; seul le premier fournit les réactifs concernés."
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "bacteries-virus-differences",
+      "interaction_slug": "bacteries-virus-differences-qcm",
+      "interaction_id": "feb4c17e-f357-47ff-8c03-2e024fa8f32d",
+      "base": {
+        "prompt": "Un virus ne peut pas produire seul de nouveaux virus. De quoi a-t-il besoin pour se multiplier ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "D’une cellule hôte"
+            },
+            {
+              "id": "b",
+              "label": "D’une cellule morte sans activité"
+            },
+            {
+              "id": "c",
+              "label": "D’un globule rouge pour tous les virus"
+            },
+            {
+              "id": "d",
+              "label": "D’une autre particule virale seule"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "D’une cellule hôte. Il utilise les ressources et la machinerie de la cellule qu’il infecte."
+      },
+      "origin": "PILOTE_ACCUEIL_70",
+      "category": "B",
+      "rationale": "Le pilote répétait la grippe du vrai/faux ; demander une famille de médicaments et écarter les cellules saines comme distracteur.",
+      "difficulty_rationale": "Repère connu ou observation quotidienne, sans prérequis.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Pour traiter une infection bactérienne sensible au traitement, quel médicament peut-on utiliser ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Un antibiotique"
+            },
+            {
+              "id": "b",
+              "label": "Un antiviral"
+            },
+            {
+              "id": "c",
+              "label": "Un antihistaminique"
+            },
+            {
+              "id": "d",
+              "label": "Un antifongique"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Un antibiotique. Il cible des bactéries sensibles ; un antiviral agit contre certains virus.",
+        "difficulty": 1
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.inserm.fr/dossier/resistance-antibiotiques/",
+          "claim": "Les antibiotiques ciblent les bactéries ; résistances et sensibilité conditionnent le traitement.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre familles de médicaments, seule l’antibiotique vise l’infection bactérienne sensible."
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "effet-serre-naturel-renforce",
+      "interaction_slug": "effet-serre-naturel-renforce-qcm",
+      "interaction_id": "917ac4e6-a2ee-40b1-a01c-ba7d1648dde2",
+      "base": {
+        "prompt": "Quel phénomène atmosphérique naturel rend la surface de la Terre plus chaude qu’elle ne le serait sans certains gaz ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Les marées"
+            },
+            {
+              "id": "b",
+              "label": "La dérive des continents"
+            },
+            {
+              "id": "c",
+              "label": "L’érosion"
+            },
+            {
+              "id": "d",
+              "label": "L’effet de serre"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "L’effet de serre. Certains gaz absorbent et réémettent une partie du rayonnement infrarouge terrestre."
+      },
+      "origin": "PILOTE_ACCUEIL_70",
+      "category": "B",
+      "rationale": "Remplacer suffisamment chaude, sans référence, par un mécanisme identifié ; ne pas parler d’une serre en verre.",
+      "difficulty_rationale": "Repère connu ou observation quotidienne, sans prérequis.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quel phénomène rend la surface de la Terre plus chaude grâce à certains gaz de l’atmosphère ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La couche d’ozone"
+            },
+            {
+              "id": "b",
+              "label": "Les marées"
+            },
+            {
+              "id": "c",
+              "label": "Le champ magnétique terrestre"
+            },
+            {
+              "id": "d",
+              "label": "L’effet de serre"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "L’effet de serre. Certains gaz absorbent et réémettent le rayonnement infrarouge, ce qui limite le refroidissement de la surface.",
+        "difficulty": 1
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://appliedsciences.nasa.gov/sites/default/files/2021-11/Climate_Part1_Edited_JO_SM.pdf",
+          "claim": "Absorption et réémission infrarouge par les gaz ; effet de serre naturel.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Ozone et champ magnétique sont des protections connues mais différentes ; marées liées à la gravitation."
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "adn-genes-chromosomes",
+      "interaction_slug": "adn-genes-chromosomes-qcm",
+      "interaction_id": "16d9c9a6-73f9-4504-8004-5dfff9b2aac3",
+      "base": {
+        "prompt": "Quelle molécule peut-on analyser dans un échantillon de salive pour étudier des liens de parenté ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "L’ATP"
+            },
+            {
+              "id": "b",
+              "label": "L’ADN"
+            },
+            {
+              "id": "c",
+              "label": "Le glucose"
+            },
+            {
+              "id": "d",
+              "label": "La chlorophylle"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "L’ADN. Ses séquences portent des informations génétiques transmises entre générations."
+      },
+      "origin": "PILOTE_ACCUEIL_70",
+      "category": "A",
+      "rationale": "Formuler la fonction clairement sans une grande partie indéterminée ; quatre molécules.",
+      "difficulty_rationale": "Repère connu ou observation quotidienne, sans prérequis.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quelle molécule porte l’information génétique dans nos cellules ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La chlorophylle"
+            },
+            {
+              "id": "b",
+              "label": "L’ADN"
+            },
+            {
+              "id": "c",
+              "label": "Le glucose"
+            },
+            {
+              "id": "d",
+              "label": "L’adrénaline"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "L’ADN. Sa séquence contient des informations utilisées pour le développement et le fonctionnement de l’organisme.",
+        "difficulty": 1
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.genome.gov/genetics-glossary/Deoxyribonucleic-Acid-DNA?id=48",
+          "claim": "DNA porte l’information génétique pour développement et fonctionnement.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Chlorophylle, glucose et adrénaline sont des molécules aux fonctions différentes."
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "lumiere-refraction-reflexion",
+      "interaction_slug": "lumiere-refraction-reflexion-vrai-faux",
+      "interaction_id": "958d7679-0a01-4c91-acad-dc48727bb730",
+      "base": {
+        "prompt": "Une paille plongée dans l’eau peut paraître cassée à cause du changement de direction de la lumière entre l’eau et l’air.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Ce changement de direction s’appelle la réfraction."
+      },
+      "origin": "PILOTE_ACCUEIL_70",
+      "category": "B",
+      "rationale": "Dire quel effet de la lumière intervient, au lieu du vague à cause de la lumière.",
+      "difficulty_rationale": "Repère connu ou observation quotidienne, sans prérequis.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Une paille droite peut sembler cassée dans l’eau parce que la lumière change de direction entre l’eau et l’air.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Ce changement de direction s’appelle la réfraction ; la paille, elle, reste droite.",
+        "difficulty": 1
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.physicsclassroom.com/class/refrn/lesson-1/refraction-and-sight",
+          "claim": "Déviation à l’interface eau-air et image distordue de la paille.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "antibiotiques-resistance-selection",
+      "interaction_slug": "antibiotiques-resistance-selection-vrai-faux",
+      "interaction_id": "201a01f5-65b7-4401-8e7a-7106b4da4666",
+      "base": {
+        "prompt": "Un antibiotique peut favoriser les bactéries résistantes en éliminant des bactéries sensibles.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Il exerce une pression de sélection : les bactéries résistantes peuvent alors prendre davantage de place."
+      },
+      "origin": "PILOTE_ACCUEIL_70",
+      "category": "B",
+      "rationale": "Cibler l’action directe, sans nier le traitement éventuel d’une surinfection.",
+      "difficulty_rationale": "Repère connu ou observation quotidienne, sans prérequis.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Un antibiotique agit directement sur le virus responsable de la grippe.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. La grippe est virale : un antibiotique ne cible pas ce virus. Une infection bactérienne associée constitue une autre situation.",
+        "difficulty": 1
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.inserm.fr/dossier/grippe/",
+          "claim": "Grippe causée par des virus ; compléter avec le dossier antibiotiques.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Lire ensemble le dossier grippe et https://www.inserm.fr/dossier/resistance-antibiotiques/ ; aucune recommandation médicale individuelle."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "acides-bases-ph-echelle",
+      "interaction_slug": "acides-bases-ph-echelle-qcm",
+      "interaction_id": "591931a8-2bef-4dda-a5b6-6cfae9982db8",
+      "base": {
+        "prompt": "Quel indicateur permet de comparer l’acidité d’un jus de citron et celle de l’eau ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le pH"
+            },
+            {
+              "id": "b",
+              "label": "La masse volumique"
+            },
+            {
+              "id": "c",
+              "label": "La température"
+            },
+            {
+              "id": "d",
+              "label": "La conductivité seule"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Le pH. À température identique, un pH plus bas correspond à une solution plus acide."
+      },
+      "origin": "PILOTE_ACCUEIL_70",
+      "category": "A",
+      "rationale": "Conserver un outil du quotidien ; contextualiser la comparaison plutôt qu’enseigner une définition logarithmique.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Pour comparer l’acidité d’un jus de citron et de l’eau, quelle mesure utilise-t-on ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le pH"
+            },
+            {
+              "id": "b",
+              "label": "La température"
+            },
+            {
+              "id": "c",
+              "label": "La salinité"
+            },
+            {
+              "id": "d",
+              "label": "La masse volumique"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Le pH. À température comparable, un pH plus faible indique une solution aqueuse plus acide.",
+        "difficulty": 2
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.epa.gov/caddis/ph",
+          "claim": "Augmentation de l’acidité lorsque le pH diminue.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Température, salinité et masse volumique sont d’autres mesures, pas celle de l’acidité."
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "effet-doppler-frequence-onde",
+      "interaction_slug": "effet-doppler-frequence-onde-qcm",
+      "interaction_id": "fd15d434-6e12-4c02-9747-75673e34b54f",
+      "base": {
+        "prompt": "Une ambulance s’approche avec une sirène qui émet un son stable. Comment sa fréquence nous paraît-elle par rapport à la même sirène immobile ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Plus basse"
+            },
+            {
+              "id": "b",
+              "label": "Identique"
+            },
+            {
+              "id": "c",
+              "label": "Plus élevée"
+            },
+            {
+              "id": "d",
+              "label": "Nulle"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Plus élevée : le son paraît plus aigu. Le mouvement rapproche les fronts d’onde qui nous parviennent."
+      },
+      "origin": "PILOTE_AVANCE_14",
+      "category": "C",
+      "rationale": "Le brouillon imposait le niveau 4 avec des distracteurs absurdes ; explication qualitative accessible au niveau 3.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Une sirène garde le même son à l’émission. Pourquoi l’entend-on plus grave quand l’ambulance s’éloigne ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La fréquence reçue diminue"
+            },
+            {
+              "id": "b",
+              "label": "La puissance émise diminue"
+            },
+            {
+              "id": "c",
+              "label": "La vitesse du son dans l’air diminue"
+            },
+            {
+              "id": "d",
+              "label": "La fréquence émise diminue"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "La fréquence reçue diminue. Le mouvement de la source espace les fronts d’onde qui nous parviennent : c’est l’effet Doppler.",
+        "difficulty": 3
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.einstein-online.info/en/spotlight/doppler/",
+          "claim": "Mouvement relatif et fréquence reçue.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre grandeurs physiques ; émission constante explicite, gravité du son distincte du volume."
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "relativite-restreinte-espace-temps",
+      "interaction_slug": "relativite-restreinte-espace-temps-qcm",
+      "interaction_id": "50d8fb88-78fe-46e4-910f-aa520deea6e1",
+      "base": {
+        "prompt": "Deux observateurs se déplacent à vitesse constante l’un par rapport à l’autre. Comment mesurent-ils la vitesse d’un même rayon lumineux dans le vide ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Variable selon la vitesse de chaque observateur"
+            },
+            {
+              "id": "b",
+              "label": "Nulle pour celui qui s’approche de la lumière"
+            },
+            {
+              "id": "c",
+              "label": "Infinie pour celui qui s’éloigne de la lumière"
+            },
+            {
+              "id": "d",
+              "label": "Constante et identique pour les deux"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "Ils trouvent la même vitesse, constante. C’est un postulat de la relativité restreinte, même s’ils sont en mouvement l’un par rapport à l’autre."
+      },
+      "origin": "PILOTE_AVANCE_14",
+      "category": "C",
+      "rationale": "Préciser les trajectoires, réunion et gravitation ; éviter les horloges qui cessent de fonctionner.",
+      "difficulty_rationale": "Raisonnement spécialisé, avec hypothèses explicites et contexte suffisant.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Une horloge reste immobile ; une autre part puis revient à grande vitesse. En négligeant la gravitation, que mesure-t-on ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La même durée pour les deux horloges"
+            },
+            {
+              "id": "b",
+              "label": "Une durée plus courte pour l’horloge voyageuse"
+            },
+            {
+              "id": "c",
+              "label": "Une durée plus courte pour l’horloge immobile"
+            },
+            {
+              "id": "d",
+              "label": "Un écart impossible à prévoir par la relativité"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Une durée plus courte pour l’horloge voyageuse. Dans ce voyage aller-retour, les trajectoires donnent des temps propres différents, même si les horloges fonctionnent correctement.",
+        "difficulty": 5
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.einstein-online.info/en/spotlight/twins/",
+          "claim": "Voyage aller-retour et vieillissement moindre du jumeau voyageur.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Faire relire les hypothèses relativistes ; l’horloge au repos est inertielle dans le modèle proposé."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre comparaisons de durées ; aucune panne fantaisiste."
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "equateur-hemispheres-terre",
+      "interaction_slug": "equateur-hemispheres-qcm",
+      "interaction_id": "fe97568e-186d-43fc-8ef0-57c67fbd11b1",
+      "base": {
+        "prompt": "En traversant l’équateur, on passe entre quelles deux moitiés du globe ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Les hémisphères Est et Ouest"
+            },
+            {
+              "id": "b",
+              "label": "Les hémisphères Nord et Sud"
+            },
+            {
+              "id": "c",
+              "label": "Les zones tropicales et polaires"
+            },
+            {
+              "id": "d",
+              "label": "Les faces éclairée et sombre"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Les hémisphères Nord et Sud. Cette ligne imaginaire fait le tour de la Terre à mi-chemin des pôles."
+      },
+      "origin": "PILOTE_ACCUEIL_70",
+      "category": "B",
+      "rationale": "Conserver Nord/Sud, immédiatement compréhensible ; remplacer Terre/mer et jour/nuit par des orientations géographiques.",
+      "difficulty_rationale": "Repère spatial familier, sans vocabulaire technique.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quelles sont les deux moitiés du globe séparées par l’équateur ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Est et Ouest"
+            },
+            {
+              "id": "b",
+              "label": "Nord et Sud"
+            },
+            {
+              "id": "c",
+              "label": "Nord-Est et Sud-Ouest"
+            },
+            {
+              "id": "d",
+              "label": "Nord-Ouest et Sud-Est"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Les hémisphères Nord et Sud. L’équateur est une ligne imaginaire à mi-chemin entre les deux pôles.",
+        "difficulty": 1
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://education.nationalgeographic.org/resource/equator/",
+          "claim": "Ligne imaginaire séparant hémisphères Nord et Sud.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Plausibilité des deux orientations diagonales à évaluer en bêta."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre orientations opposées ; seule la séparation Nord/Sud correspond à la latitude zéro."
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "meridien-greenwich-longitude-zero",
+      "interaction_slug": "greenwich-longitude-qcm",
+      "interaction_id": "191088c6-4e4b-469d-9c83-631cde753848",
+      "base": {
+        "prompt": "Sur les cartes traditionnelles, quelle longitude sert de point de départ au méridien de Greenwich ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "0°"
+            },
+            {
+              "id": "b",
+              "label": "45° est"
+            },
+            {
+              "id": "c",
+              "label": "90° ouest"
+            },
+            {
+              "id": "d",
+              "label": "180°"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "0°. Greenwich est la référence historique des longitudes ; les systèmes géodésiques modernes utilisent un méridien légèrement décalé."
+      },
+      "origin": "PILOTE_ACCUEIL_70",
+      "category": "B",
+      "rationale": "Le globe générique pouvait faire croire à une coïncidence GPS parfaite ; préciser référence traditionnelle.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Dans le système traditionnel des cartes, quelle longitude attribue-t-on au méridien de Greenwich ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "0°"
+            },
+            {
+              "id": "b",
+              "label": "45°"
+            },
+            {
+              "id": "c",
+              "label": "90°"
+            },
+            {
+              "id": "d",
+              "label": "180°"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "0°. Greenwich a été choisi comme origine des longitudes ; la référence géodésique des GPS est légèrement décalée.",
+        "difficulty": 2
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.rmg.co.uk/royal-observatory/attractions/stand-on-prime-meridian-line",
+          "claim": "Origine historique zéro ; décalage GPS documenté aussi dans le guide scolaire RMG.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre angles plausibles ; distinguer référence d’origine et écart en longitude."
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "pacifique-plus-grand-bassin-oceanique",
+      "interaction_slug": "pacifique-plus-grand-bassin-oceanique-qcm",
+      "interaction_id": "1cb3300c-aa25-4b73-b7e8-1edff0050f19",
+      "base": {
+        "prompt": "Quelle affirmation est juste à propos de la taille de l’océan Pacifique ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Sa superficie dépasse celle des terres émergées réunies"
+            },
+            {
+              "id": "b",
+              "label": "Il couvre moins d’un dixième de la surface de la Terre"
+            },
+            {
+              "id": "c",
+              "label": "Il est moins vaste que l’Atlantique"
+            },
+            {
+              "id": "d",
+              "label": "Il se trouve uniquement au sud de l’équateur"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Sa superficie dépasse celle de toutes les terres émergées réunies. Le Pacifique est le plus vaste bassin océanique du globe."
+      },
+      "origin": "PILOTE_ACCUEIL_70",
+      "category": "A",
+      "rationale": "Le fait mérite d’être conservé, sans changer pour la seule apparence.",
+      "difficulty_rationale": "Repère connu ou observation quotidienne, sans prérequis.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quel est le plus grand océan de notre planète ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "L’océan Pacifique"
+            },
+            {
+              "id": "b",
+              "label": "L’océan Atlantique"
+            },
+            {
+              "id": "c",
+              "label": "L’océan Indien"
+            },
+            {
+              "id": "d",
+              "label": "L’océan Arctique"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "L’océan Pacifique. Sa surface est plus grande que celle de tous les continents réunis.",
+        "difficulty": 1
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://oceanservice.noaa.gov/facts/biggestocean.html",
+          "claim": "Plus grand bassin océanique ; tous les continents y tiendraient.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre océans, aucune catégorie mélangée."
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "climat-meteo-difference",
+      "interaction_slug": "climat-meteo-difference-qcm",
+      "interaction_id": "2cd762b8-e462-4243-9964-5d9985e34b79",
+      "base": {
+        "prompt": "Quand on annonce de la pluie pour demain, parle-t-on de météo ou de climat ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Météo"
+            },
+            {
+              "id": "b",
+              "label": "Climat"
+            },
+            {
+              "id": "c",
+              "label": "Latitude"
+            },
+            {
+              "id": "d",
+              "label": "Relief"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "De météo. Elle décrit l’état de l’atmosphère à court terme ; le climat s’étudie sur de longues périodes."
+      },
+      "origin": "PILOTE_ACCUEIL_70",
+      "category": "B",
+      "rationale": "L’ancien énoncé annonçait deux réponses mais en proposait quatre ; quatre informations de même nature.",
+      "difficulty_rationale": "Repère connu ou observation quotidienne, sans prérequis.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Pour savoir s’il va pleuvoir demain, quelle information consulte-t-on ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La prévision météo"
+            },
+            {
+              "id": "b",
+              "label": "La moyenne annuelle des pluies"
+            },
+            {
+              "id": "c",
+              "label": "La normale climatique sur trente ans"
+            },
+            {
+              "id": "d",
+              "label": "Le classement des climats mondiaux"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "La prévision météo. Elle décrit le temps à court terme ; le climat se caractérise sur de longues périodes.",
+        "difficulty": 1
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://mobile.meteofrance.com/comprendre-climat/quelle-difference-entre-meteo-et-climat",
+          "claim": "Météo à court terme et climat, périodes de référence de trente ans.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Moyennes et classifications sont climatologiques, pas la prévision quotidienne."
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "latitude-longitude-coordonnees",
+      "interaction_slug": "latitude-longitude-coordonnees-qcm",
+      "interaction_id": "c05c465e-ee84-4807-8f17-eeec62cd4d76",
+      "base": {
+        "prompt": "Sur un globe terrestre, quelle coordonnée indique si vous êtes au nord ou au sud de l’équateur ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Longitude"
+            },
+            {
+              "id": "b",
+              "label": "Altitude"
+            },
+            {
+              "id": "c",
+              "label": "Latitude"
+            },
+            {
+              "id": "d",
+              "label": "Profondeur"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "La latitude. Elle se mesure en degrés vers le nord ou le sud."
+      },
+      "origin": "PILOTE_ACCUEIL_70",
+      "category": "A",
+      "rationale": "Question autonome et quatre coordonnées/mesures spatiales ; conserver.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quelle coordonnée indique si une ville est au nord ou au sud de l’équateur ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La longitude"
+            },
+            {
+              "id": "b",
+              "label": "L’altitude"
+            },
+            {
+              "id": "c",
+              "label": "La latitude"
+            },
+            {
+              "id": "d",
+              "label": "La profondeur"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "La latitude. Elle mesure, en degrés, la position au nord ou au sud de l’équateur.",
+        "difficulty": 2
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://education.nationalgeographic.org/resource/equator/",
+          "claim": "Équateur à zéro degré de latitude et lignes de latitude.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Longitude est est/ouest ; altitude et profondeur sont verticales."
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "plaques-tectoniques-frontieres",
+      "interaction_slug": "plaques-tectoniques-frontieres-qcm",
+      "interaction_id": "ca3b68c4-f65d-4c22-9645-ab2a36261b34",
+      "base": {
+        "prompt": "Les plaques tectoniques regroupent la croûte terrestre et la partie supérieure rigide du manteau. Comment s’appelle cette enveloppe ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Lithosphère"
+            },
+            {
+              "id": "b",
+              "label": "Asthénosphère"
+            },
+            {
+              "id": "c",
+              "label": "Hydrosphère"
+            },
+            {
+              "id": "d",
+              "label": "Manteau inférieur"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "La lithosphère. Elle est découpée en plaques qui se déplacent lentement à la surface du globe."
+      },
+      "origin": "PILOTE_ACCUEIL_70",
+      "category": "B",
+      "rationale": "Le mouvement seul pouvait faire penser au volcanisme ; décrire le blocage et le glissement.",
+      "difficulty_rationale": "Repère connu ou observation quotidienne, sans prérequis.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quand deux plaques tectoniques restent bloquées puis glissent brusquement sur une faille, que peut-il se produire ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Un séisme"
+            },
+            {
+              "id": "b",
+              "label": "Une tempête"
+            },
+            {
+              "id": "c",
+              "label": "Une marée"
+            },
+            {
+              "id": "d",
+              "label": "Une avalanche"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Un séisme. Le glissement libère de l’énergie qui se propage sous forme d’ondes et fait trembler le sol.",
+        "difficulty": 1
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.usgs.gov/faqs/what-earthquake-and-what-causes-them-happen",
+          "claim": "Glissement brusque sur une faille et plaques bloquées par frottement.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Phénomènes naturels ; avalanche possible conséquence, pas le phénomène directement produit par ce mécanisme."
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "nil-mer-mediterranee",
+      "interaction_slug": "nil-pays-embouchure-short",
+      "interaction_id": "29894f5d-c0e5-409b-8498-7522a98bf6f7",
+      "base": {
+        "prompt": "Dans quel pays se trouve le grand delta du Nil, visible comme un éventail vert sur les images satellites ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "égypte",
+            "l'égypte",
+            "l egypte"
+          ]
+        },
+        "explanation": "L’Égypte. Les terres irriguées du delta contrastent avec les régions désertiques qui l’entourent."
+      },
+      "origin": "PILOTE_ACCUEIL_70",
+      "category": "A",
+      "rationale": "Cible géographique unique, variantes usuelles testées.",
+      "difficulty_rationale": "Repère connu ou observation quotidienne, sans prérequis.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Dans quel pays le Nil termine-t-il son cours avant de se jeter dans la Méditerranée ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "égypte",
+            "l'égypte",
+            "l egypte"
+          ]
+        },
+        "explanation": "L’Égypte. Le Nil y forme un delta avant de rejoindre la Méditerranée.",
+        "difficulty": 1
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://science.nasa.gov/earth/earth-observatory/nile-bend-egypt-8770/",
+          "claim": "Nil et delta égyptien vers la Méditerranée.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Égypte",
+          "EGYPTE",
+          "l’Égypte"
+        ],
+        "reject": [
+          "Soudan",
+          "Éthiopie",
+          "Libye"
+        ]
+      }
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "littoral-erosion-submersion",
+      "interaction_slug": "littoral-erosion-submersion-qcm",
+      "interaction_id": "4bf9fef1-ab62-4051-a616-268023d46ad1",
+      "base": {
+        "prompt": "Lors d’une tempête, l’eau de mer recouvre temporairement la promenade d’une ville côtière. Quel phénomène se produit ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Érosion littorale"
+            },
+            {
+              "id": "b",
+              "label": "Accrétion sédimentaire"
+            },
+            {
+              "id": "c",
+              "label": "Intrusion saline"
+            },
+            {
+              "id": "d",
+              "label": "Submersion marine"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "Une submersion marine. La mer envahit temporairement des terres normalement émergées, notamment lors de fortes tempêtes."
+      },
+      "origin": "PILOTE_ACCUEIL_70",
+      "category": "A",
+      "rationale": "Conserver l’observation et nommer la notion seulement après la réponse.",
+      "difficulty_rationale": "Repère connu ou observation quotidienne, sans prérequis.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Pendant une tempête, la mer recouvre une rue normalement sèche. Que s’est-il passé ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Une crue d’une rivière"
+            },
+            {
+              "id": "b",
+              "label": "Un recul lent de la côte"
+            },
+            {
+              "id": "c",
+              "label": "Une baisse du niveau marin"
+            },
+            {
+              "id": "d",
+              "label": "Une inondation par la mer"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "Une inondation par la mer, appelée submersion marine. Pendant une tempête, l’eau peut recouvrir temporairement des terres normalement émergées.",
+        "difficulty": 1
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://vigi.meteofrance.fr/fr/dangers-meteorologiques-vagues-submersion",
+          "claim": "Submersion, vent, houle et surcote en tempête.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre événements côtiers/hydrologiques, seule la mer recouvre ici la rue."
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "fleuves-transfrontaliers-enjeux",
+      "interaction_slug": "fleuves-transfrontaliers-enjeux-vrai-faux",
+      "interaction_id": "ad85f4a8-f794-4db1-818a-7fb00cb07c2a",
+      "base": {
+        "prompt": "Un pays situé à la source d’un fleuve peut toujours l’utiliser sans tenir compte des pays en aval.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. La coopération internationale prévoit notamment de prévenir les dommages importants aux autres États."
+      },
+      "origin": "PILOTE_ACCUEIL_70",
+      "category": "A",
+      "rationale": "Situation causale utile et sans absolutisme ; conserver la modalité peut.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Un barrage sur un fleuve peut modifier la quantité d’eau reçue dans un autre pays, en aval.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Un barrage en amont peut modifier le débit en aval, y compris au-delà d’une frontière.",
+        "difficulty": 2
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.unwater.org/water-facts/transboundary-waters",
+          "claim": "Barrage dans un pays peut diminuer le débit dans un pays en aval.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "tourisme-masse-impacts-territoires",
+      "interaction_slug": "tourisme-masse-impacts-territoires-vrai-faux",
+      "interaction_id": "1b5c186d-65db-4f14-af86-01ba3008290d",
+      "base": {
+        "prompt": "Le tourisme de masse peut créer des emplois tout en accentuant la pression sur l’eau, les transports et les logements.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Ses effets dépendent notamment du nombre de visiteurs, de la saison et des choix d’aménagement."
+      },
+      "origin": "PILOTE_ACCUEIL_70",
+      "category": "A",
+      "rationale": "Nuance bénéfices/pression immobilière ; ne pas affirmer que le tourisme renchérit tout logement partout.",
+      "difficulty_rationale": "Repère connu ou observation quotidienne, sans prérequis.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Le tourisme peut créer des emplois et, en même temps, rendre les logements plus chers pour les habitants.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le tourisme soutient des emplois, mais la demande de logements touristiques peut aussi faire monter les loyers locaux.",
+        "difficulty": 1
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.oecd.org/en/publications/oecd-tourism-trends-and-policies-2026_3fd3cd75-en/full-report/enhancing-the-social-benefits-of-tourism_43631a73.html",
+          "claim": "Bénéfices sociaux, difficultés de logement et locations de courte durée.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "effet-coriolis-hemispheres",
+      "interaction_slug": "effet-coriolis-hemispheres-qcm",
+      "interaction_id": "91d68993-8d8f-474d-bfc6-3bd37344908c",
+      "base": {
+        "prompt": "Dans l’hémisphère Sud, de quel côté la rotation terrestre dévie-t-elle les grands mouvements d’air ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Droite"
+            },
+            {
+              "id": "b",
+              "label": "Gauche"
+            },
+            {
+              "id": "c",
+              "label": "Toujours le nord"
+            },
+            {
+              "id": "d",
+              "label": "Toujours l'est"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Vers la gauche de leur trajectoire. C’est un effet de la rotation de la Terre."
+      },
+      "origin": "PILOTE_AVANCE_14",
+      "category": "C",
+      "rationale": "Préciser la droite relative au déplacement ; niveau 4, pas expert par simple étiquette.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Dans l’hémisphère Nord, Coriolis dévie une masse d’air en mouvement de quel côté, relativement à sa trajectoire ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "À gauche"
+            },
+            {
+              "id": "b",
+              "label": "À droite"
+            },
+            {
+              "id": "c",
+              "label": "Vers le nord géographique"
+            },
+            {
+              "id": "d",
+              "label": "Vers le sud géographique"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "À droite de sa trajectoire. La rotation terrestre produit cette déviation apparente ; dans l’hémisphère Sud, elle se fait à gauche.",
+        "difficulty": 4
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://oceanservice.noaa.gov/education/tutorial_currents/04currents1.html",
+          "claim": "Rotation, air vers droite au Nord/gauche au Sud.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Directions comparables ; pas de confusion entre droite et point cardinal."
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "projection-mercator-distortions",
+      "interaction_slug": "projection-mercator-distortions-qcm",
+      "interaction_id": "463de1be-39e5-4417-b3f1-559dfee147d0",
+      "base": {
+        "prompt": "Sur certaines cartes du monde, le Groenland paraît immense. Quelle projection conserve les angles mais grossit les régions proches des pôles ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Mollweide"
+            },
+            {
+              "id": "b",
+              "label": "Mercator"
+            },
+            {
+              "id": "c",
+              "label": "Gall-Peters"
+            },
+            {
+              "id": "d",
+              "label": "Sinusoïdale"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Mercator. Très utile pour tracer des caps de navigation, elle déforme fortement les superficies aux hautes latitudes."
+      },
+      "origin": "PILOTE_AVANCE_14",
+      "category": "C",
+      "rationale": "Conserver l’exemple visuel, remplacer les caricatures par des hypothèses de déformation cartographique.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Sur une carte de Mercator, pourquoi le Groenland semble-t-il presque aussi grand que l’Afrique ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Les surfaces sont agrandies aux hautes latitudes"
+            },
+            {
+              "id": "b",
+              "label": "Les surfaces sont agrandies près de l’équateur"
+            },
+            {
+              "id": "c",
+              "label": "Les longitudes orientales sont plus étirées que les occidentales"
+            },
+            {
+              "id": "d",
+              "label": "Les continents sont agrandis, mais pas les océans"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Les surfaces sont agrandies aux hautes latitudes. Mercator conserve localement les angles, pas les superficies : l’Afrique est bien plus vaste que le Groenland.",
+        "difficulty": 4
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.usgs.gov/publications/map-projections-a-working-manual",
+          "claim": "Consultation refusée par timeout ; contrôler conservation des angles et amplification aux hautes latitudes.",
+          "access": "ACCES_REFUSE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Source USGS inaccessible pendant cette lecture : ouvrir le manuel ou une autre référence institutionnelle."
+      ],
+      "status": "A_ARBITRER",
+      "distractor_review": "Quatre explications de déformation ; aucune bonne réponse en fonction de la longitude seule."
+    }
+  ]
+}

@@ -6,29 +6,29 @@ Branche : `content/culture-g-v3-pilote-70` ; [PR #69](https://github.com/titidur
 
 ## Couverture réelle
 
-**36/900 interactions examinées et proposées ; 864 restantes.** Les 900 UUID sont inventoriés, mais l’inventaire seul ne vaut pas examen éditorial. Les références proviennent de Git V2 et d’une capture éditoriale locale vérifiée du 13 octobre (empreinte dans le JSON), sans connexion Supabase. Cette capture ancienne sert aux identités, jamais à publier.
+**60/900 interactions examinées et proposées ; 840 restantes.** Les 900 UUID sont inventoriés, mais l’inventaire seul ne vaut pas examen éditorial. Les références proviennent de Git V2 et d’une capture éditoriale locale vérifiée du 13 octobre (empreinte dans le JSON), sans connexion Supabase. Cette capture ancienne sert aux identités, jamais à publier.
 
 | Domaine | Examinées | Total | Restantes | Connaissances entièrement examinées |
 | --- | ---: | ---: | ---: | ---: |
 | Histoire | 36 | 135 | 99 | 12/45 |
-| Géographie | 0 | 126 | 126 | 0/42 |
-| Sciences | 0 | 138 | 138 | 0/46 |
+| Géographie | 12 | 126 | 114 | 0/42 |
+| Sciences | 12 | 138 | 126 | 0/46 |
 | Arts & Culture | 0 | 132 | 132 | 0/44 |
 | Politique & Institutions | 0 | 126 | 126 | 0/42 |
 | Économie | 0 | 126 | 126 | 0/42 |
 | Sport | 0 | 117 | 117 | 0/39 |
 
-Pilote d’accueil réexaminé : **10/70**. Pilote avancé lié à un UUID et réexaminé : **0/14**. Les brouillons initiaux restent préservés dans leurs fichiers ; les nouvelles décisions priment uniquement dans `propositions/`.
+Pilote d’accueil réexaminé : **30/70**. Pilote avancé lié à un UUID et réexaminé : **0/14**. Les brouillons initiaux restent préservés dans leurs fichiers ; les nouvelles décisions priment uniquement dans `propositions/`.
 
 ## Difficultés et décisions
 
 | Difficulté | 1 | 2 | 3 | 4 | 5 |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Interactions proposées | 4 | 19 | 12 | 1 | 0 |
+| Interactions proposées | 18 | 25 | 13 | 3 | 1 |
 
-Catégories par interaction : A 13, B 17, C 6, D 0. Connaissances concernées : A 9, B 9, C 2, D 0 ; ces ensembles peuvent se recouper et ne s’additionnent pas. Une catégorie D exige une correspondance explicite vers la connaissance de remplacement.
+Catégories par interaction : A 24, B 26, C 10, D 0. Connaissances concernées : A 20, B 18, C 6, D 0 ; ces ensembles peuvent se recouper et ne s’additionnent pas. Une catégorie D exige une correspondance explicite vers la connaissance de remplacement.
 
-**8 propositions à arbitrer** ; 28 à valider humainement. Aucun résultat bêta ni accord V3 n’est enregistré. Les niveaux sont estimés éditorialement, sans imposer la distribution indicative comme quota.
+**9 propositions à arbitrer** ; 51 à valider humainement. Aucun résultat bêta ni accord V3 n’est enregistré. Les niveaux sont estimés éditorialement, sans imposer la distribution indicative comme quota.
 
 ## Vérifications et limites
 
