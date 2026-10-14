@@ -10,6 +10,8 @@ on:
       - 'lib/progression/player-knowledge-v1.ts'
       - 'app/api/**'
       - 'scripts/sql/culture-g-v3-staging-001.sql'
+      - 'scripts/sql/culture-g-v3-staging-002-application.sql'
+      - 'scripts/sql/culture-g-v3-production-candidate.sql'
       - 'scripts/test-content-versions-postgres-v2.mjs'
       - 'lib/learning/answer-validation-v1.ts'
       - 'content/nodes/**'
