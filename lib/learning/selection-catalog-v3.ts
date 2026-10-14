@@ -37,6 +37,24 @@ export async function loadSelectionCatalogV3(admin:Admin,context:{diagnosticRunI
       public_payload:publicQuestionVersionV2(r as QuestionVersionV2).publicPayload})));
     if(data.length<500)break;
   }
-  if(!entries.length || (releaseId.startsWith('culture-g-v3-')&&entries.length!==900))throw new Error('Incomplete selection catalogue');
-  return {releaseId,isV3:releaseId.startsWith('culture-g-v3-'),interactions:new Map(entries.map(e=>[e.interaction_id,e]))};
+  const isV3=releaseId.startsWith('culture-g-v3-');
+  if(!entries.length || (isV3&&entries.length!==900))throw new Error('Incomplete selection catalogue');
+  // Fail closed: pagination and DB fixtures must never return duplicated or foreign
+  // interaction versions, malformed difficulties, or payloads from another release.
+  const ids=new Set<string>();
+  const knowledgeIds=new Set<string>();
+  for(const entry of entries){
+    if(entry.release_id!==releaseId || typeof entry.interaction_id!=='string' || !entry.interaction_id ||
+      ids.has(entry.interaction_id) || typeof entry.knowledge_node_id!=='string' || !entry.knowledge_node_id ||
+      !['qcm','true_false','short_answer'].includes(entry.interaction_type) ||
+      !Number.isInteger(entry.base_difficulty) || entry.base_difficulty<1 || entry.base_difficulty>5 ||
+      typeof entry.prompt!=='string' || !entry.prompt.trim() ||
+      !entry.public_payload || typeof entry.public_payload!=='object' || Array.isArray(entry.public_payload)){
+      throw new Error('Invalid immutable selection catalogue');
+    }
+    ids.add(entry.interaction_id);
+    knowledgeIds.add(entry.knowledge_node_id);
+  }
+  if(isV3 && knowledgeIds.size!==300)throw new Error('Incomplete V3 knowledge coverage');
+  return {releaseId,isV3,interactions:new Map(entries.map(e=>[e.interaction_id,e]))};
 }
