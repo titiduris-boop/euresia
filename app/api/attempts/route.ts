@@ -339,7 +339,7 @@ export async function POST(
     // 4. Resolve server-side context
     // =====================================================
 
-    if (interaction.interaction_type === 'short_answer' && (typeof answerPayload.value !== 'string' || !answerPayload.value.trim())) {
+    if (!contentVersioningEnabledV2() && interaction.interaction_type === 'short_answer' && (typeof answerPayload.value !== 'string' || !answerPayload.value.trim())) {
       return NextResponse.json({ error: 'Saisis une réponse avant de valider.' }, { status: 400 });
     }
 
@@ -719,6 +719,12 @@ export async function POST(
         missionRunId: resolvedMissionRunId, diagnosticRunId: resolvedDiagnosticRunId, presentationId,
       });
       contentReleaseId = version.release_id;
+      // Type, identity and difficulty belong to the presented version too.
+      Object.assign(interaction, {knowledge_node_id:version.knowledge_node_id,
+        interaction_type:version.interaction_type,base_difficulty:version.base_difficulty});
+      if (interaction.interaction_type === 'short_answer' && (typeof answerPayload.value !== 'string' || !answerPayload.value.trim())) {
+        return NextResponse.json({ error: 'Saisis une réponse avant de valider.' }, { status: 400 });
+      }
       solution = { solution_payload: version.solution_payload, explanation: version.explanation };
       solutionError = null;
     }

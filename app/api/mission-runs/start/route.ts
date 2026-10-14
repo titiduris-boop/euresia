@@ -5,6 +5,7 @@ import { createClient } from "@/lib/supabase/server";
 import { canonicalMissionRunV1, missionResumeCandidatesV1, missionResumeAnswersV1 } from "@/lib/learning/mission-run-resume-v1";
 import { mutationIdV1 } from "@/lib/learning/mutation-id-v1";
 import { contentVersioningEnabledV2 } from "@/lib/learning/content-version-v2";
+import {loadSelectionCatalogV3} from '@/lib/learning/selection-catalog-v3';
 
 async function clientCanResumeVersion(admin: ReturnType<typeof createAdminClient>, userId: string, runId: string, protocol: unknown) {
   if (!contentVersioningEnabledV2() || protocol === 2) return true;
@@ -376,6 +377,21 @@ export async function POST(
     // Express already has a unique slot. Standalone starts share a primary
     // key derived from their predecessor, so concurrent tabs cannot fork a run.
     // A finished/abandoned run creates a new scope for the next normal replay.
+    let selectionReleaseId:string|undefined;
+    if(process.env.CONTENT_CATALOG_V3==='1'){
+      if(learningSessionId){
+        const {data:parent,error}=await admin.from('learning_sessions').select('content_release_id')
+          .eq('id',learningSessionId).eq('user_id',user.id).single();
+        if(error||!parent)throw new Error('Session version unavailable');
+        selectionReleaseId=parent.content_release_id;
+      }
+      const catalog=await loadSelectionCatalogV3(admin,{releaseId:selectionReleaseId});
+      const {data:steps,error}=await admin.from('mission_steps').select('interaction_id').eq('mission_id',mission.id).not('interaction_id','is',null);
+      if(error||!steps)throw new Error('Mission selection unavailable');
+      if(!catalog||steps.length!==3||steps.some(s=>!catalog.interactions.has(s.interaction_id)))
+        return NextResponse.json({error:'Cette mission est indisponible dans le parcours actuel. Reviens au choix des missions.'},{status:409});
+      selectionReleaseId=catalog.releaseId;
+    }
     let standaloneRunId: string | undefined;
     if (!sessionSlotId) {
       const { data: previousRun, error: previousRunError } = await admin
@@ -399,6 +415,7 @@ export async function POST(
     } = await admin
       .from("mission_runs")
       .insert({
+        ...(selectionReleaseId?{selection_release_expected_v3:selectionReleaseId}:{}),
         ...(contentVersioningEnabledV2() ? { content_client_protocol: body.contentProtocolVersion === 2 ? 2 : 1 } : {}),
         ...(standaloneRunId ? { id: standaloneRunId } : {}),
         user_id:

@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import {buildStaging,loadInputs,sha} from '../build-culture-g-v3-staging.mts';
+import {testApplicationV3Postgres} from './culture-g-v3-application-postgres.mts';
 
 export function assertIsolatedV3Environment(env=process.env) {
   // Never inherit connection credentials, even if the runner would ignore them.
@@ -24,7 +25,7 @@ export async function testV3Postgres(h:Harness) {
   const {inventory}=loadInputs(),artifacts=buildStaging();
   const pub=artifacts['public-interactions.json'].entries,priv=artifacts['private-solutions.json'].entries;
   const knowledge=artifacts['knowledge.json'].entries;
-  const sourceNodes=[...new Map(inventory.entries.map(e=>[e.knowledge_node_id,{id:e.knowledge_node_id,slug:e.node_slug}])).values()];
+  const sourceNodes=[...new Map(inventory.entries.map(e=>[e.knowledge_node_id,{id:e.knowledge_node_id,slug:e.node_slug,domain:e.domain}])).values()];
   const quote=(v:unknown)=>{const s=JSON.stringify(v);assert.ok(!s.includes('$v3data$'));return `$v3data$${s}$v3data$::jsonb`;};
   const runFile=async(name:string,q:string)=>{
     const file=h.native?path.join(h.nativeData,name):path.resolve('artifacts/culture-g-v3',name);
@@ -33,9 +34,12 @@ export async function testV3Postgres(h:Harness) {
   };
   // Only synthetic editorial rows. No real users, backups or historical player data.
   await runFile('seed-v3.sql',`
+    insert into public.themes(domain_id,slug,name) select id,'v3-canonical-fixture','V3 canonical fixture' from public.domains where is_active;
+    insert into public.chapters(theme_id,slug,name) select id,'v3-canonical-fixture','V3 canonical fixture' from public.themes where slug='v3-canonical-fixture';
     insert into public.knowledge_nodes(id,chapter_id,slug,title,knowledge_type,base_difficulty,importance,validation_status)
-      select r.id,(select id from public.chapters order by id limit 1),r.slug,r.slug,'CONCEPT',3,3,'validated'
-      from jsonb_to_recordset(${quote(sourceNodes)}) as r(id uuid,slug text);
+      select r.id,(select ch.id from public.chapters ch join public.themes t on t.id=ch.theme_id
+        join public.domains d on d.id=t.domain_id where d.name=r.domain and ch.slug='v3-canonical-fixture' order by ch.id limit 1),r.slug,r.slug,'CONCEPT',3,3,'validated'
+      from jsonb_to_recordset(${quote(sourceNodes)}) as r(id uuid,slug text,domain text);
     insert into public.interactions(id,knowledge_node_id,slug,interaction_type,prompt,public_payload,base_difficulty,validation_status)
       select r.interaction_id,r.knowledge_node_id,r.interaction_slug,r.original_type,r.base->>'prompt',r.base->'public_payload',r.original_difficulty,'validated'
       from jsonb_to_recordset(${quote(inventory.entries)}) as r(interaction_id uuid,knowledge_node_id uuid,interaction_slug text,original_type text,base jsonb,original_difficulty integer);
@@ -98,6 +102,7 @@ export async function testV3Postgres(h:Harness) {
   await assert.rejects(sql(`update culture_g_v3_staging.presentations set release_id='fixture-v2'`),/Immutable/);
   assert.equal(await sql(`select md5(jsonb_agg(to_jsonb(v) order by release_id,id)::text) from culture_g_v3_staging.interaction_versions v`),immutable);
   assert.equal(await snapshot(),before,'All public history, catalogue and player fixture tables unchanged');
+  if(process.argv.includes('--v3-application'))await testApplicationV3Postgres({sql,role,runFile,release});
   console.log('PASS V3 PostgreSQL contract: 900 V2 + 900 V3; five identities; immutable versions; private ACL; strict retry; atomic rejection; pinned presentations; isolated rollback; all public tables unchanged.');
   fs.mkdirSync('artifacts/culture-g-v3',{recursive:true});
   fs.writeFileSync('artifacts/culture-g-v3/postgres-proof.json',JSON.stringify({status:'PASS_ISOLATED_CONTRACT_ONLY',

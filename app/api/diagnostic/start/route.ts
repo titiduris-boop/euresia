@@ -263,7 +263,7 @@ async function legacyPOST() {
           selectionReason:
             pendingItem.selection_reason,
 
-          interaction: version ? { ...interaction, prompt: version.prompt, public_payload: version.public_payload, base_difficulty: version.base_difficulty } : interaction,
+          interaction: version ? { ...interaction, knowledge_node_id:version.knowledge_node_id, interaction_type:version.interaction_type, prompt: version.prompt, public_payload: version.public_payload, base_difficulty: version.base_difficulty } : interaction,
         },
       }), startedAt);
     };
@@ -630,7 +630,7 @@ async function legacyPOST() {
     const diagnosticItem = insertedItems[0];
     const initialInteraction = planned[0].interaction;
     const version = contentVersioningEnabledV2() ? await resolveQuestionVersionV2(admin,user.id,initialInteraction.id,{diagnosticRunId:diagnosticRun.id}) : null;
-    const selectedInteraction = version ? {...initialInteraction,prompt:version.prompt,public_payload:version.public_payload,base_difficulty:version.base_difficulty} : initialInteraction;
+    const selectedInteraction = version ? {...initialInteraction,knowledge_node_id:version.knowledge_node_id,interaction_type:version.interaction_type,prompt:version.prompt,public_payload:version.public_payload,base_difficulty:version.base_difficulty} : initialInteraction;
     return withServerTiming(NextResponse.json({
       diagnosticRunId:
         diagnosticRun.id,
