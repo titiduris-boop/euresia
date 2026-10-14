@@ -4,7 +4,7 @@ import { createAdminClient } from "@/lib/supabase/admin";
 import { validateAnswer } from "@/lib/learning/answer-validation-v1";
 
 export const QUESTION_COUNT = 10;
-export const QUESTION_TIME_LIMIT_SECONDS = 10;
+export const QUESTION_TIME_LIMIT_SECONDS = 20;
 function timestamp(value: unknown): string { const text = string(value); if (!Number.isFinite(Date.parse(text))) throw failure(); return text; }
 export type DuelStatusV1 = "pending" | "active" | "completed" | "declined" | "cancelled";
 type JsonObject = Record<string, unknown>;

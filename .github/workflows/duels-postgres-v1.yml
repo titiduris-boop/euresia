@@ -4,6 +4,9 @@ on:
   pull_request:
     paths:
       - 'scripts/test-duels*'
+      - 'components/duels/duel-player.tsx'
+      - 'lib/social/duels-v1.ts'
+      - 'supabase/migrations/*duel*'
       - '.github/workflows/duels-postgres-v1.yml'
   workflow_dispatch:
 
@@ -36,3 +39,6 @@ jobs:
       # The existing harness starts disposable PostgreSQL 17 with no network.
       # No environment, Supabase credentials, or production database is used.
       - run: node scripts/test-duels-all-v1.mjs
+      - run: node scripts/test-duels-20s-auto-v1.mjs
+      - run: npm run lint
+      - run: npx tsc --noEmit

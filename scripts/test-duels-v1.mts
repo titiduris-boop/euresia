@@ -31,6 +31,7 @@ registerHooks({resolve(specifier,context,next) {
  return next(specifier,context);
 }});
 const d=await import('../lib/social/duels-v1.ts');
+assert.equal(d.QUESTION_TIME_LIMIT_SECONDS,20);
 const secret = {auth_uuid:actorId,email:'PRIVATE',solution_payload_snapshot:{secret:'PRIVATE'},explanation:'PRIVATE',opponentAnswer:'PRIVATE',is_correct:true};
 state.data={duelId,opponentUsername:'Player_2',serverNow:new Date().toISOString(),status:'active',answeredCount:4,nextPosition:5,...secret,question:{questionId,expiresAt:new Date(Date.now()+10000).toISOString(),position:5,interactionType:'qcm',prompt:'Question',...secret,publicPayload:{...secret,options:[{id:'a',label:'Alpha',...secret}]}}};
 const play=await d.getDuelPlayStateV1(duelId);
