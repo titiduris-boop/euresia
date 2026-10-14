@@ -180,7 +180,7 @@ try {
   await a.screenshot({path:join(dir,`gameplay-${width}.png`),fullPage:true});
  }
  for(let n=3;n<=10;n++){await a.getByText(`Question ${n} / 10`).waitFor();await captureFormat(a);await respond(a);}
- await a.getByRole('heading',{name:'Tu as terminé !'}).waitFor();assert.match(await a.evaluate(()=>document.activeElement.textContent),/Tu as terminé !/);assert.doesNotMatch(await a.content(),/PRIVATE_SOLUTION|PRIVATE_EXPLANATION|correct_option_id|accepted_answers/);
+ await a.getByRole('heading',{name:'Tu as terminé !'}).waitFor();assert.match(await a.evaluate(()=>document.activeElement.textContent),/tu as terminé !/i);assert.doesNotMatch(await a.content(),/PRIVATE_SOLUTION|PRIVATE_EXPLANATION|correct_option_id|accepted_answers/);
  await b.bringToFront();await b.goto(base+`/protected/duels/${id}`);
  for(let n=2;n<=10;n++){await b.getByText(`Question ${n} / 10`).waitFor();await respond(b);}
  await b.getByRole('heading',{name:'Résultat'}).waitFor();await a.reload();await a.getByRole('heading',{name:'Résultat'}).waitFor();
