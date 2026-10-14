@@ -74,4 +74,31 @@ Poursuivre d’abord les propositions pilotes restantes, puis l’Histoire et le
 Ne modifier ni \`content/nodes\`, ni les versions V1/V2, ni le moteur de progression. Aucune migration, synchronisation, fusion ou publication n’est autorisée.
 `;
 fs.writeFileSync(`${root}/PROGRESSION_REFONTE_900.md`, content);
+const reportPath = `${root}/RAPPORT_CHANTIER_REFONTE_900.md`;
+if (fs.existsSync(reportPath)) {
+  let report = fs.readFileSync(reportPath, 'utf8');
+  report = report.replace(/\*\*Chantier incomplet : \d+\/900 interactions examinées, \d+ restantes\.\*\*/,
+    `**Chantier incomplet : ${entries.length}/900 interactions examinées, ${900 - entries.length} restantes.**`);
+  const nextNodes = [];
+  let nextCount = 0;
+  for (const item of domains.flatMap(domain => inventory.entries.filter(e => e.domain === domain && !e.proposal_file))) {
+    if (nextNodes.includes(item.node_slug)) continue;
+    nextNodes.push(item.node_slug);
+    nextCount += inventory.entries.filter(e => e.node_slug === item.node_slug && !e.proposal_file).length;
+    if (nextCount >= 30 || item.domain !== next?.domain) break;
+  }
+  const historyRemaining = inventory.entries.filter(e => e.domain === 'Histoire' && !e.proposal_file).length;
+  const resume = `## Reprise exacte
+
+État courant généré à partir des lots : **${entries.length}/900**, ${900 - entries.length} restantes, ${entries.filter(e => e.status === 'A_ARBITRER').length} à arbitrer. Il reste **${historyRemaining} interactions Histoire**, puis ${inventory.entries.filter(e => e.domain !== 'Histoire' && !e.proposal_file).length} dans les autres domaines. Les comptes des séquences historiques ci-dessus restent des photographies datées.
+
+Sélectionner les entrées \`A_EXAMINER\` dans \`INVENTAIRE_REFONTE_900.json\`. Ne pas recommencer les UUID ayant déjà une proposition. Prochain lot proposé dans l’ordre de mission (${nextCount} interactions encore non examinées) : ${nextNodes.map(n => '`' + n + '`').join(', ')}. Les sources et les originaux devront être lus avant de compter ce lot.
+
+Les anciens arbitrages ne sont pas approuvés automatiquement. Les conflits de sources, réponses libres et doublons demeurent à examiner ; toute nouvelle décision doit être tracée explicitement. Résoudre les recouvrements entre les deux Gutenberg, les deux routes de la soie et les deux Réformes par des angles différents ou une correspondance de remplacement.
+
+À 900/900 seulement, préparer le rapport final et exécuter \`node scripts/test-culture-g-v3-catalog.mts --complete\`. La couverture complète ne vaudra pas approbation humaine ni recette bêta. Aucun accès à Supabase ou Vercel, aucune migration, fusion ou publication n’est autorisé à cette étape.
+`;
+  report = report.slice(0, report.indexOf('## Reprise exacte')) + resume;
+  fs.writeFileSync(reportPath, report);
+}
 console.log(JSON.stringify({ audited: entries.length, remaining: 900 - entries.length, difficulty: levels, categories }));

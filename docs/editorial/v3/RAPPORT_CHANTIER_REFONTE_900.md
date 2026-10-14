@@ -1,6 +1,6 @@
 # Culture G V3 — Rapport de chantier, première séquence
 
-14 octobre 2026. **Chantier incomplet : 138/900 interactions examinées, 762 restantes.** Ce rapport constitue un point de reprise, pas un audit final ni une validation de publication.
+14 octobre 2026. **Chantier incomplet : 168/900 interactions examinées, 732 restantes.** Ce rapport constitue un point de reprise, pas un audit final ni une validation de publication.
 
 ## Base et périmètre
 
@@ -10,7 +10,7 @@ Lecture de la charte, du modèle progressif, de la revue des 70, du plan des 900
 
 La capture éditoriale locale du 13 octobre fournit uniquement les UUID historiques, après vérification SHA-256. Elle n’est pas une photographie actuelle de production. Les 300 fichiers canoniques, les UUID/versions V1-V2 et les données joueurs sont préservés. Aucune connexion Supabase, écriture distante, migration, activation, fusion de PR ou publication Vercel n’a été réalisée pour cette séquence.
 
-## Travail effectivement réalisé
+## Travail effectivement réalisé — séquence 001 (photographie des 138 premières interactions)
 
 | Lot | Périmètre | Interactions |
 | --- | --- | ---: |
@@ -63,10 +63,10 @@ Pas de test PostgreSQL ni de recette navigateur V3 exécuté : aucune nouvelle r
 
 ## Reprise exacte
 
-Lire `PROGRESSION_REFONTE_900.md`, puis sélectionner dans `INVENTAIRE_REFONTE_900.json` les entrées `status: A_EXAMINER`, en commençant par Histoire. Il reste **69 interactions Histoire, puis 693 dans les autres domaines**. Les 14 sujets avancés du brouillon ont une première proposition liée ; les autres interactions de ces connaissances restent à travailler hors des deux sujets Histoire complets.
+État courant généré à partir des lots : **168/900**, 732 restantes, 26 à arbitrer. Il reste **39 interactions Histoire**, puis 693 dans les autres domaines. Les comptes des séquences historiques ci-dessus restent des photographies datées.
 
-Prochain lot suggéré : `empire-mongol-expansion`, `guerre-froide-blocs-crises`, `guerres-religion-france`, `imprimerie-gutenberg-revolution`, `magna-carta-1215`, `mansa-musa-pelerinage-mali`, `mesopotamie-premieres-villes-ecriture`, `monarchie-absolue-louis-xiv`, puis `nalanda-transmission-savoir-asie` et `neolithique-sedentarisation-agriculture` (30 interactions). Les originaux et leurs sources ont été repérés ; **aucune proposition ou vérification factuelle n’est comptée pour ce prochain lot**.
+Sélectionner les entrées `A_EXAMINER` dans `INVENTAIRE_REFONTE_900.json`. Ne pas recommencer les UUID ayant déjà une proposition. Prochain lot proposé dans l’ordre de mission (30 interactions encore non examinées) : `pierre-rosette-hieroglyphes`, `prise-bastille-14-juillet-1789`, `reforme-protestante-1517-luther`, `reforme-protestante-causes`, `renaissance-humanisme-imprimerie`, `republique-romaine-institutions`, `revolution-francaise-1789-causes`, `routes-soie-echanges-eurasiens`, `routes-soie-echanges`, `routes-transsahariennes-echanges`. Les sources et les originaux devront être lus avant de compter ce lot.
 
-Résoudre les recouvrements entre les deux Gutenberg, les deux routes de la soie et les deux Réformes ; ne pas les traiter comme trois formats différents d’un seul fait. Continuer ensuite les sept domaines dans l’ordre de mission. Préparer l’audit final uniquement à 900/900 ; exécuter alors `node scripts/test-culture-g-v3-catalog.mts --complete` et les régressions d’intégration pertinentes.
+Les anciens arbitrages ne sont pas approuvés automatiquement. Les conflits de sources, réponses libres et doublons demeurent à examiner ; toute nouvelle décision doit être tracée explicitement. Résoudre les recouvrements entre les deux Gutenberg, les deux routes de la soie et les deux Réformes par des angles différents ou une correspondance de remplacement.
 
-Toute modification de contenu de production nécessitera un nouveau catalogue immuable et une autorisation distincte. Aucun document de ce dossier ne vaut autorisation de migration ou de publication.
+À 900/900 seulement, préparer le rapport final et exécuter `node scripts/test-culture-g-v3-catalog.mts --complete`. La couverture complète ne vaudra pas approbation humaine ni recette bêta. Aucun accès à Supabase ou Vercel, aucune migration, fusion ou publication n’est autorisé à cette étape.
