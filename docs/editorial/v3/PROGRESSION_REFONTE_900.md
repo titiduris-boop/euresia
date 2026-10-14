@@ -6,7 +6,7 @@ Branche : `content/culture-g-v3-pilote-70` ; [PR #69](https://github.com/titidur
 
 ## Couverture réelle
 
-**627/900 interactions examinées et proposées ; 273 restantes.** Les 900 UUID sont inventoriés, mais l’inventaire seul ne vaut pas examen éditorial. Les références proviennent de Git V2 et d’une capture éditoriale locale vérifiée du 13 octobre (empreinte dans le JSON), sans connexion Supabase. Cette capture ancienne sert aux identités, jamais à publier.
+**657/900 interactions examinées et proposées ; 243 restantes.** Les 900 UUID sont inventoriés, mais l’inventaire seul ne vaut pas examen éditorial. Les références proviennent de Git V2 et d’une capture éditoriale locale vérifiée du 13 octobre (empreinte dans le JSON), sans connexion Supabase. Cette capture ancienne sert aux identités, jamais à publier.
 
 | Domaine | Examinées | Total | Restantes | Connaissances entièrement examinées |
 | --- | ---: | ---: | ---: | ---: |
@@ -14,7 +14,7 @@ Branche : `content/culture-g-v3-pilote-70` ; [PR #69](https://github.com/titidur
 | Géographie | 126 | 126 | 0 | 42/42 |
 | Sciences | 138 | 138 | 0 | 46/46 |
 | Arts & Culture | 132 | 132 | 0 | 44/44 |
-| Politique & Institutions | 72 | 126 | 54 | 22/42 |
+| Politique & Institutions | 102 | 126 | 24 | 33/42 |
 | Économie | 12 | 126 | 114 | 0/42 |
 | Sport | 12 | 117 | 105 | 0/39 |
 
@@ -24,11 +24,11 @@ Pilote d’accueil réexaminé : **70/70**. Pilote avancé lié à un UUID et r�
 
 | Difficulté | 1 | 2 | 3 | 4 | 5 |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Interactions proposées | 70 | 233 | 261 | 58 | 5 |
+| Interactions proposées | 70 | 243 | 273 | 65 | 6 |
 
-Catégories par interaction : A 273, B 269, C 76, D 9. Connaissances concernées : A 182, B 173, C 59, D 3 ; ces ensembles peuvent se recouper et ne s’additionnent pas. Une catégorie D exige une correspondance explicite vers la connaissance de remplacement.
+Catégories par interaction : A 285, B 283, C 77, D 12. Connaissances concernées : A 187, B 181, C 60, D 4 ; ces ensembles peuvent se recouper et ne s’additionnent pas. Une catégorie D exige une correspondance explicite vers la connaissance de remplacement.
 
-**76 propositions à arbitrer** ; 551 à valider humainement. Aucun résultat bêta ni accord V3 n’est enregistré. Les niveaux sont estimés éditorialement, sans imposer la distribution indicative comme quota.
+**80 propositions à arbitrer** ; 577 à valider humainement. Aucun résultat bêta ni accord V3 n’est enregistré. Les niveaux sont estimés éditorialement, sans imposer la distribution indicative comme quota.
 
 ## Vérifications et limites
 
@@ -40,6 +40,6 @@ Les changements de type et niveau restent des propositions : le protocole de rel
 
 ## Reprise
 
-Poursuivre les interactions encore non examinées dans l’ordre de mission, en conservant les 84 pilotes déjà examinés. Première interaction non examinée : `liberte-presse-pluralisme-qcm` (Politique & Institutions). Consulter le rapport de chantier et les fichiers de lots pour les vérifications réellement exécutées.
+Poursuivre les interactions encore non examinées dans l’ordre de mission, en conservant les 84 pilotes déjà examinés. Première interaction non examinée : `referendum-democratie-directe-vrai-faux` (Politique & Institutions). Consulter le rapport de chantier et les fichiers de lots pour les vérifications réellement exécutées.
 
 Ne modifier ni `content/nodes`, ni les versions V1/V2, ni le moteur de progression. Aucune migration, synchronisation, fusion ou publication n’est autorisée.

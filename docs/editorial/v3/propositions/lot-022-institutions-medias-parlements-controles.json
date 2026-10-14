@@ -1,0 +1,1978 @@
+{
+  "schema_version": "v3-editorial-batch-1",
+  "status": "EDITORIAL_DRAFT_NOT_FOR_IMPORT",
+  "source_release": "culture-g-v2-f67f6a8af8591ee4",
+  "entries": [
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "liberte-presse-pluralisme",
+      "interaction_slug": "liberte-presse-pluralisme-qcm",
+      "interaction_id": "6dabf1d6-f2c1-411d-9fb5-c39c126743b1",
+      "base": {
+        "prompt": "Sur un même sujet, plusieurs médias indépendants proposent des points de vue différents. Quel principe cette diversité favorise-t-elle ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La censure"
+            },
+            {
+              "id": "b",
+              "label": "Le monopole éditorial"
+            },
+            {
+              "id": "c",
+              "label": "La propagande unique"
+            },
+            {
+              "id": "d",
+              "label": "Le pluralisme"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "Le pluralisme. Les citoyens peuvent confronter des informations et des opinions plutôt que dépendre d’une seule voix."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "B",
+      "rationale": "Conserver une notion utile à la lecture de l’actualité, avec quatre organisations ou principes médiatiques.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Des médias indépendants présentent des opinions et des sources diverses. Quel principe cette diversité favorise-t-elle ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le pluralisme"
+            },
+            {
+              "id": "b",
+              "label": "Le monopole éditorial"
+            },
+            {
+              "id": "c",
+              "label": "La censure préalable"
+            },
+            {
+              "id": "d",
+              "label": "La centralisation des rédactions"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Le pluralisme. Les citoyens peuvent confronter plusieurs voix plutôt que dépendre d’une source unique."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.unesco.org/fr/media-pluralism-diversity",
+          "claim": "Paysage médiatique libre et indépendant, diversité des opinions et des idées.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Monopole, censure et centralisation ne désignent pas la diversité indépendante décrite."
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "liberte-presse-pluralisme",
+      "interaction_slug": "liberte-presse-pluralisme-reponse-courte",
+      "interaction_id": "42942a22-02aa-4bae-a06f-26742be5026a",
+      "base": {
+        "prompt": "Quel mot désigne la diversité des opinions et des sources dans les médias ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Pluralisme",
+            "le pluralisme",
+            "pluralisme des médias",
+            "pluralisme médiatique"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Le pluralisme. Il dépend notamment de l’indépendance des rédactions et de l’accès à des médias variés."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "B",
+      "rationale": "La liberté de critiquer est déjà traitée dans le pilote ; la réponse libre ne répète plus pluralisme.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel mot désigne le contrôle préalable des publications qui peut aboutir à l’interdiction de certains contenus ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "censure",
+            "la censure",
+            "censure préalable",
+            "la censure préalable"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "La censure. Un contrôle peut empêcher la diffusion d’écrits ou d’autres œuvres."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.cnrtl.fr/lexicographie/censeur",
+          "claim": "Censeur : examine journaux et œuvres avant autorisation de publication ou représentation.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "censure",
+          "censure préalable"
+        ],
+        "reject": [
+          "pluralisme",
+          "droit de réponse",
+          "diffamation"
+        ]
+      }
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "lobbying-representation-interets",
+      "interaction_slug": "lobbying-representation-interets-qcm",
+      "interaction_id": "34a21b30-ee77-41c9-97c4-fe112a536a58",
+      "base": {
+        "prompt": "Une association ou une entreprise présente ses arguments à des élus pour peser sur une loi. Comment appelle-t-on cette activité de représentation d’intérêts ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le lobbying"
+            },
+            {
+              "id": "b",
+              "label": "L’arbitrage"
+            },
+            {
+              "id": "c",
+              "label": "Le scrutin"
+            },
+            {
+              "id": "d",
+              "label": "Le référendum"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Le lobbying. Cette activité vise à influencer la décision publique ; elle ne se confond pas nécessairement avec la corruption."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "A",
+      "rationale": "Conserver l’action concrète en distinguant influence déclarée et avantage indu.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Une association ou une entreprise défend ses arguments auprès d’élus pour influencer une loi. Quelle activité exerce-t-elle ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Un arbitrage"
+            },
+            {
+              "id": "b",
+              "label": "Un dépouillement électoral"
+            },
+            {
+              "id": "c",
+              "label": "Du lobbying"
+            },
+            {
+              "id": "d",
+              "label": "Un contrôle juridictionnel"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Du lobbying, ou représentation d’intérêts. Cette activité ne constitue pas en elle-même de la corruption."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.hatvp.fr/lobbying/",
+          "claim": "Influence de décisions publiques par entreprises, associations ou ONG.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Arbitrage, dépouillement et contrôle par un juge remplissent d’autres fonctions."
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "lobbying-representation-interets",
+      "interaction_slug": "lobbying-representation-interets-vrai-faux",
+      "interaction_id": "f0918888-71ec-4433-822f-cc854bdbe60b",
+      "base": {
+        "prompt": "Une ONG qui défend une cause auprès de décideurs publics peut elle aussi pratiquer le lobbying.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. La représentation d’intérêts ne concerne pas seulement les entreprises ; associations et syndicats peuvent aussi y participer."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "A",
+      "rationale": "Conserver la diversité des acteurs plutôt qu’assimiler le lobbying à une seule catégorie.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Une ONG qui défend une cause auprès de décideurs publics peut exercer une activité de lobbying.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Entreprises, syndicats et associations peuvent aussi représenter des intérêts."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.hatvp.fr/lobbying/",
+          "claim": "Profils variés des représentants d’intérêts, dont ONG et syndicats.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "lobbying-representation-interets",
+      "interaction_slug": "lobbying-representation-interets-reponse-courte",
+      "interaction_id": "b6877914-309f-475e-adc7-4965eb81fe4e",
+      "base": {
+        "prompt": "La HATVP tient un répertoire des représentants d’intérêts. Quel mot anglais désigne couramment leur activité d’influence des décisions publiques ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Lobbying",
+            "le lobbying",
+            "lobbyisme"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Le lobbying. Le registre vise à rendre plus visibles les intérêts défendus et les actions menées."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "B",
+      "rationale": "La seconde demande de lobbying devient une information pratique sur sa transparence.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quelle autorité française tient le répertoire des représentants d’intérêts, consultable par le public ?",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "HATVP",
+            "la HATVP",
+            "Haute Autorité pour la transparence de la vie publique",
+            "la Haute Autorité pour la transparence de la vie publique"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "La HATVP, Haute Autorité pour la transparence de la vie publique. Le répertoire rend visibles des activités de représentation d’intérêts."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.hatvp.fr/le-repertoire/",
+          "claim": "Répertoire public sur le site de la HATVP.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "HATVP",
+          "Haute Autorité pour la transparence de la vie publique"
+        ],
+        "reject": [
+          "CNIL",
+          "ARCOM",
+          "Cour des comptes"
+        ]
+      }
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "mediation-arbitrage-justice",
+      "interaction_slug": "mediation-arbitrage-justice-qcm",
+      "interaction_id": "4409cd22-80b7-48b2-a9e8-75166db21da3",
+      "base": {
+        "prompt": "Deux personnes en conflit demandent à un tiers de les aider à trouver un accord, sans lui confier le pouvoir de trancher. Quelle démarche choisissent-elles ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "L’arbitrage"
+            },
+            {
+              "id": "b",
+              "label": "La médiation"
+            },
+            {
+              "id": "c",
+              "label": "Le jugement pénal"
+            },
+            {
+              "id": "d",
+              "label": "L’appel"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "La médiation. Le médiateur facilite les échanges ; un arbitre, lui, rend une décision dans le cadre convenu."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "A",
+      "rationale": "Un exemple de vie quotidienne conserve la différence entre aider et décider.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Des voisins choisissent un tiers pour les aider à trouver un accord, sans lui donner le pouvoir de trancher. Quelle démarche choisissent-ils ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "L’arbitrage"
+            },
+            {
+              "id": "b",
+              "label": "La médiation"
+            },
+            {
+              "id": "c",
+              "label": "L’appel d’un jugement"
+            },
+            {
+              "id": "d",
+              "label": "La poursuite pénale"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "La médiation. Le tiers facilite la recherche d’un accord accepté par les personnes en conflit."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1732",
+          "claim": "Médiateur choisi par les parties, solution amiable et éventuel accord.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Arbitrage tranche ; appel et poursuite pénale ne sont pas cette démarche amiable."
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "mediation-arbitrage-justice",
+      "interaction_slug": "mediation-arbitrage-justice-vrai-faux",
+      "interaction_id": "48dbfacf-b0d7-4395-9cf8-3ea3f1d9a1bc",
+      "base": {
+        "prompt": "Dans une médiation, ce sont les parties qui trouvent et acceptent l’accord, avec l’aide du médiateur.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le tiers accompagne la recherche d’une solution ; il ne rend pas une sentence arbitrale."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "A",
+      "rationale": "Conserver le consentement tout en précisant que le tiers peut faire des propositions.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "En médiation, le médiateur peut proposer une solution, mais les parties doivent l’accepter pour conclure un accord.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le médiateur ne remplace pas leur consentement par une décision imposée."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1732",
+          "claim": "Proposition de solution par le médiateur ; à défaut d’accord, recours possible au juge.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "mediation-arbitrage-justice",
+      "interaction_slug": "mediation-arbitrage-justice-reponse-courte",
+      "interaction_id": "4720ff17-8fb8-4910-8d8d-a4199af5e67c",
+      "base": {
+        "prompt": "Un médiateur aide des voisins à résoudre leur désaccord. Quel nom porte cette démarche amiable ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Médiation",
+            "la médiation"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "La médiation. Elle peut éviter un procès ou intervenir pendant une procédure."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "B",
+      "rationale": "La réponse libre explore l’autre mode de règlement au lieu de redemander médiation.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Deux entreprises confient par convention à un tiers privé le pouvoir de trancher leur litige. Quelle procédure choisissent-elles ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "arbitrage",
+            "un arbitrage",
+            "l’arbitrage",
+            "procédure arbitrale",
+            "une procédure arbitrale"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "L’arbitrage. L’arbitre rend une décision, contrairement au médiateur qui accompagne un accord."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.justice.fr/fiche/arbitrage",
+          "claim": "Convention d’arbitrage : engagement à recourir à l’arbitrage pour trancher le litige.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "arbitrage",
+          "procédure arbitrale"
+        ],
+        "reject": [
+          "médiation",
+          "conciliation",
+          "négociation"
+        ]
+      }
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "motion-censure-assemblee-nationale",
+      "interaction_slug": "motion-censure-chambre-qcm",
+      "interaction_id": "fc66f947-cd71-49f6-9b3c-3114eb8277ed",
+      "base": {
+        "prompt": "En France, quelle chambre du Parlement peut faire tomber le Gouvernement en adoptant une motion de censure ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "L’Assemblée nationale"
+            },
+            {
+              "id": "b",
+              "label": "Le Sénat"
+            },
+            {
+              "id": "c",
+              "label": "Le Conseil constitutionnel"
+            },
+            {
+              "id": "d",
+              "label": "Le Conseil économique, social et environnemental"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "L’Assemblée nationale. Si la motion est adoptée, le Premier ministre doit remettre la démission du Gouvernement."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "B",
+      "rationale": "La chambre compétente est déjà ciblée ailleurs ; tester l’effet du vote apporte un autre angle.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Que doit faire le Premier ministre français lorsqu’une motion de censure est adoptée ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Demander un avis à la Cour de cassation"
+            },
+            {
+              "id": "b",
+              "label": "Dissoudre le Sénat"
+            },
+            {
+              "id": "c",
+              "label": "Présenter la démission du Gouvernement"
+            },
+            {
+              "id": "d",
+              "label": "Organiser directement une élection présidentielle"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Présenter la démission du Gouvernement. La censure engage la responsabilité politique collective de celui-ci."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.assemblee-nationale.fr/dyn/synthese/fonctionnement-assemblee-nationale/evaluation-politiques-publiques-controle-gouvernement/la-mise-en-cause-de-la-responsabilite-du-gouvernement",
+          "claim": "Article 50 : remise de la démission du Gouvernement en cas d’adoption de la censure.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Avis judiciaire, dissolution du Sénat et élection présidentielle ne sont pas les suites constitutionnelles obligatoires."
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "motion-censure-assemblee-nationale",
+      "interaction_slug": "motion-censure-majorite-vf",
+      "interaction_id": "03683233-030a-4ba7-ac6b-f57b1363733f",
+      "base": {
+        "prompt": "Pour adopter une motion de censure ordinaire, il faut les voix de la majorité des membres de l’Assemblée nationale, pas simplement de la majorité des votants.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Seuls les votes favorables à la censure sont comptés ; le seuil dépend de l’effectif composant l’Assemblée."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "A",
+      "rationale": "Conserver la distinction entre membres et votants, sans chiffrer un effectif susceptible de vacances de sièges.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Une motion de censure ordinaire doit réunir la majorité des membres composant l’Assemblée nationale.",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Seuls les votes favorables sont comptés ; l’abstention ne réduit pas le seuil à atteindre."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.assemblee-nationale.fr/dyn/synthese/fonctionnement-assemblee-nationale/evaluation-politiques-publiques-controle-gouvernement/la-mise-en-cause-de-la-responsabilite-du-gouvernement",
+          "claim": "Majorité absolue des membres composant l’Assemblée.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "motion-censure-assemblee-nationale",
+      "interaction_slug": "motion-censure-delai-short",
+      "interaction_id": "6620b139-534b-4f11-8e62-939e99de129a",
+      "base": {
+        "prompt": "Une motion de censure ordinaire est déposée. Quel délai minimal, en heures, doit s’écouler avant le vote ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "48",
+            "48 heures",
+            "quarante-huit heures",
+            "quarante huit heures"
+          ]
+        },
+        "explanation": "48 heures. Ce délai est fixé par l’article 49 de la Constitution."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "A",
+      "rationale": "Conserver un mécanisme avancé avec unité claire et variantes numériques réellement équivalentes.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Après le dépôt d’une motion de censure ordinaire, quel délai minimal, en heures, précède son vote ?",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "48",
+            "48 heures",
+            "quarante-huit",
+            "quarante huit",
+            "quarante-huit heures",
+            "quarante huit heures"
+          ],
+          "answer_kind": "number"
+        },
+        "explanation": "48 heures. Ce temps minimal empêche un vote immédiatement après le dépôt."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.assemblee-nationale.fr/dyn/synthese/fonctionnement-assemblee-nationale/evaluation-politiques-publiques-controle-gouvernement/la-mise-en-cause-de-la-responsabilite-du-gouvernement",
+          "claim": "Délai minimal de quarante-huit heures.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "48",
+          "48 heures",
+          "quarante-huit heures"
+        ],
+        "reject": [
+          "24",
+          "72",
+          "48 minutes"
+        ]
+      }
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "navette-parlementaire",
+      "interaction_slug": "navette-chambres-qcm",
+      "interaction_id": "0b5ff6bf-10ee-4210-8284-e6774494b824",
+      "base": {
+        "prompt": "Un projet de loi fait des allers-retours dans le Parlement français. Entre quelles assemblées voyage-t-il ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "L’Assemblée nationale et le Sénat"
+            },
+            {
+              "id": "b",
+              "label": "L’Assemblée nationale et le Conseil constitutionnel"
+            },
+            {
+              "id": "c",
+              "label": "Le Sénat et le Conseil d’État"
+            },
+            {
+              "id": "d",
+              "label": "Le Parlement européen et le Sénat"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "L’Assemblée nationale et le Sénat. Chacune peut modifier le texte : ces échanges forment la navette parlementaire."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "B",
+      "rationale": "La composition du Parlement est déjà couverte ; tester l’objectif des échanges.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "En France, que cherche la navette parlementaire entre l’Assemblée nationale et le Sénat ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "L’adoption d’un même texte par les deux chambres"
+            },
+            {
+              "id": "b",
+              "label": "Le transfert du texte à un tribunal pénal"
+            },
+            {
+              "id": "c",
+              "label": "La suppression de tout examen en commission"
+            },
+            {
+              "id": "d",
+              "label": "La nomination d’un nouveau gouvernement"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "L’adoption d’un même texte. Chaque chambre peut examiner et modifier les dispositions encore en discussion."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.assemblee-nationale.fr/dyn/synthese/fonctionnement-assemblee-nationale/travail-legislatif/la-procedure-legislative",
+          "claim": "Examen successif en vue d’un texte identique.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Trois autres actes ou effets institutionnels, sans rapport avec l’objectif de la navette."
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "navette-parlementaire",
+      "interaction_slug": "navette-texte-identique-vf",
+      "interaction_id": "6a0932b7-a53d-4c46-88e9-14b3deb02f37",
+      "base": {
+        "prompt": "Si l’Assemblée nationale et le Sénat votent exactement le même texte, la navette ordinaire est terminée.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. En cas de désaccord, d’autres mécanismes existent, dont la commission mixte paritaire et, sous conditions, le dernier mot de l’Assemblée nationale."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "A",
+      "rationale": "La délimitation des dispositions encore discutées complète l’objectif général et l’organe de conciliation.",
+      "difficulty_rationale": "Comprendre la progression de l’examen législatif, au-delà du nom des deux chambres.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Dans la navette ordinaire, les dispositions déjà adoptées à l’identique ne restent en principe plus en discussion.",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les lectures suivantes portent sur les dispositions qui divisent encore les chambres, selon les règles de recevabilité."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.assemblee-nationale.fr/dyn/synthese/fonctionnement-assemblee-nationale/travail-legislatif/la-procedure-legislative",
+          "claim": "Pendant la navette, seuls demeurent en discussion les articles non adoptés dans les mêmes termes.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "navette-parlementaire",
+      "interaction_slug": "navette-nom-short",
+      "interaction_id": "b3bef7a4-89ec-4752-9192-195885264d02",
+      "base": {
+        "prompt": "Comment appelle-t-on le va-et-vient d’un texte de loi entre les deux chambres françaises ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "navette parlementaire",
+            "la navette parlementaire",
+            "navette"
+          ]
+        },
+        "explanation": "La navette parlementaire. Son but est de rapprocher les versions examinées par les deux assemblées."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "B",
+      "rationale": "Introduire un organe de conciliation plutôt que redemander navette déjà donné dans les énoncés.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel groupe réunissant sept députés et sept sénateurs cherche un compromis sur un texte de loi en désaccord ?",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "commission mixte paritaire",
+            "la commission mixte paritaire",
+            "CMP",
+            "une commission mixte paritaire"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "La commission mixte paritaire, ou CMP. Elle tente d’élaborer un texte commun aux deux chambres."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.assemblee-nationale.fr/dyn/synthese/fonctionnement-assemblee-nationale/travail-legislatif/la-procedure-legislative",
+          "claim": "CMP composée de sept députés et sept sénateurs, texte de compromis.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "CMP",
+          "commission mixte paritaire"
+        ],
+        "reject": [
+          "Conférence des présidents",
+          "Conseil constitutionnel",
+          "Conseil des ministres"
+        ]
+      }
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "parlement-bicamerisme",
+      "interaction_slug": "parlement-bicamerisme-qcm",
+      "interaction_id": "2a68c6c1-7fbe-4eda-a76f-8be54d5ec555",
+      "base": {
+        "prompt": "Au Royaume-Uni, les Communes et les Lords forment deux chambres. Quel mot désigne cette organisation du Parlement ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le monocamérisme"
+            },
+            {
+              "id": "b",
+              "label": "L’unicamérisme"
+            },
+            {
+              "id": "c",
+              "label": "Le bicamérisme"
+            },
+            {
+              "id": "d",
+              "label": "Le présidentialisme"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Le bicamérisme. Il signifie que le Parlement comporte deux chambres, dont les pouvoirs peuvent être différents."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "B",
+      "rationale": "Une notion comparative simple, sans assimiler bicamérisme et forme de l’État.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Un Parlement comprend deux chambres. Quel terme décrit cette organisation ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le fédéralisme"
+            },
+            {
+              "id": "b",
+              "label": "Le présidentialisme"
+            },
+            {
+              "id": "c",
+              "label": "Le monocamérisme"
+            },
+            {
+              "id": "d",
+              "label": "Le bicamérisme"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "Le bicamérisme. Il décrit le nombre de chambres, sans dire à lui seul comment leurs pouvoirs sont répartis."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.assemblee-nationale.fr/dyn/synthese/assemblee-nationale-generalites/l-assemblee-nationale-et-le-senat-caracteres-generaux-du-parlement",
+          "claim": "Parlement bicaméral : deux assemblées.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Fédéralisme et présidentialisme décrivent d’autres dimensions ; monocamérisme signifie une chambre."
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "parlement-bicamerisme",
+      "interaction_slug": "parlement-bicamerisme-vrai-faux",
+      "interaction_id": "379e5729-15a9-476f-9bb3-0176bf86587e",
+      "base": {
+        "prompt": "Le Parlement français, composé de l’Assemblée nationale et du Sénat, est un parlement bicaméral.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Il comprend deux chambres ; cela ne signifie pas qu’elles disposent de pouvoirs identiques dans toutes les procédures."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "B",
+      "rationale": "La répartition des pouvoirs remplace une deuxième demande du nombre de chambres.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Dans un Parlement à deux chambres, celles-ci peuvent disposer de pouvoirs différents.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. En France, par exemple, l’Assemblée nationale a certaines prérogatives que le Sénat n’a pas."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.assemblee-nationale.fr/dyn/synthese/assemblee-nationale-generalites/l-assemblee-nationale-et-le-senat-caracteres-generaux-du-parlement",
+          "claim": "Bicamérisme français inégalitaire et compétences distinctes.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "parlement-bicamerisme",
+      "interaction_slug": "parlement-bicamerisme-reponse-courte",
+      "interaction_id": "d8655219-bbec-473c-8266-1d2a4a38de8a",
+      "base": {
+        "prompt": "Aux États-Unis, le Congrès comprend une Chambre des représentants et un Sénat. Quel terme désigne le fait d’avoir deux chambres ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Bicamérisme",
+            "le bicamérisme",
+            "bicaméralisme"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Le bicamérisme. Le terme décrit leur nombre, et non à lui seul le régime politique."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "B",
+      "rationale": "Une institution étrangère complète définition et répartition, au lieu d’un troisième bicamérisme.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel nom porte le Parlement fédéral des États-Unis, formé du Sénat et de la Chambre des représentants ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Congrès",
+            "le Congrès",
+            "Congrès des États-Unis",
+            "Congress",
+            "US Congress"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Le Congrès. Ses deux chambres constituent le pouvoir législatif fédéral américain."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.usa.gov/branches-of-government",
+          "claim": "Branche législative : Congress, Senate et House of Representatives.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Congrès",
+          "Congress",
+          "US Congress"
+        ],
+        "reject": [
+          "Maison-Blanche",
+          "Cour suprême",
+          "Cabinet"
+        ]
+      }
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "parlement-europeen-election-directe",
+      "interaction_slug": "parlement-europeen-election-directe-vf",
+      "interaction_id": "f490ef1e-7127-474f-a7ad-4560914d7a27",
+      "base": {
+        "prompt": "Les premières élections du Parlement européen au suffrage universel direct remontent à 1979.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Avant cette date, ses membres étaient désignés par les parlements nationaux."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "A",
+      "rationale": "Conserver une étape majeure de l’intégration européenne, distincte du choix de l’institution dans le pilote.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Les premières élections du Parlement européen au suffrage universel direct ont lieu en 1979.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Ce scrutin donne aux citoyens un choix direct de leurs députés européens."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://european-union.europa.eu/institutions-law-budget/institutions-and-bodies/search-all-eu-institutions-and-bodies/european-parliament_en",
+          "claim": "Premières élections directes en 1979.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "parlement-europeen-election-directe",
+      "interaction_slug": "parlement-europeen-election-directe-short",
+      "interaction_id": "a2deefa2-e4c9-4a14-b740-fe1290e3b1fd",
+      "base": {
+        "prompt": "Sauf situation exceptionnelle, les électeurs retrouvent les urnes pour les élections européennes tous les combien d’années ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "5",
+            "cinq",
+            "5 ans",
+            "cinq ans",
+            "5 années",
+            "cinq années",
+            "tous les cinq ans",
+            "tous les 5 ans"
+          ]
+        },
+        "explanation": "Tous les cinq ans. C’est la durée du mandat ordinaire des députés européens."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "A",
+      "rationale": "Conserver un rythme de vie civique et accepter le nombre sans unité.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quelle est la durée ordinaire, en années, du mandat d’un député européen ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "5",
+            "cinq",
+            "5 ans",
+            "cinq ans",
+            "5 années",
+            "cinq années"
+          ],
+          "answer_kind": "number"
+        },
+        "explanation": "Cinq ans. Les élections européennes renouvellent normalement le Parlement selon ce rythme."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://elections.europa.eu/fr/how-elections-work/",
+          "claim": "Élections européennes tous les cinq ans.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "5",
+          "cinq",
+          "5 ans"
+        ],
+        "reject": [
+          "4",
+          "6",
+          "5 mois"
+        ]
+      }
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "parlement-francais-deux-chambres",
+      "interaction_slug": "parlement-francais-deux-chambres-vf",
+      "interaction_id": "c524fa69-38bb-4d72-b115-bb17a8cf74be",
+      "base": {
+        "prompt": "Les Français élisent directement à la fois les députés et les sénateurs.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Les députés sont élus directement ; les sénateurs sont élus par un collège de grands électeurs."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "A",
+      "rationale": "Préciser la différence de mode de désignation sans la réduire à une double affirmation piégeuse.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "En France, les députés sont élus directement par les électeurs, tandis que les sénateurs sont élus au suffrage indirect.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le Sénat est choisi par un collège de grands électeurs, composé principalement d’élus locaux."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.assemblee-nationale.fr/dyn/synthese/assemblee-nationale-generalites/l-assemblee-nationale-et-le-senat-caracteres-generaux-du-parlement",
+          "claim": "Députés au suffrage direct ; Sénat au suffrage indirect et grands électeurs.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "parlement-francais-deux-chambres",
+      "interaction_slug": "parlement-francais-deux-chambres-short",
+      "interaction_id": "e9e94cfe-693f-40f2-a0a2-9e31613deb2d",
+      "base": {
+        "prompt": "Quelle chambre du Parlement représente les collectivités territoriales, selon la Constitution française ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Sénat",
+            "le Sénat"
+          ]
+        },
+        "explanation": "Le Sénat. Son élection est indirecte, avec un collège composé majoritairement d’élus locaux."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "A",
+      "rationale": "Conserver une fonction spécifique, distincte des deux noms déjà demandés dans le pilote.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quelle chambre du Parlement français représente constitutionnellement les collectivités territoriales ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Sénat",
+            "le Sénat"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Le Sénat. Cette fonction explique notamment le rôle des élus locaux dans sa désignation."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.assemblee-nationale.fr/dyn/synthese/assemblee-nationale-generalites/l-assemblee-nationale-et-le-senat-caracteres-generaux-du-parlement",
+          "claim": "Sénat chargé de représenter les collectivités territoriales.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Sénat",
+          "le Sénat"
+        ],
+        "reject": [
+          "Assemblée nationale",
+          "Conseil économique social et environnemental",
+          "Congrès"
+        ]
+      }
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "partis-politiques-fonctions",
+      "interaction_slug": "partis-politiques-fonctions-qcm",
+      "interaction_id": "400063a7-8678-4860-ba60-d5d6923d4470",
+      "base": {
+        "prompt": "Une organisation rassemble des militants autour d’un programme et présente des candidats pour exercer le pouvoir. De quoi s’agit-il ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "D’un tribunal"
+            },
+            {
+              "id": "b",
+              "label": "D’une ambassade"
+            },
+            {
+              "id": "c",
+              "label": "D’une banque centrale"
+            },
+            {
+              "id": "d",
+              "label": "D’un parti politique"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "D’un parti politique. Il organise la participation à la compétition électorale et coordonne souvent l’action de ses élus."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "B",
+      "rationale": "Conserver une organisation civique reconnaissable avec un voisin professionnel plus plausible.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Une organisation réunit des militants autour d’un programme et présente des candidats pour exercer le pouvoir. De quoi s’agit-il ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "D’une chambre professionnelle"
+            },
+            {
+              "id": "b",
+              "label": "D’un parti politique"
+            },
+            {
+              "id": "c",
+              "label": "D’un tribunal"
+            },
+            {
+              "id": "d",
+              "label": "D’une ambassade"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "D’un parti politique. Il participe à la compétition électorale et à l’organisation du débat public."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356/",
+          "claim": "Article 4 : partis concourant à l’expression du suffrage.",
+          "access": "ACCES_REFUSE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Ouverture de la référence Légifrance refusée (403). Compléter par une page officielle accessible sur les fonctions des partis avant validation."
+      ],
+      "status": "A_ARBITRER",
+      "distractor_review": "Organisation professionnelle, juridiction et représentation diplomatique n’ont pas cette fonction de conquête électorale."
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "partis-politiques-fonctions",
+      "interaction_slug": "partis-politiques-fonctions-vrai-faux",
+      "interaction_id": "0ee78734-1716-4b65-b547-fda9e8cd7bcc",
+      "base": {
+        "prompt": "Présenter ou soutenir des candidats aux élections fait partie des activités des partis politiques.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Ils élaborent aussi des programmes et animent le débat public ; tous les candidats n’appartiennent pas pour autant à un parti."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "B",
+      "rationale": "Explorer une limite de leur rôle plutôt que répéter qu’ils présentent des candidats.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Une candidature à une élection française peut être indépendante de tout parti politique.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le rôle des partis n’interdit pas les candidatures sans étiquette, sous les conditions de l’élection concernée."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.vie-publique.fr/files/rapport/pdf/154000692.pdf",
+          "claim": "Rapport parlementaire : candidatures spontanées sans étiquette et sans investiture.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "partis-politiques-fonctions",
+      "interaction_slug": "partis-politiques-fonctions-reponse-courte",
+      "interaction_id": "ee78bcfe-d318-4d79-96bb-f4a721c9e9c3",
+      "base": {
+        "prompt": "Quel type d’organisation peut réunir des adhérents, organiser des investitures et défendre un programme électoral ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Parti politique",
+            "un parti politique",
+            "parti",
+            "un parti"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Un parti politique. Il se distingue d’un syndicat, dont le rôle principal est la défense d’intérêts professionnels."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "B",
+      "rationale": "Apprendre un mot de l’actualité électorale plutôt que demander une troisième fois parti politique.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel mot désigne le soutien officiel d’un parti accordé à un candidat pour une élection ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "investiture",
+            "l’investiture",
+            "une investiture",
+            "investiture électorale"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "L’investiture. Elle désigne le choix ou le soutien officiel du candidat par le parti."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.vie-publique.fr/files/rapport/pdf/154000184.pdf",
+          "claim": "Rapport du Conseil d’État : investiture et candidat qu’un parti entend présenter.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "investiture",
+          "une investiture",
+          "investiture électorale"
+        ],
+        "reject": [
+          "élection",
+          "scrutin",
+          "dépouillement"
+        ]
+      }
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "premier-ministre-dirige-action-gouvernement",
+      "interaction_slug": "article21-dirige-gouvernement-qcm",
+      "interaction_id": "e44c85f9-9292-4776-8322-7b9f93a568e1",
+      "base": {
+        "prompt": "La Constitution française confie à une personne la direction de l’action du Gouvernement. Qui est-ce ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le Premier ministre"
+            },
+            {
+              "id": "b",
+              "label": "Le Président de la République"
+            },
+            {
+              "id": "c",
+              "label": "Le président de l’Assemblée nationale"
+            },
+            {
+              "id": "d",
+              "label": "Le président du Sénat"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Le Premier ministre. L’article 21 définit cette responsabilité, distincte des attributions du Président."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "D",
+      "rationale": "Une institution internationale concrète remplace la question répétée sur le Premier ministre.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quels trois groupes participent au fonctionnement tripartite de l’Organisation internationale du travail ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Gouvernements, armées et banques centrales"
+            },
+            {
+              "id": "b",
+              "label": "Juges, diplomates et chefs religieux"
+            },
+            {
+              "id": "c",
+              "label": "Gouvernements, employeurs et travailleurs"
+            },
+            {
+              "id": "d",
+              "label": "Entreprises, consommateurs et actionnaires"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Gouvernements, employeurs et travailleurs. Cette structure fait dialoguer les trois acteurs du monde du travail."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.ilo.org/about-ilo",
+          "claim": "Seule agence onusienne tripartite ; gouvernements, employeurs et travailleurs.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Remplacement de connaissance proposé, non approuvé ; créer une correspondance versionnée sans transférer les maîtrises de l’ancienne fiche."
+      ],
+      "status": "A_ARBITRER",
+      "distractor_review": "Trois autres combinaisons d’acteurs réels, sans correspondre à la structure de l’OIT.",
+      "replacement": {
+        "title": "L’Organisation internationale du travail et le tripartisme",
+        "proposed_node_slug": "organisation-internationale-travail-tripartisme",
+        "mapping_reason": "La direction du Gouvernement par le Premier ministre est déjà revue dans chef-etat-chef-gouvernement. Remplacer cette fiche redondante par une institution mondiale distincte, sans transfert automatique des acquis historiques."
+      }
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "premier-ministre-dirige-action-gouvernement",
+      "interaction_slug": "article21-execution-lois-vf",
+      "interaction_id": "7030240e-ddaf-40c3-b726-b10aaae5c1ec",
+      "base": {
+        "prompt": "Veiller à l’exécution des lois fait partie des responsabilités constitutionnelles du Premier ministre.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. L’article 21 lui confie cette mission et, sous réserve des compétences du Président, le pouvoir réglementaire."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "D",
+      "rationale": "L’histoire de l’institution complète sa structure sans reprendre les compétences du Premier ministre.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "L’Organisation internationale du travail existe depuis 1919, donc avant la création de l’ONU.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Elle naît après la Première Guerre mondiale, avant de rejoindre le système des Nations unies."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.ilo.org/about-ilo",
+          "claim": "L’OIT rassemble ses acteurs depuis 1919 ; origine après la Première Guerre mondiale.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Remplacement de connaissance proposé, non approuvé ; créer une correspondance versionnée sans transférer les maîtrises de l’ancienne fiche."
+      ],
+      "status": "A_ARBITRER",
+      "replacement": {
+        "title": "L’Organisation internationale du travail et le tripartisme",
+        "proposed_node_slug": "organisation-internationale-travail-tripartisme",
+        "mapping_reason": "La direction du Gouvernement par le Premier ministre est déjà revue dans chef-etat-chef-gouvernement. Remplacer cette fiche redondante par une institution mondiale distincte, sans transfert automatique des acquis historiques."
+      }
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "premier-ministre-dirige-action-gouvernement",
+      "interaction_slug": "article21-numero-short",
+      "interaction_id": "0401d8c7-9a91-4f92-8bdd-8f5e99569ba5",
+      "base": {
+        "prompt": "L’article 20 décrit le rôle du Gouvernement. Quel article suivant précise que le Premier ministre dirige son action ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "21",
+            "article 21",
+            "l'article 21",
+            "l article 21"
+          ]
+        },
+        "explanation": "L’article 21. Il définit plusieurs de ses responsabilités, dont l’exécution des lois."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "D",
+      "rationale": "Une localisation culturelle remplace un autre numéro d’article déjà donné par la question.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Dans quelle ville suisse se trouve le siège de l’Organisation internationale du travail ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Genève",
+            "Geneve",
+            "Geneva"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Genève. La ville accueille le siège de nombreuses organisations internationales, dont l’OIT."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.ilo.org/regions-and-countries/europe-and-central-asia/switzerland",
+          "claim": "Siège de l’OIT à Genève.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Remplacement de connaissance proposé, non approuvé ; créer une correspondance versionnée sans transférer les maîtrises de l’ancienne fiche."
+      ],
+      "status": "A_ARBITRER",
+      "grading_examples": {
+        "accept": [
+          "Genève",
+          "Geneve",
+          "Geneva"
+        ],
+        "reject": [
+          "Lausanne",
+          "Zurich",
+          "New York"
+        ]
+      },
+      "replacement": {
+        "title": "L’Organisation internationale du travail et le tripartisme",
+        "proposed_node_slug": "organisation-internationale-travail-tripartisme",
+        "mapping_reason": "La direction du Gouvernement par le Premier ministre est déjà revue dans chef-etat-chef-gouvernement. Remplacer cette fiche redondante par une institution mondiale distincte, sans transfert automatique des acquis historiques."
+      }
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "qpc-article-61-1",
+      "interaction_slug": "qpc-objet-qcm",
+      "interaction_id": "a5728a9d-af64-46ec-b295-b19cbc7864cf",
+      "base": {
+        "prompt": "Lors d’un procès, une personne estime qu’une loi porte atteinte à ses droits constitutionnels. Que peut-elle contester par une QPC ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Une disposition législative portant atteinte aux droits et libertés constitutionnels"
+            },
+            {
+              "id": "b",
+              "label": "Une décision de justice simplement jugée injuste"
+            },
+            {
+              "id": "c",
+              "label": "N’importe quel arrêté municipal directement devant le Conseil constitutionnel"
+            },
+            {
+              "id": "d",
+              "label": "Toute modification de la Constitution"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Une disposition législative portant atteinte aux droits et libertés garantis par la Constitution. La QPC permet de contrôler une loi déjà en vigueur."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "A",
+      "rationale": "Conserver la cible du recours avec des distinctions institutionnelles précises.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Dans un procès, que permet de contester une question prioritaire de constitutionnalité ?",
+        "difficulty": 4,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Une disposition législative portant atteinte à des droits constitutionnels"
+            },
+            {
+              "id": "b",
+              "label": "La seule appréciation des preuves par un juge"
+            },
+            {
+              "id": "c",
+              "label": "La composition politique du Gouvernement"
+            },
+            {
+              "id": "d",
+              "label": "Une révision de la Constitution comme une loi ordinaire"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Une disposition législative. La QPC porte sur les droits et libertés garantis par la Constitution."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://qpc360.conseil-constitutionnel.fr/qpc-textes-applicables-et-premieres-decisions",
+          "claim": "Contestation d’une disposition législative applicable au litige au regard des droits et libertés constitutionnels.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Appréciation des preuves, composition du Gouvernement et pouvoir constituant ne sont pas l’objet de cette voie de contrôle."
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "qpc-article-61-1",
+      "interaction_slug": "qpc-proces-vf",
+      "interaction_id": "0410e641-b41a-4da9-ae52-2abaa294aa17",
+      "base": {
+        "prompt": "Une personne peut soulever une QPC dans le cadre d’une affaire en cours devant un tribunal.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. La demande passe par un filtrage avant une éventuelle transmission au Conseil constitutionnel ; ce n’est pas une saisine directe par le justiciable."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "C",
+      "rationale": "Conserver un défi Expert sur la portée d’une décision et le changement de contexte, sans prétendre que toute évolution suffit.",
+      "difficulty_rationale": "Distinction spécialisée entre autorité d’une décision antérieure, motifs/dispositif et exception liée à un changement pertinent de circonstances.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Une disposition déjà déclarée conforme dans les motifs et le dispositif d’une décision constitutionnelle peut être réexaminée en QPC si un changement de circonstances pertinent le justifie.",
+        "difficulty": 5,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le changement de circonstances constitue une exception à l’obstacle d’une déclaration de conformité antérieure ; les autres conditions de la QPC restent à vérifier."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://qpc360.conseil-constitutionnel.fr/chose-jugee-dans-motifs-et-dispositif-qpc",
+          "claim": "Condition : pas déjà déclarée conforme dans les motifs et le dispositif, sauf changement des circonstances.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Niveau Expert proposé ; formulation longue à éprouver en bêta et validation juridique humaine encore requises."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "qpc-article-61-1",
+      "interaction_slug": "qpc-cours-filtre-short",
+      "interaction_id": "ba5ba98f-31a1-4828-86d2-156de0bb4191",
+      "base": {
+        "prompt": "Une QPC doit passer par l’une de deux hautes juridictions avant d’arriver au Conseil constitutionnel. Lesquelles ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Conseil d'État et Cour de cassation",
+            "Cour de cassation et Conseil d'État",
+            "le Conseil d’État et la Cour de cassation",
+            "la Cour de cassation et le Conseil d’État"
+          ]
+        },
+        "explanation": "Le Conseil d’État et la Cour de cassation. Ils assurent le filtrage dans leurs ordres de juridiction respectifs."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "B",
+      "rationale": "Le QCM évite une réponse libre exigeant deux noms alors qu’un dossier suit l’une des deux voies, pas les deux successivement.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Selon l’ordre de juridiction, quelle haute juridiction filtre une QPC avant son éventuel renvoi au Conseil constitutionnel ?",
+        "difficulty": 4,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La Cour des comptes ou le Conseil supérieur de la magistrature"
+            },
+            {
+              "id": "b",
+              "label": "Le Conseil d’État ou la Cour de cassation"
+            },
+            {
+              "id": "c",
+              "label": "La Cour européenne des droits de l’homme ou la Cour de justice de l’UE"
+            },
+            {
+              "id": "d",
+              "label": "Le Conseil des ministres ou le Sénat"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Le Conseil d’État ou la Cour de cassation. Chacune intervient dans son ordre de juridiction."
+      },
+      "changes": {
+        "type": true,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://qpc360.conseil-constitutionnel.fr/qpc-textes-applicables-et-premieres-decisions",
+          "claim": "Filtrage par les hautes juridictions des ordres administratif et judiciaire.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Changement de format proposé seulement dans le brouillon V3 ; aucune interaction canonique modifiée."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Trois couples d’institutions distinctes du filtre prévu pour la QPC."
+    }
+  ]
+}

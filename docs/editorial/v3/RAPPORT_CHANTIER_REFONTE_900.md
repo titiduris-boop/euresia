@@ -1,6 +1,6 @@
 # Culture G V3 — Rapport de chantier, première séquence
 
-14 octobre 2026. **Chantier incomplet : 627/900 interactions examinées, 273 restantes.** Ce rapport constitue un point de reprise, pas un audit final ni une validation de publication.
+14 octobre 2026. **Chantier incomplet : 657/900 interactions examinées, 243 restantes.** Ce rapport constitue un point de reprise, pas un audit final ni une validation de publication.
 
 ## Base et périmètre
 
@@ -145,11 +145,17 @@ Une proposition de remplacement complet vise `droits-fondamentaux-conventions`, 
 
 UNICEF, Transparency International, Conseil de l’Europe, Cornell, ONU, Bundestag et Assemblée nationale documentent les passages concernés ; les accès partiels ou refusés sont distingués. Restent notamment à étayer le statut détaillé de la DUDH et le cas précis du refus de permis ; l’angle électoral de la réponse courte sur la démocratie conserve une réserve de recouvrement. Les variantes, dont les âges avec ou sans unité, passent le correcteur réel. Tests V3, qualité V2 et espaces Git réussis après ce lot ; les 20 arbitrages initiaux restent ouverts.
 
+Le lot 022 ajoute 30 interactions : **657/900 examinées**, 243 restantes. Il sépare pluralisme et censure préalable, lobbying et transparence du répertoire HATVP, médiation consentie et arbitrage décisionnel. La navette distingue recherche d’accord, dispositions restant en discussion et CMP ; le bicamérisme distingue nombre de chambres, pouvoirs différents et exemple du Congrès américain. La durée des mandats européens est recoupée sur le site électoral officiel après absence du passage dans la première référence.
+
+La répétition de l’article 21 est proposée au remplacement par l’OIT et le tripartisme : acteurs du dialogue, création en 1919 et siège à Genève, vers `organisation-internationale-travail-tripartisme`. Les trois entrées restent à arbitrer et aucun acquis historique ne doit être transféré. Le défi Expert QPC conserve une distinction précise entre conformité déjà prononcée et changement pertinent de circonstances ; la réponse exigeant deux juridictions devient un QCM sur les deux voies alternatives de filtrage. Aucune modification réelle de type n’est appliquée au catalogue publié.
+
+Les sources de procédure parlementaire, HATVP, UNESCO, Service-Public, Justice.fr, USAGov, OIT, Parlement européen et Conseil constitutionnel sont tracées. L’accès Légifrance sur les partis est refusé et cette proposition reste à arbitrer. Tests du catalogue V3, qualité V2 et espaces Git réussis après le lot ; aucune approbation des réserves initiales n’est présumée.
+
 ## Reprise exacte
 
-État courant généré à partir des lots : **627/900**, 273 restantes, 76 à arbitrer. Il reste **0 interactions Histoire**, puis 273 dans les autres domaines. Les comptes des séquences historiques ci-dessus restent des photographies datées.
+État courant généré à partir des lots : **657/900**, 243 restantes, 80 à arbitrer. Il reste **0 interactions Histoire**, puis 243 dans les autres domaines. Les comptes des séquences historiques ci-dessus restent des photographies datées.
 
-Sélectionner les entrées `A_EXAMINER` dans `INVENTAIRE_REFONTE_900.json`. Ne pas recommencer les UUID ayant déjà une proposition. Prochain lot proposé dans l’ordre de mission (30 interactions encore non examinées) : `liberte-presse-pluralisme`, `lobbying-representation-interets`, `mediation-arbitrage-justice`, `motion-censure-assemblee-nationale`, `navette-parlementaire`, `parlement-bicamerisme`, `parlement-europeen-election-directe`, `parlement-francais-deux-chambres`, `partis-politiques-fonctions`, `premier-ministre-dirige-action-gouvernement`, `qpc-article-61-1`. Les sources et les originaux devront être lus avant de compter ce lot.
+Sélectionner les entrées `A_EXAMINER` dans `INVENTAIRE_REFONTE_900.json`. Ne pas recommencer les UUID ayant déjà une proposition. Prochain lot proposé dans l’ordre de mission (31 interactions encore non examinées) : `referendum-democratie-directe`, `responsabilite-gouvernement-motion-censure`, `scrutin-majoritaire-proportionnel`, `separation-eglise-etat-laicite`, `separation-pouvoirs-montesquieu`, `separation-pouvoirs-principe`, `separation-pouvoirs-regimes`, `service-public-principes`, `union-europeenne-commission-parlement-conseil`, `actions-obligations-differences`, `asymetrie-information-marches`, `avantage-comparatif-specialisation`. Les sources et les originaux devront être lus avant de compter ce lot.
 
 Les anciens arbitrages ne sont pas approuvés automatiquement. Les conflits de sources, réponses libres et doublons demeurent à examiner ; toute nouvelle décision doit être tracée explicitement. Résoudre les recouvrements entre les deux Gutenberg, les deux routes de la soie et les deux Réformes par des angles différents ou une correspondance de remplacement.
 
