@@ -262,17 +262,24 @@ try {
       await participant.getByRole('heading', { name: q.prompt, exact: true }).waitFor();
       const solution = checked(await admin.rpc('get_duel_answer_context_v1', {
         p_actor_id: actorId, p_duel_id: duelId, p_duel_question_id: q.questionId })).solution;
-      if (q.interactionType === 'short_answer') await participant.locator('#duel-answer').fill(solution.accepted_answers[0]);
-      else {
+      if (q.interactionType === 'short_answer') {
+        // Free text still requires an explicit confirmation (button or Enter).
+        await participant.locator('#duel-answer').fill(solution.accepted_answers[0]);
+        await participant.getByRole('button', { name: 'Valider', exact: true }).click();
+      } else {
+        // QCM / true-false record a choice immediately, without a Validate button.
         const label = q.interactionType === 'true_false' ? (solution.value ? 'VRAI' : 'FAUX') :
           q.publicPayload.options.find(o => o.id === solution.correct_option_id).label;
         await participant.getByLabel(label, { exact: true }).check();
+        await waitForData(async () => checked(await admin.rpc('get_duel_play_state_v1', {
+          p_actor_id: actorId, p_duel_id: duelId })), s => s.answeredCount >= position);
       }
-      await participant.getByRole('button', { name: 'Valider', exact: true }).click();
     }
   }
   await waitForData(async () => checked(await admin.rpc('get_duel_play_state_v1', {
     p_actor_id: user.id, p_duel_id: duelId })), d => d.status === 'completed');
+  const durations = JSON.parse(readIsolatedSql(`select coalesce(jsonb_agg(distinct extract(epoch from(expires_at-presented_at))::int),'[]'::jsonb) from public.duel_question_presentations where duel_id='${duelId}'`));
+  assert.deepEqual(durations,[20],'New duel questions must have 20-second server deadlines');
   const duelResult = checked(await admin.rpc('get_duel_result_v1', { p_actor_id: user.id, p_duel_id: duelId }));
   assert.equal(duelResult.challengerScore, 10); assert.equal(duelResult.opponentScore, 10);
   await page.reload();
