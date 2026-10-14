@@ -1,5 +1,7 @@
 # Eurésia — Culture G V3 · Recalibrage éditorial après la bêta fermée
 
+> **ARCHIVE ÉDITORIALE — première version du pilote, avant simplification des sujets.** Les chiffres 21 QCM / 28 réponses courtes / 21 vrai-faux et les six questions P0 décrivent **l'ancien lot**, maintenant remplacé dans `pilote/*.json` par 70 connaissances accessibles (50 QCM / 16 vrai-faux / 4 réponses courtes). Voir `REVUE_PILOTE_70.md` et `CHARTE_CULTURE_G_V3.md` pour l'état actuel. Ne pas interpréter les exemples ci-dessous comme des questions encore proposées à la publication.
+
 **Statut : travail de revue — non approuvé, non publié.**  
 **Source :** les 70 propositions de `docs/editorial/v3/pilote/*.json` (7 domaines × 10 questions), rapprochées des formulations et solutions V2 actives conservées dans chaque fichier.
 
