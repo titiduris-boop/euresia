@@ -1,6 +1,7 @@
 # Full V3 PostgreSQL and content build: manual release gate.
 name: Culture G V3 offline and isolated SQL staging
 on:
+  workflow_dispatch:
 
 permissions:
   contents: read
