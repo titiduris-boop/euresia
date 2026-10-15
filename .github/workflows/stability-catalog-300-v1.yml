@@ -10,6 +10,10 @@ on:
       - 'scripts/test-knowledge-v1.mts'
       - '.github/workflows/stability-catalog-300-v1.yml'
   workflow_dispatch:
+concurrency:
+  group: stability-catalog-300-v1-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
 permissions:
   contents: read
 jobs:
