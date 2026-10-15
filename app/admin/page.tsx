@@ -3,7 +3,6 @@ import {requireAdminV1} from "@/lib/admin/admin-access-v1";
 import {createAdminClient} from "@/lib/supabase/admin";
 import {AdminReportsV1} from "@/components/admin/admin-reports-v1";
 
-export const dynamic="force-dynamic";
 export const metadata={title:"Administration — Eurésia",robots:{index:false,follow:false}};
 
 export default async function AdminPage(){
