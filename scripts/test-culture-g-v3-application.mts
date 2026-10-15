@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {fixture,tables,admin,request} from './test-support/session-memory.mts';
 import {buildStaging,loadInputs} from './build-culture-g-v3-staging.mts';
-import {targetDifficultyV3} from '../lib/learning/progression-policy-v3.ts';
+import {targetDifficultyV3,adaptiveMissionCeilingV3} from '../lib/learning/progression-policy-v3.ts';
 const {POST:submit}=await import('../app/api/attempts/route.ts');
 const {publicQuestionVersionV2}=await import('../lib/learning/content-version-v2.ts');
 const {loadSelectionCatalogV3}=await import('../lib/learning/selection-catalog-v3.ts');
@@ -74,6 +74,15 @@ try{
   const mixed=await loadEditorialMissionCandidates({admin:admin as never,userId:'player',now:new Date()});
   assert.ok(mixed.filter(c=>c.domainId==='Sciences').every(c=>c.baseDifficulty<=2));
   assert.ok(mixed.some(c=>c.domainId==='Histoire'&&c.baseDifficulty>=4));
+  // Level-2 acceptance: sparse beginner domains unlock the adjacent band only
+  // after repeated domain exposure; global expertise cannot elevate an unknown domain.
+  assert.equal(adaptiveMissionCeilingV3({target:2,eligibleCount:2,completedInDomain:0,trustedDomainRating:null}),2);
+  assert.equal(adaptiveMissionCeilingV3({target:2,eligibleCount:2,completedInDomain:1,trustedDomainRating:null}),2);
+  assert.equal(adaptiveMissionCeilingV3({target:2,eligibleCount:2,completedInDomain:2,trustedDomainRating:null}),3);
+  assert.equal(adaptiveMissionCeilingV3({target:2,eligibleCount:3,completedInDomain:4,trustedDomainRating:null}),2);
+  assert.equal(adaptiveMissionCeilingV3({target:3,eligibleCount:1,completedInDomain:3,trustedDomainRating:null}),3);
+  assert.equal(adaptiveMissionCeilingV3({target:4,eligibleCount:1,completedInDomain:3,trustedDomainRating:900}),5);
+  assert.equal(adaptiveMissionCeilingV3({target:5,eligibleCount:0,completedInDomain:10,trustedDomainRating:900}),5);
   const snapshot=JSON.stringify(tables.user_domain_ratings);
   assert.equal(targetDifficultyV3({trustedDomainRating:900,previousDifficulty:4,recentCorrect:[false,false,true],offset:2}),4);
   assert.equal(targetDifficultyV3({trustedDomainRating:900,previousDifficulty:1,recentCorrect:[],offset:2}),2);
