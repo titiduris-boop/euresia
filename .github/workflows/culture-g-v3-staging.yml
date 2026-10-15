@@ -9,6 +9,9 @@ on:
       - 'lib/learning/**'
       - 'lib/progression/player-knowledge-v1.ts'
       - 'app/api/**'
+      - 'components/learning/report-question-v1.tsx'
+      - 'supabase/migrations/*question_reports_v1.sql'
+      - 'scripts/test-question-reports-v1.mts'
       - 'scripts/sql/culture-g-v3-staging-001.sql'
       - 'scripts/sql/culture-g-v3-staging-002-application.sql'
       - 'scripts/sql/culture-g-v3-production-candidate.sql'
@@ -35,6 +38,7 @@ jobs:
       - run: node scripts/test-culture-g-v3-catalog.mts --complete
       - run: node scripts/test-culture-g-v3-staging.mts
       - run: node scripts/test-culture-g-v3-application.mts
+      - run: node scripts/test-question-reports-v1.mts
       - run: node scripts/build-culture-g-v3-staging.mts
       - run: node scripts/test-content-model-v2.mts
       - run: node scripts/test-content-versions-v2.mts
