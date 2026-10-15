@@ -8,7 +8,7 @@ create table if not exists public.question_reports_v1 (
  interaction_id uuid not null,
  category text not null check(category in ('unclear','incorrect','difficulty','other')),
  comment text not null default '' check (char_length(comment)<=600),
- source text not null check(source in ('duel','presentation','mission','diagnostic')),
+ source text not null check(source in ('duel','presentation','mission','diagnostic','daily')),
  source_id uuid not null,
  status text not null default 'open' check(status in ('open','reviewing','resolved','dismissed')),
  created_at timestamptz not null default now(),
