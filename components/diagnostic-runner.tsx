@@ -1,5 +1,6 @@
 "use client";
 
+import { ReportQuestionV1 } from "@/components/learning/report-question-v1";
 import { APP_NAME } from "@/lib/config/app-config";
 
 import { Check, X, Circle } from "lucide-react";
@@ -364,6 +365,7 @@ export function DiagnosticRunner({
             <CardTitle>
               Analyse indisponible
             </CardTitle>
+            <ReportQuestionV1 key={item.id} source="diagnostic" sourceId={item.id} />
           </CardHeader>
 
           <CardContent className="space-y-4 px-4 pb-4">
