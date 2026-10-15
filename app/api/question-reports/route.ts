@@ -79,6 +79,13 @@ export async function POST(request:Request) {
       }
     }
     if(!releaseId||!interactionId)return bad(404,"Question introuvable");
+    // Bound abuse across different questions. One category per question is also
+    // deduplicated by the database's unique constraint.
+    const cutoff=new Date(Date.now()-60*60*1000).toISOString();
+    const {count,error:limitError}=await admin.from("question_reports_v1")
+      .select("id",{count:"exact",head:true}).eq("reporter_id",user.id).gte("created_at",cutoff);
+    if(limitError)return bad(503,"Signalement indisponible");
+    if((count??0)>=20)return bad(429,"Limite de signalements atteinte. Réessaie plus tard.");
     // A report has no bearing on grading or existing player attempts.
     const {error:insertError}=await admin.from("question_reports_v1").upsert({
       reporter_id:user.id,source,source_id:sourceId,release_id:releaseId,
