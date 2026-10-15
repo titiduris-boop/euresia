@@ -72,10 +72,11 @@ export async function POST(request:Request) {
       if(qError)return bad(503,"Signalement indisponible");
       if(question){
         const {data:duel,error:dError}=await admin.from("duels")
-          .select("content_release_id").eq("id",question.duel_id)
-          .or(`challenger_id.eq.${user.id},opponent_id.eq.${user.id}`).maybeSingle();
+          .select("content_release_id,challenger_id,opponent_id").eq("id",question.duel_id).maybeSingle();
         if(dError)return bad(503,"Signalement indisponible");
-        releaseId=duel?.content_release_id;interactionId=duel?question.interaction_id:undefined;
+        if(duel && (duel.challenger_id===user.id || duel.opponent_id===user.id)){
+          releaseId=duel.content_release_id;interactionId=question.interaction_id;
+        }
       }
     }
     if(!releaseId||!interactionId)return bad(404,"Question introuvable");
