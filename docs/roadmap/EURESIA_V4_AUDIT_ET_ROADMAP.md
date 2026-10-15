@@ -94,3 +94,12 @@ Cartographier toutes les fonctions SQL et tous les appels qui écrivent `knowled
 7. Valider plan de transition (versions, rollback, mesure de dérive, affichage des scores historiques) avant toute activation.
 
 **Décision** : ne pas substituer un candidat non validé au calcul historique. Ne pas marquer le projet V4 complet sur la seule base de ce prototype.
+
+## V4 candidate 1 — extension 15 octobre 2026
+- Politique adaptative isolée et testable : `lib/learning/adaptive-difficulty-v4.ts`.
+- Feedback explicatif tenant compte de l'incertitude : `lib/learning/progression-feedback-v4.ts`.
+- Simulations synthétiques longitudinales : `scripts/test-v4-longitudinal.mts`.
+- Tests de modèle : `scripts/test-knowledge-rating-v4.mts`, `scripts/test-adaptive-difficulty-v4.mts`.
+- Build de prévisualisation Vercel du candidat initial : READY. Les fichiers ajoutés après ce build nécessitent une nouvelle compilation.
+- **Tests Node non exécutés** dans cette session : le conteneur n'a pas d'accès réseau au dépôt GitHub. Vérification locale via `node scripts/test-knowledge-rating-v4.mts && node scripts/test-adaptive-difficulty-v4.mts && node scripts/test-v4-longitudinal.mts && npm run build` demandée avant activation.
+- La V4.3 actuelle ne fait que produire un message candidat ; elle n'est **pas connectée aux écrans**. Les mécanismes de révision V4.4 et le shadow mode de production V4.5 restent à développer et valider.
