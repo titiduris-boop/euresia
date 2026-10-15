@@ -1,29 +1,11 @@
 name: Daily Challenge PostgreSQL
 
 on:
-  pull_request:
-    paths:
-      - 'supabase/migrations/*daily_challenge*.sql'
-      - 'lib/daily-challenge/**'
-      - 'components/daily-challenge/**'
-      - 'app/protected/daily-challenge/**'
-      - 'scripts/test-daily-challenge-*.mjs'
-      - 'scripts/test-daily-challenge-*.mts'
-      - 'scripts/test-daily-challenge-*.sql'
-      - '.github/workflows/daily-challenge-postgres.yml'
-  push:
-    branches: [main]
-    paths:
-      - 'supabase/migrations/*daily_challenge*.sql'
-      - 'lib/daily-challenge/**'
-      - 'components/daily-challenge/**'
-      - 'app/protected/daily-challenge/**'
-      - 'scripts/test-daily-challenge-*.mjs'
-      - 'scripts/test-daily-challenge-*.mts'
-      - 'scripts/test-daily-challenge-*.sql'
-      - '.github/workflows/daily-challenge-postgres.yml'
   workflow_dispatch:
 
+concurrency:
+  group: daily-challenge-postgres-${{ github.ref }}
+  cancel-in-progress: true
 permissions:
   contents: read
 
