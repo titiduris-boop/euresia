@@ -10,3 +10,17 @@ export function targetDifficultyV3({trustedDomainRating,previousDifficulty,recen
   const ease=recentCorrect.slice(-3).filter(ok=>!ok).length>=2?1:0;
   return Math.max(1,Math.min(planned,previous+1)-ease) as 1|2|3|4|5;
 }
+
+/**
+ * Avoid trapping a beginner in a domain with only one or two complete
+ * beginner missions. Never relax for a new player; after two completed
+ * missions in that same domain, a sparse pool may open one adjacent level.
+ * Missing/trustless KR is capped at difficulty 3, independently of global KR.
+ */
+export function adaptiveMissionCeilingV3({target,eligibleCount,completedInDomain,trustedDomainRating}:{
+  target:1|2|3|4|5;eligibleCount:number;completedInDomain:number;trustedDomainRating:number|null;
+}):1|2|3|4|5 {
+  if(eligibleCount>=3 || completedInDomain<2)return target;
+  const maximum=trustedDomainRating===null?3:5;
+  return Math.min(maximum,target+1) as 1|2|3|4|5;
+}
