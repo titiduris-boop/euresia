@@ -77,3 +77,20 @@ Cartographier toutes les fonctions SQL et tous les appels qui écrivent `knowled
 - Banc synthétique ajouté : `scripts/audit-v4-rating-synthetic.mts`. Il appelle le calcul V0.1 existant sans connexion réseau ni base, sur des profils débutant, expert, fragile et peu documenté. Il vérifie aussi la déduplication des connaissances et l'indépendance du KR d'un domaine vis-à-vis des preuves d'un autre.
 - Exécuter localement : `node --experimental-strip-types scripts/audit-v4-rating-synthetic.mts` (selon la version de Node / les réglages TS du dépôt, un runner TS compatible peut être requis). **Exécution non encore vérifiée dans cet environnement**.
 - Prochaine investigation : cartographier le recalcul `mastery/confidence` et ses points d'écriture, puis expliquer les cas contre-intuitifs du KR global et définir des simulations plus longues avec trajectoires par session.
+
+## Implémentation expérimentale V4 candidate 1 — sans activation
+- `lib/learning/knowledge-rating-v4.ts` : calcul pur et déterministe de maîtrise, fiabilité et couverture distinctes. **Il s'agit d'un candidat non étalonné**, pas d'un modèle validé scientifiquement ou prêt au lancement.
+- `lib/learning/adaptive-difficulty-v4.ts` : politique candidate pour progression, défi et consolidation, avec fallback explicite sur la disponibilité du contenu.
+- `scripts/test-knowledge-rating-v4.mts` et `scripts/test-adaptive-difficulty-v4.mts` : scénarios synthétiques, invariants mathématiques, déterminisme et isolation des domaines.
+- Aucun appel aux fonctions V4 depuis les parcours joueurs ; aucune migration ni mise à jour d'historique. Le code est disponible pour revue et shadow tests.
+
+### Critères restant pour finir V4 — blocage de mise en production
+1. Exécuter et faire passer les tests de simulation, TypeScript et build ; constater les vrais résultats.
+2. Auditer exhaustivement les écritures applicatives de mastery/confidence, les RPC, les contraintes d'intégrité et l'historique.
+3. Étendre les tests aux trajectoires longitudinales (20–100 sessions), aux scénarios de répétition, d'abandon, de spécialisation et aux changements de catalogue.
+4. Calibrer les coefficients de V4 et le seuil de fiabilité sur des simulations + données pseudonymisées, et valider avec les retours bêta.
+5. Ajouter un mode shadow réel **sans écriture sur les scores historiques**, comparaison V0/V4 et mesures qualité.
+6. Développer feedback joueur après chaque session, les révisions dirigées et l'expérience pédagogique (V4.3–V4.4).
+7. Valider plan de transition (versions, rollback, mesure de dérive, affichage des scores historiques) avant toute activation.
+
+**Décision** : ne pas substituer un candidat non validé au calcul historique. Ne pas marquer le projet V4 complet sur la seule base de ce prototype.
