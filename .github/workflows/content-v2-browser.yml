@@ -1,3 +1,4 @@
+# Expensive isolated browser suite: run manually before release.
 name: Content V2 isolated browser
 on:
   workflow_dispatch:
@@ -6,22 +7,7 @@ on:
         description: 'Run accepted Culture G V3 on the isolated local stack'
         type: boolean
         default: false
-  pull_request:
-    paths:
-      - 'scripts/*content*e2e*'
-      - '.github/workflows/content-v2-browser.yml'
-      - 'app/auth/username/**'
-      - 'components/username-form-v1.tsx'
-      - 'lib/auth/**'
-      - 'supabase/migrations/**'
-      - 'app/api/**'
-      - 'app/play/**'
-      - 'components/mission-runner.tsx'
-      - 'components/playable-question.tsx'
-      - 'lib/learning/content-version-v2.ts'
-      - 'lib/learning/diagnostic-two-stage-v1-6.ts'
-      - 'package.json'
-      - 'package-lock.json'
+
 permissions:
   contents: read
 concurrency:
