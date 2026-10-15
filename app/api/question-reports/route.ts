@@ -17,7 +17,7 @@ export async function POST(request:Request) {
     const body=payload as Record<string,unknown>;
     const {source,sourceId,category}=body;
     const comment=typeof body.comment==="string"?body.comment.trim():"";
-    if(!["duel","presentation","mission","diagnostic"].includes(String(source))||typeof sourceId!=="string"||!uuid.test(sourceId)
+    if(!["duel","presentation","mission","diagnostic","daily"].includes(String(source))||typeof sourceId!=="string"||!uuid.test(sourceId)
       ||!categories.has(String(category))||comment.length>600)return bad(400,"Signalement invalide");
     const admin=createAdminClient();
     let releaseId:string|undefined,interactionId:string|undefined;
@@ -49,6 +49,22 @@ export async function POST(request:Request) {
         if(rError)return bad(503,"Signalement indisponible");
         releaseId=run?.content_release_id??undefined;
         interactionId=run?item.interaction_id:undefined;
+      }
+    }else if(source==="daily"){
+      const {data:question,error:qError}=await admin.from("daily_challenge_questions_v1")
+        .select("challenge_id,interaction_id").eq("id",sourceId).maybeSingle();
+      if(qError)return bad(503,"Signalement indisponible");
+      if(question){
+        const {data:run,error:rError}=await admin.from("daily_challenge_runs_v1")
+          .select("id").eq("challenge_id",question.challenge_id).eq("user_id",user.id).limit(1).maybeSingle();
+        if(rError)return bad(503,"Signalement indisponible");
+        if(run){
+          const {data:challenge,error:cError}=await admin.from("daily_challenges_v1")
+            .select("content_release_id").eq("id",question.challenge_id).maybeSingle();
+          if(cError)return bad(503,"Signalement indisponible");
+          releaseId=challenge?.content_release_id??undefined;
+          interactionId=question.interaction_id;
+        }
       }
     }else{
       const {data:question,error:qError}=await admin.from("duel_questions")
