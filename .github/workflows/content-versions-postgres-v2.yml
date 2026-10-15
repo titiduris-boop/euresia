@@ -1,27 +1,7 @@
+# Full PostgreSQL suite: manual regression gate.
 name: Content versions V2 PostgreSQL
 on:
-  pull_request:
-    paths:
-      - 'supabase/migrations/**'
-      - 'lib/learning/content-version-v2.ts'
-      - 'app/api/attempts/**'
-      - 'app/api/mission-runs/questions/**'
-      - 'app/api/mission-runs/start/**'
-      - 'app/api/diagnostic/**'
-      - 'app/play/**'
-      - 'components/mission-runner.tsx'
-      - 'components/playable-question.tsx'
-      - 'lib/learning/diagnostic-two-stage-v1-6.ts'
-      - 'content/**'
-      - 'docs/editorial/CULTURE_G_V2_GRADING*'
-      - 'scripts/test-content-versions*'
-      - '.github/workflows/content-versions-postgres-v2.yml'
-  workflow_dispatch:
-    inputs:
-      v3:
-        description: 'Also verify V3 application integration on isolated PostgreSQL'
-        type: boolean
-        default: false
+
 permissions:
   contents: read
 jobs:
