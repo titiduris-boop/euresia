@@ -365,7 +365,6 @@ export function DiagnosticRunner({
             <CardTitle>
               Analyse indisponible
             </CardTitle>
-            <ReportQuestionV1 key={item.id} source="diagnostic" sourceId={item.id} />
           </CardHeader>
 
           <CardContent className="space-y-4 px-4 pb-4">
@@ -699,6 +698,7 @@ const item =
                 interaction.prompt
               }
             </CardTitle>
+            <ReportQuestionV1 key={item.id} source="diagnostic" sourceId={item.id} />
           </CardHeader>
 
           <CardContent className="space-y-4 px-4 pb-4">
