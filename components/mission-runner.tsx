@@ -1,5 +1,6 @@
 "use client";
 
+import { ReportQuestionV1 } from "@/components/learning/report-question-v1";
 import { Check, X, Circle, Flame, Sparkles, ArrowLeft } from "lucide-react";
 import Link from 'next/link';
 import { missionResumeIndexV1 } from "@/lib/learning/mission-journey-v1";
@@ -1227,6 +1228,7 @@ export function MissionRunner({
                     .prompt
                 }
               </CardTitle>
+              {missionRunId && <ReportQuestionV1 key={currentStep.id} source="mission" sourceId={currentStep.id} contextId={missionRunId} />}
             </CardHeader>
 
             <CardContent className="space-y-4 px-4 pb-4">
