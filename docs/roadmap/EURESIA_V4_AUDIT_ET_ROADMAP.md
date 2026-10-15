@@ -1,0 +1,73 @@
+# Eurésia V4 — Audit et conception du moteur d'expérience
+
+Statut : **V4.0 lancé — diagnostic initial, sans modification de production**.
+
+## Objectif
+Construire un système de progression compréhensible, juste et motivant pour **tous les joueurs**, sans calibrage spécifique à un compte. Séparer XP cumulatif, KR (estimation de maîtrise) et progression pédagogique.
+
+## Sources examinées
+- `lib/learning/knowledge-rating-v0.ts`
+- `lib/learning/progression-policy-v3.ts`
+- `lib/learning/session-planner-v1.ts`
+- `lib/progression/player-progression-model-v1.ts`
+- Lecture agrégée des tentatives Supabase. Aucun changement sur les données.
+
+## Faits établis sur la version courante
+1. KR V0.1 : score 0–1000, indépendante de l'XP.
+2. Difficultés 1–5 ancrées à 300, 450, 600, 750, 900.
+3. Chaque connaissance distincte contribue une seule preuve courante au KR (déduplication par `knowledgeNodeId`).
+4. Rating du domaine = moyenne pondérée des ratings par connaissance, puis repli vers un prior de 300 : `300 + sqrt(confidence) * (raw - 300)`.
+5. Confiance du domaine liée à la confiance des connaissances et à leur nombre distinct : `averageConfidence * (1-exp(-nodeCount/3))`.
+6. KR global : 70 % de la moyenne pondérée des domaines évalués et 30 % d'un score de couverture/équilibre. Pénalité d'équilibre proportionnelle à l'écart-type des domaines, plafonnée à 150.
+7. Niveau de domaine « établi » seulement si au moins 8 connaissances et confiance ≥0,65. Niveau global établi sous des conditions plus strictes.
+8. Sélection adaptative V3 : cycles de difficulté discrets et adaptation d'un niveau si au moins deux erreurs parmi les trois dernières réponses.
+9. Les données agrégées observées au lancement de l'audit représentent 473 tentatives avec 49 % de réussite. Cet échantillon ne suffit pas à juger la qualité ou la difficulté du catalogue.
+
+## Hypothèses à vérifier, pas encore des bugs confirmés
+- Les réussites répétées sur les mêmes connaissances peuvent ne pas faire progresser visiblement le KR.
+- Les variations de confiance et la pénalité d'équilibre peuvent produire des mouvements du KR global contre-intuitifs.
+- La progression dépend de la couverture du catalogue ; une zone avec peu de connaissances disponibles peut limiter la hausse observable.
+- Le choix adaptatif peut produire trop de questions faciles ou difficiles selon le bassin de missions.
+- Des questions mal calibrées peuvent biaiser les estimations de maîtrise.
+
+## Simulations obligatoires avant toute modification
+Profils : novice régulier, expert, joueur fragile, irrégulier, spécialiste d'un domaine, généraliste, joueur répétant les mêmes connaissances, joueur découvrant continuellement de nouveaux domaines.
+
+Pour chaque profil, exécuter des trajectoires reproductibles :
+- 100 % correct difficulté 1 et difficulté 4 ;
+- séquences 80 % correct et 50 % correct ;
+- une erreur isolée au milieu d'une série parfaite ;
+- répétitions d'un même knowledge node vs apprentissage de nodes distincts ;
+- variation d'un domaine, tous les autres constants ;
+- reprise après plusieurs jours sans jeu ;
+- manque de missions disponibles à la difficulté cible.
+
+Mesures : KR par domaine/global, confiance, variation max par session, XP, difficulté proposée, nombre de connaissances distinctes, gain d'apprentissage.
+
+## Cahier des charges V4 — principes proposés, à valider par simulation
+- XP cumulatif, jamais réduit.
+- KR estimé par domaine avec indice de fiabilité identifiable ; ne pas présenter un score provisoire comme une vérité précise.
+- Traçabilité des contributions de chaque connaissance à la progression.
+- Affichage explicite des mouvements de KR et de leur cause ; ne pas confondre KR global et domaine.
+- Difficulté adaptée au succès, au niveau, à l'incertitude, à la variété et à la disponibilité du contenu.
+- Les erreurs servent à planifier des révisions et non uniquement des pénalités.
+- Simulations V3 vs V4 à données identiques, avec seuils d'acceptation avant rollout.
+- Aucune réécriture des données existantes avant décision explicite et validation du plan de migration.
+
+## Phases et conditions de passage
+- **V4.0 Audit complet** : retrouver les règles d'actualisation mastery/confidence, toutes les écritures et événements de recalcul, produire les trajectoires reproductibles.
+- **V4.1 Modèle candidat** : spécification mathématique indépendante des écritures et tests unitaires.
+- **V4.2 Adaptation** : simulations de sélection des questions et tests de disponibilité.
+- **V4.3 Feedback** : XP, KR, confiance et suggestions pédagogiques compréhensibles.
+- **V4.4 Révision** : séquences de consolidation et mesure des connaissances réellement acquises.
+- **V4.5 Shadow mode** : rejouer des données avec V3/V4 sans écriture de score, analyser les écarts avant toute migration.
+
+## Risques et garde-fous
+- Éviter l'optimisation artificielle pour obtenir mécaniquement des hausses de score.
+- Préserver les cohortes d'utilisateurs historiques ; distinguer estimation et progression réelle.
+- Conserver l'intégralité des XP, historiques, badges, duels et classements.
+- Protéger les données individuelles ; privilégier les agrégats et simulations synthétiques.
+- Les résultats du moteur actuel ne démontrent pas encore un défaut : vérifier les effets du modèle et les parcours avant conclusion.
+
+## Prochaine action opérationnelle
+Cartographier toutes les fonctions SQL et tous les appels qui écrivent `knowledge_states`, `user_domain_ratings`, `user_global_ratings`, `user_rating_history`, puis construire un banc de simulation reproductible V3/V4 avec des joueurs synthétiques.
