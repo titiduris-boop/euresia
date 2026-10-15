@@ -27,6 +27,10 @@ on:
       - 'scripts/test-public-path-policy-v1.mts'
       - '.github/workflows/public-site-v1.yml'
   workflow_dispatch:
+concurrency:
+  group: public-site-v1-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
 permissions:
   contents: read
 jobs:
