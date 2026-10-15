@@ -59,7 +59,9 @@
     "test:daily-challenge-v1": "node scripts/test-daily-challenge-v1.mts",
     "test:daily-challenge-leaderboard-v1-3": "node scripts/test-daily-challenge-leaderboard-v1-3.mts",
     "test:daily-challenge-result-model-v1": "node scripts/test-daily-challenge-result-model-v1.mts",
-    "test:daily-challenge-postgres-v1": "node scripts/test-daily-challenge-postgres-v1.mjs"
+    "test:daily-challenge-postgres-v1": "node scripts/test-daily-challenge-postgres-v1.mjs",
+    "check:local": "node scripts/check-local.mjs",
+    "check:local:full": "node scripts/check-local.mjs --full"
   },
   "dependencies": {
     "@radix-ui/react-dropdown-menu": "^2.1.14",
