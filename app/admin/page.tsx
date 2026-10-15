@@ -3,6 +3,7 @@ import Link from "next/link";
 import {requireAdminV1} from "@/lib/admin/admin-access-v1";
 import {createAdminClient} from "@/lib/supabase/admin";
 import {AdminReportsV1} from "@/components/admin/admin-reports-v1";
+import {AdminAnalytics, type AdminAnalyticsData} from "@/components/admin/admin-analytics-v1";
 
 export const metadata={title:"Administration — Eurésia",robots:{index:false,follow:false}};
 
@@ -14,6 +15,8 @@ async function AdminContent(){
   .order("created_at",{ascending:false}).limit(200);
  if(error)throw new Error("Impossible de consulter les signalements administrateur");
  const rows=reports??[];
+ const {data:stats,error:statsError}=await admin.rpc("admin_analytics_v1");
+ if(statsError||!stats)throw new Error("Statistiques administrateur indisponibles");
  const pairs=new Map<string,{release_id:string;interaction_id:string}>();
  for(const r of rows)pairs.set(r.release_id+":"+r.interaction_id,{release_id:r.release_id,interaction_id:r.interaction_id});
  const prompts=new Map<string,string>();
@@ -29,6 +32,7 @@ async function AdminContent(){
    <h1 className="text-3xl font-bold">Administration Eurésia</h1>
    <p className="text-sm text-muted-foreground">Accès réservé aux administrateurs · rôle : {actor.role}</p>
   </header>
+  <AdminAnalytics data={stats as AdminAnalyticsData}/>
   <div className="grid gap-3 sm:grid-cols-3">
    <div className="rounded-control border border-card-border p-4"><p className="text-sm text-muted-foreground">Signalements récents</p><p className="text-3xl font-bold">{rows.length}</p></div>
    <div className="rounded-control border border-card-border p-4"><p className="text-sm text-muted-foreground">À examiner</p><p className="text-3xl font-bold">{rows.filter(r=>r.status==="open").length}</p></div>
