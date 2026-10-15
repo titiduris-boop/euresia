@@ -17,7 +17,7 @@ export async function POST(request:Request) {
     const body=payload as Record<string,unknown>;
     const {source,sourceId,category}=body;
     const comment=typeof body.comment==="string"?body.comment.trim():"";
-    if(!["duel","presentation"].includes(String(source))||typeof sourceId!=="string"||!uuid.test(sourceId)
+    if(!["duel","presentation","mission","diagnostic"].includes(String(source))||typeof sourceId!=="string"||!uuid.test(sourceId)
       ||!categories.has(String(category))||comment.length>600)return bad(400,"Signalement invalide");
     const admin=createAdminClient();
     let releaseId:string|undefined,interactionId:string|undefined;
@@ -26,6 +26,30 @@ export async function POST(request:Request) {
         .select("release_id,interaction_id").eq("id",sourceId).eq("user_id",user.id).maybeSingle();
       if(lookupError)return bad(503,"Signalement indisponible");
       releaseId=data?.release_id;interactionId=data?.interaction_id;
+    }else if(source==="mission"){
+      const runId=body.contextId;
+      if(typeof runId!=="string"||!uuid.test(runId))return bad(400,"Contexte de mission invalide");
+      const {data:run,error:rError}=await admin.from("mission_runs")
+        .select("mission_id,content_release_id").eq("id",runId).eq("user_id",user.id).maybeSingle();
+      if(rError)return bad(503,"Signalement indisponible");
+      if(run){
+        const {data:step,error:sError}=await admin.from("mission_steps")
+          .select("mission_id,interaction_id").eq("id",sourceId).eq("mission_id",run.mission_id).maybeSingle();
+        if(sError)return bad(503,"Signalement indisponible");
+        releaseId=step?.interaction_id?run.content_release_id:undefined;
+        interactionId=step?.interaction_id??undefined;
+      }
+    }else if(source==="diagnostic"){
+      const {data:item,error:iError}=await admin.from("diagnostic_items")
+        .select("diagnostic_run_id,interaction_id").eq("id",sourceId).maybeSingle();
+      if(iError)return bad(503,"Signalement indisponible");
+      if(item){
+        const {data:run,error:rError}=await admin.from("diagnostic_runs")
+          .select("content_release_id").eq("id",item.diagnostic_run_id).eq("user_id",user.id).maybeSingle();
+        if(rError)return bad(503,"Signalement indisponible");
+        releaseId=run?.content_release_id??undefined;
+        interactionId=run?item.interaction_id:undefined;
+      }
     }else{
       const {data:question,error:qError}=await admin.from("duel_questions")
         .select("duel_id,interaction_id").eq("id",sourceId).maybeSingle();
