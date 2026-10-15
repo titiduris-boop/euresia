@@ -1,21 +1,11 @@
 name: Culture G V3 editorial pilot
 
 on:
-  pull_request:
-    paths:
-      - 'docs/editorial/v3/**'
-      - 'scripts/test-culture-g-v3-pilot.mjs'
-      - 'scripts/test-culture-g-v3-catalog.mts'
-      - 'scripts/test-culture-g-v3-progression-proposal.mts'
-      - 'scripts/update-culture-g-v3-progress.mjs'
-      - 'scripts/build-culture-g-v3-review.mjs'
-      - 'content/nodes/**'
-      - 'lib/learning/answer-validation-v1.ts'
-      - 'lib/learning/domain-rating-trust-v1.ts'
-      - 'lib/learning/session-planner-v1.ts'
-      - '.github/workflows/culture-g-v3-editorial.yml'
   workflow_dispatch:
 
+concurrency:
+  group: culture-g-v3-editorial-${{ github.ref }}
+  cancel-in-progress: true
 permissions:
   contents: read
 
