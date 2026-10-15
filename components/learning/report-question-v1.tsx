@@ -10,7 +10,7 @@ const reasons:{value:Category;label:string}[]=[
   {value:"other",label:"Autre problème"}
 ];
 
-export function ReportQuestionV1({source,sourceId}:{source:"duel"|"presentation";sourceId:string}){
+export function ReportQuestionV1({source,sourceId,contextId}:{source:"duel"|"presentation"|"mission"|"diagnostic";sourceId:string;contextId?:string}){
   const [open,setOpen]=useState(false);
   const [category,setCategory]=useState<Category>("unclear");
   const [comment,setComment]=useState("");
@@ -24,7 +24,7 @@ export function ReportQuestionV1({source,sourceId}:{source:"duel"|"presentation"
     try{
       const response=await fetch("/api/question-reports",{
         method:"POST",headers:{"Content-Type":"application/json"},
-        body:JSON.stringify({source,sourceId,category,comment})
+        body:JSON.stringify({source,sourceId,contextId,category,comment})
       });
       if(!response.ok)throw new Error("Impossible d’envoyer le signalement pour le moment.");
       setDone(true);setOpen(false);
