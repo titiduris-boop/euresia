@@ -71,3 +71,9 @@ Mesures : KR par domaine/global, confiance, variation max par session, XP, diffi
 
 ## Prochaine action opérationnelle
 Cartographier toutes les fonctions SQL et tous les appels qui écrivent `knowledge_states`, `user_domain_ratings`, `user_global_ratings`, `user_rating_history`, puis construire un banc de simulation reproductible V3/V4 avec des joueurs synthétiques.
+
+## Avancement V4.0 — audit transversal (15 octobre 2026)
+- Inspection des déclencheurs SQL sur `attempts`, `mission_runs`, `user_domain_ratings`, `user_global_ratings` et `user_rating_history` : aucun déclencheur identifié qui recalcule directement les KR sur ces cinq tables. Les déclencheurs observés concernent notamment le versionnage, le cycle de vie des missions et les timestamps. **Cela ne prouve pas que les écritures sont uniquement applicatives** : vérifier RPC, server actions et jobs.
+- Banc synthétique ajouté : `scripts/audit-v4-rating-synthetic.mts`. Il appelle le calcul V0.1 existant sans connexion réseau ni base, sur des profils débutant, expert, fragile et peu documenté. Il vérifie aussi la déduplication des connaissances et l'indépendance du KR d'un domaine vis-à-vis des preuves d'un autre.
+- Exécuter localement : `node --experimental-strip-types scripts/audit-v4-rating-synthetic.mts` (selon la version de Node / les réglages TS du dépôt, un runner TS compatible peut être requis). **Exécution non encore vérifiée dans cet environnement**.
+- Prochaine investigation : cartographier le recalcul `mastery/confidence` et ses points d'écriture, puis expliquer les cas contre-intuitifs du KR global et définir des simulations plus longues avec trajectoires par session.
