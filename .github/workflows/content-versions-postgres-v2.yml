@@ -1,6 +1,7 @@
 # Full PostgreSQL suite: manual regression gate.
 name: Content versions V2 PostgreSQL
 on:
+  workflow_dispatch:
 
 permissions:
   contents: read
