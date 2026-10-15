@@ -1,25 +1,7 @@
+# Full V3 PostgreSQL and content build: manual release gate.
 name: Culture G V3 offline and isolated SQL staging
 on:
-  pull_request:
-    paths:
-      - 'docs/editorial/v3/**'
-      - 'scripts/*culture-g-v3*'
-      - 'scripts/content/culture-g-v3-postgres-fixture.mts'
-      - 'scripts/content/culture-g-v3-application-postgres.mts'
-      - 'lib/learning/**'
-      - 'lib/progression/player-knowledge-v1.ts'
-      - 'app/api/**'
-      - 'components/learning/report-question-v1.tsx'
-      - 'supabase/migrations/*question_reports_v1.sql'
-      - 'scripts/test-question-reports-v1.mts'
-      - 'scripts/sql/culture-g-v3-staging-001.sql'
-      - 'scripts/sql/culture-g-v3-staging-002-application.sql'
-      - 'scripts/sql/culture-g-v3-production-candidate.sql'
-      - 'scripts/test-content-versions-postgres-v2.mjs'
-      - 'lib/learning/answer-validation-v1.ts'
-      - 'content/nodes/**'
-      - '.github/workflows/culture-g-v3-staging.yml'
-  workflow_dispatch:
+
 permissions:
   contents: read
 jobs:
