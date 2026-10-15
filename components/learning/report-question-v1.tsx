@@ -10,7 +10,7 @@ const reasons:{value:Category;label:string}[]=[
   {value:"other",label:"Autre problème"}
 ];
 
-export function ReportQuestionV1({source,sourceId,contextId}:{source:"duel"|"presentation"|"mission"|"diagnostic";sourceId:string;contextId?:string}){
+export function ReportQuestionV1({source,sourceId,contextId}:{source:"duel"|"presentation"|"mission"|"diagnostic"|"daily";sourceId:string;contextId?:string}){
   const [open,setOpen]=useState(false);
   const [category,setCategory]=useState<Category>("unclear");
   const [comment,setComment]=useState("");
