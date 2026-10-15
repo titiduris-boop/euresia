@@ -9,4 +9,6 @@ assert.equal(p({sessionIndex:4}).difficulty,3,"periodic consolidation");
 assert.equal(p({availableDifficulties:[1,2]}).difficulty,2,"fallback to available content");
 assert.throws(()=>p({availableDifficulties:[]}),/No playable/);
 assert.deepEqual(p(),p(),"determinism");
+assert.equal(p({masteryScore:900,lastDifficulty:1}).difficulty,2,"no jumps from novice to expert");
+assert.equal(p({masteryScore:900,lastDifficulty:1,availableDifficulties:[4,5]}).difficulty,4,"fallback when no adjacent level exists");
 console.log("V4 adaptive difficulty shadow tests PASS");
