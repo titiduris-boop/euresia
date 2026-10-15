@@ -103,3 +103,12 @@ Cartographier toutes les fonctions SQL et tous les appels qui écrivent `knowled
 - Build de prévisualisation Vercel du candidat initial : READY. Les fichiers ajoutés après ce build nécessitent une nouvelle compilation.
 - **Tests Node non exécutés** dans cette session : le conteneur n'a pas d'accès réseau au dépôt GitHub. Vérification locale via `node scripts/test-knowledge-rating-v4.mts && node scripts/test-adaptive-difficulty-v4.mts && node scripts/test-v4-longitudinal.mts && npm run build` demandée avant activation.
 - La V4.3 actuelle ne fait que produire un message candidat ; elle n'est **pas connectée aux écrans**. Les mécanismes de révision V4.4 et le shadow mode de production V4.5 restent à développer et valider.
+
+## Progression V4 — revue ciblée et sécurité adaptative
+- `lib/learning/review-recommendations-v4.ts` : recommandations déterministes basées sur échéance, fragilité, faible confiance et historique d'erreurs ; aucune écriture ni connexion utilisateur.
+- `scripts/test-review-recommendations-v4.mts` : cas synthétiques couvrant les priorités, la déduplication et la déterminisme.
+- `lib/learning/adaptive-difficulty-v4.ts` : limite désormais la progression à un niveau à la fois tant que les missions intermédiaires sont disponibles ; si le catalogue est insuffisant, fallback explicite.
+- `scripts/test-adaptive-difficulty-v4.mts` : cas additionnels sans saut de niveau et disponibilité.
+- Prévisualisation Vercel `dpl_344nQikmcUXWCeP3kaWTsMGGEGCX` : READY. Les tests Node restent à lancer séparément ; la compilation seule ne valide pas la pertinence de l'algorithme.
+
+**Statut : prototype V4, non intégré au runtime des joueurs.** Reste notamment l'analyse exhaustive des écritures, l'étalonnage statistique, les tests automatisés exécutés, les rapports V3/V4 et le rollout contrôlé.
