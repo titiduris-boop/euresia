@@ -112,3 +112,9 @@ Cartographier toutes les fonctions SQL et tous les appels qui écrivent `knowled
 - Prévisualisation Vercel `dpl_344nQikmcUXWCeP3kaWTsMGGEGCX` : READY. Les tests Node restent à lancer séparément ; la compilation seule ne valide pas la pertinence de l'algorithme.
 
 **Statut : prototype V4, non intégré au runtime des joueurs.** Reste notamment l'analyse exhaustive des écritures, l'étalonnage statistique, les tests automatisés exécutés, les rapports V3/V4 et le rollout contrôlé.
+
+## V4 — parcours complet de prévisualisation (sans écriture)
+- `lib/learning/session-preview-v4.ts` orchestre en mémoire : ancien KR, KR candidat, adaptation de difficulté, priorisation des révisions et feedback explicatif. Entrées/sorties typées, aucune connexion à la base.
+- `scripts/test-session-preview-v4.mts` vérifie un scénario entier (connaissance acquise, comparaison, révision, difficulté, reproductibilité, non-mutation des entrées).
+- Cette intégration est **une simulation indépendante** : elle ne modifie ni l'interface joueurs ni les scores.
+- Critères bloquants : exécution réelle des scripts, audits de données et de formules, études de dérive sur cohortes, calibration V4, interface de feedback et stratégie d'activation réversible. Les tests unitaires ne prouvent pas à eux seuls la pertinence pédagogique.
