@@ -285,7 +285,9 @@ try {
           q.publicPayload.options.find(o => o.id === solution.correct_option_id).label;
         await participant.getByLabel(label, { exact: true }).check();
       }
-      await participant.getByRole('button', { name: 'Valider', exact: true }).click();
+      // QCM/true-false submit immediately on selection; only text answers use the form button.
+      if (q.interactionType === 'short_answer')
+        await participant.getByRole('button', { name: 'Valider', exact: true }).click();
     }
   }
   await waitForData(async () => checked(await admin.rpc('get_duel_play_state_v1', {
