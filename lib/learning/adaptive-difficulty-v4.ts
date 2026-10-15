@@ -10,12 +10,17 @@ export function pickDifficultyV4(c:V4AdaptiveContext):V4AdaptiveDecision{
  // Adapt around the last level without uncontrolled jumps; difficulty stays
  // low until sufficient distinct evidence makes a confident estimate possible.
  const delta=recent.length>=3&&successRate!==null?(successRate>=.8?1:successRate<=.4?-1:0):0;
- const target=clamp(base+delta,1,5);
+ const unbounded=clamp(base+delta,1,5);
+ const previous=clamp(Number.isFinite(c.lastDifficulty)?Math.round(c.lastDifficulty):1,1,5);
+ // Never skip more than one difficulty tier between consecutive missions.
+ const target=clamp(unbounded,previous-1,previous+1);
  // Every 4th session invites consolidation, rather than endless escalation.
  const recommended=clamp(c.sessionIndex>0&&c.sessionIndex%4===0?target-1:target,1,5);
  const available=[...new Set(c.availableDifficulties.filter(n=>Number.isInteger(n)&&n>=1&&n<=5))];
  if(!available.length)throw new Error("No playable difficulty available");
- const difficulty=available.sort((a,b)=>Math.abs(a-recommended)-Math.abs(b-recommended)||a-b)[0] as Difficulty;
+ const gradual=available.filter(d=>Math.abs(d-previous)<=1);
+ const candidates=gradual.length?gradual:available;
+ const difficulty=candidates.sort((a,b)=>Math.abs(a-recommended)-Math.abs(b-recommended)||a-b)[0] as Difficulty;
  const reason=difficulty!==recommended?"availability":recommended<target?"consolidation":delta>0?"challenge":"progression";
  return {difficulty,reason,recommended,successRate};
 }
