@@ -124,3 +124,10 @@ Cartographier toutes les fonctions SQL et tous les appels qui écrivent `knowled
 - `npm run test:v4:shadow` lance les six suites synthétiques existantes de l'audit, du KR, de la difficulté, des révisions, des trajectoires longitudinales et du parcours complet.
 - Build preview Vercel `dpl_3oJYqywziL2jzTbtryG1aowYev7n` : **READY**. Il vérifie la compilation de ce commit, **pas l'exécution des six simulations**.
 - Blocage restant : exécuter la commande de test avec Node local et auditer les écarts V0/V4 ; le réseau de l'environnement de contrôle ne permet pas de cloner le dépôt. Aucun branchement à la production ne doit être engagé avant ces preuves.
+
+## V4.5 — audit des situations contre-intuitives
+- Outil ajouté : `npm run audit:v4:contrast` (`scripts/audit-v4-contrast.mts`). Il calcule les écarts KR domaine/global entre V0.1 et V4 sur sept scénarios synthétiques : réussite répétée, nouvelle connaissance, erreur isolée, réussite difficile, confiance seule, ajout d'un domaine, affaiblissement d'un autre domaine.
+- Chaque scénario produit un enregistrement JSON avec les deltas avant/après des deux moteurs, sans lecture ni écriture Supabase.
+- L'audit vérifie l'invariance du KR Sciences lors de l'ajout d'un autre domaine.
+- **Attention :** un résultat favorable sur ces scénarios ne vaut pas calibration du moteur ou preuve de qualité pédagogique. Il faudra examiner les valeurs réelles, constituer des trajectoires complémentaires et confronter le comportement à des critères produits explicites avant activation.
+- Exécuter localement `npm run audit:v4:contrast` après synchronisation Git. Puis partager la sortie pour analyse des effets.
