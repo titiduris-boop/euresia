@@ -40,7 +40,7 @@ try {
     $started = $true
     & docker compose @composeArgs up -d --wait --wait-timeout 90
     if ($LASTEXITCODE -ne 0) { throw "Local PostgreSQL failed to become healthy." }
-    foreach ($file in @("v496_isolated_lab.sql", "v496_isolated_qa.sql", "v4102_local_atomic_shadow.sql", "v4102_local_atomic_shadow_qa.sql")) {
+    foreach ($file in @("v496_isolated_lab.sql", "v496_isolated_qa.sql", "v4102_local_atomic_shadow.sql", "v4102_local_atomic_shadow_qa.sql", "v4104_local_presentations.sql", "v4104_local_presentations_qa.sql")) {
         $path = "sql/$file"
         if (-not (Test-Path $path)) { throw "Missing $path" }
         & docker compose @composeArgs cp $path "postgres:/tmp/$file"
