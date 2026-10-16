@@ -4,7 +4,7 @@
 Les véritables routes POST /api/mission-runs/questions et POST /api/attempts peuvent produire, uniquement à la demande explicite d'un administrateur en environnement non-production, une **empreinte descriptive** d'une question versionnée.
 
 ## Verrouillages
-- Opt-in dans le corps JSON : \`v4105ReadOnlyPreview: true\`, refusé sauf variable serveur \`V4105_READ_ONLY_PREVIEW=1\`, \`VERCEL_ENV != production\`, appartenance côté serveur à \`admin_members_v1\` (\`owner\` ou \`admin\`), mission appartenant à l'acteur et versionnement V2 actif.
+- Opt-in dans le corps JSON : \`v4105ReadOnlyPreview: true\`, refusé sauf variable serveur \`V4105_READ_ONLY_PREVIEW=1\`, \`VERCEL_ENV=preview/development (ou NODE_ENV=development hors Vercel), jamais production\`, appartenance côté serveur à \`admin_members_v1\` (\`owner\` ou \`admin\`), mission appartenant à l'acteur et versionnement V2 actif.
 - Le réglage est désactivé par défaut. Aucun joueur ordinaire ne reçoit un nouvel attribut de réponse ou de question.
 - Le modèle V0.1, ses écritures et les XP restent inchangés ; aucune table ni fonction Supabase ajoutée.
 - L'empreinte est dérivée **de la version publique résolue par le serveur**. Solutions privées, explication et réponse ne sont ni copiées ni hachées.

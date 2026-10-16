@@ -302,7 +302,7 @@ export async function POST(
     if (v4105ReadOnlyPreview) {
       if (!publicContractPreviewEligibleV4105({
         optIn: true, setting: process.env.V4105_READ_ONLY_PREVIEW,
-        vercelEnvironment: process.env.VERCEL_ENV, hasAdminMembership: true,
+        vercelEnvironment: process.env.VERCEL_ENV, nodeEnvironment: process.env.NODE_ENV, hasAdminMembership: true,
         hasMissionContext: typeof missionRunId === "string" && typeof missionStepId === "string",
         versioningActive: contentVersioningEnabledV2(),
       })) {
@@ -312,7 +312,7 @@ export async function POST(
         .select("role").eq("user_id", user.id).maybeSingle();
       v4105Authorized = publicContractPreviewEligibleV4105({
         optIn: true, setting: process.env.V4105_READ_ONLY_PREVIEW,
-        vercelEnvironment: process.env.VERCEL_ENV,
+        vercelEnvironment: process.env.VERCEL_ENV, nodeEnvironment: process.env.NODE_ENV,
         hasAdminMembership: !memberError && (member?.role === "owner" || member?.role === "admin"),
         hasMissionContext: typeof missionRunId === "string" && typeof missionStepId === "string",
         versioningActive: contentVersioningEnabledV2(),

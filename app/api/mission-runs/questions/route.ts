@@ -25,7 +25,7 @@ export async function POST(request: Request) {
     if (v4105ReadOnlyPreview) {
       const enabled = publicContractPreviewEligibleV4105({
         optIn: true, setting: process.env.V4105_READ_ONLY_PREVIEW,
-        vercelEnvironment: process.env.VERCEL_ENV, hasAdminMembership: true,
+        vercelEnvironment: process.env.VERCEL_ENV, nodeEnvironment: process.env.NODE_ENV, hasAdminMembership: true,
         hasMissionContext: true, versioningActive: contentVersioningEnabledV2(),
       });
       if (!enabled) return NextResponse.json({ error: "Preview unavailable" }, { status: 404 });
@@ -33,7 +33,7 @@ export async function POST(request: Request) {
         .select("role").eq("user_id", user.id).maybeSingle();
       v4105Authorized = publicContractPreviewEligibleV4105({
         optIn: true, setting: process.env.V4105_READ_ONLY_PREVIEW,
-        vercelEnvironment: process.env.VERCEL_ENV,
+        vercelEnvironment: process.env.VERCEL_ENV, nodeEnvironment: process.env.NODE_ENV,
         hasAdminMembership: !memberError && (member?.role === "owner" || member?.role === "admin"),
         hasMissionContext: true, versioningActive: contentVersioningEnabledV2(),
       });

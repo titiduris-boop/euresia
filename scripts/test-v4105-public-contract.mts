@@ -39,12 +39,13 @@ const answer = {id:qcm.id,interactionType:qcm.interactionType,prompt:qcm.prompt,
   solution_payload:{correctOption:"a"},explanation:"private",userId:"secret"};
 const previewWithoutPrivate=publicContractV4105({...scope,question:answer});
 assert.deepEqual(previewWithoutPrivate,preview,"private fields must be ignored");
-const normal = {optIn:true,setting:"1",vercelEnvironment:"preview",hasAdminMembership:true,hasMissionContext:true,versioningActive:true};
+const normal = {optIn:true,setting:"1",vercelEnvironment:"preview",nodeEnvironment:"production",hasAdminMembership:true,hasMissionContext:true,versioningActive:true};
 assert.equal(publicContractPreviewEligibleV4105(normal),true);
 for(const changed of [{optIn:"true"},{optIn:false},{setting:"0"},{vercelEnvironment:"production"},
-  {hasAdminMembership:false},{hasMissionContext:false},{versioningActive:false}]) {
+  {vercelEnvironment:undefined},{vercelEnvironment:undefined,nodeEnvironment:"production"},{hasAdminMembership:false},{hasMissionContext:false},{versioningActive:false}]) {
   assert.equal(publicContractPreviewEligibleV4105({...normal,...changed}),false,JSON.stringify(changed));
 }
+assert.equal(publicContractPreviewEligibleV4105({...normal,vercelEnvironment:undefined,nodeEnvironment:"development"}),true);
 const questions = readFileSync("app/api/mission-runs/questions/route.ts","utf8");
 const attempts = readFileSync("app/api/attempts/route.ts","utf8");
 for(const [name,source] of [["questions",questions],["attempts",attempts]] as const) {

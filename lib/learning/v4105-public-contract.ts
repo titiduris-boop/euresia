@@ -107,12 +107,14 @@ export function publicContractPreviewEligibleV4105(input: Readonly<{
   optIn: unknown;
   setting: string | undefined;
   vercelEnvironment: string | undefined;
+  nodeEnvironment: string | undefined;
   hasAdminMembership: boolean;
   hasMissionContext: boolean;
   versioningActive: boolean;
 }>): boolean {
   return input.optIn === true &&
     input.setting === "1" &&
-    input.vercelEnvironment !== "production" &&
+    (input.vercelEnvironment === "preview" || input.vercelEnvironment === "development" ||
+      (input.vercelEnvironment === undefined && input.nodeEnvironment === "development")) &&
     input.hasAdminMembership && input.hasMissionContext && input.versioningActive;
 }
