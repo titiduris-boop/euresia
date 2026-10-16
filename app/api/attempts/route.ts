@@ -19,7 +19,8 @@ import { createClient } from "@/lib/supabase/server";
 // =========================================================
 
 import { validateAnswer } from "@/lib/learning/answer-validation-v1";
-import { contentVersioningEnabledV2, resolveQuestionVersionV2 } from "@/lib/learning/content-version-v2";
+import { contentVersioningEnabledV2, publicQuestionVersionV2, resolveQuestionVersionV2 } from "@/lib/learning/content-version-v2";
+import {publicContractV4105, publicContractPreviewEligibleV4105} from "@/lib/learning/v4105-public-contract";
 
 // =========================================================
 // POST /api/attempts
@@ -88,6 +89,7 @@ export async function POST(
       diagnosticRunId = null,
       diagnosticItemId = null,
       presentationId = null,
+      v4105ReadOnlyPreview = false,
     } = body;
 
     if (
@@ -292,6 +294,34 @@ export async function POST(
     const admin =
       createAdminClient();
 
+    // V4.10.5 is opt-in only and disabled by default. It never writes V4 data.
+    if (typeof v4105ReadOnlyPreview !== "boolean") {
+      return withServerTiming(NextResponse.json({ error: "Invalid preview request" }, { status: 400 }), startedAt);
+    }
+    let v4105Authorized = false;
+    if (v4105ReadOnlyPreview) {
+      if (!publicContractPreviewEligibleV4105({
+        optIn: true, setting: process.env.V4105_READ_ONLY_PREVIEW,
+        vercelEnvironment: process.env.VERCEL_ENV, hasAdminMembership: true,
+        hasMissionContext: typeof missionRunId === "string" && typeof missionStepId === "string",
+        versioningActive: contentVersioningEnabledV2(),
+      })) {
+        return withServerTiming(NextResponse.json({ error: "Preview unavailable" }, { status: 404 }), startedAt);
+      }
+      const {data: member, error: memberError} = await admin.from("admin_members_v1")
+        .select("role").eq("user_id", user.id).maybeSingle();
+      v4105Authorized = publicContractPreviewEligibleV4105({
+        optIn: true, setting: process.env.V4105_READ_ONLY_PREVIEW,
+        vercelEnvironment: process.env.VERCEL_ENV,
+        hasAdminMembership: !memberError && (member?.role === "owner" || member?.role === "admin"),
+        hasMissionContext: typeof missionRunId === "string" && typeof missionStepId === "string",
+        versioningActive: contentVersioningEnabledV2(),
+      });
+      if (!v4105Authorized) {
+        return withServerTiming(NextResponse.json({ error: "Preview unavailable" }, { status: 404 }), startedAt);
+      }
+    }
+
     // ------------------------------------------------------
     // 3. Retrieve Interaction
     // ------------------------------------------------------
@@ -317,6 +347,7 @@ export async function POST(
     ]);
     let { data: solution, error: solutionError } = solutionResult;
     let contentReleaseId: string | null = null;
+    let v4105ReadOnlyContract: ReturnType<typeof publicContractV4105> | null = null;
 
     if (
       interactionError ||
@@ -719,6 +750,12 @@ export async function POST(
         missionRunId: resolvedMissionRunId, diagnosticRunId: resolvedDiagnosticRunId, presentationId,
       });
       contentReleaseId = version.release_id;
+      if (v4105Authorized && resolvedMissionRunId && resolvedMissionStepId) {
+        v4105ReadOnlyContract = publicContractV4105({
+          missionRunId: resolvedMissionRunId, missionStepId: resolvedMissionStepId,
+          releaseId: version.release_id, question: publicQuestionVersionV2(version),
+        });
+      }
       // Type, identity and difficulty belong to the presented version too.
       Object.assign(interaction, {knowledge_node_id:version.knowledge_node_id,
         interaction_type:version.interaction_type,base_difficulty:version.base_difficulty});
@@ -1320,6 +1357,7 @@ export async function POST(
     // ------------------------------------------------------
 
     return withServerTiming(NextResponse.json({
+      ...(v4105ReadOnlyContract ? {v4105ReadOnlyPreview: v4105ReadOnlyContract} : {}),
       attemptId:
         attempt.id,
 

@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import { createClient } from "@/lib/supabase/server";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { contentVersioningEnabledV2, publicQuestionVersionV2, resolveQuestionVersionV2 } from "@/lib/learning/content-version-v2";
+import {publicContractV4105, publicContractPreviewEligibleV4105} from "@/lib/learning/v4105-public-contract";
 
 export async function POST(request: Request) {
   if (!contentVersioningEnabledV2()) return NextResponse.json({ versioned: false });
@@ -9,19 +10,49 @@ export async function POST(request: Request) {
   const { data: { user } } = await client.auth.getUser();
   if (!user) return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
   try {
-    const { missionRunId } = await request.json();
+    const { missionRunId, v4105ReadOnlyPreview = false } = (await request.json()) ?? {};
+    if (typeof v4105ReadOnlyPreview !== "boolean") {
+      return NextResponse.json({ error: "Invalid preview request" }, { status: 400 });
+    }
     if (typeof missionRunId !== "string") return NextResponse.json({ error: "Invalid run" }, { status: 400 });
     const admin = createAdminClient();
     const { data: run, error } = await admin.from("mission_runs").select("mission_id")
       .eq("id", missionRunId).eq("user_id", user.id).eq("status", "in_progress").single();
     if (error || !run) return NextResponse.json({ error: "Run unavailable" }, { status: 404 });
+    // Optional, strictly admin-only, preproduction PUBLIC contract comparison.
+    // Normal gameplay response and all persisted data are unchanged.
+    let v4105Authorized = false;
+    if (v4105ReadOnlyPreview) {
+      const enabled = publicContractPreviewEligibleV4105({
+        optIn: true, setting: process.env.V4105_READ_ONLY_PREVIEW,
+        vercelEnvironment: process.env.VERCEL_ENV, hasAdminMembership: true,
+        hasMissionContext: true, versioningActive: contentVersioningEnabledV2(),
+      });
+      if (!enabled) return NextResponse.json({ error: "Preview unavailable" }, { status: 404 });
+      const {data: member, error: memberError} = await admin.from("admin_members_v1")
+        .select("role").eq("user_id", user.id).maybeSingle();
+      v4105Authorized = publicContractPreviewEligibleV4105({
+        optIn: true, setting: process.env.V4105_READ_ONLY_PREVIEW,
+        vercelEnvironment: process.env.VERCEL_ENV,
+        hasAdminMembership: !memberError && (member?.role === "owner" || member?.role === "admin"),
+        hasMissionContext: true, versioningActive: contentVersioningEnabledV2(),
+      });
+      if (!v4105Authorized) return NextResponse.json({ error: "Preview unavailable" }, { status: 404 });
+    }
     const { data: steps, error: stepsError } = await admin.from("mission_steps").select("id,interaction_id")
       .eq("mission_id", run.mission_id).order("position");
     if (stepsError || !steps) throw new Error("Steps unavailable");
-    const questions = await Promise.all(steps.filter(s => s.interaction_id).map(async s => ({
-      stepId: s.id,
-      interaction: publicQuestionVersionV2(await resolveQuestionVersionV2(admin, user.id, s.interaction_id, { missionRunId })),
-    })));
+    const questions = await Promise.all(steps.filter(s => s.interaction_id).map(async s => {
+      const version = await resolveQuestionVersionV2(admin, user.id, s.interaction_id, { missionRunId });
+      const interaction = publicQuestionVersionV2(version);
+      return {
+        stepId: s.id,
+        interaction,
+        ...(v4105Authorized ? {v4105ReadOnlyPreview: publicContractV4105({
+          missionRunId, missionStepId: s.id, releaseId: version.release_id, question: interaction,
+        })} : {}),
+      };
+    }));
     return NextResponse.json({ versioned: true, questions });
   } catch {
     return NextResponse.json({ error: "Questions temporairement indisponibles. Ta progression reste enregistrée." }, { status: 503 });
