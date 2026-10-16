@@ -59,7 +59,6 @@ CREATE TABLE IF NOT EXISTS euresia_v496_lab.events (
 ALTER TABLE euresia_v496_lab.players ENABLE ROW LEVEL SECURITY;
 ALTER TABLE euresia_v496_lab.runs ENABLE ROW LEVEL SECURITY;
 ALTER TABLE euresia_v496_lab.events ENABLE ROW LEVEL SECURITY;
-ALTER TABLE euresia_v496_lab.snapshots ENABLE ROW LEVEL SECURITY;
 CREATE UNIQUE INDEX IF NOT EXISTS v496_one_answer_per_step ON euresia_v496_lab.events(run_id,step_id)
  WHERE kind='mission_answer';
 CREATE INDEX IF NOT EXISTS v496_user_event_revision ON euresia_v496_lab.events(user_id,revision);
@@ -79,6 +78,8 @@ CREATE TABLE IF NOT EXISTS euresia_v496_lab.snapshots (
  FOREIGN KEY(run_id,user_id) REFERENCES euresia_v496_lab.runs(run_id,user_id),
  CHECK(score IS NULL)
 );
+
+ALTER TABLE euresia_v496_lab.snapshots ENABLE ROW LEVEL SECURITY;
 
 -- Immutable event/snapshot receipts. Lab setup/teardown use DROP SCHEMA, not UPDATE.
 CREATE OR REPLACE FUNCTION euresia_v496_lab.reject_change() RETURNS trigger
