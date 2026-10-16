@@ -43,6 +43,7 @@ async function AdminContent(){
     <p className="text-sm leading-relaxed text-slate-300">Pilotez les joueurs, la qualité des questions et les signalements.</p>
     <nav aria-label="Navigation administrateur" className="flex gap-1 text-xs font-medium">
      <a href="#statistiques" className="rounded-lg bg-violet-400/10 px-3 py-2 text-violet-200 transition-colors hover:bg-violet-400/20">Statistiques</a>
+     <Link href="/admin/v4-lab" className="rounded-lg px-3 py-2 text-slate-300 transition-colors hover:bg-white/5 hover:text-white">Laboratoire V4</Link>
      <a href="#signalements" className="rounded-lg px-3 py-2 text-slate-300 transition-colors hover:bg-white/5 hover:text-white">Signalements{rows.some(r=>r.status==="open")?" · "+rows.filter(r=>r.status==="open").length:""}</a>
     </nav>
    </div>
