@@ -36,7 +36,7 @@ async function CaptureContent({searchParams}:Props){
         </div>
         <nav aria-label="Navigation du laboratoire" className="flex flex-wrap gap-2 text-xs">
           <Link href="/admin/v4-lab/history" className="rounded-lg border border-white/20 px-3 py-2 hover:bg-white/10">&larr; Historique V4.9.4</Link>
-          <Link href="/admin/v4-lab/scoring" className="rounded-lg border border-violet-400/30 bg-violet-400/10 px-3 py-2 text-violet-200 hover:bg-violet-400/20">Comparateur V4.9.3 &nearr;</Link>
+          <Link href="/admin/v4-lab/scoring" className="rounded-lg border border-violet-400/30 bg-violet-400/10 px-3 py-2 text-violet-200 hover:bg-violet-400/20">Comparateur V4.9.3 ↗</Link>
         </nav>
       </header>
       <section className="rounded-2xl border border-amber-400/25 bg-amber-400/[.05] p-4 text-sm leading-relaxed text-amber-100">
@@ -94,8 +94,8 @@ async function CaptureContent({searchParams}:Props){
           <div className="rounded-2xl border border-white/10 bg-[#131b30] p-5 sm:p-6">
             <h3 className="text-base font-semibold">Journal d&apos;événements simulé</h3>
             <div className="mt-4 overflow-x-auto">
-              <table className="w-full min-w-[420px] text-left text-sm"><thead><tr className="border-b border-white/10 text-xs text-slate-400"><th className="pb-2">Révision</th><th className="pb-2">Source</th><th className="pb-2">Identifiant fictif</th></tr></thead>
-                <tbody>{[...selected.trace.ledger].sort((a,b)=>a.revision-b.revision).map(event=><tr key={event.id} className="border-b border-white/10"><td className="py-2 tabular-nums">{event.revision}</td><td className="py-2">{event.kind==="mission_answer"?"Mission":event.kind==="diagnostic_answer"?"Diagnostic":"Autre apprentissage"}</td><td className="py-2 font-mono text-xs text-slate-400">{event.id}</td></tr>)}</tbody>
+              <table className="w-full min-w-[420px] text-left text-sm"><thead><tr className="border-b border-white/10 text-xs text-slate-400"><th className="pb-2">Révision</th><th className="pb-2">Source</th><th className="pb-2">Repère fictif</th></tr></thead>
+                <tbody>{[...selected.trace.ledger].sort((a,b)=>a.revision-b.revision).map((event, index)=><tr key={event.id} className="border-b border-white/10"><td className="py-2 tabular-nums">{event.revision}</td><td className="py-2">{event.kind==="mission_answer"?"Mission":event.kind==="diagnostic_answer"?"Diagnostic":"Autre apprentissage"}</td><td className="py-2 font-mono text-xs text-slate-400">Événement {index + 1}</td></tr>)}</tbody>
               </table>
             </div>
           </div>
