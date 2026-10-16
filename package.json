@@ -64,7 +64,8 @@
     "check:local:full": "node scripts/check-local.mjs --full",
     "test:v4:shadow": "node scripts/audit-v4-rating-synthetic.mts && node scripts/test-knowledge-rating-v4.mts && node scripts/test-adaptive-difficulty-v4.mts && node scripts/test-review-recommendations-v4.mts && node scripts/test-v4-longitudinal.mts && node scripts/test-session-preview-v4.mts",
     "audit:v4:contrast": "node scripts/audit-v4-contrast.mts",
-    "test:v4:candidate2": "node scripts/test-v4-candidate-2-contrast.mts"
+    "test:v4:candidate2": "node scripts/test-v4-candidate-2-contrast.mts",
+    "test:v4:candidate3": "node scripts/test-v4-candidate-3-global.mts"
   },
   "dependencies": {
     "@radix-ui/react-dropdown-menu": "^2.1.14",
