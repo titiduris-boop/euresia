@@ -78,7 +78,7 @@ DECLARE v_run euresia_v496_lab.runs%ROWTYPE;
         v_p euresia_v496_lab.presentations_v4104%ROWTYPE;
         v_map euresia_v496_lab.run_question_map_v4104%ROWTYPE;
         v_existing euresia_v496_lab.answer_evidence_links_v4106%ROWTYPE;
-        v_receipt jsonb; v_actual_hash text;
+        v_receipt jsonb; v_actual_hash text; v_had_existing boolean;
 BEGIN
  IF p_user IS NULL OR p_run IS NULL OR p_attempt IS NULL OR p_step IS NULL OR
     p_presentation IS NULL OR COALESCE(p_payload_hash,'') !~ '^sha256:[0-9a-f]{64}$' THEN
@@ -108,7 +108,8 @@ BEGIN
  END IF;
  SELECT * INTO v_existing FROM euresia_v496_lab.answer_evidence_links_v4106
     WHERE run_id=p_run AND step_id=p_step;
- IF FOUND AND (v_existing.attempt_id IS DISTINCT FROM p_attempt OR
+ v_had_existing:=FOUND;
+ IF v_had_existing AND (v_existing.attempt_id IS DISTINCT FROM p_attempt OR
                v_existing.presentation_id IS DISTINCT FROM p_presentation OR
                v_existing.user_id IS DISTINCT FROM p_user OR
                v_existing.release_id IS DISTINCT FROM v_p.release_id OR
@@ -119,10 +120,10 @@ BEGIN
 
  v_receipt:=euresia_v496_lab.submit_presented_answer_v4104(
   p_user,p_run,p_attempt,p_step,p_presentation,p_payload_hash);
- IF FOUND AND (v_receipt->>'duplicate') IS DISTINCT FROM 'true' THEN
+ IF v_had_existing AND (v_receipt->>'duplicate') IS DISTINCT FROM 'true' THEN
    RAISE EXCEPTION 'Linked retry did not return duplicate canonical receipt' USING ERRCODE='P0001';
  END IF;
- IF NOT FOUND THEN
+ IF NOT v_had_existing THEN
    IF (v_receipt->>'duplicate') IS DISTINCT FROM 'false' THEN
      RAISE EXCEPTION 'Refusing retrospective linking of legacy canonical answer' USING ERRCODE='P0001';
    END IF;

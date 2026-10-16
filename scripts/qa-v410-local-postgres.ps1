@@ -54,6 +54,17 @@ try {
     if ($LASTEXITCODE -ne 0) { throw "Atomic canonical+shadow concurrency QA failed." }
     & node scripts/test-v4104-presentation-concurrency.mjs
     if ($LASTEXITCODE -ne 0) { throw "V4.10.4 presentation concurrency QA failed." }
+    # Install v4.10.6 only AFTER previous concurrency tests for backward compatibility.
+    foreach ($file in @("v4106_local_evidence_links.sql", "v4106_local_evidence_links_qa.sql")) {
+        $path = "sql/$file"
+        if (-not (Test-Path $path)) { throw "Missing $path" }
+        & docker compose @composeArgs cp $path "postgres:/tmp/$file"
+        if ($LASTEXITCODE -ne 0) { throw "Copy failed: $file" }
+        & docker compose @composeArgs exec -T postgres psql -X -v ON_ERROR_STOP=1 -U euresia_lab -d euresia_v496_sandbox -f "/tmp/$file"
+        if ($LASTEXITCODE -ne 0) { throw "V4.10.6 PostgreSQL QA failed: $file" }
+    }
+    & node scripts/test-v4106-linked-concurrency.mjs
+    if ($LASTEXITCODE -ne 0) { throw "V4.10.6 concurrent linked-evidence QA failed." }
     Write-Host "PASS V4.10: local disposable PostgreSQL and concurrent QA"
 } finally {
     if ($started) { & docker compose @composeArgs down --volumes --remove-orphans }
