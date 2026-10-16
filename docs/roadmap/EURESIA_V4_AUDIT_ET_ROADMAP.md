@@ -139,3 +139,11 @@ Cartographier toutes les fonctions SQL et tous les appels qui écrivent `knowled
 - Commande : `npm run test:v4:candidate2`.
 - Preview Vercel `dpl_BL757QeEDnaAKXPhMeaSq4MuD4kn` : READY. Tests Node comparatifs encore à exécuter en local.
 - **La V4 reste inactive dans les parcours du jeu**. La formule n'est pas scientifiquement étalonnée et le score global doit faire l'objet d'une validation UX, notamment pour les joueurs spécialistes.
+
+## Candidate 3 — score global observé, sans domaines fictifs (16 octobre)
+- `lib/learning/knowledge-rating-v4-candidate-3.ts` conserve le calcul par domaine du candidat 2, mais calcule le global uniquement sur les domaines observés. La couverture (`breadth`) et la fiabilité restent **indépendantes**.
+- Le global est marqué `partial` lorsque moins de sept domaines ont été observés ; ne pas afficher cette estimation partielle comme un niveau complet.
+- Comparaisons spécialistes, généralistes, explorateurs et fiabilité : `npm run test:v4:candidate3`.
+- Garde-fous : domaines inexistants non ajoutés, indépendance des scores de domaine, confiance n'altérant pas la maîtrise.
+- **Compromis explicite** : l'ajout d'un domaine faible peut toujours faire baisser une moyenne observée ; le candidat 3 n'est donc **pas encore** une réponse complète au problème de volatilité du global. Il faudra évaluer UX et une normalisation reproductible, sans masquer artificiellement les changements. Ne pas basculer les scores existants.
+- La validation des tests Node et du parcours joueur reste nécessaire avant toute adoption.
