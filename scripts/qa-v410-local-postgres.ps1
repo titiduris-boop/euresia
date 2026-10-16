@@ -8,8 +8,24 @@ $started = $false
 try {
     if (-not (Get-Command docker -ErrorAction SilentlyContinue)) { throw "Local Docker Desktop is required." }
     if (-not (Get-Command node -ErrorAction SilentlyContinue)) { throw "Node.js is required." }
-    $endpoint = ((& docker context inspect --format '{{(index .Endpoints "docker").Host}}') | Select-Object -First 1)
-    if ($LASTEXITCODE -ne 0 -or -not $endpoint -or $endpoint -notmatch '^(npipe|unix)://') {
+    # PowerShell strips nested quotes in Docker Go templates on some Windows versions.
+    # Inspect plain JSON instead; DOCKER_HOST must not redirect to a remote engine.
+    if ($env:DOCKER_HOST -and $env:DOCKER_HOST -notmatch '^(npipe|unix)://') {
+        throw "Remote DOCKER_HOST refused. Use a local Docker Desktop/Unix socket."
+    }
+    $contextName = ((& docker context show) | Select-Object -First 1)
+    if ($LASTEXITCODE -ne 0 -or [string]::IsNullOrWhiteSpace($contextName)) {
+        throw "Unable to determine the active Docker context."
+    }
+    $contextRaw = @(& docker context inspect $contextName)
+    if ($LASTEXITCODE -ne 0) { throw "Unable to inspect the active Docker context." }
+    try {
+        $contextObjects = ConvertFrom-Json -InputObject ($contextRaw -join [Environment]::NewLine)
+        $endpoint = [string](@($contextObjects)[0].Endpoints.docker.Host)
+    } catch {
+        throw "Unable to parse the active Docker context JSON."
+    }
+    if ([string]::IsNullOrWhiteSpace($endpoint) -or $endpoint -notmatch '^(npipe|unix)://') {
         throw "Remote Docker context refused. Use a local Docker Desktop/Unix socket."
     }
     & docker compose version | Out-Null
