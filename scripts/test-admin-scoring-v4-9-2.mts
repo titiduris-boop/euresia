@@ -66,7 +66,7 @@ const page = readFileSync(resolve(root,"app/admin/v4-lab/scoring/page.tsx"),"utf
 const guard = page.indexOf("await requireAdminV1()");
 const build = page.indexOf("buildScoringLabV492()");
 assert.ok(guard >= 0 && build > guard,"Admin guard must precede data construction");
-assert.match(page,/force-dynamic/);
+assert.doesNotMatch(page,/export\s+const\s+dynamic\b/,"Next 16 cacheComponents disallows route dynamic export");
 assert.match(page,/index: false, follow: false/);
 for (const name of ["lib/admin/scoring-comparison-v4-9-2.ts","lib/admin/scoring-scenarios-v4-9-2.ts","components/admin/scoring-lab-v4-9-2.tsx"]) {
   const body = readFileSync(resolve(root,name),"utf8");

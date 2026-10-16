@@ -2,6 +2,7 @@
 
 import {useState, type ChangeEvent} from "react";
 import Link from "next/link";
+import {ScoringInterpretationV493} from "@/components/admin/scoring-interpretation-v4-9-3";
 import type {
   ModelIdV492, RatingMetricV492, ScenarioResultV492, ScoringLabDataV492,
   StageV492,
@@ -57,7 +58,7 @@ function ProgressPlot({scenario,scope,selected}:{scenario: ScenarioResultV492;sc
         const route = points.map((p,index) => `${index === 0 ? "M" : "L"}${x(p.index).toFixed(2)} ${y(p.score).toFixed(2)}`).join(" ");
         const current = reading(scenario.stages[selected],m.id,scope);
         return <g key={m.id}>
-          {route && <path d={route} fill="none" stroke={m.line} strokeWidth="2.8" strokeLinejoin="round" strokeLinecap="round"/>}
+          {route && <path d={route} fill="none" stroke={m.line} strokeWidth="2.8" strokeDasharray={m.id === "v491" ? "7 5" : undefined} strokeLinejoin="round" strokeLinecap="round"/>}
           {current && <circle cx={x(selected)} cy={y(current.score)} r="4.6" fill={m.line} stroke="#0b142a" strokeWidth="2"/>}
         </g>;
       })}
@@ -93,9 +94,9 @@ function ModelCard({id,current,previous,scope}:{id: ModelIdV492;current: StageV4
       {now && <span className="text-xs text-slate-500">/ 1000</span>}
     </div>
     <p className={`mt-2 text-xs font-semibold ${change !== null && change < 0 ? "text-amber-300" : "text-slate-300"}`}>
-      {signed(change)} <span className="font-normal text-slate-500">sur la mission</span>
+      {change === null && now && !before ? "Première estimation" : signed(change)} <span className="font-normal text-slate-500">sur la mission</span>
     </p>
-    <div className="mt-5 flex justify-between gap-2 text-xs text-slate-400"><span>Fiabilit&eacute; du mod&egrave;le</span><span className="tabular-nums">{reliability} %</span></div>
+    <div className="mt-5 flex justify-between gap-2 text-xs text-slate-400"><span>Indice interne du mod&egrave;le</span><span className="tabular-nums">{reliability} %</span></div>
     <div role="progressbar" aria-label={`Fiabilit\u00e9 ${model.title}`} aria-valuemin={0} aria-valuemax={100} aria-valuenow={reliability} className="mt-2 h-1.5 overflow-hidden rounded-full bg-white/10">
       <div className={`h-full rounded-full ${model.bar}`} style={{width:`${reliability}%`}}/>
     </div>
@@ -136,7 +137,7 @@ export function ScoringLabV492({data}:{data:ScoringLabDataV492}) {
         </div>
         <nav aria-label="Navigation du laboratoire" className="flex flex-wrap gap-2 text-xs font-medium">
           <Link href="/admin/v4-lab" className="rounded-xl border border-white/15 px-3 py-2.5 text-slate-300 transition hover:bg-white/5 hover:text-white">&larr; Laboratoire V4</Link>
-          <Link href="/admin/v4-lab/mission?mode=real" className="rounded-xl border border-violet-300/25 bg-violet-300/10 px-3 py-2.5 text-violet-100 transition hover:bg-violet-300/20">Missions r&eacute;elles V4.8 &nearr;</Link>
+          <Link href="/admin/v4-lab/mission?mode=real" className="rounded-xl border border-violet-300/25 bg-violet-300/10 px-3 py-2.5 text-violet-100 transition hover:bg-violet-300/20">Missions r&eacute;elles V4.8 &#8599;</Link>
         </nav>
       </header>
 
@@ -175,6 +176,7 @@ export function ScoringLabV492({data}:{data:ScoringLabDataV492}) {
         </div>
       </section>
 
+      <ScoringInterpretationV493 scenario={scenario} stage={current} scope={scope}/>
       <section aria-labelledby="score-models-title" className="space-y-4">
         <div className="flex flex-wrap items-end justify-between gap-2"><div><p className="text-xs font-semibold uppercase tracking-[.15em] text-violet-300">Lecture comparative</p><h2 id="score-models-title" className="mt-1 text-xl font-bold">Avant &rarr; apr&egrave;s la mission</h2></div><span className="text-xs text-slate-500">Niveau /1000 &middot; fiabilit&eacute; s&eacute;par&eacute;e</span></div>
         <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-4">
@@ -196,7 +198,7 @@ export function ScoringLabV492({data}:{data:ScoringLabDataV492}) {
             <p className="text-xs font-semibold text-violet-200">Suggestion de r&eacute;vision &middot; simul&eacute;e</p>
             <p className="mt-2 text-sm leading-6 text-slate-200">{mission?.nextStep}</p>
           </div>
-          <p className="mt-4 text-xs leading-6 text-slate-400">C4 prot&eacute;g&eacute;e : {signed(guardedDelta)}. V4.9.1 : {signed(stableDelta)}. Les coefficients ne sont pas valid&eacute;s statistiquement.</p>
+          <p className="mt-4 text-xs leading-6 text-slate-400">C4 prot&eacute;g&eacute;e : {c4After && !c4Before ? "Première estimation" : signed(guardedDelta)}. V4.9.1 : {stableAfter && !stableBefore ? "Première estimation" : signed(stableDelta)}. Les coefficients ne sont pas valid&eacute;s statistiquement.</p>
         </section>
       </div>
 
@@ -213,7 +215,7 @@ export function ScoringLabV492({data}:{data:ScoringLabDataV492}) {
           <p className="mt-2 text-xs leading-6 text-slate-400">{mission?.cappedBySession ?? 0} ajustement(s) plafonn&eacute;(s) ; {mission?.repeatsIgnored ?? 0} interaction(s) ignor&eacute;e(s) par l&apos;anti-double-comptage.</p>
         </div>
       </section>
-      <footer className="border-t border-white/10 pt-5 text-xs leading-6 text-slate-500">Exp&eacute;rimentation V4.9.2 &mdash; aucune d&eacute;cision de remplacement du KR actuel. Toute activation exigerait une calibration, des snapshots historiques fiables, une revue de s&eacute;curit&eacute; et une strat&eacute;gie de retour arri&egrave;re.</footer>
+      <footer className="border-t border-white/10 pt-5 text-xs leading-6 text-slate-500">Exp&eacute;rimentation V4.9.2 + interpr&eacute;tation V4.9.3 &mdash; aucune d&eacute;cision de remplacement du KR actuel. Toute activation exigerait une calibration, des snapshots historiques fiables, une revue de s&eacute;curit&eacute; et une strat&eacute;gie de retour arri&egrave;re.</footer>
     </div>
   </main>;
 }
