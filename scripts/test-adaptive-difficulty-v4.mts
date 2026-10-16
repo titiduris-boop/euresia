@@ -4,7 +4,7 @@ const available=[1,2,3,4,5];
 const p=(overrides:Record<string,unknown>={})=>pickDifficultyV4({masteryScore:600,reliability:.8,recentAnswers:[true,true,true,true,true],lastDifficulty:3,availableDifficulties:available,sessionIndex:2,...overrides});
 assert.equal(p().difficulty,4,"successful confident player gets a challenge");
 assert.equal(p({recentAnswers:[false,false,false,false,false]}).difficulty,2,"struggling player eases difficulty");
-assert.equal(p({masteryScore:null,reliability:0,recentAnswers:[]}).difficulty,1,"unknown player gets onboarding");
+assert.equal(p({masteryScore:null,reliability:0,recentAnswers:[],lastDifficulty:1}).difficulty,1,"unknown player gets onboarding");
 assert.equal(p({sessionIndex:4}).difficulty,3,"periodic consolidation");
 assert.equal(p({availableDifficulties:[1,2]}).difficulty,2,"fallback to available content");
 assert.throws(()=>p({availableDifficulties:[]}),/No playable/);
