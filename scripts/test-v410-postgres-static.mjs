@@ -1,0 +1,22 @@
+/** Static check only: does NOT attest PostgreSQL execution. */
+import assert from "node:assert/strict";
+import {readFileSync} from "node:fs";
+const sql=readFileSync("sql/v496_isolated_lab.sql","utf8");
+const qa=readFileSync("sql/v496_isolated_qa.sql","utf8");
+const compose=readFileSync("docker-compose.v410.yml","utf8");
+const runner=readFileSync("scripts/qa-v410-local-postgres.ps1","utf8");
+const a=sql.indexOf("CREATE TABLE IF NOT EXISTS euresia_v496_lab.snapshots");
+const b=sql.indexOf("ALTER TABLE euresia_v496_lab.snapshots ENABLE ROW LEVEL SECURITY;");
+assert.ok(a>=0&&b>a,"snapshot RLS must follow table creation");
+assert.doesNotMatch(sql,/\bSECURITY\s+DEFINER\b/i);
+assert.match(sql,/CHECK\(score IS NULL\)/);
+assert.match(sql,/REVOKE ALL ON ALL FUNCTIONS IN SCHEMA euresia_v496_lab FROM PUBLIC/);
+assert.match(qa,/ROLLBACK;\s*$/);
+assert.match(compose,/postgres:17-alpine/);
+assert.match(compose,/tmpfs:/);
+assert.match(compose,/internal:\s*true/);
+assert.doesNotMatch(compose,/^\s*ports:/m);
+assert.match(runner,/docker context inspect/);
+assert.ok(runner.indexOf("$env:EURESIA_V410_DB_PASSWORD =")<runner.indexOf("ps --all --quiet"));
+assert.match(runner,/down --volumes --remove-orphans/);
+console.log("PASS V4.10 static isolation QA (not a real database test)");

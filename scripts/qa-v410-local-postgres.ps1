@@ -1,0 +1,43 @@
+# Run from Windows PowerShell; local disposable PostgreSQL only.
+$ErrorActionPreference = "Stop"
+Set-StrictMode -Version Latest
+$root = (Resolve-Path (Join-Path $PSScriptRoot "..")).Path
+Push-Location $root
+$composeArgs = @("--project-name", "euresia-v410-local", "-f", "docker-compose.v410.yml")
+$started = $false
+try {
+    if (-not (Get-Command docker -ErrorAction SilentlyContinue)) { throw "Local Docker Desktop is required." }
+    if (-not (Get-Command node -ErrorAction SilentlyContinue)) { throw "Node.js is required." }
+    $endpoint = ((& docker context inspect --format '{{(index .Endpoints "docker").Host}}') | Select-Object -First 1)
+    if ($LASTEXITCODE -ne 0 -or -not $endpoint -or $endpoint -notmatch '^(npipe|unix)://') {
+        throw "Remote Docker context refused. Use a local Docker Desktop/Unix socket."
+    }
+    & docker compose version | Out-Null
+    if ($LASTEXITCODE -ne 0) { throw "Docker Compose v2 is required." }
+    $env:EURESIA_V410_DB_PASSWORD = [guid]::NewGuid().ToString("N")
+    $env:EURESIA_V410_LAB_CONFIRMED = "LOCAL_DISPOSABLE_DB_ONLY"
+    $running = @(& docker compose @composeArgs ps --all --quiet)
+    if ($LASTEXITCODE -ne 0) { throw "Unable to inspect existing lab containers." }
+    if (@($running | Where-Object { $_ -and $_.Trim() }).Count -gt 0) {
+        throw "Lab already exists; no container will be changed. Inspect it manually."
+    }
+    $started = $true
+    & docker compose @composeArgs up -d --wait --wait-timeout 90
+    if ($LASTEXITCODE -ne 0) { throw "Local PostgreSQL failed to become healthy." }
+    foreach ($file in @("v496_isolated_lab.sql", "v496_isolated_qa.sql")) {
+        $path = "sql/$file"
+        if (-not (Test-Path $path)) { throw "Missing $path" }
+        & docker compose @composeArgs cp $path "postgres:/tmp/$file"
+        if ($LASTEXITCODE -ne 0) { throw "Copy failed: $file" }
+        & docker compose @composeArgs exec -T postgres psql -X -v ON_ERROR_STOP=1 -U euresia_lab -d euresia_v496_sandbox -f "/tmp/$file"
+        if ($LASTEXITCODE -ne 0) { throw "PostgreSQL QA failed: $file" }
+    }
+    & node scripts/test-v410-postgres-concurrency.mjs
+    if ($LASTEXITCODE -ne 0) { throw "Concurrent PostgreSQL QA failed." }
+    Write-Host "PASS V4.10: local disposable PostgreSQL and concurrent QA"
+} finally {
+    if ($started) { & docker compose @composeArgs down --volumes --remove-orphans }
+    Remove-Item Env:EURESIA_V410_DB_PASSWORD -ErrorAction SilentlyContinue
+    Remove-Item Env:EURESIA_V410_LAB_CONFIRMED -ErrorAction SilentlyContinue
+    Pop-Location
+}
