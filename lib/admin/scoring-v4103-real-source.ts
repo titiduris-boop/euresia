@@ -131,6 +131,7 @@ export function inspectRealMissionEvidenceV4103(
       }
       seenAttemptIds.add(attempt.id);
       if (attempt.presentationId) presentationReferences++;
+      if (attempt.interactionType === "qcm") qcmAnswers++;
       if (!attempt.contentReleaseId || attempt.contentReleaseId !== run.contentReleaseId) {
         missingOrWrongRelease++;
         clean = false;
@@ -151,7 +152,6 @@ export function inspectRealMissionEvidenceV4103(
       }
       verifiedMetadataAnswers++;
       if (attempt.interactionType === "qcm") {
-        qcmAnswers++;
         if (publicQcmOptionsValid(version.publicPayload)) qcmWithValidatedVersionOptions++;
         else {
           qcmOptionMetadataMissing++;
