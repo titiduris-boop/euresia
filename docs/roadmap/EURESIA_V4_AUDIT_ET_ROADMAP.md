@@ -131,3 +131,11 @@ Cartographier toutes les fonctions SQL et tous les appels qui écrivent `knowled
 - L'audit vérifie l'invariance du KR Sciences lors de l'ajout d'un autre domaine.
 - **Attention :** un résultat favorable sur ces scénarios ne vaut pas calibration du moteur ou preuve de qualité pédagogique. Il faudra examiner les valeurs réelles, constituer des trajectoires complémentaires et confronter le comportement à des critères produits explicites avant activation.
 - Exécuter localement `npm run audit:v4:contrast` après synchronisation Git. Puis partager la sortie pour analyse des effets.
+
+## Candidate 2 — nouvelle hypothèse mathématique
+- `lib/learning/knowledge-rating-v4-candidate-2.ts` : poids stables des connaissances sans pondération par confiance ; confiance et couverture exposées séparément.
+- Score global basé sur sept emplacements de domaines, avec prior neutre 300 pour les domaines non observés : une nouvelle exploration ne réévalue plus brutalement une moyenne limitée aux domaines connus. **Le prior 300 est une hypothèse de produit**, à tester avant toute activation.
+- `scripts/test-v4-candidate-2-contrast.mts` : sept scénarios V0.1 / candidat 1 / candidat 2, invariants de confiance et d'isolation.
+- Commande : `npm run test:v4:candidate2`.
+- Preview Vercel `dpl_BL757QeEDnaAKXPhMeaSq4MuD4kn` : READY. Tests Node comparatifs encore à exécuter en local.
+- **La V4 reste inactive dans les parcours du jeu**. La formule n'est pas scientifiquement étalonnée et le score global doit faire l'objet d'une validation UX, notamment pour les joueurs spécialistes.
