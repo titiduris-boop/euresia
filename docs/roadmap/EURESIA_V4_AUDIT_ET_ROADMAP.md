@@ -118,3 +118,9 @@ Cartographier toutes les fonctions SQL et tous les appels qui écrivent `knowled
 - `scripts/test-session-preview-v4.mts` vérifie un scénario entier (connaissance acquise, comparaison, révision, difficulté, reproductibilité, non-mutation des entrées).
 - Cette intégration est **une simulation indépendante** : elle ne modifie ni l'interface joueurs ni les scores.
 - Critères bloquants : exécution réelle des scripts, audits de données et de formules, études de dérive sur cohortes, calibration V4, interface de feedback et stratégie d'activation réversible. Les tests unitaires ne prouvent pas à eux seuls la pertinence pédagogique.
+
+## 16 octobre — verrou de validation et commande unique
+- Correction du test d'onboarding adaptatif : le scénario débute désormais explicitement au niveau 1, cohérent avec la contrainte de changement graduel de difficulté.
+- `npm run test:v4:shadow` lance les six suites synthétiques existantes de l'audit, du KR, de la difficulté, des révisions, des trajectoires longitudinales et du parcours complet.
+- Build preview Vercel `dpl_3oJYqywziL2jzTbtryG1aowYev7n` : **READY**. Il vérifie la compilation de ce commit, **pas l'exécution des six simulations**.
+- Blocage restant : exécuter la commande de test avec Node local et auditer les écarts V0/V4 ; le réseau de l'environnement de contrôle ne permet pas de cloner le dépôt. Aucun branchement à la production ne doit être engagé avant ces preuves.
