@@ -27,8 +27,8 @@ async function Content(){
  await requireAdminV1();
  return <main className="dark min-h-screen bg-[#0c101b] text-slate-100 [color-scheme:dark]"><div className="mx-auto max-w-6xl space-y-7 px-4 py-8 sm:px-7">
  <header className="flex flex-wrap items-center justify-between gap-3 border-b border-white/10 pb-5">
- <div><p className="text-xs font-semibold uppercase tracking-[.2em] text-violet-300">Eurésia · V4.6–V4.7</p><h1 className="mt-2 text-2xl font-semibold">Laboratoire de progression</h1><p className="mt-2 text-sm text-slate-400">Prévisualisation pédagogique sur profils synthétiques. Aucun score réel modifié.</p></div>
- <div className="flex flex-wrap gap-2"><Link href="/admin/v4-lab/mission" className="rounded-lg border border-violet-400/30 bg-violet-400/10 px-3 py-2 text-sm text-violet-200 hover:bg-violet-400/20">Voir la fin de mission V4.7 →</Link><Link href="/admin" className="rounded-lg border border-white/20 px-3 py-2 text-sm hover:bg-white/10">← Administration</Link></div>
+ <div><p className="text-xs font-semibold uppercase tracking-[.2em] text-violet-300">Eurésia · V4.6–V4.8</p><h1 className="mt-2 text-2xl font-semibold">Laboratoire de progression</h1><p className="mt-2 text-sm text-slate-400">Prévisualisation pédagogique sur profils synthétiques. Aucun score réel modifié.</p></div>
+ <div className="flex flex-wrap gap-2"><Link href="/admin/v4-lab/mission" className="rounded-lg border border-violet-400/30 bg-violet-400/10 px-3 py-2 text-sm text-violet-200 hover:bg-violet-400/20">Scénarios fictifs V4.7 →</Link><Link href="/admin/v4-lab/mission?mode=real" className="rounded-lg border border-violet-400/30 bg-violet-400/10 px-3 py-2 text-sm text-violet-200 hover:bg-violet-400/20">Missions réelles — lecture seule →</Link><Link href="/admin" className="rounded-lg border border-white/20 px-3 py-2 text-sm hover:bg-white/10">← Administration</Link></div>
  </header>
  <div className="grid gap-4 md:grid-cols-2">
  {profiles.map(p=>{
