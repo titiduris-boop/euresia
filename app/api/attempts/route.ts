@@ -21,6 +21,7 @@ import { createClient } from "@/lib/supabase/server";
 import { validateAnswer } from "@/lib/learning/answer-validation-v1";
 import { contentVersioningEnabledV2, publicQuestionVersionV2, resolveQuestionVersionV2 } from "@/lib/learning/content-version-v2";
 import {publicContractV4105, publicContractPreviewEligibleV4105} from "@/lib/learning/v4105-public-contract";
+import { publicQuestionProofV4107 } from "@/lib/learning/v4107-public-proof";
 
 // =========================================================
 // POST /api/attempts
@@ -348,6 +349,7 @@ export async function POST(
     let { data: solution, error: solutionError } = solutionResult;
     let contentReleaseId: string | null = null;
     let v4105ReadOnlyContract: ReturnType<typeof publicContractV4105> | null = null;
+    let v4107CanonicalProof: ReturnType<typeof publicQuestionProofV4107> | null = null;
 
     if (
       interactionError ||
@@ -751,10 +753,12 @@ export async function POST(
       });
       contentReleaseId = version.release_id;
       if (v4105Authorized && resolvedMissionRunId && resolvedMissionStepId) {
-        v4105ReadOnlyContract = publicContractV4105({
+        const previewContext = {
           missionRunId: resolvedMissionRunId, missionStepId: resolvedMissionStepId,
           releaseId: version.release_id, question: publicQuestionVersionV2(version),
-        });
+        };
+        v4105ReadOnlyContract = publicContractV4105(previewContext);
+        v4107CanonicalProof = publicQuestionProofV4107(previewContext);
       }
       // Type, identity and difficulty belong to the presented version too.
       Object.assign(interaction, {knowledge_node_id:version.knowledge_node_id,
@@ -1358,6 +1362,7 @@ export async function POST(
 
     return withServerTiming(NextResponse.json({
       ...(v4105ReadOnlyContract ? {v4105ReadOnlyPreview: v4105ReadOnlyContract} : {}),
+      ...(v4107CanonicalProof ? {v4107CanonicalProof} : {}),
       attemptId:
         attempt.id,
 

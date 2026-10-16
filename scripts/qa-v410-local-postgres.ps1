@@ -30,6 +30,8 @@ try {
     }
     & docker compose version | Out-Null
     if ($LASTEXITCODE -ne 0) { throw "Docker Compose v2 is required." }
+    & node scripts/test-v4107-public-proof.mts
+    if ($LASTEXITCODE -ne 0) { throw "V4.10.7 Node canonicalization QA failed." }
     $env:EURESIA_V410_DB_PASSWORD = [guid]::NewGuid().ToString("N")
     $env:EURESIA_V410_LAB_CONFIRMED = "LOCAL_DISPOSABLE_DB_ONLY"
     $running = @(& docker compose @composeArgs ps --all --quiet)
@@ -65,6 +67,15 @@ try {
     }
     & node scripts/test-v4106-linked-concurrency.mjs
     if ($LASTEXITCODE -ne 0) { throw "V4.10.6 concurrent linked-evidence QA failed." }
+    # Canonicalization parity is tested only on ephemeral synthetic fixtures.
+    foreach ($file in @("v4107_local_canonical_proof.sql", "v4107_local_canonical_proof_qa.sql")) {
+        $path = "sql/$file"
+        if (-not (Test-Path $path)) { throw "Missing $path" }
+        & docker compose @composeArgs cp $path "postgres:/tmp/$file"
+        if ($LASTEXITCODE -ne 0) { throw "Copy failed: $file" }
+        & docker compose @composeArgs exec -T postgres psql -X -v ON_ERROR_STOP=1 -U euresia_lab -d euresia_v496_sandbox -f "/tmp/$file"
+        if ($LASTEXITCODE -ne 0) { throw "V4.10.7 PostgreSQL canonicalization QA failed: $file" }
+    }
     Write-Host "PASS V4.10: local disposable PostgreSQL and concurrent QA"
 } finally {
     if ($started) { & docker compose @composeArgs down --volumes --remove-orphans }

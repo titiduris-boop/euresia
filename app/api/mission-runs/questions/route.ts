@@ -3,6 +3,7 @@ import { createClient } from "@/lib/supabase/server";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { contentVersioningEnabledV2, publicQuestionVersionV2, resolveQuestionVersionV2 } from "@/lib/learning/content-version-v2";
 import {publicContractV4105, publicContractPreviewEligibleV4105} from "@/lib/learning/v4105-public-contract";
+import { publicQuestionProofV4107 } from "@/lib/learning/v4107-public-proof";
 
 export async function POST(request: Request) {
   if (!contentVersioningEnabledV2()) return NextResponse.json({ versioned: false });
@@ -48,9 +49,14 @@ export async function POST(request: Request) {
       return {
         stepId: s.id,
         interaction,
-        ...(v4105Authorized ? {v4105ReadOnlyPreview: publicContractV4105({
-          missionRunId, missionStepId: s.id, releaseId: version.release_id, question: interaction,
-        })} : {}),
+        ...(v4105Authorized ? {
+          v4105ReadOnlyPreview: publicContractV4105({
+            missionRunId, missionStepId: s.id, releaseId: version.release_id, question: interaction,
+          }),
+          v4107CanonicalProof: publicQuestionProofV4107({
+            missionRunId, missionStepId: s.id, releaseId: version.release_id, question: interaction,
+          }),
+        } : {}),
       };
     }));
     return NextResponse.json({ versioned: true, questions });

@@ -50,4 +50,12 @@ assert.throws(()=>publicQuestionProofV4107({...base,question:{...question,intera
 assert.throws(()=>publicQuestionProofV4107({...base,question:{...question,baseDifficulty:0}}),/difficulty/);
 assert.throws(()=>publicQuestionProofV4107({...base,missionRunId:"invalid"}),/run/);
 assert.ok(Buffer.byteLength("\u00c9","utf8")===2);
+const questionsRoute = readFileSync("app/api/mission-runs/questions/route.ts", "utf8");
+const attemptsRoute = readFileSync("app/api/attempts/route.ts", "utf8");
+for (const route of [questionsRoute, attemptsRoute]) {
+  assert.match(route, /v4105Authorized/);
+  assert.match(route, /publicQuestionProofV4107/);
+  assert.match(route, /v4107CanonicalProof/);
+  assert.match(route, /V4105_READ_ONLY_PREVIEW/);
+}
 console.log("PASS V4.10.7 Node canonicalization: UTF8 frames, QCM display order, model flags and input invariants");
