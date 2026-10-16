@@ -7,7 +7,7 @@ import {inspectRealMissionEvidenceV4103, type RealRunV4103, type RealStepV4103,
 /**
  * V4.10.3: reads bounded metadata from real completed missions.
  * A player ID is required for server-side ownership checks but NEVER returned.
- * No answer_payload, solution_payload, emails, XP or player rating are fetched.
+ * No private response bodies, solutions, emails, XP or player ratings are fetched.
  * No changes to any game or Supabase table.
  */
 const MAX_MISSIONS=25;
