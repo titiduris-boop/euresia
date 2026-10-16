@@ -52,6 +52,8 @@ try {
     if ($LASTEXITCODE -ne 0) { throw "Concurrent PostgreSQL QA failed." }
     & node scripts/test-v4102-atomic-shadow-concurrency.mjs
     if ($LASTEXITCODE -ne 0) { throw "Atomic canonical+shadow concurrency QA failed." }
+    & node scripts/test-v4104-presentation-concurrency.mjs
+    if ($LASTEXITCODE -ne 0) { throw "V4.10.4 presentation concurrency QA failed." }
     Write-Host "PASS V4.10: local disposable PostgreSQL and concurrent QA"
 } finally {
     if ($started) { & docker compose @composeArgs down --volumes --remove-orphans }

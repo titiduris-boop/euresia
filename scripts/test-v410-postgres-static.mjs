@@ -47,4 +47,8 @@ assert.match(presentationQA,/ROLLBACK;\s*$/);
 assert.match(presentationQA,/Partial transaction persisted after failure/);
 assert.match(presentationQA,/browser display NOT attested/);
 assert.match(runner,/v4104_local_presentations_qa\.sql/);
+const presentationConcurrency=readFileSync("scripts/test-v4104-presentation-concurrency.mjs","utf8");
+assert.match(presentationConcurrency,/LOCAL_DISPOSABLE_DB_ONLY/);
+assert.match(presentationConcurrency,/2 boundaries/);
+assert.match(runner,/test-v4104-presentation-concurrency\.mjs/);
 console.log("PASS V4.10 static isolation QA (not a real database test)");

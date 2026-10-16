@@ -34,3 +34,5 @@ Tous les tests V4.9.6 et V4.10.2 restent exécutés par le même runner (sans po
 - Aucune table SQL ajoutée à Supabase, aucune branche payante.
 - La vraie route \`/api/mission-runs/questions\` demeure inchangée : pour l'activer plus tard, il faudra un identifiant de présentation émis serveur et lié au rendu effectif et un stockage transactionnel dans le schéma de jeu.
 - Le passage de laboratoire à la production exige la preuve d'une présentation versionnée, une migration sécurité/RLS, le code de lecture et réponse avec compatibilité anciens clients, une recette de concurrence et rollback, une calibration indépendante puis un GO explicite.
+
+La QA exécute également deux requêtes réellement concurrentes sur la présentation, puis deux soumissions identiques concurrentes, et vérifie la présence de deux frontières de mission sans double comptage.
