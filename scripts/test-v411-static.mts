@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 
 const read = path => readFileSync(new URL("../"+path,import.meta.url),"utf8");
 const sql=read("supabase/migrations/20261017201952_v411_atomic_presentation_shadow.sql");
+const v412Migration=read("supabase/migrations/20261017210357_v412_shadow_legacy_compatibility.sql");
 const questions=read("app/api/mission-runs/questions/route.ts");
 const attempts=read("app/api/attempts/route.ts");
 const runner=read("components/mission-runner.tsx");
@@ -19,6 +20,12 @@ assert.match(sql,/ON CONFLICT \(mission_run_id,mission_step_id\) DO NOTHING/);
 assert.match(sql,/public_content_digest/);
 assert.match(sql,/CREATE TRIGGER v411_attempt_atomic_shadow[\s\S]*AFTER INSERT ON public\.attempts/);
 assert.match(sql,/NEW\.v411_presentation_id IS NOT NULL/);
+assert.match(v412Migration,/CREATE OR REPLACE FUNCTION public\.v411_require_issued_evidence/);
+assert.match(v412Migration,/Null V4\.11 references are legitimate official V0\.1 writes/);
+assert.match(v412Migration,/FOR UPDATE/);
+assert.match(v412Migration,/RETURN NEW/);
+assert.doesNotMatch(v412Migration,/RAISE EXCEPTION 'V4\.11 receipt missing/);
+
 assert.match(sql,/v411_attempt_requires_receipt/);
 assert.match(sql,/V4\.11 refuses retrospective receipts for existing answers/);
 assert.match(sql,/Duplicate mission step in issuance/);
