@@ -4,7 +4,7 @@ import Link from "next/link";
 import {useCallback,useEffect,useState} from "react";
 
 type ShadowDomain={
- domainId:string;masteryScore:number;reliability:number;
+ domainId:string;displayName?:string;masteryScore:number;reliability:number;
  distinctKnowledge:number;scoredAnswers:number;status:"provisional"|"established";
 };
 type ShadowSummary={
@@ -97,7 +97,7 @@ export function ShadowDashboardV412(){
      <h2 className="text-lg font-semibold">Résultats par domaine</h2>
      <div className="mt-3 space-y-3">
       {data.domains.map(domain=><div key={domain.domainId} className="flex flex-wrap items-center justify-between gap-3 border-t border-white/10 pt-3 text-sm">
-       <span className="text-slate-300">{domain.domainId}</span>
+       <span className="text-slate-300">{domain.displayName??domain.domainId}</span>
        <span className="font-semibold tabular-nums">{score(domain.masteryScore)} / 1000</span>
        <span className="text-slate-400">Fiabilité : {pct(domain.reliability)} · {domain.distinctKnowledge} connaissances · {domain.status==="established"?"Établi":"Provisoire"}</span>
       </div>)}
