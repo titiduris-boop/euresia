@@ -55,3 +55,15 @@
 - Réaliser une sauvegarde logique gratuite RESTAURABLE de Supabase (la formule Free n'a pas les backups quotidiens Pro/Team) ; entraîner le retour arrière **sans suppression d'historique**.
 - Définir la stratégie d'affichage des anciens joueurs dont les données antérieures n'ont pas de preuves V4, la compatibilité des classements et des niveaux.
 - Vérifier et consigner l'approbation propriétaire d'un rollout par cohorte puis complet. **Ne pas basculer les booléens du release gate à true par convenance.**
+
+## V4.13 — capacité du laboratoire et lecture sans perte
+
+- La première recette a confirmé les liaisons et les empreintes SHA-256 entre reçus émis et tentatives officielles ; aucune bascule du KR officiel.
+- La version expérimentale C4 indique « établi » seulement si un domaine couvre au moins **8 connaissances distinctes** avec un indice expérimental >= **60 %**. Cela ne représente pas une validation psychométrique.
+- Avec 7 domaines et 3 questions par mission, 8 connaissances distinctes par domaine demandent déjà 168 tentatives : l'ancienne limite de 150 événements rendait ce parcours impossible.
+- Le lecteur V4.13 monte à 600 événements de tentative par compte pilote et garde une limite stricte de 900 réponses canoniques reliées. Les requêtes PostgreSQL sont découpées en lots de 40 identifiants, avec vérification d'exhaustivité pour les réponses et les reçus.
+- Le lecteur refuse les lignes absentes/dupliquées, les dépassements et les données de mission non attestées. Il ne renvoie jamais un score partiel silencieusement tronqué.
+- Le tableau de bord précise que le « score V4 des domaines observés » n'est qu'une moyenne des seuls domaines déjà testés, pas un score global sur les 7. L'indice de fiabilité n'est pas une probabilité de bonne réponse.
+- Tests dans la porte `prebuild` : `scripts/test-v413-bounded-shadow-read.mts` et contrôle explicite d'une 601e observation dans `scripts/test-v412-shadow-projection.mts`.
+- Aucun changement dans les fonctions d'attribution officielles, les XP ou les tables de ratings V0.1 par cette extension de lecture. Le pilote reste administrateur uniquement sur la branche de prévisualisation.
+
