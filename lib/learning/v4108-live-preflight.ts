@@ -33,7 +33,7 @@ export function prepareLiveReadOnlyPreflightV4108(input: Readonly<{
   requestedStepId?: string;
   requestedInteractionId?: string;
 }>) {
-  const invalid = () => { throw new V4108GateError("INVALID_CONTEXT"); };
+  const invalid = (): never => { throw new V4108GateError("INVALID_CONTEXT"); };
   const {run} = input;
   if (run.user_id !== input.verifiedUserId || run.status !== "in_progress" ||
       !run.content_release_id || !run.mission_id) invalid();
@@ -43,7 +43,9 @@ export function prepareLiveReadOnlyPreflightV4108(input: Readonly<{
       answerSteps.some(s => s.mission_id !== run.mission_id)) invalid();
   const answered = new Set<string>();
   for (const attempt of input.recordedAttempts) {
-    if (!attempt.mission_step_id || !expected.includes(attempt.mission_step_id)) invalid();
+    if (!attempt.mission_step_id || !expected.includes(attempt.mission_step_id)) {
+      throw new V4108GateError("INVALID_CONTEXT");
+    }
     answered.add(attempt.mission_step_id);
   }
   const answeredStepCount = answered.size;

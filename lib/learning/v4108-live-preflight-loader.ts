@@ -27,7 +27,9 @@ export async function previewLiveMissionV4108(input: Readonly<{
   ]);
   const role = memberResult.data?.role;
   if (memberResult.error || (role !== "owner" && role !== "admin") ||
-      runResult.error || !runResult.data || runResult.data.status !== "in_progress") unavailable();
+      runResult.error || !runResult.data || runResult.data.status !== "in_progress") {
+    throw new V4108GateError("PREVIEW_UNAVAILABLE");
+  }
   const run = runResult.data;
   const [stepsResult,attemptsResult] = await Promise.all([
     admin.from("mission_steps")
@@ -37,13 +39,17 @@ export async function previewLiveMissionV4108(input: Readonly<{
       .select("mission_step_id")
       .eq("mission_run_id",run.id).eq("user_id",verifiedUserId),
   ]);
-  if (stepsResult.error || !stepsResult.data || attemptsResult.error || !attemptsResult.data) unavailable();
+  if (stepsResult.error || !stepsResult.data || attemptsResult.error || !attemptsResult.data) {
+    throw new V4108GateError("PREVIEW_UNAVAILABLE");
+  }
   const steps = stepsResult.data.filter(s => s.interaction_id && s.role !== "discovery");
   const seen = new Set(attemptsResult.data.map(a => a.mission_step_id));
   const current = steps[seen.size];
   if (!current?.interaction_id ||
       (input.requestedStepId && current.id !== input.requestedStepId) ||
-      (input.requestedInteractionId && current.interaction_id !== input.requestedInteractionId)) unavailable();
+      (input.requestedInteractionId && current.interaction_id !== input.requestedInteractionId)) {
+    throw new V4108GateError("PREVIEW_UNAVAILABLE");
+  }
   const version = await resolveQuestionVersionV2(admin,verifiedUserId,current.interaction_id,{missionRunId});
   const publicQuestion = publicQuestionVersionV2(version);
   return prepareLiveReadOnlyPreflightV4108({
