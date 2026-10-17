@@ -113,7 +113,8 @@ export function calculateVerifiedShadowV412(input:ShadowProjectionInputV412){
     fail("format mismatch");
   if(Number(p.public_question.baseDifficulty)!==Number(a.interaction_difficulty))
     fail("difficulty mismatch");
-  const optionCount=fmt==="qcm"?p.public_question.publicPayload?.options?.length:undefined;
+  const options=p.public_question.publicPayload?.options;
+  const optionCount=fmt==="qcm"&&Array.isArray(options)?options.length:undefined;
   prepared.push({
     attemptId:a.id,contentReleaseId:p.release_id,
     domainId:theme.domain_id,knowledgeNodeId:node.id,
