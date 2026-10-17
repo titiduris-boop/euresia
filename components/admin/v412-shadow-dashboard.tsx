@@ -122,7 +122,7 @@ export function ShadowDashboardV412(){
      <p className="mt-2 text-sm text-slate-300">Les anciennes réponses ne sont pas reconstituées. Terminez une nouvelle mission dans cette prévisualisation avec un compte autorisé, puis actualisez.</p>
      <Link href="/jeu" className="mt-3 inline-block rounded-lg border border-white/20 px-4 py-2 text-sm hover:bg-white/10">Accéder au jeu</Link>
     </section>}
-    {data.paramsVersion&&<p className="text-xs text-slate-500">Version expérimentale : {data.paramsVersion} · Fonctionnement lecture seule, limite de 150 événements</p>}
+    {data.paramsVersion&&<p className="text-xs text-slate-500">Version expérimentale : {data.paramsVersion} · Calcul C4 en lecture seule, jusqu'à 600 événements de mission vérifiés par compte pilote</p>}
    </>}
   </div>
  </main>;
