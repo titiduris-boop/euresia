@@ -4,6 +4,7 @@ import { createAdminClient } from "@/lib/supabase/admin";
 import { contentVersioningEnabledV2, publicQuestionVersionV2, resolveQuestionVersionV2 } from "@/lib/learning/content-version-v2";
 import {publicContractV4105, publicContractPreviewEligibleV4105} from "@/lib/learning/v4105-public-contract";
 import { publicQuestionProofV4107 } from "@/lib/learning/v4107-public-proof";
+import { previewLiveMissionV4108 } from "@/lib/learning/v4108-live-preflight-loader";
 
 export async function POST(request: Request) {
   if (!contentVersioningEnabledV2()) return NextResponse.json({ versioned: false });
@@ -11,15 +12,33 @@ export async function POST(request: Request) {
   const { data: { user } } = await client.auth.getUser();
   if (!user) return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
   try {
-    const { missionRunId, v4105ReadOnlyPreview = false } = (await request.json()) ?? {};
+    const body = (await request.json()) ?? {};
+    const { missionRunId, v4105ReadOnlyPreview = false, v4108ReadOnlyPreview = false } = body;
     if (typeof v4105ReadOnlyPreview !== "boolean") {
       return NextResponse.json({ error: "Invalid preview request" }, { status: 400 });
     }
     if (typeof missionRunId !== "string") return NextResponse.json({ error: "Invalid run" }, { status: 400 });
+    if (v4108ReadOnlyPreview !== false && v4108ReadOnlyPreview !== true) {
+      return NextResponse.json({error:"Invalid preview request"},{status:400});
+    }
+    if (v4108ReadOnlyPreview &&
+        (v4105ReadOnlyPreview || !body || typeof body !== "object" || Array.isArray(body) ||
+         Object.keys(body).some(k=>!["missionRunId","v4105ReadOnlyPreview","v4108ReadOnlyPreview"].includes(k)))) {
+      return NextResponse.json({error:"Invalid preview request"},{status:400});
+    }
     const admin = createAdminClient();
     const { data: run, error } = await admin.from("mission_runs").select("mission_id")
       .eq("id", missionRunId).eq("user_id", user.id).eq("status", "in_progress").single();
     if (error || !run) return NextResponse.json({ error: "Run unavailable" }, { status: 404 });
+    // V4.10.8.1: opt-in preflight returns BEFORE all gameplay effects.
+    if (v4108ReadOnlyPreview) {
+      try {
+        const result = await previewLiveMissionV4108({admin,verifiedUserId:user.id,missionRunId});
+        return NextResponse.json({v4108ReadOnlyPreview: result},{headers:{"Cache-Control":"no-store"}});
+      } catch {
+        return NextResponse.json({error:"Preview unavailable"},{status:404});
+      }
+    }
     // Optional, strictly admin-only, preproduction PUBLIC contract comparison.
     // Normal gameplay response and all persisted data are unchanged.
     let v4105Authorized = false;

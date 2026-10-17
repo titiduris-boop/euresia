@@ -22,6 +22,7 @@ import { validateAnswer } from "@/lib/learning/answer-validation-v1";
 import { contentVersioningEnabledV2, publicQuestionVersionV2, resolveQuestionVersionV2 } from "@/lib/learning/content-version-v2";
 import {publicContractV4105, publicContractPreviewEligibleV4105} from "@/lib/learning/v4105-public-contract";
 import { publicQuestionProofV4107 } from "@/lib/learning/v4107-public-proof";
+import { previewLiveMissionV4108 } from "@/lib/learning/v4108-live-preflight-loader";
 
 // =========================================================
 // POST /api/attempts
@@ -91,6 +92,7 @@ export async function POST(
       diagnosticItemId = null,
       presentationId = null,
       v4105ReadOnlyPreview = false,
+      v4108ReadOnlyPreview = false,
     } = body;
 
     if (
@@ -295,6 +297,27 @@ export async function POST(
     const admin =
       createAdminClient();
 
+    // V4.10.8.1 PREEMPTS official attempts/XP only when admin opts in.
+    if (v4108ReadOnlyPreview !== false && v4108ReadOnlyPreview !== true) {
+      return withServerTiming(NextResponse.json({error:"Invalid preview request"},{status:400}),startedAt);
+    }
+    if (v4108ReadOnlyPreview) {
+      if (v4105ReadOnlyPreview || !missionRunId || !missionStepId || diagnosticRunId ||
+          Object.keys(body).some(k=>!["interactionId","answerPayload","missionRunId","missionStepId","v4108ReadOnlyPreview"].includes(k))) {
+        return withServerTiming(NextResponse.json({error:"Invalid preview request"},{status:400}),startedAt);
+      }
+      try {
+        const result = await previewLiveMissionV4108({
+          admin, verifiedUserId:user.id, missionRunId, requestedStepId:missionStepId,
+          requestedInteractionId:interactionId,
+        });
+        // No persisted receipt yet. Deliberately NEVER return HTTP 200 for a shadow answer.
+        return withServerTiming(NextResponse.json({code:"V4108_NO_PERSISTED_PRESENTATION",v4108ReadOnlyPreview:result},
+          {status:409,headers:{"Cache-Control":"no-store"}}),startedAt);
+      } catch {
+        return withServerTiming(NextResponse.json({error:"Preview unavailable"},{status:404}),startedAt);
+      }
+    }
     // V4.10.5 is opt-in only and disabled by default. It never writes V4 data.
     if (typeof v4105ReadOnlyPreview !== "boolean") {
       return withServerTiming(NextResponse.json({ error: "Invalid preview request" }, { status: 400 }), startedAt);
