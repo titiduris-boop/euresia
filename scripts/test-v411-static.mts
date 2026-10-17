@@ -2,7 +2,7 @@ import {readFileSync} from "node:fs";
 import assert from "node:assert/strict";
 
 const read = path => readFileSync(new URL("../"+path,import.meta.url),"utf8");
-const sql=read("supabase/migrations/20261017220000_v411_atomic_presentation_shadow.sql");
+const sql=read("supabase/migrations/20261017201952_v411_atomic_presentation_shadow.sql");
 const questions=read("app/api/mission-runs/questions/route.ts");
 const attempts=read("app/api/attempts/route.ts");
 const runner=read("components/mission-runner.tsx");
