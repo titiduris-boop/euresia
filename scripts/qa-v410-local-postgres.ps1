@@ -76,6 +76,17 @@ try {
         & docker compose @composeArgs exec -T postgres psql -X -v ON_ERROR_STOP=1 -U euresia_lab -d euresia_v496_sandbox -f "/tmp/$file"
         if ($LASTEXITCODE -ne 0) { throw "V4.10.7 PostgreSQL canonicalization QA failed: $file" }
     }
+    # V4.10.9 is strictly local: attach versioned proof to presentation and answer.
+    foreach ($file in @("v4109_local_proved_capture.sql", "v4109_local_proved_capture_qa.sql")) {
+        $path = "sql/$file"
+        if (-not (Test-Path $path)) { throw "Missing $path" }
+        & docker compose @composeArgs cp $path "postgres:/tmp/$file"
+        if ($LASTEXITCODE -ne 0) { throw "Copy failed: $file" }
+        & docker compose @composeArgs exec -T postgres psql -X -v ON_ERROR_STOP=1 -U euresia_lab -d euresia_v496_sandbox -f "/tmp/$file"
+        if ($LASTEXITCODE -ne 0) { throw "V4.10.9 PostgreSQL QA failed: $file" }
+    }
+    & node scripts/test-v4109-proved-concurrency.mjs
+    if ($LASTEXITCODE -ne 0) { throw "V4.10.9 proved capture concurrency QA failed." }
     Write-Host "PASS V4.10: local disposable PostgreSQL and concurrent QA"
 } finally {
     if ($started) { & docker compose @composeArgs down --volumes --remove-orphans }
