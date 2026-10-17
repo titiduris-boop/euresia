@@ -1,54 +1,76 @@
 import {NextResponse} from "next/server";
-import {requireAdminV1} from "@/lib/admin/admin-access-v1";
+import {getAdminActorV1} from "@/lib/admin/admin-access-v1";
 import {createAdminClient} from "@/lib/supabase/admin";
-import {publicQuestionProofV4107} from "@/lib/learning/v4107-public-proof";
+import {calculateVerifiedShadowV412} from "@/lib/learning/v412-shadow-projection";
 
-/** V4.11 shadow observation: admin's own verified new captures only. Never writes ratings or XP. */
-export async function GET() {
- try {
-  const actor=await requireAdminV1();
-  if(actor.role!=="owner" && actor.role!=="admin") throw new Error("Access denied");
-  const admin=createAdminClient();
-  const {data:events,error}=await admin.from("v411_shadow_attempt_events")
-    .select("attempt_id,presentation_id,user_id,observed_at")
-    .eq("user_id",actor.id).order("observed_at").limit(501);
-  if(error||!events||events.length>500) throw new Error("Evidence unavailable");
-  if(events.length===0) return NextResponse.json({mode:"shadow_only",proofCount:0,
-    note:"No attested V4.11 events; official score remains V0.1."},
+/**
+ * Admin-only shadow of freshly attested answers for the caller's OWN account.
+ * No replay of historical answers, no player reward or official KR mutation.
+ */
+export async function GET(){
+ const actor=await getAdminActorV1();
+ if(!actor||(actor.role!=="owner"&&actor.role!=="admin"))
+  return NextResponse.json({error:"Not found"},{status:404,headers:{"Cache-Control":"private, no-store"}});
+ if(process.env.V411_CAPTURE_ENABLED!=="1")
+  return NextResponse.json({mode:"disabled",officialScoringChanged:false},
     {headers:{"Cache-Control":"private, no-store"}});
+ try{
+  const admin=createAdminClient();
+  const {data:events,error:eventsError}=await admin.from("v411_shadow_attempt_events")
+    .select("attempt_id,presentation_id,user_id,event_digest,observed_at")
+    .eq("user_id",actor.id).order("observed_at").limit(151);
+  if(eventsError||!events||events.length>150)throw new Error("Unbounded shadow cohort");
+  if(events.length===0)
+   return NextResponse.json({mode:"shadow",eventsValidated:0,officialScoringChanged:false,
+     note:"No new V4.11 evidence; previous V0.1 attempts cannot be retroactively reconstructed."},
+     {headers:{"Cache-Control":"private, no-store"}});
   const [{data:attempts,error:attemptError},{data:presentations,error:presentationError}]=await Promise.all([
    admin.from("attempts")
-    .select("id,user_id,mission_run_id,mission_step_id,interaction_id,content_release_id,v411_presentation_id,is_correct")
+    .select("id,user_id,mission_run_id,mission_step_id,interaction_id,knowledge_node_id,content_release_id,v411_presentation_id,interaction_type,interaction_difficulty,is_correct,hint_used,attempt_number,created_at")
     .eq("user_id",actor.id).in("id",events.map(e=>e.attempt_id)),
    admin.from("v411_mission_presentations")
-    .select("id,user_id,mission_run_id,mission_step_id,interaction_id,release_id,public_question,public_content_digest,proof_version")
+    .select("id,user_id,mission_run_id,mission_step_id,interaction_id,release_id,public_question,public_content_digest,proof_version,issued_at")
     .eq("user_id",actor.id).in("id",events.map(e=>e.presentation_id)),
   ]);
-  if(attemptError||presentationError||!attempts||!presentations||
-     attempts.length!==events.length||presentations.length!==events.length)
-    throw new Error("Missing evidence");
-  const attemptMap=new Map(attempts.map(a=>[a.id,a]));
-  const presentationMap=new Map(presentations.map(p=>[p.id,p]));
-  let correct=0;
-  for(const event of events){
-   const a=attemptMap.get(event.attempt_id),p=presentationMap.get(event.presentation_id);
-   if(!a||!p||a.user_id!==actor.id||p.user_id!==actor.id||
-      a.v411_presentation_id!==p.id||a.mission_run_id!==p.mission_run_id||
-      a.mission_step_id!==p.mission_step_id||a.interaction_id!==p.interaction_id||
-      a.content_release_id!==p.release_id||p.proof_version!=="v4107-utf8-length-v1")
-     throw new Error("Inconsistent attempt/presentation");
-   const proof=publicQuestionProofV4107({missionRunId:p.mission_run_id,
-     missionStepId:p.mission_step_id,releaseId:p.release_id,question:p.public_question});
-   if(proof.publicContentDigest!==p.public_content_digest)
-     throw new Error("Invalid question digest");
-   if(a.is_correct) correct++;
-  }
-  return NextResponse.json({mode:"shadow_only",proofCount:events.length,
-    correctCount:correct,incorrectCount:events.length-correct,
-    note:"Only attested new server-issued questions; no calibrated V4 scores or historical replay; official V0.1 is unchanged."},
-    {headers:{"Cache-Control":"private, no-store"}});
- } catch {
-  return NextResponse.json({error:"Shadow observation unavailable"},
-    {status:404,headers:{"Cache-Control":"private, no-store"}});
+  if(attemptError||presentationError||!attempts||!presentations)throw new Error("Missing evidence");
+  const unique=(values:string[])=>[...new Set(values)];
+  const nodeIds=unique(attempts.map(a=>a.knowledge_node_id));
+  const stepIds=unique(presentations.map(p=>p.mission_step_id));
+  const interactionIds=unique(presentations.map(p=>p.interaction_id));
+  const releaseIds=unique(presentations.map(p=>p.release_id));
+  const [nodesResult,stepsResult,versionsResult,legacyResult]=await Promise.all([
+   admin.from("knowledge_nodes").select("id,chapter_id,importance").in("id",nodeIds),
+   admin.from("mission_steps").select("id,role").in("id",stepIds),
+   admin.from("interaction_versions_v2").select("release_id,interaction_id,knowledge_node_id")
+    .in("release_id",releaseIds).in("interaction_id",interactionIds),
+   admin.from("user_global_ratings").select("rating,model_version")
+    .eq("user_id",actor.id).maybeSingle(),
+  ]);
+  if(nodesResult.error||stepsResult.error||versionsResult.error||legacyResult.error||
+     !nodesResult.data||!stepsResult.data||!versionsResult.data)
+    throw new Error("Invalid provenance");
+  const {data:chapters,error:chapterError}=await admin.from("chapters")
+    .select("id,theme_id").in("id",unique(nodesResult.data.map(n=>n.chapter_id)));
+  if(chapterError||!chapters)throw new Error("Invalid chapters");
+  const {data:themes,error:themeError}=await admin.from("themes")
+    .select("id,domain_id").in("id",unique(chapters.map(c=>c.theme_id)));
+  if(themeError||!themes)throw new Error("Invalid domains");
+  const result=calculateVerifiedShadowV412({
+   actorId:actor.id,
+   events,attempts,presentations,nodes:nodesResult.data,chapters,themes,
+   steps:stepsResult.data,versions:versionsResult.data,
+  });
+  return NextResponse.json({
+    mode:"shadow",
+    ...result,
+    officialV0:legacyResult.data?.model_version==="v0.1"
+       ? {rating:Number(legacyResult.data.rating),modelVersion:"v0.1"}
+       : null,
+    note:"V4 Candidate 4 remains an uncalibrated experiment. Its score cannot be directly interpreted as a V0.1 rating. No official progression, XP, levels or badges are modified.",
+  },{headers:{"Cache-Control":"private, no-store"}});
+ }catch(error){
+  console.error("V4.12 shadow evidence verification failed",error instanceof Error?error.message:"Unknown");
+  return NextResponse.json({error:"Shadow observation unavailable",officialScoringChanged:false},
+   {status:503,headers:{"Cache-Control":"private, no-store"}});
  }
 }
