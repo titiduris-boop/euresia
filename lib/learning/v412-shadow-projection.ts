@@ -4,6 +4,7 @@
  * The server-issued receipt is not a proof that a human saw the question.
  */
 import {createHash} from "node:crypto";
+import {V413_MAX_SHADOW_EVENTS,V413_MAX_CANONICAL_ANSWERS} from "./v413-bounded-shadow-read.ts";
 import {publicQuestionProofV4107} from "./v4107-public-proof.ts";
 import {calculateKnowledgeRatingV4Candidate4Stability} from "./knowledge-rating-v4-candidate-4-stability.ts";
 import type {Candidate4Attempt} from "./knowledge-rating-v4-candidate-4.ts";
@@ -59,7 +60,7 @@ export function assertCompleteShadowRunCoverageV412(
   const runs=new Set(issuedRunIds);
   const eventSet=new Set(eventIds);
   if(runs.size!==issuedRunIds.length || eventSet.size!==eventIds.length ||
-     allAnswersInIssuedRuns.length>500 || eventIds.length>150)
+     allAnswersInIssuedRuns.length>V413_MAX_CANONICAL_ANSWERS || eventIds.length>V413_MAX_SHADOW_EVENTS)
     throw new Error("V4.12 incomplete evidence: invalid bounded cohort");
   const seen=new Set<string>();
   for(const a of allAnswersInIssuedRuns){
@@ -97,7 +98,7 @@ const digest=(s:string)=>"sha256:"+createHash("sha256").update(s,"utf8").digest(
 
 export function calculateVerifiedShadowV412(input:ShadowProjectionInputV412){
  const {actorId,events,attempts,presentations,nodes,chapters,themes,steps,versions}=input;
- if(!actorId||events.length>150||events.length!==attempts.length||events.length!==presentations.length)
+ if(!actorId||events.length>V413_MAX_SHADOW_EVENTS||events.length!==attempts.length||events.length!==presentations.length)
   fail("invalid cohort size");
  const aMap=strictMap(attempts,a=>a.id);
  const pMap=strictMap(presentations,p=>p.id);
