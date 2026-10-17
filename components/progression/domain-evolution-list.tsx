@@ -10,7 +10,7 @@ export function DomainEvolutionList({ domains }: { domains: PlayerProgressionV1[
 
   return (
     <section aria-label="Progression par domaine">
-      <p className="mt-2 text-sm leading-relaxed text-muted-foreground">Les évolutions comparent deux estimations calculées selon la même méthode.</p>
+      <p className="mt-2 text-sm leading-relaxed text-muted-foreground">Les évolutions comparent deux estimations calculées selon la même méthode. En V4, un domaine sans nouvelle réponse vérifiée reste à découvrir.</p>
       {hasModelChange && <p className="mt-2 text-xs leading-relaxed text-muted-foreground">Mode de calcul mis à jour : seules les estimations calculées de la même façon sont comparées.</p>}
       <ul className="mt-4 grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
         {domains.map((domain) => {
