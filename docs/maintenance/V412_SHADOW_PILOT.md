@@ -8,6 +8,9 @@
 - La migration `v411_atomic_presentation_shadow` a été APPLIQUÉE sur le projet Supabase existant `ishxjyxupdjooiundlfq` (gratuit, sans branche payante), via l'outil de migration, version de suivi `20261017201952`, fichier GitHub `supabase/migrations/20261017201952_v411_atomic_presentation_shadow.sql`. L'ancien nom de fichier non enregistré a été retiré pour éviter une double migration lors d'un futur `db push`.
 - Vérification immédiatement après migration : **485 tentatives / 23 joueurs, 0 présentations V4.11, 0 événements V4.11**, nouvelle colonne présente. Aucune réécriture d'historique.
 - Les nouvelles tables `public.v411_mission_presentations` et `public.v411_shadow_attempt_events` ont RLS actif, aucun SELECT pour `anon`/`authenticated`, INSERT réservé au rôle serveur.
+- **Compatibilité prévisualisation / production** : la version V4.12 autorise un client de production V0.1 à terminer une mission initialement pourvue de reçus dans la prévisualisation, sans créer de preuves V4 fictives. L'audit C4 détecte la réponse sans preuve et suspend son score expérimental jusqu'à la prochaine mission entièrement attestée.
+- L'intégration SQL de cette compatibilité est additive et testée en transaction `ROLLBACK` avant application ; le gardien PostgreSQL conserve l'ordre de verrouillage `FOR UPDATE` pour éviter les reçus créés après réponse. Une réponse munie d'un reçu invalide continue d'être rejetée par le trigger atomique.
+
 - Vercel PRODUCTION `euresia.vercel.app` est resté sur le SHA `457eff1`, moteur V0.1.
 - Deux variables sont définies sur **preview, branche V4.11 uniquement** : `V411_CAPTURE_ENABLED=1` et `V411_CAPTURE_SCOPE=admin`. Elles ne sont pas définies pour la production.
 - `V411_CAPTURE_SCOPE` est fail-closed : `admin` = pilote propriétaire/admin uniquement, `all` = future décision explicite, autre valeur = collecte inactive.
