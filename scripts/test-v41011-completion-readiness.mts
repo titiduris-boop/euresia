@@ -99,13 +99,13 @@ pass("preview comes before XP and official run lookup",()=>{
  assert.ok(route.indexOf("previewAuthenticatedCompletionV41011",preview)<runLookup);
 });
 pass("caller identity comes from auth",()=>{
- assert.match(route,/supabase\\.auth\\.getUser\\(\\)/);
+ assert.match(route,/supabase\.auth\.getUser\(\)/);
  assert.match(loader,/verifiedUserId/);
  assert.match(loader,/admin_members_v1/);
- assert.match(loader,/\\.eq\\("user_id", verifiedUserId\\)/);
+ assert.match(loader,/\.eq\("user_id", verifiedUserId\)/);
 });
 pass("no writes in loader",()=>{
- assert.doesNotMatch(loader,/\\.(insert|update|upsert|delete|rpc)\\(/);
+ assert.doesNotMatch(loader,/\.(insert|update|upsert|delete|rpc)\(/);
 });
 pass("flag is preview-only",()=>{
  assert.match(loader,/V41011_COMPLETION_READONLY_PREVIEW/);
