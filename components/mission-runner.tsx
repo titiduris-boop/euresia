@@ -59,6 +59,7 @@ type Interaction = {
   };
 
   baseDifficulty: number;
+  v411PresentationId?: string;
 };
 
 export type MissionRunnerStep = {
@@ -449,9 +450,9 @@ export function MissionRunner({
             body: JSON.stringify({ missionRunId: startData.missionRunId }),
           });
           if (!questionsResponse.ok) throw new Error("Questions indisponibles");
-          const questionData = await questionsResponse.json() as { versioned: boolean; questions?: Array<{ stepId: string; interaction: Interaction }> };
+          const questionData = await questionsResponse.json() as { versioned: boolean; questions?: Array<{ stepId: string; interaction: Interaction; v411PresentationId?: string }> };
           if (questionData.versioned) {
-            const byStep = new Map(questionData.questions?.map(q => [q.stepId, q.interaction]));
+            const byStep = new Map(questionData.questions?.map(q => [q.stepId, {...q.interaction,v411PresentationId:q.v411PresentationId}]));
             if (initialSteps.some(s => s.interaction && !byStep.has(s.id))) throw new Error("Version incomplète");
             setSteps(initialSteps.map(s => ({ ...s, interaction: s.interaction ? byStep.get(s.id)! : null })));
           }
@@ -1110,6 +1111,8 @@ export function MissionRunner({
 
                 missionStepId:
                   currentStep.id,
+
+                ...(interaction.v411PresentationId ? {v411PresentationId:interaction.v411PresentationId} : {}),
               }),
           },
         );
