@@ -119,4 +119,5 @@ assert.match(httpLab,/foreign actor answer rejected/);
 assert.match(httpLab,/snapshots WHERE run_id/);
 assert.doesNotMatch(httpLab,/service_role|SUPABASE_SERVICE_ROLE|createAdminClient/i);
 assert.match(runner,/test-v41010-loopback-http\.mjs/);
+assert.match(runner,/--check scripts\/test-v41010-loopback-http\.mjs/);
 console.log("PASS V4.10 static isolation QA (not a real database test)");

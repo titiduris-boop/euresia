@@ -32,6 +32,9 @@ try {
     if ($LASTEXITCODE -ne 0) { throw "Docker Compose v2 is required." }
     & node scripts/test-v4107-public-proof.mts
     if ($LASTEXITCODE -ne 0) { throw "V4.10.7 Node canonicalization QA failed." }
+    # Syntax of the local-only HTTP QA must be valid before launching Docker.
+    & node --check scripts/test-v41010-loopback-http.mjs
+    if ($LASTEXITCODE -ne 0) { throw "V4.10.10 HTTP QA syntax check failed." }
     $env:EURESIA_V410_DB_PASSWORD = [guid]::NewGuid().ToString("N")
     $env:EURESIA_V410_LAB_CONFIRMED = "LOCAL_DISPOSABLE_DB_ONLY"
     $running = @(& docker compose @composeArgs ps --all --quiet)
