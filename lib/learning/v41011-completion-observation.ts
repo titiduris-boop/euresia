@@ -58,7 +58,9 @@ export function observeAuthenticatedCompletionV41011(input: Readonly<{
   const known = new Set(ids);
   const answered = new Set<string>();
   for (const attempt of input.recordedAttempts) {
-    if (!uuid(attempt.mission_step_id) || !known.has(attempt.mission_step_id)) badContext();
+    if (!uuid(attempt.mission_step_id) || !known.has(attempt.mission_step_id)) {
+      throw new V4108GateError("INVALID_CONTEXT");
+    }
     answered.add(attempt.mission_step_id);
   }
   const answeredCount = answered.size;

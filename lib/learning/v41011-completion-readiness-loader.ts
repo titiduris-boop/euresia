@@ -28,7 +28,9 @@ export async function previewAuthenticatedCompletionV41011(input: Readonly<{
   ]);
   const role = memberResult.data?.role;
   if (memberResult.error || (role !== "owner" && role !== "admin") ||
-      runResult.error || !runResult.data || runResult.data.status !== "in_progress") unavailable();
+      runResult.error || !runResult.data || runResult.data.status !== "in_progress") {
+    throw new V4108GateError("PREVIEW_UNAVAILABLE");
+  }
   const run = runResult.data;
   const [stepsResult, attemptsResult] = await Promise.all([
     admin.from("mission_steps").select("id,mission_id,interaction_id,role")
@@ -36,7 +38,9 @@ export async function previewAuthenticatedCompletionV41011(input: Readonly<{
     admin.from("attempts").select("mission_step_id")
       .eq("mission_run_id",missionRunId).eq("user_id",verifiedUserId),
   ]);
-  if (stepsResult.error || !stepsResult.data || attemptsResult.error || !attemptsResult.data) unavailable();
+  if (stepsResult.error || !stepsResult.data || attemptsResult.error || !attemptsResult.data) {
+    throw new V4108GateError("PREVIEW_UNAVAILABLE");
+  }
 
   return observeAuthenticatedCompletionV41011({
     verifiedUserId,
