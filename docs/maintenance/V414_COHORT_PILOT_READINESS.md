@@ -46,3 +46,12 @@
 - `V411_CAPTURE_ENABLED=0` ferme toute nouvelle capture du laboratoire sur la prévisualisation.
 - Aucune migration de suppression n'est nécessaire pour désactiver le pilote. Ne pas effacer les réponses ni les preuves sans plan de sauvegarde/rétention.
 - Confirmer après chaque étape les compteurs `attempts`, `v411_shadow_attempt_events`, `user_global_ratings` et les erreurs runtime Vercel.
+
+## Accès externe à la prévisualisation
+
+- Projet Vercel `euresia` : `ssoProtection.enabled=true`, `deploymentType=all_except_custom_domains`. Les URL de prévisualisation standard sont protégées.
+- Le propriétaire peut utiliser sa session Vercel existante ; un joueur externe n'a **pas** automatiquement accès après invitation Eurésia.
+- Avant de partager avec des testeurs externes, faire approuver un accès **ciblé** (lien de partage Vercel temporaire, ou autorisation individuelle) ; ne pas désactiver globalement la protection de déploiement.
+- Un lien Vercel de partage crée un accès au déploiement et n'est pas équivalent au consentement de participation : le joueur doit toujours se connecter à Eurésia, être invité nominativement et accepter explicitement le pilote.
+- Les URL de partage Vercel sont temporaires (souvent de l'ordre de 23 heures pour un nouveau lien) ; un lien classique vers `/v4-pilot` sans autorisation de prévisualisation peut afficher une page Vercel de connexion.
+- Aucun contournement SSO ni partage extérieur n'a été créé dans cette phase.
