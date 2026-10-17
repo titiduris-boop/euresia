@@ -69,6 +69,7 @@ export function ShadowDashboardV412(){
     <p className="mt-2 text-slate-200">Les estimations V0.1 et C4 ont des hypothèses différentes : leurs valeurs
      numériques ne se comparent pas directement. La capture atteste la question émise par le serveur,
      pas la lecture effective de l&apos;écran par un humain.</p>
+    <p className="mt-3 text-slate-200"><strong>Attention :</strong> la prévisualisation utilise la base Supabase du jeu public. Une nouvelle mission ajoute une partie normale, des XP et une progression V0.1 à votre compte pilote ; seule l&apos;estimation Candidate 4 reste sans écriture officielle.</p>
    </section>
    {error&&<section role="alert" className="rounded-xl border border-red-400/40 p-5 text-sm text-red-200">{error}</section>}
    {isLoading&&!data&&<p role="status" className="rounded-xl border border-white/10 p-5 text-sm text-slate-300">Vérification de vos nouvelles preuves…</p>}
