@@ -27,6 +27,7 @@ async function ReadinessContent() {
             <p className="mt-3 text-sm leading-relaxed text-slate-300">Audit agrégé des données enregistrées. Accès administrateur, lecture seule. Aucun changement de maîtrise, de niveau, de classement ou de XP.</p>
           </div>
           <nav className="flex flex-wrap gap-2 text-xs" aria-label="Navigation du laboratoire">
+            <Link href="/admin/v4-lab/shadow" className="rounded-lg border border-violet-400/40 bg-violet-400/10 px-3 py-2 text-violet-100 hover:bg-violet-400/20">Shadow V4.12 ↗</Link>
             <Link href="/admin/v4-lab/scoring" className="rounded-lg border border-white/20 px-3 py-2 hover:bg-white/10">← Comparateur V4.9.3</Link>
             <Link href="/admin/v4-lab/real-source" className="rounded-lg border border-emerald-400/30 bg-emerald-400/10 px-3 py-2 text-emerald-200 hover:bg-emerald-400/20">Missions réelles V4.10.3 ↗</Link>
             <Link href="/admin/v4-lab/readiness/recette" className="rounded-lg border border-violet-400/30 bg-violet-400/10 px-3 py-2 text-violet-200 hover:bg-violet-400/20">Recette authentifiée V4.10.12 ↗</Link>
