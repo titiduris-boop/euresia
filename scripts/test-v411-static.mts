@@ -33,7 +33,7 @@ assert.match(sql,/FOR UPDATE/);
 assert.match(sql,/REVOKE ALL ON TABLE[\s\S]*FROM PUBLIC, anon, authenticated/);
 assert.match(sql,/GRANT EXECUTE ON FUNCTION public\.v411_issue_presentations\(uuid,uuid,jsonb\)[\s\S]*TO service_role/);
 assert.doesNotMatch(sql,/UPDATE\s+public\.user_(?:global|domain)_ratings|DELETE\s+FROM\s+public\.attempts/i);
-assert.match(questions,/v414CanCapture\(admin,user\.id\)/);
+assert.match(questions,/v415CanCapture\(admin,user\.id\)/);
 assert.match(questions,/admin\.rpc\("v411_issue_presentations"/);
 assert.match(questions,/publicQuestionProofV4107/);
 assert.match(questions,/Previously started V0 sessions are grandfathered in/);
