@@ -37,19 +37,19 @@ async function ReadOnlyPreviewContent() {
         <div>
           <p className="text-xs font-semibold uppercase tracking-[.2em] text-violet-300">Eurésia · Laboratoire V4.10.12</p>
           <h1 className="mt-3 text-3xl font-semibold">Recette du parcours réel</h1>
-          <p className="mt-3 max-w-2xl text-sm leading-relaxed text-slate-300">Vérifier l'état des réponses d'une mission du compte administrateur sans la clôturer. Uniquement en prévisualisation ou en développement local.</p>
+          <p className="mt-3 max-w-2xl text-sm leading-relaxed text-slate-300">Vérifier l&apos;état des réponses d&apos;une mission du compte administrateur sans la clôturer. Uniquement en prévisualisation ou en développement local.</p>
         </div>
         <Link href="/admin/v4-lab/readiness" className="rounded-lg border border-white/20 px-3 py-2 text-sm hover:bg-white/10">← Préparation V4.10</Link>
       </header>
       <section className="rounded-xl border border-amber-300/25 bg-amber-300/[.05] p-4 text-sm text-amber-100">
-        <strong>Scoring expérimental désactivé.</strong> Le test ne reconstruit pas les captures immuables V4.10.9, ne prouve pas l'affichage navigateur et n'écrit aucune progression. Le score V0.1 reste officiel.
+        <strong>Scoring expérimental désactivé.</strong> Le test ne reconstruit pas les captures immuables V4.10.9, ne prouve pas l&apos;affichage navigateur et n&apos;écrit aucune progression. Le score V0.1 reste officiel.
       </section>
       {!available ? <section className="rounded-xl border border-white/10 bg-[#151d32] p-5 text-sm text-slate-300">
-        Le précontrôle n'est pas activé dans cet environnement. Aucun identifiant ni aucune mission n'ont été consultés.
+        Le précontrôle n&apos;est pas activé dans cet environnement. Aucun identifiant ni aucune mission n&apos;ont été consultés.
       </section> :
-      queryFailed ? <section role="alert" className="rounded-xl border border-amber-300/25 p-5 text-sm text-amber-100">Les missions du compte n'ont pas pu être chargées. Aucun test n'a été exécuté.</section> :
+      queryFailed ? <section role="alert" className="rounded-xl border border-amber-300/25 p-5 text-sm text-amber-100">Les missions du compte n&apos;ont pas pu être chargées. Aucun test n&apos;a été exécuté.</section> :
       <CompletionReadOnlyRecetteV41012 runs={runs}/>}
-      <p className="border-t border-white/10 pt-5 text-xs leading-relaxed text-slate-400">Accès limité aux comptes administrateurs. Seules les missions en cours du compte connecté sont proposées. Aucun historique des autres joueurs n'est chargé ; l'API retourne des volumes agrégés sans identifiant personnel.</p>
+      <p className="border-t border-white/10 pt-5 text-xs leading-relaxed text-slate-400">Accès limité aux comptes administrateurs. Seules les missions en cours du compte connecté sont proposées. Aucun historique des autres joueurs n&apos;est chargé ; l&apos;API retourne des volumes agrégés sans identifiant personnel.</p>
     </div>
   </main>;
 }

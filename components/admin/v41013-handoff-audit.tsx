@@ -85,7 +85,7 @@ export function HandoffAuditV41013({missionRunId}:{missionRunId:string}) {
    <div>
      <p className="text-xs font-semibold uppercase tracking-widest text-violet-300">V4.10.13 · Raccordement transactionnel</p>
      <h3 className="mt-2 text-lg font-semibold">Auditer les preuves manquantes</h3>
-     <p className="mt-2 text-sm leading-relaxed text-slate-300">La lecture porte uniquement sur les métadonnées enregistrées de cette mission. Aucune réponse privée, aucun XP ou score n'est lu ou modifié.</p>
+     <p className="mt-2 text-sm leading-relaxed text-slate-300">La lecture porte uniquement sur les métadonnées enregistrées de cette mission. Aucune réponse privée, aucun XP ou score n&apos;est lu ou modifié.</p>
    </div>
    <button type="button" disabled={busy} onClick={inspect}
      className="rounded-xl border border-violet-300/30 bg-violet-300/15 px-5 py-3 text-sm font-semibold text-violet-100 hover:bg-violet-300/25 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-violet-300 disabled:opacity-50">
@@ -100,7 +100,7 @@ export function HandoffAuditV41013({missionRunId}:{missionRunId:string}) {
          <p className="mt-2 text-xl font-semibold tabular-nums">{value}</p>
        </div>)}
      </div>
-     <p className="text-xs leading-relaxed text-slate-300">Une référence de présentation n'atteste pas l'affichage dans le navigateur. Les lectures de cet audit ne forment pas une photographie transactionnelle unique.</p>
+     <p className="text-xs leading-relaxed text-slate-300">Une référence de présentation n&apos;atteste pas l&apos;affichage dans le navigateur. Les lectures de cet audit ne forment pas une photographie transactionnelle unique.</p>
      <ul className="list-disc space-y-2 pl-5 text-sm leading-relaxed text-slate-300">
        {audit.blockerCodes.map(code=><li key={code}>{messages[code]}</li>)}
      </ul>

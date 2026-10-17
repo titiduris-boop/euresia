@@ -102,7 +102,7 @@ export function CompletionReadOnlyRecetteV41012({runs}:{runs:readonly OwnRun[]})
         className="rounded-xl border border-violet-300/30 bg-violet-300/15 px-5 py-3 text-sm font-semibold text-violet-100 hover:bg-violet-300/25 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-violet-300 disabled:opacity-50">
         {busy?"Vérification en cours…":"Inspecter sans terminer la mission"}
       </button>
-      <p className="text-xs leading-relaxed text-slate-400">Cette action appelle uniquement le précontrôle avec l'option de lecture seule. Elle ne corrige aucune réponse et n'attribue aucun point.</p>
+      <p className="text-xs leading-relaxed text-slate-400">Cette action appelle uniquement le précontrôle avec l&apos;option de lecture seule. Elle ne corrige aucune réponse et n&apos;attribue aucun point.</p>
     </>}
     {result?.kind==="error"&&<p role="alert" className="rounded-xl border border-amber-300/30 p-4 text-sm text-amber-100">{result.message}</p>}
     {result?.kind==="observed"&&<div role="status" className="space-y-4 rounded-xl border border-violet-300/25 bg-violet-300/[.05] p-4">
@@ -116,7 +116,7 @@ export function CompletionReadOnlyRecetteV41012({runs}:{runs:readonly OwnRun[]})
           ["Doublons observés",result.observation.duplicateAttemptRecords],
         ].map(([label,value])=><div key={label} className="rounded-lg bg-white/[.05] p-3"><p className="text-xs text-slate-400">{label}</p><p className="mt-1 text-xl font-semibold tabular-nums">{value}</p></div>)}
       </div>
-      <p className="text-sm text-slate-300">Le chemin authentifié a bien renvoyé les comptes en lecture seule. La preuve transactionnelle du nouveau moteur n'est pas vérifiée : la clôture shadow est refusée. Le score officiel reste inchangé.</p>
+      <p className="text-sm text-slate-300">Le chemin authentifié a bien renvoyé les comptes en lecture seule. La preuve transactionnelle du nouveau moteur n&apos;est pas vérifiée : la clôture shadow est refusée. Le score officiel reste inchangé.</p>
     </div>}
     {runs.some(run=>run.id===selected) && <HandoffAuditV41013 key={selected} missionRunId={selected}/>}
   </section>;
