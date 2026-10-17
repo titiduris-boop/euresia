@@ -1,0 +1,47 @@
+# Safe V4.10 technical readiness, NEVER a production activation or migration.
+name: V4.10 isolated scoring QA
+on:
+  push:
+    branches:
+      - feat/v410-scoring-readiness
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: v410-isolated-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  isolated-release-gates:
+    runs-on: ubuntu-latest
+    timeout-minutes: 28
+    steps:
+      - name: Checkout immutable branch revision
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Node 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: npm
+      - name: Install locked dependencies
+        run: npm ci
+      - name: Verify base and authenticated test suite
+        run: npm run check:local
+      - name: Verify fail-closed scoring release gate
+        run: node scripts/test-scoring-v410-release-gate.mts
+      - name: Verify static PostgreSQL isolation
+        run: node scripts/test-v410-postgres-static.mjs
+      - name: Verify V4 local shadow safety
+        run: |
+          node scripts/test-v4108-authenticated-shadow-gate.mts
+          node scripts/test-v4108-live-preflight.mts
+          node scripts/test-v4107-public-proof.mts
+      - name: Test transactional PostgreSQL in disposable Docker
+        shell: pwsh
+        run: ./scripts/qa-v410-local-postgres.ps1
+      - name: Verify clean tracked files
+        run: git diff --check
