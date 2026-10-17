@@ -5,7 +5,7 @@ import { contentVersioningEnabledV2, publicQuestionVersionV2, resolveQuestionVer
 import {publicContractV4105, publicContractPreviewEligibleV4105} from "@/lib/learning/v4105-public-contract";
 import { publicQuestionProofV4107 } from "@/lib/learning/v4107-public-proof";
 import { previewLiveMissionV4108 } from "@/lib/learning/v4108-live-preflight-loader";
-import {v415CanCapture,v415IsOfficialScoring} from "@/lib/learning/v415-official-scoring";
+import {v415CanCapture} from "@/lib/learning/v415-official-scoring";
 
 export async function POST(request: Request) {
   if (!contentVersioningEnabledV2()) return NextResponse.json({ versioned: false });
