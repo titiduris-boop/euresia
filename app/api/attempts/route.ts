@@ -23,6 +23,7 @@ import { contentVersioningEnabledV2, publicQuestionVersionV2, resolveQuestionVer
 import {publicContractV4105, publicContractPreviewEligibleV4105} from "@/lib/learning/v4105-public-contract";
 import { publicQuestionProofV4107 } from "@/lib/learning/v4107-public-proof";
 import { previewLiveMissionV4108 } from "@/lib/learning/v4108-live-preflight-loader";
+import {v414CanCapture} from "@/lib/learning/v414-pilot-access";
 
 // =========================================================
 // POST /api/attempts
@@ -304,6 +305,11 @@ export async function POST(
     }
     const admin =
       createAdminClient();
+    // Consent may be withdrawn after the browser loaded a receipt.
+    // Continue the official V0.1 answer, but omit V4 evidence after withdrawal.
+    const verifiedV411PresentationId: string | null =
+      v411PresentationId !== null && await v414CanCapture(admin,user.id)
+        ? v411PresentationId : null;
 
     // V4.10.8.1 PREEMPTS official attempts/XP only when admin opts in.
     if (v4108ReadOnlyPreview !== false && v4108ReadOnlyPreview !== true) {
@@ -882,7 +888,7 @@ export async function POST(
         .from("attempts")
         .insert({
           ...(contentReleaseId ? { content_release_id: contentReleaseId, presentation_id: resolvedMissionRunId || resolvedDiagnosticRunId ? null : presentationId } : {}),
-          ...(v411PresentationId ? {v411_presentation_id:v411PresentationId} : {}),
+          ...(verifiedV411PresentationId ? {v411_presentation_id:verifiedV411PresentationId} : {}),
           ...(resolvedMissionRunId && resolvedMissionStepId ? {
             id: mutationIdV1("mission-answer", user.id, resolvedMissionRunId, resolvedMissionStepId),
           } : {}),
