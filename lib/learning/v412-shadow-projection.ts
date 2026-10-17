@@ -82,7 +82,8 @@ export function calculateVerifiedShadowV412(input:ShadowProjectionInputV412){
   if(seenEvents.has(e.attempt_id)||seenPresentations.has(e.presentation_id))fail("duplicate evidence");
   seenEvents.add(e.attempt_id);seenPresentations.add(e.presentation_id);
   const a=aMap.get(e.attempt_id), p=pMap.get(e.presentation_id);
-  if(!a||!p||e.user_id!==actorId||a.user_id!==actorId||p.user_id!==actorId ||
+  if(a===undefined||p===undefined)throw new Error("V4.12 proof mismatch: unknown evidence pair");
+  if(e.user_id!==actorId||a.user_id!==actorId||p.user_id!==actorId ||
      a.v411_presentation_id!==p.id||a.mission_run_id!==p.mission_run_id||
      a.mission_step_id!==p.mission_step_id||a.interaction_id!==p.interaction_id||
      a.content_release_id!==p.release_id||p.proof_version!=="v4107-utf8-length-v1")
@@ -107,7 +108,8 @@ export function calculateVerifiedShadowV412(input:ShadowProjectionInputV412){
   const chapter=node&&cMap.get(node.chapter_id);
   const theme=chapter&&tMap.get(chapter.theme_id);
   const step=sMap.get(p.mission_step_id);
-  if(!node||!chapter||!theme||!step)fail("missing domain or mission context");
+  if(node===undefined||chapter===undefined||theme===undefined||step===undefined)
+    throw new Error("V4.12 proof mismatch: missing domain or mission context");
   const fmt=p.public_question.interactionType;
   if(fmt!==a.interaction_type||!["qcm","true_false","short_answer"].includes(fmt))
     fail("format mismatch");
