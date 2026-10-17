@@ -36,7 +36,9 @@ export function prepareLiveReadOnlyPreflightV4108(input: Readonly<{
   const invalid = (): never => { throw new V4108GateError("INVALID_CONTEXT"); };
   const {run} = input;
   if (run.user_id !== input.verifiedUserId || run.status !== "in_progress" ||
-      !run.content_release_id || !run.mission_id) invalid();
+      !run.content_release_id || !run.mission_id) {
+    throw new V4108GateError("INVALID_CONTEXT");
+  }
   const answerSteps = input.orderedSteps.filter(s => s.interaction_id !== null && s.role !== "discovery");
   const expected = answerSteps.map(s => s.id);
   if (!expected.length || expected.length > 100 || new Set(expected).size !== expected.length ||
