@@ -5,7 +5,7 @@
 - **Officiel : KR V0.1, XP/levels/streak/badges/classements inchangés.**
 - **V4 candidat :** Candidate 4 + politique V4.9.1 de stabilité, lecture seule.
 - Dépôt : `titiduris-boop/euresia`; branche de travail : `feat/v411-atomic-capture-shadow`.
-- La migration `v411_atomic_presentation_shadow` a été APPLIQUÉE sur le projet Supabase existant `ishxjyxupdjooiundlfq` (gratuit, sans branche payante), via l'outil de migration, version de suivi `20261017201952`.
+- La migration `v411_atomic_presentation_shadow` a été APPLIQUÉE sur le projet Supabase existant `ishxjyxupdjooiundlfq` (gratuit, sans branche payante), via l'outil de migration, version de suivi `20261017201952`, fichier GitHub `supabase/migrations/20261017201952_v411_atomic_presentation_shadow.sql`. L'ancien nom de fichier non enregistré a été retiré pour éviter une double migration lors d'un futur `db push`.
 - Vérification immédiatement après migration : **485 tentatives / 23 joueurs, 0 présentations V4.11, 0 événements V4.11**, nouvelle colonne présente. Aucune réécriture d'historique.
 - Les nouvelles tables `public.v411_mission_presentations` et `public.v411_shadow_attempt_events` ont RLS actif, aucun SELECT pour `anon`/`authenticated`, INSERT réservé au rôle serveur.
 - Vercel PRODUCTION `euresia.vercel.app` est resté sur le SHA `457eff1`, moteur V0.1.
@@ -37,10 +37,11 @@
 ## Vérification d'un pilote admin
 
 1. Ouvrir la dernière prévisualisation Vercel correspondant au HEAD de `feat/v411-atomic-capture-shadow`, se connecter avec un compte propriétaire/admin.
-2. Démarrer une **nouvelle mission** (pas une mission partiellement entamée avant l'activation). Une fois ses réponses envoyées, consulter `/admin/v4-lab/shadow` sur **cette prévisualisation**.
-3. Vérifier l'augmentation de `v411_mission_presentations` et `v411_shadow_attempt_events`, le calcul C4 marqué **provisoire**, et la conservation des XP/ratings V0.1.
-4. Tester double clic/rechargement, question différente, propriétaire étranger, réponse sans reçu et refus sans perte de mission.
-5. En cas de régression : supprimer d'abord la variable de capture ou remettre `V411_CAPTURE_ENABLED=0` en preview. `sql/v411_rollback_shadow.sql` est un rollback destructif des preuves V4.11 elles-mêmes ; ne l'exécuter qu'après export/diagnostic.
+2. IMPORTANT : cette prévisualisation partage la **base de production** ; jouer une mission ajoute une tentative et les XP V0.1 au compte connecté comme une partie normale. Utiliser un compte pilote prévu à cet effet.
+3. Démarrer une **nouvelle mission** (pas une mission partiellement entamée avant l'activation). Une fois ses réponses envoyées, consulter `/admin/v4-lab/shadow` sur **cette prévisualisation**.
+4. Vérifier l'augmentation de `v411_mission_presentations` et `v411_shadow_attempt_events`, le calcul C4 marqué **provisoire**, et la conservation des XP/ratings V0.1.
+5. Tester double clic/rechargement, question différente, propriétaire étranger, réponse sans reçu et refus sans perte de mission.
+6. En cas de régression : supprimer d'abord la variable de capture ou remettre `V411_CAPTURE_ENABLED=0` en preview. `sql/v411_rollback_shadow.sql` est un rollback destructif des preuves V4.11 elles-mêmes ; ne l'exécuter qu'après export/diagnostic.
 
 ## Avant toute activation du score visible V4
 
