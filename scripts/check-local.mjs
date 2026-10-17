@@ -8,6 +8,8 @@ const steps = [
   ["Signalements", "node", ["scripts/test-question-reports-v1.mts"]],
   ["Moteur de missions", "node", ["scripts/test-session-engine-v1.mjs"]],
   ["Routage", "node", ["scripts/test-player-url-routing-v1.mts"]],
+  ["Précontrôle authentifié V4.10.11", "node", ["scripts/test-v41011-completion-readiness.mts"]],
+  ["Recette lecture seule V4.10.12", "node", ["scripts/test-v41012-readonly-recette.mts"]],
 ];
 if (full) {
   steps.push(
