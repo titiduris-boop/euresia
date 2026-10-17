@@ -9,6 +9,7 @@ type ShadowDomain={
 };
 type ShadowSummary={
  mode:"shadow"|"disabled";
+ blocked?:"UNATTESTED_LEGACY_ANSWER";
  eventsValidated?:number;eventsScored?:number;eventsIgnored?:number;
  correctAnswers?:number;
  global?:null|{masteryScore:number;reliability:number;breadth:number;domainCount:number;status:string};
@@ -74,7 +75,11 @@ export function ShadowDashboardV412(){
    {error&&<section role="alert" className="rounded-xl border border-red-400/40 p-5 text-sm text-red-200">{error}</section>}
    {isLoading&&!data&&<p role="status" className="rounded-xl border border-white/10 p-5 text-sm text-slate-300">Vérification de vos nouvelles preuves…</p>}
    {data?.mode==="disabled"&&<p className="rounded-xl border border-white/10 p-5 text-slate-300">La capture expérimentale n&apos;est pas activée dans cet environnement.</p>}
-   {data?.mode==="shadow"&&<>
+   {data?.blocked&&<section role="alert" className="rounded-2xl border border-amber-300/30 bg-amber-300/[.05] p-5">
+    <strong className="text-amber-100">Calcul C4 suspendu — preuves incomplètes</strong>
+    <p className="mt-2 text-sm text-slate-200">{data.note}</p>
+   </section>}
+   {data?.mode==="shadow"&&!data.blocked&&<>
     <section className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4" aria-label="État expérimental">
      {[
       {label:"Événements vérifiés",value:String(data.eventsValidated??0)},
