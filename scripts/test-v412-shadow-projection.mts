@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import {createHash} from "node:crypto";
-import {calculateVerifiedShadowV412} from "../lib/learning/v412-shadow-projection.ts";
+import {calculateVerifiedShadowV412,assertCompleteShadowRunCoverageV412} from "../lib/learning/v412-shadow-projection.ts";
 import {publicQuestionProofV4107} from "../lib/learning/v4107-public-proof.ts";
 
 const uid="a9120000-0000-4000-8000-000000000001";
@@ -88,4 +88,28 @@ deny("do not accept duplicate attempt",{
  attempts:[base.attempts[0],base.attempts[0]],
  presentations:[base.presentations[0],base.presentations[0]],
 });
+
+const canonical=[{id:attempt,mission_run_id:run,mission_step_id:step,v411_presentation_id:presentation}];
+test("issued run has complete V4 event coverage",()=>{
+ assert.doesNotThrow(()=>assertCompleteShadowRunCoverageV412([attempt],[run],canonical));
+});
+test("legacy V0 fallback prevents incomplete V4 replay",()=>{
+ const legacy=[{...canonical[0],v411_presentation_id:null}];
+ assert.throws(()=>assertCompleteShadowRunCoverageV412([attempt],[run],legacy),
+   /V4.12 incomplete evidence: a legacy response/);
+});
+test("unattested additional answer prevents incomplete V4 replay",()=>{
+ const legacy=[...canonical,{...canonical[0],id:"d9120000-0000-4000-8000-000000000009",v411_presentation_id:null}];
+ assert.throws(()=>assertCompleteShadowRunCoverageV412([attempt],[run],legacy),
+   /V4.12 incomplete evidence: a legacy response/);
+});
+test("orphan V4 event prevents projection",()=>{
+ assert.throws(()=>assertCompleteShadowRunCoverageV412([attempt],[run],[]),
+   /V4.12 incomplete evidence: event without matching canonical answer/);
+});
+test("shadow coverage refuses duplicated event identifiers",()=>{
+ assert.throws(()=>assertCompleteShadowRunCoverageV412([attempt,attempt],[run],canonical),
+   /V4.12 incomplete evidence: invalid bounded cohort/);
+});
+
 console.log("PASS V4.12: "+passed+" shadow projection tests, zero official writes");
