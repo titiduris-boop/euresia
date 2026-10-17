@@ -5,7 +5,7 @@ import { contentVersioningEnabledV2, publicQuestionVersionV2, resolveQuestionVer
 import {publicContractV4105, publicContractPreviewEligibleV4105} from "@/lib/learning/v4105-public-contract";
 import { publicQuestionProofV4107 } from "@/lib/learning/v4107-public-proof";
 import { previewLiveMissionV4108 } from "@/lib/learning/v4108-live-preflight-loader";
-import {v414CanCapture} from "@/lib/learning/v414-pilot-access";
+import {v415CanCapture,v415IsOfficialScoring} from "@/lib/learning/v415-official-scoring";
 
 export async function POST(request: Request) {
   if (!contentVersioningEnabledV2()) return NextResponse.json({ versioned: false });
@@ -80,9 +80,9 @@ export async function POST(request: Request) {
         } : {}),
       };
     }));
-    // Server-issued evidence, preview only: owners/admins and explicitly
-    // invited AND consenting testers. No public/prod capture bypass.
-    const v411Eligible = await v414CanCapture(admin,user.id);
+    // V4.15 official production issues immutable receipts for all new mission runs.
+    // Legacy V4.14 restricted preview pilot still works with the flag disabled.
+    const v411Eligible = await v415CanCapture(admin,user.id);
     if (v411Eligible) {
       // Previously started V0 sessions are grandfathered in: a late
       // presentation receipt cannot prove a question already answered.
