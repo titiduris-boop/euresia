@@ -1,8 +1,8 @@
 import "server-only";
 import type {createAdminClient} from "@/lib/supabase/admin";
+import {v414CaptureAllowed} from "./v414-pilot-policy";
 type Admin=ReturnType<typeof createAdminClient>;
 
-/** The V4 shadow is never an implicit public experiment. */
 export function v414PilotEnvironmentEnabled(){
  return process.env.VERCEL_ENV==="preview" &&
         process.env.V411_CAPTURE_ENABLED==="1" &&
@@ -18,7 +18,16 @@ export async function v414CanCapture(admin:Admin,userId:string):Promise<boolean>
  if(process.env.V414_PILOT_ENABLED!=="1")return false;
  const {data:invite,error}=await admin.from("v414_pilot_invites")
   .select("status,consented_at").eq("user_id",userId).maybeSingle();
- return !error && invite?.status==="active" && Boolean(invite.consented_at);
+ if(error)return false;
+ return v414CaptureAllowed({
+   vercelEnv:process.env.VERCEL_ENV,
+   captureFlag:process.env.V411_CAPTURE_ENABLED,
+   captureScope:process.env.V411_CAPTURE_SCOPE,
+   pilotFlag:process.env.V414_PILOT_ENABLED,
+   memberRole:member?.role??null,
+   invitedStatus:invite?.status??null,
+   consentedAt:invite?.consented_at??null,
+ });
 }
 
 /** Only the same origin may change a preview tester's consent/invitation. */
