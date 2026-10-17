@@ -10,6 +10,9 @@ Pour rendre la nouvelle transaction correcte sous MVCC PostgreSQL, la fonction d
 
 Les tables utilisées sont dans le schéma privé euresia_v496_lab. Aucun schéma public, table V0.1, XP, classement ou compte Supabase n'est touché.
 
+## Correctif V4.10.9.1 (PostgreSQL)
+L'expression PL/pgSQL `IF ... IS DISTINCT FROM CASE WHEN ... END THEN` du contrôle d'idempotence causait une erreur de syntaxe PostgreSQL (ligne 103 à la création de la fonction). Elle est remplacée par une comparaison booléenne explicite, avec refus des valeurs de reçu absentes ou hors `true`/`false`. Aucun changement fonctionnel du scoring, aucun accès production.
+
 ## Deux transactions volontairement distinctes
 L'interaction du joueur sépare nécessairement deux opérations :
 1. **Émission :** issue_proved_presentation_v4109 verrouille joueur/mission, émet la présentation V4.10.6, calcule la preuve V4.10.7, puis enregistre la preuve immuable V4.10.9 dans **une même transaction**. Une erreur d'empreinte, de version ou d'insertion annule l'émission complète.

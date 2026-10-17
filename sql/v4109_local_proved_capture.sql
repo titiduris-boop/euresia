@@ -59,8 +59,9 @@ BEGIN
 
  v_receipt := euresia_v496_lab.issue_next_presentation_v4106(
    p_user,p_run,p_step,p_presentation);
- IF (v_receipt->>'duplicate') IS DISTINCT FROM
-    CASE WHEN v_had_presentation THEN 'true' ELSE 'false' END THEN
+ IF (v_receipt->>'duplicate') IS NULL
+    OR (v_receipt->>'duplicate') NOT IN ('true','false')
+    OR ((v_receipt->>'duplicate') = 'true') IS DISTINCT FROM v_had_presentation THEN
     RAISE EXCEPTION 'Inconsistent presentation replay' USING ERRCODE='P0001';
  END IF;
 

@@ -88,6 +88,8 @@ const provedQA=readFileSync("sql/v4109_local_proved_capture_qa.sql","utf8");
 const provedConcurrency=readFileSync("scripts/test-v4109-proved-concurrency.mjs","utf8");
 assert.match(provedSQL,/proved_presentations_v4109 ENABLE ROW LEVEL SECURITY/);
 assert.match(provedSQL,/issue_proved_presentation_v4109/);
+assert.doesNotMatch(provedSQL,/IS DISTINCT FROM\s+CASE\s+WHEN/i);
+assert.match(provedSQL,/\(\(v_receipt->>'duplicate'\) = 'true'\) IS DISTINCT FROM v_had_presentation/);
 assert.match(provedSQL,/submit_proved_answer_v4109/);
 assert.match(provedSQL,/audit_proved_run_v4109/);
 assert.match(provedSQL,/finish_proved_run_v4109/);
