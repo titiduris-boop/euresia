@@ -27,7 +27,7 @@ await test("at max 600 immutable events, every page is retrieved",async()=>{
    ({data:chunk.map(id=>({id})),error:null}));
  assert.equal(rows.length,600);
 });
-await test("601st event is rejected as unbounded",()=>{
+await test("out-of-bounds provenance key sets fail without truncation",()=>{
  assert.ok(V413_MAX_SHADOW_EVENTS<V413_MAX_CANONICAL_ANSWERS);
  assert.throws(()=>chunksV413(ids(V413_MAX_CANONICAL_ANSWERS+1)),
    /invalid or unbounded evidence keys/);
