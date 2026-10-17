@@ -9,7 +9,7 @@ export function HomeQuickStats({ progression }: { progression: PlayerProgression
   const streak = progression.streak.currentStreak;
   return <section aria-label="Progression rapide" className="home-quick-stats grid grid-cols-3 gap-2 lg:grid-cols-1">
     <Link href="/jeu/progression" className="progression-link quick-stat euresia-rating-card">
-      <span className="text-xs text-muted-foreground">Score de culture</span>
+      <span className="text-xs text-muted-foreground">{rating.status.startsWith("V4")?"Score de culture V4":"Score de culture"}</span>
       <strong className="euresia-score text-2xl tabular-nums">{rating.value}</strong>
       <span className="hidden text-[11px] leading-4 text-muted-foreground lg:inline">{rating.status}</span>
       {rating.delta !== null && <span className="text-[11px] leading-4 text-muted-foreground" title={formatHomeDelta(rating.delta)}>{formatHomeDelta(rating.delta)}</span>}
