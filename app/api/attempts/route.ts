@@ -23,7 +23,7 @@ import { contentVersioningEnabledV2, publicQuestionVersionV2, resolveQuestionVer
 import {publicContractV4105, publicContractPreviewEligibleV4105} from "@/lib/learning/v4105-public-contract";
 import { publicQuestionProofV4107 } from "@/lib/learning/v4107-public-proof";
 import { previewLiveMissionV4108 } from "@/lib/learning/v4108-live-preflight-loader";
-import {v414CanCapture} from "@/lib/learning/v414-pilot-access";
+import {v415CanCapture,v415IsOfficialScoring} from "@/lib/learning/v415-official-scoring";
 
 // =========================================================
 // POST /api/attempts
@@ -300,7 +300,7 @@ export async function POST(
       (typeof v411PresentationId !== "string" ||
        !/^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(v411PresentationId) ||
        !missionRunId || !missionStepId || diagnosticRunId ||
-       process.env.V411_CAPTURE_ENABLED !== "1")) {
+       (!v415IsOfficialScoring() && process.env.V411_CAPTURE_ENABLED !== "1"))) {
       return NextResponse.json({error:"Invalid V4.11 presentation"}, {status:400});
     }
     const admin =
@@ -308,7 +308,7 @@ export async function POST(
     // Consent may be withdrawn after the browser loaded a receipt.
     // Continue the official V0.1 answer, but omit V4 evidence after withdrawal.
     const verifiedV411PresentationId: string | null =
-      v411PresentationId !== null && await v414CanCapture(admin,user.id)
+      v411PresentationId !== null && await v415CanCapture(admin,user.id)
         ? v411PresentationId : null;
 
     // V4.10.8.1 PREEMPTS official attempts/XP only when admin opts in.
