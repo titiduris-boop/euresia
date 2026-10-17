@@ -164,6 +164,10 @@ export function CohortDashboardV414(){
      </form>
      {feedback&&<p role="status" className="mt-3 text-sm text-violet-100">{feedback}</p>}
      <p className="mt-4 text-xs text-slate-400">Lien à transmettre : <Link href="/v4-pilot" className="text-violet-200 underline">/v4-pilot</Link> (sur cette prévisualisation uniquement).</p>
+     <p className="mt-3 rounded-xl border border-amber-300/25 bg-amber-300/[.06] p-3 text-xs leading-relaxed text-amber-100">
+      Accès Vercel protégé : les testeurs externes à ton espace Vercel ont aussi besoin d&apos;un lien temporaire de partage du déploiement ou d&apos;un accès Vercel autorisé.
+      Un lien de participation Eurésia seul ne contourne pas la protection de prévisualisation.
+     </p>
      <div className="mt-5 space-y-2">
       {report.invitees.length===0?<p className="text-sm text-slate-400">Aucune invitation préparée pour le moment.</p>:
       report.invitees.map(p=><div key={p.username} className="flex justify-between gap-3 rounded-lg border border-white/10 px-4 py-3 text-sm">
