@@ -81,7 +81,16 @@ export async function POST(request: Request) {
     }));
     // Server-issued evidence only; never claim the browser displayed or read it.
     // V4.11 is opt-in until the additive schema is tested independently.
-    if (process.env.V411_CAPTURE_ENABLED === "1") {
+    // Fail closed: a capture environment flag alone is not a rollout.
+    // "admin" is for controlled preview; "all" is a separate future decision.
+    const captureScope = process.env.V411_CAPTURE_SCOPE;
+    let v411Eligible = process.env.V411_CAPTURE_ENABLED === "1" && captureScope === "all";
+    if (process.env.V411_CAPTURE_ENABLED === "1" && captureScope === "admin") {
+      const {data:pilot,error:pilotError}=await admin.from("admin_members_v1")
+        .select("role").eq("user_id",user.id).maybeSingle();
+      v411Eligible = !pilotError && (pilot?.role==="owner" || pilot?.role==="admin");
+    }
+    if (v411Eligible) {
       // Previously started V0 sessions are grandfathered in: a late
       // presentation receipt cannot prove a question already answered.
       const [history, issued] = await Promise.all([
