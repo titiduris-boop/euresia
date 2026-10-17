@@ -28,6 +28,10 @@ ALTER TABLE public.attempts
   ADD COLUMN v411_presentation_id uuid NULL
     REFERENCES public.v411_mission_presentations(id) ON DELETE RESTRICT;
 
+-- Exactly one future response can reference a specific server-issued question.
+CREATE UNIQUE INDEX v411_attempt_evidence_once
+  ON public.attempts(v411_presentation_id) WHERE v411_presentation_id IS NOT NULL;
+
 CREATE TABLE public.v411_shadow_attempt_events (
   attempt_id uuid PRIMARY KEY REFERENCES public.attempts(id) ON DELETE RESTRICT,
   presentation_id uuid NOT NULL UNIQUE
@@ -84,6 +88,7 @@ DECLARE
   v_step_id uuid;
   v_interaction_id uuid;
   v_count int;
+  v_seen_ids uuid[] := ARRAY[]::uuid[];
 BEGIN
   IF p_actor_id IS NULL OR p_run_id IS NULL OR
      jsonb_typeof(p_items) IS DISTINCT FROM 'array' OR
@@ -100,6 +105,12 @@ BEGIN
   IF v_count <> jsonb_array_length(p_items) THEN
     RAISE EXCEPTION 'Incomplete public presentation set';
   END IF;
+  -- No retroactive receipts: the player must not have answered ANY step
+  -- before the first server-issued presentation request.
+  IF EXISTS (SELECT 1 FROM public.attempts
+             WHERE mission_run_id=p_run_id) THEN
+    RAISE EXCEPTION 'V4.11 refuses retrospective receipts for existing answers';
+  END IF;
 
   FOR v_item IN SELECT value FROM jsonb_array_elements(p_items) LOOP
     IF v_item->>'stepId' IS NULL OR v_item->>'interactionId' IS NULL THEN
@@ -107,6 +118,10 @@ BEGIN
     END IF;
     v_step_id := (v_item->>'stepId')::uuid;
     v_interaction_id := (v_item->>'interactionId')::uuid;
+    IF v_step_id = ANY(v_seen_ids) THEN
+      RAISE EXCEPTION 'Duplicate mission step in issuance';
+    END IF;
+    v_seen_ids := array_append(v_seen_ids, v_step_id);
     SELECT * INTO v_step FROM public.mission_steps
      WHERE id=v_step_id AND mission_id=v_run.mission_id
        AND interaction_id=v_interaction_id AND role<>'discovery';
@@ -213,6 +228,24 @@ CREATE TRIGGER v411_attempt_reference_immutable
   BEFORE UPDATE ON public.attempts FOR EACH ROW
   EXECUTE FUNCTION public.v411_guard_attempt_reference();
 
+-- A run for which receipts were issued cannot silently drop the
+-- evidence when an old client or adversarial request submits a response.
+-- Old runs (no receipts) continue to use the official V0.1 path.
+CREATE FUNCTION public.v411_require_issued_evidence() RETURNS trigger
+LANGUAGE plpgsql SECURITY INVOKER SET search_path='' AS $fn$
+BEGIN
+  IF NEW.mission_run_id IS NOT NULL AND NEW.mission_step_id IS NOT NULL AND
+     EXISTS (SELECT 1 FROM public.v411_mission_presentations
+       WHERE mission_run_id=NEW.mission_run_id AND mission_step_id=NEW.mission_step_id)
+     AND NEW.v411_presentation_id IS NULL THEN
+    RAISE EXCEPTION 'V4.11 receipt missing for issued mission question';
+  END IF;
+  RETURN NEW;
+END $fn$;
+CREATE TRIGGER v411_attempt_requires_receipt
+  BEFORE INSERT ON public.attempts FOR EACH ROW
+  EXECUTE FUNCTION public.v411_require_issued_evidence();
+
 -- Trigger uses the same transaction as the official attempt INSERT:
 -- invalid evidence aborts that INSERT; concurrent idempotent retry has no
 -- second INSERT/event, and the official V0 progression remains untouched.
@@ -250,6 +283,7 @@ CREATE TRIGGER v411_attempt_atomic_shadow
 REVOKE ALL ON FUNCTION public.v411_reject_mutation(),
  public.v411_issue_presentations(uuid,uuid,jsonb),
  public.v411_guard_attempt_reference(),
+ public.v411_require_issued_evidence(),
  public.v411_capture_atomic_shadow()
  FROM PUBLIC, anon, authenticated;
 GRANT EXECUTE ON FUNCTION public.v411_issue_presentations(uuid,uuid,jsonb)
