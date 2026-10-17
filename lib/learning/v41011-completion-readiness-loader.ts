@@ -57,7 +57,9 @@ export async function previewAuthenticatedCompletionV41011(input: Readonly<{
     .eq("release_id",run.content_release_id)
     .in("interaction_id",distinct)
     .limit(101);
-  if (versionError || !versionRows) unavailable();
+  if (versionError || !versionRows) {
+    throw new V4108GateError("PREVIEW_UNAVAILABLE");
+  }
   const recordedVersionIds = new Set(versionRows.map(row => row.interaction_id));
   const allVersionsPresent = distinct.every(id => recordedVersionIds.has(id));
 
