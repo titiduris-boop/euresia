@@ -84,7 +84,7 @@ export function ShadowDashboardV412(){
      {[
       {label:"Événements vérifiés",value:String(data.eventsValidated??0)},
       {label:"Réponses valorisées C4",value:String(data.eventsScored??0)},
-      {label:"Score V4 candidat",value:score(data.global?.masteryScore)},
+      {label:"V4 · domaines observés",value:score(data.global?.masteryScore)},
       {label:"Score V0.1 officiel",value:score(data.officialV0?.rating)},
      ].map(item=><div key={item.label} className="rounded-2xl border border-white/10 bg-[#151e32] p-5">
       <p className="text-xs text-slate-400">{item.label}</p>
@@ -93,11 +93,19 @@ export function ShadowDashboardV412(){
     </section>
     {data.global&&<section className="rounded-2xl border border-white/10 bg-[#151e32] p-5">
      <h2 className="text-lg font-semibold">Qualité de l&apos;estimation C4</h2>
+     {data.global.status==="partial"&&<p className="mt-2 rounded-lg border border-amber-300/20 bg-amber-300/[.05] px-3 py-2 text-sm text-amber-100">
+      Score partiel : moyenne calculée sur {data.global.domainCount} domaine{data.global.domainCount>1?"s":""} observé{data.global.domainCount>1?"s":""} sur 7.
+      Les autres domaines ne sont pas encore évalués.
+     </p>}
      <div className="mt-3 grid gap-4 sm:grid-cols-3">
-      <p className="text-sm text-slate-300">Fiabilité expérimentale <strong className="block pt-1 text-xl text-white">{pct(data.global.reliability)}</strong></p>
+      <p className="text-sm text-slate-300">Indice de preuves expérimental <strong className="block pt-1 text-xl text-white">{pct(data.global.reliability)}</strong></p>
       <p className="text-sm text-slate-300">Couverture des domaines <strong className="block pt-1 text-xl text-white">{pct(data.global.breadth)}</strong></p>
       <p className="text-sm text-slate-300">Domaines évalués <strong className="block pt-1 text-xl text-white">{data.global.domainCount} / 7</strong></p>
      </div>
+     <p className="mt-4 text-xs leading-relaxed text-slate-400">
+      {data.correctAnswers??0} réponse{(data.correctAnswers??0)>1?"s":""} correcte{(data.correctAnswers??0)>1?"s":""} sur {data.eventsValidated??0} vérifiée{(data.eventsValidated??0)>1?"s":""}.
+      L&apos;indice de preuves dépend notamment des connaissances distinctes et du type de question : ce n&apos;est ni un taux de bonnes réponses, ni une probabilité de maîtrise scientifiquement calibrée.
+     </p>
     </section>}
     {data.domains&&data.domains.length>0&&<section className="rounded-2xl border border-white/10 bg-[#151e32] p-5">
      <h2 className="text-lg font-semibold">Résultats par domaine</h2>
