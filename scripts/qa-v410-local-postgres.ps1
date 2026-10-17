@@ -87,6 +87,10 @@ try {
     }
     & node scripts/test-v4109-proved-concurrency.mjs
     if ($LASTEXITCODE -ne 0) { throw "V4.10.9 proved capture concurrency QA failed." }
+    # V4.10.10 uses a synthetic Bearer session and localhost-only HTTP server.
+    # It does NOT connect to public game routes or real player accounts.
+    & node scripts/test-v41010-loopback-http.mjs
+    if ($LASTEXITCODE -ne 0) { throw "V4.10.10 loopback HTTP integration QA failed." }
     Write-Host "PASS V4.10: local disposable PostgreSQL and concurrent QA"
 } finally {
     if ($started) { & docker compose @composeArgs down --volumes --remove-orphans }
