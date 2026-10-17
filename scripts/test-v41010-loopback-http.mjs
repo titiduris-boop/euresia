@@ -49,9 +49,15 @@ async function trustedSql(sql) {
 }
 async function protectedSql(sql) {
   const result=await pg(sql);
-  if(result.code!==0) throw new HttpRejection(409,"Transaction refused");
-  try { return JSON.parse(result.output); }
-  catch { throw new HttpRejection(503,"Database receipt unavailable"); }
+  if(result.code!==0 || !result.output) throw new HttpRejection(409,"Transaction refused");
+  try {
+    const receipt=JSON.parse(result.output);
+    if(receipt===null) throw new HttpRejection(409,"Transaction refused");
+    return receipt;
+  } catch(error) {
+    if(error instanceof HttpRejection) throw error;
+    throw new HttpRejection(503,"Database receipt unavailable");
+  }
 }
 const actor="ab100000-0000-4000-8000-000000000001";
 const intruder="ab100000-0000-4000-8000-000000000002";
