@@ -40,6 +40,10 @@ DECLARE
  a1 uuid:='f9000000-0000-4000-8000-000000000001';
  a2 uuid:='f9000000-0000-4000-8000-000000000002';
  bad_a uuid:='f9000000-0000-4000-8000-000000000099';
+ legacy_run uuid:='b9000000-0000-4000-8000-000000000003';
+ legacy_step uuid:='c9000000-0000-4000-8000-000000000003';
+ legacy_i uuid:='d9000000-0000-4000-8000-000000000003';
+ legacy_p uuid:='e9000000-0000-4000-8000-000000000003';
  good text:='sha256:'||repeat('3',64);
  bad text:='sha256:'||repeat('f',64);
  rec jsonb; audit jsonb; denied boolean; rev bigint;
@@ -167,6 +171,36 @@ BEGIN
  THEN RAISE EXCEPTION 'Completion lost answer replay contract'; END IF;
  IF (euresia_v496_lab.issue_proved_presentation_v4109(actor,run,s1,p1)->>'duplicate')<>'true'
  THEN RAISE EXCEPTION 'Completion lost presentation replay contract'; END IF;
+ -- Immutable rows cannot be repointed after the fact.
+ denied:=false;
+ BEGIN
+   UPDATE euresia_v496_lab.proved_presentations_v4109
+    SET public_content_digest=bad WHERE presentation_id=p1;
+ EXCEPTION WHEN SQLSTATE 'P0001' THEN denied:=true; END;
+ IF NOT denied THEN RAISE EXCEPTION 'Proof mutation permitted'; END IF;
+ denied:=false;
+ BEGIN
+   PERFORM euresia_v496_lab.submit_proved_answer_v4109(intruder,run,a1,s1,p1,good);
+ EXCEPTION WHEN SQLSTATE 'P0001' THEN denied:=true; END;
+ IF NOT denied THEN RAISE EXCEPTION 'Foreign player submitted another player answer'; END IF;
+
+ -- Older V4106-only receipt is intentionally NOT upgraded after the event.
+ PERFORM euresia_v496_lab.register_run(actor,legacy_run,ARRAY[legacy_step],
+    'lab-v4109','v4109-legacy-shadow','sha256:'||repeat('2',64));
+ INSERT INTO euresia_v496_lab.catalogue_versions_v4104(
+   release_id,interaction_id,interaction_type,prompt,options)
+ VALUES('lab-v4109',legacy_i,'true_false','Ancienne question sans preuve','[]'::jsonb);
+ PERFORM euresia_v496_lab.map_question_v4104(actor,legacy_run,legacy_step,legacy_i);
+ PERFORM euresia_v496_lab.issue_next_presentation_v4106(actor,legacy_run,legacy_step,legacy_p);
+ denied:=false;
+ BEGIN
+   PERFORM euresia_v496_lab.issue_proved_presentation_v4109(actor,legacy_run,legacy_step,legacy_p);
+ EXCEPTION WHEN SQLSTATE 'P0001' THEN denied:=true; END;
+ IF NOT denied OR
+    (SELECT count(*) FROM euresia_v496_lab.proved_presentations_v4109
+      WHERE run_id=legacy_run)<>0 THEN
+   RAISE EXCEPTION 'Legacy presentation was incorrectly attested retroactively';
+ END IF;
  RAISE NOTICE 'PASS V4.10.9: atomic issue+proof, atomic answer+link, rollback, ownership, replay, before/after audit, no scoring';
 END $qa$;
 ROLLBACK;
