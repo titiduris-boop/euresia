@@ -1,9 +1,7 @@
 # Safe V4.10 technical readiness, NEVER a production activation or migration.
 name: V4.10 isolated scoring QA
+# Available on demand; automatic runner unavailable on 2026-10-17.
 on:
-  push:
-    branches:
-      - feat/v410-scoring-readiness
   workflow_dispatch:
 
 permissions:

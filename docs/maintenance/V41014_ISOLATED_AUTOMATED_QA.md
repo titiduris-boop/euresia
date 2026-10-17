@@ -24,3 +24,7 @@ npm run check:local
 powershell -ExecutionPolicy Bypass -File scripts/qa-v410-local-postgres.ps1
 npm run build
 ```
+
+## Limitation du runner GitHub
+
+Au premier lancement GitHub Actions du 17/10/2026, le job est terminé en échec avant toute étape observable et aucun journal de job n'est disponible. Cela **ne valide pas** les QA PostgreSQL. En attendant un runner fonctionnel, le workflow reste manuel et ne bloque pas chaque push. Le contrôle Vercel est renforcé avec une étape NPM `prebuild` (lint, tests statiques, gardes d'activation). La recette SQL Docker est confirmée séparément sur le poste Windows ; ne pas l'assimiler à une CI indépendante. Aucun score V4 n'est activé.

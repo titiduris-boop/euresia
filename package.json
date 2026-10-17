@@ -65,7 +65,8 @@
     "test:v4:shadow": "node scripts/audit-v4-rating-synthetic.mts && node scripts/test-knowledge-rating-v4.mts && node scripts/test-adaptive-difficulty-v4.mts && node scripts/test-review-recommendations-v4.mts && node scripts/test-v4-longitudinal.mts && node scripts/test-session-preview-v4.mts",
     "audit:v4:contrast": "node scripts/audit-v4-contrast.mts",
     "test:v4:candidate2": "node scripts/test-v4-candidate-2-contrast.mts",
-    "test:v4:candidate3": "node scripts/test-v4-candidate-3-global.mts"
+    "test:v4:candidate3": "node scripts/test-v4-candidate-3-global.mts",
+    "prebuild": "npm run lint && node scripts/test-scoring-v410-release-gate.mts && node scripts/test-v410-postgres-static.mjs && node scripts/test-v4108-authenticated-shadow-gate.mts && node scripts/test-v41011-completion-readiness.mts && node scripts/test-v41012-readonly-recette.mts && node scripts/test-v41013-handoff-readiness.mts && node scripts/test-v410-production-boundary.mts"
   },
   "dependencies": {
     "@radix-ui/react-dropdown-menu": "^2.1.14",
