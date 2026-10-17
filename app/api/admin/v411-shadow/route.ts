@@ -60,9 +60,14 @@ export async function GET(){
    events,attempts,presentations,nodes:nodesResult.data,chapters,themes,
    steps:stepsResult.data,versions:versionsResult.data,
   });
+  const {data:catalogue,error:catalogueError}=await admin.from("domains")
+    .select("id,name").in("id",result.domains.map(domain=>domain.domainId));
+  if(catalogueError||!catalogue)throw new Error("Domain labels unavailable");
+  const labels=new Map(catalogue.map(domain=>[domain.id,domain.name]));
   return NextResponse.json({
     mode:"shadow",
     ...result,
+    domains:result.domains.map(domain=>({...domain,displayName:labels.get(domain.domainId)??"Domaine"})),
     officialV0:legacyResult.data?.model_version==="v0.1"
        ? {rating:Number(legacyResult.data.rating),modelVersion:"v0.1"}
        : null,
