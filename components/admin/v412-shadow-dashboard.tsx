@@ -58,6 +58,7 @@ export function ShadowDashboardV412(){
      </p>
     </div>
     <div className="flex gap-2">
+     <Link href="/admin/v4-lab/cohort" className="rounded-lg border border-violet-400/40 px-4 py-2 text-sm text-violet-100 hover:bg-violet-500/15">Cohorte V4.14</Link>
      <Link href="/admin/v4-lab/readiness" className="rounded-lg border border-white/20 px-4 py-2 text-sm hover:bg-white/10">Préparation V4</Link>
      <button type="button" onClick={()=>void reload()} disabled={isLoading}
       className="rounded-lg border border-violet-400/50 bg-violet-500/20 px-4 py-2 text-sm font-medium text-violet-100 hover:bg-violet-500/30 disabled:opacity-60">
