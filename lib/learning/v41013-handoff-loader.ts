@@ -6,7 +6,6 @@ import {enabledCompletionReadOnlyV41012} from "@/lib/learning/v41012-completion-
 import {assessSourceHandoffV41013} from "@/lib/learning/v41013-handoff-readiness";
 
 const ID = /^[a-f0-9]{8}-[a-f0-9]{4}-[1-8][a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}$/i;
-const unavailable = (): never => { throw new Error("V41013_AUDIT_UNAVAILABLE"); };
 
 /** Only authenticated admin, own in-progress run, bounded metadata, no writes. */
 export async function loadAuthenticatedHandoffAuditV41013(missionRunId: string) {
@@ -14,11 +13,11 @@ export async function loadAuthenticatedHandoffAuditV41013(missionRunId: string) 
     flag: process.env.V41011_COMPLETION_READONLY_PREVIEW,
     vercelEnvironment: process.env.VERCEL_ENV,
     nodeEnvironment: process.env.NODE_ENV,
-  }) || !ID.test(missionRunId)) unavailable();
+  }) || !ID.test(missionRunId)) throw new Error("V41013_AUDIT_UNAVAILABLE");
 
   const supabase = await createClient();
   const {data:{user},error:authError} = await supabase.auth.getUser();
-  if (authError || !user) unavailable();
+  if (authError || !user) throw new Error("V41013_AUDIT_UNAVAILABLE");
   const admin = createAdminClient();
 
   const [membership, runResult] = await Promise.all([
@@ -29,10 +28,10 @@ export async function loadAuthenticatedHandoffAuditV41013(missionRunId: string) 
   ]);
   const role = membership.data?.role;
   if (membership.error || (role !== "owner" && role !== "admin") ||
-      runResult.error || !runResult.data) unavailable();
+      runResult.error || !runResult.data) throw new Error("V41013_AUDIT_UNAVAILABLE");
   const run = runResult.data;
   if (typeof run.content_release_id !== "string" ||
-      !run.content_release_id || run.content_release_id.length > 120) unavailable();
+      !run.content_release_id || run.content_release_id.length > 120) throw new Error("V41013_AUDIT_UNAVAILABLE");
 
   const [stepsResult, attemptsResult] = await Promise.all([
     admin.from("mission_steps").select("id,mission_id,interaction_id,role")
@@ -42,15 +41,15 @@ export async function loadAuthenticatedHandoffAuditV41013(missionRunId: string) 
     ).eq("user_id",user.id).eq("mission_run_id",run.id).limit(1001),
   ]);
   if (stepsResult.error || !stepsResult.data || attemptsResult.error || !attemptsResult.data ||
-      stepsResult.data.length > 150 || attemptsResult.data.length > 1000) unavailable();
+      stepsResult.data.length > 150 || attemptsResult.data.length > 1000) throw new Error("V41013_AUDIT_UNAVAILABLE");
   const distinctInteractions = [...new Set(stepsResult.data
     .filter(step => step.role !== "discovery" && typeof step.interaction_id === "string")
     .map(step => step.interaction_id as string))];
-  if (distinctInteractions.length < 1 || distinctInteractions.length > 100) unavailable();
+  if (distinctInteractions.length < 1 || distinctInteractions.length > 100) throw new Error("V41013_AUDIT_UNAVAILABLE");
   const {data:versions,error:versionError} = await admin.from("interaction_versions_v2")
     .select("interaction_id").eq("release_id",run.content_release_id)
     .in("interaction_id",distinctInteractions).limit(101);
-  if (versionError || !versions || versions.length > 100) unavailable();
+  if (versionError || !versions || versions.length > 100) throw new Error("V41013_AUDIT_UNAVAILABLE");
 
   return assessSourceHandoffV41013({
     verifiedUserId:user.id,
