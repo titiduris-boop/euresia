@@ -108,7 +108,9 @@ BEGIN
   -- No retroactive receipts: the player must not have answered ANY step
   -- before the first server-issued presentation request.
   IF EXISTS (SELECT 1 FROM public.attempts
-             WHERE mission_run_id=p_run_id) THEN
+             WHERE mission_run_id=p_run_id) AND
+     (SELECT count(*) FROM public.v411_mission_presentations
+      WHERE mission_run_id=p_run_id) <> v_count THEN
     RAISE EXCEPTION 'V4.11 refuses retrospective receipts for existing answers';
   END IF;
 
@@ -234,6 +236,13 @@ CREATE TRIGGER v411_attempt_reference_immutable
 CREATE FUNCTION public.v411_require_issued_evidence() RETURNS trigger
 LANGUAGE plpgsql SECURITY INVOKER SET search_path='' AS $fn$
 BEGIN
+  -- Serialize incoming answers against receipt issuance on the same run.
+  -- This avoids races that could falsely issue proofs after an answer.
+  IF NEW.mission_run_id IS NOT NULL AND NEW.mission_step_id IS NOT NULL THEN
+    PERFORM 1 FROM public.mission_runs
+      WHERE id=NEW.mission_run_id AND user_id=NEW.user_id FOR UPDATE;
+    IF NOT FOUND THEN RAISE EXCEPTION 'V4.11 foreign mission owner'; END IF;
+  END IF;
   IF NEW.mission_run_id IS NOT NULL AND NEW.mission_step_id IS NOT NULL AND
      EXISTS (SELECT 1 FROM public.v411_mission_presentations
        WHERE mission_run_id=NEW.mission_run_id AND mission_step_id=NEW.mission_step_id)
