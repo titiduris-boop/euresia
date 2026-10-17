@@ -1,6 +1,7 @@
 "use client";
 
 import {useState} from "react";
+import {HandoffAuditV41013} from "@/components/admin/v41013-handoff-audit";
 
 type OwnRun = Readonly<{id:string; startedAt:string | null}>;
 type Counts = {
@@ -117,5 +118,6 @@ export function CompletionReadOnlyRecetteV41012({runs}:{runs:readonly OwnRun[]})
       </div>
       <p className="text-sm text-slate-300">Le chemin authentifié a bien renvoyé les comptes en lecture seule. La preuve transactionnelle du nouveau moteur n'est pas vérifiée : la clôture shadow est refusée. Le score officiel reste inchangé.</p>
     </div>}
+    {runs.some(run=>run.id===selected) && <HandoffAuditV41013 key={selected} missionRunId={selected}/>}
   </section>;
 }
