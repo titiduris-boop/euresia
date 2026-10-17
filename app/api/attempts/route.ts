@@ -91,6 +91,7 @@ export async function POST(
       diagnosticRunId = null,
       diagnosticItemId = null,
       presentationId = null,
+      v411PresentationId = null,
       v4105ReadOnlyPreview = false,
       v4108ReadOnlyPreview = false,
     } = body;
@@ -294,6 +295,13 @@ export async function POST(
       ), startedAt);
     }
 
+    if (v411PresentationId !== null &&
+      (typeof v411PresentationId !== "string" ||
+       !/^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(v411PresentationId) ||
+       !missionRunId || !missionStepId || diagnosticRunId ||
+       process.env.V411_CAPTURE_ENABLED !== "1")) {
+      return NextResponse.json({error:"Invalid V4.11 presentation"}, {status:400});
+    }
     const admin =
       createAdminClient();
 
@@ -874,6 +882,7 @@ export async function POST(
         .from("attempts")
         .insert({
           ...(contentReleaseId ? { content_release_id: contentReleaseId, presentation_id: resolvedMissionRunId || resolvedDiagnosticRunId ? null : presentationId } : {}),
+          ...(v411PresentationId ? {v411_presentation_id:v411PresentationId} : {}),
           ...(resolvedMissionRunId && resolvedMissionStepId ? {
             id: mutationIdV1("mission-answer", user.id, resolvedMissionRunId, resolvedMissionStepId),
           } : {}),
