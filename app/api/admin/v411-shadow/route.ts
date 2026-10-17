@@ -1,7 +1,7 @@
 import {NextResponse} from "next/server";
 import {getAdminActorV1} from "@/lib/admin/admin-access-v1";
 import {createAdminClient} from "@/lib/supabase/admin";
-import {calculateVerifiedShadowV412} from "@/lib/learning/v412-shadow-projection";
+import {calculateVerifiedShadowV412,assertCompleteShadowRunCoverageV412} from "@/lib/learning/v412-shadow-projection";
 
 /**
  * Admin-only shadow of freshly attested answers for the caller's OWN account.
@@ -34,6 +34,15 @@ export async function GET(){
   ]);
   if(attemptError||presentationError||!attempts||!presentations)throw new Error("Missing evidence");
   const unique=(values:string[])=>[...new Set(values)];
+  const issuedRunIds=unique(presentations.map(p=>p.mission_run_id));
+  // A preview-issued run may later be resumed by a legacy V0 production client.
+  // Its canonical response is valid V0 but has no V4 receipt. Never present a
+  // partial C4 replay as a complete experimental score.
+  const {data:allRunAnswers,error:runAnswersError}=await admin.from("attempts")
+    .select("id,mission_run_id,mission_step_id,v411_presentation_id")
+    .eq("user_id",actor.id).in("mission_run_id",issuedRunIds).limit(501);
+  if(runAnswersError||!allRunAnswers)throw new Error("Run coverage unavailable");
+  assertCompleteShadowRunCoverageV412(events.map(e=>e.attempt_id),issuedRunIds,allRunAnswers);
   const nodeIds=unique(attempts.map(a=>a.knowledge_node_id));
   const stepIds=unique(presentations.map(p=>p.mission_step_id));
   const interactionIds=unique(presentations.map(p=>p.interaction_id));
@@ -74,7 +83,15 @@ export async function GET(){
     note:"V4 Candidate 4 remains an uncalibrated experiment. Its score cannot be directly interpreted as a V0.1 rating. No official progression, XP, levels or badges are modified.",
   },{headers:{"Cache-Control":"private, no-store"}});
  }catch(error){
-  console.error("V4.12 shadow evidence verification failed",error instanceof Error?error.message:"Unknown");
+  const reason=error instanceof Error?error.message:"Unknown";
+  console.error("V4.12 shadow evidence verification failed",reason);
+  if(reason.startsWith("V4.12 incomplete evidence:")) {
+   return NextResponse.json({
+    mode:"shadow",blocked:"UNATTESTED_LEGACY_ANSWER",
+    officialScoringChanged:false,
+    note:"Une mission du pilote contient au moins une réponse sans reçu V4. V0.1 reste valide, mais aucun score C4 n'est affiché pour ces données incomplètes. Recommencer avec une nouvelle mission de prévisualisation.",
+   },{headers:{"Cache-Control":"private, no-store"}});
+  }
   return NextResponse.json({error:"Shadow observation unavailable",officialScoringChanged:false},
    {status:503,headers:{"Cache-Control":"private, no-store"}});
  }
