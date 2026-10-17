@@ -5,6 +5,11 @@
 -- Phase B persists canonical answer + shadow + evidence link in one transaction.
 BEGIN;
 
+-- The V4107 function previously was STABLE for separate reads. For the new
+-- same-statement issue+proof transaction it must observe the row just inserted.
+-- VOLATILE affects MVCC visibility only: no writes are added to that function.
+ALTER FUNCTION euresia_v496_lab.public_question_proof_v4107(uuid,uuid,uuid) VOLATILE;
+
 CREATE TABLE euresia_v496_lab.proved_presentations_v4109 (
  presentation_id uuid PRIMARY KEY
     REFERENCES euresia_v496_lab.presentations_v4104(presentation_id),
@@ -143,7 +148,7 @@ END $fn$;
 
 CREATE FUNCTION euresia_v496_lab.audit_proved_run_v4109(
  p_user uuid,p_run uuid
-) RETURNS jsonb LANGUAGE plpgsql STABLE SECURITY INVOKER SET search_path=pg_catalog AS $fn$
+) RETURNS jsonb LANGUAGE plpgsql VOLATILE SECURITY INVOKER SET search_path=pg_catalog AS $fn$
 DECLARE v_base jsonb; v_expected integer; v_total integer; v_matching integer;
  v_complete boolean;
 BEGIN

@@ -6,6 +6,8 @@ La version V4.10.9 **ne déploie aucun nouveau scoring**. Elle démontre uniquem
 - la réponse canonique, son événement d'apprentissage et son lien immuable avec cette présentation ;
 - les captures transactionnelles aux frontières avant/après d'une mission.
 
+Pour rendre la nouvelle transaction correcte sous MVCC PostgreSQL, la fonction de lecture `public_question_proof_v4107` passe de `STABLE` à `VOLATILE` **dans le seul laboratoire local** : cela ne lui donne aucun droit d'écriture mais lui permet de voir la présentation insérée dans la même instruction. L'audit V4.10.9 adopte la même visibilité après la clôture transactionnelle.
+
 Les tables utilisées sont dans le schéma privé euresia_v496_lab. Aucun schéma public, table V0.1, XP, classement ou compte Supabase n'est touché.
 
 ## Deux transactions volontairement distinctes
