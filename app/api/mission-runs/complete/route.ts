@@ -20,6 +20,7 @@ import {
 import { createAdminClient } from "@/lib/supabase/admin";
 import { createClient } from "@/lib/supabase/server";
 import { latestAuthoritativeAttemptByStepV1 } from "@/lib/gamification/mission-gameplay-v2";
+import { previewAuthenticatedCompletionV41011 } from "@/lib/learning/v41011-completion-readiness-loader";
 
 type AdminClient = ReturnType<
   typeof createAdminClient
@@ -122,6 +123,34 @@ export async function POST(
 
     const admin =
       createAdminClient();
+
+    // V4.10.11 optional read-only completion observation.
+    // Opt-in admin use only; return before ANY XP, streak, rating or run mutation.
+    if (body && typeof body === "object" &&
+        Object.prototype.hasOwnProperty.call(body, "v41011ReadOnlyPreview") &&
+        typeof body.v41011ReadOnlyPreview !== "boolean") {
+      return NextResponse.json({ error: "Invalid preview request" }, { status: 400 });
+    }
+    if (body?.v41011ReadOnlyPreview === true) {
+      if (Array.isArray(body) || Object.keys(body).some(
+        (key) => !["missionRunId","v41011ReadOnlyPreview"].includes(key)
+      )) {
+        return NextResponse.json({ error: "Invalid preview request" }, { status: 400 });
+      }
+      try {
+        const observation = await previewAuthenticatedCompletionV41011({
+          admin, verifiedUserId: user.id, missionRunId,
+        });
+        // No V4 transactional proof on Supabase: NEVER confirm a shadow completion.
+        return NextResponse.json({
+          code: "V41011_SHADOW_COMPLETION_NOT_ATTESTED",
+          v41011ReadOnlyPreview: observation,
+        }, { status: 409, headers: { "Cache-Control": "no-store" } });
+      } catch {
+        return NextResponse.json({ error: "Preview unavailable" },
+          { status: 404, headers: { "Cache-Control": "no-store" } });
+      }
+    }
 
     // ------------------------------------------------------
     // 3. Retrieve Mission run
