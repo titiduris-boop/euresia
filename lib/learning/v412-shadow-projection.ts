@@ -43,6 +43,37 @@ export type ShadowProjectionInputV412={
  versions: readonly ShadowQuestionVersionV412[];
 };
 
+/**
+ * Once a mission has issued V4.11 receipts, every answer to that mission
+ * must have a corresponding immutable shadow event to qualify for V4 scoring.
+ * Legacy V0.1 submissions remain valid but MUST block the V4 projection.
+ */
+export function assertCompleteShadowRunCoverageV412(
+  eventIds:readonly string[],
+  issuedRunIds:readonly string[],
+  allAnswersInIssuedRuns:readonly Readonly<{
+    id:string; mission_run_id:string|null; mission_step_id:string|null;
+    v411_presentation_id:string|null;
+  }>[],
+):void {
+  const runs=new Set(issuedRunIds);
+  const eventSet=new Set(eventIds);
+  if(runs.size!==issuedRunIds.length || eventSet.size!==eventIds.length ||
+     allAnswersInIssuedRuns.length>500 || eventIds.length>150)
+    throw new Error("V4.12 incomplete evidence: invalid bounded cohort");
+  const seen=new Set<string>();
+  for(const a of allAnswersInIssuedRuns){
+    if(!a.id || seen.has(a.id) || !a.mission_run_id || !runs.has(a.mission_run_id) ||
+       !a.mission_step_id)
+      throw new Error("V4.12 incomplete evidence: foreign or duplicated attempt");
+    seen.add(a.id);
+    if(!a.v411_presentation_id || !eventSet.has(a.id))
+      throw new Error("V4.12 incomplete evidence: a legacy response has no V4 receipt");
+  }
+  if([...eventSet].some(id=>!seen.has(id)))
+    throw new Error("V4.12 incomplete evidence: event without matching canonical answer");
+}
+
 const fail=(reason:string):never=>{throw new Error("V4.12 proof mismatch: "+reason)};
 const strictMap=<T>(rows:readonly T[],key:(value:T)=>string)=>{
  const m=new Map<string,T>();
