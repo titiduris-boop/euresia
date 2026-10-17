@@ -55,3 +55,40 @@
 - Un lien Vercel de partage crée un accès au déploiement et n'est pas équivalent au consentement de participation : le joueur doit toujours se connecter à Eurésia, être invité nominativement et accepter explicitement le pilote.
 - Les URL de partage Vercel sont temporaires (souvent de l'ordre de 23 heures pour un nouveau lien) ; un lien classique vers `/v4-pilot` sans autorisation de prévisualisation peut afficher une page Vercel de connexion.
 - Aucun contournement SSO ni partage extérieur n'a été créé dans cette phase.
+
+## Validation fonctionnelle du propriétaire — 17 octobre 2026
+
+**Décision confirmée dans la conversation : recette fonctionnelle Candidate 4 + stabilité VALIDÉE pour le pilote sur compte `TitouanP`.**
+Cette approbation concerne le fonctionnement et l'ergonomie du score expérimental sur les données observées ; elle **ne constitue pas une autorisation de basculer le moteur officiel en production** et ne prouve aucune calibration psychométrique.
+
+Constats au moment de la validation (rapport SQL `public.v414_cohort_report()` confronté à l'écran `/admin/v4-lab/shadow`) :
+
+| Indicateur | Observation |
+|---|---|
+| Tentatives officielles enregistrées au total | 503 (= 485 historiques + 18 pilotes) |
+| Tentatives V4.11 vérifiées / valorisées | 18 / 18 |
+| Réponses correctes | 15 / 18 |
+| Missions pilotes | 6 |
+| Comptes pilotes observés | 1 |
+| Domaines couverts | 5 / 7 |
+| Connaissances distinctes | 6 |
+| Combinaisons format × difficulté effectivement vues | 5 / 15 |
+| Rejets de preuves | 0 |
+| Réponses ayant une présentation sans événement | 0 |
+| Score V4 candidat affiché | 495,9 / 1000 (moyenne partielle des 5 domaines observés, **pas** un global 7/7) |
+| Indice de preuves expérimental | 21,1 % (non calibré) |
+| Score global V0.1 affiché | 304,4 (échelle et historique différents : comparaison numérique directe invalide) |
+
+Domaines couverts : Géographie (3 réponses, 1 connaissance), Sport (6, 2), Sciences (3, 1), Histoire (3, 1), Arts & Culture (3, 1).
+Domaines non observés : **Économie** et **Politique & Institutions**.
+
+**Statuts de décision séparés :**
+- Validation de la chaîne fonctionnelle par le propriétaire : **ACCEPTÉE**.
+- Validation de la stabilité sur de multiples connaissances / de multiples joueurs : **NON DÉMONTRÉE**.
+- Calibration indépendante et holdout prédictif : **NON RÉALISÉS**.
+- Snapshot restaurable / rollback de la bascule officielle : **NON ATTESTÉS**.
+- `ownerApprovedRollout` du release gate : **`false` maintenu** ; cette acceptation du pilote ne le modifie pas.
+- KR V0.1, XP, classements et affichage public : **INCHANGÉS** par cette décision.
+
+Prochain jalon proposé : pilotage multi-joueurs volontaire V4.14, collecte Économie et Politique & Institutions, diversité de niveaux de difficulté, puis mesure de calibration hors échantillon avant une éventuelle bascule maîtrisée en production.
+
