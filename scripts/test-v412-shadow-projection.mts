@@ -112,4 +112,15 @@ test("shadow coverage refuses duplicated event identifiers",()=>{
    /V4.12 incomplete evidence: invalid bounded cohort/);
 });
 
+test("V4.13 explicit 600-event proof replay cap refuses the 601st",()=>{
+ const oversized={
+   ...base,
+   events:Array.from({length:601},()=>base.events[0]),
+   attempts:Array.from({length:601},()=>base.attempts[0]),
+   presentations:Array.from({length:601},()=>base.presentations[0]),
+ };
+ assert.throws(()=>calculateVerifiedShadowV412(oversized),
+   /V4.12 proof mismatch: invalid cohort size/);
+});
+
 console.log("PASS V4.12: "+passed+" shadow projection tests, zero official writes");
