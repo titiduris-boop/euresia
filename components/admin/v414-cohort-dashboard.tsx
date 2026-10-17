@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import {useCallback,useEffect,useState} from "react";
+import {useCallback,useEffect,useState,type FormEvent} from "react";
 
 type CohortDomain={
  id:string;name:string;slug:string;events:number;correct:number;
@@ -44,7 +44,7 @@ export function CohortDashboardV414(){
   finally{setLoading(false)}
  },[]);
  useEffect(()=>{void refresh()},[refresh]);
- const invite=async(e:React.FormEvent<HTMLFormElement>)=>{
+ const invite=async(e:FormEvent<HTMLFormElement>)=>{
   e.preventDefault();setInviting(true);setFeedback(null);
   try{
    const response=await fetch("/api/admin/v414-pilot-invite",{
