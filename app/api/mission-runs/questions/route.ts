@@ -82,6 +82,16 @@ export async function POST(request: Request) {
     // Server-issued evidence only; never claim the browser displayed or read it.
     // V4.11 is opt-in until the additive schema is tested independently.
     if (process.env.V411_CAPTURE_ENABLED === "1") {
+      // Previously started V0 sessions are grandfathered in: a late
+      // presentation receipt cannot prove a question already answered.
+      const [history, issued] = await Promise.all([
+        admin.from("attempts").select("id").eq("mission_run_id",missionRunId).eq("user_id",user.id).limit(1),
+        admin.from("v411_mission_presentations").select("id").eq("mission_run_id",missionRunId).eq("user_id",user.id).limit(1),
+      ]);
+      if (history.error || issued.error) throw new Error("V4.11 eligibility lookup failed");
+      if ((history.data?.length ?? 0) > 0 && (issued.data?.length ?? 0) === 0) {
+        return NextResponse.json({ versioned:true, questions },{headers:{"Cache-Control":"no-store"}});
+      }
       const input = questions.map(q => ({
         stepId: q.stepId,
         interactionId: q.interaction.id,
