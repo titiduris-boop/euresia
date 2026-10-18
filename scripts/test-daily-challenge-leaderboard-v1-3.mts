@@ -80,7 +80,7 @@ const server = await import("../lib/daily-challenge/daily-challenge-leaderboard-
 const { YesterdayLeaderboardViewV13, YesterdayLeaderboardV13 } = await import("../components/daily-challenge/daily-challenge-leaderboard-v1-3.tsx");
 assert.deepEqual(await server.getYesterdayLeaderboardV13(), publicBoard);
 assert.deepEqual(state.calls[0].args, { p_actor_id: state.user!.id });
-assert.deepEqual(Object.keys(server), ["getYesterdayLeaderboardV13"], "visibility helpers are removed");
+assert.deepEqual(Object.keys(server).sort(), ["getYesterdayLeaderboardV13","getYesterdayLeaderboardV15"], "No old visibility helpers; historical reader and opt-in timed reader coexist");
 state.user = null;
 const before = state.calls.length;
 await assert.rejects(server.getYesterdayLeaderboardV13());
