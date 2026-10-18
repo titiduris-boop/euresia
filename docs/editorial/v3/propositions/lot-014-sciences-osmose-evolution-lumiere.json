@@ -1,0 +1,1922 @@
+{
+  "schema_version": "v3-editorial-batch-1",
+  "status": "EDITORIAL_DRAFT_NOT_FOR_IMPORT",
+  "source_release": "culture-g-v2-f67f6a8af8591ee4",
+  "entries": [
+    {
+      "domain": "Sciences",
+      "node_slug": "osmose-membrane-semi-permeable",
+      "interaction_slug": "osmose-membrane-semi-permeable-qcm",
+      "interaction_id": "e0d9ed33-c5d9-416a-979d-97944d81855a",
+      "base": {
+        "prompt": "Dans un dispositif d’osmose, comment une membrane peut-elle séparer l’eau de certaines substances dissoutes ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Elle doit laisser passer toutes les substances dissoutes"
+            },
+            {
+              "id": "b",
+              "label": "Elle laisse passer l’eau tout en retenant certaines substances dissoutes"
+            },
+            {
+              "id": "c",
+              "label": "Elle laisse passer le sel tout en bloquant l’eau"
+            },
+            {
+              "id": "d",
+              "label": "Elle doit bloquer toute molécule"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Elle laisse passer l’eau tout en retenant ces substances. Sa perméabilité est sélective."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "B",
+      "rationale": "Une expérience concrète précise les substances, plutôt qu’une séparation industrielle non expliquée.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Pour observer l’osmose entre de l’eau et une solution sucrée, que doit permettre la membrane ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le passage du sucre, mais pas de l’eau"
+            },
+            {
+              "id": "b",
+              "label": "Le passage de l’eau, mais pas du sucre"
+            },
+            {
+              "id": "c",
+              "label": "Le passage de toutes les substances"
+            },
+            {
+              "id": "d",
+              "label": "Le blocage de toutes les molécules"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Le passage de l’eau, mais pas du sucre. La membrane sélectionne les substances qui peuvent la traverser."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://openstax.org/books/biology-2e/pages/5-2-passive-transport",
+          "claim": "Membrane semi-perméable laissant passer l’eau et retenant le soluté.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Trois autres perméabilités ; seule la deuxième permet le cas d’osmose décrit."
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "osmose-membrane-semi-permeable",
+      "interaction_slug": "osmose-membrane-semi-permeable-vrai-faux",
+      "interaction_id": "99e0a376-2cdb-4669-a5dc-a5087cf0bf5a",
+      "base": {
+        "prompt": "À pression égale, l’eau tend à traverser une membrane vers le côté le plus concentré en substances dissoutes que cette membrane retient.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. C’est le sens du transfert net dans ce cas ; une différence de pression peut modifier ce bilan."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "C",
+      "rationale": "Conserver les conditions et le transfert net, sans règle absolue ignorant pression et perméabilité.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "À température et pression égales, l’eau tend à aller vers la solution la plus sucrée si la membrane retient le sucre.",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. C’est le sens du transfert net dans ce dispositif ; une différence de pression peut s’y opposer."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://openstax.org/books/biology-2e/pages/5-2-passive-transport",
+          "claim": "Osmose entre deux compartiments et équilibre avec la pression hydrostatique.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "osmose-membrane-semi-permeable",
+      "interaction_slug": "osmose-membrane-semi-permeable-reponse-courte",
+      "interaction_id": "fe022c98-474c-469b-a6ec-311dad5333e5",
+      "base": {
+        "prompt": "Une membrane laisse passer l’eau mais retient le sucre. Quel phénomène explique le transfert net d’eau entre deux solutions de concentrations différentes, à pression égale ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Osmose",
+            "l’osmose"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "L’osmose. L’eau tend à aller vers la solution la plus concentrée en sucre, jusqu’à ce que les contraintes du système équilibrent le transfert."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "C",
+      "rationale": "Explorer le dessalement et le rôle de la pression, distincts de la membrane et du sens spontané déjà testés.",
+      "difficulty_rationale": "Distinguer transfert spontané et procédé imposé par pression, avec une application concrète au dessalement.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Pour dessaler l’eau de mer, quelle variante de l’osmose force l’eau à travers une membrane grâce à une pression extérieure ?",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "osmose inverse",
+            "l’osmose inverse",
+            "inverse"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "L’osmose inverse. Une pression suffisante force l’eau à travers la membrane qui retient l’essentiel des sels ; ce procédé demande de l’énergie."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.usgs.gov/media/images/reverse-osmosis-desalination",
+          "claim": "Membranes semi-perméables et pression appliquée pour laisser passer l’eau en retenant les sels.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "L’adjectif inverse seul est recevable puisque l’énoncé demande la variante de l’osmose."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "osmose inverse",
+          "l’osmose inverse",
+          "inverse"
+        ],
+        "reject": [
+          "osmose",
+          "distillation",
+          "évaporation"
+        ]
+      }
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "photosynthese-energie-lumineuse",
+      "interaction_slug": "photosynthese-oxygene-vf",
+      "interaction_id": "7a9a4cd7-9049-437e-b1df-4257a8af25b4",
+      "base": {
+        "prompt": "En réalisant la photosynthèse, les plantes vertes libèrent du dioxygène.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Ce dioxygène provient de l’eau utilisée dans les réactions de la photosynthèse."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "A",
+      "rationale": "Préserver l’origine de l’oxygène, fait distinct de l’énergie lumineuse.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "La photosynthèse des plantes vertes libère du dioxygène.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Ce dioxygène provient de l’eau mise en jeu dans les réactions, pas directement du CO2."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis",
+          "claim": "Photosynthèse utilisant eau et CO2, avec libération de dioxygène.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "photosynthese-energie-lumineuse",
+      "interaction_slug": "photosynthese-organelle-short",
+      "interaction_id": "83dc2ac6-97fe-41bb-ae71-e949c4bb981f",
+      "base": {
+        "prompt": "Dans une cellule de feuille, quels petits compartiments contenant de la chlorophylle accueillent la photosynthèse ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "chloroplaste",
+            "chloroplastes",
+            "le chloroplaste",
+            "les chloroplastes",
+            "un chloroplaste",
+            "des chloroplastes"
+          ]
+        },
+        "explanation": "Les chloroplastes. Ces organites captent l’énergie lumineuse grâce à leurs pigments."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "A",
+      "rationale": "Conserver une structure du vivant avec feuille et pigment comme contexte.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Dans une cellule de feuille, quels organites contenant la chlorophylle réalisent la photosynthèse ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "chloroplastes",
+            "les chloroplastes",
+            "chloroplaste",
+            "le chloroplaste",
+            "un chloroplaste"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Les chloroplastes. Leurs pigments captent l’énergie lumineuse nécessaire à la photosynthèse."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis",
+          "claim": "Photosynthèse dans les chloroplastes et chlorophylle.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "chloroplastes",
+          "un chloroplaste"
+        ],
+        "reject": [
+          "mitochondries",
+          "noyau",
+          "ribosomes"
+        ]
+      }
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "photosynthese-respiration-cellulaire",
+      "interaction_slug": "photosynthese-respiration-cellulaire-qcm",
+      "interaction_id": "0c627b14-25b2-413f-8ae5-0494f835097f",
+      "base": {
+        "prompt": "Comment une plante met-elle en réserve une partie de l’énergie reçue du Soleil sous forme de sucres ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Par la photosynthèse"
+            },
+            {
+              "id": "b",
+              "label": "Par la respiration cellulaire"
+            },
+            {
+              "id": "c",
+              "label": "Par la fermentation"
+            },
+            {
+              "id": "d",
+              "label": "Par la digestion"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Par la photosynthèse. L’énergie lumineuse est convertie en énergie chimique dans des molécules organiques."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "B",
+      "rationale": "Distinguer les deux activités au lieu de refaire la question de capture lumineuse.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quel processus permet aussi aux cellules d’une plante d’utiliser l’énergie des sucres pendant la nuit ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La photosynthèse"
+            },
+            {
+              "id": "b",
+              "label": "La respiration cellulaire"
+            },
+            {
+              "id": "c",
+              "label": "La germination seule"
+            },
+            {
+              "id": "d",
+              "label": "La pollinisation"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "La respiration cellulaire. Les plantes ne se contentent pas de photosynthétiser : elles utilisent aussi les molécules organiques pour produire de l’ATP."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://openstax.org/books/biology-2e/pages/8-3-using-light-energy-to-make-organic-molecules",
+          "claim": "Respiration des plantes et usage des glucides pour l’ATP.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Photosynthèse exige lumière ; germination et pollinisation sont d’autres processus, pas le mécanisme énergétique général."
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "photosynthese-respiration-cellulaire",
+      "interaction_slug": "photosynthese-respiration-cellulaire-vrai-faux",
+      "interaction_id": "f636afb0-039d-4064-8569-6753e3952aed",
+      "base": {
+        "prompt": "Les plantes respirent aussi : leurs cellules utilisent des molécules organiques pour obtenir de l’énergie.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. La respiration cellulaire ne se limite pas aux animaux et ne s’arrête pas automatiquement à la lumière."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "B",
+      "rationale": "Renforcer la nuance jour/nuit sans affirmer un bilan gazeux unique.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "La lumière arrête automatiquement toute respiration cellulaire chez une plante.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Respiration et photosynthèse peuvent avoir lieu en même temps ; leur bilan d’échanges gazeux dépend des conditions."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://openstax.org/books/biology-2e/pages/8-3-using-light-energy-to-make-organic-molecules",
+          "claim": "Photosynthèse et respiration sont deux processus complémentaires des plantes.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "photosynthese-respiration-cellulaire",
+      "interaction_slug": "photosynthese-respiration-cellulaire-reponse-courte",
+      "interaction_id": "0c514cbc-9a15-493a-a79e-10822e19721c",
+      "base": {
+        "prompt": "Quelle activité des plantes fait entrer le carbone du CO2 dans les sucres grâce à la lumière ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Photosynthèse",
+            "la photosynthèse"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "La photosynthèse. Elle produit la matière organique que la plante peut ensuite utiliser, notamment pour sa respiration."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "B",
+      "rationale": "Cibler un intermédiaire commun aux plantes et animaux plutôt que photosynthèse déjà connue.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quelle molécule, désignée par trois lettres, fournit directement l’énergie de nombreuses réactions cellulaires après sa production par la respiration ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "ATP",
+            "l’ATP",
+            "adénosine triphosphate",
+            "adenosine triphosphate"
+          ],
+          "answer_kind": "acronym"
+        },
+        "explanation": "L’ATP, ou adénosine triphosphate. Elle permet de coupler des réactions et de transférer de l’énergie dans la cellule."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://openstax.org/books/biology-2e/pages/8-3-using-light-energy-to-make-organic-molecules",
+          "claim": "La respiration convertit l’énergie des sucres en ATP.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "ATP",
+          "adénosine triphosphate"
+        ],
+        "reject": [
+          "ADN",
+          "CO2",
+          "chlorophylle"
+        ]
+      }
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "probabilite-statistique-correlation-causation",
+      "interaction_slug": "probabilite-statistique-correlation-causation-qcm",
+      "interaction_id": "779771e0-53dc-414a-99a5-bdebe465d7b6",
+      "base": {
+        "prompt": "Les ventes de glaces et les baignades augmentent ensemble en été. Quel mot décrit ce lien statistique, sans dire que les glaces provoquent les baignades ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Une causalité démontrée"
+            },
+            {
+              "id": "b",
+              "label": "Une corrélation"
+            },
+            {
+              "id": "c",
+              "label": "Une indépendance statistique"
+            },
+            {
+              "id": "d",
+              "label": "Une répartition aléatoire des participants"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Une corrélation. La température peut influencer les deux : leur variation commune ne prouve pas un lien de cause à effet."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "A",
+      "rationale": "Conserver une situation parlante avec causes tierces ; exemple illustratif, pas une étude revendiquée.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Ventes de glaces et baignades augmentent ensemble en été. Quel mot décrit ce lien sans prouver que les glaces font nager ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Une causalité démontrée"
+            },
+            {
+              "id": "b",
+              "label": "Une corrélation"
+            },
+            {
+              "id": "c",
+              "label": "Une absence de lien statistique"
+            },
+            {
+              "id": "d",
+              "label": "Une preuve expérimentale"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Une corrélation. La chaleur peut favoriser les deux : une association ne suffit pas à établir une cause."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://openstax.org/books/introductory-business-statistics-2e/pages/13-1-the-correlation-coefficient-r",
+          "claim": "Corrélation ne signifie pas causalité.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "A et D affirment une preuve absente ; C contredit les variations communes présentées."
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "probabilite-statistique-correlation-causation",
+      "interaction_slug": "probabilite-statistique-correlation-causation-vrai-faux",
+      "interaction_id": "063be994-af42-420d-a66b-45fd6f0f0c38",
+      "base": {
+        "prompt": "Une troisième variable peut expliquer pourquoi deux phénomènes varient ensemble.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Il faut examiner cette possibilité avant de conclure que l’un provoque l’autre."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "A",
+      "rationale": "Conserver une précaution utile dans la lecture des informations.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Une troisième variable peut expliquer pourquoi deux phénomènes varient ensemble.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Avant de conclure que l’un provoque l’autre, il faut envisager d’autres explications."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://openstax.org/books/introductory-business-statistics-2e/pages/13-1-the-correlation-coefficient-r",
+          "claim": "L’association peut avoir une autre explication qu’un lien causal direct.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "probabilite-statistique-correlation-causation",
+      "interaction_slug": "probabilite-statistique-correlation-causation-reponse-courte",
+      "interaction_id": "88fed148-def9-484f-aff1-3c442fc6006d",
+      "base": {
+        "prompt": "Dans des données, une variable tend à diminuer quand une autre augmente. Quel terme général désigne ce lien statistique ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Corrélation",
+            "une corrélation",
+            "la corrélation",
+            "corrélation négative",
+            "une corrélation négative"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Une corrélation, ici négative. Elle décrit une association entre variables sans prouver à elle seule une causalité."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "B",
+      "rationale": "Ne pas redemander corrélation ; lire le sens de la relation.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Une corrélation est dite de quel signe lorsqu’une variable tend à diminuer quand l’autre augmente ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "négative",
+            "négatif",
+            "negative",
+            "négative ou de signe négatif"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Négative. Les variables évoluent en sens opposés, sans que cela établisse à soi seul un lien de causalité."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://openstax.org/books/introductory-business-statistics-2e/pages/13-1-the-correlation-coefficient-r",
+          "claim": "Signe du coefficient de corrélation : relation inverse.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "négative",
+          "négatif"
+        ],
+        "reject": [
+          "positive",
+          "nulle",
+          "causale"
+        ]
+      }
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "reactions-chimiques-conservation-masse",
+      "interaction_slug": "reactions-chimiques-conservation-masse-qcm",
+      "interaction_id": "eefc9bff-422d-48a3-8720-ea5974228455",
+      "base": {
+        "prompt": "On forme de l’eau à partir d’hydrogène et d’oxygène. Que doit-on retrouver en même quantité avant et après, pour chacun des deux éléments ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le nombre de molécules"
+            },
+            {
+              "id": "b",
+              "label": "Le volume total de gaz"
+            },
+            {
+              "id": "c",
+              "label": "Le nombre d’atomes"
+            },
+            {
+              "id": "d",
+              "label": "La température"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Le nombre d’atomes. Les atomes se réorganisent en molécules sans être créés ni détruits dans une réaction chimique ordinaire."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "A",
+      "rationale": "Garder la distinction atome/molécule dans une transformation concrète.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Lorsqu’hydrogène et oxygène forment de l’eau, que conserve une réaction chimique ordinaire pour chaque élément ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le nombre de molécules"
+            },
+            {
+              "id": "b",
+              "label": "Le volume de gaz"
+            },
+            {
+              "id": "c",
+              "label": "Le nombre d’atomes"
+            },
+            {
+              "id": "d",
+              "label": "La température"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Le nombre d’atomes. Les atomes s’associent autrement ; le nombre de molécules peut changer."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://openstax.org/books/chemistry-atoms-first-2e/pages/7-1-writing-and-balancing-chemical-equations",
+          "claim": "Équilibrage et conservation des atomes de chaque élément.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Nombre de molécules, volume et température peuvent changer sans violer la conservation des éléments."
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "reactions-chimiques-conservation-masse",
+      "interaction_slug": "reactions-chimiques-conservation-masse-vrai-faux",
+      "interaction_id": "f8c5d55a-8863-4335-980c-8bbb47225c72",
+      "base": {
+        "prompt": "Une réaction chimique ordinaire dans un récipient fermé conserve le nombre d’atomes de chaque élément.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Ils changent de partenaires chimiques, mais restent présents dans le bilan."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "B",
+      "rationale": "Explorer le périmètre expérimental au lieu de refaire nombre d’atomes.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Une réaction peut sembler faire perdre de la masse si un gaz s’échappe d’un récipient ouvert.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le gaz emporte de la matière ; il faut l’inclure dans le bilan pour suivre la conservation."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://openstax.org/books/chemistry-atoms-first-2e/pages/7-1-writing-and-balancing-chemical-equations",
+          "claim": "Conservation dans le bilan chimique ; cas ouvert à compléter par une source expérimentale.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Le chapitre ouvert doit être complété par un exemple pesé avec dégagement gazeux ; ne pas assimiler récipient ouvert et destruction de masse."
+      ],
+      "status": "A_ARBITRER"
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "reactions-chimiques-conservation-masse",
+      "interaction_slug": "reactions-chimiques-conservation-masse-reponse-courte",
+      "interaction_id": "42587066-cc31-4923-b471-f4dc8bd2c6c3",
+      "base": {
+        "prompt": "Quand on équilibre une équation chimique, quel nombre doit être identique des deux côtés pour chaque élément ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Nombre d’atomes",
+            "le nombre d’atomes",
+            "nombre d’atomes de chaque élément",
+            "le nombre d’atomes de chaque élément"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Le nombre d’atomes de cet élément. Les coefficients ajustent les quantités de molécules pour respecter cette conservation."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "B",
+      "rationale": "Introduire une découverte et sa méthode, plutôt qu’une troisième récitation des atomes.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel chimiste français du XVIIIe siècle est célèbre pour ses expériences de pesée et ses travaux sur la conservation de la matière ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Antoine Lavoisier",
+            "Lavoisier",
+            "Antoine-Laurent Lavoisier"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Antoine Lavoisier. Ses bilans quantitatifs ont contribué à transformer la manière d’étudier les réactions chimiques."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://pubs.acs.org/cenear/article-abstract/72/37/38/1230132",
+          "claim": "Article ACS consacré à Lavoisier et la conservation de la matière.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Lavoisier",
+          "Antoine Lavoisier"
+        ],
+        "reject": [
+          "Newton",
+          "Pasteur",
+          "Mendeleïev"
+        ]
+      }
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "relativite-restreinte-espace-temps",
+      "interaction_slug": "relativite-restreinte-espace-temps-vrai-faux",
+      "interaction_id": "f9edfbb6-2461-4bef-9ffd-fe7928466d90",
+      "base": {
+        "prompt": "En relativité restreinte, deux observateurs en mouvement rectiligne uniforme l’un par rapport à l’autre utilisent les mêmes lois physiques.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Aucun de ces référentiels inertiels n’a de statut privilégié pour les lois de la physique."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "C",
+      "rationale": "Conserver le principe et ses conditions sans étendre à tous les observateurs accélérés.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "En relativité restreinte, les lois physiques ont la même forme pour les observateurs inertiels, en mouvement uniforme les uns par rapport aux autres.",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Aucun référentiel inertiel n’est privilégié pour ces lois ; cela ne signifie pas que toutes les mesures de temps ou de distance coïncident."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.einstein-online.info/en/speed_of_light/",
+          "claim": "Principe de relativité dans les référentiels inertiels.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "relativite-restreinte-espace-temps",
+      "interaction_slug": "relativite-restreinte-espace-temps-reponse-courte",
+      "interaction_id": "673aedf7-a6f4-4775-b800-6feeb2184f6c",
+      "base": {
+        "prompt": "Complétez ce principe d’Einstein : pour les observateurs inertiels, la vitesse de la lumière dans le vide est… ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Constante",
+            "invariante",
+            "la même",
+            "identique",
+            "toujours la même"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Constante, ou invariante. Cela concerne la lumière dans le vide ; sa propagation dans un matériau peut être plus lente."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "C",
+      "rationale": "Supprimer la phrase à compléter et garder le vide et les observateurs inertiels.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Deux observateurs inertiels mesurent la vitesse de la lumière dans le vide. Leurs résultats sont-ils identiques ou différents ?",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "identiques",
+            "identique",
+            "les mêmes",
+            "les deux sont identiques",
+            "la même",
+            "égaux"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Identiques. L’invariance de cette vitesse est un postulat de la relativité restreinte ; elle concerne le vide."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.einstein-online.info/en/speed_of_light/",
+          "claim": "Même vitesse de la lumière pour chaque observateur inertiel.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "La cible courte reformule un postulat ; explorer une conséquence supplémentaire après revue pour ne pas trop recouvrir le pilote avancé."
+      ],
+      "status": "A_ARBITRER",
+      "grading_examples": {
+        "accept": [
+          "identiques",
+          "les mêmes",
+          "égaux"
+        ],
+        "reject": [
+          "différents",
+          "variable",
+          "plus rapide"
+        ]
+      }
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "revolution-terre-autour-soleil",
+      "interaction_slug": "revolution-terre-saisons-vf",
+      "interaction_id": "9242b2a4-1d86-4356-8a64-2b543c2814d3",
+      "base": {
+        "prompt": "Quand c’est l’été en France, il fait plus chaud principalement parce que la Terre s’est rapprochée du Soleil.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Les saisons viennent surtout de l’inclinaison de l’axe terrestre, qui modifie la durée du jour et l’angle des rayons du Soleil."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "A",
+      "rationale": "Conserver l’idée reçue avec France pour préciser l’hémisphère.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "L’été en France vient principalement du rapprochement de la Terre avec le Soleil.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Il dépend surtout de l’inclinaison de l’axe terrestre, qui modifie la durée et l’angle d’ensoleillement."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://science.nasa.gov/earth/facts/",
+          "claim": "Inclinaison de l’axe et cycle des saisons.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "revolution-terre-autour-soleil",
+      "interaction_slug": "revolution-terre-astre-short",
+      "interaction_id": "88540f9d-a7cd-4482-a74f-a6f7acb8394c",
+      "base": {
+        "prompt": "Quelle étoile la Terre contourne-t-elle au cours de son voyage annuel ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "soleil",
+            "le soleil"
+          ]
+        },
+        "explanation": "Le Soleil. La Terre tourne autour de lui tout en tournant sur elle-même."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "A",
+      "rationale": "Repère Découverte très accessible, distinct de la cause des saisons.",
+      "difficulty_rationale": "Repère connu ou observation quotidienne, sans prérequis.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Autour de quelle étoile la Terre effectue-t-elle son trajet annuel ?",
+        "difficulty": 1,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Soleil",
+            "le Soleil",
+            "soleil"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Le Soleil. La Terre tourne autour de lui tout en tournant sur elle-même."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://science.nasa.gov/earth/facts/",
+          "claim": "Révolution terrestre autour du Soleil.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Soleil",
+          "le Soleil"
+        ],
+        "reject": [
+          "Lune",
+          "Polaris",
+          "Sirius"
+        ]
+      }
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "selection-naturelle-evolution",
+      "interaction_slug": "selection-naturelle-evolution-qcm",
+      "interaction_id": "80445382-0b81-44b1-9f28-6a5a06db310c",
+      "base": {
+        "prompt": "Dans une petite population, certaines versions de gènes deviennent plus fréquentes par simple hasard. Quel phénomène est à l’œuvre ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La dérive génétique"
+            },
+            {
+              "id": "b",
+              "label": "La sélection naturelle"
+            },
+            {
+              "id": "c",
+              "label": "La sélection artificielle"
+            },
+            {
+              "id": "d",
+              "label": "La photosynthèse"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "La dérive génétique. Elle peut modifier une population sans que ces versions apportent un avantage."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "C",
+      "rationale": "Préserver le sujet réel V2, qui distingue dérive et sélection malgré son slug.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Dans une petite population, une version de gène devient plus fréquente par hasard, sans avantage particulier. Quel mécanisme agit ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La dérive génétique"
+            },
+            {
+              "id": "b",
+              "label": "La sélection naturelle"
+            },
+            {
+              "id": "c",
+              "label": "La sélection artificielle"
+            },
+            {
+              "id": "d",
+              "label": "La fécondation in vitro"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "La dérive génétique. Le hasard peut faire varier la fréquence des allèles, surtout dans de petites populations."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.genome.gov/genetics-glossary/Genetic-Drift",
+          "claim": "Fluctuations aléatoires des fréquences d’allèles.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Les sélections impliquent des différences de transmission liées à des caractères ; fécondation in vitro désigne une technique."
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "selection-naturelle-evolution",
+      "interaction_slug": "selection-naturelle-evolution-vrai-faux",
+      "interaction_id": "9f5b6a8e-17e5-43f3-9b65-38f81e3c0429",
+      "base": {
+        "prompt": "Si une version d’un gène devient plus fréquente, cela prouve qu’elle apporte un avantage de survie.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Le hasard peut aussi changer la fréquence des versions d’un gène, en particulier dans de petites populations."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "A",
+      "rationale": "Conserver la limite du raisonnement avantageux=fréquent.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Une version de gène devenue plus fréquente est nécessairement plus avantageuse pour la survie.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Sa fréquence peut aussi avoir augmenté par dérive génétique, sans avantage de survie."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.genome.gov/genetics-glossary/Genetic-Drift",
+          "claim": "Changements dus au hasard, parfois jusqu’à fixation d’un allèle.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "selection-naturelle-evolution",
+      "interaction_slug": "selection-naturelle-evolution-reponse-courte",
+      "interaction_id": "b556bc7c-324e-40d9-9e8c-f428553d7053",
+      "base": {
+        "prompt": "Une catastrophe élimine au hasard une partie des individus et change les fréquences des gènes parmi les survivants. Comment appelle-t-on cette évolution due au hasard ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Dérive génétique",
+            "La dérive génétique",
+            "dérive",
+            "la dérive"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "La dérive génétique. Un tel changement peut se produire sans sélection d’un caractère avantageux."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "B",
+      "rationale": "Introduire un cas particulier plutôt que redemander dérive ; ne pas confondre avec une sélection de survivants toujours mieux adaptés.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel nom donne-t-on à une forte réduction de population qui ne laisse qu’un petit échantillon de sa diversité génétique ?",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "goulot d’étranglement",
+            "un goulot d’étranglement",
+            "goulot génétique",
+            "goulot d’étranglement génétique",
+            "bottleneck"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Un goulot d’étranglement. Les survivants peuvent ne porter qu’une partie des variantes initiales, ce qui favorise les effets du hasard."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.genome.gov/genetics-glossary/Genetic-Drift",
+          "claim": "La page définit la dérive et la perte de variation ; goulot spécifique à documenter.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Ajouter une source spécifique au bottleneck ; l’énoncé vise la réduction et pas seulement son effet de dérive."
+      ],
+      "status": "A_ARBITRER",
+      "grading_examples": {
+        "accept": [
+          "goulot d’étranglement",
+          "goulot génétique",
+          "bottleneck"
+        ],
+        "reject": [
+          "sélection naturelle",
+          "mutation dirigée",
+          "croisement"
+        ]
+      }
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "selection-naturelle-variation-hereditaire",
+      "interaction_slug": "selection-naturelle-condition-qcm",
+      "interaction_id": "074768d0-d179-4cbe-87ab-0f22516fbe2b",
+      "base": {
+        "prompt": "Pour que la sélection naturelle favorise certains caractères, que faut-il dans la population ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Des différences héréditaires influençant la survie ou la reproduction"
+            },
+            {
+              "id": "b",
+              "label": "Des différences acquises qui ne sont jamais transmises"
+            },
+            {
+              "id": "c",
+              "label": "Des mutations choisies par les individus"
+            },
+            {
+              "id": "d",
+              "label": "La même réussite reproductive pour tous les caractères"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Des différences héréditaires qui influencent la survie ou la reproduction. Les individus portant certains caractères laissent alors, en moyenne, davantage de descendants."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "C",
+      "rationale": "Centrer sur transmission et descendance, sans réduire la sélection à la force ou la seule survie.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quelle situation permet à la sélection naturelle de favoriser certains caractères dans une population ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Des différences héréditaires liées à une meilleure réussite reproductive"
+            },
+            {
+              "id": "b",
+              "label": "Des mutations choisies selon les besoins"
+            },
+            {
+              "id": "c",
+              "label": "Des différences qui ne peuvent jamais être transmises"
+            },
+            {
+              "id": "d",
+              "label": "Une reproduction identique quelles que soient les différences"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Des différences héréditaires liées à la réussite reproductive. Leur fréquence peut alors changer au fil des générations."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.nhm.ac.uk/discover/what-is-natural-selection.html",
+          "claim": "Différences héritables et succès de reproduction.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Besoin ne dirige pas les mutations ; absence de transmission et même succès reproductif ne sélectionnent pas ces caractères."
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "selection-naturelle-variation-hereditaire",
+      "interaction_slug": "selection-naturelle-besoin-vf",
+      "interaction_id": "eb245846-d984-48c2-b5fb-62b846b24ba7",
+      "base": {
+        "prompt": "Un animal développe par sélection naturelle une mutation précise parce qu’il en a besoin.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Les mutations n’apparaissent pas pour répondre à un besoin ; la sélection agit sur les variations déjà présentes."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "A",
+      "rationale": "Conserver le rejet de la finalité sans dire qu’aucun mécanisme ne peut modifier un taux de mutation.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Un animal obtient une mutation précise simplement parce qu’il en a besoin pour survivre.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Les mutations ne répondent pas volontairement au besoin ; la sélection agit sur des variations héréditaires."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.nhm.ac.uk/discover/what-is-natural-selection.html",
+          "claim": "Sélection de variations transmissibles, pas transformation intentionnelle.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "selection-naturelle-variation-hereditaire",
+      "interaction_slug": "selection-naturelle-generations-short",
+      "interaction_id": "1b35213c-6b9e-42cc-a06b-8ac0d87017bc",
+      "base": {
+        "prompt": "La sélection naturelle fait évoluer les populations : cela se joue au fil des jours d’un individu ou au fil des… ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "générations",
+            "des générations",
+            "au fil des générations",
+            "génération",
+            "les générations",
+            "plusieurs générations"
+          ]
+        },
+        "explanation": "Générations. Ce sont les caractères de la population qui changent au fil des descendants, pas un individu qui se transforme à volonté."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "B",
+      "rationale": "Un repère d’histoire des découvertes complète les mécanismes et évite une phrase à compléter.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel naturaliste publie L’Origine des espèces en 1859 ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Charles Darwin",
+            "Darwin"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Charles Darwin. Il y développe l’évolution par sélection naturelle, idée qu’Alfred Russel Wallace avait aussi formulée."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.nhm.ac.uk/discover/charles-darwin-most-famous-biologist.html",
+          "claim": "L’Origine des espèces publié par Darwin en 1859 ; rôle de Wallace.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Charles Darwin",
+          "Darwin"
+        ],
+        "reject": [
+          "Lamarck",
+          "Mendel",
+          "Wallace"
+        ]
+      }
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "spectre-electromagnetique-lumiere-visible",
+      "interaction_slug": "spectre-visible-position-qcm",
+      "interaction_id": "e784963a-eda0-46a8-a271-af7d8847d0fe",
+      "base": {
+        "prompt": "Entre les ondes radio et les rayons gamma, quelle place occupe la lumière que nos yeux perçoivent ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Une petite bande de longueurs d’onde"
+            },
+            {
+              "id": "b",
+              "label": "Tout le spectre sauf les ondes radio"
+            },
+            {
+              "id": "c",
+              "label": "La même bande que les rayons X"
+            },
+            {
+              "id": "d",
+              "label": "La même bande que les micro-ondes"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Une petite bande de longueurs d’onde. Nos yeux ne détectent qu’une partie du spectre électromagnétique."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "A",
+      "rationale": "Garder les limites de perception sans chiffres scolaires.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quelle part du spectre électromagnétique un œil humain perçoit-il directement ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Une petite bande de longueurs d’onde"
+            },
+            {
+              "id": "b",
+              "label": "Tout le spectre sauf les ondes radio"
+            },
+            {
+              "id": "c",
+              "label": "Exactement la bande des rayons X"
+            },
+            {
+              "id": "d",
+              "label": "Exactement la bande des micro-ondes"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Une petite bande : la lumière visible. De nombreux rayonnements échappent à notre vision."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://science.nasa.gov/ems/09_visiblelight/",
+          "claim": "Le visible est une petite partie du spectre.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Les rayons X et micro-ondes sont hors visible ; l’œil ne couvre pas tout le reste du spectre."
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "spectre-electromagnetique-lumiere-visible",
+      "interaction_slug": "spectre-visible-oeil-vf",
+      "interaction_id": "d7f897d7-018a-4aef-bba8-77b5d6f657f3",
+      "base": {
+        "prompt": "Un œil humain peut voir directement les infrarouges émis par un objet tiède.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Il faut un capteur adapté, comme celui d’une caméra thermique, pour détecter ce rayonnement."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "A",
+      "rationale": "Distinguer rayonnement détecté et image affichée à l’écran.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "L’œil humain voit directement les infrarouges émis par un objet tiède.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Un capteur adapté peut les détecter et produire une image visible, comme dans une caméra thermique."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://science.nasa.gov/ems/09_visiblelight/",
+          "claim": "Limites spectrales de la vision humaine ; application caméra thermique à croiser avec NASA infrarouge.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Ajouter une source spécifique aux caméras thermiques pour l’exemple de correction."
+      ],
+      "status": "A_ARBITRER"
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "spectre-electromagnetique-lumiere-visible",
+      "interaction_slug": "spectre-visible-couleur-courte-short",
+      "interaction_id": "809b9242-5059-4d2e-898b-a8cc438a131e",
+      "base": {
+        "prompt": "Parmi les couleurs de l’arc-en-ciel, laquelle correspond aux longueurs d’onde les plus courtes ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "violet",
+            "le violet",
+            "violette"
+          ]
+        },
+        "explanation": "Le violet. Dans le visible, ses longueurs d’onde sont plus courtes que celles du rouge."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "A",
+      "rationale": "Conserver une comparaison de couleurs connue, sans assimiler violet et ultraviolet invisible.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Dans l’arc-en-ciel, quelle couleur correspond aux plus courtes longueurs d’onde visibles ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "violet",
+            "le violet",
+            "violette"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Le violet. Les longueurs d’onde du rouge sont plus longues."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://science.nasa.gov/ems/09_visiblelight/",
+          "claim": "Violet : plus courtes longueurs d’onde du visible.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "violet",
+          "le violet",
+          "violette"
+        ],
+        "reject": [
+          "rouge",
+          "ultraviolet",
+          "bleu"
+        ]
+      }
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "systeme-immunitaire-inne-adaptatif",
+      "interaction_slug": "systeme-immunitaire-inne-adaptatif-qcm",
+      "interaction_id": "c69528d3-a7da-4825-b8a5-a70f437394c4",
+      "base": {
+        "prompt": "Quelle partie de nos défenses s’appuie sur les lymphocytes B et T, capables de reconnaître des cibles précises ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "L’immunité innée"
+            },
+            {
+              "id": "b",
+              "label": "L’immunité adaptative"
+            },
+            {
+              "id": "c",
+              "label": "La seule barrière de la peau"
+            },
+            {
+              "id": "d",
+              "label": "La seule filtration par les reins"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "L’immunité adaptative. Elle adapte sa réponse à des antigènes particuliers, contrairement aux mécanismes généraux de l’immunité innée."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "B",
+      "rationale": "Remplacer l’opposition trop globale avec innée par des défenses physiologiques distinctes.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quelle partie des défenses immunitaires mobilise des lymphocytes B et T reconnaissant des cibles précises ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La seule barrière cutanée"
+            },
+            {
+              "id": "b",
+              "label": "L’immunité adaptative"
+            },
+            {
+              "id": "c",
+              "label": "La filtration des reins"
+            },
+            {
+              "id": "d",
+              "label": "La coagulation du sang"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "L’immunité adaptative. Elle développe des réponses spécifiques et peut constituer une mémoire."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.inserm.fr/c-est-quoi/memoire-lymphocyte-c-est-quoi-etre-immunise/",
+          "claim": "Lymphocytes B et T dans la mémoire immunitaire adaptative.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Barrière, filtration et coagulation sont des fonctions réelles ; elles ne désignent pas cette réponse des lymphocytes."
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "systeme-immunitaire-inne-adaptatif",
+      "interaction_slug": "systeme-immunitaire-inne-adaptatif-vrai-faux",
+      "interaction_id": "e07a650a-284d-4063-a945-c80b38002198",
+      "base": {
+        "prompt": "Après une infection ou une vaccination, certains lymphocytes peuvent persister comme cellules mémoire.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Ils peuvent participer à une réponse plus rapide lors d’une nouvelle rencontre avec la même cible."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "A",
+      "rationale": "Garder peuvent : durée et efficacité ne sont pas identiques pour tous les agents.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Après une infection ou une vaccination, certains lymphocytes peuvent persister comme cellules mémoire.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Lors d’une nouvelle rencontre, ils peuvent contribuer à une réponse plus rapide contre la même cible."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.inserm.fr/c-est-quoi/memoire-lymphocyte-c-est-quoi-etre-immunise/",
+          "claim": "Persistance de lymphocytes B et T mémoire.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "systeme-immunitaire-inne-adaptatif",
+      "interaction_slug": "systeme-immunitaire-inne-adaptatif-reponse-courte",
+      "interaction_id": "b70cddfe-97c0-4ce7-91b6-d25b6bf5e39b",
+      "base": {
+        "prompt": "Quel type d’immunité repose sur les lymphocytes B et T et se développe en réponse à des antigènes précis ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Immunité adaptative",
+            "l’immunité adaptative",
+            "immunité acquise",
+            "l’immunité acquise",
+            "immunité spécifique",
+            "l’immunité spécifique"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "L’immunité adaptative, aussi appelée immunité acquise. Elle coopère avec les défenses innées."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "B",
+      "rationale": "Ne pas refaire nommer l’immunité adaptative ; préciser cellules issues des B pour ne pas assimiler tout B à un plasmocyte.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel nom donne-t-on aux protéines produites par des cellules issues des lymphocytes B et capables de reconnaître des cibles précises ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "anticorps",
+            "les anticorps",
+            "un anticorps",
+            "immunoglobulines",
+            "les immunoglobulines"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Les anticorps. Ils sont notamment sécrétés par les plasmocytes issus des lymphocytes B et participent à la réponse immunitaire."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.inserm.fr/c-est-quoi/memoire-lymphocyte-c-est-quoi-etre-immunise/",
+          "claim": "Lymphocytes B et production d’anticorps spécifiques.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "anticorps",
+          "immunoglobulines"
+        ],
+        "reject": [
+          "antigènes",
+          "antibiotiques",
+          "hormones"
+        ]
+      }
+    }
+  ]
+}

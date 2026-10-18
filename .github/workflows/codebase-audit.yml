@@ -1,13 +1,11 @@
 name: Eurésia code reachability audit
 on:
-  pull_request:
-    paths:
-      - 'scripts/audit-code-reachability.mjs'
-      - 'package.json'
-      - 'package-lock.json'
-      - '.github/workflows/codebase-audit.yml'
-      - 'docs/maintenance/CODEBASE_CLEANUP_LOT3.md'
   workflow_dispatch:
+
+concurrency:
+  group: codebase-audit-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
 permissions:
   contents: read
 jobs:

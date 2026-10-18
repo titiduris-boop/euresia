@@ -1,0 +1,1982 @@
+{
+  "schema_version": "v3-editorial-batch-1",
+  "status": "EDITORIAL_DRAFT_NOT_FOR_IMPORT",
+  "source_release": "culture-g-v2-f67f6a8af8591ee4",
+  "entries": [
+    {
+      "domain": "Économie",
+      "node_slug": "avantage-comparatif",
+      "interaction_slug": "avantage-comparatif-relatif-qcm",
+      "interaction_id": "d5dfba06-c51e-4202-85e1-b86bb25438a3",
+      "base": {
+        "prompt": "Pourquoi deux pays peuvent-ils avoir intérêt à échanger, même si l’un est plus productif dans tous les domaines ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le coût des autres productions auxquelles chacun doit renoncer"
+            },
+            {
+              "id": "b",
+              "label": "La nécessité pour un pays d’être meilleur dans tous les domaines"
+            },
+            {
+              "id": "c",
+              "label": "L’interdiction de tout commerce entre pays"
+            },
+            {
+              "id": "d",
+              "label": "L’obligation d’utiliser la même monnaie"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Parce qu’ils peuvent se spécialiser dans ce qui leur coûte relativement le moins, puis échanger une partie de leur production."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "C",
+      "rationale": "La seconde fiche passe de la définition déjà examinée à une comparaison contextualisée.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Dans un exemple simplifié, A peut produire en une heure 3 kg d’acier ou 2 chemises ; B, 1 kg d’acier ou 1 chemise. Qui sacrifie le moins de chemises pour produire 1 kg d’acier ?",
+        "difficulty": 4,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "A"
+            },
+            {
+              "id": "b",
+              "label": "B"
+            },
+            {
+              "id": "c",
+              "label": "Les deux à égalité"
+            },
+            {
+              "id": "d",
+              "label": "On ne peut rien comparer"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "A. Un kilo d’acier lui coûte deux tiers de chemise, contre une chemise pour B : A a l’avantage comparatif dans l’acier."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/trade",
+          "claim": "Exemple de deux pays, acier et chemises, productivités horaires.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "B confond moindre productivité et moindre sacrifice ; égalité et impossibilité ne suivent pas les données."
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "avantage-comparatif",
+      "interaction_slug": "avantage-comparatif-absolu-vf",
+      "interaction_id": "05d4f161-9f4b-47af-89a9-73d8a99f75f7",
+      "base": {
+        "prompt": "Un pays doit forcément produire mieux que tous les autres pour tirer profit du commerce international.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Même un pays moins productif dans l’ensemble peut avoir intérêt à se spécialiser selon ses avantages comparatifs."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "C",
+      "rationale": "Distinguer bénéfice global et répartition des gains plutôt que répéter productivité absolue.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Dans le modèle des avantages comparatifs, des gains globaux de l’échange peuvent s’accompagner de pertes pour certains travailleurs ou certaines entreprises.",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Un gain pour l’ensemble ne garantit pas que chaque personne en bénéficie : l’activité peut se déplacer entre secteurs."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/trade",
+          "claim": "Gains collectifs et pertes pour certaines entreprises ou personnes lors des ajustements.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "avantage-comparatif",
+      "interaction_slug": "avantage-comparatif-economiste-short",
+      "interaction_id": "1efcbc28-1ea7-4252-96bd-d2ad3200219c",
+      "base": {
+        "prompt": "Quel économiste britannique du XIXe siècle est surtout associé à la théorie de l’avantage comparatif ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "david ricardo",
+            "ricardo"
+          ]
+        },
+        "explanation": "David Ricardo a popularisé cette idée : les échanges peuvent être utiles même lorsqu’un pays est plus efficace dans plusieurs domaines."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Ricardo est déjà demandé dans l’autre fiche ; compléter les échanges par un instrument concret de protection.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel nom donne-t-on à un impôt perçu à la frontière sur des produits importés ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "droit de douane",
+            "un droit de douane",
+            "droits de douane",
+            "taxe douanière",
+            "une taxe douanière"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Un droit de douane. Il peut renchérir un produit importé et modifier les conditions de l’échange."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/trade",
+          "claim": "Droits à l’importation et obstacles au commerce.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "droit de douane",
+          "taxe douanière"
+        ],
+        "reject": [
+          "quota",
+          "subvention",
+          "TVA"
+        ]
+      }
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "balance-commerciale-balance-paiements",
+      "interaction_slug": "balance-commerciale-balance-paiements-qcm",
+      "interaction_id": "cb4a724f-1452-4d74-bb72-37fc5696341f",
+      "base": {
+        "prompt": "Un pays exporte davantage de marchandises qu’il n’en importe. Quelle est sa situation commerciale ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Un déficit commercial"
+            },
+            {
+              "id": "b",
+              "label": "Un excédent commercial"
+            },
+            {
+              "id": "c",
+              "label": "Une absence totale d’échanges"
+            },
+            {
+              "id": "d",
+              "label": "Une dette publique plus élevée"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Il enregistre un excédent commercial de biens : ses exportations dépassent ses importations."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Remplacer les options sans rapport par des erreurs de signe ou d’opération plausibles.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Un pays vend à l’étranger pour 120 milliards d’euros de marchandises et en achète pour 100 milliards. Quel est le solde de ses échanges de biens ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Un déficit de 20 milliards"
+            },
+            {
+              "id": "b",
+              "label": "Un excédent de 20 milliards"
+            },
+            {
+              "id": "c",
+              "label": "Un excédent de 220 milliards"
+            },
+            {
+              "id": "d",
+              "label": "Un solde nul"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Un excédent de 20 milliards. Le solde se calcule en retranchant les importations des exportations de biens."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.banque-france.fr/fr/publications-et-statistiques/statistiques/balance-paiements",
+          "claim": "Présentation des exportations, importations et solde des biens.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Déficit inverse le signe ; 220 additionne les flux ; nul ignore leur différence."
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "balance-commerciale-balance-paiements",
+      "interaction_slug": "balance-commerciale-balance-paiements-vrai-faux",
+      "interaction_id": "72c865d8-8cd7-4d24-83a8-7520ed571525",
+      "base": {
+        "prompt": "La balance des paiements d’un pays prend aussi en compte les services et les flux financiers.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Elle retrace bien plus que les seuls échanges de marchandises entre pays."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "A",
+      "rationale": "Conserver une distinction de périmètre utile pour lire les chiffres de l’actualité.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "La balance des paiements retrace aussi des échanges de services et des opérations financières avec le reste du monde.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Son périmètre dépasse les seules marchandises : elle décrit les transactions entre résidents et non-résidents."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.banque-france.fr/fr/publications-et-statistiques/statistiques/balance-paiements",
+          "claim": "Statistiques des biens, services et opérations financières.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "balance-commerciale-balance-paiements",
+      "interaction_slug": "balance-commerciale-balance-paiements-reponse-courte",
+      "interaction_id": "ccfcfad0-a746-4f08-aae7-1e820176982c",
+      "base": {
+        "prompt": "Comment s’appelle le bilan qui compare les marchandises vendues et achetées à l’étranger ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "balance commerciale",
+            "la balance commerciale"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "C’est la balance commerciale, qui compare les exportations et les importations de biens."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Un terme quotidien complète le calcul et le périmètre, plutôt qu’un troisième nom de bilan.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel mot désigne les biens qu’un pays achète à l’étranger ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "importations",
+            "les importations",
+            "importation",
+            "une importation"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Les importations. Les ventes à l’étranger sont les exportations ; leur différence donne le solde des échanges de biens."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.banque-france.fr/fr/publications-et-statistiques/statistiques/balance-paiements",
+          "claim": "Colonnes importations et exportations.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "importations",
+          "importation"
+        ],
+        "reject": [
+          "exportations",
+          "transit",
+          "investissements"
+        ]
+      }
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "banque-centrale-politique-monetaire",
+      "interaction_slug": "banque-centrale-politique-monetaire-qcm",
+      "interaction_id": "5eeaa65c-64a9-4467-b96a-0d0347864134",
+      "base": {
+        "prompt": "Une banque centrale augmente ses taux directeurs. Quel effet peut-on attendre sur les nouveaux emprunts ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le crédit devient toujours gratuit"
+            },
+            {
+              "id": "b",
+              "label": "Le coût des emprunts baisse automatiquement"
+            },
+            {
+              "id": "c",
+              "label": "Le coût des emprunts tend à augmenter"
+            },
+            {
+              "id": "d",
+              "label": "Tous les prix restent immédiatement fixes"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "En général, emprunter devient plus coûteux. Cet effet dépend toutefois des banques et des conditions économiques."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Conserver un mécanisme vécu, avec effet tendanciel et sans promesse automatique.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Une hausse des taux directeurs se transmet aux banques. Quel effet tend-elle à avoir sur les nouveaux crédits, toutes choses égales par ailleurs ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Des taux plus élevés pour emprunter"
+            },
+            {
+              "id": "b",
+              "label": "Des taux plus bas pour emprunter"
+            },
+            {
+              "id": "c",
+              "label": "La disparition du besoin de rembourser"
+            },
+            {
+              "id": "d",
+              "label": "Un montant de prêt égal pour tous"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Des taux plus élevés. Le financement devient généralement plus coûteux, ce qui peut freiner la demande de crédit."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.ecb.europa.eu/mopo/intro/transmission/html/index.en.html",
+          "claim": "Transmission des taux officiels aux taux bancaires.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "B inverse le canal ; remboursement et uniformité des montants ne découlent pas d’une hausse des taux."
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "banque-centrale-politique-monetaire",
+      "interaction_slug": "banque-centrale-politique-monetaire-vrai-faux",
+      "interaction_id": "8626619e-00c5-4206-83f0-f04df8f143ba",
+      "base": {
+        "prompt": "Une banque centrale peut influencer le coût du crédit, mais elle ne fixe pas les prix de chaque produit en magasin.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Elle agit sur les conditions monétaires ; les prix dépendent aussi de nombreux autres facteurs."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Le délai remplace un contraste évident avec les étiquettes de magasin.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Une décision de politique monétaire peut agir sur les prix avec un délai long et variable.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les décisions passent notamment par les crédits, les dépenses et les anticipations ; leur effet n’est pas instantané."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.ecb.europa.eu/mopo/intro/transmission/html/index.en.html",
+          "claim": "Délais longs, variables et incertains de transmission.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "banque-centrale-politique-monetaire",
+      "interaction_slug": "banque-centrale-politique-monetaire-reponse-courte",
+      "interaction_id": "1d183bfe-5c45-4f33-8594-f6cbee9812f9",
+      "base": {
+        "prompt": "Comment appelle-t-on les taux que les banques centrales ajustent pour agir sur le coût du crédit ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "taux directeurs",
+            "les taux directeurs",
+            "taux directeur",
+            "un taux directeur"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Ce sont les taux directeurs. Leurs variations influencent progressivement les emprunts et l’épargne."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "A",
+      "rationale": "Conserver le vocabulaire utile à la lecture de l’actualité, sans répétition de l’effet et du délai.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel nom portent les taux de référence ajustés par une banque centrale pour orienter les conditions de financement ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "taux directeurs",
+            "les taux directeurs",
+            "taux directeur",
+            "un taux directeur"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Les taux directeurs. Ils influencent le crédit et l’épargne sans fixer individuellement tous les contrats bancaires."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.ecb.europa.eu/mopo/intro/transmission/html/index.en.html",
+          "claim": "Taux officiels de la banque centrale dans le mécanisme de transmission.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "taux directeurs",
+          "taux directeur"
+        ],
+        "reject": [
+          "taux de change",
+          "dividendes",
+          "TVA"
+        ]
+      }
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "bien-public-non-rival-non-excluable",
+      "interaction_slug": "bien-public-non-rival-non-excluable-qcm",
+      "interaction_id": "6fda89f5-9867-45d8-aa3b-17d8f14ca9e3",
+      "base": {
+        "prompt": "Pourquoi la lumière d’un phare est-elle souvent donnée en exemple pour expliquer les biens publics ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Tous les bateaux peuvent en bénéficier sans épuiser sa lumière"
+            },
+            {
+              "id": "b",
+              "label": "Chaque bateau doit acheter toute la lumière disponible"
+            },
+            {
+              "id": "c",
+              "label": "La lumière appartient nécessairement à une entreprise privée"
+            },
+            {
+              "id": "d",
+              "label": "Un seul bateau peut en profiter à la fois"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Plusieurs bateaux peuvent profiter de sa lumière sans en priver les autres, et il est difficile d’en exclure certains."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Présenter les deux propriétés et quatre catégories réelles, sans option absurde.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Plusieurs bateaux utilisent la lumière d’un phare sans se la retirer, et il est difficile d’en réserver l’usage aux seuls payeurs. Quel type de bien cet exemple illustre-t-il ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Un bien privé"
+            },
+            {
+              "id": "b",
+              "label": "Une ressource rivale"
+            },
+            {
+              "id": "c",
+              "label": "Un bien public au sens économique"
+            },
+            {
+              "id": "d",
+              "label": "Un bien de club à accès réservé"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Un bien public au sens économique. L’exemple réunit non-rivalité et difficulté d’exclusion."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.imf.org/en/Publications/fandd/issues/2021/12/global-public-goods-chin-basics",
+          "claim": "Biens publics : non-rivalité et non-exclusion.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Privé et commun sont rivaux ; club permet l’exclusion. Le classement porte sur l’usage, pas le propriétaire."
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "bien-public-non-rival-non-excluable",
+      "interaction_slug": "bien-public-non-rival-non-excluable-vf",
+      "interaction_id": "0d28f6be-d44c-417d-84ce-afda7d857137",
+      "base": {
+        "prompt": "Si deux bateaux utilisent la lumière d’un phare, le second ne prive pas le premier de cette lumière.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. C’est un exemple de non-rivalité : l’usage par l’un ne réduit pas l’usage possible par l’autre."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Le financement complète les propriétés plutôt que répéter deux bateaux devant un phare.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "La difficulté de réserver un bien public aux seuls payeurs peut inciter chacun à en profiter en laissant les autres le financer.",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. C’est le problème du passager clandestin, qui complique le financement collectif."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.imf.org/en/Publications/fandd/issues/2021/12/global-public-goods-chin-basics",
+          "claim": "Problème du passager clandestin pour les biens publics.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "bien-public-non-rival-non-excluable",
+      "interaction_slug": "bien-public-non-rival-non-excluable-short",
+      "interaction_id": "63f330b8-60b0-4a1f-9cb2-3bd513455f91",
+      "base": {
+        "prompt": "Quand il est difficile d’empêcher quelqu’un de bénéficier d’un service, comment appelle-t-on cette propriété ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "non-exclusion",
+            "la non-exclusion",
+            "non excluabilité",
+            "non-excluabilité",
+            "non-excluable"
+          ]
+        },
+        "explanation": "On parle de non-exclusion : il est difficile, parfois impossible, d’écarter certains bénéficiaires."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Relier une expression imagée à un enjeu concret ; risque de recouvrement avec le vrai/faux à relire.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "En économie, quel nom donne-t-on à une personne qui bénéficie d’un bien collectif tout en laissant les autres supporter son financement ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "passager clandestin",
+            "un passager clandestin",
+            "le passager clandestin",
+            "free rider",
+            "free-rider"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Un passager clandestin. Ce comportement peut rendre difficile la fourniture d’un bien dont on ne peut exclure les non-payeurs."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.imf.org/en/Publications/fandd/issues/2021/12/global-public-goods-chin-basics",
+          "claim": "Free rider problem.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Le financement du bien est déjà testé dans le vrai/faux ; comparer l’intérêt d’un autre angle avant validation."
+      ],
+      "status": "A_ARBITRER",
+      "grading_examples": {
+        "accept": [
+          "passager clandestin",
+          "free rider"
+        ],
+        "reject": [
+          "créancier",
+          "monopoleur",
+          "contribuable"
+        ]
+      }
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "biens-publics-rivalite-exclusion",
+      "interaction_slug": "biens-publics-rivalite-exclusion-qcm",
+      "interaction_id": "063f4e6c-7b32-4f7c-8c56-87269f06489d",
+      "base": {
+        "prompt": "Pourquoi les poissons d’une zone de pêche ouverte à tous sont-ils une ressource commune ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Parce que personne ne peut jamais y pêcher"
+            },
+            {
+              "id": "b",
+              "label": "Parce que la pêche de l’un réduit ce qui reste aux autres"
+            },
+            {
+              "id": "c",
+              "label": "Parce que le stock de poissons est illimité"
+            },
+            {
+              "id": "d",
+              "label": "Parce que chaque poisson appartient à l’État"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Tous peuvent y accéder, mais un poisson pêché n’est plus disponible pour les autres."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Conserver l’enjeu concret sans prétendre que les communs sont toujours sans règles.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Dans une zone de pêche en accès libre, pourquoi les poissons constituent-ils une ressource commune plutôt qu’un bien public pur ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le stock appartient nécessairement à l’État"
+            },
+            {
+              "id": "b",
+              "label": "Pêcher réduit le stock disponible pour les autres"
+            },
+            {
+              "id": "c",
+              "label": "Le stock se renouvelle sans limite"
+            },
+            {
+              "id": "d",
+              "label": "L’accès est réservé aux propriétaires"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Pêcher réduit le stock. L’accès peut être ouvert, mais l’usage de la ressource reste rival."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.imf.org/-/media/files/publications/fandd/article/2021/december/b2b-global-public-goods-chin.pdf",
+          "claim": "Tableau des catégories de biens : communs rivaux et non excluables.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Propriété publique n’est pas un critère ; renouvellement illimité est faux ; accès réservé contredit le scénario."
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "biens-publics-rivalite-exclusion",
+      "interaction_slug": "biens-publics-rivalite-exclusion-vrai-faux",
+      "interaction_id": "63f0decb-c893-4de2-b150-64d344318c24",
+      "base": {
+        "prompt": "Dans une zone de pêche, un poisson capturé reste disponible pour les autres pêcheurs.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Ce poisson n’est plus dans le stock : la ressource est dite « rivale »."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Remplacer le truisme du poisson déjà capturé par la possibilité d’une gouvernance commune.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Des communautés peuvent établir ensemble des règles pour gérer durablement une ressource partagée.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les travaux d’Elinor Ostrom montrent des cas de gestion collective de pâturages, de forêts ou de pêcheries."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2009/ostrom/facts/?nl=in-her+words&te=1",
+          "claim": "Études de terrain sur la gestion de ressources communes par les communautés.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "biens-publics-rivalite-exclusion",
+      "interaction_slug": "biens-publics-rivalite-exclusion-reponse-courte",
+      "interaction_id": "9ee30a52-3340-42a5-825d-d1ccff6b703b",
+      "base": {
+        "prompt": "Comment appelle-t-on une ressource accessible à tous, mais qui peut s’épuiser quand chacun l’utilise ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "ressource commune",
+            "une ressource commune",
+            "bien commun",
+            "un bien commun",
+            "bien commun économique"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Une ressource commune : par exemple, un stock de poissons accessible sans restriction."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Le repère scientifique complète le classement et la gouvernance.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quelle chercheuse, récompensée en économie en 2009, a étudié la gestion de ressources communes par les communautés qui les utilisent ?",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Elinor Ostrom",
+            "Ostrom"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Elinor Ostrom. Ses enquêtes nuancent l’idée qu’une ressource partagée serait nécessairement condamnée à la surexploitation."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2009/ostrom/facts/?nl=in-her+words&te=1",
+          "claim": "Travaux d’Ostrom et prix 2009.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Ostrom",
+          "Elinor Ostrom"
+        ],
+        "reject": [
+          "Esther Duflo",
+          "Amartya Sen",
+          "Garrett Hardin"
+        ]
+      }
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "chomage-structurel-conjoncturel",
+      "interaction_slug": "chomage-structurel-conjoncturel-qcm",
+      "interaction_id": "4802a1b8-3a17-4c2f-9e60-a72ee116dac7",
+      "base": {
+        "prompt": "Lors d’une récession, les entreprises reçoivent moins de commandes et embauchent moins. Quel chômage risque d’augmenter ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le chômage conjoncturel"
+            },
+            {
+              "id": "b",
+              "label": "Le chômage dû exclusivement à un départ à la retraite"
+            },
+            {
+              "id": "c",
+              "label": "Le chômage saisonnier des stations balnéaires"
+            },
+            {
+              "id": "d",
+              "label": "Le chômage des personnes qui changent volontairement d’emploi"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Le chômage conjoncturel, lié au ralentissement de l’activité économique."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Conserver la situation vécue, avec quatre types réels de chômage.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "En récession, les commandes diminuent et des entreprises suppriment des postes. Quel chômage est directement lié à ce ralentissement ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le chômage conjoncturel"
+            },
+            {
+              "id": "b",
+              "label": "Le chômage structurel"
+            },
+            {
+              "id": "c",
+              "label": "Le chômage saisonnier"
+            },
+            {
+              "id": "d",
+              "label": "Le chômage frictionnel"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Le chômage conjoncturel. Il suit les fluctuations de l’activité ; d’autres causes peuvent se cumuler."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.imf.org/external/pubs/ft/fandd/basics/32-unemployment.htm",
+          "claim": "Chômage lié au cycle et demande insuffisante.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Structurel : inadéquations durables ; saisonnier : rythme annuel ; frictionnel : transitions entre emplois."
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "chomage-structurel-conjoncturel",
+      "interaction_slug": "chomage-structurel-conjoncturel-vrai-faux",
+      "interaction_id": "de95ecd2-8030-487b-8d36-3c97dd166a54",
+      "base": {
+        "prompt": "Quand l’activité économique repart, une partie du chômage lié à une récession peut diminuer.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le chômage conjoncturel dépend de la situation économique, même si d’autres difficultés peuvent persister."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Faire distinguer causes plutôt que répéter simplement reprise égale baisse.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Une reprise de l’activité peut réduire le chômage conjoncturel sans résoudre les difficultés durables d’adéquation entre compétences et emplois.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le cycle économique et les transformations du marché du travail ne sont pas la même cause de chômage."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.imf.org/external/pubs/ft/fandd/basics/32-unemployment.htm",
+          "claim": "Distinction entre composantes cyclique et structurelle.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "chomage-structurel-conjoncturel",
+      "interaction_slug": "chomage-structurel-conjoncturel-reponse-courte",
+      "interaction_id": "6c294fb3-a252-46f2-9226-8eb1f863aae9",
+      "base": {
+        "prompt": "Des emplois existent, mais les compétences recherchées ne correspondent pas à celles des candidats. Quel type de chômage cela peut-il alimenter ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "chômage structurel",
+            "le chômage structurel",
+            "structurel"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Cela peut relever du chômage structurel, lié à des difficultés durables d’adaptation entre emplois et compétences."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "A",
+      "rationale": "Conserver une notion éclairant le débat emploi/formation.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Des postes restent vacants parce que les compétences recherchées ne correspondent pas à celles des candidats. Quel type de chômage cette inadéquation peut-elle alimenter ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "chômage structurel",
+            "le chômage structurel",
+            "structurel"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Le chômage structurel. Une reprise de la demande ne suffit pas forcément à corriger cette inadéquation."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.imf.org/external/pubs/ft/fandd/basics/32-unemployment.htm",
+          "claim": "Chômage structurel et inadéquation des compétences.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "chômage structurel",
+          "structurel"
+        ],
+        "reject": [
+          "chômage conjoncturel",
+          "chômage saisonnier",
+          "retraite"
+        ]
+      }
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "concurrence-parfaite-modele",
+      "interaction_slug": "concurrence-parfaite-modele-qcm",
+      "interaction_id": "13163b8e-1c1b-40fa-9193-8e89efde2185",
+      "base": {
+        "prompt": "Si beaucoup de vendeurs proposent le même produit, pourquoi l’un d’eux a-t-il du mal à imposer un prix plus élevé ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Les acheteurs peuvent se tourner vers les autres vendeurs"
+            },
+            {
+              "id": "b",
+              "label": "Le vendeur le plus ancien fixe tous les prix"
+            },
+            {
+              "id": "c",
+              "label": "Les prix sont décidés par un tirage au sort"
+            },
+            {
+              "id": "d",
+              "label": "Chaque vendeur possède un produit unique"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Dans ce modèle, les clients peuvent acheter le même produit ailleurs. Aucun vendeur isolé ne fixe le prix du marché."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Les distracteurs renvoient à un pouvoir de marché réel plutôt qu’au hasard.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Dans un marché du modèle de concurrence parfaite, pourquoi un petit vendeur prend-il le prix du marché comme donné ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Il est trop petit pour influencer ce prix seul"
+            },
+            {
+              "id": "b",
+              "label": "Il possède le brevet exclusif du produit"
+            },
+            {
+              "id": "c",
+              "label": "Il négocie le prix pour tous ses concurrents"
+            },
+            {
+              "id": "d",
+              "label": "Il interdit l’arrivée de nouveaux vendeurs"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Il est trop petit pour influencer le prix seul. Le modèle décrit des conditions idéales, rarement réunies complètement."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://books.core-econ.org/the-economy-v1/book/text/08.html",
+          "claim": "Price-taking et hypothèses idéalisées de concurrence parfaite.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Brevet, entente de prix et barrière à l’entrée sont au contraire des sources de pouvoir de marché."
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "concurrence-parfaite-modele",
+      "interaction_slug": "concurrence-parfaite-modele-vf",
+      "interaction_id": "992d039e-a4ac-4be2-b39c-2b6cae4ef4cb",
+      "base": {
+        "prompt": "Dans le modèle de concurrence parfaite, un nouveau vendeur peut entrer sur le marché sans obstacle majeur.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. La libre entrée sur le marché est l’une des hypothèses du modèle, rarement vérifiée parfaitement dans la réalité."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "C",
+      "rationale": "Conserver un défi Expert contextualisé sur profit économique et rémunération, pas une définition obscure.",
+      "difficulty_rationale": "Distinction spécialisée entre profit économique, coûts d’opportunité et revenu comptable, avec hypothèses de long terme explicites.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Dans le modèle concurrentiel à libre entrée et coûts stables, un équilibre de long terme sans profit économique positif signifie que le revenu des propriétaires est nécessairement nul.",
+        "difficulty": 5,
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Le profit économique retranche aussi le coût d’opportunité des ressources : leur rémunération normale peut être couverte."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://books.core-econ.org/the-economy-v1/book/text/08.html",
+          "claim": "Rentes économiques, libre entrée et courbe de profit économique nul.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "concurrence-parfaite-modele",
+      "interaction_slug": "concurrence-parfaite-modele-reponse-courte",
+      "interaction_id": "6fcc58d9-085c-47c3-b318-42af29c4778b",
+      "base": {
+        "prompt": "Dans le modèle de concurrence parfaite, comment qualifie-t-on des produits considérés comme identiques entre vendeurs ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "homogènes",
+            "homogène",
+            "produits homogènes",
+            "des produits homogènes"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "On les dit homogènes : l’acheteur les considère comme équivalents, quel que soit le vendeur."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "A",
+      "rationale": "Conserver une propriété précise, avec sens expliqué dans le contexte.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Dans ce modèle, quel adjectif signifie que les produits sont jugés équivalents quel que soit leur vendeur ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "homogènes",
+            "homogène",
+            "produits homogènes",
+            "des produits homogènes"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Homogènes. L’acheteur ne choisit pas une marque ou une qualité différente selon le vendeur."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://books.core-econ.org/the-economy-v1/book/text/08.html",
+          "claim": "Produits identiques dans les conditions de concurrence parfaite.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "homogènes",
+          "produits homogènes"
+        ],
+        "reject": [
+          "différenciés",
+          "uniques",
+          "monopolistiques"
+        ]
+      }
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "cout-marginal-unite-supplementaire",
+      "interaction_slug": "cout-marginal-unite-supplementaire-qcm",
+      "interaction_id": "1fb609bf-8ded-4847-a83a-491d4fc11674",
+      "base": {
+        "prompt": "Une pâtisserie dépense 100 € pour fabriquer 20 gâteaux. Quel est son coût moyen par gâteau ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "2 €"
+            },
+            {
+              "id": "b",
+              "label": "5 €"
+            },
+            {
+              "id": "c",
+              "label": "10 €"
+            },
+            {
+              "id": "d",
+              "label": "100 €"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Le coût moyen est de 5 € : on divise 100 € par 20. Ce n’est pas nécessairement le coût du gâteau suivant."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Conserver une comparaison moyenne/supplément, avec erreurs de calcul lisibles.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Une pâtisserie dépense au total 100 € pour fabriquer 20 gâteaux. Quel est son coût moyen par gâteau ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "2 €"
+            },
+            {
+              "id": "b",
+              "label": "5 €"
+            },
+            {
+              "id": "c",
+              "label": "20 €"
+            },
+            {
+              "id": "d",
+              "label": "100 €"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "5 €. Le coût moyen répartit la dépense totale sur les 20 gâteaux : il ne dit pas à lui seul ce que coûterait le suivant."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://books.core-econ.org/the-economy-v1/book/text/08.html",
+          "claim": "Distinction entre coût moyen et coût marginal.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Autres valeurs confondent quantité, coût total ou division ; aucune n’est le quotient 100/20."
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "cout-marginal-unite-supplementaire",
+      "interaction_slug": "cout-marginal-unite-supplementaire-vrai-faux",
+      "interaction_id": "c270d1f8-e197-4855-8393-ca1604683bbe",
+      "base": {
+        "prompt": "Si produire un gâteau de plus fait passer la dépense totale de 150 à 165 €, le coût supplémentaire est de 15 €.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le coût marginal correspond à la dépense supplémentaire pour cette unité, ici 165 − 150 = 15 €."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Remplacer la soustraction seule par une relation utile entre coût marginal et moyenne.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Si le gâteau suivant coûte moins cher à fabriquer que le coût moyen actuel, son ajout fait baisser le coût moyen.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Une unité dont le coût est inférieur à la moyenne tire celle-ci vers le bas."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://books.core-econ.org/the-economy-v1/book/text/08.html",
+          "claim": "Comparaison des coûts marginaux et moyens.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "cout-marginal-unite-supplementaire",
+      "interaction_slug": "cout-marginal-unite-supplementaire-reponse-courte",
+      "interaction_id": "498c925a-7491-4c78-a884-0777eb44cc94",
+      "base": {
+        "prompt": "Comment appelle-t-on le coût de fabrication d’une unité supplémentaire ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "coût marginal",
+            "le coût marginal",
+            "cout marginal",
+            "coût supplémentaire",
+            "coût de l’unité supplémentaire"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "C’est le coût marginal : le supplément de dépense pour produire une unité de plus."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "A",
+      "rationale": "Conserver une cible précise, avec équivalents descriptifs réellement corrects.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel terme économique désigne le supplément de coût total dû à la fabrication d’une unité de plus ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "coût marginal",
+            "le coût marginal",
+            "coût supplémentaire",
+            "coût de l’unité supplémentaire"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Le coût marginal. Il porte sur l’unité supplémentaire, pas sur la moyenne de toutes les unités."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://books.core-econ.org/the-economy-v1/book/text/08.html",
+          "claim": "Coût marginal : coût d’une unité supplémentaire.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "coût marginal",
+          "coût de l’unité supplémentaire"
+        ],
+        "reject": [
+          "coût moyen",
+          "coût total",
+          "prix de vente"
+        ]
+      }
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "cout-opportunite-meilleure-alternative",
+      "interaction_slug": "cout-opportunite-meilleure-alternative-qcm",
+      "interaction_id": "c6a2b384-a6cb-4967-8836-06e2965815c1",
+      "base": {
+        "prompt": "Vous travaillez le samedi au lieu de passer la journée avec vos amis. À quoi renoncez-vous en faisant ce choix ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Au temps que vous auriez pu passer avec eux"
+            },
+            {
+              "id": "b",
+              "label": "À toutes les possibilités imaginables à la fois"
+            },
+            {
+              "id": "c",
+              "label": "Uniquement au prix d’un billet"
+            },
+            {
+              "id": "d",
+              "label": "À une somme que vous avez déjà dépensée"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Vous renoncez notamment au temps que vous auriez passé avec eux : un choix peut avoir un coût même sans dépense d’argent."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Rendre explicite la meilleure alternative, sans compter toutes les possibilités à la fois.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Vous choisissez une sortie au musée. Votre meilleure autre option était une promenade. Quel coût d’opportunité accompagne votre choix ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La valeur de la promenade abandonnée"
+            },
+            {
+              "id": "b",
+              "label": "La somme des valeurs de toutes les sorties possibles"
+            },
+            {
+              "id": "c",
+              "label": "Uniquement le prix du billet de musée"
+            },
+            {
+              "id": "d",
+              "label": "Une dépense passée impossible à récupérer"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "La valeur de la promenade abandonnée. Le coût d’opportunité correspond à la meilleure autre possibilité sacrifiée."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://books.core-econ.org/the-economy-v1/book/text/03.html",
+          "claim": "Coût d’opportunité de l’alternative abandonnée.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Somme des alternatives double-compte ; billet est une dépense directe ; dépense passée est un coût irrécupérable."
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "cout-opportunite-meilleure-alternative",
+      "interaction_slug": "cout-opportunite-meilleure-alternative-vf",
+      "interaction_id": "6f5343af-a629-4112-8d05-4a2e7864c3f4",
+      "base": {
+        "prompt": "Choisir une activité gratuite peut quand même avoir un coût, puisqu’on renonce à faire autre chose.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le temps et les occasions manquées comptent, même lorsqu’aucun paiement n’est nécessaire."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "A",
+      "rationale": "Un exemple de choix quotidien évite le jargon non contextualisé.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Une activité gratuite peut avoir un coût d’opportunité, puisqu’elle occupe du temps qui aurait pu servir autrement.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. L’absence de paiement ne rend pas le temps ni les occasions abandonnées sans valeur."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://books.core-econ.org/the-economy-v1/book/text/03.html",
+          "claim": "Temps et coût d’opportunité.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "cout-opportunite-meilleure-alternative",
+      "interaction_slug": "cout-opportunite-meilleure-alternative-short",
+      "interaction_id": "0000499e-7fcc-476b-871e-9b9936e2e325",
+      "base": {
+        "prompt": "Comment appelle-t-on la valeur de la meilleure option à laquelle on renonce en faisant un choix ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "coût d’opportunité",
+            "le coût d’opportunité",
+            "cout d opportunite",
+            "coût d'opportunité"
+          ]
+        },
+        "explanation": "C’est le coût d’opportunité : choisir une possibilité revient aussi à abandonner la meilleure autre possibilité."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Explorer la différence entre coût passé et alternative future au lieu d’une troisième définition.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "On ne veut pas quitter un spectacle décevant parce que le billet, non remboursable, est déjà payé. Comment appelle-t-on ce coût passé que la décision ne peut plus récupérer ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "coût irrécupérable",
+            "un coût irrécupérable",
+            "coûts irrécupérables",
+            "coût englouti",
+            "sunk cost"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Un coût irrécupérable. Il ne change plus selon que l’on reste ou que l’on parte ; le temps restant, lui, peut avoir un autre usage."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://books.core-econ.org/the-economy-v1/book/text/03.html",
+          "claim": "Choix économique et coûts ; la définition précise de sunk cost doit être ajoutée à cette référence.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Angle utile mais ajouter une source directe sur les coûts irrécupérables avant validation."
+      ],
+      "status": "A_ARBITRER",
+      "grading_examples": {
+        "accept": [
+          "coût irrécupérable",
+          "sunk cost"
+        ],
+        "reject": [
+          "coût d’opportunité",
+          "coût marginal",
+          "coût variable"
+        ]
+      }
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "croissance-developpement-difference",
+      "interaction_slug": "croissance-developpement-difference-qcm",
+      "interaction_id": "8a1e0b39-87ae-4f45-a6f8-e9d78cd36ef7",
+      "base": {
+        "prompt": "Un pays produit davantage, mais ses habitants ne vivent pas forcément mieux. Quelle distinction cela illustre-t-il ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le PIB mesure directement le bonheur des habitants"
+            },
+            {
+              "id": "b",
+              "label": "La croissance garantit toujours un meilleur accès aux soins"
+            },
+            {
+              "id": "c",
+              "label": "Le développement ne concerne que les prix"
+            },
+            {
+              "id": "d",
+              "label": "Croissance économique et développement ne sont pas synonymes"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "La croissance mesure la hausse de la production ; le développement tient aussi compte de la santé, de l’éducation et des conditions de vie."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Les réponses deviennent quatre indicateurs comparables, sans caricature de croissance.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "La production d’un pays augmente. Quel indicateur montrerait le plus directement une amélioration de la santé de sa population ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le montant des exportations"
+            },
+            {
+              "id": "b",
+              "label": "L’espérance de vie"
+            },
+            {
+              "id": "c",
+              "label": "Le prix des logements"
+            },
+            {
+              "id": "d",
+              "label": "Le nombre de billets en circulation"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "L’espérance de vie. La production et les conditions de vie décrivent des dimensions différentes du développement."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.insee.fr/fr/statistiques/fichier/2549709/Insee-En-Bref-PIB-vFR-Interactif.pdf",
+          "claim": "PIB : production et croissance ; ne mesure pas toutes les conditions de vie.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        },
+        {
+          "url": "https://hdr.undp.org/data-center/human-development-index",
+          "claim": "Dimension santé de l’IDH mesurée par l’espérance de vie à la naissance.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Les autres grandeurs ne mesurent pas directement la santé de la population."
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "croissance-developpement-difference",
+      "interaction_slug": "croissance-developpement-difference-vrai-faux",
+      "interaction_id": "b17a4ecf-ef48-487c-b519-2b97c584219f",
+      "base": {
+        "prompt": "En économie, la croissance décrit l’augmentation de la production réelle sur une période.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. On la mesure généralement en suivant l’évolution du PIB corrigé des variations de prix."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "A",
+      "rationale": "Conserver le sens du chiffre de croissance dans l’actualité.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "La croissance économique se mesure habituellement à partir de la hausse du PIB corrigé des variations de prix.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. On cherche à mesurer davantage de production, sans confondre ce changement avec l’inflation."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.insee.fr/fr/statistiques/fichier/2549709/Insee-En-Bref-PIB-vFR-Interactif.pdf",
+          "claim": "Croissance : variation du PIB hors évolution des prix.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "croissance-developpement-difference",
+      "interaction_slug": "croissance-developpement-difference-reponse-courte",
+      "interaction_id": "386856d4-0e32-41fb-a15a-2847e1a3634b",
+      "base": {
+        "prompt": "Quel indicateur, corrigé de l’effet des prix, sert couramment à mesurer la croissance économique ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "PIB réel",
+            "le PIB réel",
+            "PIB en volume",
+            "le PIB en volume",
+            "produit intérieur brut réel"
+          ],
+          "answer_kind": "acronym"
+        },
+        "explanation": "Le PIB réel, ou PIB en volume, permet de comparer la production sans confondre hausse de quantité et inflation."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "A",
+      "rationale": "Un choix de mesure complète production et conditions de vie ; surveiller le recouvrement avec le vrai/faux.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Comment nomme-t-on le PIB corrigé des variations de prix : le PIB nominal ou le PIB réel ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "PIB réel",
+            "le PIB réel",
+            "PIB en volume",
+            "le PIB en volume",
+            "produit intérieur brut réel",
+            "réel"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Le PIB réel, ou PIB en volume. Il permet de comparer la production entre périodes en neutralisant l’effet des prix."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.insee.fr/fr/statistiques/fichier/2549709/Insee-En-Bref-PIB-vFR-Interactif.pdf",
+          "claim": "PIB en volume, hors variation des prix.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Même distinction réel/prix dans le vrai/faux ; rechercher un autre angle si cette proximité nuit à l’intérêt du jeu."
+      ],
+      "status": "A_ARBITRER",
+      "grading_examples": {
+        "accept": [
+          "PIB réel",
+          "PIB en volume",
+          "réel"
+        ],
+        "reject": [
+          "PIB nominal",
+          "nominal",
+          "inflation"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,653 @@
+{
+  "schema_version": "v3-proposals-2",
+  "source_release": "culture-g-v2-f67f6a8af8591ee4",
+  "status": "EDITORIAL_DRAFT_NOT_FOR_IMPORT",
+  "domain": "Arts & Culture",
+  "editorial_track": "ACCUEIL_ACCESSIBLE",
+  "entries": [
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "odyssee-homere",
+      "interaction_slug": "odyssee-heros-qcm",
+      "interaction_id": "437b2e6e-a056-454d-a86b-b2ccdc485a58",
+      "type": "qcm",
+      "base": {
+        "prompt": "Quel héros de la mythologie grecque tente de rejoindre Ithaque après la guerre de Troie ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Achille"
+            },
+            {
+              "id": "b",
+              "label": "Ulysse"
+            },
+            {
+              "id": "c",
+              "label": "Œdipe"
+            },
+            {
+              "id": "d",
+              "label": "Orphée"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Ulysse. Dans L’Odyssée, son voyage est semé d’épreuves et de rencontres extraordinaires."
+      },
+      "proposed": {
+        "prompt": "Dans L’Odyssée, quel héros cherche à rentrer sur son île d’Ithaque ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Achille"
+            },
+            {
+              "id": "b",
+              "label": "Ulysse"
+            },
+            {
+              "id": "c",
+              "label": "Jason"
+            },
+            {
+              "id": "d",
+              "label": "Héraclès"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Ulysse affronte de nombreuses épreuves pour retrouver Ithaque après la guerre de Troie.",
+        "player_level": "Découverte"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Mythologie connue plutôt que vocabulaire littéraire",
+        "topic_simplified": true,
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "grande-vague-hokusai-estampe",
+      "interaction_slug": "grande-vague-hokusai-estampe-qcm",
+      "interaction_id": "dc07eace-c912-4772-8841-ccc6a8d7a938",
+      "type": "qcm",
+      "base": {
+        "prompt": "La Grande Vague de Kanagawa n’est pas une peinture à l’huile. Avec quelle technique a-t-elle été produite ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La peinture à l’huile sur toile"
+            },
+            {
+              "id": "b",
+              "label": "La fresque"
+            },
+            {
+              "id": "c",
+              "label": "L’estampe sur bois"
+            },
+            {
+              "id": "d",
+              "label": "La photographie"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "C’est une estampe imprimée à partir de planches de bois, selon une tradition artistique japonaise."
+      },
+      "proposed": {
+        "prompt": "La célèbre Grande Vague de Kanagawa est une œuvre venue de quel pays ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "De Chine"
+            },
+            {
+              "id": "b",
+              "label": "De Corée"
+            },
+            {
+              "id": "c",
+              "label": "Du Japon"
+            },
+            {
+              "id": "d",
+              "label": "Du Vietnam"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Cette estampe japonaise est l’une des œuvres les plus célèbres de l’artiste Hokusai.",
+        "player_level": "Découverte"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Commencer par le pays, enseigner la technique dans la correction",
+        "topic_simplified": true,
+        "answer_target_changed": true,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "toy-story-animation-ordinateur",
+      "interaction_slug": "toy-story-1995",
+      "interaction_id": "58b215ea-1aa0-438d-b6e7-1923d55a3983",
+      "type": "qcm",
+      "base": {
+        "prompt": "Quel film Pixar sorti en 1995 est considéré comme le premier long métrage entièrement animé par ordinateur ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Toy Story"
+            },
+            {
+              "id": "b",
+              "label": "Shrek"
+            },
+            {
+              "id": "c",
+              "label": "Le Roi Lion"
+            },
+            {
+              "id": "d",
+              "label": "Monstres & Cie"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Toy Story. Ce film a marqué une étape décisive dans l’histoire du cinéma d’animation."
+      },
+      "proposed": {
+        "prompt": "Dans quel film d’animation rencontre-t-on Woody et Buzz l’Éclair ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Toy Story"
+            },
+            {
+              "id": "b",
+              "label": "Monstres & Cie"
+            },
+            {
+              "id": "c",
+              "label": "1001 pattes"
+            },
+            {
+              "id": "d",
+              "label": "Cars"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Toy Story, sorti en 1995, a marqué l’histoire des longs métrages réalisés en animation par ordinateur.",
+        "player_level": "Découverte"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Une référence culturelle populaire et rassurante",
+        "topic_simplified": true,
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "premieres-projections-lumiere-1895",
+      "interaction_slug": "lumiere-date-qcm",
+      "interaction_id": "d1ddc4c5-7416-4173-8d5a-b8d5b4df8b2f",
+      "type": "qcm",
+      "base": {
+        "prompt": "En quelle année les frères Lumière organisent-ils leur célèbre séance de cinéma payante à Paris ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "1895"
+            },
+            {
+              "id": "b",
+              "label": "1789"
+            },
+            {
+              "id": "c",
+              "label": "1914"
+            },
+            {
+              "id": "d",
+              "label": "1939"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "En 1895, au Grand Café. Cette date marque un jalon de l’histoire des projections cinématographiques."
+      },
+      "proposed": {
+        "prompt": "Quels frères français sont célèbres pour leurs premières projections de cinéma en 1895 ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Les frères Lumière"
+            },
+            {
+              "id": "b",
+              "label": "Les frères Pathé"
+            },
+            {
+              "id": "c",
+              "label": "Les frères Montgolfier"
+            },
+            {
+              "id": "d",
+              "label": "Les frères Coen"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Les frères Lumière ont organisé une célèbre séance payante à Paris en décembre 1895.",
+        "player_level": "Découverte"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Rendre l'événement compréhensible plutôt que réciter une date",
+        "topic_simplified": true,
+        "answer_target_changed": true,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "nuit-etoilee-van-gogh",
+      "interaction_slug": "nuit-etoilee-artiste",
+      "interaction_id": "9830591a-27cc-423e-9e47-f609f97719ee",
+      "type": "qcm",
+      "base": {
+        "prompt": "Quel peintre néerlandais a réalisé La Nuit étoilée, avec son ciel plein de tourbillons ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Vincent van Gogh"
+            },
+            {
+              "id": "b",
+              "label": "Claude Monet"
+            },
+            {
+              "id": "c",
+              "label": "Pablo Picasso"
+            },
+            {
+              "id": "d",
+              "label": "Edgar Degas"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Vincent van Gogh. Il a peint cette œuvre en 1889 pendant son séjour à Saint-Rémy-de-Provence."
+      },
+      "proposed": {
+        "prompt": "Quel peintre a réalisé La Nuit étoilée et son ciel aux grands tourbillons ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Vincent van Gogh"
+            },
+            {
+              "id": "b",
+              "label": "Claude Monet"
+            },
+            {
+              "id": "c",
+              "label": "Edvard Munch"
+            },
+            {
+              "id": "d",
+              "label": "Auguste Renoir"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Vincent van Gogh a peint cette œuvre en 1889, pendant son séjour à Saint-Rémy-de-Provence.",
+        "player_level": "Découverte"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Œuvre connue et artiste identifiable",
+        "topic_simplified": true,
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "impressionnisme-lumiere-instant",
+      "interaction_slug": "impressionnisme-caracteristique-qcm",
+      "interaction_id": "2e637080-8af2-4c56-b9ba-6a2b55ea030a",
+      "type": "qcm",
+      "base": {
+        "prompt": "Quelle manière de peindre associe-t-on souvent aux impressionnistes, comme Monet ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Des touches visibles et une attention aux effets de lumière"
+            },
+            {
+              "id": "b",
+              "label": "L'interdiction de peindre des paysages"
+            },
+            {
+              "id": "c",
+              "label": "L'usage exclusif du noir et blanc"
+            },
+            {
+              "id": "d",
+              "label": "La recherche systématique de contours extrêmement précis"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Des touches visibles et une attention aux effets de lumière. Les peintres cherchent notamment à saisir les variations de lumière et l’impression d’un instant."
+      },
+      "proposed": {
+        "prompt": "Qu’essaient souvent de saisir les peintres impressionnistes, comme Monet ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Les effets changeants de la lumière"
+            },
+            {
+              "id": "b",
+              "label": "Des personnages uniquement imaginaires"
+            },
+            {
+              "id": "c",
+              "label": "La géométrie sous tous les angles"
+            },
+            {
+              "id": "d",
+              "label": "Des portraits aux contours toujours nets"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Les impressionnistes cherchent notamment à rendre les impressions visuelles et la lumière d’un instant.",
+        "player_level": "Curiosité"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Comprendre un mouvement par ce qu'on observe",
+        "topic_simplified": true,
+        "answer_target_changed": true,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "moliere-comedie-caractere",
+      "interaction_slug": "moliere-comedie-caractere-qcm",
+      "interaction_id": "cf407b98-e8a6-431f-9d9d-1b2f16c1655f",
+      "type": "qcm",
+      "base": {
+        "prompt": "Quel personnage de Molière est célèbre pour son obsession de l’argent ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Harpagon dans L’Avare"
+            },
+            {
+              "id": "b",
+              "label": "Cyrano dans Cyrano de Bergerac"
+            },
+            {
+              "id": "c",
+              "label": "Figaro dans Le Mariage de Figaro"
+            },
+            {
+              "id": "d",
+              "label": "Phèdre dans Phèdre"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Harpagon, le héros de L’Avare. Son avarice entraîne de nombreuses situations comiques."
+      },
+      "proposed": {
+        "prompt": "Quel écrivain a créé le personnage avare d’Harpagon au théâtre ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Molière"
+            },
+            {
+              "id": "b",
+              "label": "Jean Racine"
+            },
+            {
+              "id": "c",
+              "label": "Pierre Corneille"
+            },
+            {
+              "id": "d",
+              "label": "Victor Hugo"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Molière met Harpagon en scène dans L’Avare, une comédie sur l’obsession de l’argent.",
+        "player_level": "Curiosité"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Auteur et personnage plutôt que genre de théâtre",
+        "topic_simplified": true,
+        "answer_target_changed": true,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "neuvieme-symphonie-beethoven",
+      "interaction_slug": "beethoven9-premiere-qcm",
+      "interaction_id": "5bccb5f7-2309-4a44-9c1d-bf2939a646ae",
+      "type": "qcm",
+      "base": {
+        "prompt": "En quelle année a-t-on entendu pour la première fois la Neuvième Symphonie de Beethoven à Vienne ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "1824"
+            },
+            {
+              "id": "b",
+              "label": "1724"
+            },
+            {
+              "id": "c",
+              "label": "1889"
+            },
+            {
+              "id": "d",
+              "label": "1918"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "En 1824. Ce concert a fait découvrir une œuvre devenue célèbre dans le monde entier."
+      },
+      "proposed": {
+        "prompt": "Quel compositeur a écrit la Neuvième Symphonie, associée à l’Ode à la joie ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Ludwig van Beethoven"
+            },
+            {
+              "id": "b",
+              "label": "Wolfgang Amadeus Mozart"
+            },
+            {
+              "id": "c",
+              "label": "Jean-Sébastien Bach"
+            },
+            {
+              "id": "d",
+              "label": "Piotr Ilitch Tchaïkovski"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Beethoven a intégré un chœur sur le texte de Schiller dans le dernier mouvement de sa Neuvième Symphonie.",
+        "player_level": "Curiosité"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Faire découvrir l'œuvre sans exiger l'année 1824",
+        "topic_simplified": true,
+        "answer_target_changed": true,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "unesco-protection-patrimoine",
+      "interaction_slug": "unesco-protection-patrimoine-vf",
+      "interaction_id": "e14f3d6b-bbd4-4b4b-98b8-3011eb5dac6c",
+      "type": "true_false",
+      "base": {
+        "prompt": "Quand un lieu entre au patrimoine mondial, il devient automatiquement la propriété de l’UNESCO.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. La gestion et la protection du site demeurent sous la responsabilité de l’État concerné."
+      },
+      "proposed": {
+        "prompt": "Un site inscrit au patrimoine mondial devient automatiquement la propriété de l’UNESCO.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "L’État concerné conserve la responsabilité de gérer et de protéger le site.",
+        "player_level": "Découverte"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Une idée reçue fréquente, facile à comprendre",
+        "topic_simplified": true,
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "cinema-bollywood-industrie-codes",
+      "interaction_slug": "cinema-bollywood-industrie-codes-vf",
+      "interaction_id": "09a9255f-7591-4b4c-b270-36d9af08b809",
+      "type": "true_false",
+      "base": {
+        "prompt": "Tous les films réalisés en Inde appartiennent à Bollywood.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Le cinéma indien se décline dans de nombreuses langues et régions, notamment en tamoul et en télougou."
+      },
+      "proposed": {
+        "prompt": "Bollywood désigne à lui seul tous les films produits en Inde.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "L’Inde possède plusieurs industries du cinéma, dans différentes langues et régions.",
+        "player_level": "Curiosité"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Petite découverte culturelle, sans noms techniques",
+        "topic_simplified": true,
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    }
+  ]
+}

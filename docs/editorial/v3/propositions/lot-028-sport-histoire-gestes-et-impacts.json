@@ -1,0 +1,2006 @@
+{
+  "schema_version": "v3-editorial-batch-1",
+  "status": "EDITORIAL_DRAFT_NOT_FOR_IMPORT",
+  "source_release": "culture-g-v2-f67f6a8af8591ee4",
+  "entries": [
+    {
+      "domain": "Sport",
+      "node_slug": "cyclisme-tour-etapes-maillot",
+      "interaction_slug": "cyclisme-tour-etapes-maillot-qcm",
+      "interaction_id": "d1e59582-367f-4045-a3e0-24f9fcb80466",
+      "base": {
+        "prompt": "Au Tour de France, sur quoi repose surtout le classement général ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le temps total des étapes"
+            },
+            {
+              "id": "b",
+              "label": "Le nombre d’étapes gagnées"
+            },
+            {
+              "id": "c",
+              "label": "Le total de points au sprint"
+            },
+            {
+              "id": "d",
+              "label": "Le nombre de kilomètres parcourus en tête"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Il repose principalement sur le temps total des étapes, avec certaines bonifications ou pénalités."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "A",
+      "rationale": "Conserver la logique du classement au temps, avec trois autres performances cyclistes plausibles.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Au Tour de France, quel résultat est décisif pour le classement général individuel ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le temps cumulé des étapes"
+            },
+            {
+              "id": "b",
+              "label": "Le nombre de victoires d’étape"
+            },
+            {
+              "id": "c",
+              "label": "Le total de points de sprint"
+            },
+            {
+              "id": "d",
+              "label": "Le total de cols franchis en tête"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Le temps cumulé. Les bonifications et pénalités prévues au règlement peuvent le modifier."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.letour.fr/fr/la-course/enjeux-sportifs",
+          "claim": "Classement général individuel au temps.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Victoires, points et cols relèvent de performances ou classements distincts."
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "cyclisme-tour-etapes-maillot",
+      "interaction_slug": "cyclisme-tour-etapes-maillot-vrai-faux",
+      "interaction_id": "bee52b1f-ce25-4b9d-8ef6-d310dcef8417",
+      "base": {
+        "prompt": "Un coureur peut être en tête du Tour de France sans avoir remporté d’étape.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le classement général récompense le meilleur temps cumulé, pas nécessairement le plus grand nombre de victoires d’étape."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "Les classements parallèles remplacent une répétition du temps cumulé.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Le maillot vert du Tour de France récompense le classement par points, pas le classement général au temps.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le Tour distingue plusieurs classements : le maillot jaune correspond au général."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.letour.fr/fr/les-maillots-du-tour/maillot-vert",
+          "claim": "Maillot vert attribué au leader du classement par points.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "cyclisme-tour-etapes-maillot",
+      "interaction_slug": "cyclisme-tour-etapes-maillot-reponse-courte",
+      "interaction_id": "00a7b753-3737-4274-b0ef-b4b6b1f953c2",
+      "base": {
+        "prompt": "Dans une course cycliste par étapes, qu’additionne-t-on pour établir le classement général ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "temps",
+            "le temps",
+            "les temps",
+            "temps cumulé",
+            "temps total",
+            "les temps des étapes"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "On additionne les temps des étapes, en tenant compte des éventuelles bonifications et pénalités."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "Un symbole télévisuel complète temps et points plutôt qu’une troisième addition des temps.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Au Tour de France, quel motif de maillot distingue le meilleur grimpeur ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "pois",
+            "les pois",
+            "pois rouges",
+            "des pois rouges",
+            "maillot à pois",
+            "le maillot à pois",
+            "maillot blanc à pois rouges"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Les pois rouges. Ce maillot distingue le leader du classement du meilleur grimpeur."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.letour.fr/en/the-jerseys-tour-de-france/the-polka-dot-jersey",
+          "claim": "Maillot à pois rouges du classement grimpeur.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "pois",
+          "maillot à pois",
+          "pois rouges"
+        ],
+        "reject": [
+          "vert",
+          "jaune",
+          "rayures"
+        ]
+      }
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "dopage-sport-controles",
+      "interaction_slug": "dopage-sport-controles-qcm",
+      "interaction_id": "9a1b193d-a648-4b0c-9915-4de92ccabb99",
+      "base": {
+        "prompt": "Quelle organisation internationale tient à jour la liste des substances interdites dans le sport ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le Comité international olympique"
+            },
+            {
+              "id": "b",
+              "label": "L’Agence mondiale antidopage"
+            },
+            {
+              "id": "c",
+              "label": "La FIFA"
+            },
+            {
+              "id": "d",
+              "label": "L’Organisation mondiale de la santé"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "C’est l’Agence mondiale antidopage (AMA), qui met à jour la Liste des interdictions."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "A",
+      "rationale": "Conserver l’organisme de référence, en incluant les méthodes et pas seulement les produits.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quelle organisation internationale met à jour la Liste des substances et méthodes interdites dans le sport ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le Comité international olympique"
+            },
+            {
+              "id": "b",
+              "label": "L’Agence mondiale antidopage"
+            },
+            {
+              "id": "c",
+              "label": "La FIFA"
+            },
+            {
+              "id": "d",
+              "label": "L’Organisation mondiale de la santé"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "L’Agence mondiale antidopage, ou AMA. La Liste est mise à jour chaque année."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://quiz.wada-ama.org/outreach/documents/WADA%20Outreach%20Model/1.%20Publications/WADA%20At-a-Glance%20Series/WADA%20At-a-Glance%20Flyers%20-%20A4%20versions/Anti-Doping/WADA_Anti-Doping_AAG_ENG_A4-Web.pdf",
+          "claim": "AMA, Liste actualisée annuellement.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "CIO, FIFA et OMS ont d’autres missions et ne sont pas l’organisme éditeur de la Liste."
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "dopage-sport-controles",
+      "interaction_slug": "dopage-sport-controles-vrai-faux",
+      "interaction_id": "45c70785-8c2e-49dc-a364-b1702166907a",
+      "base": {
+        "prompt": "Un sportif peut être contrôlé contre le dopage même en dehors d’une compétition.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les contrôles antidopage peuvent aussi être réalisés lors des périodes d’entraînement."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "A",
+      "rationale": "Conserver une règle générale utile sans énumérer de substances susceptibles de changer.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Un sportif peut faire l’objet d’un contrôle antidopage en dehors d’une compétition.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les contrôles ne se limitent pas au jour du match ou de la course."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://quiz.wada-ama.org/outreach/documents/WADA%20Outreach%20Model/1.%20Publications/WADA%20At-a-Glance%20Series/WADA%20At-a-Glance%20Flyers%20-%20A4%20versions/Anti-Doping/WADA_Anti-Doping_AAG_ENG_A4-Web.pdf",
+          "claim": "Contrôles en compétition et hors compétition.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "dopage-sport-controles",
+      "interaction_slug": "dopage-sport-controles-reponse-courte",
+      "interaction_id": "774afce8-327c-410a-bff8-d5b37c275c5a",
+      "base": {
+        "prompt": "Quel est le nom de l’agence internationale qui coordonne la lutte contre le dopage ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Agence mondiale antidopage",
+            "l’Agence mondiale antidopage",
+            "AMA",
+            "WADA",
+            "World Anti-Doping Agency"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "L’Agence mondiale antidopage, ou AMA, coordonne notamment les règles et la Liste des interdictions."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "Les conditions de traitement complètent organisme et contrôles, au lieu de redemander AMA.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel dispositif, abrégé AUT, peut permettre sous conditions médicales l’usage d’un traitement normalement interdit dans le sport ?",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "autorisation d’usage à des fins thérapeutiques",
+            "une autorisation d’usage à des fins thérapeutiques",
+            "autorisation à usage thérapeutique",
+            "AUT",
+            "TUE",
+            "therapeutic use exemption"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "L’autorisation d’usage à des fins thérapeutiques. Elle répond à des critères précis et ne résulte pas d’une simple décision personnelle du sportif."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.usada.org/testing/tue/",
+          "claim": "Therapeutic Use Exemption et critères médicaux.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "AUT",
+          "autorisation d’usage à des fins thérapeutiques",
+          "TUE"
+        ],
+        "reject": [
+          "ordonnance",
+          "certificat d’aptitude",
+          "autorisation de dopage"
+        ]
+      }
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "endurance-aerobie-anaerobie",
+      "interaction_slug": "endurance-aerobie-anaerobie-vrai-faux",
+      "interaction_id": "d7700695-4844-4db1-b32d-db3d347699e9",
+      "base": {
+        "prompt": "Quand on fait du sport, le corps peut utiliser plusieurs filières énergétiques en même temps.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les filières aérobie et anaérobies fonctionnent ensemble, dans des proportions qui varient avec l’intensité."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "A",
+      "rationale": "Conserver une distinction scientifique essentielle, sans présenter le sprint comme dépourvu d’aérobie.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Au cours d’un effort, les filières aérobie et anaérobies peuvent contribuer ensemble à fournir de l’énergie.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Leur contribution relative varie avec l’intensité et la durée ; elles ne sont pas des interrupteurs exclusifs."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://labos-recherche.insep.fr/sites/default/files/2020-04/these_pla.pdf",
+          "claim": "Interaction des filières et contribution aérobie, référence à Gastin.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "endurance-aerobie-anaerobie",
+      "interaction_slug": "endurance-aerobie-anaerobie-reponse-courte",
+      "interaction_id": "05c60d59-b779-4d27-a74b-38d6c15c7973",
+      "base": {
+        "prompt": "Comment appelle-t-on la filière qui utilise l’oxygène pour fournir de l’énergie lors d’un effort prolongé ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Filière aérobie",
+            "la filière aérobie",
+            "aérobie",
+            "la voie aérobie",
+            "voie aérobie"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "C’est la filière aérobie. Elle utilise l’oxygène et joue un rôle majeur dans les sports d’endurance."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "Demander le gaz plutôt que faire réciter filière aérobie déjà cité dans les autres formats.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel gaz la filière aérobie utilise-t-elle pour fournir de l’énergie, notamment lors d’un effort prolongé ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "oxygène",
+            "l’oxygène",
+            "dioxygène",
+            "le dioxygène",
+            "O2",
+            "O₂"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Le dioxygène, couramment appelé oxygène. La filière aérobie joue un rôle majeur dans les efforts d’endurance."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://labos-recherche.insep.fr/sites/default/files/2020-04/these_pla.pdf",
+          "claim": "Voie aérobie et utilisation de l’oxygène.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "oxygène",
+          "dioxygène",
+          "O2"
+        ],
+        "reject": [
+          "CO2",
+          "azote",
+          "lactate"
+        ]
+      }
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "entrainement-surcharge-recuperation",
+      "interaction_slug": "entrainement-surcharge-recuperation-qcm",
+      "interaction_id": "93f27380-b7c1-4e9b-8ced-03d90aefeb8e",
+      "base": {
+        "prompt": "Entre deux séances de sport intenses, de quoi le corps a-t-il besoin pour progresser ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "D’un effort encore plus intense"
+            },
+            {
+              "id": "b",
+              "label": "De moins de sommeil"
+            },
+            {
+              "id": "c",
+              "label": "D’un entraînement sans pause"
+            },
+            {
+              "id": "d",
+              "label": "De récupération"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "De récupération. Le repos et le sommeil permettent au corps de s’adapter aux efforts."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "D",
+      "rationale": "Remplacer une nouvelle définition de récupération par un repère sportif historique.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quelle station française a accueilli en 1924 les épreuves reconnues comme les premiers Jeux olympiques d’hiver ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Chamonix"
+            },
+            {
+              "id": "b",
+              "label": "Grenoble"
+            },
+            {
+              "id": "c",
+              "label": "Albertville"
+            },
+            {
+              "id": "d",
+              "label": "Courchevel"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Chamonix. La manifestation de 1924 a reçu rétrospectivement le statut de premiers Jeux d’hiver."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.olympics.com.au/games/chamonix-1924/",
+          "claim": "Chamonix 1924, premières compétitions olympiques d’hiver.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Remplacement complet à valider humainement ; correspondance sémantique différente, sans transfert automatique des acquis."
+      ],
+      "status": "A_ARBITRER",
+      "distractor_review": "Quatre stations françaises ; Grenoble et Albertville ont accueilli des Jeux d’hiver plus tard.",
+      "replacement": {
+        "title": "Jeux d’hiver et disciplines de glace",
+        "proposed_node_slug": "jeux-hiver-chamonix-disciplines-glace",
+        "mapping_reason": "La récupération est déjà couverte dans prévention de charge et sommeil ; remplacer les trois répétitions par des repères sur les Jeux d’hiver. Aucun acquis de récupération ne doit être transféré à cette nouvelle connaissance."
+      }
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "entrainement-surcharge-recuperation",
+      "interaction_slug": "entrainement-surcharge-recuperation-vrai-faux",
+      "interaction_id": "7c8b9c9b-e1cc-4ccb-bb50-f9ad434c9056",
+      "base": {
+        "prompt": "Le repos fait partie de l’entraînement : il aide le corps à s’adapter aux efforts.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. La progression dépend autant de la charge d’entraînement que des périodes de récupération."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "D",
+      "rationale": "Un lien entre deux villes complète le lieu des premiers Jeux d’hiver.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "En 1924, la France a accueilli les épreuves d’hiver à Chamonix et les Jeux d’été à Paris.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les deux manifestations se sont déroulées la même année, avant le décalage ultérieur des calendriers."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://library.olympics.com/Default/basicfilesdownload.ashx?itemId=1002",
+          "claim": "Archives du CIO : Chamonix et Paris en 1924.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Remplacement complet à valider humainement ; correspondance sémantique différente, sans transfert automatique des acquis."
+      ],
+      "status": "A_ARBITRER",
+      "replacement": {
+        "title": "Jeux d’hiver et disciplines de glace",
+        "proposed_node_slug": "jeux-hiver-chamonix-disciplines-glace",
+        "mapping_reason": "La récupération est déjà couverte dans prévention de charge et sommeil ; remplacer les trois répétitions par des repères sur les Jeux d’hiver. Aucun acquis de récupération ne doit être transféré à cette nouvelle connaissance."
+      }
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "entrainement-surcharge-recuperation",
+      "interaction_slug": "entrainement-surcharge-recuperation-reponse-courte",
+      "interaction_id": "34a4b7de-490e-46c2-940a-9f50ac70ed40",
+      "base": {
+        "prompt": "Comment appelle-t-on le temps laissé au corps pour se remettre d’un entraînement ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Récupération",
+            "la récupération",
+            "temps de récupération",
+            "repos"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "C’est la récupération : elle comprend notamment le repos et un sommeil suffisant."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "D",
+      "rationale": "Une discipline de glace concrète remplace une troisième définition de récupération.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel sport de glace consiste à faire glisser des pierres vers une cible, avec des partenaires qui peuvent balayer devant elles ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "curling",
+            "le curling"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Le curling. Le balayage influe sur le déplacement de la pierre vers la cible appelée maison."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://worldcurling.org/about/curling/",
+          "claim": "Pierres, maison et jeu du curling.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Remplacement complet à valider humainement ; correspondance sémantique différente, sans transfert automatique des acquis."
+      ],
+      "status": "A_ARBITRER",
+      "grading_examples": {
+        "accept": [
+          "curling",
+          "le curling"
+        ],
+        "reject": [
+          "hockey",
+          "bobsleigh",
+          "pétanque"
+        ]
+      },
+      "replacement": {
+        "title": "Jeux d’hiver et disciplines de glace",
+        "proposed_node_slug": "jeux-hiver-chamonix-disciplines-glace",
+        "mapping_reason": "La récupération est déjà couverte dans prévention de charge et sommeil ; remplacer les trois répétitions par des repères sur les Jeux d’hiver. Aucun acquis de récupération ne doit être transféré à cette nouvelle connaissance."
+      }
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "esport-definition-structures",
+      "interaction_slug": "esport-definition-structures-qcm",
+      "interaction_id": "40f5ac73-1b14-4676-b096-4d2f1ee4b373",
+      "base": {
+        "prompt": "Dans l’esport, qui peut organiser des compétitions de jeux vidéo ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Des éditeurs, des ligues et des organisateurs indépendants"
+            },
+            {
+              "id": "b",
+              "label": "Uniquement les fabricants d’ordinateurs"
+            },
+            {
+              "id": "c",
+              "label": "Seulement les chaînes de télévision"
+            },
+            {
+              "id": "d",
+              "label": "Exclusivement les consoles de jeux"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Des éditeurs de jeux, des ligues et des organisateurs indépendants peuvent organiser des tournois d’esport."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "Définir par une situation de compétition, avec quatre activités réelles du jeu vidéo.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quelle activité correspond le mieux à une compétition d’esport ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Des joueurs s’affrontent dans un tournoi de jeu vidéo"
+            },
+            {
+              "id": "b",
+              "label": "Un vidéaste publie une solution de jeu sans affronter personne"
+            },
+            {
+              "id": "c",
+              "label": "Un studio programme un nouveau jeu"
+            },
+            {
+              "id": "d",
+              "label": "Un journaliste teste un jeu pour en publier une critique"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Des joueurs s’affrontent dans un tournoi. L’esport se distingue ici de la création de jeux ou de la seule production de contenus."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.france-esports.org/wp-content/uploads/2025/10/France-Esports-Guide-de-l-organisateur-V2.pdf",
+          "claim": "Guide des compétitions et de leur organisation.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Tutoriel, développement et critique relèvent d’autres activités, sans affrontement compétitif décrit."
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "esport-definition-structures",
+      "interaction_slug": "esport-definition-structures-vrai-faux",
+      "interaction_id": "6bc45d66-196a-49ae-a00d-2d559f5f679c",
+      "base": {
+        "prompt": "Il existe des compétitions d’esport amateurs, mais aussi des ligues professionnelles.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. L’esport réunit aussi bien de petits tournois locaux que des compétitions professionnelles suivies en ligne."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "La présence physique complète la définition et les acteurs.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Une compétition d’esport peut réunir les joueurs dans un même lieu, et pas seulement à distance sur Internet.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les tournois en réseau local, souvent appelés LAN, rassemblent les participants sur place."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.education.gouv.fr/sites/default/files/document/IGESR-Rapport-23-24-133B-Gouvernance-developpemen-e-sport-en-France.pdf-402720.pdf",
+          "claim": "Esport en présentiel et LAN.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "esport-definition-structures",
+      "interaction_slug": "esport-definition-structures-reponse-courte",
+      "interaction_id": "9efe0e4e-5172-44f4-aebf-8b93252f8167",
+      "base": {
+        "prompt": "Comment appelle-t-on les compétitions organisées autour des jeux vidéo ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Esport",
+            "e-sport",
+            "sport électronique",
+            "sports électroniques"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "C’est l’esport : des joueurs ou des équipes s’affrontent dans des compétitions encadrées."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "Un acteur de l’écosystème complète la pratique et les lieux, sans redemander esport.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Dans l’organisation de l’esport, comment appelle-t-on l’entreprise qui publie le jeu et fixe les conditions d’utilisation de sa licence ?",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "éditeur",
+            "l’éditeur",
+            "éditeur du jeu",
+            "l’éditeur du jeu",
+            "éditeur de jeux vidéo"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "L’éditeur du jeu. Ses droits et ses conditions d’utilisation comptent dans l’organisation des compétitions."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.france-esports.org/wp-content/uploads/2025/10/France-Esports-Guide-de-l-organisateur-V2.pdf",
+          "claim": "Guidelines éditeurs et conditions d’organisation.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "éditeur",
+          "éditeur du jeu"
+        ],
+        "reject": [
+          "joueur",
+          "arbitre",
+          "streamer"
+        ]
+      }
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "force-puissance-vitesse",
+      "interaction_slug": "force-puissance-vitesse-vrai-faux",
+      "interaction_id": "0226527f-12d1-4fde-be48-7e61162bceb9",
+      "base": {
+        "prompt": "La vitesse indique la distance parcourue pendant un temps donné.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Elle permet de comparer des déplacements : par exemple, parcourir 100 mètres en moins de temps."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "Une comparaison sportive remplace la simple définition distance/temps.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Un cycliste qui réalise le même travail mécanique en moins de temps développe une puissance moyenne plus élevée.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. La puissance rapporte un travail à sa durée ; elle ne se confond pas avec la force seule."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.persee.fr/doc/insep_1241-0691_2003_num_34_1_1814",
+          "claim": "Puissance : travail mécanique par unité de temps.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "force-puissance-vitesse",
+      "interaction_slug": "force-puissance-vitesse-reponse-courte",
+      "interaction_id": "e54979ae-6eda-46fb-8223-6ab269b3a9da",
+      "base": {
+        "prompt": "En sport, quel mot décrit la capacité à produire un effort important très rapidement ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Puissance",
+            "la puissance",
+            "puissance musculaire"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "La puissance associe l’effort produit et la rapidité avec laquelle il est réalisé."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "Un affichage d’équipement rend la notion concrète, plutôt qu’une définition musculaire vague.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Sur un capteur de vélo, quelle unité, abrégée W, sert à exprimer la puissance ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "watt",
+            "watts",
+            "le watt",
+            "W"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Le watt. Il mesure une puissance, c’est-à-dire un travail ou une énergie transférée par unité de temps."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.persee.fr/doc/insep_1241-0691_2003_num_34_1_1814",
+          "claim": "Puissance mécanique exprimée en watts.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "watt",
+          "watts",
+          "W"
+        ],
+        "reject": [
+          "joule",
+          "newton",
+          "kilomètre par heure"
+        ]
+      }
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "fosbury-flop-saut-hauteur",
+      "interaction_slug": "fosbury-jeux-qcm",
+      "interaction_id": "1476ef87-1444-4063-a654-bf20959eccca",
+      "base": {
+        "prompt": "Aux Jeux de quelle ville Dick Fosbury a-t-il remporté l’or en sautant dos à la barre ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Mexico en 1968"
+            },
+            {
+              "id": "b",
+              "label": "Tokyo en 1964"
+            },
+            {
+              "id": "c",
+              "label": "Munich en 1972"
+            },
+            {
+              "id": "d",
+              "label": "Montréal en 1976"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "À Mexico en 1968. Sa technique a révolutionné le saut en hauteur."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "A",
+      "rationale": "Conserver un moment marquant de l’histoire du geste sportif.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "À quels Jeux Dick Fosbury a-t-il remporté l’or en saut en hauteur avec sa technique dorsale ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Mexico 1968"
+            },
+            {
+              "id": "b",
+              "label": "Tokyo 1964"
+            },
+            {
+              "id": "c",
+              "label": "Munich 1972"
+            },
+            {
+              "id": "d",
+              "label": "Montréal 1976"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Mexico 1968. Sa victoire a rendu célèbre le Fosbury Flop."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://worldathletics.org/news/news/dick-fosbury-obituary?__nextLocale=en",
+          "claim": "Titre olympique de 1968 et technique révolutionnaire.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre éditions voisines des Jeux d’été ; seule Mexico 1968 correspond à son titre."
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "fosbury-flop-saut-hauteur",
+      "interaction_slug": "fosbury-dos-barre-vf",
+      "interaction_id": "aef1fce9-cda5-4812-8cc7-bc9e9ccc3178",
+      "base": {
+        "prompt": "Avec le Fosbury Flop, un sauteur franchit la barre le dos tourné vers elle.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Dick Fosbury a popularisé cette technique au saut en hauteur lors des Jeux de Mexico en 1968."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "A",
+      "rationale": "Conserver un geste facilement visualisable, sans faire répéter la date.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Dans le Fosbury Flop, le sauteur franchit la barre de dos.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le franchissement dorsal a transformé la pratique du saut en hauteur."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://olympic-museum-artefacts.zetcom.net/en/collection/item/102119/",
+          "claim": "Technique dorsale de Fosbury, objet du Musée olympique.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "fosbury-flop-saut-hauteur",
+      "interaction_slug": "fosbury-athlete-short",
+      "interaction_id": "1f840d1d-8e02-411f-b14c-665460ffc3c1",
+      "base": {
+        "prompt": "Quel athlète a donné son nom au célèbre saut en hauteur « Fosbury Flop » ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "dick fosbury",
+            "fosbury",
+            "richard fosbury"
+          ]
+        },
+        "explanation": "Dick Fosbury, champion olympique à Mexico en 1968, a donné son nom à cette technique."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "La nationalité remplace une question qui contenait déjà Fosbury dans Fosbury Flop.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Pour quel pays Dick Fosbury a-t-il remporté le titre olympique en saut en hauteur en 1968 ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "États-Unis",
+            "les États-Unis",
+            "USA",
+            "United States",
+            "Etats Unis"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Les États-Unis. Le champion américain a donné son nom à une technique devenue dominante au plus haut niveau."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://olympic-museum-artefacts.zetcom.net/en/collection/item/102119/",
+          "claim": "Fosbury, États-Unis, champion Mexico 1968.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "États-Unis",
+          "USA"
+        ],
+        "reject": [
+          "Canada",
+          "Mexique",
+          "Australie"
+        ]
+      }
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "frequence-cardiaque-zones-effort",
+      "interaction_slug": "frequence-cardiaque-zones-effort-qcm",
+      "interaction_id": "954aa892-03ae-4bd6-9a45-b3bbc6d326a6",
+      "base": {
+        "prompt": "Quel indicateur se mesure en battements par minute et augmente souvent quand on fait un effort ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La température extérieure"
+            },
+            {
+              "id": "b",
+              "label": "La vitesse de déplacement"
+            },
+            {
+              "id": "c",
+              "label": "La pression atmosphérique"
+            },
+            {
+              "id": "d",
+              "label": "La fréquence cardiaque"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "C’est la fréquence cardiaque, c’est-à-dire le nombre de battements du cœur par minute."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "Quatre mesures corporelles plausibles remplacent des grandeurs météorologiques.",
+      "difficulty_rationale": "Repère connu ou observation quotidienne, sans prérequis.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quel indicateur compte les battements du cœur par minute ?",
+        "difficulty": 1,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La pression artérielle"
+            },
+            {
+              "id": "b",
+              "label": "La fréquence respiratoire"
+            },
+            {
+              "id": "c",
+              "label": "La température corporelle"
+            },
+            {
+              "id": "d",
+              "label": "La fréquence cardiaque"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "La fréquence cardiaque. Elle augmente généralement avec l’intensité de l’exercice."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.heart.org/en/health-topics/high-blood-pressure/the-facts-about-high-blood-pressure/all-about-heart-rate-pulse",
+          "claim": "Définition de fréquence cardiaque et différence avec pression artérielle.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Pression se mesure notamment en mmHg ; fréquence respiratoire compte les respirations ; température en degrés."
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "frequence-cardiaque-zones-effort",
+      "interaction_slug": "frequence-cardiaque-zones-effort-vrai-faux",
+      "interaction_id": "2dc97242-437c-4482-a0cf-ea33bd1a0337",
+      "base": {
+        "prompt": "Le cœur peut battre plus vite à cause de l’effort, mais aussi de la chaleur ou du stress.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. La fréquence cardiaque dépend de l’activité et peut aussi varier selon le stress, la fatigue ou la température."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "A",
+      "rationale": "Conserver les facteurs de variation sans prescription de zone individuelle.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "La chaleur ou le stress peuvent modifier la fréquence cardiaque, même sans changement de l’exercice.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le pouls dépend de plusieurs facteurs : ce n’est pas un indicateur isolé de performance."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.heart.org/en/health-topics/high-blood-pressure/the-facts-about-high-blood-pressure/all-about-heart-rate-pulse",
+          "claim": "Effets de la température et des émotions sur la fréquence cardiaque.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "frequence-cardiaque-zones-effort",
+      "interaction_slug": "frequence-cardiaque-zones-effort-reponse-courte",
+      "interaction_id": "c7eb0208-cd4f-442b-a892-6042ca908e55",
+      "base": {
+        "prompt": "Comment appelle-t-on le nombre de battements du cœur en une minute ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Fréquence cardiaque",
+            "la fréquence cardiaque",
+            "rythme cardiaque"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "C’est la fréquence cardiaque, généralement exprimée en battements par minute."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "Un geste de mesure remplace la deuxième définition de fréquence cardiaque.",
+      "difficulty_rationale": "Repère connu ou observation quotidienne, sans prérequis.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Comment appelle-t-on les pulsations que l’on peut sentir au poignet pour compter les battements du cœur ?",
+        "difficulty": 1,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "pouls",
+            "le pouls"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Le pouls. Le compter sur une durée connue permet d’estimer la fréquence cardiaque."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.heart.org/en/health-topics/high-blood-pressure/the-facts-about-high-blood-pressure/all-about-heart-rate-pulse",
+          "claim": "Pouls au poignet et comptage des battements.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "pouls",
+          "le pouls"
+        ],
+        "reject": [
+          "tension",
+          "température",
+          "respiration"
+        ]
+      }
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "goalball-ballon-sonore-masque",
+      "interaction_slug": "goalball-ballon-sonore-masque-vf",
+      "interaction_id": "058275cc-feb1-4904-908f-f6d5df4e0deb",
+      "base": {
+        "prompt": "Le goalball se joue sans masque occultant pour que chacun puisse utiliser sa vue.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Tous les joueurs portent un masque occultant pour évoluer dans les mêmes conditions visuelles."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "Conserver la règle d’équité, sans assertion fausse donnant directement la correction.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Au goalball, tous les joueurs portent des masques occultants pour égaliser les conditions visuelles.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Des joueurs ayant différents degrés de déficience visuelle peuvent ainsi jouer dans les mêmes conditions."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.paralympic.org/news/sport-week-welcome-goalball",
+          "claim": "Masques opaques obligatoires pour assurer l’équité.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "goalball-ballon-sonore-masque",
+      "interaction_slug": "goalball-ballon-sonore-masque-short",
+      "interaction_id": "50b3f6f6-c353-4664-9bf5-c55a127038ae",
+      "base": {
+        "prompt": "Au goalball, que portent les joueurs devant les yeux pour jouer dans les mêmes conditions ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "masque",
+            "un masque",
+            "le masque",
+            "masque occultant",
+            "un masque occultant",
+            "masques",
+            "masques occultants",
+            "des masques occultants",
+            "bandeau",
+            "un bandeau",
+            "bandeau occultant",
+            "un bandeau occultant",
+            "cache-yeux",
+            "un cache-yeux"
+          ]
+        },
+        "explanation": "Ils portent un masque occultant. Le ballon muni de clochettes se repère alors grâce au son."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "L’effectif complète ballon sonore du pilote et masques du vrai/faux.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Au goalball, combien de joueurs de chaque équipe sont sur le terrain en même temps ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "3",
+            "trois",
+            "3 joueurs",
+            "trois joueurs"
+          ],
+          "answer_kind": "number"
+        },
+        "explanation": "Trois. Les autres membres de l’équipe sont remplaçants."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.paralympic.org/news/sport-week-welcome-goalball",
+          "claim": "Équipe de six, trois en jeu.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "3",
+          "trois joueurs"
+        ],
+        "reject": [
+          "5",
+          "6",
+          "7"
+        ]
+      }
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "grands-evenements-sport-impact",
+      "interaction_slug": "grands-evenements-sport-impact-qcm",
+      "interaction_id": "3ef944cf-8bce-44d7-8a48-8cb7692c6c01",
+      "base": {
+        "prompt": "Pour savoir si l’organisation de grands Jeux a réellement rapporté à une ville, que faut-il comparer ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Les bénéfices nets après déduction des coûts"
+            },
+            {
+              "id": "b",
+              "label": "Les dépenses engagées, sans les recettes"
+            },
+            {
+              "id": "c",
+              "label": "Le seul nombre de médailles remportées"
+            },
+            {
+              "id": "d",
+              "label": "Le seul nombre de téléspectateurs"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Il faut comparer les bénéfices aux dépenses. Les retombées brutes ne disent pas à elles seules si l’événement a été rentable."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "Remplacer un calcul tautologique par la question utile du scénario sans événement.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Une ville veut mesurer les retombées économiques réellement supplémentaires d’un événement. Que doit-elle éviter de compter comme un gain nouveau ?",
+        "difficulty": 4,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Les dépenses qui auraient eu lieu même sans événement"
+            },
+            {
+              "id": "b",
+              "label": "Les visites venues spécialement pour l’événement"
+            },
+            {
+              "id": "c",
+              "label": "L’activité nouvelle des entreprises locales"
+            },
+            {
+              "id": "d",
+              "label": "Les séjours supplémentaires liés à l’événement"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Les dépenses qui auraient eu lieu sans l’événement. Une retombée brute ne mesure pas à elle seule l’activité supplémentaire."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/07/how-to-measure-the-impact-of-culture-sports-and-business-events_c8768aa2/c7249496-en.pdf",
+          "claim": "Deadweight : activité qui se serait produite sans événement.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Les trois autres activités sont décrites comme nouvelles ; le calcul final doit encore examiner coûts et fuites."
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "grands-evenements-sport-impact",
+      "interaction_slug": "grands-evenements-sport-impact-vrai-faux",
+      "interaction_id": "d3bdffe5-d105-4dd6-b798-879d0d64c573",
+      "base": {
+        "prompt": "Organiser un grand événement sportif peut coûter plus cher que le budget initialement prévu.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. De grands événements peuvent connaître des dépassements de budget et des coûts d’infrastructure importants."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "Introduire un effet de substitution concret plutôt qu’un simple dépassement de budget possible.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Un grand événement peut attirer des visiteurs tout en dissuadant certains touristes habituels de venir pendant cette période.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Cet effet de déplacement doit être considéré lorsqu’on évalue les retombées supplémentaires."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/07/how-to-measure-the-impact-of-culture-sports-and-business-events_c8768aa2/c7249496-en.pdf",
+          "claim": "Displacement : activité habituelle évincée par l’événement.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "grands-evenements-sport-impact",
+      "interaction_slug": "grands-evenements-sport-impact-reponse-courte",
+      "interaction_id": "ea003ed6-c0af-4564-acaa-5f327df6fc89",
+      "base": {
+        "prompt": "Une fois les dépenses déduites, comment appelle-t-on ce qui reste des bénéfices d’un événement sportif ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Bénéfices nets",
+            "les bénéfices nets",
+            "bénéfice net",
+            "le bénéfice net"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Ce sont les bénéfices nets, c’est-à-dire les gains après prise en compte des coûts."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "L’après-Jeux complète l’activité additionnelle et les effets de déplacement.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel mot désigne ce qu’un événement sportif laisse durablement au territoire, par exemple des équipements réutilisés après les Jeux ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "héritage",
+            "l’héritage",
+            "héritage olympique",
+            "legacy"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "L’héritage. Il concerne les effets durables, au-delà des recettes et dépenses pendant les compétitions."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.joc.or.jp/olympism/inheritance/legacy/",
+          "claim": "Héritage olympique : effets de long terme pour la ville et ses habitants.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "héritage",
+          "héritage olympique",
+          "legacy"
+        ],
+        "reject": [
+          "billetterie",
+          "bénéfice net",
+          "audience"
+        ]
+      }
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "histoire-football-regles",
+      "interaction_slug": "histoire-football-regles-vrai-faux",
+      "interaction_id": "c9ba1fcf-c99d-40d9-bc74-eabc5383501b",
+      "base": {
+        "prompt": "Les premières règles du football moderne ont été mises par écrit en Grande-Bretagne au XIXe siècle.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. L’Angleterre a joué un rôle majeur dans leur codification, avant la diffusion mondiale de ce sport."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "A",
+      "rationale": "Conserver la codification, sans prétendre à une invention de tous les jeux de ballon.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Un ensemble commun de règles du football moderne a été rédigé en Angleterre en 1863.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. La codification du XIXe siècle a permis d’unifier progressivement des pratiques auparavant diverses."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.theifab.com/background/",
+          "claim": "Premières lois communes en Angleterre, 1863.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "histoire-football-regles",
+      "interaction_slug": "histoire-football-regles-reponse-courte",
+      "interaction_id": "aed1b14d-0160-41b4-b0c2-87b0158940cb",
+      "base": {
+        "prompt": "Dans quel pays le football moderne a-t-il commencé à se structurer au XIXe siècle ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Grande-Bretagne",
+            "la Grande-Bretagne",
+            "en Grande-Bretagne",
+            "Angleterre",
+            "l’Angleterre",
+            "en Angleterre",
+            "Royaume-Uni",
+            "le Royaume-Uni",
+            "au Royaume-Uni"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "En Grande-Bretagne, notamment en Angleterre, où les premières règles communes ont été codifiées."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "L’institution des règles complète l’année et le pays déjà couverts.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel organisme international, généralement appelé IFAB, est chargé des Lois du Jeu du football ?",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "International Football Association Board",
+            "l’International Football Association Board",
+            "IFAB",
+            "l’IFAB"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "L’International Football Association Board. Créé en 1886, il est le gardien des Lois du Jeu."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.theifab.com/background/",
+          "claim": "IFAB fondé en 1886, responsabilité des Lois du Jeu.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "IFAB",
+          "International Football Association Board"
+        ],
+        "reject": [
+          "FIFA",
+          "UEFA",
+          "FA"
+        ]
+      }
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "jeux-olympiques-antiques-olympie",
+      "interaction_slug": "jeux-olympiques-antiques-olympie-qcm",
+      "interaction_id": "e8046b0f-f4a2-4198-93ca-39988cf6e04d",
+      "base": {
+        "prompt": "Dans quel sanctuaire de la Grèce antique avaient lieu les Jeux olympiques ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "À Olympie"
+            },
+            {
+              "id": "b",
+              "label": "À Rome"
+            },
+            {
+              "id": "c",
+              "label": "À Alexandrie"
+            },
+            {
+              "id": "d",
+              "label": "À Carthage"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Les Jeux olympiques antiques se déroulaient à Olympie, un sanctuaire du Péloponnèse."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "Quatre lieux grecs associés aux grands concours remplacent des villes romaines ou africaines.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Dans quel sanctuaire grec se tenaient les Jeux olympiques antiques ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Olympie"
+            },
+            {
+              "id": "b",
+              "label": "Delphes"
+            },
+            {
+              "id": "c",
+              "label": "Némée"
+            },
+            {
+              "id": "d",
+              "label": "Corinthe"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Olympie. Le sanctuaire est situé dans le Péloponnèse."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://whc.unesco.org/en/list/517/",
+          "claim": "Site d’Olympie et célébration des Jeux antiques.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Delphes, Némée et l’isthme de Corinthe accueillaient d’autres grands concours panhelléniques."
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "jeux-olympiques-antiques-olympie",
+      "interaction_slug": "jeux-olympiques-antiques-olympie-vf",
+      "interaction_id": "ff2b1fe1-5b53-46e1-b4e4-9dbd8cb0e384",
+      "base": {
+        "prompt": "Dans la Grèce antique, les Jeux olympiques étaient aussi une fête religieuse en l’honneur de Zeus.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les compétitions se tenaient dans le sanctuaire d’Olympie, consacré notamment à Zeus."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "A",
+      "rationale": "Conserver le lien entre sport et religion dans l’Antiquité.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Les Jeux olympiques antiques faisaient partie d’une célébration religieuse liée à Zeus.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les compétitions étaient inséparables du sanctuaire d’Olympie et de ses cultes."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://whc.unesco.org/en/list/517/",
+          "claim": "Altis consacré à Zeus et Jeux antiques.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    }
+  ]
+}

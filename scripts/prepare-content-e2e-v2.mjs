@@ -126,3 +126,7 @@ await checked(await admin.rpc('stage_content_release_v2', { p_release: 'e2e-v2',
   p_manifest_sha256: decisions.catalogSha256, p_versions: versions, p_sources: [] }));
 await checked(await admin.rpc('activate_content_release_v2', { p_expected: 'legacy-v1', p_target: 'e2e-v2' }));
 console.log('Isolated localhost stack: 300 Git nodes / 900 validated questions; 92 V1 images captured, V2 activated. No hosted database credentials used.');
+if(process.env.CULTURE_G_V3_E2E==='1'){
+  const {prepareBrowserV3}=await import('./prepare-content-e2e-v3.mts');
+  await prepareBrowserV3(admin,localSql);
+}

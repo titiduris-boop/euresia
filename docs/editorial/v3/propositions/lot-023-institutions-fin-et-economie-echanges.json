@@ -1,0 +1,2022 @@
+{
+  "schema_version": "v3-editorial-batch-1",
+  "status": "EDITORIAL_DRAFT_NOT_FOR_IMPORT",
+  "source_release": "culture-g-v2-f67f6a8af8591ee4",
+  "entries": [
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "referendum-democratie-directe",
+      "interaction_slug": "referendum-democratie-directe-vrai-faux",
+      "interaction_id": "b6dc3762-696f-4bf2-803d-912613f06b03",
+      "base": {
+        "prompt": "Un référendum permet aux électeurs de répondre directement à une question soumise au vote.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Ses conditions et ses effets varient selon les pays et les textes ; il peut notamment être consultatif ou contraignant."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "B",
+      "rationale": "Un exemple historique remplace la définition déjà couverte par le pilote.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "En 2005, les électeurs français ont rejeté par référendum le projet de traité établissant une Constitution pour l’Europe.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le « non » l’a emporté le 29 mai 2005. Ce vote portait sur un texte, sans élire de représentants."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.elections.interieur.gouv.fr/scrutins/consultations/referendum",
+          "claim": "Résultat du référendum du 29 mai 2005.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "referendum-democratie-directe",
+      "interaction_slug": "referendum-democratie-directe-reponse-courte",
+      "interaction_id": "b5432e35-056c-4042-99d9-69f7269b69d7",
+      "base": {
+        "prompt": "En 2005, les Français ont voté oui ou non sur le traité établissant une Constitution pour l’Europe. Quel nom porte ce type de consultation ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Référendum",
+            "un référendum",
+            "le référendum"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Un référendum. Il porte sur un texte ou une question ; une élection choisit des personnes ou des listes."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "B",
+      "rationale": "Le mandat illustre un effet concret du référendum, au lieu d’en redemander le nom.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Le référendum français de septembre 2000 a ramené le mandat présidentiel de sept ans à combien d’années ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "5",
+            "cinq",
+            "5 ans",
+            "cinq ans"
+          ],
+          "answer_kind": "number"
+        },
+        "explanation": "Cinq ans. On parle depuis de quinquennat, à la place du septennat."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.elections.interieur.gouv.fr/scrutins/consultations/referendum",
+          "claim": "Référendum du 24 septembre 2000 sur le mandat de cinq ans.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "5",
+          "cinq ans"
+        ],
+        "reject": [
+          "7",
+          "quatre",
+          "5 mois"
+        ]
+      }
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "responsabilite-gouvernement-motion-censure",
+      "interaction_slug": "responsabilite-gouvernement-motion-censure-qcm",
+      "interaction_id": "542550f1-18fa-46b3-b65e-75e5531613d9",
+      "base": {
+        "prompt": "Dans un régime parlementaire, comment une assemblée peut-elle formellement retirer sa confiance au gouvernement ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Par une promulgation"
+            },
+            {
+              "id": "b",
+              "label": "Par une motion de censure"
+            },
+            {
+              "id": "c",
+              "label": "Par une question écrite"
+            },
+            {
+              "id": "d",
+              "label": "Par un amendement budgétaire"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Par une motion de censure. Les conditions d’adoption et les conséquences sont fixées par la Constitution de chaque pays."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "B",
+      "rationale": "La censure française est déjà traitée ; conserver la notion avec une comparaison institutionnelle utile.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "En Allemagne, qu’a de particulier le vote de défiance « constructif » contre le chancelier ?",
+        "difficulty": 4,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Il exige l’élection d’un successeur"
+            },
+            {
+              "id": "b",
+              "label": "Il doit être approuvé par référendum"
+            },
+            {
+              "id": "c",
+              "label": "Il est réservé aux juges constitutionnels"
+            },
+            {
+              "id": "d",
+              "label": "Il dissout automatiquement le Bundestag"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Il exige l’élection d’un successeur. Une majorité ne peut donc simplement renverser le chancelier sans s’accorder sur son remplacement."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.bundestag.de/en/parliament/function/scrutiny/forms_scrutiny-245708",
+          "claim": "Élection d’un nouveau chancelier par la majorité des membres.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Référendum, juge et dissolution automatique ne sont pas les conditions de la défiance constructive."
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "responsabilite-gouvernement-motion-censure",
+      "interaction_slug": "responsabilite-gouvernement-motion-censure-vrai-faux",
+      "interaction_id": "2d3da694-706c-4a31-bb43-d24fba3853c7",
+      "base": {
+        "prompt": "Une motion de censure peut mettre en jeu la survie politique d’un gouvernement dans un régime parlementaire.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Elle permet de lui retirer la confiance ; certains pays imposent aussi de désigner un successeur."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "B",
+      "rationale": "Explorer les moyens ordinaires de contrôle plutôt que répéter la survie politique.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Au Bundestag, des questions écrites ou orales permettent aussi de contrôler le gouvernement, sans chercher à le renverser.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le contrôle parlementaire comprend la demande d’informations, et ne se réduit pas au vote de défiance."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.bundestag.de/en/parliament/function/scrutiny/forms_scrutiny-245708",
+          "claim": "Questions individuelles écrites et orales au gouvernement.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "responsabilite-gouvernement-motion-censure",
+      "interaction_slug": "responsabilite-gouvernement-motion-censure-reponse-courte",
+      "interaction_id": "a1480882-5199-4f38-92d6-4dc82888f40d",
+      "base": {
+        "prompt": "Une assemblée veut retirer sa confiance au gouvernement par un vote prévu à cet effet. Comment appelle-t-on la motion soumise au vote ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Motion de censure",
+            "une motion de censure",
+            "la motion de censure"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Une motion de censure. Elle se distingue d’une simple question ou critique adressée au gouvernement."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "B",
+      "rationale": "Un repère géographique complète le mécanisme et les autres formes de contrôle.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Dans quel pays le Bundestag peut-il remplacer le chancelier par un vote de défiance constructif ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Allemagne",
+            "l’Allemagne",
+            "République fédérale d’Allemagne",
+            "RFA"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "L’Allemagne. Le Bundestag est la chambre fédérale élue directement par les citoyens."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.bundestag.de/en/parliament/function/scrutiny/forms_scrutiny-245708",
+          "claim": "Bundestag allemand et défiance constructive.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Allemagne",
+          "RFA"
+        ],
+        "reject": [
+          "Autriche",
+          "France",
+          "Suisse"
+        ]
+      }
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "scrutin-majoritaire-proportionnel",
+      "interaction_slug": "scrutin-majoritaire-proportionnel-qcm",
+      "interaction_id": "85887c1d-0c08-4be6-ae9d-4f315111a66f",
+      "base": {
+        "prompt": "Une liste obtient environ 30 % des voix et reçoit une part des sièges proche de ce résultat. Quel mode de scrutin recherche cette correspondance ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le scrutin majoritaire"
+            },
+            {
+              "id": "b",
+              "label": "Le tirage au sort"
+            },
+            {
+              "id": "c",
+              "label": "Le scrutin proportionnel"
+            },
+            {
+              "id": "d",
+              "label": "La nomination"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Le scrutin proportionnel. Les seuils et les méthodes de répartition peuvent toutefois empêcher une proportion exacte."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "A",
+      "rationale": "Conserver un exemple chiffré simple ; les trois formats ne redemanderont plus proportionnelle.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Une liste recueille 30 % des voix et obtient une part des sièges proche de 30 %. Quel mode de scrutin recherche cette correspondance ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le scrutin majoritaire"
+            },
+            {
+              "id": "b",
+              "label": "Le tirage au sort"
+            },
+            {
+              "id": "c",
+              "label": "Le scrutin proportionnel"
+            },
+            {
+              "id": "d",
+              "label": "La nomination"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Le scrutin proportionnel. Les seuils et les règles d’attribution peuvent empêcher une correspondance parfaite."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.interieur.gouv.fr/archive/les-differents-modes-de-scrutins",
+          "claim": "Attribution proportionnelle des sièges.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Majoritaire favorise les candidats arrivés en tête ; tirage et nomination ne répartissent pas les sièges selon les voix."
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "scrutin-majoritaire-proportionnel",
+      "interaction_slug": "scrutin-majoritaire-proportionnel-vrai-faux",
+      "interaction_id": "e5344d98-2aad-438f-b0b2-75f4de0c76db",
+      "base": {
+        "prompt": "Dans un scrutin majoritaire, arriver en tête peut donner un avantage en sièges supérieur à sa part des voix.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le résultat dépend des règles du scrutin, des circonscriptions et, lorsqu’il y en a, des tours de vote."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "B",
+      "rationale": "Préciser le cas à un tour, avec une distinction concrète entre deux majorités.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Dans un scrutin majoritaire à un tour, un candidat peut gagner avec moins de la moitié des suffrages exprimés.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. La majorité relative suffit : il faut arriver devant ses concurrents, sans nécessairement dépasser 50 %."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.interieur.gouv.fr/archive/les-differents-modes-de-scrutins",
+          "claim": "Scrutin majoritaire à un tour : majorité relative suffisante.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "scrutin-majoritaire-proportionnel",
+      "interaction_slug": "scrutin-majoritaire-proportionnel-reponse-courte",
+      "interaction_id": "8216968d-35d8-4c41-bf98-a7e96790765b",
+      "base": {
+        "prompt": "Quel mode de scrutin cherche à traduire la part des voix de chaque liste en une part correspondante des sièges ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Scrutin proportionnel",
+            "proportionnelle",
+            "la proportionnelle",
+            "scrutin à la proportionnelle",
+            "le scrutin proportionnel"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Le scrutin proportionnel. Il favorise la représentation de plusieurs courants, sous réserve des règles de répartition."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "B",
+      "rationale": "La réponse courte fait comprendre un terme du résultat électoral au lieu de répéter le QCM.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Trois candidats obtiennent 40 %, 35 % et 25 % des voix. Le premier a une majorité relative. Quelle majorité aurait exigé plus de la moitié des suffrages ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "majorité absolue",
+            "la majorité absolue",
+            "une majorité absolue",
+            "absolue"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "La majorité absolue. Elle exige plus de la moitié des suffrages retenus, contrairement à la simple première place."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.interieur.gouv.fr/archive/les-differents-modes-de-scrutins",
+          "claim": "Majorité absolue des suffrages exprimés au premier tour du scrutin à deux tours.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "majorité absolue",
+          "absolue"
+        ],
+        "reject": [
+          "majorité relative",
+          "unanimité",
+          "majorité qualifiée"
+        ]
+      }
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "separation-eglise-etat-laicite",
+      "interaction_slug": "separation-eglise-etat-laicite-qcm",
+      "interaction_id": "8c91349d-437d-4472-81a1-d64611943d5e",
+      "base": {
+        "prompt": "Quelle année est associée à la grande loi française de séparation des Églises et de l’État ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "1789"
+            },
+            {
+              "id": "b",
+              "label": "1848"
+            },
+            {
+              "id": "c",
+              "label": "1958"
+            },
+            {
+              "id": "d",
+              "label": "1905"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "1905. La loi du 9 décembre affirme la liberté de conscience et pose la séparation, avec des dispositions et des particularités territoriales à prendre en compte."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "A",
+      "rationale": "Un repère historique accessible reste utile ; les autres formats traitent les principes et les exceptions.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "En quelle année la grande loi française de séparation des Églises et de l’État a-t-elle été adoptée ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "1789"
+            },
+            {
+              "id": "b",
+              "label": "1848"
+            },
+            {
+              "id": "c",
+              "label": "1958"
+            },
+            {
+              "id": "d",
+              "label": "1905"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "1905. La loi du 9 décembre garantit la liberté de conscience et organise la séparation."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.conseil-etat.fr/publications-colloques/discours-et-contributions/liberte-de-conscience-et-liberte-religieuse-en-droit-public-francais",
+          "claim": "Loi du 9 décembre 1905.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Dates de grands changements de régime français, sans autre loi de séparation dans les options."
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "separation-eglise-etat-laicite",
+      "interaction_slug": "separation-eglise-etat-laicite-reponse-courte",
+      "interaction_id": "deadcb79-df34-4ca7-9522-e295226feab5",
+      "base": {
+        "prompt": "La loi française de séparation des Églises et de l’État porte la date du 9 décembre de quelle année ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "1905",
+            "en 1905"
+          ],
+          "answer_kind": "date"
+        },
+        "explanation": "1905. Elle n’a pas instauré un régime uniforme dans tous les territoires, notamment en Alsace-Moselle."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "B",
+      "rationale": "Remplacer une deuxième demande de 1905 par une nuance territoriale importante.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel ensemble de territoires de l’est de la France conserve un droit local des cultes différent du régime de séparation de 1905 ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Alsace-Moselle",
+            "Alsace Moselle",
+            "l’Alsace-Moselle",
+            "Alsace et Moselle",
+            "l’Alsace et la Moselle"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "L’Alsace-Moselle. Sous souveraineté allemande en 1905, ces territoires ont conservé un droit local après leur retour à la France."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.conseil-etat.fr/publications-colloques/discours-et-contributions/liberte-de-conscience-et-liberte-religieuse-en-droit-public-francais",
+          "claim": "Régime particulier des trois départements alsaciens et mosellan.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Alsace-Moselle",
+          "Alsace et Moselle"
+        ],
+        "reject": [
+          "Alsace",
+          "Moselle",
+          "Bretagne"
+        ]
+      }
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "separation-pouvoirs-montesquieu",
+      "interaction_slug": "separation-pouvoirs-montesquieu-qcm",
+      "interaction_id": "7ac20330-4a62-4377-9ad5-84102c9719a8",
+      "base": {
+        "prompt": "Quel penseur des Lumières explique dans De l’esprit des lois que le pouvoir doit pouvoir arrêter le pouvoir ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Montesquieu"
+            },
+            {
+              "id": "b",
+              "label": "Rousseau"
+            },
+            {
+              "id": "c",
+              "label": "Voltaire"
+            },
+            {
+              "id": "d",
+              "label": "Diderot"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Montesquieu. Publié en 1748, son ouvrage développe une réflexion majeure sur la limitation du pouvoir."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "A",
+      "rationale": "Conserver l’association auteur-œuvre, en évitant une citation dont le passage précis reste à relire.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quel penseur des Lumières est l’auteur de De l’esprit des lois, grand ouvrage sur les lois et les régimes politiques ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Montesquieu"
+            },
+            {
+              "id": "b",
+              "label": "Rousseau"
+            },
+            {
+              "id": "c",
+              "label": "Voltaire"
+            },
+            {
+              "id": "d",
+              "label": "Diderot"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Montesquieu. Il étudie les façons d’organiser et de limiter le pouvoir."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.bnf.fr/fr/le-manuscrit-de-lesprit-des-lois-par-montesquieu",
+          "claim": "Manuscrit de De l’esprit des lois attribué à Montesquieu.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre auteurs des Lumières ; un seul a écrit cet ouvrage."
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "separation-pouvoirs-montesquieu",
+      "interaction_slug": "separation-pouvoirs-montesquieu-vrai-faux",
+      "interaction_id": "e62ed571-f7fe-4290-a5b1-27ae85b11ffd",
+      "base": {
+        "prompt": "De l’esprit des lois, paru en 1748, est l’ouvrage dans lequel Montesquieu développe sa réflexion sur l’équilibre des pouvoirs.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Distinguer faire la loi, l’exécuter et juger contribue à prévenir l’arbitraire ; cela n’impose pas l’absence de toute relation entre institutions."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "B",
+      "rationale": "La chronologie situe la réflexion au lieu de redemander son auteur.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "De l’esprit des lois est publié au XVIIIe siècle, avant la Révolution française.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. L’ouvrage paraît en 1748, dans le contexte des Lumières."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://expositions.bnf.fr/montesquieu/de-l-esprit-des-lois/extraits/du-principe-de-la-democratie.htm",
+          "claim": "Datation de l’ouvrage en 1748.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "separation-pouvoirs-montesquieu",
+      "interaction_slug": "separation-pouvoirs-montesquieu-reponse-courte",
+      "interaction_id": "c006510a-bc17-455d-a5fb-7476651a6ef9",
+      "base": {
+        "prompt": "À quel auteur associe-t-on De l’esprit des lois et l’idée de freiner le pouvoir par des contre-pouvoirs ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Montesquieu",
+            "Charles de Montesquieu",
+            "Charles-Louis de Secondat",
+            "Charles Louis de Secondat"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Montesquieu. Il étudie les lois et les régimes politiques pour comprendre les conditions d’un gouvernement modéré."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "B",
+      "rationale": "L’autre œuvre apporte un angle littéraire sur la critique politique, sans répéter le nom de l’auteur.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Dans quel autre livre Montesquieu met-il en scène des voyageurs persans pour porter un regard satirique sur la société française ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Lettres persanes",
+            "Les Lettres persanes"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Les Lettres persanes. Le détour par des regards étrangers permet de questionner les habitudes et le pouvoir."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://gallica.bnf.fr/selections/fr/html/droit-economie/pensee-politique-du-siecle-des-lumieres",
+          "claim": "Lettres persanes : fiction et satire de la France.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Lettres persanes",
+          "Les Lettres persanes"
+        ],
+        "reject": [
+          "Lettres philosophiques",
+          "De l’esprit des lois",
+          "Le Contrat social"
+        ]
+      }
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "separation-pouvoirs-principe",
+      "interaction_slug": "separation-pouvoirs-principe-vf",
+      "interaction_id": "d56a636f-2a4d-43a4-86d7-6e2301dfb067",
+      "base": {
+        "prompt": "Séparer les pouvoirs exige que le Parlement, le Gouvernement et les juges n’aient aucun rapport entre eux.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Les institutions peuvent coopérer et se contrôler ; la séparation recherche un équilibre, pas une isolation complète."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "B",
+      "rationale": "Illustrer l’équilibre par un mécanisme concret au lieu d’une négation absolue.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Aux États-Unis, le président peut opposer son veto à un texte voté par le Congrès : les pouvoirs se contrôlent donc sans être isolés.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. La séparation s’accompagne de contre-pouvoirs ; elle n’interdit pas toute interaction entre institutions."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.usa.gov/branches-of-government",
+          "claim": "Checks and balances et veto présidentiel.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "separation-pouvoirs-principe",
+      "interaction_slug": "separation-pouvoirs-principe-short",
+      "interaction_id": "fc2212f1-4152-4f3a-b2e4-47390dac85b7",
+      "base": {
+        "prompt": "Faire les lois relève du législatif, les mettre en œuvre de l’exécutif. Quelle fonction tranche les litiges selon le droit ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "judiciaire",
+            "la fonction judiciaire",
+            "fonction judiciaire",
+            "le pouvoir judiciaire",
+            "pouvoir judiciaire"
+          ]
+        },
+        "explanation": "La fonction judiciaire. L’indépendance des juges contribue à protéger contre les abus de pouvoir."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "A",
+      "rationale": "Conserver une fonction compréhensible dans la vie quotidienne.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Dans la distinction classique des pouvoirs, comment appelle-t-on celui qui tranche les litiges en appliquant le droit ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "judiciaire",
+            "le pouvoir judiciaire",
+            "pouvoir judiciaire",
+            "fonction judiciaire",
+            "la fonction judiciaire"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Le pouvoir judiciaire. L’indépendance des juges aide à protéger contre les abus."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.usa.gov/branches-of-government",
+          "claim": "Branche judiciaire : interprétation du droit et juridictions.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "judiciaire",
+          "pouvoir judiciaire"
+        ],
+        "reject": [
+          "législatif",
+          "exécutif",
+          "police"
+        ]
+      }
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "separation-pouvoirs-regimes",
+      "interaction_slug": "separation-pouvoirs-regimes-qcm",
+      "interaction_id": "14ac5e90-569b-489c-8e1f-0f28d5ddc901",
+      "base": {
+        "prompt": "Un gouvernement doit conserver la confiance d’une assemblée pour rester en fonction. Quel type de régime cela caractérise-t-il ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Un régime présidentiel"
+            },
+            {
+              "id": "b",
+              "label": "Un régime parlementaire"
+            },
+            {
+              "id": "c",
+              "label": "Une monarchie absolue"
+            },
+            {
+              "id": "d",
+              "label": "Une dictature militaire"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Un régime parlementaire. Le gouvernement y est politiquement responsable devant le Parlement."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "A",
+      "rationale": "La responsabilité constitue un critère utile de comparaison ; les deux autres formats explorent un pays et sa chambre.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Un gouvernement doit conserver la confiance d’une assemblée pour rester en fonction. Quel type de régime cela caractérise-t-il ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Un régime présidentiel"
+            },
+            {
+              "id": "b",
+              "label": "Un régime parlementaire"
+            },
+            {
+              "id": "c",
+              "label": "Une monarchie absolue"
+            },
+            {
+              "id": "d",
+              "label": "Une dictature militaire"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Un régime parlementaire. Le gouvernement y est politiquement responsable devant une assemblée."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10915/",
+          "claim": "Nécessité de la confiance de la Chambre des communes pour le gouvernement britannique.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Présidentiel ne repose pas sur cette responsabilité politique ; monarchie absolue et dictature ne sont pas des régimes de confiance parlementaire."
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "separation-pouvoirs-regimes",
+      "interaction_slug": "separation-pouvoirs-regimes-vrai-faux",
+      "interaction_id": "f24a0699-b086-408d-ad6e-88a1c0492b1b",
+      "base": {
+        "prompt": "Dans un régime parlementaire, un vote prévu par la Constitution peut mettre en cause la responsabilité politique du gouvernement devant le Parlement.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Cette responsabilité est un critère du régime parlementaire ; les procédures précises varient selon les pays."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "B",
+      "rationale": "La forme monarchique ou républicaine est distincte du mode de responsabilité.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Le Royaume-Uni montre qu’un régime parlementaire peut avoir un monarque comme chef de l’État.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le titre du chef de l’État ne suffit pas à définir les relations entre gouvernement et Parlement."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://researchbriefings.files.parliament.uk/documents/LLN-2019-0156/LLN-2019-0156.pdf",
+          "claim": "Prérogatives royales et gouvernement devant disposer de la confiance de la Chambre des communes.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "separation-pouvoirs-regimes",
+      "interaction_slug": "separation-pouvoirs-regimes-reponse-courte",
+      "interaction_id": "63f41796-7d6f-4e99-b86c-2ea01896dc34",
+      "base": {
+        "prompt": "Au Royaume-Uni, le gouvernement doit conserver la confiance de la Chambre des communes. Comment qualifie-t-on ce type de régime ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Régime parlementaire",
+            "un régime parlementaire",
+            "parlementaire",
+            "système parlementaire"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Un régime parlementaire. Le chef de l’État peut être un monarque ou un président : son titre ne suffit pas à définir le régime."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "B",
+      "rationale": "Un choix institutionnel précis remplace la troisième définition de parlementaire.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Au Royaume-Uni, quelle chambre élue doit accorder sa confiance au gouvernement : celle des communes ou celle des lords ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Chambre des communes",
+            "la Chambre des communes",
+            "communes",
+            "les communes",
+            "House of Commons"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "La Chambre des communes. La responsabilité politique du gouvernement se joue devant cette chambre élue."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10915/",
+          "claim": "Confiance de la House of Commons.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Chambre des communes",
+          "House of Commons",
+          "communes"
+        ],
+        "reject": [
+          "Chambre des lords",
+          "House of Lords",
+          "Sénat"
+        ]
+      }
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "service-public-principes",
+      "interaction_slug": "service-public-principes-qcm",
+      "interaction_id": "96be3e98-6733-4e07-a55e-4ab08a997246",
+      "base": {
+        "prompt": "Un service public doit fonctionner régulièrement, selon sa mission et ses horaires. Quel principe répond à cette exigence ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "L’adaptabilité"
+            },
+            {
+              "id": "b",
+              "label": "L’égalité"
+            },
+            {
+              "id": "c",
+              "label": "La continuité"
+            },
+            {
+              "id": "d",
+              "label": "La privatisation"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "La continuité. Elle ne signifie pas que chaque guichet doit ouvrir jour et nuit ; les exigences dépendent du service."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "A",
+      "rationale": "Conserver un exemple concret, sans confondre continuité et ouverture permanente.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Un guichet public doit assurer un fonctionnement régulier selon sa mission et ses horaires. Quel principe est en jeu ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "L’adaptabilité"
+            },
+            {
+              "id": "b",
+              "label": "L’égalité"
+            },
+            {
+              "id": "c",
+              "label": "La continuité"
+            },
+            {
+              "id": "d",
+              "label": "La privatisation"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "La continuité. Elle n’impose pas à tous les guichets d’ouvrir jour et nuit."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.vie-publique.fr/files/rapport/pdf/014000018.pdf",
+          "claim": "Trois principes : continuité, égalité et mutabilité.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Égalité porte sur le traitement des usagers ; adaptabilité sur l’évolution du service ; privatisation ne désigne pas cette obligation."
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "service-public-principes",
+      "interaction_slug": "service-public-principes-vrai-faux",
+      "interaction_id": "f141c65d-1070-4d10-ac6a-0b3dd4e9a9f1",
+      "base": {
+        "prompt": "La continuité fait partie des principes qui guident le fonctionnement des services publics français.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Elle s’articule avec l’égalité et l’adaptabilité, ainsi qu’avec d’autres droits dans les conditions prévues par la loi."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "B",
+      "rationale": "Explorer l’évolution des besoins au lieu de répéter continuité.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Un service public peut adapter son organisation à l’évolution des besoins des usagers.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. L’adaptabilité, aussi appelée mutabilité, fait partie de ses principes de fonctionnement."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://conseil-etat.fr/content/download/184055/file/CE-RA22-WEB%20-%20BD.pdf",
+          "claim": "Adaptation aux besoins, aux progrès techniques et aux circonstances nouvelles.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "service-public-principes",
+      "interaction_slug": "service-public-principes-reponse-courte",
+      "interaction_id": "c132677c-740c-46b3-9566-760a07e2984d",
+      "base": {
+        "prompt": "Un service public organise son fonctionnement pour éviter les interruptions injustifiées. Quel principe cherche-t-il à respecter ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Continuité",
+            "la continuité",
+            "continuité du service public",
+            "principe de continuité"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "La continuité. Selon la mission, cela peut demander une permanence ou simplement le respect des horaires prévus."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "B",
+      "rationale": "Troisième principe complémentaire plutôt qu’une troisième continuité.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel principe demande à un service public de traiter de la même façon les usagers placés dans une situation comparable ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "égalité",
+            "l’égalité",
+            "égalité de traitement",
+            "l’égalité de traitement",
+            "principe d’égalité"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "L’égalité de traitement. Des différences peuvent être justifiées par des situations différentes ou par l’intérêt général."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.vie-publique.fr/files/rapport/pdf/014000018.pdf",
+          "claim": "Égalité d’accès et de traitement.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "La source vérifie le principe ; étayer précisément les conditions juridiques des différences de traitement avant validation."
+      ],
+      "status": "A_ARBITRER",
+      "grading_examples": {
+        "accept": [
+          "égalité",
+          "égalité de traitement"
+        ],
+        "reject": [
+          "continuité",
+          "gratuité",
+          "uniformité"
+        ]
+      }
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "union-europeenne-commission-parlement-conseil",
+      "interaction_slug": "union-europeenne-commission-parlement-conseil-qcm",
+      "interaction_id": "e12e0eca-2f2d-452e-96c2-ddad311d7394",
+      "base": {
+        "prompt": "Dans l’Union européenne, qui présente généralement les propositions de législation ensuite examinées par le Parlement et le Conseil ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le Conseil européen"
+            },
+            {
+              "id": "b",
+              "label": "La Banque centrale européenne"
+            },
+            {
+              "id": "c",
+              "label": "La Cour de justice de l’Union européenne"
+            },
+            {
+              "id": "d",
+              "label": "La Commission européenne"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "La Commission européenne. Le Parlement représente les citoyens ; le Conseil de l’Union européenne réunit les ministres des États membres."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "B",
+      "rationale": "L’initiative de la Commission est déjà couverte ; distinguer les institutions souvent confondues.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quelle institution réunit les ministres des États membres pour négocier les lois de l’Union avec le Parlement européen ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le Conseil européen"
+            },
+            {
+              "id": "b",
+              "label": "La Commission européenne"
+            },
+            {
+              "id": "c",
+              "label": "Le Conseil de l’Europe"
+            },
+            {
+              "id": "d",
+              "label": "Le Conseil de l’Union européenne"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "Le Conseil de l’Union européenne. Sa composition ministérielle varie selon le sujet traité."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.consilium.europa.eu/fr/council-eu/what-the-council-does/",
+          "claim": "Conseil de l’UE : ministres, négociation et adoption avec le Parlement.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Conseil européen réunit les dirigeants ; Commission propose ; Conseil de l’Europe est une organisation distincte de l’UE."
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "union-europeenne-commission-parlement-conseil",
+      "interaction_slug": "union-europeenne-commission-parlement-conseil-vrai-faux",
+      "interaction_id": "556db28f-4125-4699-a8f5-6120bd316afb",
+      "base": {
+        "prompt": "La Commission peut proposer une loi européenne sans être l’institution qui l’adopte seule.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Dans la procédure ordinaire, le Parlement européen et le Conseil de l’Union européenne adoptent ensemble le texte."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "B",
+      "rationale": "Explorer le rôle du sommet des dirigeants plutôt que répéter l’initiative législative.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Le Conseil européen fixe les grandes orientations de l’Union, mais ne négocie ni n’adopte lui-même ses lois.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Il réunit les dirigeants des États membres ; il est distinct du Conseil de l’Union européenne."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.consilium.europa.eu/fr/european-council/how-the-european-council-works/",
+          "claim": "Orientations générales ; pas de négociation ni adoption des textes législatifs.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "union-europeenne-commission-parlement-conseil",
+      "interaction_slug": "union-europeenne-commission-parlement-conseil-reponse-courte",
+      "interaction_id": "bd74917f-2e35-4894-9c7e-ee8e901999fb",
+      "base": {
+        "prompt": "Le Conseil européen fixe les grandes orientations. Quelle institution détient généralement l’initiative des nouveaux textes législatifs de l’Union ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Commission européenne",
+            "la Commission européenne",
+            "Commission",
+            "la Commission"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "La Commission européenne. Le Conseil européen, composé des chefs d’État ou de gouvernement, est distinct du Conseil de l’Union européenne."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "B",
+      "rationale": "Le budget complète les rôles législatifs sans redemander Commission.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Avec le Conseil de l’Union européenne, quelle assemblée élue adopte le budget annuel de l’Union ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Parlement européen",
+            "le Parlement européen"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Le Parlement européen. L’adoption du budget est partagée entre ces deux institutions."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.consilium.europa.eu/fr/council-eu/what-the-council-does/",
+          "claim": "Adoption du budget annuel avec le Parlement européen.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Parlement européen"
+        ],
+        "reject": [
+          "Commission européenne",
+          "Conseil européen",
+          "Parlement français"
+        ]
+      }
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "actions-obligations-differences",
+      "interaction_slug": "actions-obligations-differences-qcm",
+      "interaction_id": "6f5759db-5654-4d38-b557-6933c5adc1bf",
+      "base": {
+        "prompt": "Quand vous achetez une action d’une entreprise, que possédez-vous ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Une somme prêtée à l’entreprise"
+            },
+            {
+              "id": "b",
+              "label": "Une part de ses dettes"
+            },
+            {
+              "id": "c",
+              "label": "Une part de son capital"
+            },
+            {
+              "id": "d",
+              "label": "Un remboursement garanti par l’État"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Vous détenez une petite part de l’entreprise. Sa valeur peut monter ou baisser, sans gain garanti."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "A",
+      "rationale": "Conserver une distinction utile au quotidien ; les obligations sont réservées à la réponse libre.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quand vous achetez une action d’une entreprise, que détenez-vous ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Une somme prêtée à l’entreprise"
+            },
+            {
+              "id": "b",
+              "label": "Une part de ses dettes"
+            },
+            {
+              "id": "c",
+              "label": "Une part de son capital"
+            },
+            {
+              "id": "d",
+              "label": "Un remboursement garanti par l’État"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Une part de son capital. Vous devenez actionnaire, avec un risque de perte et sans gain garanti."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.amf-france.org/fr/espace-epargnants/comprendre-les-produits-financiers/actions-obligations/actions/investir-en-actions-cotees-en-bourse",
+          "claim": "Action : acquisition d’une part du capital.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Prêt et dette correspondent à la relation de créancier ; l’État ne garantit pas le remboursement d’une action."
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "actions-obligations-differences",
+      "interaction_slug": "actions-obligations-differences-reponse-courte",
+      "interaction_id": "44411766-102e-4a07-890e-460a9d5ab6fb",
+      "base": {
+        "prompt": "Quel titre financier correspond à un prêt consenti à une entreprise ou à un État ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "obligation",
+            "une obligation",
+            "titre obligataire",
+            "un titre obligataire"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "C’est une obligation. Contrairement à une action, elle ne donne pas de part de propriété dans l’émetteur."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "A",
+      "rationale": "Conserver la différence capital/dette, sans présenter le remboursement comme garanti.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel titre financier représente un prêt accordé à une entreprise ou à un État ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "obligation",
+            "une obligation",
+            "titre obligataire",
+            "un titre obligataire"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Une obligation. Son détenteur est créancier de l’émetteur, avec notamment un risque de défaut."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.amf-france.org/sites/institutionnel/files/private/2023-12/2023_investir_en_obligations.pdf",
+          "claim": "Obligation : fraction d’un emprunt, prêt consenti à l’émetteur.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "obligation",
+          "titre obligataire"
+        ],
+        "reject": [
+          "action",
+          "dividende",
+          "capital"
+        ]
+      }
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "asymetrie-information-marches",
+      "interaction_slug": "asymetrie-information-marches-qcm",
+      "interaction_id": "97104020-af1c-4cb9-aa35-22c8886fa012",
+      "base": {
+        "prompt": "Vous achetez une voiture d’occasion. Quel cas vous désavantage parce que le vendeur en sait plus que vous ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Il connaît une panne qu’il ne vous révèle pas"
+            },
+            {
+              "id": "b",
+              "label": "Il vous transmet l’historique complet du véhicule"
+            },
+            {
+              "id": "c",
+              "label": "Vous consultez tous les deux le même contrôle technique"
+            },
+            {
+              "id": "d",
+              "label": "Vous comparez les prix de plusieurs voitures"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Si le vendeur connaît une panne cachée et ne vous la dit pas, il possède une information importante que vous n’avez pas."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "A",
+      "rationale": "Une voiture d’occasion rend la notion accessible sans définition scolaire.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Vous achetez une voiture d’occasion. Dans quel cas le vendeur dispose-t-il d’une information importante que vous n’avez pas ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Il connaît une panne qu’il vous cache"
+            },
+            {
+              "id": "b",
+              "label": "Il vous remet l’historique complet des réparations"
+            },
+            {
+              "id": "c",
+              "label": "Vous lisez ensemble le même contrôle technique"
+            },
+            {
+              "id": "d",
+              "label": "Vous comparez tous deux les mêmes annonces"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Il connaît une panne cachée. Ce décalage d’information peut fausser la décision de l’acheteur."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2001/akerlof/article/?source=post_page---------------------------",
+          "claim": "Akerlof : marché des voitures d’occasion et information asymétrique.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Les autres situations donnent une information commune ou vérifiable, sans décalage indiqué."
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "asymetrie-information-marches",
+      "interaction_slug": "asymetrie-information-marches-vf",
+      "interaction_id": "dc692157-beef-475d-bcda-96006f437708",
+      "base": {
+        "prompt": "Un vendeur peut réduire les doutes d’un acheteur en lui fournissant des informations vérifiables.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Historique d’entretien, garanties et contrôles permettent de limiter certaines différences d’information."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Conserver un mécanisme exigeant, expliqué par ses conséquences plutôt qu’un nom seul.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Si les acheteurs ne distinguent pas les bonnes voitures d’occasion des mauvaises et n’offrent qu’un prix moyen, certains vendeurs de bonnes voitures peuvent quitter le marché.",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Une information insuffisante peut écarter les meilleures offres : c’est un mécanisme de sélection adverse."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2001/akerlof/article/?source=post_page---------------------------",
+          "claim": "Incertitude sur la qualité et rétrécissement possible du marché des voitures d’occasion.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "asymetrie-information-marches",
+      "interaction_slug": "asymetrie-information-marches-reponse-courte",
+      "interaction_id": "23fdca14-4aa1-4a71-8bfd-c1e4448cb8b0",
+      "base": {
+        "prompt": "Quand un vendeur connaît des informations importantes que l’acheteur ignore, comment appelle-t-on cette situation ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "asymétrie d’information",
+            "une asymétrie d’information",
+            "asymetrie d information",
+            "asymétrie des informations"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "C’est une asymétrie d’information : les deux parties ne disposent pas des mêmes éléments pour décider."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Un repère de découverte complète le cas concret et son mécanisme, au lieu de redemander asymétrie.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel économiste a rendu célèbre le problème des voitures d’occasion de mauvaise qualité dans son article The Market for “Lemons” ?",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "George Akerlof",
+            "George A. Akerlof",
+            "Akerlof"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "George Akerlof. Son exemple montre comment une qualité mal connue de l’acheteur peut perturber le marché."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2001/akerlof/article/?source=post_page---------------------------",
+          "claim": "Récit d’Akerlof sur son article The Market for Lemons.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Akerlof",
+          "George Akerlof"
+        ],
+        "reject": [
+          "Stiglitz",
+          "Spence",
+          "Adam Smith"
+        ]
+      }
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "avantage-comparatif-specialisation",
+      "interaction_slug": "avantage-comparatif-specialisation-vrai-faux",
+      "interaction_id": "0d5c85ff-d0b1-49aa-af9d-8bcb53b279c0",
+      "base": {
+        "prompt": "Un pays plus productif dans tous les domaines possède forcément l’avantage comparatif dans tous les produits.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. L’avantage comparatif dépend de ce qu’il faut sacrifier pour produire chaque bien, pas seulement de la productivité absolue."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "C",
+      "rationale": "Garder la distinction économique, sans confondre productivité absolue et avantage comparatif.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Être plus productif qu’un partenaire dans deux activités ne suffit pas à avoir l’avantage comparatif dans les deux.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Il faut comparer ce que chaque production fait sacrifier dans l’autre activité : le coût relatif compte."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.elibrary.imf.org/view/journals/001/2021/074/article-A001-en.xml",
+          "claim": "Ricardo : productivité relative et coût d’opportunité plus faible.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "avantage-comparatif-specialisation",
+      "interaction_slug": "avantage-comparatif-specialisation-reponse-courte",
+      "interaction_id": "d75c0239-5e59-4057-b189-f053292352ff",
+      "base": {
+        "prompt": "Comment appelle-t-on l’avantage d’un pays qui produit un bien en renonçant à moins d’autres biens que son partenaire ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "avantage comparatif",
+            "un avantage comparatif",
+            "l’avantage comparatif"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "C’est l’avantage comparatif : on compare les coûts relatifs, plutôt que la seule quantité produite."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Le nom d’un penseur complète le mécanisme plutôt qu’en redemander le terme.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel économiste classique est associé à la théorie des avantages comparatifs, illustrée par le commerce entre pays ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "David Ricardo",
+            "Ricardo"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "David Ricardo. La spécialisation dépend des coûts relatifs, pas seulement du fait d’être le meilleur en quantité produite."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.citeco.fr/avantage-comparatif",
+          "claim": "Théorie des avantages comparatifs de Ricardo.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Ricardo",
+          "David Ricardo"
+        ],
+        "reject": [
+          "Adam Smith",
+          "Karl Marx",
+          "John Maynard Keynes"
+        ]
+      }
+    }
+  ]
+}

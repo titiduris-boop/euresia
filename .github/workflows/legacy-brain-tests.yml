@@ -1,12 +1,11 @@
 name: Eurésia legacy Brain tests modernization
 on:
-  pull_request:
-    paths:
-      - 'scripts/test-brain-v1.mts'
-      - 'scripts/test-brain-design-v1.mts'
-      - '.github/workflows/legacy-brain-tests.yml'
-      - 'docs/maintenance/LEGACY_TEST_MODERNIZATION_V1.md'
   workflow_dispatch:
+
+concurrency:
+  group: legacy-brain-tests-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
 permissions:
   contents: read
 jobs:

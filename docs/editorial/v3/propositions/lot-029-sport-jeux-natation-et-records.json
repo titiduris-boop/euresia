@@ -1,0 +1,1983 @@
+{
+  "schema_version": "v3-editorial-batch-1",
+  "status": "EDITORIAL_DRAFT_NOT_FOR_IMPORT",
+  "source_release": "culture-g-v2-f67f6a8af8591ee4",
+  "entries": [
+    {
+      "domain": "Sport",
+      "node_slug": "jeux-olympiques-histoire-symboles",
+      "interaction_slug": "jeux-olympiques-histoire-symboles-vrai-faux",
+      "interaction_id": "cf045a0e-00f6-43d0-a462-6c15b5b6c337",
+      "base": {
+        "prompt": "Sur le drapeau olympique, chaque couleur d’anneau correspond officiellement à un continent précis.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Aucune couleur n’est officiellement attribuée à un continent en particulier."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "L’aspect graphique complète la signification du pilote, sans répéter l’absence de continent par couleur.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Le fond blanc fait partie des six couleurs du drapeau olympique, avec les cinq couleurs des anneaux.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Bleu, jaune, noir, vert et rouge s’ajoutent au blanc du fond."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.olympics.com/ioc/olympic-rings",
+          "claim": "Version couleur : cinq anneaux et fond blanc.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "jeux-olympiques-histoire-symboles",
+      "interaction_slug": "jeux-olympiques-histoire-symboles-reponse-courte",
+      "interaction_id": "f98256c8-7638-45d1-b7d9-dc1e36f6b331",
+      "base": {
+        "prompt": "Combien d’anneaux entrelacés figurent sur le drapeau olympique ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "5",
+            "cinq",
+            "5 anneaux",
+            "cinq anneaux"
+          ],
+          "answer_kind": "number"
+        },
+        "explanation": "Cinq anneaux entrelacés représentent la rencontre des athlètes du monde entier."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "Le créateur complète le sens et les couleurs, au lieu de recompter les cinq anneaux donnés dans l’énoncé.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel fondateur du mouvement olympique moderne a dessiné les anneaux olympiques ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Pierre de Coubertin",
+            "Coubertin",
+            "de Coubertin",
+            "baron Pierre de Coubertin"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Pierre de Coubertin. Le dessin a été présenté publiquement en 1913."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.olympics.com/ioc/olympic-rings",
+          "claim": "Conception par Coubertin et présentation en 1913.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Coubertin",
+          "Pierre de Coubertin"
+        ],
+        "reject": [
+          "Jigoro Kano",
+          "Henri Desgrange",
+          "Ludwig Guttmann"
+        ]
+      }
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "judo-kano-education-sport-moderne",
+      "interaction_slug": "judo-kano-education-sport-moderne-qcm",
+      "interaction_id": "a94ae570-751e-4067-b3f2-6373917eded0",
+      "base": {
+        "prompt": "Pourquoi Jigoro Kano a-t-il créé le judo à la fin du XIXe siècle ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Pour éduquer le corps, l’esprit et le caractère"
+            },
+            {
+              "id": "b",
+              "label": "Pour remplacer toutes les épreuves d’athlétisme"
+            },
+            {
+              "id": "c",
+              "label": "Pour inventer une nouvelle forme de sumo"
+            },
+            {
+              "id": "d",
+              "label": "Pour entraîner exclusivement les soldats"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Kano voyait le judo comme une méthode d’éducation du corps et de l’esprit, et pas seulement comme un sport de combat."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "Conserver la portée éducative avec distracteurs décrivant des finalités différentes.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quel projet Jigoro Kano associait-il à la création du judo ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Une éducation physique, intellectuelle et morale"
+            },
+            {
+              "id": "b",
+              "label": "Une préparation exclusivement militaire"
+            },
+            {
+              "id": "c",
+              "label": "Un spectacle sans apprentissage technique"
+            },
+            {
+              "id": "d",
+              "label": "Une méthode réservée au seul entraînement des boxeurs"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Une éducation physique, intellectuelle et morale. Kano ne réduisait pas le judo à gagner un combat."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.ijf.org/history",
+          "claim": "Création en 1882 comme méthode éducative.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Les trois autres finalités excluent ou remplacent le projet d’éducation décrit par Kano."
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "judo-kano-education-sport-moderne",
+      "interaction_slug": "judo-kano-education-sport-moderne-vf",
+      "interaction_id": "80094fee-ead8-4f23-8aa0-905e8d447f36",
+      "base": {
+        "prompt": "À l’origine, le judo devait seulement apprendre aux pratiquants à se battre.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Pour Jigoro Kano, le judo devait aussi contribuer à l’éducation du corps et du caractère."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "Le passage au sport olympique complète la philosophie et le lieu d’enseignement.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Le judo est devenu une discipline olympique lors des Jeux de Tokyo en 1964.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Son entrée aux Jeux intervient dans le pays où il a été fondé."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.ijf.org/history",
+          "claim": "Début olympique à Tokyo 1964.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "judo-kano-education-sport-moderne",
+      "interaction_slug": "judo-kano-education-sport-moderne-short",
+      "interaction_id": "1b19e5d4-8280-4041-b458-1670461d4cd7",
+      "base": {
+        "prompt": "Quel Japonais a fondé le judo moderne ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Jigoro Kano",
+            "Kano Jigoro",
+            "Jigorō Kanō",
+            "Kano"
+          ]
+        },
+        "explanation": "Jigoro Kano a créé le Kodokan en 1882 et posé les bases du judo moderne."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "Le centre historique remplace le nom de Kano déjà donné dans le QCM.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel nom porte l’école de judo fondée par Jigoro Kano en 1882 ?",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Kodokan",
+            "le Kodokan",
+            "Kōdōkan"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Le Kodokan. Kano en a fait le centre de développement de sa méthode."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.ijf.org/history/judo-what-is-it-all-about",
+          "claim": "Conférence de Kano : création de son école Kodokan en 1882.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Kodokan",
+          "Kōdōkan"
+        ],
+        "reject": [
+          "Kukkiwon",
+          "Shaolin",
+          "Aikikai"
+        ]
+      }
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "maillot-jaune-tour-france",
+      "interaction_slug": "maillot-jaune-1919-vf",
+      "interaction_id": "ceca7517-919a-464e-bfde-9b0d6d916757",
+      "base": {
+        "prompt": "Le maillot jaune a fait son apparition sur le Tour de France en 1919.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Eugène Christophe a porté le premier maillot jaune en juillet 1919."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "A",
+      "rationale": "Conserver l’apparition historique plutôt que redemander sa fonction déjà traitée dans le pilote.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Le maillot jaune apparaît sur le Tour de France en 1919, après l’interruption de la course pendant la Première Guerre mondiale.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Il devient un signe immédiatement visible du leader du classement général."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.letour.fr/en/news/2019/life-in-yellow/1275993",
+          "claim": "Reprise de 1919 et premier maillot jaune.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "maillot-jaune-tour-france",
+      "interaction_slug": "maillot-jaune-premier-porteur-short",
+      "interaction_id": "1ecfde51-7e2f-46f7-955c-00620212b2e4",
+      "base": {
+        "prompt": "Quel coureur a porté le tout premier maillot jaune du Tour de France en 1919 ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "eugène christophe",
+            "christophe",
+            "eugene christophe"
+          ]
+        },
+        "explanation": "C’était Eugène Christophe, premier porteur de ce maillot en juillet 1919."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "A",
+      "rationale": "Conserver un personnage du patrimoine cycliste, avec niveau avancé plutôt que Découverte.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel coureur a été le premier à porter le maillot jaune du Tour de France, en 1919 ?",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Eugène Christophe",
+            "Eugene Christophe",
+            "Christophe"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Eugène Christophe. Il reçoit le maillot au départ de l’étape Grenoble–Genève en juillet 1919."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.letour.fr/en/news/2019/life-in-yellow/1275993",
+          "claim": "Eugène Christophe premier porteur, étape Grenoble–Genève.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Eugène Christophe",
+          "Christophe"
+        ],
+        "reject": [
+          "Eugène",
+          "Henri Desgrange",
+          "Eddy Merckx"
+        ]
+      }
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "marathon-distance-42195",
+      "interaction_slug": "marathon-1896-distance-vf",
+      "interaction_id": "b2d50cc3-387f-42db-9377-08f4abaf41f4",
+      "base": {
+        "prompt": "Aux premiers Jeux olympiques modernes de 1896, le marathon mesurait déjà exactement 42,195 kilomètres.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Le parcours d’Athènes en 1896 mesurait environ 40 kilomètres. La distance actuelle a été fixée plus tard."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "A",
+      "rationale": "Conserver une différence historique avec la mesure officielle du pilote.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Le marathon des Jeux d’Athènes de 1896 mesurait déjà exactement 42,195 kilomètres.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Il mesurait environ 40 kilomètres ; la distance actuelle s’est imposée plus tard."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://atletismosudamericano.org/maraton/en/the-distance/",
+          "claim": "Tableau des distances olympiques : Athènes 1896, 40 km.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "marathon-distance-42195",
+      "interaction_slug": "marathon-km-short",
+      "interaction_id": "4a47961b-8cd9-4d3f-87d9-63fbbd46de0e",
+      "base": {
+        "prompt": "Un marathon mesure exactement combien de kilomètres ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "42,195",
+            "42.195",
+            "42,195 km",
+            "42.195 km",
+            "42 kilomètres et 195 mètres"
+          ]
+        },
+        "explanation": "42,195 kilomètres : la distance officielle dépasse donc légèrement 42 kilomètres."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "Le lieu historique remplace une seconde demande de la distance déjà testée.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Dans quelle ville les Jeux de 1908 ont-ils donné au marathon la longueur de 42,195 km qui servira ensuite de référence ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Londres",
+            "London"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Londres. Le parcours de 1908 est à l’origine de la distance ensuite adoptée comme standard."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://worldathletics.org/competitions/olympic-games/la28/news/article/london-2012-event-report-womens-marathon",
+          "claim": "Origine de la distance dans le parcours de Londres 1908.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Londres",
+          "London"
+        ],
+        "reject": [
+          "Athènes",
+          "Paris",
+          "Boston"
+        ]
+      }
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "natation-nages-reglementation",
+      "interaction_slug": "natation-nages-reglementation-qcm",
+      "interaction_id": "a6dad3ab-19a3-4174-92c9-25547ffd52b5",
+      "base": {
+        "prompt": "En compétition de nage libre, quelle nage les sportifs choisissent-ils le plus souvent ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le crawl"
+            },
+            {
+              "id": "b",
+              "label": "La brasse"
+            },
+            {
+              "id": "c",
+              "label": "Le papillon"
+            },
+            {
+              "id": "d",
+              "label": "Le dos"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Le crawl est généralement le plus rapide. En nage libre, les nageurs ne sont pas obligés de le choisir."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "Une règle claire remplace la simple fréquence d’usage, avec périmètre hors quatre nages.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Dans une épreuve de nage libre seule, quelle proposition décrit correctement la règle ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le nageur peut choisir son style de nage"
+            },
+            {
+              "id": "b",
+              "label": "Le crawl est imposé du départ à l’arrivée"
+            },
+            {
+              "id": "c",
+              "label": "La brasse est la seule nage autorisée"
+            },
+            {
+              "id": "d",
+              "label": "Le nageur doit changer de nage à chaque longueur"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Le nageur choisit son style. Le crawl est le plus couramment utilisé pour sa vitesse."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.ffnatation.fr/sites/default/files/2026-05/FFN-WA-SW-V_2026-02-18%20edffn%20260518.pdf",
+          "claim": "Article 5.1 : choix du style en nage libre.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Les trois autres propositions imposent un style ou une alternance non exigés dans cette épreuve."
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "natation-nages-reglementation",
+      "interaction_slug": "natation-nages-reglementation-vrai-faux",
+      "interaction_id": "faf3bf66-9c31-4654-bb26-7f92058aff5b",
+      "base": {
+        "prompt": "Dans une course de nage libre, utiliser le crawl est toujours obligatoire.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Le crawl est le plus courant, mais la nage libre permet de choisir sa nage, sous réserve des règles de l’épreuve."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "Conserver la nuance spécifique du quatre nages, distincte du choix libre d’une course seule.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Dans la partie nage libre d’un quatre nages, le nageur peut choisir de refaire le dos, la brasse ou le papillon.",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Cette partie doit être nagée dans un style autre que ces trois nages."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.ffnatation.fr/sites/default/files/2026-05/FFN-WA-SW-V_2026-02-18%20edffn%20260518.pdf",
+          "claim": "Article 5.1 : exclusion des trois autres styles dans la partie nage libre du quatre nages.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "natation-nages-reglementation",
+      "interaction_slug": "natation-nages-reglementation-reponse-courte",
+      "interaction_id": "5c1fff1c-f610-448e-b017-eef0281b7ec2",
+      "base": {
+        "prompt": "Quelle nage voit-on le plus souvent lors des courses de nage libre ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Crawl",
+            "le crawl",
+            "nage crawl"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Le crawl domine les épreuves de nage libre grâce à son efficacité, sans être obligatoire dans toutes les courses."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "Une règle visible lors des coulées remplace la troisième réponse crawl.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Selon le règlement FFN 2026 de nage libre, après le départ ou un virage, à quelle distance maximale en mètres la tête doit-elle avoir coupé la surface ?",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "15",
+            "15 m",
+            "15 mètres",
+            "quinze",
+            "quinze mètres"
+          ],
+          "answer_kind": "number"
+        },
+        "explanation": "15 mètres. L’immersion au départ et après chaque virage est limitée par cette marque."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.ffnatation.fr/sites/default/files/2026-05/FFN-WA-SW-V_2026-02-18%20edffn%20260518.pdf",
+          "claim": "Article 5.3 : tête à la surface au plus tard à la marque des 15 mètres.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "15",
+          "quinze mètres"
+        ],
+        "reject": [
+          "10",
+          "25",
+          "15 secondes"
+        ]
+      }
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "origines-jeux-paralympiques-stoke-mandeville-rome",
+      "interaction_slug": "origines-jeux-paralympiques-stoke-mandeville-rome-qcm",
+      "interaction_id": "02c9ce13-1ca7-4537-a9d3-27ec3ea9a4e0",
+      "base": {
+        "prompt": "Dans quelle ville ont eu lieu les premiers Jeux paralympiques en 1960 ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Stoke Mandeville en 1948"
+            },
+            {
+              "id": "b",
+              "label": "Rome en 1960"
+            },
+            {
+              "id": "c",
+              "label": "Tokyo en 1964"
+            },
+            {
+              "id": "d",
+              "label": "Toronto en 1976"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Les premiers Jeux paralympiques se sont tenus à Rome en 1960. Les compétitions de Stoke Mandeville avaient ouvert la voie."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "Retirer les dates données dans les options et conserver quatre villes hôtes plausibles.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quelle ville a accueilli en 1960 l’édition reconnue comme les premiers Jeux paralympiques ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Londres"
+            },
+            {
+              "id": "b",
+              "label": "Rome"
+            },
+            {
+              "id": "c",
+              "label": "Tokyo"
+            },
+            {
+              "id": "d",
+              "label": "Toronto"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Rome. Les compétitions de Stoke Mandeville avaient ouvert la voie à cette édition."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.paralympic.org/ipc/history",
+          "claim": "Premiers Jeux paralympiques à Rome en 1960.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Trois autres villes liées à l’histoire olympique ou paralympique, sans première édition de 1960."
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "origines-jeux-paralympiques-stoke-mandeville-rome",
+      "interaction_slug": "origines-jeux-paralympiques-stoke-mandeville-rome-vf",
+      "interaction_id": "67656f79-4262-47c3-b620-40b447a9871e",
+      "base": {
+        "prompt": "Les compétitions sportives de Stoke Mandeville ont précédé la naissance des Jeux paralympiques.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les premiers Jeux de Stoke Mandeville ont eu lieu en 1948, avant les premiers Jeux paralympiques de Rome en 1960."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "Explorer le contexte médical et sportif plutôt que redonner seulement la chronologie.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Le mouvement paralympique s’est notamment développé à partir du sport utilisé pour la rééducation à l’hôpital de Stoke Mandeville.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Ludwig Guttmann y organise en 1948 une compétition pour des athlètes en fauteuil."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.paralympic.org/ipc/history",
+          "claim": "Centre de lésions médullaires et transition vers compétition.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "origines-jeux-paralympiques-stoke-mandeville-rome",
+      "interaction_slug": "origines-jeux-paralympiques-stoke-mandeville-rome-short",
+      "interaction_id": "d4c9662e-ca5a-4e19-a5a1-c27bf3f47f9b",
+      "base": {
+        "prompt": "Dans quelle ville se sont déroulés les premiers Jeux paralympiques, en 1960 ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Rome",
+            "à Rome",
+            "rome",
+            "Rome en Italie"
+          ]
+        },
+        "explanation": "C’est à Rome, en Italie, qu’a eu lieu la première édition des Jeux paralympiques."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "La discipline de départ remplace une deuxième demande de Rome.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel sport les participants ont-ils pratiqué lors des premiers Jeux de Stoke Mandeville, en 1948 ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "tir à l’arc",
+            "le tir à l’arc",
+            "tir a l arc",
+            "archerie",
+            "archery"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Le tir à l’arc. Seize anciens militaires blessés, hommes et femmes, participent à cette première compétition."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.paralympic.org/ipc/history",
+          "claim": "Première compétition de 1948 : archery.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "tir à l’arc",
+          "archerie"
+        ],
+        "reject": [
+          "basket en fauteuil",
+          "natation",
+          "athlétisme"
+        ]
+      }
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "paralympiques-origines-classification",
+      "interaction_slug": "paralympiques-origines-classification-qcm",
+      "interaction_id": "940a1824-733a-49d1-8fb5-5581aac879fb",
+      "base": {
+        "prompt": "Aux Jeux paralympiques, comment organise-t-on les catégories pour rendre la compétition plus équitable ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Selon l’ordre d’inscription des athlètes"
+            },
+            {
+              "id": "b",
+              "label": "Grâce à une classification propre à chaque sport"
+            },
+            {
+              "id": "c",
+              "label": "Par un tirage au sort indépendant du sport"
+            },
+            {
+              "id": "d",
+              "label": "Uniquement selon la nationalité"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "La classification sportive prend en compte l’incidence du handicap dans chaque discipline, afin de rapprocher les conditions de compétition."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "Expliquer l’intérêt de la classification au lieu de seulement demander son nom.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Pourquoi la classification paralympique doit-elle tenir compte du sport pratiqué ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Un même handicap n’a pas le même effet dans chaque discipline"
+            },
+            {
+              "id": "b",
+              "label": "La nationalité doit déterminer les catégories"
+            },
+            {
+              "id": "c",
+              "label": "Le classement doit changer après chaque victoire"
+            },
+            {
+              "id": "d",
+              "label": "Tous les sports utilisent les mêmes gestes"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Un même handicap peut avoir des effets différents selon la discipline. La classification recherche des conditions de compétition équitables."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.paralympic.org/classification/history",
+          "claim": "Classification propre au sport, effets différents d’une déficience.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Nationalité et victoire ne définissent pas les classes ; les gestes varient selon le sport."
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "paralympiques-origines-classification",
+      "interaction_slug": "paralympiques-origines-classification-vrai-faux",
+      "interaction_id": "9f55d557-d218-4e75-9bc8-709ad13fed1e",
+      "base": {
+        "prompt": "Aux Jeux paralympiques, les catégories cherchent à réduire l’influence du handicap sur le résultat sportif.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. La classification suit des critères spécifiques à chaque discipline pour favoriser une compétition équitable."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "Distinguer incidence du handicap et niveau acquis par l’entraînement.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Un athlète paralympique qui progresse grâce à l’entraînement doit automatiquement changer de classe pour affronter des adversaires moins limités.",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. La classification n’est pas un classement de niveau sportif ; elle ne pénalise pas ainsi l’amélioration de la performance."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.paralympic.org/classification/history",
+          "claim": "Une progression par entraînement ne provoque pas un changement vers une classe moins limitée.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "paralympiques-origines-classification",
+      "interaction_slug": "paralympiques-origines-classification-reponse-courte",
+      "interaction_id": "8faa1a0d-fa17-41d8-ad87-d3575add1248",
+      "base": {
+        "prompt": "Comment appelle-t-on le système qui répartit les athlètes en catégories aux Jeux paralympiques ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Classification sportive",
+            "la classification sportive",
+            "classification",
+            "le système de classification sportive"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "C’est la classification sportive. Elle repose sur les conséquences du handicap dans le sport pratiqué."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "A",
+      "rationale": "Conserver le terme transversal, après deux angles de mécanisme distincts.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Comment s’appelle le système qui répartit les sportifs paralympiques en classes selon les critères de leur discipline ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "classification",
+            "classification sportive",
+            "la classification sportive",
+            "système de classification sportive"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "La classification sportive. Elle se distingue d’un classement des meilleurs résultats ou des médailles."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.paralympic.org/classification/history",
+          "claim": "Systèmes de classification sportive.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "classification",
+          "classification sportive"
+        ],
+        "reject": [
+          "classement",
+          "palmarès",
+          "handicap de points"
+        ]
+      }
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "participation-femmes-jeux-olympiques-paris-1900",
+      "interaction_slug": "participation-femmes-jeux-olympiques-paris-1900-qcm",
+      "interaction_id": "1287fbbb-432a-4cdb-8816-2ac00a0ad945",
+      "base": {
+        "prompt": "Lors de quels Jeux olympiques modernes les femmes ont-elles participé pour la première fois ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Athènes en 1896"
+            },
+            {
+              "id": "b",
+              "label": "Paris en 1900"
+            },
+            {
+              "id": "c",
+              "label": "Londres en 1908"
+            },
+            {
+              "id": "d",
+              "label": "Anvers en 1920"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "C’était aux Jeux de Paris en 1900. Les femmes ne participaient pas encore à ceux d’Athènes en 1896."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "Le pilote traite déjà la date de première participation ; explorer les disciplines plutôt que refaire 1900.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quel duo de disciplines a permis des compétitions féminines individuelles aux Jeux de Paris en 1900 ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Tennis et golf"
+            },
+            {
+              "id": "b",
+              "label": "Boxe et lutte"
+            },
+            {
+              "id": "c",
+              "label": "Basket et handball"
+            },
+            {
+              "id": "d",
+              "label": "Athlétisme et natation"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Tennis et golf. La participation féminine était encore très limitée à cette époque."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://library.olympics.com/Default/Portal/basicfilesdownload.ashx?itemGuid=2ECE9BE9-EA5F-4F0F-97DF-84C75B6BC60A",
+          "claim": "Présence féminine en tennis, golf, voile et croquet en 1900.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Les trois autres paires ne proposaient pas de compétitions féminines individuelles lors de ces Jeux."
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "participation-femmes-jeux-olympiques-paris-1900",
+      "interaction_slug": "participation-femmes-jeux-olympiques-paris-1900-short",
+      "interaction_id": "7c33ff2d-9cd6-4927-800a-7d0c01e2bd7e",
+      "base": {
+        "prompt": "En quelle année les femmes ont-elles participé pour la première fois aux Jeux olympiques modernes ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "1900",
+            "en 1900",
+            "mille neuf cents"
+          ]
+        },
+        "explanation": "En 1900, aux Jeux de Paris. Leur présence dans les compétitions olympiques s’est ensuite élargie progressivement."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "Une pionnière complète date et disciplines, sans la désigner comme première femme championne toutes épreuves confondues.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quelle joueuse de tennis britannique remporte à Paris en 1900 le premier titre olympique féminin individuel ?",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Charlotte Cooper",
+            "Cooper",
+            "Charlotte Cooper Sterry",
+            "Charlotte Sterry"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Charlotte Cooper. Le mot « individuel » compte : des femmes ont aussi participé à des équipages mixtes."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.itftennis.com/media/12858/paris-2024-olympic-tennis-event-tournament-preview.pdf",
+          "claim": "Charlotte Cooper : premier titre féminin individuel, tennis Paris 1900.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Charlotte Cooper",
+          "Cooper",
+          "Charlotte Sterry"
+        ],
+        "reject": [
+          "Charlotte",
+          "Hélène de Pourtalès",
+          "Suzanne Lenglen"
+        ]
+      }
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "performance-mesure-records",
+      "interaction_slug": "performance-mesure-records-qcm",
+      "interaction_id": "72908d24-7ae2-47f9-a0f4-7a66e7eb251f",
+      "base": {
+        "prompt": "Quand une fédération a vérifié et reconnu officiellement un record, comment dit-on qu’il est ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Provisoire"
+            },
+            {
+              "id": "b",
+              "label": "Estimé"
+            },
+            {
+              "id": "c",
+              "label": "Homologué"
+            },
+            {
+              "id": "d",
+              "label": "Non vérifié"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "On dit qu’il est homologué. Les conditions de mesure et les règles de la discipline ont été vérifiées."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "A",
+      "rationale": "Conserver un mot utile dans les résultats sportifs, avec quatre statuts comparables.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Un record a été vérifié et reconnu officiellement selon les règles de sa discipline. Quel mot décrit ce statut ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Provisoire"
+            },
+            {
+              "id": "b",
+              "label": "Estimé"
+            },
+            {
+              "id": "c",
+              "label": "Homologué"
+            },
+            {
+              "id": "d",
+              "label": "Officieux"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Homologué. Une performance annoncée ne devient pas automatiquement un record officiel."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://worldathletics.org/disciplines/sprint/100-metres",
+          "claim": "Conditions de validité d’un temps de 100 m.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Ajouter une source française employant explicitement homologué pour la reconnaissance officielle."
+      ],
+      "status": "A_ARBITRER",
+      "distractor_review": "Provisoire et officieux attendent reconnaissance ; estimé ne décrit pas une mesure validée."
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "performance-mesure-records",
+      "interaction_slug": "performance-mesure-records-vrai-faux",
+      "interaction_id": "717670d7-cb79-4f08-8abd-dab035a49fa9",
+      "base": {
+        "prompt": "Pour être homologué, un record sportif doit respecter les règles de sa discipline.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Selon le sport, les équipements de mesure ou les conditions de réalisation peuvent compter dans la validation."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "Séparer victoire dans la course et validité du record, plutôt qu’affirmer une obligation de règles évidente.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Un 100 mètres couru avec un vent favorable de +2,5 m/s peut être gagné sans que son temps soit valable pour un record du monde.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le vent peut aider la performance ; pour un temps de sprint régulier au vent, la limite est de +2,0 m/s."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://worldathletics.org/disciplines/sprint/100-metres",
+          "claim": "Temps wind legal seulement jusqu’à +2 m/s.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "performance-mesure-records",
+      "interaction_slug": "performance-mesure-records-reponse-courte",
+      "interaction_id": "ffe0e33d-ff11-4369-bc8c-e428ae1611d6",
+      "base": {
+        "prompt": "Comment appelle-t-on un record qui a été officiellement reconnu par la fédération ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Homologué",
+            "homologué",
+            "record homologué",
+            "validé",
+            "officiellement validé"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Un record homologué a été vérifié et reconnu selon les règles de la discipline."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "L’outil de mesure remplace une deuxième demande de homologué.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel instrument placé près de la piste mesure le vent lors d’un sprint ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "anémomètre",
+            "un anémomètre",
+            "l’anémomètre"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Un anémomètre. Sa mesure permet notamment de contrôler l’aide du vent pour les records."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://worldathletics.org/disciplines/sprint/100-metres",
+          "claim": "Mesure du vent par anemometer.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "anémomètre"
+        ],
+        "reject": [
+          "baromètre",
+          "altimètre",
+          "chronomètre"
+        ]
+      }
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "premiers-jeux-olympiques-modernes-athenes-1896",
+      "interaction_slug": "jo-modernes-1896-vf",
+      "interaction_id": "2024133c-9acb-440b-8aaa-a0de65e7ed82",
+      "base": {
+        "prompt": "Les premiers Jeux olympiques modernes ont eu lieu à la fin du XIXe siècle.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Ils ont été organisés à Athènes en 1896."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "Le promoteur complète la ville du pilote plutôt qu’une répétition du siècle.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Pierre de Coubertin a joué un rôle moteur dans le rétablissement des Jeux olympiques modernes.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les premiers Jeux modernes se tiennent à Athènes en 1896, après la fondation du CIO en 1894."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.olympics.com.au/games/athens-1896/",
+          "claim": "Rôle moteur de Coubertin dans le rétablissement des Jeux.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "premiers-jeux-olympiques-modernes-athenes-1896",
+      "interaction_slug": "jo-modernes-annee-short",
+      "interaction_id": "633f425f-98ca-490e-8162-49d762fd012e",
+      "base": {
+        "prompt": "En quelle année Athènes a-t-elle accueilli les premiers Jeux olympiques modernes ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "1896",
+            "en 1896",
+            "mille huit cent quatre-vingt-seize"
+          ]
+        },
+        "explanation": "En 1896 : cette édition marque le départ des Jeux olympiques de l’ère moderne."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "Un champion remplace l’année 1896 déjà donnée dans le QCM et répétée ailleurs.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel coureur grec remporte le marathon des premiers Jeux modernes à Athènes en 1896 ?",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Spiridon Louis",
+            "Spyridon Louis",
+            "Spyros Louis",
+            "Spyrídon Loúis",
+            "Spiridon Loues"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Spiridon Louis. Sa victoire devient l’un des grands moments de ces Jeux pour le public grec."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://worldathletics.org/heritage/news/1896-olympic-marathon-spiridon-louis-125-anniversary-breal-cup",
+          "claim": "Victoire de Spiridon Louis au marathon d’Athènes 1896.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Spiridon Louis",
+          "Spyridon Louis",
+          "Spyros Louis"
+        ],
+        "reject": [
+          "Louis",
+          "Emil Zátopek",
+          "Pierre de Coubertin"
+        ]
+      }
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "quatre-nages-individuel-ordre",
+      "interaction_slug": "quatre-nages-individuel-ordre-qcm",
+      "interaction_id": "33d26ef6-a6f9-4b85-aefd-d48d67eb1930",
+      "base": {
+        "prompt": "En natation, par quelle nage commence une épreuve individuelle de quatre nages ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le dos"
+            },
+            {
+              "id": "b",
+              "label": "Le papillon"
+            },
+            {
+              "id": "c",
+              "label": "La brasse"
+            },
+            {
+              "id": "d",
+              "label": "La nage libre"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Par le papillon. En individuel, on enchaîne papillon, dos, brasse et nage libre."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "A",
+      "rationale": "Conserver une règle de lecture de la course, sans la confondre avec le relais.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Par quelle nage commence une course individuelle de quatre nages ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le dos"
+            },
+            {
+              "id": "b",
+              "label": "Le papillon"
+            },
+            {
+              "id": "c",
+              "label": "La brasse"
+            },
+            {
+              "id": "d",
+              "label": "La nage libre"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Le papillon. L’ordre est papillon, dos, brasse puis nage libre."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.ffnatation.fr/sites/default/files/2026-05/FFN-WA-SW-V_2026-02-18%20edffn%20260518.pdf",
+          "claim": "Article 9.1, ordre individuel.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Les trois autres nages interviennent après le papillon dans cette épreuve."
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "quatre-nages-individuel-ordre",
+      "interaction_slug": "quatre-nages-individuel-ordre-vf",
+      "interaction_id": "1f30536a-e60b-4e70-b1bd-533272ee51e1",
+      "base": {
+        "prompt": "Au quatre nages individuel, la première nage est le dos, comme dans le relais quatre nages.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. L’individuel commence par le papillon ; c’est le relais quatre nages qui commence par le dos."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "Le départ du relais apporte un mécanisme différent, au lieu de redemander si l’individuel commence par le dos.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Dans le relais quatre nages, le départ se fait dans l’eau car la première nage est le dos.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. L’ordre du relais diffère de l’individuel : dos, brasse, papillon puis nage libre."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.ffnatation.fr/sites/default/files/2026-05/FFN-WA-SW-V_2026-02-18%20edffn%20260518.pdf",
+          "claim": "Articles 4.2 et 9.2 : départ dans l’eau et ordre du relais.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "quatre-nages-individuel-ordre",
+      "interaction_slug": "quatre-nages-individuel-ordre-short",
+      "interaction_id": "d54dc2a9-fc65-4862-887a-a1f5ec09050a",
+      "base": {
+        "prompt": "Dans une course individuelle de quatre nages, quelle part de la distance représente chaque nage ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "un quart",
+            "quart",
+            "1/4",
+            "un quart de la distance",
+            "le quart",
+            "25 %",
+            "25%",
+            "vingt-cinq pour cent"
+          ]
+        },
+        "explanation": "Chaque nage occupe un quart de la distance totale. Les quatre portions ont la même longueur."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "Conserver la répartition avec un calcul de distance clair et accepter le nombre seul.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Dans un 200 mètres quatre nages individuel, combien de mètres sont consacrés à chacune des quatre nages ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "50",
+            "50 mètres",
+            "50 m",
+            "cinquante",
+            "cinquante mètres"
+          ],
+          "answer_kind": "number"
+        },
+        "explanation": "50 mètres. Chaque nage représente un quart des 200 mètres."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.ffnatation.fr/sites/default/files/2026-05/FFN-WA-SW-V_2026-02-18%20edffn%20260518.pdf",
+          "claim": "Article 9.1 : chaque nage couvre un quart de la distance.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "50",
+          "cinquante mètres"
+        ],
+        "reject": [
+          "25",
+          "100",
+          "50 %"
+        ]
+      }
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "recuperation-sommeil-performance",
+      "interaction_slug": "recuperation-sommeil-performance-qcm",
+      "interaction_id": "b2d61529-922f-46d1-b377-e157bdc1a5fe",
+      "base": {
+        "prompt": "Qu’est-ce qui aide le corps à récupérer et le cerveau à retenir les gestes appris pendant le sport ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Rester éveillé plus longtemps"
+            },
+            {
+              "id": "b",
+              "label": "Enchaîner les compétitions"
+            },
+            {
+              "id": "c",
+              "label": "Supprimer les jours de repos"
+            },
+            {
+              "id": "d",
+              "label": "Dormir suffisamment"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "Le sommeil participe à la récupération physique et à la consolidation des apprentissages moteurs."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "Conserver le lien sport-mémoire, avec comportements concrets et sans promesse d’amélioration automatique.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Après l’apprentissage de gestes sportifs, quelle habitude associe repos du corps et consolidation des apprentissages ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Prolonger la séance toute la nuit"
+            },
+            {
+              "id": "b",
+              "label": "Remplacer le repos par une boisson énergisante"
+            },
+            {
+              "id": "c",
+              "label": "Enchaîner une séance intense supplémentaire"
+            },
+            {
+              "id": "d",
+              "label": "Dormir suffisamment"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "Dormir suffisamment. Le sommeil participe à la récupération et au travail de mémoire après l’apprentissage."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.inserm.fr/dossier/sommeil/",
+          "claim": "Sommeil, mémoire, apprentissage et fonctions biologiques.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Trois choix retardent ou remplacent le repos ; ils n’apportent pas les fonctions du sommeil."
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "recuperation-sommeil-performance",
+      "interaction_slug": "recuperation-sommeil-performance-vrai-faux",
+      "interaction_id": "a1920587-5c62-41f5-9c4f-fcdd4471b7a6",
+      "base": {
+        "prompt": "Bien dormir aide aussi les sportifs à récupérer après l’effort.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le sommeil contribue notamment à la récupération et à la vigilance."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "La variabilité remplace une seconde affirmation générale sur la récupération.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Les besoins de sommeil des sportifs sont individuels : une même durée ne constitue pas une prescription idéale pour tout le monde.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le contexte d’entraînement, les déplacements et les besoins personnels doivent être considérés."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://bjsm.bmj.com/content/55/7/356",
+          "claim": "Consensus 2021 : approche individualisée et limites du one size fits all.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "recuperation-sommeil-performance",
+      "interaction_slug": "recuperation-sommeil-performance-reponse-courte",
+      "interaction_id": "34b79f33-547b-46d5-80ee-391460be4ba4",
+      "base": {
+        "prompt": "Comment appelle-t-on la période de repos nocturne indispensable à la récupération ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Sommeil",
+            "le sommeil"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Le sommeil joue un rôle essentiel dans la récupération et la mémorisation des gestes."
+      },
+      "origin": "COMPLEMENT_SPORT",
+      "category": "B",
+      "rationale": "Le voyage complète mémoire et besoins individuels sans redemander sommeil.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel phénomène peut perturber le sommeil d’un sportif après un voyage traversant plusieurs fuseaux horaires ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "décalage horaire",
+            "le décalage horaire",
+            "jet lag",
+            "jet-lag"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Le décalage horaire. Le rythme interne doit se réadapter aux horaires du lieu d’arrivée."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://bjsm.bmj.com/content/55/7/356",
+          "claim": "Voyages et facteurs de perturbation du sommeil des athlètes.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "décalage horaire",
+          "jet lag"
+        ],
+        "reject": [
+          "insomnie",
+          "déshydratation",
+          "hypoxie"
+        ]
+      }
+    }
+  ]
+}

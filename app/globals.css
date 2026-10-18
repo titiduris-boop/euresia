@@ -711,18 +711,128 @@
 .home-daily-challenge-premium { border-radius: var(--radius-hero); border-color: var(--border-glow); background: radial-gradient(ellipse at 100% 0%, color-mix(in srgb, var(--cosmic-violet) 13%, transparent), transparent 60%), radial-gradient(ellipse at 0% 100%, color-mix(in srgb, var(--electric-blue) 7%, transparent), transparent 60%), var(--foundation-surface); box-shadow: var(--shadow-elevated), var(--glow-brand); }
 .home-yesterday-podium { border-top-color: color-mix(in srgb, var(--brand-primary) 18%, var(--foundation-border-color)); }
 .home-podium-content > header { align-items: center; }
-.daily-leaderboard-podium[data-premium="true"] { max-width: 760px; padding-top: 8px; }
-.daily-leaderboard-podium[data-premium="true"][data-count="1"] { max-width: 260px; }
-.daily-leaderboard-podium[data-premium="true"][data-count="2"] { max-width: 500px; }
-.daily-leaderboard-podium[data-premium="true"][data-count="3"] { grid-template-columns: minmax(0, 1fr) minmax(0, 1.16fr) minmax(0, 1fr); }
-.daily-leaderboard-podium[data-premium="true"] .daily-leaderboard-finalist { position: relative; min-height: 180px; padding-top: 14px; border-color: color-mix(in srgb, var(--podium-color) 32%, var(--foundation-border-color)); background: radial-gradient(ellipse at 50% 0%, color-mix(in srgb, var(--podium-color) 11%, transparent), transparent 70%), var(--foundation-surface-elevated); box-shadow: var(--shadow-card); }
-.daily-leaderboard-podium[data-premium="true"] [data-seat="1"] { min-height: 210px; padding-top: 20px; border-color: color-mix(in srgb, var(--podium-color) 58%, var(--foundation-border-color)); box-shadow: var(--shadow-elevated), 0 0 18px color-mix(in srgb, var(--podium-color) 8%, transparent); }
-.daily-leaderboard-podium[data-premium="true"] .daily-leaderboard-rank { width: 44px; height: 44px; }
-.daily-leaderboard-podium[data-premium="true"] [data-seat="1"] .daily-leaderboard-rank { width: 52px; height: 52px; font-size: 1.5rem; }
+.daily-leaderboard-podium[data-premium="true"] { max-width: 640px; padding-top: 2px; }
+.daily-leaderboard-podium[data-premium="true"][data-count="1"] { max-width: 210px; }
+.daily-leaderboard-podium[data-premium="true"][data-count="2"] { max-width: 390px; }
+.daily-leaderboard-podium[data-premium="true"][data-count="3"] { grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr) minmax(0, 1fr); }
+.daily-leaderboard-podium[data-premium="true"] .daily-leaderboard-finalist { position: relative; min-height: 140px; padding-top: 10px; border-color: color-mix(in srgb, var(--podium-color) 32%, var(--foundation-border-color)); background: radial-gradient(ellipse at 50% 0%, color-mix(in srgb, var(--podium-color) 11%, transparent), transparent 70%), var(--foundation-surface-elevated); box-shadow: var(--shadow-card); }
+.daily-leaderboard-podium[data-premium="true"] [data-seat="1"] { min-height: 156px; padding-top: 12px; border-color: color-mix(in srgb, var(--podium-color) 58%, var(--foundation-border-color)); box-shadow: var(--shadow-elevated), 0 0 18px color-mix(in srgb, var(--podium-color) 8%, transparent); }
+.daily-leaderboard-podium[data-premium="true"] .daily-leaderboard-rank { width: 34px; height: 34px; }
+.daily-leaderboard-podium[data-premium="true"] [data-seat="1"] .daily-leaderboard-rank { width: 38px; height: 38px; font-size: 1.125rem; }
 .daily-leaderboard-podium[data-premium="true"] .home-podium-decoration { color: var(--podium-color); }
 .daily-leaderboard-podium[data-premium="true"] .text-muted-foreground { color: hsl(var(--surface-muted-foreground)); }
 .home-podium-content .daily-challenge-cta { display: flex; margin-inline: auto; }
 @media (min-width: 640px) {
-  .daily-leaderboard-podium[data-premium="true"] .daily-leaderboard-finalist { min-height: 200px; }
-  .daily-leaderboard-podium[data-premium="true"] [data-seat="1"] { min-height: 240px; }
+  .daily-leaderboard-podium[data-premium="true"] .daily-leaderboard-finalist { min-height: 148px; }
+  .daily-leaderboard-podium[data-premium="true"] [data-seat="1"] { min-height: 164px; }
+}
+
+/* UX V1.1 — precise mobile density and direct domain exploration; no game logic changes. */
+@layer components {
+  .home-quick-stats .quick-stat {
+    min-height: 94px;
+    align-items: stretch;
+    justify-content: space-between;
+    gap: 6px;
+  }
+  .home-quick-stats .quick-stat > :first-child { min-height: 0; }
+  .home-quick-stats .quick-stat .home-xp-progress { margin-top: auto; }
+  .home-quick-stats .euresia-score { line-height: 1.15; }
+  .brain-explorer-v2 { padding: 16px; }
+  .brain-compact-visual .brain-visual-v2 { max-width: 220px; margin-inline: auto; }
+  .brain-domain-link-v11 {
+    display: flex;
+    background: var(--deep-surface);
+    border-color: color-mix(in srgb,var(--domain-color) 24%,var(--foundation-card-border-color));
+    transition: border-color 140ms ease, background-color 140ms ease;
+  }
+  .brain-domain-link-v11 .home-domain-icon { width: 38px; height: 38px; }
+  .brain-domain-link-v11:hover, .brain-domain-link-v11:focus-visible {
+    border-color: var(--domain-color);
+    background: color-mix(in srgb,var(--domain-color) 9%,var(--deep-surface));
+  }
+  .app-shell-v3 .brain-design-v1 > header { padding-right: 0; }
+  .knowledge-filter-panel .knowledge-filters { position: static; margin-inline: 0; padding: 0 0 4px; border: none; border-radius: 0; background: transparent; backdrop-filter: none; }
+  .knowledge-domain-filters { scrollbar-width: thin; }
+  .knowledge-filter-panel a { text-decoration: none; }
+  .daily-challenge-medal-trigger { list-style: none; }
+  .daily-challenge-medal-trigger::-webkit-details-marker { display: none; }
+  .daily-challenge-medal-guide { max-width: 38ch; }
+  @media (min-width:1024px) { .home-quick-stats .quick-stat { flex-direction: column; } }
+}
+@media (prefers-reduced-motion:reduce) {
+  .brain-domain-link-v11 { transition: none; }
+}
+
+/* UX V1.1.1: restore the central brain with seven direct-link cards orbiting it. */
+@layer components {
+  .brain-orbit-v11 {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 10px;
+  }
+  .brain-orbit-center-v11 {
+    grid-column: 1 / -1;
+    justify-self: center;
+    align-self: center;
+    width: min(100%, 176px);
+  }
+  .brain-orbit-center-v11 .brain-visual-v2 { width: 100%; max-width: none; }
+  .brain-domain-link-v11[data-orbit="bottom"] {
+    grid-column: 1 / -1;
+    width: min(100%, 350px);
+    justify-self: center;
+  }
+  @media (min-width: 640px) and (max-width: 1023px) {
+    .brain-orbit-v11 { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .brain-orbit-center-v11 { width: min(100%, 200px); }
+    .brain-domain-link-v11[data-orbit="bottom"] { grid-column: 2; width: 100%; }
+  }
+  @media (min-width: 1024px) {
+    .brain-orbit-v11 {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr) minmax(0, 1fr);
+      grid-template-rows: repeat(3, minmax(126px, auto)) auto;
+      gap: 14px 16px;
+    }
+    .brain-orbit-center-v11 {
+      grid-column: 2;
+      grid-row: 1 / span 3;
+      width: min(100%, 400px);
+    }
+    .brain-domain-link-v11[data-orbit="left-top"] { grid-column: 1; grid-row: 1; }
+    .brain-domain-link-v11[data-orbit="left-middle"] { grid-column: 1; grid-row: 2; }
+    .brain-domain-link-v11[data-orbit="left-bottom"] { grid-column: 1; grid-row: 3; }
+    .brain-domain-link-v11[data-orbit="right-top"] { grid-column: 3; grid-row: 1; }
+    .brain-domain-link-v11[data-orbit="right-middle"] { grid-column: 3; grid-row: 2; }
+    .brain-domain-link-v11[data-orbit="right-bottom"] { grid-column: 3; grid-row: 3; }
+    .brain-domain-link-v11[data-orbit="bottom"] {
+      grid-column: 2;
+      grid-row: 4;
+      width: 100%;
+    }
+  }
+}
+
+/* UX V1.1.2 — restored hovered/focused card and corresponding brain spotlight. */
+@layer components {
+  .brain-domain-link-v11[data-active="true"] {
+    border-color: var(--domain-color);
+    background: color-mix(in srgb, var(--domain-color) 12%, var(--deep-surface));
+    box-shadow: var(--shadow-card), 0 0 20px color-mix(in srgb, var(--domain-color) 20%, transparent);
+  }
+}
+
+/* UX V1.2 — one Profile/Progression dashboard, without changing legacy cards. */
+@layer components {
+  .profile-dashboard-v12 .progression-player-hero > *,
+  .profile-dashboard-v12 .rating-history-panel { height: 100%; }
+  .profile-dashboard-v12 .progression-player-hero .player-progress-card {
+    display: flex; flex-direction: column; justify-content: space-between;
+  }
+  .profile-dashboard-v12 [aria-label="Mes statistiques"] > * { min-width: 0; }
+  .profile-dashboard-v12 [data-badge-key] { min-width: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .profile-dashboard-v12 [data-badge-key] { transition: none; }
 }

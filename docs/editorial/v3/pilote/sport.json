@@ -1,0 +1,629 @@
+{
+  "schema_version": "v3-proposals-2",
+  "source_release": "culture-g-v2-f67f6a8af8591ee4",
+  "status": "EDITORIAL_DRAFT_NOT_FOR_IMPORT",
+  "domain": "Sport",
+  "editorial_track": "ACCUEIL_ACCESSIBLE",
+  "entries": [
+    {
+      "domain": "Sport",
+      "node_slug": "histoire-football-regles",
+      "interaction_slug": "histoire-football-regles-qcm",
+      "interaction_id": "3957e5f1-b675-4480-a2c1-942c57b09deb",
+      "type": "qcm",
+      "base": {
+        "prompt": "Dans quelle région du monde les règles du football moderne se sont-elles organisées au XIXe siècle ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "En Amérique du Sud"
+            },
+            {
+              "id": "b",
+              "label": "En Grande-Bretagne"
+            },
+            {
+              "id": "c",
+              "label": "En Afrique du Nord"
+            },
+            {
+              "id": "d",
+              "label": "En Asie de l’Est"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "En Grande-Bretagne, surtout en Angleterre, les règles modernes du football ont été codifiées au XIXe siècle."
+      },
+      "proposed": {
+        "prompt": "Dans quel pays les règles du football moderne ont-elles été codifiées au XIXe siècle ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Au Brésil"
+            },
+            {
+              "id": "b",
+              "label": "En Angleterre"
+            },
+            {
+              "id": "c",
+              "label": "En France"
+            },
+            {
+              "id": "d",
+              "label": "En Italie"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Les règles modernes du football ont été codifiées en Angleterre au XIXe siècle.",
+        "player_level": "Curiosité"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Origine historique d'un sport connu",
+        "topic_simplified": true,
+        "answer_target_changed": true,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "maillot-jaune-tour-france",
+      "interaction_slug": "maillot-jaune-classement-qcm",
+      "interaction_id": "c7281453-10ec-4982-b5a7-c3c53f8eff1e",
+      "type": "qcm",
+      "base": {
+        "prompt": "Au Tour de France, que signifie le maillot jaune porté par un coureur ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Il mène le classement général"
+            },
+            {
+              "id": "b",
+              "label": "Il a gagné le plus de sprints"
+            },
+            {
+              "id": "c",
+              "label": "Il est le plus jeune du peloton"
+            },
+            {
+              "id": "d",
+              "label": "Il a gagné l’étape de la veille"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Le maillot jaune désigne le leader du classement général, établi principalement au temps cumulé."
+      },
+      "proposed": {
+        "prompt": "Au Tour de France, que signifie le maillot jaune ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Son porteur mène le classement général"
+            },
+            {
+              "id": "b",
+              "label": "Son porteur mène le classement de la montagne"
+            },
+            {
+              "id": "c",
+              "label": "Son porteur a gagné la dernière étape"
+            },
+            {
+              "id": "d",
+              "label": "Son porteur mène le classement par points"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Le maillot jaune revient au leader du classement général, calculé principalement au temps cumulé.",
+        "player_level": "Découverte"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Code familier du Tour, alternatives crédibles",
+        "topic_simplified": true,
+        "answer_target_changed": true,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "marathon-distance-42195",
+      "interaction_slug": "marathon-distance-qcm",
+      "interaction_id": "957f8534-f064-49ad-aab9-cc51ade0d5c8",
+      "type": "qcm",
+      "base": {
+        "prompt": "Quelle distance officielle un marathonien doit-il parcourir ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "42,195 kilomètres"
+            },
+            {
+              "id": "b",
+              "label": "10 kilomètres"
+            },
+            {
+              "id": "c",
+              "label": "21,0975 kilomètres"
+            },
+            {
+              "id": "d",
+              "label": "100 kilomètres"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Un marathon mesure 42,195 kilomètres, soit un peu plus de 42 kilomètres."
+      },
+      "proposed": {
+        "prompt": "Quelle est la distance officielle d’un marathon ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "42,195 kilomètres"
+            },
+            {
+              "id": "b",
+              "label": "21,0975 kilomètres"
+            },
+            {
+              "id": "c",
+              "label": "40 kilomètres"
+            },
+            {
+              "id": "d",
+              "label": "50 kilomètres"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Le marathon mesure précisément 42,195 kilomètres, soit un peu plus de 42 kilomètres.",
+        "player_level": "Découverte"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Record sportif connu et distinction avec le semi-marathon",
+        "topic_simplified": true,
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "premiers-jeux-olympiques-modernes-athenes-1896",
+      "interaction_slug": "jo-modernes-ville-qcm",
+      "interaction_id": "bc2cf2f8-b9f9-4046-9b00-0eaa66550c11",
+      "type": "qcm",
+      "base": {
+        "prompt": "Quelle ville a accueilli les premiers Jeux olympiques de l’ère moderne en 1896 ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Athènes"
+            },
+            {
+              "id": "b",
+              "label": "Paris"
+            },
+            {
+              "id": "c",
+              "label": "Rome"
+            },
+            {
+              "id": "d",
+              "label": "Londres"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Athènes a accueilli les premiers Jeux olympiques modernes en 1896, en référence à leur héritage grec."
+      },
+      "proposed": {
+        "prompt": "Quelle ville a accueilli les premiers Jeux olympiques modernes en 1896 ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Athènes"
+            },
+            {
+              "id": "b",
+              "label": "Paris"
+            },
+            {
+              "id": "c",
+              "label": "Londres"
+            },
+            {
+              "id": "d",
+              "label": "Rome"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Athènes accueille les premiers Jeux modernes en 1896, en référence à leur héritage antique grec.",
+        "player_level": "Découverte"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Repère historique culturel",
+        "topic_simplified": true,
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "goalball-ballon-sonore-masque",
+      "interaction_slug": "goalball-ballon-sonore-masque-qcm",
+      "interaction_id": "78a45c12-c53c-42dd-b9c1-73df68f7182e",
+      "type": "qcm",
+      "base": {
+        "prompt": "Au goalball, pourquoi le ballon contient-il de petites clochettes ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Pour annoncer les points"
+            },
+            {
+              "id": "b",
+              "label": "Pour aider l’arbitre à mesurer les tirs"
+            },
+            {
+              "id": "c",
+              "label": "Pour indiquer la fin d’une période"
+            },
+            {
+              "id": "d",
+              "label": "Pour repérer le ballon grâce au son"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "Le son des clochettes permet aux joueurs de suivre le ballon à l’oreille. Tous portent un masque occultant."
+      },
+      "proposed": {
+        "prompt": "Au goalball, comment les joueurs repèrent-ils le ballon sans le voir ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Grâce à des lumières sur le ballon"
+            },
+            {
+              "id": "b",
+              "label": "Grâce à un signal sonore de l’arbitre"
+            },
+            {
+              "id": "c",
+              "label": "Grâce aux annonces des spectateurs"
+            },
+            {
+              "id": "d",
+              "label": "Grâce aux clochettes à l’intérieur du ballon"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "Le ballon contient des clochettes. Tous les joueurs portent un masque occultant pour jouer dans les mêmes conditions.",
+        "player_level": "Curiosité"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Sport à découvrir à travers une particularité concrète",
+        "topic_simplified": true,
+        "answer_target_changed": true,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "basketball-24-secondes-possession",
+      "interaction_slug": "basketball-24-secondes-possession-qcm",
+      "interaction_id": "fff3fdd1-5d45-47d3-b73a-00b01594c0cf",
+      "type": "qcm",
+      "base": {
+        "prompt": "Au basket international, combien de secondes une équipe a-t-elle normalement pour tenter un tir ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "8 secondes"
+            },
+            {
+              "id": "b",
+              "label": "14 secondes"
+            },
+            {
+              "id": "c",
+              "label": "24 secondes"
+            },
+            {
+              "id": "d",
+              "label": "30 secondes"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Une équipe dispose normalement de 24 secondes pour tirer selon les règles FIBA. Le chronomètre peut être remis à 14 secondes dans certains cas."
+      },
+      "proposed": {
+        "prompt": "Au basketball, combien de secondes a-t-on normalement pour tenter un tir ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "8 secondes"
+            },
+            {
+              "id": "b",
+              "label": "14 secondes"
+            },
+            {
+              "id": "c",
+              "label": "24 secondes"
+            },
+            {
+              "id": "d",
+              "label": "30 secondes"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "La règle des 24 secondes limite le temps de possession avant une tentative de tir ; le compte peut être remis à 14 secondes dans certains cas.",
+        "player_level": "Curiosité"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Règle simple avec chiffres plausibles",
+        "topic_simplified": true,
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "jeux-olympiques-antiques-olympie",
+      "interaction_slug": "jeux-olympiques-antiques-olympie-short",
+      "interaction_id": "c71ba362-9fbb-4504-8335-b5bd9fa6edca",
+      "type": "short_answer",
+      "base": {
+        "prompt": "Dans la Grèce antique, les Jeux olympiques revenaient tous les combien d’années ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "quatre ans",
+            "4 ans",
+            "tous les quatre ans",
+            "4",
+            "quatre",
+            "tous les 4 ans"
+          ]
+        },
+        "explanation": "Tous les quatre ans : cet intervalle était appelé une olympiade."
+      },
+      "proposed": {
+        "prompt": "Dans la Grèce antique, tous les combien d’années les Jeux olympiques étaient-ils organisés ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "quatre ans",
+            "4 ans",
+            "tous les quatre ans",
+            "4",
+            "quatre",
+            "tous les 4 ans"
+          ]
+        },
+        "explanation": "Les Jeux d’Olympie avaient lieu tous les quatre ans : cet intervalle est appelé une olympiade.",
+        "player_level": "Découverte"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Réponse libre courte et évidente sans piège lexical",
+        "topic_simplified": true,
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "jeux-olympiques-histoire-symboles",
+      "interaction_slug": "jeux-olympiques-histoire-symboles-qcm",
+      "interaction_id": "029fde12-9e0f-4e12-870e-c85e3ac1f570",
+      "type": "qcm",
+      "base": {
+        "prompt": "Que représentent les cinq anneaux du drapeau olympique ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Les cinq sports des premiers Jeux modernes"
+            },
+            {
+              "id": "b",
+              "label": "L’union des continents et des athlètes"
+            },
+            {
+              "id": "c",
+              "label": "Les cinq médailles des vainqueurs"
+            },
+            {
+              "id": "d",
+              "label": "Les cinq premières villes olympiques"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Ils symbolisent l’union des continents et la rencontre des athlètes du monde entier."
+      },
+      "proposed": {
+        "prompt": "Que représentent les cinq anneaux sur le drapeau olympique ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Les cinq sports des premiers Jeux modernes"
+            },
+            {
+              "id": "b",
+              "label": "L’union des continents et des athlètes"
+            },
+            {
+              "id": "c",
+              "label": "Les cinq premières villes olympiques"
+            },
+            {
+              "id": "d",
+              "label": "Les cinq médailles des champions"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Les anneaux symbolisent l’union des continents et la rencontre des athlètes du monde entier.",
+        "player_level": "Découverte"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Symbole visible et commun",
+        "topic_simplified": true,
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "participation-femmes-jeux-olympiques-paris-1900",
+      "interaction_slug": "participation-femmes-jeux-olympiques-paris-1900-vf",
+      "interaction_id": "85285599-1650-42b8-bb9d-896df2de4de3",
+      "type": "true_false",
+      "base": {
+        "prompt": "Les femmes participaient déjà aux premiers Jeux olympiques modernes, en 1896.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Leur première participation aux Jeux olympiques modernes date de Paris 1900."
+      },
+      "proposed": {
+        "prompt": "Les femmes participaient déjà aux premiers Jeux olympiques modernes d’Athènes en 1896.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Les premières femmes ont participé aux Jeux modernes à Paris, en 1900.",
+        "player_level": "Curiosité"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Fait historique peu connu mais sans termes compliqués",
+        "topic_simplified": true,
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "regle-hors-jeu-football",
+      "interaction_slug": "hors-jeu-touche-vf",
+      "interaction_id": "019399ce-32c2-4f4f-b4de-43af8d845339",
+      "type": "true_false",
+      "base": {
+        "prompt": "Au football, un joueur peut être sanctionné pour hors-jeu en recevant directement une rentrée de touche.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Il n’y a pas de hors-jeu sur un ballon reçu directement d’une rentrée de touche."
+      },
+      "proposed": {
+        "prompt": "Au football, un joueur peut être sanctionné pour hors-jeu sur un ballon reçu directement d’une rentrée de touche.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Le règlement ne prévoit pas de hors-jeu sur un ballon reçu directement d’une rentrée de touche.",
+        "player_level": "Curiosité"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Petite règle surprenante pour un joueur averti",
+        "topic_simplified": true,
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    }
+  ]
+}

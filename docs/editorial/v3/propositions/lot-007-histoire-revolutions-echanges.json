@@ -1,0 +1,2578 @@
+{
+  "schema_version": "v3-editorial-batch-1",
+  "status": "EDITORIAL_DRAFT_NOT_FOR_IMPORT",
+  "source_release": "culture-g-v2-f67f6a8af8591ee4",
+  "entries": [
+    {
+      "domain": "Histoire",
+      "node_slug": "pierre-rosette-hieroglyphes",
+      "interaction_slug": "pierre-rosette-hieroglyphes-qcm",
+      "interaction_id": "00848fc4-5c7c-4933-9c47-221a0bd91d93",
+      "base": {
+        "prompt": "Quelle langue de la pierre de Rosette a servi de clé pour comprendre ses inscriptions égyptiennes ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le latin"
+            },
+            {
+              "id": "b",
+              "label": "Le sumérien"
+            },
+            {
+              "id": "c",
+              "label": "Le grec ancien"
+            },
+            {
+              "id": "d",
+              "label": "L’araméen"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Le grec ancien. Les savants pouvaient le lire et comparer le texte aux versions égyptiennes du même décret."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "A",
+      "rationale": "Conserver une découverte intelligible ; trois langues anciennes plausibles.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quelle langue lisible par les savants a permis de comparer les textes de la pierre de Rosette ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le latin"
+            },
+            {
+              "id": "b",
+              "label": "Le sumérien"
+            },
+            {
+              "id": "c",
+              "label": "Le grec ancien"
+            },
+            {
+              "id": "d",
+              "label": "L’araméen"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Le grec ancien. Le même décret est présenté dans plusieurs écritures : sa version grecque aide à comprendre les versions égyptiennes."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.britishmuseum.org/blog/everything-you-ever-wanted-know-about-rosetta-stone",
+          "claim": "Inscription grecque et déchiffrement.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre langues anciennes ; le latin et l’araméen sont plausibles dans un contexte méditerranéen, mais absents de cette version."
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "pierre-rosette-hieroglyphes",
+      "interaction_slug": "pierre-rosette-hieroglyphes-vrai-faux",
+      "interaction_id": "8b56400b-934b-454d-8fea-e8cf05996d0e",
+      "base": {
+        "prompt": "Le décret gravé sur la pierre de Rosette date du règne de Ptolémée V.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Il est rédigé en 196 avant notre ère, bien avant la découverte de la pierre en 1799."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "C",
+      "rationale": "Préserver un fait plus précis pour les connaisseurs, distinct de la langue du QCM.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Le décret de la pierre de Rosette est gravé sous le règne de Ptolémée V.",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Il date de 196 avant notre ère, bien avant sa découverte en 1799."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.britishmuseum.org/collection/object/Y_EA24",
+          "claim": "Décret affirmant le culte royal de Ptolémée V, 196 avant notre ère.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "pierre-rosette-hieroglyphes",
+      "interaction_slug": "pierre-rosette-hieroglyphes-reponse-courte",
+      "interaction_id": "47e76f55-4ee1-4150-a14c-ab596336b1c2",
+      "base": {
+        "prompt": "Quelle pierre découverte en Égypte en 1799 a aidé à déchiffrer les hiéroglyphes ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "pierre de Rosette",
+            "la pierre de Rosette",
+            "stèle de Rosette",
+            "la stèle de Rosette",
+            "Rosette"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "La pierre de Rosette. Ses inscriptions présentent un même décret dans trois écritures différentes."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "B",
+      "rationale": "Ne pas demander Rosette une troisième fois après l’avoir nommée ; faire découvrir un personnage sans lui attribuer un travail solitaire.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel savant français présente en 1822 ses avancées décisives dans le déchiffrement des hiéroglyphes ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Champollion",
+            "Jean-François Champollion",
+            "Jean Francois Champollion"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Jean-François Champollion. Ses travaux font comprendre le fonctionnement des hiéroglyphes, après les contributions d’autres chercheurs."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.britishmuseum.org/exhibitions/hieroglyphs-unlocking-ancient-egypt/egyptian-hieroglyphs-decipherment-timeline",
+          "claim": "Chronologie du déchiffrement ; détail 1822 à consulter.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Lire les étapes de 1822 dans la chronologie ; Jean-François et son frère ne sont pas interchangeables."
+      ],
+      "status": "A_ARBITRER",
+      "grading_examples": {
+        "accept": [
+          "Champollion",
+          "Jean-François Champollion"
+        ],
+        "reject": [
+          "Thomas Young",
+          "Napoléon",
+          "Champollion-Figeac"
+        ]
+      }
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "prise-bastille-14-juillet-1789",
+      "interaction_slug": "bastille-date-qcm",
+      "interaction_id": "3c59cc80-3a14-4f5c-aece-d5000feade41",
+      "base": {
+        "prompt": "Dans quelle ville une foule prend-elle une forteresse-prison au début de la Révolution française ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Paris"
+            },
+            {
+              "id": "b",
+              "label": "Lyon"
+            },
+            {
+              "id": "c",
+              "label": "Marseille"
+            },
+            {
+              "id": "d",
+              "label": "Bordeaux"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Paris. La prise de cette forteresse devient l’un des épisodes emblématiques de la Révolution."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "A",
+      "rationale": "Nommer l’événement clairement plutôt qu’une forteresse non nommée au début de la Révolution.",
+      "difficulty_rationale": "Repère connu ou observation quotidienne, sans prérequis.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Dans quelle ville la foule prend-elle la Bastille le 14 juillet 1789 ?",
+        "difficulty": 1,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Paris"
+            },
+            {
+              "id": "b",
+              "label": "Lyon"
+            },
+            {
+              "id": "c",
+              "label": "Marseille"
+            },
+            {
+              "id": "d",
+              "label": "Bordeaux"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Paris. La prise de cette forteresse-prison devient un symbole de la Révolution française."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.elysee.fr/la-presidence/la-fete-nationale-du-14-juillet",
+          "claim": "Prise de la Bastille à Paris.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre grandes villes françaises ; la date situe l’événement."
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "prise-bastille-14-juillet-1789",
+      "interaction_slug": "bastille-symbol-vf",
+      "interaction_id": "4072c7fb-3e72-47b8-814a-37b4b3b65084",
+      "base": {
+        "prompt": "La prise de la Bastille devient un symbole de la révolte contre l’arbitraire royal.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Cette forteresse-prison incarnait l’autorité du roi et les emprisonnements décidés par son pouvoir."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "B",
+      "rationale": "Ne pas répéter sa prise symbolique ; un contraste factuel mémorable, sans prétendre que la violence était seulement symbolique.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "La Bastille renfermait des centaines de prisonniers au moment de sa prise en 1789.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. On n’y trouve que sept prisonniers ; son importance révolutionnaire tient aussi à sa portée symbolique."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.elysee.fr/la-presidence/la-fete-nationale-du-14-juillet",
+          "claim": "Sept prisonniers à l’ouverture de la forteresse.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "prise-bastille-14-juillet-1789",
+      "interaction_slug": "bastille-short",
+      "interaction_id": "27cfe904-fed0-4785-a1ec-d1a19a180172",
+      "base": {
+        "prompt": "Quelle forteresse-prison parisienne est prise par la foule le 14 juillet 1789 ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "la Bastille",
+            "Bastille",
+            "la prison de la Bastille",
+            "la forteresse de la Bastille"
+          ]
+        },
+        "explanation": "La Bastille. Sa prise devient un symbole majeur de la Révolution française."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "B",
+      "rationale": "Varier l’angle : objectif concret des insurgés, pas le nom de la forteresse donné ailleurs.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel produit explosif les insurgés cherchent-ils à la Bastille pour faire fonctionner leurs fusils, en juillet 1789 ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "poudre",
+            "la poudre",
+            "poudre à canon",
+            "la poudre à canon",
+            "poudre noire",
+            "la poudre noire"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "La poudre. Les insurgés avaient déjà trouvé des fusils aux Invalides, mais manquaient de munitions."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.elysee.fr/la-presidence/la-fete-nationale-du-14-juillet",
+          "claim": "Fusils aux Invalides, poudre recherchée à la Bastille.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "L’énoncé cible le produit propulsif, pas toutes les munitions recherchées."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "poudre",
+          "poudre à canon",
+          "poudre noire"
+        ],
+        "reject": [
+          "pain",
+          "sel",
+          "fusils",
+          "balles"
+        ]
+      }
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "reforme-protestante-1517-luther",
+      "interaction_slug": "luther-theses-qcm",
+      "interaction_id": "3ade1011-5abf-474c-898f-1c7ec9b429b9",
+      "base": {
+        "prompt": "Quel texte de Martin Luther est devenu un symbole du début de la Réforme protestante ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Les 95 Thèses"
+            },
+            {
+              "id": "b",
+              "label": "L’Institution de la religion chrétienne"
+            },
+            {
+              "id": "c",
+              "label": "L’Éloge de la folie"
+            },
+            {
+              "id": "d",
+              "label": "L’Édit de Nantes"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Les 95 Thèses. Luther y critique notamment les pratiques liées aux indulgences."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "A",
+      "rationale": "Conserver un texte culturel ; remplacer un édit royal par un ouvrage comparable.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quel texte de Martin Luther devient un symbole du début de la Réforme protestante ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Les 95 Thèses"
+            },
+            {
+              "id": "b",
+              "label": "L’Institution de la religion chrétienne"
+            },
+            {
+              "id": "c",
+              "label": "L’Éloge de la folie"
+            },
+            {
+              "id": "d",
+              "label": "Les Essais"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Les 95 Thèses. Elles critiquent notamment les pratiques liées aux indulgences."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://museeprotestant.org/notice/les-95-theses-de-luther/",
+          "claim": "95 Thèses publiées en 1517.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre ouvrages de la Renaissance ; seul le premier est de Luther et marque cette rupture."
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "reforme-protestante-1517-luther",
+      "interaction_slug": "luther-indulgences-vf",
+      "interaction_id": "f86e7220-d515-4492-91f8-3e14e3a6ca53",
+      "base": {
+        "prompt": "Dans ses 95 Thèses, Luther critique notamment les pratiques liées aux indulgences.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Il conteste les promesses faites aux fidèles lors de leur vente."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "B",
+      "rationale": "Une position clairement contestable, sans réduire les indulgences à un achat du pardon.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Dans ses 95 Thèses, Luther défend les promesses faites aux fidèles lors de la vente des indulgences.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Il critique ces pratiques et les assurances données aux fidèles au sujet des peines liées à leurs péchés."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://museeprotestant.org/notice/les-95-theses-de-luther/",
+          "claim": "Critique des indulgences.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "reforme-protestante-1517-luther",
+      "interaction_slug": "luther-annee-short",
+      "interaction_id": "1004b2ba-bab7-45f2-9fd2-cc5d3bc2d732",
+      "base": {
+        "prompt": "En quelle année Luther diffuse-t-il ses célèbres thèses contre les indulgences ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "1517",
+            "en 1517"
+          ]
+        },
+        "explanation": "1517. Cette date sert de repère au début de la Réforme, sans résumer à elle seule ses origines."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "C",
+      "rationale": "Demander la diffusion documentée, sans affirmer comme certitude l’affichage traditionnel sur une porte.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "En quelle année Luther diffuse-t-il ses 95 Thèses contre les indulgences ?",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "1517",
+            "en 1517"
+          ],
+          "answer_kind": "date"
+        },
+        "explanation": "1517. Cette date sert de repère à la Réforme ; elle ne résume pas toutes ses origines."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://museeprotestant.org/notice/les-95-theses-de-luther/",
+          "claim": "Publication des thèses en 1517.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "1517",
+          "en 1517"
+        ],
+        "reject": [
+          "1518",
+          "1598",
+          "1417"
+        ]
+      }
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "reforme-protestante-causes",
+      "interaction_slug": "reforme-protestante-causes-qcm",
+      "interaction_id": "05fafe6d-c78d-4bdf-b503-3b9f93168261",
+      "base": {
+        "prompt": "Quelle pratique Luther critique-t-il dans ses thèses de 1517 ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La vente des indulgences"
+            },
+            {
+              "id": "b",
+              "label": "La construction des cathédrales gothiques"
+            },
+            {
+              "id": "c",
+              "label": "Le baptême des nouveau-nés"
+            },
+            {
+              "id": "d",
+              "label": "L’usage de l’orgue dans les églises"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "La vente des indulgences. Il conteste les promesses faites aux fidèles à propos des peines liées à leurs péchés."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "B",
+      "rationale": "Distinguer la diffusion de la Réforme des thèses de Luther ; garder la diversité des acteurs.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quelle ville devient un grand centre de la Réforme sous l’influence de Jean Calvin ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Genève"
+            },
+            {
+              "id": "b",
+              "label": "Rome"
+            },
+            {
+              "id": "c",
+              "label": "Madrid"
+            },
+            {
+              "id": "d",
+              "label": "Lisbonne"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Genève. Calvin y contribue à organiser l’Église réformée et à former des pasteurs."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://museeprotestant.org/notice/jean-calvin-1509-1564/",
+          "claim": "Calvin à Genève, organisation et formation des pasteurs.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre villes européennes ; les trois autres restent des centres de royaumes ou institutions catholiques."
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "reforme-protestante-causes",
+      "interaction_slug": "reforme-protestante-causes-vrai-faux",
+      "interaction_id": "d697c420-60ce-478b-b3b8-373f7df6cb1e",
+      "base": {
+        "prompt": "La Réforme du XVIe siècle donne naissance à plusieurs courants protestants.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Luther et d’autres réformateurs développent des traditions distinctes, avec des différences de doctrine."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "A",
+      "rationale": "Conserver la pluralité, sans présenter le protestantisme comme un bloc uniforme.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "La Réforme du XVIe siècle donne naissance à plusieurs traditions protestantes.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Luther, Calvin et d’autres réformateurs développent des doctrines et des organisations différentes."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://museeprotestant.org/notice/jean-calvin-1509-1564/",
+          "claim": "Calvin, ses doctrines et leurs rapports avec Luther.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "reforme-protestante-causes",
+      "interaction_slug": "reforme-protestante-causes-reponse-courte",
+      "interaction_id": "b3e962f4-8fb8-41b1-bb14-682cad5050e2",
+      "base": {
+        "prompt": "Quel moine allemand devient une figure majeure de la Réforme après ses critiques de 1517 ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Martin Luther",
+            "Luther"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Martin Luther. Ses écrits alimentent une rupture durable au sein du christianisme occidental."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "B",
+      "rationale": "Ne pas demander Luther après un énoncé qui le nomme ; autre auteur et autre texte pour un joueur avancé.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel réformateur écrit L’Institution de la religion chrétienne au XVIe siècle ?",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Jean Calvin",
+            "Calvin",
+            "John Calvin"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Jean Calvin. Cet ouvrage expose sa pensée et connaît plusieurs éditions augmentées."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://museeprotestant.org/notice/jean-calvin-1509-1564/",
+          "claim": "Institution chrétienne et Jean Calvin.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Calvin",
+          "Jean Calvin",
+          "John Calvin"
+        ],
+        "reject": [
+          "Luther",
+          "Érasme",
+          "Zwingli"
+        ]
+      }
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "renaissance-humanisme-imprimerie",
+      "interaction_slug": "renaissance-humanisme-imprimerie-qcm",
+      "interaction_id": "57beaeac-de9f-4ff5-9dfd-c186d8a88b86",
+      "base": {
+        "prompt": "Quelle démarche est au cœur de l’humanisme de la Renaissance ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Rejeter l’étude des langues anciennes"
+            },
+            {
+              "id": "b",
+              "label": "Relire les textes antiques pour enrichir le savoir et la réflexion"
+            },
+            {
+              "id": "c",
+              "label": "Limiter le savoir aux techniques militaires"
+            },
+            {
+              "id": "d",
+              "label": "Remplacer les livres par la seule tradition orale"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Relire les textes antiques pour enrichir le savoir et la réflexion. Les humanistes comparent les textes et cherchent à mieux les comprendre."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "B",
+      "rationale": "Remplacer rejeter les langues anciennes et remplacer les livres par des choix de démarches culturelles.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quelle démarche caractérise les humanistes de la Renaissance ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Étudier les textes antiques pour enrichir la réflexion"
+            },
+            {
+              "id": "b",
+              "label": "Étudier surtout les traités pour former des armées"
+            },
+            {
+              "id": "c",
+              "label": "Privilégier les chroniques royales sans comparer leurs versions"
+            },
+            {
+              "id": "d",
+              "label": "Privilégier les savoirs transmis oralement plutôt que les textes"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Étudier les textes antiques pour enrichir la réflexion. Les humanistes comparent les œuvres et cherchent à les comprendre avec précision."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.loc.gov/exhibits/vatican/humanism.html",
+          "claim": "Étude critique des classiques grecs et latins.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre priorités de transmission du savoir ; seule la première définit l’humanisme décrit."
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "renaissance-humanisme-imprimerie",
+      "interaction_slug": "renaissance-humanisme-imprimerie-vrai-faux",
+      "interaction_id": "91772bf9-a9d2-4b94-a47d-5c8ba60f343c",
+      "base": {
+        "prompt": "L’imprimerie aide les idées de la Renaissance à circuler en Europe.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. La multiplication des livres facilite la diffusion des textes et les échanges intellectuels."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "B",
+      "rationale": "Ne pas répéter l’effet de l’imprimerie sur la diffusion ; corriger une confusion entre humanisme et athéisme.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Des humanistes de la Renaissance associent l’étude des textes antiques à une réflexion chrétienne.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. L’humanisme n’impose pas l’abandon de la foi : il peut aussi renouveler l’étude des textes chrétiens."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.loc.gov/exhibits/vatican/humanism.html",
+          "claim": "Humanisme et renouveau des études chrétiennes.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "renaissance-humanisme-imprimerie",
+      "interaction_slug": "renaissance-humanisme-imprimerie-reponse-courte",
+      "interaction_id": "9caa79d6-c8c3-4c92-ad31-83465e996a19",
+      "base": {
+        "prompt": "Dans quel pays actuel se trouvent Florence et les autres grands foyers des débuts de la Renaissance européenne ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Italie",
+            "l’Italie",
+            "en Italie"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "L’Italie. Plusieurs cités italiennes jouent un rôle majeur avant la diffusion de la Renaissance ailleurs en Europe."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "A",
+      "rationale": "Repère géographique accessible ; ne pas présenter l’Italie comme un État unifié de l’époque.",
+      "difficulty_rationale": "Repère connu ou observation quotidienne, sans prérequis.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Dans quel pays actuel se trouve Florence, grand foyer de la Renaissance ?",
+        "difficulty": 1,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Italie",
+            "l’Italie",
+            "en Italie",
+            "Italia"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "L’Italie. Ses cités jouent un rôle majeur dans l’essor culturel de la Renaissance."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.loc.gov/exhibits/vatican/humanism.html",
+          "claim": "Renaissance italienne.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Italie",
+          "l’Italie",
+          "Italia"
+        ],
+        "reject": [
+          "France",
+          "Grèce",
+          "Espagne"
+        ]
+      }
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "republique-romaine-institutions",
+      "interaction_slug": "republique-romaine-institutions-qcm",
+      "interaction_id": "1964ae99-0279-4d20-8887-58a415be6f1d",
+      "base": {
+        "prompt": "Sous la République romaine, quel titre portent les deux magistrats qui dirigent chaque année l’État et ses armées ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Empereurs"
+            },
+            {
+              "id": "b",
+              "label": "Rois"
+            },
+            {
+              "id": "c",
+              "label": "Consuls"
+            },
+            {
+              "id": "d",
+              "label": "Tribuns de la plèbe"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Les consuls. Leur mandat ordinaire dure un an, et chacun peut faire contrepoids à son collègue."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "C",
+      "rationale": "Approfondir le fonctionnement du vote romain, au-delà du simple titre consul ; cadre fourni sans demander une définition isolée.",
+      "difficulty_rationale": "Institutions antiques précises : distinguer quatre organes, leur mode de vote et leurs compétences exige une culture historique experte.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Sous la République romaine, quelle assemblée répartit les citoyens en centuries selon leur fortune et élit les consuls ?",
+        "difficulty": 5,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Les comices tributes"
+            },
+            {
+              "id": "b",
+              "label": "Le concile de la plèbe"
+            },
+            {
+              "id": "c",
+              "label": "Les comices centuriates"
+            },
+            {
+              "id": "d",
+              "label": "Le Sénat"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Les comices centuriates. Le vote se fait par groupes, ce qui favorise les citoyens les plus riches."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.worldhistory.org/Roman_Government/",
+          "claim": "Assemblées centuriates, vote par blocs et élection des consuls.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre assemblées romaines réelles ; tribus, plèbe et Sénat ne correspondent pas à cette organisation en centuries."
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "republique-romaine-institutions",
+      "interaction_slug": "republique-romaine-institutions-vrai-faux",
+      "interaction_id": "83a9266f-972e-4b9b-ad78-6c97a78a4eae",
+      "base": {
+        "prompt": "Dans la République romaine, le poids politique des citoyens dépend aussi de leur richesse.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les règles des assemblées et l’accès aux charges favorisent les groupes les plus aisés."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "B",
+      "rationale": "Distinguer durée du mandat et poids électoral étudié dans le QCM.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Sous la République romaine, le mandat ordinaire des consuls dure un an.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Deux consuls partagent la fonction ; chacun peut faire contrepoids à l’autre."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.worldhistory.org/Roman_Government/",
+          "claim": "Deux consuls, mandat annuel et contrepoids.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "republique-romaine-institutions",
+      "interaction_slug": "republique-romaine-institutions-reponse-courte",
+      "interaction_id": "663f8213-42b7-4161-be90-54fd572e1d6c",
+      "base": {
+        "prompt": "Quelle assemblée de notables joue un rôle majeur dans les finances et la politique extérieure de la République romaine ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Sénat",
+            "le Sénat",
+            "Sénat romain",
+            "le Sénat romain"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Le Sénat. Son influence est considérable, même si les assemblées de citoyens votent les lois."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "A",
+      "rationale": "Conserver une institution importante, sans la confondre avec un parlement moderne.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quelle assemblée de notables influence fortement les finances et la politique extérieure de la République romaine ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Sénat",
+            "le Sénat",
+            "Sénat romain",
+            "le Sénat romain"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Le Sénat. Son influence coexiste avec les magistrats et les assemblées de citoyens."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.worldhistory.org/Roman_Government/",
+          "claim": "Influence du Sénat.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Sénat",
+          "le Senat",
+          "Sénat romain"
+        ],
+        "reject": [
+          "consuls",
+          "comices centuriates",
+          "tribuns"
+        ]
+      }
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "revolution-francaise-1789-causes",
+      "interaction_slug": "revolution-francaise-1789-causes-qcm",
+      "interaction_id": "b400c0e0-22b7-4afb-b7fa-74008d5b2d28",
+      "base": {
+        "prompt": "Quelle difficulté fragilise les finances de la monarchie à la veille de la Révolution française ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Les dépenses de la conquête de l’Algérie"
+            },
+            {
+              "id": "b",
+              "label": "La reconstruction après les guerres napoléoniennes"
+            },
+            {
+              "id": "c",
+              "label": "Le financement des chemins de fer"
+            },
+            {
+              "id": "d",
+              "label": "Un endettement important et des réformes fiscales bloquées"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "Un endettement important et des réformes fiscales bloquées. La crise financière s’ajoute aux tensions sociales et politiques."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "B",
+      "rationale": "Remplacer Algérie, chemins de fer et Napoléon par des situations fiscales comparables.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quelle difficulté fragilise les finances de la monarchie française avant la Révolution ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La disparition des emprunts de l’État"
+            },
+            {
+              "id": "b",
+              "label": "L’effacement des privilèges fiscaux"
+            },
+            {
+              "id": "c",
+              "label": "La suppression des dépenses militaires"
+            },
+            {
+              "id": "d",
+              "label": "Une dette élevée et des réformes fiscales bloquées"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "Une dette élevée et des réformes fiscales bloquées. La charge financière contribue à la convocation des États généraux en 1789."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.vie-publique.fr/files/2025-02/9782111741027-Extrait.pdf",
+          "claim": "Dette insoutenable, opposition aux réformes et convocation de 1789.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Les trois alternatives ne décrivent pas la crise : les emprunts, privilèges et dépenses militaires subsistent."
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "revolution-francaise-1789-causes",
+      "interaction_slug": "revolution-francaise-1789-causes-vrai-faux",
+      "interaction_id": "51160732-8e44-4b76-b64b-72247ca494f0",
+      "base": {
+        "prompt": "Les mauvaises récoltes contribuent aux tensions qui précèdent la Révolution française.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. La hausse du prix du pain aggrave les difficultés d’une partie de la population."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "A",
+      "rationale": "Cibler une situation quotidienne et documentée, sans prétendre qu’elle explique seule la Révolution.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "La hausse du prix du pain aggrave les tensions à Paris à la veille du 14 juillet 1789.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. L’inquiétude alimentaire s’ajoute aux tensions politiques et à la peur des troupes royales."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.elysee.fr/la-presidence/la-fete-nationale-du-14-juillet",
+          "claim": "Pénurie alimentaire et prix du pain dans les tensions parisiennes de juillet.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "revolution-francaise-1789-causes",
+      "interaction_slug": "revolution-francaise-1789-causes-reponse-courte",
+      "interaction_id": "9af99398-0411-4b53-83c1-98f80e01d1be",
+      "base": {
+        "prompt": "En quelle année commence la Révolution française ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "1789",
+            "en 1789",
+            "l’année 1789"
+          ],
+          "answer_kind": "date"
+        },
+        "explanation": "1789. La réunion des États généraux et les événements de l’été ouvrent une transformation majeure du pays."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "B",
+      "rationale": "Ne pas redemander la date 1789 déjà très présente ; identifier un acteur connu.",
+      "difficulty_rationale": "Repère connu ou observation quotidienne, sans prérequis.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel roi règne en France lorsque commence la Révolution de 1789 ?",
+        "difficulty": 1,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Louis XVI",
+            "Louis 16",
+            "Louis seize",
+            "le roi Louis XVI",
+            "louis 16"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Louis XVI. Il convoque les États généraux pour répondre notamment à la crise financière."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.vie-publique.fr/files/2025-02/9782111741027-Extrait.pdf",
+          "claim": "Louis XVI, difficultés fiscales et États généraux.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Louis XVI",
+          "Louis 16",
+          "Louis seize"
+        ],
+        "reject": [
+          "Louis XIV",
+          "Louis 14",
+          "Louis XV",
+          "Napoléon"
+        ]
+      }
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "routes-soie-echanges-eurasiens",
+      "interaction_slug": "routes-soie-echanges-eurasiens-qcm",
+      "interaction_id": "c6b914ca-bd6d-4a0b-8fdd-1c2ef7404ae9",
+      "base": {
+        "prompt": "Les « routes de la soie » formaient-elles une seule route ou un ensemble d’itinéraires ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Un réseau de routes terrestres et maritimes"
+            },
+            {
+              "id": "b",
+              "label": "Une seule route pavée de la Chine à Rome"
+            },
+            {
+              "id": "c",
+              "label": "Un réseau de canaux reliant les capitales d’Asie"
+            },
+            {
+              "id": "d",
+              "label": "Une voie ferrée reliant la Chine à l’Europe"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Un ensemble d’itinéraires terrestres et maritimes. Les trajets changeaient selon les époques et les échanges."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "B",
+      "rationale": "Supprimer voie ferrée et route pavée unique ; comparer des périmètres géographiques.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Que recouvre l’expression « routes de la soie » ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Un réseau d’itinéraires terrestres et maritimes"
+            },
+            {
+              "id": "b",
+              "label": "Un itinéraire terrestre unique entre Chine et Méditerranée"
+            },
+            {
+              "id": "c",
+              "label": "Un réseau limité aux fleuves d’Asie centrale"
+            },
+            {
+              "id": "d",
+              "label": "Un réseau limité aux ports méditerranéens"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Un réseau d’itinéraires terrestres et maritimes. Les trajets changent avec les échanges et les contextes politiques."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.unesco.org/en/silk-roads/about-silk-roads",
+          "claim": "Réseau dynamique, par terre et par mer.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre périmètres de circulation ; trois réduisent à tort le réseau."
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "routes-soie-echanges-eurasiens",
+      "interaction_slug": "routes-soie-echanges-eurasiens-vf",
+      "interaction_id": "8873f585-738d-40a9-b683-4abf18e5a40d",
+      "base": {
+        "prompt": "Des croyances et des techniques circulaient aussi sur les routes de la soie.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les rencontres entre voyageurs favorisaient les échanges d’idées autant que ceux de marchandises."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "B",
+      "rationale": "Ajouter un fait de dénomination historique, distinct des marchandises et de leur origine.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Le nom « routes de la soie » date de bien après les premiers échanges sur ces itinéraires.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Cette appellation est popularisée au XIXe siècle ; les échanges sont beaucoup plus anciens."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.unesco.org/en/silk-roads/about-silk-roads",
+          "claim": "Appellation de Richthofen au XIXe siècle.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "routes-soie-echanges-eurasiens",
+      "interaction_slug": "routes-soie-echanges-eurasiens-short",
+      "interaction_id": "a0cc5dd9-a98e-4f56-b5e0-f20fcbd7a632",
+      "base": {
+        "prompt": "De quel pays vient à l’origine la soie qui a donné son nom à ces routes commerciales ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Chine",
+            "la Chine",
+            "de Chine",
+            "de la Chine"
+          ]
+        },
+        "explanation": "La Chine. Ce tissu précieux devient l’un des produits emblématiques des échanges à travers l’Eurasie."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "A",
+      "rationale": "Conserver une origine mémorable, sans prétendre que toute soie est encore chinoise.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "De quel pays vient à l’origine la soie qui donne son nom aux routes commerciales d’Eurasie ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Chine",
+            "la Chine",
+            "de Chine",
+            "de la Chine"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "La Chine. La soie devient un produit de luxe recherché bien au-delà de son lieu d’origine."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.unesco.org/en/silk-roads/about-silk-roads",
+          "claim": "Origine chinoise de la soie.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Chine",
+          "de Chine",
+          "la Chine"
+        ],
+        "reject": [
+          "Inde",
+          "Japon",
+          "Perse"
+        ]
+      }
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "routes-soie-echanges",
+      "interaction_slug": "routes-soie-echanges-qcm",
+      "interaction_id": "74b7b540-98f6-419d-877c-73a2929b85e3",
+      "base": {
+        "prompt": "Quelle technique d’origine chinoise s’est diffusée vers l’ouest grâce aux échanges sur les routes de la soie ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La fabrication du papier"
+            },
+            {
+              "id": "b",
+              "label": "La construction des aqueducs romains"
+            },
+            {
+              "id": "c",
+              "label": "La fabrication des vitraux gothiques"
+            },
+            {
+              "id": "d",
+              "label": "La fonte des caractères de l’alphabet latin"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "La fabrication du papier. Ces réseaux faisaient circuler des savoir-faire en plus des produits échangés."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "D",
+      "rationale": "Un personnage offre une entrée accessible ; supprimer un recouvrement de réseau commercial.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "De quelle cité italienne est originaire Marco Polo ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Venise"
+            },
+            {
+              "id": "b",
+              "label": "Gênes"
+            },
+            {
+              "id": "c",
+              "label": "Pise"
+            },
+            {
+              "id": "d",
+              "label": "Florence"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Venise. Ce voyageur devient célèbre en Europe par le récit de ses séjours en Asie."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://heritage.bnf.fr/france-chine/marco-polo-et-livre-merveilles",
+          "claim": "Marco Polo citoyen vénitien.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre cités marchandes italiennes ; Gênes et Pise appartiennent aussi à l’histoire du récit.",
+      "replacement": {
+        "title": "Marco Polo et son récit de voyage",
+        "proposed_node_slug": "marco-polo-recit-voyage",
+        "mapping_reason": "Remplace une deuxième fiche générique sur les routes de la soie ; routes-soie-echanges-eurasiens garde le réseau commercial. Nouveau sujet proposé sans transfert automatique de la maîtrise historique."
+      }
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "routes-soie-echanges",
+      "interaction_slug": "routes-soie-echanges-vrai-faux",
+      "interaction_id": "7a49a56d-460e-45f5-a60e-d995141de39e",
+      "base": {
+        "prompt": "Sur les routes de la soie, les marchands transportaient uniquement du tissu de soie.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Ils échangeaient aussi des épices, des métaux et de nombreux autres produits."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "D",
+      "rationale": "Faire découvrir la fabrication d’un récit de voyage, distincte de l’itinéraire lui-même.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Le récit de Marco Polo est mis par écrit avec l’aide de Rustichello de Pise.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Marco Polo raconte ses souvenirs à cet écrivain pendant leur captivité à Gênes."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://expositions.bnf.fr/livres/polo/grand/fr_2810_001.htm",
+          "claim": "Prologue : récit à Rusticien de Pise en prison à Gênes.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "replacement": {
+        "title": "Marco Polo et son récit de voyage",
+        "proposed_node_slug": "marco-polo-recit-voyage",
+        "mapping_reason": "Remplace une deuxième fiche générique sur les routes de la soie ; routes-soie-echanges-eurasiens garde le réseau commercial. Nouveau sujet proposé sans transfert automatique de la maîtrise historique."
+      }
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "routes-soie-echanges",
+      "interaction_slug": "routes-soie-echanges-reponse-courte",
+      "interaction_id": "788801e2-5805-4a86-934c-0c6e27befa5e",
+      "base": {
+        "prompt": "Quelle religion née en Inde se diffuse vers la Chine, notamment grâce aux moines voyageant sur les routes de la soie ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "bouddhisme",
+            "le bouddhisme"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Le bouddhisme. Les moines transportent des textes et contribuent à transmettre les enseignements du Bouddha."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "D",
+      "rationale": "Distinguer le contenu du récit et la preuve de chaque déplacement ; demander un pays identifiable.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Dans le récit de Marco Polo, dans quel pays actuel se trouve la cour de Kubilai Khan ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Chine",
+            "la Chine",
+            "en Chine"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "La Chine. Son récit décrit la cour du Grand Khan et de nombreux lieux d’Asie."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://heritage.bnf.fr/france-chine/marco-polo-et-livre-merveilles",
+          "claim": "Service du Grand Khan et missions en Chine dans le récit.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Question sur le récit : ne pas déclarer indépendamment démontrée chaque étape du voyage."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Chine",
+          "la Chine",
+          "en Chine"
+        ],
+        "reject": [
+          "Mongolie",
+          "Inde",
+          "Japon"
+        ]
+      },
+      "replacement": {
+        "title": "Marco Polo et son récit de voyage",
+        "proposed_node_slug": "marco-polo-recit-voyage",
+        "mapping_reason": "Remplace une deuxième fiche générique sur les routes de la soie ; routes-soie-echanges-eurasiens garde le réseau commercial. Nouveau sujet proposé sans transfert automatique de la maîtrise historique."
+      }
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "routes-transsahariennes-echanges",
+      "interaction_slug": "routes-transsahariennes-echanges-qcm",
+      "interaction_id": "06da2d6d-c72a-4687-87f8-36b38e485ffa",
+      "base": {
+        "prompt": "Quelles régions les caravanes transsahariennes mettaient-elles en relation ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "L’Afrique de l’Ouest et le Maghreb"
+            },
+            {
+              "id": "b",
+              "label": "L’Afrique de l’Est et la péninsule Arabique"
+            },
+            {
+              "id": "c",
+              "label": "La vallée du Nil et l’Inde"
+            },
+            {
+              "id": "d",
+              "label": "L’Afrique australe et Madagascar"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "L’Afrique de l’Ouest et le Maghreb. Ces échanges reliaient aussi les villes du Sahel au monde méditerranéen."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "A",
+      "rationale": "Conserver des régions réelles, avec notamment pour ne pas prétendre décrire tous les itinéraires.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quelles régions les grandes caravanes transsahariennes relient-elles notamment ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "L’Afrique de l’Ouest et le Maghreb"
+            },
+            {
+              "id": "b",
+              "label": "L’Afrique de l’Est et la péninsule Arabique"
+            },
+            {
+              "id": "c",
+              "label": "La vallée du Nil et l’Inde"
+            },
+            {
+              "id": "d",
+              "label": "L’Afrique australe et Madagascar"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "L’Afrique de l’Ouest et le Maghreb. Les caravanes relient notamment les villes du Sahel aux échanges du nord de l’Afrique."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://whc.unesco.org/en/list/1139/",
+          "claim": "Gao, commerce transsaharien, sel et or ; portée géographique à corroborer.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Compléter la page du tombeau par une carte historique du réseau."
+      ],
+      "status": "A_ARBITRER",
+      "distractor_review": "Quatre liaisons commerciales plausibles ; une seule traverse ici le Sahara vers le Maghreb."
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "routes-transsahariennes-echanges",
+      "interaction_slug": "routes-transsahariennes-echanges-vf",
+      "interaction_id": "aefa4342-78be-4aac-b26f-4afe8e1183e5",
+      "base": {
+        "prompt": "Les caravanes traversant le Sahara empruntaient plusieurs itinéraires selon les époques et les destinations.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les échanges transsahariens reposaient sur un réseau, avec des étapes dans les oasis et les villes."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "B",
+      "rationale": "Remplacer plusieurs itinéraires par des produits concrets, directement documentés.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Les caravanes transsahariennes transportent notamment du sel et de l’or.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Ces produits comptent parmi les marchandises importantes du commerce à travers le Sahara."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://whc.unesco.org/en/list/1139/",
+          "claim": "Puissance de l’empire Songhaï liée au commerce du sel et de l’or.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "routes-transsahariennes-echanges",
+      "interaction_slug": "routes-transsahariennes-echanges-short",
+      "interaction_id": "86aac75a-fa08-4400-b417-8cbe34137d04",
+      "base": {
+        "prompt": "Quel métal précieux venu d’Afrique de l’Ouest était une marchandise majeure du commerce transsaharien ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "or",
+            "l’or",
+            "de l’or"
+          ]
+        },
+        "explanation": "L’or. Il circulait vers le nord, tandis que le sel était notamment transporté vers le sud."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "B",
+      "rationale": "Ne pas redemander l’or déjà nommé dans le vrai/faux ; faire découvrir un lieu du patrimoine.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quelle ville du Mali, capitale de l’empire Songhaï, abrite le tombeau des Askia ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Gao",
+            "la ville de Gao"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Gao. Le monument témoigne de la puissance d’un empire enrichi par les échanges transsahariens."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://whc.unesco.org/en/list/1139/",
+          "claim": "Tombeau construit dans la capitale Gao.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Gao",
+          "la ville de Gao"
+        ],
+        "reject": [
+          "Tombouctou",
+          "Bamako",
+          "Djenné"
+        ]
+      }
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "shoah-genocide-nazi",
+      "interaction_slug": "shoah-genocide-nazi-qcm",
+      "interaction_id": "2e811dd3-3d25-4e52-ae5c-8ef9b1b42871",
+      "base": {
+        "prompt": "Quelle population les nazis et leurs collaborateurs cherchent-ils à exterminer dans la Shoah ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Les Roms et les Sinti"
+            },
+            {
+              "id": "b",
+              "label": "Les prisonniers de guerre soviétiques"
+            },
+            {
+              "id": "c",
+              "label": "Les Juifs d’Europe"
+            },
+            {
+              "id": "d",
+              "label": "Les opposants politiques allemands"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Les Juifs d’Europe. La Shoah désigne leur génocide ; le régime nazi persécute et tue aussi d’autres groupes selon des politiques distinctes."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "A",
+      "rationale": "Préserver la distinction historiographique sans minimiser d’autres victimes.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quelle population est visée par le génocide appelé Shoah ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Les Roms et les Sinti"
+            },
+            {
+              "id": "b",
+              "label": "Les prisonniers de guerre soviétiques"
+            },
+            {
+              "id": "c",
+              "label": "Les Juifs d’Europe"
+            },
+            {
+              "id": "d",
+              "label": "Les opposants politiques allemands"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Les Juifs d’Europe. Les nazis persécutent et assassinent aussi d’autres groupes selon des politiques distinctes."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://encyclopedia.ushmm.org/content/fr/article/introduction-to-the-holocaust",
+          "claim": "Définition de la Shoah et autres persécutions.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre groupes effectivement persécutés ; une seule cible définit le génocide désigné par ce nom."
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "shoah-genocide-nazi",
+      "interaction_slug": "shoah-genocide-nazi-vrai-faux",
+      "interaction_id": "1ddac17d-6eac-4890-a6ed-2b62220b14a1",
+      "base": {
+        "prompt": "Environ six millions de Juifs sont assassinés pendant la Shoah.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Ce bilan englobe notamment les victimes des fusillades de masse et des centres de mise à mort."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "A",
+      "rationale": "Conserver le repère d’ampleur avec environ, sans en faire une précision artificielle.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Environ six millions de Juifs sont assassinés pendant la Shoah.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Ce bilan comprend les victimes des fusillades de masse et des centres de mise à mort."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://encyclopedia.ushmm.org/content/fr/article/introduction-to-the-holocaust",
+          "claim": "Six millions de Juifs assassinés, plusieurs modalités de meurtre.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "shoah-genocide-nazi",
+      "interaction_slug": "shoah-genocide-nazi-reponse-courte",
+      "interaction_id": "2fa735f4-9fde-40a3-a63a-27c108b5b208",
+      "base": {
+        "prompt": "Quel nom hébreu, couramment utilisé en français, désigne le génocide des Juifs d’Europe par les nazis et leurs collaborateurs ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Shoah",
+            "la Shoah",
+            "Choa",
+            "la Choa"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "La Shoah. Le mot signifie « catastrophe » en hébreu ; le terme Holocauste désigne aussi ce génocide."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "B",
+      "rationale": "La question ancienne redemandait le mot Shoah déjà utilisé ; explorer les lieux et leurs fonctions.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel complexe de camps nazis comprend le centre de mise à mort de Birkenau, en Pologne ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Auschwitz",
+            "Auschwitz-Birkenau",
+            "Auschwitz Birkenau",
+            "le complexe d’Auschwitz"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Auschwitz. Ce complexe associe camps de concentration et centre de mise à mort : ces fonctions doivent être distinguées."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://encyclopedia.ushmm.org/content/fr/article/introduction-to-the-holocaust",
+          "claim": "Centre de mise à mort Auschwitz-Birkenau.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Auschwitz",
+          "Auschwitz-Birkenau"
+        ],
+        "reject": [
+          "Dachau",
+          "Treblinka",
+          "Buchenwald"
+        ]
+      }
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "traite-tordesillas-1494",
+      "interaction_slug": "traite-tordesillas-1494-qcm",
+      "interaction_id": "90d1f05b-d176-4615-912f-bbf738744119",
+      "base": {
+        "prompt": "Quelles puissances s’accordent à Tordesillas pour délimiter leurs prétentions sur les terres explorées ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La France et l’Angleterre"
+            },
+            {
+              "id": "b",
+              "label": "La Castille et le Portugal"
+            },
+            {
+              "id": "c",
+              "label": "Le Portugal et les Pays-Bas"
+            },
+            {
+              "id": "d",
+              "label": "La Castille et l’Empire ottoman"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "La Castille et le Portugal. Ce partage négocié entre les couronnes ibériques ne tient pas compte du consentement des populations concernées."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "A",
+      "rationale": "Conserver prétentions pour éviter de présenter un droit naturel à partager le monde.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quelles couronnes négocient à Tordesillas le partage de leurs prétentions sur les terres explorées ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La France et l’Angleterre"
+            },
+            {
+              "id": "b",
+              "label": "La Castille et le Portugal"
+            },
+            {
+              "id": "c",
+              "label": "Le Portugal et les Pays-Bas"
+            },
+            {
+              "id": "d",
+              "label": "La Castille et l’Empire ottoman"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "La Castille et le Portugal. Leur accord de 1494 ne constitue pas le consentement des peuples des territoires concernés."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.unesco.org/en/memory-world/treaty-tordesillas",
+          "claim": "Accord des couronnes ibériques et ligne de partage.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre couples de puissances ; seules Castille et Portugal concluent cet accord."
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "traite-tordesillas-1494",
+      "interaction_slug": "traite-tordesillas-1494-vrai-faux",
+      "interaction_id": "5e107523-ddff-4c2f-af45-c42decde9e4a",
+      "base": {
+        "prompt": "Le traité de Tordesillas attribue la zone située à l’ouest de sa ligne de partage au Portugal.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Le Portugal revendique la zone à l’est ; la Castille, celle à l’ouest."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "A",
+      "rationale": "Conserver une distinction cartographique précise pour un joueur avancé.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Le traité de Tordesillas place la zone à l’ouest de sa ligne de partage dans la sphère portugaise.",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Le Portugal revendique la zone à l’est ; la Castille, celle à l’ouest."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.unesco.org/en/memory-world/treaty-tordesillas",
+          "claim": "Zone portugaise orientale et conséquence pour le Brésil.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "traite-tordesillas-1494",
+      "interaction_slug": "traite-tordesillas-1494-reponse-courte",
+      "interaction_id": "baba43b8-34d1-4fa0-803b-1ce572a330e8",
+      "base": {
+        "prompt": "Quel traité de 1494 explique en partie pourquoi le Brésil a été colonisé par le Portugal ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "traité de Tordesillas",
+            "le traité de Tordesillas",
+            "Tordesillas"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Le traité de Tordesillas. Une partie du territoire du futur Brésil se trouve à l’est de la ligne de partage."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "B",
+      "rationale": "Ne pas redemander Tordesillas déjà nommé ; relier le partage aux langues et à l’histoire d’un pays actuel.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel pays d’Amérique du Sud se trouve en partie dans la zone revendiquée par le Portugal après Tordesillas ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Brésil",
+            "le Brésil",
+            "Brasil"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Le Brésil. Le traité aide à comprendre son histoire coloniale portugaise."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.unesco.org/en/memory-world/treaty-tordesillas",
+          "claim": "Partie orientale du futur Brésil dans la zone portugaise.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Brésil",
+          "le Bresil",
+          "Brasil"
+        ],
+        "reject": [
+          "Argentine",
+          "Pérou",
+          "Portugal"
+        ]
+      }
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "traite-versailles-ordre-europeen",
+      "interaction_slug": "traite-versailles-ordre-europeen-qcm",
+      "interaction_id": "56cfdc88-4c6d-41b3-a7e0-53b6578df653",
+      "base": {
+        "prompt": "Quel traité impose en 1919 des réparations et des restrictions militaires à l’Allemagne ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le traité de Brest-Litovsk"
+            },
+            {
+              "id": "b",
+              "label": "Le traité de Sèvres"
+            },
+            {
+              "id": "c",
+              "label": "Le traité de Saint-Germain-en-Laye"
+            },
+            {
+              "id": "d",
+              "label": "Le traité de Versailles"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "Le traité de Versailles. Il fixe les conditions de paix avec l’Allemagne après la Première Guerre mondiale."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "A",
+      "rationale": "Conserver quatre traités de la même période plutôt que des dates disparates.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quel traité impose en 1919 des réparations et des restrictions militaires à l’Allemagne ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le traité de Brest-Litovsk"
+            },
+            {
+              "id": "b",
+              "label": "Le traité de Sèvres"
+            },
+            {
+              "id": "c",
+              "label": "Le traité de Saint-Germain-en-Laye"
+            },
+            {
+              "id": "d",
+              "label": "Le traité de Versailles"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "Le traité de Versailles. Il fixe les conditions de paix avec l’Allemagne après la Première Guerre mondiale."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.senat.fr/connaitre-le-senat/lhistoire-du-senat/20-janvier-1919-le-banquet-wilson/20-janvier-1919-le-banquet-wilson-le-traite-de-paix/extraits-du-traite-de-paix-dit-traite-de-versailles.html",
+          "claim": "Conditions militaires et réparations du traité.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre traités de fin de guerre, portant sur des acteurs et moments différents."
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "traite-versailles-ordre-europeen",
+      "interaction_slug": "traite-versailles-ordre-europeen-vrai-faux",
+      "interaction_id": "cf93b752-d65b-4c66-871c-44dec6299378",
+      "base": {
+        "prompt": "Le traité de Versailles limite la taille de l’armée allemande.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Il impose notamment un plafond de 100 000 hommes à l’armée de terre."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "B",
+      "rationale": "Rendre le plafond explicite ; fait distinct des réparations sans demander de réciter un chiffre librement.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Le traité de Versailles limite l’armée de terre allemande à 100 000 hommes.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Cette restriction fait partie des clauses militaires imposées à l’Allemagne."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.senat.fr/connaitre-le-senat/lhistoire-du-senat/20-janvier-1919-le-banquet-wilson/20-janvier-1919-le-banquet-wilson-le-traite-de-paix/extraits-du-traite-de-paix-dit-traite-de-versailles.html",
+          "claim": "Restriction de l’armée de terre à 100 000 hommes.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "traite-versailles-ordre-europeen",
+      "interaction_slug": "traite-versailles-ordre-europeen-reponse-courte",
+      "interaction_id": "21d09de8-a835-4f23-9969-298a0aadc0c7",
+      "base": {
+        "prompt": "Quelle organisation internationale créée après la Première Guerre mondiale devait aider à préserver la paix ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Société des Nations",
+            "la Société des Nations",
+            "SDN",
+            "la SDN",
+            "League of Nations"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "La Société des Nations, ou SDN. Elle cherche à organiser la sécurité collective, mais ne parvient pas à empêcher une nouvelle guerre mondiale."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "A",
+      "rationale": "Un nom culturel important ; les appellations française et anglaise désignent la même organisation.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quelle organisation créée après la Première Guerre mondiale doit contribuer à préserver la paix internationale ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Société des Nations",
+            "la Société des Nations",
+            "SDN",
+            "la SDN",
+            "League of Nations"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "La Société des Nations, ou SDN. Elle précède l’ONU, mais ne parvient pas à empêcher une nouvelle guerre mondiale."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://history.state.gov/milestones/1914-1920/league",
+          "claim": "Création et rôle de la Société des Nations.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "SDN",
+          "Société des Nations",
+          "League of Nations"
+        ],
+        "reject": [
+          "ONU",
+          "OTAN",
+          "Union européenne"
+        ]
+      }
+    }
+  ]
+}

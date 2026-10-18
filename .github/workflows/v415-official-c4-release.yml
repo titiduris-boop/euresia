@@ -1,0 +1,44 @@
+name: V4.15 official C4 release checks
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: v415-release-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout immutable PR revision
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Node 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+      - name: Install locked dependencies
+        run: npm ci
+      - name: Lint
+        run: npm run lint
+      - name: Verify protected official scoring, existing V4 shadow, stable replay
+        run: |
+          node scripts/test-v411-static.mts
+          node scripts/test-v411-postgres-node-proof-vector.mts
+          node scripts/test-v412-shadow-projection.mts
+          node scripts/test-v413-bounded-shadow-read.mts
+          node scripts/test-v414-pilot-security.mts
+          node scripts/test-v415-official-scoring.mts
+          node scripts/test-scoring-v410-release-gate.mts
+      - name: Check TypeScript
+        run: npx tsc --noEmit
+      - name: Verify repository is clean
+        run: git diff --check

@@ -1,0 +1,1937 @@
+{
+  "schema_version": "v3-editorial-batch-1",
+  "status": "EDITORIAL_DRAFT_NOT_FOR_IMPORT",
+  "source_release": "culture-g-v2-f67f6a8af8591ee4",
+  "entries": [
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "masques-fonctions-societes-africaines",
+      "interaction_slug": "masques-fonctions-societes-africaines-qcm",
+      "interaction_id": "c4e39439-5fcf-4567-84ee-5f9b07916456",
+      "base": {
+        "prompt": "Pour comprendre un masque utilisé lors d’une cérémonie, pourquoi faut-il aussi regarder la danse et le costume ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Parce que le masque prend sens dans un contexte social, gestuel et musical"
+            },
+            {
+              "id": "b",
+              "label": "Parce qu’un masque n’a jamais de forme sculptée"
+            },
+            {
+              "id": "c",
+              "label": "Parce que tous les masques sont faits pour être portés quotidiennement"
+            },
+            {
+              "id": "d",
+              "label": "Parce que leur fonction est toujours identique d’un pays à l’autre"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Parce que son sens dépend souvent du rituel, des gestes et de la communauté qui l’utilise, pas seulement de sa forme."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "B",
+      "rationale": "Introduire la relation entre objet et usage, documentée par un exemple dogon plutôt qu’une fonction africaine unique.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Pourquoi un masque de cérémonie peut-il perdre une partie de son sens quand on l’expose seul ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Parce que sa signification dépend aussi du costume, des gestes et du rituel"
+            },
+            {
+              "id": "b",
+              "label": "Parce que le bois change de couleur dès qu’il est exposé"
+            },
+            {
+              "id": "c",
+              "label": "Parce que la sculpture est fabriquée après la cérémonie"
+            },
+            {
+              "id": "d",
+              "label": "Parce que sa signification dépend seulement de son prix"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Parce qu’il appartient aussi à une performance et à un rituel. Costume, musique et gestes peuvent compléter la sculpture."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/310376",
+          "claim": "Masque sim, cérémonie dama, sculpture, costume, chant et danse.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Altération physique, ordre de fabrication et valeur marchande ne rendent pas compte de la perte du contexte cérémoniel."
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "masques-fonctions-societes-africaines",
+      "interaction_slug": "masques-fonctions-societes-africaines-vf",
+      "interaction_id": "9e80b578-3764-40cf-a8b8-4f163c988272",
+      "base": {
+        "prompt": "Tous les masques traditionnels africains ont la même signification et sont utilisés de la même manière.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Les fonctions, les styles et les traditions sont très divers d’une société à l’autre."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "B",
+      "rationale": "Remplacer tous les masques identiques par un exemple culturel précis et documenté.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Dans des traditions liées à l’association Sande, des femmes portent des masques-heaumes lors de cérémonies d’initiation.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Ces masques accompagnent notamment le passage de jeunes femmes à l’âge adulte."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/824210",
+          "claim": "Masques sowei ou ndoli jowei portés par des dirigeantes de l’association féminine lors d’initiations.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "masques-fonctions-societes-africaines",
+      "interaction_slug": "masques-fonctions-societes-africaines-reponse-courte",
+      "interaction_id": "78e3291f-f5a7-486a-8dcb-95367f73ba7d",
+      "base": {
+        "prompt": "Quel art du mouvement donne souvent vie à un masque pendant une fête ou une cérémonie ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "danse",
+            "la danse",
+            "une danse",
+            "danse rituelle"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "La danse. Les gestes et la musique peuvent faire partie intégrante de la signification du masque."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "B",
+      "rationale": "Un cas identifié remplace une troisième demande de danse déjà contenue dans le QCM.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "À quel peuple associe-t-on le dama, cérémonie de fin de deuil comprenant des danses masquées ?",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Dogon",
+            "les Dogon",
+            "Dogons",
+            "les Dogons",
+            "peuple dogon"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Aux Dogon. Le dama fait notamment intervenir des masques, des costumes et des danseurs."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/310376",
+          "claim": "Notice du masque sim : Dogon et cérémonie funéraire dama.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Dogon",
+          "les Dogon",
+          "Dogons"
+        ],
+        "reject": [
+          "Mende",
+          "Yoruba",
+          "Bamana"
+        ]
+      }
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "moliere-comedie-caractere",
+      "interaction_slug": "moliere-comedie-caractere-vf",
+      "interaction_id": "52937537-d0cf-4ba0-86c0-70582a16ae0c",
+      "base": {
+        "prompt": "Dans les comédies de Molière, exagérer un défaut de caractère peut faire rire tout en critiquant la société.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. L’avarice, l’hypocrisie ou la vanité deviennent des ressorts comiques."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "B",
+      "rationale": "Un personnage précis illustre la comédie de caractère, sans généralité sur toutes les pièces.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Dans L’Avare, Molière tire un effet comique de l’obsession d’Harpagon pour son argent.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Cette obsession va jusqu’à guider les projets de mariage qu’il impose à ses enfants."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.comedie-francaise.fr/2026-2027/lavare",
+          "claim": "Portrait caricatural, argent et calcul des mariages d’Harpagon.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "moliere-comedie-caractere",
+      "interaction_slug": "moliere-comedie-caractere-reponse-courte",
+      "interaction_id": "43a927f3-d388-4bec-9c75-641e1f815e98",
+      "base": {
+        "prompt": "Quel défaut donne son titre à la pièce de Molière dont Harpagon est le personnage principal ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "avarice",
+            "l’avarice",
+            "avare",
+            "être avare"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "L’avarice. Harpagon préfère son argent au bonheur de ceux qui l’entourent."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "B",
+      "rationale": "Relier théâtre antique et répertoire français au lieu de demander un synonyme arbitraire de petit coffre.",
+      "difficulty_rationale": "Référence littéraire précise reliant une œuvre romaine et son adaptation au XVIIe siècle.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel auteur latin de La Marmite a inspiré Molière pour L’Avare ?",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Plaute",
+            "Plautus",
+            "Titus Maccius Plautus"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Plaute. Molière puise dans une comédie antique pour composer L’Avare."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.comedie-francaise.fr/2010-2011/lavare",
+          "claim": "Présentation : Molière s’inspire de La Marmite de Plaute.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Plaute",
+          "Plautus"
+        ],
+        "reject": [
+          "Térence",
+          "Sénèque",
+          "Aristophane"
+        ]
+      }
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "montage-langage-cinematographique",
+      "interaction_slug": "montage-langage-cinematographique-qcm",
+      "interaction_id": "31e75e93-e7d6-4d3a-8771-844ac6be3dd3",
+      "base": {
+        "prompt": "Au cinéma, que peut produire le rapprochement de deux plans différents ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Créer des liens de sens ou d’émotion entre des plans"
+            },
+            {
+              "id": "b",
+              "label": "Empêcher toute organisation temporelle du récit"
+            },
+            {
+              "id": "c",
+              "label": "Remplacer systématiquement le jeu des acteurs"
+            },
+            {
+              "id": "d",
+              "label": "Garantir qu’un film n’aura qu’une seule interprétation"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Il peut créer une idée, une émotion ou un nouveau sens : c’est l’un des pouvoirs du montage."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "B",
+      "rationale": "Un exemple concret illustre l’effet d’association, sans affirmer que l’expérience originelle attribuée à Koulechov est historiquement certaine.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Au cinéma, associer le même visage à un bol de soupe ou à un deuil peut modifier quoi ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La focale utilisée au tournage"
+            },
+            {
+              "id": "b",
+              "label": "L’émotion que le spectateur attribue au visage"
+            },
+            {
+              "id": "c",
+              "label": "Le nombre de photogrammes du visage"
+            },
+            {
+              "id": "d",
+              "label": "La couleur réelle du décor filmé"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "L’émotion attribuée au visage. L’association avec une autre image peut orienter notre interprétation."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://upopi.ciclic.fr/vocabulaire/file/sceance-9/Seance9ConceptionsDuMontage.pdf",
+          "claim": "Association d’images et effet Koulechov ; l’existence de l’expérience initiale est dite douteuse.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Trois caractéristiques matérielles des plans ne changent pas du seul fait de leur rapprochement."
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "montage-langage-cinematographique",
+      "interaction_slug": "montage-langage-cinematographique-vf",
+      "interaction_id": "374a11c0-9d7d-4ded-bf9b-b0ad8c276ad5",
+      "base": {
+        "prompt": "Au cinéma, une ellipse permet de passer directement à une scène plus tardive sans montrer tout ce qui s’est écoulé.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le récit saute une durée pour se concentrer sur les moments importants."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "A",
+      "rationale": "Conserver un outil narratif distinct de l’association d’émotions.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Une ellipse au cinéma permet de passer à un moment ultérieur du récit sans montrer toute la durée écoulée.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le film peut ainsi sauter un trajet ou plusieurs années en quelques secondes."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://upopi.ciclic.fr/vocabulaire/file/sceance-9/Seance9ConceptionsDuMontage.pdf",
+          "claim": "La source consultée porte sur les conceptions du montage ; la définition spécifique de l’ellipse reste à documenter.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "La définition de l’ellipse n’apparaît pas dans les passages lus ; joindre une source de vocabulaire filmique précise avant validation."
+      ],
+      "status": "A_ARBITRER"
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "montage-langage-cinematographique",
+      "interaction_slug": "montage-langage-cinematographique-reponse-courte",
+      "interaction_id": "8466a70a-92d7-48d7-84ff-7471c33cedd0",
+      "base": {
+        "prompt": "Comment appelle-t-on l’assemblage des plans d’un film pour en construire le rythme et le récit ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "montage",
+            "le montage",
+            "montage cinématographique"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Le montage. L’ordre et la durée des plans influencent ce que comprend le spectateur."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "A",
+      "rationale": "Conserver une pratique du cinéma ; le terme n’est plus donné dans le QCM.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel travail consiste à choisir et assembler les plans pour construire le rythme et le récit d’un film ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "montage",
+            "le montage",
+            "montage cinématographique"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Le montage. L’ordre, la durée et le rapprochement des plans façonnent le film."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://upopi.ciclic.fr/vocabulaire/file/sceance-9/Seance9ConceptionsDuMontage.pdf",
+          "claim": "Choix d’organisation des plans, continuité et production de sens.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "montage",
+          "le montage",
+          "montage cinématographique"
+        ],
+        "reject": [
+          "cadrage",
+          "casting",
+          "étalonnage"
+        ]
+      }
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "motifs-geometriques-art-islamique",
+      "interaction_slug": "motifs-geometriques-art-islamique-qcm",
+      "interaction_id": "94ab8bbe-7eaf-4a3e-8e1d-191a09f41f7d",
+      "base": {
+        "prompt": "Quels décors rencontre-t-on souvent dans l’art des sociétés musulmanes, sur les murs et les objets ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Motifs géométriques, végétaux et calligraphie"
+            },
+            {
+              "id": "b",
+              "label": "Uniquement portraits réalistes, paysages et natures mortes"
+            },
+            {
+              "id": "c",
+              "label": "Uniquement mosaïques romaines, fresques et vitraux"
+            },
+            {
+              "id": "d",
+              "label": "Seulement des motifs géométriques sans autre décor"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Des motifs géométriques, des formes végétales et de la calligraphie, parfois réunis dans une même œuvre."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "B",
+      "rationale": "Préciser non figuratif pour ne pas nier la présence de figures dans d’autres œuvres.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quels éléments peuvent se combiner dans un décor non figuratif des arts du monde islamique ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Portraits, scènes de chasse et animaux"
+            },
+            {
+              "id": "b",
+              "label": "Colonnes doriques, triglyphes et métopes"
+            },
+            {
+              "id": "c",
+              "label": "Arcs-boutants, rosaces et pinacles"
+            },
+            {
+              "id": "d",
+              "label": "Motifs géométriques, végétaux et calligraphie"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "Motifs géométriques, végétaux et calligraphie. Ils peuvent s’associer sur un même objet ou une même surface."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.metmuseum.org/essays/geometric-patterns-in-islamic-art",
+          "claim": "Trois types de décor non figuratif : géométrie, végétaux et calligraphie.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Une combinaison figurative et deux vocabulaires architecturaux distincts ; aucun ne définit ces familles de décor non figuratif."
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "motifs-geometriques-art-islamique",
+      "interaction_slug": "motifs-geometriques-art-islamique-vf",
+      "interaction_id": "77a258f8-0f19-45ab-9bce-fb30af9e247a",
+      "base": {
+        "prompt": "Dans les arts du monde islamique, toute image d’un être vivant a toujours été interdite, quel que soit le contexte.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Les pratiques varient selon les époques, les régions et les usages religieux ou profanes."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "B",
+      "rationale": "Remplacer toute image toujours interdite par un fait positif, sans généraliser aux espaces religieux.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "On trouve des représentations humaines et animales dans certaines œuvres profanes des arts du monde islamique.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les usages de l’image varient selon les lieux, les époques et la fonction des œuvres."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.metmuseum.org/essays/figural-representation-in-islamic-art",
+          "claim": "Représentations figurées en contexte séculier, distinctions de contextes religieux et profanes.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "motifs-geometriques-art-islamique",
+      "interaction_slug": "motifs-geometriques-art-islamique-reponse-courte",
+      "interaction_id": "979df680-4ba6-4d1a-b79d-c230b5b86127",
+      "base": {
+        "prompt": "Comment appelle-t-on l’art de tracer les lettres de manière décorative et expressive ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "calligraphie",
+            "la calligraphie",
+            "écriture calligraphique"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "La calligraphie. Elle occupe une place importante dans de nombreuses traditions artistiques, dont l’art islamique."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "A",
+      "rationale": "Conserver un art important dans plusieurs cultures, sans le réduire à un simple embellissement.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel art consiste à tracer à la main des lettres dont les formes deviennent une création visuelle ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "calligraphie",
+            "la calligraphie",
+            "écriture calligraphique"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "La calligraphie. Le dessin des lettres peut unir écriture, ornement et expression artistique."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.metmuseum.org/exhibitions/listings/2019/decorated-word-islamic-calligraphy",
+          "claim": "Écriture, décoration et création visuelle dans la calligraphie.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "calligraphie",
+          "la calligraphie"
+        ],
+        "reject": [
+          "typographie numérique",
+          "orthographe",
+          "grammaire"
+        ]
+      }
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "neuvieme-symphonie-beethoven",
+      "interaction_slug": "beethoven9-choeur-vf",
+      "interaction_id": "18838969-b9be-477b-8979-34fde7a3fec7",
+      "base": {
+        "prompt": "La Neuvième Symphonie de Beethoven fait intervenir des chanteurs et un chœur dans son dernier mouvement.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Son finale reprend l’Ode à la joie, sur un poème de Friedrich Schiller."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "A",
+      "rationale": "Conserver une particularité audible de l’œuvre, distincte de l’auteur du poème.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Des voix solistes et un chœur interviennent dans le dernier mouvement de la Neuvième Symphonie de Beethoven.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le finale met en musique des paroles de l’Ode à la joie."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://philharmoniedeparis.fr/fr/magazine/series/les-cles-du-classique/les-cles-du-classique-46-la-neuvieme-symphonie-de-beethoven",
+          "claim": "Introduction de voix dans le finale et texte de Schiller.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "neuvieme-symphonie-beethoven",
+      "interaction_slug": "beethoven9-poete-short",
+      "interaction_id": "3870eaa6-f168-4f62-8a7d-6a4c2a16285f",
+      "base": {
+        "prompt": "Quel poète allemand a écrit l’Ode à la joie mise en musique par Beethoven ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Friedrich Schiller",
+            "Schiller"
+          ]
+        },
+        "explanation": "Friedrich Schiller. Les paroles ont inspiré le dernier mouvement de la Neuvième Symphonie."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "A",
+      "rationale": "Conserver le lien entre littérature et musique, sans donner le poète dans le vrai/faux.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel poète allemand a écrit l’Ode à la joie dont Beethoven reprend des paroles dans sa Neuvième Symphonie ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Friedrich Schiller",
+            "Schiller"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Friedrich Schiller. Le poème fournit le texte chanté du célèbre finale."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://philharmoniedeparis.fr/fr/magazine/series/les-cles-du-classique/les-cles-du-classique-46-la-neuvieme-symphonie-de-beethoven",
+          "claim": "Poème de Schiller, thème de l’Hymne à la joie et finale avec chœur.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Schiller",
+          "Friedrich Schiller"
+        ],
+        "reject": [
+          "Goethe",
+          "Heine",
+          "Hölderlin"
+        ]
+      }
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "nuit-etoilee-van-gogh",
+      "interaction_slug": "nuit-etoilee-1889",
+      "interaction_id": "d2f334ed-2d30-4b74-ab60-526e213bec46",
+      "base": {
+        "prompt": "En quelle année Van Gogh a-t-il peint La Nuit étoilée ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "1889",
+            "en 1889"
+          ]
+        },
+        "explanation": "En 1889. Cette toile est devenue l’une des images les plus célèbres de son œuvre."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "B",
+      "rationale": "Un motif visuel remplace une année isolée ; le pilote identifie déjà le peintre.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel arbre sombre se dresse au premier plan, à gauche, dans La Nuit étoilée de Van Gogh ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "cyprès",
+            "un cyprès",
+            "le cyprès",
+            "cypres"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Un cyprès. Sa silhouette verticale contraste avec le mouvement tourbillonnant du ciel."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.moma.org/collection/works/79802",
+          "claim": "Notice : cyprès à gauche, ciel tourbillonnant et composition remaniée.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "cyprès",
+          "un cyprès",
+          "cypres"
+        ],
+        "reject": [
+          "sapin",
+          "peuplier",
+          "olivier"
+        ]
+      }
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "nuit-etoilee-van-gogh",
+      "interaction_slug": "nuit-etoilee-saint-remy",
+      "interaction_id": "417f6d7c-a4ac-4a6e-9419-5df488856999",
+      "base": {
+        "prompt": "Van Gogh a peint La Nuit étoilée pendant son séjour à Saint-Rémy-de-Provence.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Il se trouvait alors dans un établissement de soins du sud de la France."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "A",
+      "rationale": "Conserver le contexte de création sans réduire l’œuvre à une reproduction exacte de la vue.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Van Gogh peint La Nuit étoilée pendant son séjour dans un établissement de soins à Saint-Rémy-de-Provence.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Il y réalise la toile en juin 1889, en mêlant observation du paysage et imagination."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.moma.org/collection/works/79802",
+          "claim": "Saint-Paul-de-Mausole, Saint-Rémy, juin 1889 ; observation et transformation du paysage.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "odyssee-homere",
+      "interaction_slug": "odyssee-retour-ithaque-vf",
+      "interaction_id": "81eb3f30-09c7-4c04-bce1-bd01ea0787e1",
+      "base": {
+        "prompt": "Dans L’Odyssée, la déesse Athéna aide à plusieurs reprises Ulysse et son fils Télémaque.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Athéna intervient en leur faveur tout au long du récit."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "A",
+      "rationale": "Conserver une intervention précise de la déesse plutôt qu’une affirmation sur tout le récit.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Dans L’Odyssée, Athéna soutient Télémaque dans sa recherche de nouvelles de son père Ulysse.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Elle l’encourage à agir et à partir s’informer auprès d’autres héros."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://classics.mit.edu/Homer/odyssey.1.i.html",
+          "claim": "Livre I, traduction Butler : Minerva, équivalent latin d’Athéna, encourage Telemachus.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "odyssee-homere",
+      "interaction_slug": "odyssee-auteur-short",
+      "interaction_id": "9fdee258-f672-4a65-a9e4-3517b1c7cd95",
+      "base": {
+        "prompt": "À quel poète grec de l’Antiquité attribue-t-on traditionnellement L’Odyssée ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Homère",
+            "à Homère",
+            "Homere"
+          ]
+        },
+        "explanation": "À Homère, auquel on attribue aussi L’Iliade. L’origine exacte de ces poèmes reste discutée."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "A",
+      "rationale": "Conserver traditionnellement sans prétendre identifier avec certitude un auteur historique unique.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "À quel poète grec attribue-t-on traditionnellement L’Odyssée ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Homère",
+            "à Homère",
+            "Homere",
+            "Homer"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "À Homère. Il s’agit d’une attribution traditionnelle ; la formation des poèmes homériques reste discutée."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://classics.mit.edu/Homer/odyssey.1.i.html",
+          "claim": "Le texte est présenté sous le nom Homer ; attribution traditionnelle.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "La notice confirme l’attribution, mais compléter la source sur la formation orale et la question homérique avant validation de la nuance historique."
+      ],
+      "status": "A_ARBITRER",
+      "grading_examples": {
+        "accept": [
+          "Homère",
+          "Homere",
+          "Homer"
+        ],
+        "reject": [
+          "Virgile",
+          "Hésiode",
+          "Sophocle"
+        ]
+      }
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "ordres-architecturaux-grecs",
+      "interaction_slug": "ordres-architecturaux-grecs-qcm",
+      "interaction_id": "f41f932d-0bc7-468a-bb4e-64183661bd32",
+      "base": {
+        "prompt": "Quel détail reconnaît-on sur les chapiteaux des colonnes ioniques de la Grèce antique ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Les volutes du chapiteau"
+            },
+            {
+              "id": "b",
+              "label": "Les feuilles d'acanthe du chapiteau"
+            },
+            {
+              "id": "c",
+              "label": "L'absence systématique de toute frise"
+            },
+            {
+              "id": "d",
+              "label": "Un arc brisé au-dessus de la colonne"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Les volutes, deux formes en spirale qui ornent la partie supérieure de la colonne."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "B",
+      "rationale": "Conserver un détail visible et remplacer les distracteurs sans rapport par des éléments architecturaux.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quel décor reconnaît-on sur le chapiteau d’une colonne ionique grecque ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Deux volutes en spirale"
+            },
+            {
+              "id": "b",
+              "label": "Des feuilles d’acanthe très développées"
+            },
+            {
+              "id": "c",
+              "label": "Une couronne de statues humaines"
+            },
+            {
+              "id": "d",
+              "label": "Une frise de triglyphes et de métopes"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Deux volutes en spirale. Elles donnent au chapiteau son allure d’enroulement de chaque côté."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.metmuseum.org/essays/architecture-in-ancient-greece",
+          "claim": "Description du chapiteau ionique avec volutes.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Acanthe pour le corinthien ; statues et frise dorique ne caractérisent pas le chapiteau ionique."
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "ordres-architecturaux-grecs",
+      "interaction_slug": "ordres-architecturaux-grecs-vf",
+      "interaction_id": "7b8fa533-6fef-4cb5-98ac-7f8098c5e72b",
+      "base": {
+        "prompt": "Les chapiteaux corinthiens sont souvent décorés de feuilles d’acanthe.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Ces ornements végétaux donnent à l’ordre corinthien un aspect très élaboré."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "A",
+      "rationale": "Conserver un deuxième ordre reconnaissable par un motif réel.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Les chapiteaux corinthiens sont ornés de feuilles d’acanthe.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Ce décor végétal les distingue notamment des volutes ioniques et des chapiteaux doriques plus sobres."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.metmuseum.org/essays/architecture-in-ancient-greece",
+          "claim": "Chapiteaux corinthiens : acanthus leaves, spirales et palmettes.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "ordres-architecturaux-grecs",
+      "interaction_slug": "ordres-architecturaux-grecs-reponse-courte",
+      "interaction_id": "33b89f3a-76bd-4949-890f-85e69cc754d6",
+      "base": {
+        "prompt": "Comment appelle-t-on l’ordre architectural grec au chapiteau généralement le plus sobre ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "dorique",
+            "ordre dorique",
+            "l’ordre dorique",
+            "le dorique"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "L’ordre dorique. Il est plus simple dans sa décoration que les ordres ionique et corinthien."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "A",
+      "rationale": "Préciser les trois ordres grecs pour exclure l’ordre toscan de la comparaison.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Parmi les ordres dorique, ionique et corinthien, lequel a généralement le chapiteau le plus sobre ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "dorique",
+            "ordre dorique",
+            "l’ordre dorique",
+            "le dorique"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "L’ordre dorique. Son chapiteau est bien moins orné que ceux des deux autres ordres grecs."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.metmuseum.org/essays/architecture-in-ancient-greece",
+          "claim": "Ordre dorique : chapiteau sobre comparé aux développements ioniques et corinthiens.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "dorique",
+          "ordre dorique"
+        ],
+        "reject": [
+          "ionique",
+          "corinthien",
+          "toscan"
+        ]
+      }
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "origines-jazz-nouvelle-orleans",
+      "interaction_slug": "jazz-ville-qcm",
+      "interaction_id": "6708563d-c169-4075-80db-38cea480c363",
+      "base": {
+        "prompt": "Dans quelle ville du sud des États-Unis le jazz s’est-il particulièrement développé ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La Nouvelle-Orléans"
+            },
+            {
+              "id": "b",
+              "label": "Seattle"
+            },
+            {
+              "id": "c",
+              "label": "Boston"
+            },
+            {
+              "id": "d",
+              "label": "Denver"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "À La Nouvelle-Orléans, au croisement de différentes traditions musicales afro-américaines."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "B",
+      "rationale": "Éviter l’invention par une seule personne et proposer quatre villes de l’histoire musicale américaine.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quelle ville de Louisiane est un foyer majeur des débuts du jazz ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Bâton-Rouge"
+            },
+            {
+              "id": "b",
+              "label": "Lafayette"
+            },
+            {
+              "id": "c",
+              "label": "La Nouvelle-Orléans"
+            },
+            {
+              "id": "d",
+              "label": "Shreveport"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "La Nouvelle-Orléans. Le jazz y prend forme au croisement de traditions afro-américaines et d’autres influences musicales."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.nps.gov/jazz/learn/historyculture/jazz_history.htm",
+          "claim": "Histoire du jazz à La Nouvelle-Orléans et contribution des populations d’héritage africain.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre villes de Louisiane ; La Nouvelle-Orléans est le foyer historique documenté des débuts du jazz."
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "origines-jazz-nouvelle-orleans",
+      "interaction_slug": "jazz-blues-ragtime-vf",
+      "interaction_id": "be548fc5-79ce-4e2f-83f6-7d0a3481920e",
+      "base": {
+        "prompt": "Le blues et le ragtime ont contribué à l’émergence du jazz.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le jazz mêle plusieurs influences rythmiques, mélodiques et culturelles."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "A",
+      "rationale": "Conserver une pluralité d’influences, distincte du foyer géographique.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Le blues et le ragtime font partie des influences qui ont contribué à la naissance du jazz.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le jazz intègre aussi des marches, des spirituals et d’autres traditions."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.nps.gov/jazz/learn/historyculture/jazz_history.htm",
+          "claim": "Émergence du jazz : ragtime, blues, spirituals, marches et répertoire populaire.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "origines-jazz-nouvelle-orleans",
+      "interaction_slug": "jazz-siecle-short",
+      "interaction_id": "a75dee1a-342c-47e4-aae3-e784db64f7ef",
+      "base": {
+        "prompt": "Au début de quel siècle le jazz commence-t-il à se développer à La Nouvelle-Orléans ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "XXe siècle",
+            "20e siècle",
+            "20ème siècle",
+            "vingtième siècle",
+            "20e",
+            "XXe"
+          ]
+        },
+        "explanation": "Au début du XXe siècle, avant de se diffuser dans le reste des États-Unis et du monde."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "B",
+      "rationale": "Une pratique d’écoute remplace une frontière de siècle peu mémorable.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel mot désigne le fait d’inventer des phrases musicales pendant qu’on joue, pratique centrale du jazz ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "improvisation",
+            "l’improvisation",
+            "improviser",
+            "improvisation musicale"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "L’improvisation. Le musicien construit une partie de son interprétation dans l’instant."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.nps.gov/jazz/learn/historyculture/history_early.htm",
+          "claim": "Cuivres improvisant collectivement et son polyphonique des débuts du jazz.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "improvisation",
+          "l’improvisation",
+          "improviser"
+        ],
+        "reject": [
+          "lecture à vue",
+          "playback",
+          "accordage"
+        ]
+      }
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "periodes-musique-classique",
+      "interaction_slug": "periodes-musique-classique-qcm",
+      "interaction_id": "6b369ce4-eaf7-4c0c-b052-a7b7febaf3b7",
+      "base": {
+        "prompt": "Quels compositeurs célèbres associe-t-on à la musique classique viennoise du XVIIIe siècle ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Haydn et Mozart"
+            },
+            {
+              "id": "b",
+              "label": "Hildegarde de Bingen et Pérotin uniquement"
+            },
+            {
+              "id": "c",
+              "label": "John Cage et Karlheinz Stockhausen"
+            },
+            {
+              "id": "d",
+              "label": "Bessie Smith et Robert Johnson"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Joseph Haydn et Wolfgang Amadeus Mozart figurent parmi les grandes figures de cette période."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "B",
+      "rationale": "Quatre paires de compositeurs, au lieu de mélanger périodes et traditions sans équilibre.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quel duo de compositeurs incarne le classicisme viennois du XVIIIe siècle ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Bach et Haendel"
+            },
+            {
+              "id": "b",
+              "label": "Chopin et Liszt"
+            },
+            {
+              "id": "c",
+              "label": "Debussy et Ravel"
+            },
+            {
+              "id": "d",
+              "label": "Haydn et Mozart"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "Haydn et Mozart. Ils occupent une place majeure dans l’essor de la symphonie et de la musique de chambre."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://pad.philharmoniedeparis.fr/0978706-les-grandes-figures-mozart.aspx?_lg=fr-FR",
+          "claim": "Mozart et Haydn incarnent la musique classique viennoise et l’essor de la symphonie.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Trois paires associées respectivement au baroque, au romantisme et à des courants français plus tardifs."
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "periodes-musique-classique",
+      "interaction_slug": "periodes-musique-classique-vf",
+      "interaction_id": "13359843-0dad-42dc-be60-924ce4937543",
+      "base": {
+        "prompt": "Les dates de début et de fin des périodes musicales sont des conventions plutôt que des frontières parfaitement nettes.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les styles évoluent progressivement et se chevauchent selon les compositeurs et les régions."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "B",
+      "rationale": "Un contexte réel évite d’enseigner des frontières de dates rigides.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Au temps de Mozart, plusieurs styles musicaux peuvent coexister et se transformer progressivement.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les noms de périodes servent de repères, sans découper l’histoire en blocs parfaitement séparés."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://collectionsdumusee.philharmoniedeparis.fr/contexte-musical-a-l-epoque-de-mozart.aspx?_lg=fr-FR",
+          "claim": "Style galant présenté comme transition entre baroque et classique.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "periodes-musique-classique",
+      "interaction_slug": "periodes-musique-classique-reponse-courte",
+      "interaction_id": "6fcea67c-b000-4ccb-97f7-0dff0a887dfb",
+      "base": {
+        "prompt": "Quel compositeur autrichien a écrit l’opéra La Flûte enchantée ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Mozart",
+            "Wolfgang Amadeus Mozart",
+            "Wolfgang Mozart",
+            "W. A. Mozart"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Wolfgang Amadeus Mozart. Cet opéra a été créé à Vienne en 1791."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "B",
+      "rationale": "Mozart figure déjà dans le QCM ; situer la création complète le repère de période.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Dans quelle capitale La Flûte enchantée de Mozart a-t-elle été créée en 1791 ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Vienne",
+            "Vienna",
+            "Wien"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Vienne. Cet opéra est créé au Freihaus-Theater auf der Wieden."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.metopera.org/globalassets/user-information/nightly-opera-streams/week-41/playbills/dec-30-flute.pdf",
+          "claim": "Premiere : Freihaus-Theater auf der Wieden, Vienna, 1791.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Vienne",
+          "Vienna",
+          "Wien"
+        ],
+        "reject": [
+          "Salzbourg",
+          "Prague",
+          "Paris"
+        ]
+      }
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "perspective-lineaire-renaissance",
+      "interaction_slug": "perspective-point-fuite-qcm",
+      "interaction_id": "66aa82ba-a1e0-44e3-9e84-a2b8c5446ea3",
+      "base": {
+        "prompt": "En dessin, comment appelle-t-on l’endroit où semblent se rejoindre des lignes parallèles qui s’éloignent ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Un point de fuite"
+            },
+            {
+              "id": "b",
+              "label": "Le bord inférieur uniquement"
+            },
+            {
+              "id": "c",
+              "label": "Plusieurs couleurs"
+            },
+            {
+              "id": "d",
+              "label": "Le centre physique de la toile uniquement"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Le point de fuite. Il aide à représenter la profondeur sur une surface plane."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "B",
+      "rationale": "Un paysage familier rend la géométrie accessible et précise des lignes qui s’éloignent.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Dans un dessin en perspective, vers quoi semblent converger les bords parallèles d’une route qui s’éloigne ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La source de lumière"
+            },
+            {
+              "id": "b",
+              "label": "Le centre de gravité"
+            },
+            {
+              "id": "c",
+              "label": "Un point de fuite"
+            },
+            {
+              "id": "d",
+              "label": "La signature de l’artiste"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Un point de fuite. Ce repère aide à donner une impression de profondeur sur une surface plane."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.nationalgallery.org.uk/paintings/glossary/perspective",
+          "claim": "Lignes parallèles fuyantes convergeant vers un vanishing point.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Trois repères d’une image ou d’un objet qui ne définissent pas la convergence des lignes de la route."
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "perspective-lineaire-renaissance",
+      "interaction_slug": "perspective-profondeur-vf",
+      "interaction_id": "1517f60c-96b4-4527-bce1-3771f86f80a8",
+      "base": {
+        "prompt": "La perspective linéaire utilise des règles géométriques pour donner une impression de profondeur.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les artistes de la Renaissance ont développé des méthodes pour organiser l’espace représenté."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "A",
+      "rationale": "Conserver la relation entre géométrie et illusion, sans prétendre qu’il s’agit de la seule méthode.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "La perspective linéaire peut construire une illusion de profondeur à l’aide de règles géométriques.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Elle organise les lignes et les tailles apparentes pour représenter un espace en trois dimensions."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.nationalgallery.org.uk/paintings/glossary/perspective",
+          "claim": "Illusion d’espace tridimensionnel et construction mathématique.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "perspective-lineaire-renaissance",
+      "interaction_slug": "perspective-brunelleschi-short",
+      "interaction_id": "f4615fbd-1678-42e6-80a4-a59ad62f2d03",
+      "base": {
+        "prompt": "Quel architecte florentin du XVe siècle est associé aux premières expériences de perspective linéaire ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Filippo Brunelleschi",
+            "Brunelleschi"
+          ]
+        },
+        "explanation": "Filippo Brunelleschi. Ses recherches ont influencé les peintres de la Renaissance."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "A",
+      "rationale": "Conserver un acteur de la Renaissance à un niveau avancé, sans en faire le seul auteur de toute représentation en profondeur.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel architecte florentin est associé aux expériences fondatrices de la perspective linéaire au début du XVe siècle ?",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Filippo Brunelleschi",
+            "Brunelleschi"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Filippo Brunelleschi. Ses expériences à Florence précèdent la codification de la méthode par Alberti."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.nationalgallery.org.uk/paintings/glossary/perspective",
+          "claim": "Brunelleschi à Florence ; codification dans De Pictura d’Alberti.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Brunelleschi",
+          "Filippo Brunelleschi"
+        ],
+        "reject": [
+          "Alberti",
+          "Giotto",
+          "Palladio"
+        ]
+      }
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "premieres-projections-lumiere-1895",
+      "interaction_slug": "lumiere-seuls-inventeurs-vf",
+      "interaction_id": "27782914-9104-453e-8af4-e142ade21ce7",
+      "base": {
+        "prompt": "Les frères Lumière étaient les seuls inventeurs du XIXe siècle à travailler sur les images animées.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. D’autres pionniers avaient aussi mis au point des systèmes de prise de vues et de projection."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "B",
+      "rationale": "Remplacer seuls inventeurs par la contribution documentée d’un autre pionnier.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Avant le Cinématographe Lumière, Edison avait déjà développé un appareil permettant de regarder des images animées.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le Kinétoscope se regardait individuellement ; les Lumière travaillent notamment à la projection pour une assemblée."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.institut-lumiere.org/le-cinematographe-lumiere",
+          "claim": "Le Kinétoscope Edison comme point de départ de la réflexion Lumière.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "premieres-projections-lumiere-1895",
+      "interaction_slug": "lumiere-appareil-short",
+      "interaction_id": "15f9d5cf-f4fe-418a-96b0-d2cf29776b68",
+      "base": {
+        "prompt": "Comment s’appelait l’appareil des frères Lumière qui permettait de filmer et de projeter des images ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Cinématographe",
+            "le Cinématographe",
+            "cinématographe Lumière",
+            "le cinématographe Lumière"
+          ]
+        },
+        "explanation": "Le Cinématographe. Il pouvait servir à filmer et à projeter de courtes scènes animées."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "A",
+      "rationale": "Conserver un objet d’invention concret ; distinguer les fonctions sans revendiquer toutes les premières mondiales.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel appareil des frères Lumière réunissait les fonctions de caméra et de projecteur ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Cinématographe",
+            "le Cinématographe",
+            "cinématographe Lumière",
+            "le cinématographe Lumière"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Le Cinématographe. Il permettait aussi de tirer des copies des films."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.institut-lumiere.org/le-cinematographe-lumiere",
+          "claim": "Même appareil : caméra, tireuse et projecteur.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Cinématographe",
+          "cinématographe Lumière"
+        ],
+        "reject": [
+          "Kinétoscope",
+          "Photorama",
+          "lanterne magique"
+        ]
+      }
+    }
+  ]
+}

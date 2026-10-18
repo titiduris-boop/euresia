@@ -68,6 +68,8 @@ export type MissionCandidateV1 = {
     | null;
 
   domainRating: number | null;
+  /** Only populated for versioned V3 candidates. V1/V2 callers keep their policy. */
+  targetDifficultyOverride?: 1|2|3|4|5;
 
   // Legacy fallback for callers without detailed history.
   completedRecently: boolean;
@@ -309,6 +311,8 @@ function candidateTargetDifficulty({
   globalRating:
     number;
 }) {
+  if(candidate.targetDifficultyOverride!==undefined)return {rating:candidate.domainRating??300,
+    difficulty:candidate.targetDifficultyOverride,source:'domain' as const};
   const rating =
     candidate.domainRating ??
     globalRating;

@@ -1,0 +1,43 @@
+import assert from "node:assert/strict";
+import {readFileSync} from "node:fs";
+import {enabledCompletionReadOnlyV41012} from "../lib/learning/v41012-completion-preview-guard.ts";
+const guard=(flag:string|undefined,vercelEnvironment:string|undefined,nodeEnvironment:string|undefined)=>
+ enabledCompletionReadOnlyV41012({flag,vercelEnvironment,nodeEnvironment});
+let n=0;
+function check(name:string,cb:()=>void){try{cb();n++;}catch(error){throw new Error("FAILED "+name,{cause:error});}}
+check("preview must opt in",()=>assert.equal(guard("1","preview","production"),true));
+check("development can opt in",()=>assert.equal(guard("1",undefined,"development"),true));
+check("vercel development can opt in",()=>assert.equal(guard("1","development","production"),true));
+check("flag absent",()=>assert.equal(guard(undefined,"preview","production"),false));
+check("flag wrong",()=>assert.equal(guard("true","preview","production"),false));
+check("production always excluded",()=>assert.equal(guard("1","production","production"),false));
+check("cloud missing explicit environment",()=>assert.equal(guard("1",undefined,"production"),false));
+const loader=readFileSync("lib/learning/v41011-completion-readiness-loader.ts","utf8");
+const route=readFileSync("app/api/mission-runs/complete/route.ts","utf8");
+const page=readFileSync("app/admin/v4-lab/readiness/recette/page.tsx","utf8");
+const client=readFileSync("components/admin/v41012-completion-readonly-recette.tsx","utf8");
+check("server identity from auth",()=>assert.match(route,/supabase\.auth\.getUser\(\)/));
+check("admin gate before query",()=>assert.ok(page.indexOf("requireAdminV1")<page.indexOf('from("mission_runs")')));
+check("individual player scoping",()=>assert.match(page,/\.eq\("user_id",actor\.id\)/));
+check("only active personal runs",()=>assert.match(page,/\.eq\("status","in_progress"\)/));
+check("flag checked before reads",()=>assert.ok(page.indexOf("if(available)")<page.indexOf('from("mission_runs")')));
+check("pure gate enforced in loader",()=>assert.match(loader,/enabledCompletionReadOnlyV41012/));
+check("source content versions verified",()=>assert.match(loader,/interaction_versions_v2/));
+check("only selected release",()=>assert.match(loader,/\.eq\("release_id",run\.content_release_id\)/));
+check("no shared global content toggle",()=>assert.doesNotMatch(loader,/contentVersioningEnabledV2\(/));
+check("client explicitly sends opt in",()=>assert.match(client,/v41011ReadOnlyPreview:true/));
+check("client expects intentional refusal",()=>assert.match(client,/response\.status!==409/));
+check("client checks result flags",()=>assert.match(client,/observation\.databaseWritePerformed!==false/));
+check("source always exits prior to official XP",()=>{
+ const guardIndex=route.indexOf("if (body?.v41011ReadOnlyPreview === true)");
+ const officialIndex=route.indexOf("// 3. Retrieve Mission run");
+ assert.ok(guardIndex>=0 && guardIndex<officialIndex);
+ assert.match(route,/V41011_SHADOW_COMPLETION_NOT_ATTESTED/);
+});
+check("loader contains no mutation methods",()=>assert.doesNotMatch(loader,/\.(insert|upsert|update|delete|rpc)\(/));
+check("page contains no mutation methods",()=>assert.doesNotMatch(page,/\.(insert|upsert|update|delete|rpc)\(/));
+check("no client Supabase calls",()=>assert.doesNotMatch(client,/createClient|createAdminClient|supabase|service_role|XP_MODEL_VERSION/));
+check("page admin permission",()=>assert.match(page,/actor\.role!=="owner"&&actor\.role!=="admin"/));
+check("browser uses same-origin",()=>assert.match(client,/credentials:"same-origin"/));
+check("no production environment additions",()=>assert.doesNotMatch(page,/VERCEL_ENV.*production.*true/));
+console.log("PASS V4.10.12: "+n+" preview-only real-session observation guard/source checks; no scoring write");

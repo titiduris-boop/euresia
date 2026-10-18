@@ -1,0 +1,1671 @@
+{
+  "schema_version": "v3-editorial-batch-1",
+  "status": "EDITORIAL_DRAFT_NOT_FOR_IMPORT",
+  "source_release": "culture-g-v2-f67f6a8af8591ee4",
+  "entries": [
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "racines-blues-histoire-musicale",
+      "interaction_slug": "racines-blues-histoire-musicale-qcm",
+      "interaction_id": "bf5b0abb-8025-453a-93f1-fdb4e77e82a3",
+      "base": {
+        "prompt": "Dans quelles communautés et quelle région des États-Unis le blues s’est-il développé ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Dans les communautés afro-américaines du Sud des États-Unis, autour de la fin du XIXe et du début du XXe siècle"
+            },
+            {
+              "id": "b",
+              "label": "Dans les cours royales de la France médiévale uniquement"
+            },
+            {
+              "id": "c",
+              "label": "Après l’invention d’Internet"
+            },
+            {
+              "id": "d",
+              "label": "Dans les opéras italiens du XVIIe siècle uniquement"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Dans les communautés afro-américaines du Sud, à la fin du XIXe siècle et au début du XXe siècle."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "B",
+      "rationale": "Conserver les racines sociales en remplaçant les anachronismes absurdes par d’autres milieux musicaux.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Dans quel milieu le blues prend-il forme à la fin du XIXe siècle ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Les communautés afro-américaines du Sud des États-Unis"
+            },
+            {
+              "id": "b",
+              "label": "Les conservatoires impériaux de Vienne"
+            },
+            {
+              "id": "c",
+              "label": "Les communautés rurales des Andes"
+            },
+            {
+              "id": "d",
+              "label": "Les cours de l’Inde du Nord"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Dans les communautés afro-américaines du Sud des États-Unis. Le blues se développe avant ses premiers enregistrements."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.loc.gov/collections/songs-of-america/articles-and-essays/musical-styles/popular-songs-of-the-day/blues/",
+          "claim": "Blues joué et chanté par des musiciens afro-américains du Sud dès les années 1890.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Trois milieux de véritables traditions musicales, sans rapport avec les origines du blues."
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "racines-blues-histoire-musicale",
+      "interaction_slug": "racines-blues-histoire-musicale-vf",
+      "interaction_id": "6a195a44-2c3e-42b7-a8c8-529c4d8e74a9",
+      "base": {
+        "prompt": "Les morceaux de blues comptent tous exactement douze mesures.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. La grille de douze mesures est très connue, mais il existe aussi d’autres formes de blues."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "B",
+      "rationale": "Tester une structure caractéristique sans transformer tous exactement en piège de quantificateur.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "La grille de douze mesures est une forme courante du blues.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. C’est une structure importante du genre, sans être la seule possible."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.loc.gov/collections/songs-of-america/articles-and-essays/musical-styles/popular-songs-of-the-day/blues/",
+          "claim": "La forme de douze mesures est présentée comme dominante.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "La source indexée atteste la forme dominante ; joindre un exemple documenté d’autre longueur avant validation de la dernière précision."
+      ],
+      "status": "A_ARBITRER"
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "racines-blues-histoire-musicale",
+      "interaction_slug": "racines-blues-histoire-musicale-reponse-courte",
+      "interaction_id": "ad34459a-61c7-4cce-850b-e6b83f9648aa",
+      "base": {
+        "prompt": "Quel genre musical né notamment à La Nouvelle-Orléans a été fortement nourri par le blues ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "jazz",
+            "le jazz"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Le jazz. Il partage certaines racines et pratiques musicales avec le blues, même s’il a aussi d’autres influences."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "A",
+      "rationale": "Conserver le lien entre les deux traditions en donnant des indices qui excluent le rock ou la soul.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel genre musical apparu notamment à La Nouvelle-Orléans compte le blues et le ragtime parmi ses influences ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "jazz",
+            "le jazz"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Le jazz. Sa naissance associe plusieurs traditions musicales, dont le blues."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.nps.gov/jazz/learn/historyculture/jazz_history.htm",
+          "claim": "Émergence du jazz au croisement du blues, ragtime, spirituals et marches.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "jazz",
+          "le jazz"
+        ],
+        "reject": [
+          "rock",
+          "soul",
+          "country"
+        ]
+      }
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "renaissance-humanisme-redecouverte-antiquite",
+      "interaction_slug": "renaissance-humanisme-redecouverte-antiquite-qcm",
+      "interaction_id": "2330ef28-7ed3-40ad-a992-906f6ffb8aa1",
+      "base": {
+        "prompt": "Pendant la Renaissance, pourquoi les humanistes se passionnent-ils pour les textes grecs et romains ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Étudier à nouveau des textes grecs et latins"
+            },
+            {
+              "id": "b",
+              "label": "Copier uniquement les fortifications médiévales"
+            },
+            {
+              "id": "c",
+              "label": "Écarter les textes anciens de l’enseignement"
+            },
+            {
+              "id": "d",
+              "label": "Limiter l’étude de l’Antiquité aux bâtiments"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Ils cherchent à mieux comprendre l’être humain et le monde en relisant, traduisant et discutant les auteurs anciens."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "B",
+      "rationale": "Réparer la question pourquoi dont la réponse répétait étudier ; montrer un travail concret sur les textes.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quelle démarche caractérise les humanistes de la Renaissance face aux auteurs grecs et latins ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Privilégier les commentaires médiévaux plutôt que les textes d’origine"
+            },
+            {
+              "id": "b",
+              "label": "Se concentrer sur des résumés sans étudier les langues anciennes"
+            },
+            {
+              "id": "c",
+              "label": "Retrouver, comparer et traduire les textes anciens"
+            },
+            {
+              "id": "d",
+              "label": "Remplacer les œuvres originales par des adaptations chevaleresques"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Retrouver, comparer et traduire leurs textes. Ils cherchent notamment à mieux comprendre la pensée des auteurs anciens."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://classes.bnf.fr/dossitsm/humalumi.htm",
+          "claim": "Recherche de manuscrits, étude des langues, authenticité et traductions.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre orientations d’étude ou de transmission ; la recherche humaniste présentée est le retour aux textes et aux langues d’origine."
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "renaissance-humanisme-redecouverte-antiquite",
+      "interaction_slug": "renaissance-humanisme-redecouverte-antiquite-vf",
+      "interaction_id": "3daf6e90-cc95-4508-a021-7ccfcd4513a0",
+      "base": {
+        "prompt": "L’humanisme suffit à résumer à lui seul tous les changements artistiques et scientifiques de la Renaissance.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. C’est un courant intellectuel important, mais la Renaissance comprend bien d’autres innovations."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "B",
+      "rationale": "Remplacer une prétention à résumer toute la Renaissance par un projet intellectuel documenté.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Les humanistes de la Renaissance s’intéressent aussi à l’éducation et à la formation du jugement.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Ils ne cherchent pas seulement à accumuler des connaissances, mais aussi à former les personnes."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://classes.bnf.fr/dossitsm/humalumi.htm",
+          "claim": "Traités pédagogiques, vertus de l’instruction et formation du jugement.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "renaissance-humanisme-redecouverte-antiquite",
+      "interaction_slug": "renaissance-humanisme-redecouverte-antiquite-short",
+      "interaction_id": "79c9e127-52c3-4c66-b194-20ff5ca955fd",
+      "base": {
+        "prompt": "Quel domaine les humanistes souhaitaient-ils faire évoluer en développant l’étude des langues et des auteurs anciens ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "éducation",
+            "l’éducation",
+            "enseignement",
+            "l’enseignement",
+            "la formation",
+            "formation"
+          ]
+        },
+        "explanation": "L’éducation. Ils voulaient enrichir la formation des personnes par la lecture et l’esprit critique."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "B",
+      "rationale": "Un auteur et une œuvre remplacent une demande ouverte de domaine d’action.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel humaniste originaire de Rotterdam a écrit l’Éloge de la folie ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Érasme",
+            "Erasme",
+            "Erasmus",
+            "Didier Érasme",
+            "Desiderius Erasmus"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Érasme. Cet érudit est une grande figure de l’humanisme européen."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://classes.bnf.fr/dossitsm/b-erasme.htm",
+          "claim": "Biographie et liste des œuvres principales : Éloge de la Folie.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Érasme",
+          "Erasmus",
+          "Desiderius Erasmus"
+        ],
+        "reject": [
+          "Thomas More",
+          "Montaigne",
+          "Rabelais"
+        ]
+      }
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "surrealisme-inconscient",
+      "interaction_slug": "surrealisme-inconscient-qcm",
+      "interaction_id": "50783156-6d69-4d57-8380-f97b90e5a265",
+      "base": {
+        "prompt": "Quel texte publié par André Breton en 1924 a donné un élan au surréalisme ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La publication du Manifeste du surréalisme par André Breton"
+            },
+            {
+              "id": "b",
+              "label": "La première exposition impressionniste de 1874"
+            },
+            {
+              "id": "c",
+              "label": "La fondation du Bauhaus en 1919"
+            },
+            {
+              "id": "d",
+              "label": "La publication du Manifeste futuriste en 1909"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Le Manifeste du surréalisme. Il défend une création ouverte aux rêves et à l’imagination."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "B",
+      "rationale": "Quatre écrivains des avant-gardes remplacent des événements de nature différente.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quel écrivain publie le Manifeste du surréalisme à Paris en 1924 ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Tristan Tzara"
+            },
+            {
+              "id": "b",
+              "label": "Filippo Tommaso Marinetti"
+            },
+            {
+              "id": "c",
+              "label": "Louis Aragon"
+            },
+            {
+              "id": "d",
+              "label": "André Breton"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "André Breton. Le texte donne une forme publique au projet surréaliste."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.metmuseum.org/essays/surrealism",
+          "claim": "Publication du manifeste en 1924 par André Breton.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Trois autres écrivains d’avant-garde ; Tzara est associé à Dada, Marinetti au futurisme et Aragon au surréalisme sans être l’auteur de ce manifeste."
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "surrealisme-inconscient",
+      "interaction_slug": "surrealisme-inconscient-vf",
+      "interaction_id": "2ca1a862-c571-478e-ba45-23e1e6ba6f3c",
+      "base": {
+        "prompt": "Tous les peintres surréalistes ont créé leurs œuvres par une seule et même méthode.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Certains ont expérimenté l’automatisme, d’autres ont peint des scènes de rêve avec beaucoup de précision."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "B",
+      "rationale": "Une possibilité réelle remplace tous une seule méthode, sans confondre surréalisme et simple flou.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Un peintre surréaliste peut représenter un univers de rêve avec des formes très précisément dessinées.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. L’imaginaire surréaliste peut aussi passer par une représentation minutieuse, comme chez Dalí."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.metmuseum.org/essays/surrealism",
+          "claim": "Imagerie onirique de Magritte et Dalí, techniques picturales raffinées.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "surrealisme-inconscient",
+      "interaction_slug": "surrealisme-inconscient-reponse-courte",
+      "interaction_id": "bf074625-3707-459d-9087-09b736fd9d4e",
+      "base": {
+        "prompt": "Quel procédé surréaliste consiste à écrire ou dessiner spontanément, sans plan préparé ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "automatisme",
+            "l’automatisme",
+            "écriture automatique",
+            "l’écriture automatique",
+            "dessin automatique"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "L’automatisme, notamment l’écriture automatique, qui cherche à laisser surgir les associations d’idées."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "B",
+      "rationale": "Cibler l’écriture évite d’accepter un dessin automatique comme réponse à un geste littéraire.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel procédé surréaliste cherche à laisser venir les mots spontanément, sans les organiser d’avance par la raison ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "écriture automatique",
+            "l’écriture automatique",
+            "automatisme",
+            "l’automatisme",
+            "automatisme psychique"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "L’écriture automatique. Elle cherche à faire émerger des associations que le contrôle rationnel pourrait écarter."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.metmuseum.org/essays/surrealism",
+          "claim": "Automatic writing ou automatism comme mode d’expression initial du mouvement.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "écriture automatique",
+          "automatisme",
+          "automatisme psychique"
+        ],
+        "reject": [
+          "écriture inclusive",
+          "copie",
+          "sténographie"
+        ]
+      }
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "sxsw-festival",
+      "interaction_slug": "sxsw-origine",
+      "interaction_id": "0cf29016-cd6e-437c-b007-c45abcb3dbb1",
+      "base": {
+        "prompt": "Quel festival né à Austin, au Texas, réunit aujourd’hui musique, cinéma et nouvelles technologies ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "SXSW"
+            },
+            {
+              "id": "b",
+              "label": "Coachella"
+            },
+            {
+              "id": "c",
+              "label": "Tomorrowland"
+            },
+            {
+              "id": "d",
+              "label": "Ultra Music Festival"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "SXSW, ou South by Southwest. Il est né en 1987 autour de la musique avant de diversifier sa programmation."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "B",
+      "rationale": "La ville remplace une reconnaissance du sigle ; quatre villes texanes plausibles.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Dans quelle ville du Texas le festival SXSW est-il né en 1987 ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Dallas"
+            },
+            {
+              "id": "b",
+              "label": "Austin"
+            },
+            {
+              "id": "c",
+              "label": "Houston"
+            },
+            {
+              "id": "d",
+              "label": "San Antonio"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Austin. L’événement y est d’abord conçu pour faire connaître la scène musicale locale."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://sxsw.com/about/history/",
+          "claim": "Fondation en 1987 à Austin, visibilité de la scène musicale locale.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Trois grandes villes texanes, mais pas le lieu de naissance de SXSW."
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "sxsw-festival",
+      "interaction_slug": "sxsw-ajout-film-interactive",
+      "interaction_id": "306b29a9-592d-48f6-9cd7-01fab481c9ee",
+      "base": {
+        "prompt": "En quelle année SXSW a-t-il lancé ses sections consacrées au cinéma et au numérique ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "1987"
+            },
+            {
+              "id": "b",
+              "label": "1990"
+            },
+            {
+              "id": "c",
+              "label": "1994"
+            },
+            {
+              "id": "d",
+              "label": "2001"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "En 1994. Le festival musical s’est progressivement ouvert au cinéma et aux technologies."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "B",
+      "rationale": "Éviter une année d’ouverture de section très spécialisée ; conserver le format QCM historique.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quel nom complet se cache derrière le sigle du festival SXSW ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "South by Southwest"
+            },
+            {
+              "id": "b",
+              "label": "Sound by South World"
+            },
+            {
+              "id": "c",
+              "label": "South Cross Sound Wave"
+            },
+            {
+              "id": "d",
+              "label": "Southwest Sound Works"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "South by Southwest. Le nom est généralement abrégé en SXSW."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://sxsw.com/about/history/",
+          "claim": "Nom South By Southwest dans le récit de la création.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Trois développements inventés mais cohérents avec un nom anglophone de festival ; seule une appellation réelle convient."
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "sxsw-festival",
+      "interaction_slug": "sxsw-origine-musique",
+      "interaction_id": "0b4270a6-6fa3-4363-9b5e-2be5cefb92d8",
+      "base": {
+        "prompt": "Le festival SXSW a été créé à l’origine comme un événement uniquement consacré à la technologie.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. À ses débuts en 1987, il était centré sur la musique."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "B",
+      "rationale": "Conserver le changement de périmètre comme fait historique, sans figer la programmation actuelle.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "À ses débuts en 1987, SXSW est centré sur la musique.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les volets Film et Interactive arrivent ensuite, en 1994."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://sxsw.com/about/history/",
+          "claim": "Première édition musicale en 1987 ; introduction de Film et Interactive en 1994.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "theatre-nogaku-noh-kyogen",
+      "interaction_slug": "theatre-nogaku-noh-kyogen-qcm",
+      "interaction_id": "7b5f8fde-c67b-4955-b438-e8849ed190cf",
+      "base": {
+        "prompt": "Quelles deux formes de théâtre japonais composent traditionnellement le nôgaku ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le Nô et le Kyôgen"
+            },
+            {
+              "id": "b",
+              "label": "Le Kabuki et l’opéra de Pékin"
+            },
+            {
+              "id": "c",
+              "label": "Le Bunraku et le vaudeville"
+            },
+            {
+              "id": "d",
+              "label": "Le théâtre d’ombres et le ballet"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Le Nô, théâtre stylisé et souvent chanté, et le Kyôgen, plutôt dialogué et comique."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "C",
+      "rationale": "Conserver un défi Expert sur la construction du récit, avec contexte explicite et quatre formes de spectacle documentées.",
+      "difficulty_rationale": "Distinction dramaturgique spécialisée : comprendre le rôle du souvenir et des deux personnages, puis identifier la forme de nô correspondante.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Dans le nô, le personnage principal revit son passé au sein d’un rêve du personnage secondaire. À quelle forme dramaturgique cela correspond-il ?",
+        "difficulty": 5,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Au genzai-nô, ancré dans le temps présent"
+            },
+            {
+              "id": "b",
+              "label": "Au kyôgen, comédie dialoguée"
+            },
+            {
+              "id": "c",
+              "label": "Au mugen-nô, théâtre du rêve ou de l’apparition"
+            },
+            {
+              "id": "d",
+              "label": "À Okina, rituel de danses sacrées"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Au mugen-nô. Il met en jeu le souvenir et une temporalité de rêve, par contraste avec le déroulement présent du genzai-nô."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www2.ntj.jac.go.jp/unesco/noh/en/play/",
+          "claim": "Mugen Noh : rêve ou illusion du waki et réminiscence du shite ; genzai Noh : temps présent ; Okina rituel sacré.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Genzai-nô oppose un autre traitement du temps ; kyôgen et Okina remplissent d’autres fonctions. Les descriptions ne livrent pas la réponse dans le seul vocabulaire du prompt."
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "theatre-nogaku-noh-kyogen",
+      "interaction_slug": "theatre-nogaku-noh-kyogen-vf",
+      "interaction_id": "85bc9067-26a4-4b62-b2ce-262ab5d69c30",
+      "base": {
+        "prompt": "Dans le nôgaku, le Kyôgen fait plus souvent appel au dialogue et à l’humour que le Nô.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le Nô est davantage stylisé et musical, tandis que le Kyôgen met souvent en scène des situations comiques."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "A",
+      "rationale": "Conserver un repère d’écoute et de jeu, distinct de la forme experte de narration.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Le kyôgen est une forme de théâtre du nôgaku qui fait une large place au dialogue comique.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Il contraste avec le caractère plus chanté et stylisé du nô."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://ich.unesco.org/en/RL/nogaku-00012",
+          "claim": "Deux formes nô et kyôgen ; caractère comique et dialogué du kyôgen à confirmer sur le dossier complet.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Le site UNESCO bloque l’ouverture complète ; l’extrait lu atteste les deux formes mais ne suffit pas seul pour tous les détails de leur contraste."
+      ],
+      "status": "A_ARBITRER"
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "theatre-nogaku-noh-kyogen",
+      "interaction_slug": "theatre-nogaku-noh-kyogen-short",
+      "interaction_id": "e061e8a4-3b31-4134-ad05-4080719edaad",
+      "base": {
+        "prompt": "Dans quel pays sont nés les arts du Nô et du Kyôgen ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Japon",
+            "le Japon",
+            "au Japon"
+          ]
+        },
+        "explanation": "Au Japon. Ces traditions théâtrales y sont transmises depuis plusieurs siècles."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "A",
+      "rationale": "Conserver un repère accessible à côté de la question experte, sans donner le pays dans les autres énoncés.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Dans quel pays sont nés le nô et le kyôgen ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Japon",
+            "le Japon",
+            "au Japon"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Au Japon. Ces traditions théâtrales y sont transmises depuis plusieurs siècles."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://ich.unesco.org/en/RL/nogaku-00012",
+          "claim": "Élément patrimonial Nôgaku, Japon.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Japon",
+          "au Japon"
+        ],
+        "reject": [
+          "Chine",
+          "Corée du Sud",
+          "Indonésie"
+        ]
+      }
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "toy-story-animation-ordinateur",
+      "interaction_slug": "toy-story-pixar",
+      "interaction_id": "d32edb55-5c9e-4ac2-b449-1876fcae8b07",
+      "base": {
+        "prompt": "La sortie de Toy Story en 1995 a marqué une avancée majeure de l’animation numérique au cinéma.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Un long métrage entier était pour la première fois réalisé avec des images animées par ordinateur."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "A",
+      "rationale": "Préciser long métrage et entièrement ; ne pas prétendre inventer toute image numérique.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Sorti en 1995, Toy Story est le premier long métrage entièrement animé par ordinateur.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Il marque le passage de l’image de synthèse au film d’animation complet, après des courts métrages et des séquences numériques."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.pixar.com/our-story",
+          "claim": "Chronologie : premier computer animated feature en 1995 ; courts et séquences antérieurs.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "toy-story-animation-ordinateur",
+      "interaction_slug": "toy-story-animation-ordinateur",
+      "interaction_id": "fae6e489-6e1f-4209-838b-036f93b77354",
+      "base": {
+        "prompt": "Quel studio d’animation américain a réalisé Toy Story ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Pixar",
+            "studio Pixar",
+            "les studios Pixar"
+          ]
+        },
+        "explanation": "Pixar. Le studio a produit ce film avant de devenir l’un des grands noms du cinéma d’animation."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "A",
+      "rationale": "Conserver le studio auteur du film, sans l’assimiler à son distributeur.",
+      "difficulty_rationale": "Repère connu ou observation quotidienne, sans prérequis.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel studio d’animation a créé Toy Story ?",
+        "difficulty": 1,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Pixar",
+            "studio Pixar",
+            "les studios Pixar",
+            "Pixar Animation Studios"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Pixar. Le studio développe cette aventure de jouets avec Disney comme partenaire de production et de distribution."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.pixar.com/our-story",
+          "claim": "Accord Disney-Pixar et création de Toy Story dans la chronologie du studio.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Pixar",
+          "Pixar Animation Studios"
+        ],
+        "reject": [
+          "Disney",
+          "DreamWorks",
+          "Illumination"
+        ]
+      }
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "tragedie-grecque-conventions",
+      "interaction_slug": "tragedie-grecque-conventions-qcm",
+      "interaction_id": "fd2ff129-4b7e-431a-a634-afa9bea5377d",
+      "base": {
+        "prompt": "Dans une tragédie grecque antique, quel rôle joue souvent le chœur sur scène ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Il chante et commente l’action dramatique"
+            },
+            {
+              "id": "b",
+              "label": "Il remplace systématiquement tous les acteurs"
+            },
+            {
+              "id": "c",
+              "label": "Il sert uniquement à changer les décors"
+            },
+            {
+              "id": "d",
+              "label": "Il lit les dialogues depuis les gradins"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Il chante, réagit aux événements et aide le public à prendre du recul sur l’action."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "B",
+      "rationale": "Conserver le personnage collectif de la tragédie, vérifié dans la liste des rôles et les interventions du chœur d’Œdipe roi.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Dans la tragédie grecque antique, que fait le chœur pendant le spectacle ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Il incarne un groupe qui chante et réagit à l’action"
+            },
+            {
+              "id": "b",
+              "label": "Il réunit les juges qui attribuent le prix du concours"
+            },
+            {
+              "id": "c",
+              "label": "Il désigne les citoyens assis aux premiers rangs"
+            },
+            {
+              "id": "d",
+              "label": "Il regroupe les instrumentistes qui jouent de l’aulos"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Il chante et réagit aux événements. Ce groupe participe à la manière dont le public reçoit l’action."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.metmuseum.org/essays/theater-in-ancient-greece",
+          "claim": "Chœur, orchestra et représentations dramatiques grecques.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        },
+        {
+          "url": "https://classics.mit.edu/Sophocles/oedipus.html",
+          "claim": "Œdipe roi : chœur des vieillards thébains, strophes et antistrophes exprimant sa peur et réagissant au malheur de la cité.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre groupes humains du spectacle grec : personnages collectifs, juges, spectateurs et instrumentistes. Seul le premier décrit le chœur tragique."
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "tragedie-grecque-conventions",
+      "interaction_slug": "tragedie-grecque-conventions-vf",
+      "interaction_id": "a25768b1-feb6-4eab-a3b4-665921511f49",
+      "base": {
+        "prompt": "Beaucoup de tragédies grecques classiques s’inspirent d’histoires de dieux et de héros mythologiques.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les auteurs reprenaient ces récits pour poser des questions humaines et politiques."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "A",
+      "rationale": "Conserver souvent, sans nier les tragédies à sujet historique.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Les tragédies grecques classiques reprennent souvent des récits de dieux et de héros pour explorer des conflits humains.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les histoires d’Œdipe ou d’Oreste donnent notamment matière à interroger le destin et la justice."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.metmuseum.org/-/media/files/learn/for-educators/publications-for-educators/greek.pdf",
+          "claim": "Mythes dramatisés et exemples Œdipe, Orestie et Bacchantes.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "tragedie-grecque-conventions",
+      "interaction_slug": "tragedie-grecque-conventions-reponse-courte",
+      "interaction_id": "1acc10de-ec35-4719-97c6-4099a5a1abdf",
+      "base": {
+        "prompt": "Dans quelle cité de Grèce antique les tragédies d’Eschyle, de Sophocle et d’Euripide étaient-elles jouées ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Athènes",
+            "à Athènes",
+            "Athenes"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "À Athènes, notamment lors des fêtes consacrées au dieu Dionysos."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "A",
+      "rationale": "Conserver une cité et un cadre précis, sans exclure la diffusion ultérieure des pièces.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Dans quelle cité grecque les tragédies d’Eschyle, Sophocle et Euripide étaient-elles représentées aux fêtes de Dionysos ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Athènes",
+            "à Athènes",
+            "Athenes",
+            "Athens"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "À Athènes. Ces concours dramatiques faisaient partie des grandes fêtes civiques et religieuses."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.metmuseum.org/-/media/files/learn/for-educators/publications-for-educators/greek.pdf",
+          "claim": "Drame à Athènes au Ve siècle, trois tragiques et concours des fêtes de Dionysos.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Athènes",
+          "Athenes",
+          "Athens"
+        ],
+        "reject": [
+          "Sparte",
+          "Corinthe",
+          "Delphes"
+        ]
+      }
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "unesco-protection-patrimoine",
+      "interaction_slug": "unesco-protection-patrimoine-qcm",
+      "interaction_id": "666cc977-3872-4dbe-9fdc-5d4644eb5151",
+      "base": {
+        "prompt": "En quelle année les États adoptent-ils la Convention de l’UNESCO sur le patrimoine mondial ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "1972"
+            },
+            {
+              "id": "b",
+              "label": "1945"
+            },
+            {
+              "id": "c",
+              "label": "2003"
+            },
+            {
+              "id": "d",
+              "label": "2015"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "En 1972. Elle prévoit la coopération internationale pour protéger des sites culturels et naturels remarquables."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "B",
+      "rationale": "Remplacer une date isolée par le périmètre utile de la protection, sans confondre convention de 1972 et patrimoine immatériel.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "La Convention du patrimoine mondial protège des sites remarquables relevant de quels patrimoines ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Culturel et naturel"
+            },
+            {
+              "id": "b",
+              "label": "Culturel et immatériel"
+            },
+            {
+              "id": "c",
+              "label": "Naturel et immatériel"
+            },
+            {
+              "id": "d",
+              "label": "Matériel et immatériel"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Culturel et naturel. Elle couvre aussi bien des monuments ou ensembles culturels que des sites naturels."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://whc.unesco.org/en/conventiontext/",
+          "claim": "Articles 1 et 2 : patrimoine culturel et patrimoine naturel.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre paires de catégories patrimoniales ; la Convention du patrimoine mondial vise culturel et naturel, tandis que l’immatériel relève d’un autre instrument."
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "unesco-protection-patrimoine",
+      "interaction_slug": "unesco-protection-patrimoine-reponse-courte",
+      "interaction_id": "96303f1c-2279-4602-875e-c3c633433a68",
+      "base": {
+        "prompt": "Quelle organisation internationale tient la Liste du patrimoine mondial ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "UNESCO",
+            "unesco",
+            "l'unesco",
+            "Organisation des Nations unies pour l’éducation, la science et la culture",
+            "l’UNESCO",
+            "Organisation des Nations unies pour l’éducation la science et la culture"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "L’UNESCO, une organisation des Nations unies pour l’éducation, la science et la culture."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "B",
+      "rationale": "Distinguer l’organisation du comité qui décide, plutôt qu’attribuer directement toute décision au secrétariat.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Sous l’égide de quelle organisation des Nations unies fonctionne le Comité du patrimoine mondial ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "UNESCO",
+            "l’UNESCO",
+            "l'UNESCO",
+            "Organisation des Nations unies pour l’éducation, la science et la culture",
+            "Organisation des Nations unies pour l’éducation la science et la culture"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "L’UNESCO. Le Comité du patrimoine mondial prend les décisions d’inscription dans le cadre de la Convention."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://whc.unesco.org/en/conventiontext/",
+          "claim": "Articles 8 et 14 : comité auprès de l’UNESCO et assistance de son secrétariat.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "UNESCO",
+          "l’UNESCO",
+          "Organisation des Nations unies pour l’éducation, la science et la culture"
+        ],
+        "reject": [
+          "UNICEF",
+          "OMS",
+          "Conseil de sécurité"
+        ]
+      }
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "wayang-theatre-ombres-indonesie",
+      "interaction_slug": "wayang-theatre-ombres-indonesie-qcm",
+      "interaction_id": "fa818b9c-3623-4bc4-9e29-04829678dccb",
+      "base": {
+        "prompt": "Dans un spectacle de wayang, que fait le dalang, placé derrière les marionnettes ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Il manipule les marionnettes et conduit le récit"
+            },
+            {
+              "id": "b",
+              "label": "Il construit les temples de la scène"
+            },
+            {
+              "id": "c",
+              "label": "Il dirige uniquement un orchestre occidental"
+            },
+            {
+              "id": "d",
+              "label": "Il traduit les pièces en silence"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Il manipule les personnages et raconte l’histoire, souvent accompagné de musique."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "B",
+      "rationale": "Conserver le rôle central du maître marionnettiste avec des métiers de scène comme alternatives.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Dans le théâtre de wayang, quelle fonction remplit le dalang ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Il sculpte les décors sans participer au spectacle"
+            },
+            {
+              "id": "b",
+              "label": "Il règle seulement les éclairages"
+            },
+            {
+              "id": "c",
+              "label": "Il traduit silencieusement les dialogues pour les spectateurs"
+            },
+            {
+              "id": "d",
+              "label": "Il manipule les marionnettes et conduit le récit"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "Il manipule les marionnettes et conduit le récit. Le spectacle associe le travail du marionnettiste et la musique."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://ich.unesco.org/doc/src/00010-EN.pdf",
+          "claim": "Le dalang manipule les marionnettes ; tradition de récits et accompagnement musical.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Création des décors, éclairage et traduction ne définissent pas le rôle du dalang."
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "wayang-theatre-ombres-indonesie",
+      "interaction_slug": "wayang-theatre-ombres-indonesie-vf",
+      "interaction_id": "410a3841-9c87-4d95-b63f-50a2774d3f52",
+      "base": {
+        "prompt": "Dans le wayang, toutes les marionnettes sont obligatoirement des silhouettes plates en cuir.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Il existe aussi des marionnettes en bois et plusieurs formes de ce théâtre traditionnel."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "B",
+      "rationale": "Remplacer toutes obligatoirement par l’existence documentée de deux techniques de marionnettes.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Le wayang peut utiliser des marionnettes en bois en trois dimensions, en plus des silhouettes plates en cuir.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le mot recouvre plusieurs formes de théâtre de marionnettes, pas seulement des ombres."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://ich.unesco.org/doc/src/00010-EN.pdf",
+          "claim": "Deux types principaux : marionnettes de bois en volume et silhouettes de cuir.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "wayang-theatre-ombres-indonesie",
+      "interaction_slug": "wayang-theatre-ombres-indonesie-short",
+      "interaction_id": "5217fa84-a088-472c-8093-12f4a7ab0fc5",
+      "base": {
+        "prompt": "Dans quel pays d’Asie le théâtre de marionnettes wayang est-il particulièrement traditionnel ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Indonésie",
+            "l’Indonésie",
+            "en Indonésie"
+          ]
+        },
+        "explanation": "En Indonésie, notamment sur les îles de Java et de Bali."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "A",
+      "rationale": "Conserver un repère culturel sans imposer un pays exclusif à toutes les formes voisines.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Dans quel pays d’Asie le wayang est-il une grande tradition de théâtre de marionnettes ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Indonésie",
+            "l’Indonésie",
+            "en Indonésie"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "L’Indonésie. Plusieurs traditions régionales y transmettent cet art du récit et des marionnettes."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://ich.unesco.org/doc/src/00010-EN.pdf",
+          "claim": "Brochure des chefs-d’œuvre du patrimoine immatériel : wayang, Indonésie.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Indonésie",
+          "l’Indonésie"
+        ],
+        "reject": [
+          "Inde",
+          "Japon",
+          "Thaïlande"
+        ]
+      }
+    }
+  ]
+}

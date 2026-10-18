@@ -11,6 +11,7 @@ import {
   createAdminClient,
 } from "@/lib/supabase/admin";
 import { loadEditorialMissionCandidates } from "@/lib/learning/session-candidates-v1";
+import {loadSelectionCatalogV3} from './selection-catalog-v3';
 
 type AdminClient = ReturnType<
   typeof createAdminClient
@@ -338,14 +339,16 @@ export async function ensureReviewSessionV1({ userId }: { userId: string }) {
   const existing = await loadActiveReviewSession({ admin, userId });
   if (existing) return existing;
   const now = new Date();
+  const selectionCatalog=await loadSelectionCatalogV3(admin);
   const [candidates, globalRating] = await Promise.all([
-    loadEditorialMissionCandidates({ admin, userId, now }), loadGlobalRating({ admin, userId }),
+    loadEditorialMissionCandidates({ admin, userId, now,forReview:true,selectionReleaseId:selectionCatalog?.releaseId }), loadGlobalRating({ admin, userId }),
   ]);
   const { planReviewSessionV1 } = await import("@/lib/learning/review-session-planner-v1");
   const plan = planReviewSessionV1({ candidates, now: now.toISOString(), globalRating, maxSlots: 3 });
   if (!plan.slots.length) return { sessionId: null, status: "empty" as const, engineVersion: SESSION_ENGINE_VERSION,
     resumed: false, eligibleCount: plan.eligibleCount, slots: [] };
   const { data: session, error: sessionError } = await admin.from("learning_sessions").insert({
+    ...(selectionCatalog?{selection_release_expected_v3:selectionCatalog.releaseId}:{}),
     user_id: userId, session_type: "review", status: "planned", engine_version: SESSION_ENGINE_VERSION,
   }).select("id,status,engine_version").single();
   if (sessionError || !session) {
@@ -406,6 +409,7 @@ export async function ensureExpressSessionV1({
 
   const now =
     new Date();
+  const selectionCatalog=await loadSelectionCatalogV3(admin);
 
   const [
     candidates,
@@ -417,6 +421,7 @@ export async function ensureExpressSessionV1({
         admin,
         userId,
         now,
+        selectionReleaseId:selectionCatalog?.releaseId,
       }),
 
       loadGlobalRating({
@@ -479,6 +484,7 @@ export async function ensureExpressSessionV1({
         "learning_sessions",
       )
       .insert({
+        ...(selectionCatalog?{selection_release_expected_v3:selectionCatalog.releaseId}:{}),
         user_id:
           userId,
 

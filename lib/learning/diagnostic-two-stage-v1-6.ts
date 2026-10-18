@@ -1,4 +1,5 @@
 import "server-only";
+import { deepRetakeAvailabilityV17, weeklyDeepAnalysisEnabledV17 } from "./deep-analysis-retake-v17";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { createClient } from "@/lib/supabase/server";
 import { loadUserDiagnosticReservationsV1_6 } from "./diagnostic-history-exclusions-v1-6";
@@ -6,6 +7,7 @@ import { planDistinctDiagnosticQuestionsV1_6, type DistinctDiagnosticCandidateV1
 import type { DiagnosticAnswerEvidence } from "./diagnostic-engine-v0";
 import { rebuildKnowledgeRatingV0 } from './knowledge-rating-service-v0';
 import { contentVersioningEnabledV2, resolveQuestionVersionV2 } from './content-version-v2';
+import {loadSelectionCatalogV3} from './selection-catalog-v3';
 
 export type AnalysisKindV1_6 = "initial" | "deep";
 type Run = { id: string; analysis_kind: string; status: string; target_question_count: number; initial_run_id: string | null };
@@ -36,6 +38,7 @@ export async function prepareAnalysisV1_6(admin: Admin, userId: string, run: Run
   };
   let items = await readItems();
   if (!items.length) {
+    const catalog=await loadSelectionCatalogV3(admin,{diagnosticRunId:run.id});
     const [nodes, interactions, chapters, themes, domains, solutions, used, preferences, ratings] = await Promise.all([
       rows<{id:string;slug:string;chapter_id:string;validation_status:string}>(admin,'knowledge_nodes','id,slug,chapter_id,validation_status'),
       rows<Interaction & {validation_status:string}>(admin,'interactions','id,knowledge_node_id,interaction_type,base_difficulty,prompt,validation_status'),
@@ -53,7 +56,10 @@ export async function prepareAnalysisV1_6(admin: Admin, userId: string, run: Run
     const uncertainty=new Map<string,number>((ratings.data??[]).map(r=>[r.domain_id,1-Math.max(0,Math.min(1,Number(r.confidence)))]));
     for(const id of domainMap.keys()) if(!uncertainty.has(id)) uncertainty.set(id,1);
     const candidates:DistinctDiagnosticCandidateV1_6[]=[];
-    for(const i of interactions){
+    for(const physical of interactions){
+      if(catalog&&!catalog.interactions.has(physical.id))continue;
+      const version=catalog?.interactions.get(physical.id);
+      const i=version?{...physical,...version}:physical;
       const n=nodeMap.get(i.knowledge_node_id); const d=n&&domainMap.get(themeMap.get(chapterMap.get(n.chapter_id)??'')??'');
       const accepted=solutionMap.get(i.id)?.accepted_answers;
       if(i.validation_status!=='validated'||i.interaction_type!=='short_answer'||n?.validation_status!=='validated'||!d
@@ -84,8 +90,9 @@ export async function prepareAnalysisV1_6(admin: Admin, userId: string, run: Run
     throw new DiagnosticUnavailableV1_6('Enregistrement final à réessayer');
   }
   const {data:interaction,error}=await admin.from('interactions').select('id,interaction_type,prompt,base_difficulty').eq('id',pending.interaction_id).single();
-  if(error||!interaction||interaction.interaction_type!=='short_answer')throw new DiagnosticUnavailableV1_6('Question indisponible');
+  if(error||!interaction)throw new DiagnosticUnavailableV1_6('Question indisponible');
   const version = contentVersioningEnabledV2() ? await resolveQuestionVersionV2(admin,userId,pending.interaction_id,{diagnosticRunId:run.id}) : null;
+  if((version?.interaction_type ?? interaction.interaction_type)!=='short_answer')throw new DiagnosticUnavailableV1_6('Format de diagnostic indisponible');
   return {diagnosticRunId:run.id,targetQuestionCount:run.target_question_count,answeredCount:items.filter(i=>i.status==='answered').length,resumed:true,
     analysisKind:run.analysis_kind,item:{id:pending.id,position:pending.position,domainId:pending.domain_id,targetDifficulty:pending.target_difficulty,
       interaction:{id:interaction.id,interactionType:'short_answer',prompt:version?.prompt ?? interaction.prompt,publicPayload:{},baseDifficulty:version?.base_difficulty ?? interaction.base_difficulty}}};
@@ -93,11 +100,31 @@ export async function prepareAnalysisV1_6(admin: Admin, userId: string, run: Run
 
 export async function getDeepAnalysisStateV1_6() {
   try {
-    const client=await createClient();const {data:{user},error:authError}=await client.auth.getUser();if(authError||!user)throw new Error('Unauthorized');
-    const {data,error}=await client.from('diagnostic_runs').select('status').eq('user_id',user.id).eq('analysis_kind','deep').maybeSingle();
-    if(error)throw error;
-    return {status:data?.status==='completed'?'completed' as const:data?.status==='in_progress'?'in_progress' as const:data?'unavailable' as const:'not_started' as const};
-  } catch {return {status:'unavailable' as const};}
+    const client = await createClient();
+    const { data: { user }, error: authError } = await client.auth.getUser();
+    if (authError || !user) throw new Error("Unauthorized");
+
+    // The historical single-run index becomes a single-initial index in V1.7.
+    // Read the active run and latest immutable completion independently,
+    // never .maybeSingle() across every deep run.
+    const [active, latest] = await Promise.all([
+      client.from("diagnostic_runs").select("id")
+        .eq("user_id",user.id).eq("analysis_kind","deep").eq("status","in_progress").maybeSingle(),
+      client.from("diagnostic_runs").select("completed_at")
+        .eq("user_id",user.id).eq("analysis_kind","deep").eq("status","completed")
+        .order("completed_at",{ascending:false}).limit(1).maybeSingle(),
+    ]);
+    if (active.error || latest.error) throw new Error("Diagnostic state read failed");
+    if (active.data) return {status:"in_progress" as const,nextEligibleAt:null};
+    if (!latest.data) return {status:"not_started" as const,nextEligibleAt:null};
+    if (!latest.data.completed_at) throw new Error("Incomplete diagnostic history");
+    if (!weeklyDeepAnalysisEnabledV17({flag:process.env.V417_WEEKLY_DEEP_ANALYSIS,vercelEnv:process.env.VERCEL_ENV}))
+      return {status:"completed" as const,nextEligibleAt:null};
+    return deepRetakeAvailabilityV17(latest.data.completed_at);
+  } catch {
+    // Fail closed instead of incorrectly offering a new evaluation.
+    return {status:"unavailable" as const,nextEligibleAt:null};
+  }
 }
 
 export async function getAnalysisResultV1_6(kind:AnalysisKindV1_6) {

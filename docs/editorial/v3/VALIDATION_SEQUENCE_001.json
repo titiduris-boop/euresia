@@ -1,0 +1,48 @@
+{
+  "date": "2026-10-14",
+  "scope": "OFFLINE_EDITORIAL_PROPOSALS_ONLY",
+  "status": "PARTIAL_COVERAGE_NOT_READY_FOR_FINAL_REVIEW",
+  "coverage": {"canonical_nodes": 300, "canonical_interactions": 900, "examined": 138, "remaining": 762, "accessible_pilot": 70, "advanced_pilot": 14, "to_arbitrate": 20, "human_approved": 0},
+  "domain_examined": {"Histoire": 66, "Géographie": 12, "Sciences": 12, "Arts & Culture": 12, "Politique & Institutions": 12, "Économie": 12, "Sport": 12},
+  "difficulty": {"1": 42, "2": 53, "3": 29, "4": 13, "5": 1},
+  "passed": [
+    "node scripts/validate-all-content.mjs",
+    "node scripts/test-culture-g-v3-pilot.mjs",
+    "node scripts/test-culture-g-v3-catalog.mts",
+    "node scripts/test-culture-g-v3-progression-proposal.mts",
+    "node scripts/test-content-model-v2.mts",
+    "node scripts/test-content-quality-v2.mts",
+    "node scripts/audit-content-quality-v2.mjs --check",
+    "node scripts/test-short-answer-grading-v1-6.mts",
+    "node scripts/test-session-planner-v1.mts",
+    "node scripts/test-session-engine-v1.mjs",
+    "node scripts/test-domain-rating-trust-v1.mts",
+    "node scripts/test-diagnostic-equivalence-v1-6.mts",
+    "node scripts/test-diagnostic-two-stage-v1-6.mts",
+    "node scripts/test-duels-v1.mts",
+    "node scripts/test-duels-20s-auto-v1.mjs",
+    "node scripts/test-mission-gameplay-v2.mts",
+    "npm run lint",
+    "npx tsc --noEmit",
+    "git diff --check"
+  ],
+  "historical_cases_via_content_model": {"protected_nodes": 50, "history": 157, "science": 204, "arts": 308, "geography": 46, "institutions": 241},
+  "quality_v2": {"errors": 0, "warnings": 30, "info": 714},
+  "complete_gate": {"command": "node scripts/test-culture-g-v3-catalog.mts --complete", "exit_code": 1, "reason": "Expected refusal: 138 != 900. Final editorial coverage is incomplete."},
+  "resolved_check_failures": [
+    "First lint found explicit any and unused variables in new scripts; replaced with types and removed unused imports. Full lint then passed; final changed test also passed targeted ESLint.",
+    "First TypeScript check found stale .next/types referencing an old auth branch route; npx next typegen regenerated current route types, then TypeScript passed. No application route changed."
+  ],
+  "not_run": [
+    "PostgreSQL: Docker executable absent; no V3 migration or runtime integration in this sequence, no hosted replacement used.",
+    "V3 browser recipe: proposals are not served by the application and no new release exists.",
+    "Build/deployment: no application changes; no Vercel publication requested or triggered by CLI."
+  ],
+  "boundaries": {"supabase_connections": 0, "supabase_writes": 0, "player_writes": 0, "canonical_content_edits": 0, "runtime_engine_edits": 0, "migration_edits": 0, "pr_merged": false, "production_deployed": false},
+  "notes": [
+    "All verification results above are local to this sequence; future GitHub checks must be observed separately.",
+    "The metadata inventory and its references do not count as editorial review for the 762 pending entries.",
+    "Sources tagged EXTRAIT_RECHERCHE are indexed excerpts, not claims of full-page consultation.",
+    "The five initial JSON lots are proposals; no import or immutable release has been prepared from them."
+  ]
+}

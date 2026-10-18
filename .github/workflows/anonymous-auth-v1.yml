@@ -1,18 +1,8 @@
+# Expensive isolated browser suite: run manually before release.
 name: Anonymous pseudo isolated acceptance
 on:
   workflow_dispatch:
-  pull_request:
-    paths:
-      - 'app/**'
-      - 'components/**'
-      - 'lib/auth/**'
-      - 'lib/supabase/**'
-      - 'scripts/*anonymous*'
-      - 'scripts/*content*e2e*'
-      - 'scripts/isolated-auth-mail-v1.mjs'
-      - 'supabase/templates/**'
-      - '.github/workflows/anonymous-auth-v1.yml'
-      - 'package*.json'
+
 permissions:
   contents: read
 concurrency:

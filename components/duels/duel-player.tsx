@@ -7,6 +7,7 @@ import { Card } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { submitDuelActionV1, syncDuelActionV1 } from "@/app/protected/duels/actions";
 import type { DuelPlayStateV1 } from "@/lib/social/duels-v1";
+import { ReportQuestionV1 } from "@/components/learning/report-question-v1";
 export function DuelPlayer({ initialState }: { initialState: DuelPlayStateV1 }) {
   const router = useRouter(); const [state, setState] = useState(initialState);
   const [answer, setAnswer] = useState(""); const [busy, setBusy] = useState(true); const [synced, setSynced] = useState(false);
@@ -108,6 +109,7 @@ export function DuelPlayer({ initialState }: { initialState: DuelPlayStateV1 }) 
         {q.interactionType === "short_answer" ? <Button type="submit" className="min-h-12 w-full text-base" disabled={!synced || busy || expired || !answer.trim()}>{busy ? "Un instant…" : "Valider"}</Button> : <p className="text-center text-sm text-muted-foreground" role="status">{busy ? "Réponse en cours de validation…" : "Choisis une réponse pour passer à la suivante."}</p>}
       </form>
     </Card>
+    <ReportQuestionV1 key={q.questionId} source="duel" sourceId={q.questionId} />
     <p role="status" aria-live="polite" className="min-h-6 text-brand-link">{expired ? "Temps écoulé" : ""}</p>
     {error && <div className="space-y-2"><p role="alert">{error}</p><Button disabled={busy} onClick={() => void reconcile()}>Reprendre le duel</Button></div>}
   </main>;

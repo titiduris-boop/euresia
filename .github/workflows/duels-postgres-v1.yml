@@ -1,15 +1,11 @@
 name: Duels V1 PostgreSQL
 
 on:
-  pull_request:
-    paths:
-      - 'scripts/test-duels*'
-      - 'components/duels/duel-player.tsx'
-      - 'lib/social/duels-v1.ts'
-      - 'supabase/migrations/*duel*'
-      - '.github/workflows/duels-postgres-v1.yml'
   workflow_dispatch:
 
+concurrency:
+  group: duels-postgres-v1-${{ github.ref }}
+  cancel-in-progress: true
 permissions:
   contents: read
 

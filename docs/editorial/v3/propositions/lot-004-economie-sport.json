@@ -1,0 +1,1818 @@
+{
+  "schema_version": "v3-editorial-batch-1",
+  "status": "EDITORIAL_DRAFT_NOT_FOR_IMPORT",
+  "source_release": "culture-g-v2-f67f6a8af8591ee4",
+  "entries": [
+    {
+      "domain": "Économie",
+      "node_slug": "monnaie-trois-fonctions",
+      "interaction_slug": "monnaie-trois-fonctions-qcm",
+      "interaction_id": "fdc1947e-1d8a-4cd6-935e-712f4cbee8b3",
+      "base": {
+        "prompt": "Dans une boutique, tous les prix sont affichés en euros. À quoi sert ici la monnaie ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "À garder son épargne pour plus tard"
+            },
+            {
+              "id": "b",
+              "label": "À exprimer et comparer les prix"
+            },
+            {
+              "id": "c",
+              "label": "À payer immédiatement les achats"
+            },
+            {
+              "id": "d",
+              "label": "À modifier les taux d’intérêt"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Elle sert d’unité de compte : un prix commun permet de comparer facilement les produits."
+      },
+      "origin": "PILOTE_ACCUEIL_70",
+      "category": "A",
+      "rationale": "Le contexte prix comparés évite de confondre les trois fonctions de la monnaie.",
+      "difficulty_rationale": "Repère connu ou observation quotidienne, sans prérequis.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Une pomme coûte 1 € et un pain 2 €. À quoi sert l’euro dans cette comparaison ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "À économiser pour les vacances"
+            },
+            {
+              "id": "b",
+              "label": "À comparer les prix"
+            },
+            {
+              "id": "c",
+              "label": "À payer les courses"
+            },
+            {
+              "id": "d",
+              "label": "À fixer le salaire du vendeur"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "À comparer les prix. L’euro joue ici le rôle d’unité de compte, distinct de son usage pour payer ou épargner.",
+        "difficulty": 1
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://data.ecb.europa.eu/methodology/what-are-monetary-aggregates",
+          "claim": "Monnaie : réserve de valeur, unité de compte, moyen d’échange.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Épargner et payer sont de vraies fonctions, mais pas celle illustrée par la comparaison."
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "interets-composes",
+      "interaction_slug": "interets-composes-definition-qcm",
+      "interaction_id": "3619ebd0-3f69-4054-9e5b-591ec22b903b",
+      "base": {
+        "prompt": "Vous placez 100 € à 10 % d’intérêt annuel, réinvesti chaque année. Combien aurez-vous après deux ans, sans frais ni impôts ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "121 €"
+            },
+            {
+              "id": "b",
+              "label": "120 €"
+            },
+            {
+              "id": "c",
+              "label": "110 €"
+            },
+            {
+              "id": "d",
+              "label": "200 €"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "121 €. Après la première année, vous avez 110 € ; les 10 % de la deuxième année s’appliquent à ces 110 €."
+      },
+      "origin": "PILOTE_ACCUEIL_70",
+      "category": "B",
+      "rationale": "Rétablir les hypothèses retirées par le pilote : taux annuel ne signifie pas capitalisation annuelle, frais et impôts changent le résultat.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Tu places 100 € à 10 % par an, avec intérêts réinvestis chaque année, sans frais ni impôts. Combien après deux ans ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "121 €"
+            },
+            {
+              "id": "b",
+              "label": "110 €"
+            },
+            {
+              "id": "c",
+              "label": "120 €"
+            },
+            {
+              "id": "d",
+              "label": "100 €"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "121 €. Les 10 % portent d’abord sur 100 €, puis sur les 110 € obtenus : 110 × 1,10 = 121.",
+        "difficulty": 2
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.lafinancepourtous.com/wp-content/uploads/2011/09/3_module-math_interets-simples-composes-eleve.pdf",
+          "claim": "Placement à intérêts composés ; calcul numérique vérifié séparément : 100 × 1,1² = 121.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "110 après une année ; 120 intérêts simples ; 100 sans rendement."
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "offre-demande-prix",
+      "interaction_slug": "offre-demande-equilibre-qcm",
+      "interaction_id": "862722a5-95fb-4bf1-ae7f-3e9b2464e21e",
+      "base": {
+        "prompt": "Il reste très peu de billets pour un concert très demandé. Dans un marché où les prix peuvent varier, que risque-t-il de se passer ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Les prix peuvent monter si la demande dépasse l’offre"
+            },
+            {
+              "id": "b",
+              "label": "Les places disponibles deviennent illimitées"
+            },
+            {
+              "id": "c",
+              "label": "Tout billet devient forcément gratuit"
+            },
+            {
+              "id": "d",
+              "label": "Les acheteurs disparaissent dès qu’un billet est mis en vente"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Quand la demande dépasse fortement le nombre de places disponibles, les prix peuvent avoir tendance à augmenter."
+      },
+      "origin": "PILOTE_ACCUEIL_70",
+      "category": "B",
+      "rationale": "Le pilote que peuvent faire les prix admettait aussi une baisse selon le contexte ; fixer le prix et tester la rareté rend la cible unique.",
+      "difficulty_rationale": "Repère connu ou observation quotidienne, sans prérequis.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Des billets restent au tarif fixe de 30 €, malgré une forte demande. Quel effet risque-t-on d’observer ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Une pénurie de billets disponibles"
+            },
+            {
+              "id": "b",
+              "label": "Une hausse du nombre de places dans la salle"
+            },
+            {
+              "id": "c",
+              "label": "Une baisse du nombre d’acheteurs intéressés"
+            },
+            {
+              "id": "d",
+              "label": "Une hausse du tarif fixé à 30 €"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Une pénurie de billets disponibles. Si le prix reste fixe alors que la demande dépasse les places offertes, certains acheteurs ne trouvent pas de billet.",
+        "difficulty": 1
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://books.core-econ.org/the-economy-v1/book/text/08.html",
+          "claim": "Excès de demande et ajustement des marchés ; offre limitée et prix.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre effets de marché ; les places ne se créent pas et le prix est explicitement fixe."
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "pib-mesure-production",
+      "interaction_slug": "pib-definition-qcm",
+      "interaction_id": "ed5ce216-c2e6-4798-a46d-34de1e2e44e3",
+      "base": {
+        "prompt": "Quel indicateur sert à mesurer la valeur de la production réalisée dans un pays sur une année ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le produit intérieur brut (PIB)"
+            },
+            {
+              "id": "b",
+              "label": "Le niveau de bonheur des habitants"
+            },
+            {
+              "id": "c",
+              "label": "La température moyenne annuelle"
+            },
+            {
+              "id": "d",
+              "label": "Le nombre de lois votées"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Le PIB, ou produit intérieur brut, mesure l’activité de production sur un territoire pendant une période donnée."
+      },
+      "origin": "PILOTE_ACCUEIL_70",
+      "category": "B",
+      "rationale": "Rétablir valeur créée : ne pas confondre production physique, chiffre d’affaires et valeur ajoutée.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quel indicateur mesure la valeur créée par la production dans un pays pendant une année ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le PIB"
+            },
+            {
+              "id": "b",
+              "label": "Le taux de chômage"
+            },
+            {
+              "id": "c",
+              "label": "L’indice des prix"
+            },
+            {
+              "id": "d",
+              "label": "Le taux d’intérêt"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Le PIB, ou produit intérieur brut. Il mesure la production sur un territoire ; il ne mesure pas directement le bonheur de ses habitants.",
+        "difficulty": 2
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.insee.fr/fr/metadonnees/definition/c1365",
+          "claim": "PIB, richesse créée sur un territoire pendant une période.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre indicateurs économiques, seul le PIB porte sur la valeur de la production."
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "taux-chomage-population-active",
+      "interaction_slug": "taux-chomage-population-active-qcm",
+      "interaction_id": "b7129132-02d5-4ffe-b7e5-8d41af1bc7a5",
+      "base": {
+        "prompt": "Pour calculer le taux de chômage, à quel groupe compare-t-on le nombre de personnes au chômage ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Aux personnes en emploi ou au chômage"
+            },
+            {
+              "id": "b",
+              "label": "À tous les habitants du pays"
+            },
+            {
+              "id": "c",
+              "label": "Uniquement aux salariés à plein temps"
+            },
+            {
+              "id": "d",
+              "label": "Uniquement aux retraités"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "À la population active : les personnes qui travaillent ou sont au chômage, et non à tous les habitants."
+      },
+      "origin": "PILOTE_ACCUEIL_70",
+      "category": "A",
+      "rationale": "Définir le dénominateur sans exiger le terme population active comme mot magique.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Pour calculer le taux de chômage, à quel groupe compare-t-on les personnes au chômage ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Aux personnes en emploi ou au chômage"
+            },
+            {
+              "id": "b",
+              "label": "À tous les habitants"
+            },
+            {
+              "id": "c",
+              "label": "Aux seuls salariés à plein temps"
+            },
+            {
+              "id": "d",
+              "label": "Aux personnes retraitées"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Aux personnes en emploi ou au chômage : la population active. Les retraités sans emploi qui n’en cherchent pas n’en font pas partie.",
+        "difficulty": 2
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.insee.fr/fr/statistiques/fichier/7343453/np_inc_36.pdf",
+          "claim": "Taux de chômage : chômeurs rapportés aux actifs occupés et chômeurs.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Population totale, salariés seuls et retraités ne constituent pas le dénominateur."
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "pret-taux-fixe-fonctionnement",
+      "interaction_slug": "pret-taux-fixe-fonctionnement-qcm",
+      "interaction_id": "740ba21b-b8c8-4492-b14f-35258bd6d281",
+      "base": {
+        "prompt": "Vous empruntez pour acheter un logement et voulez connaître à l’avance le taux prévu au contrat. Quel prêt choisissez-vous ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Un prêt à taux variable"
+            },
+            {
+              "id": "b",
+              "label": "Un prêt à taux révisable"
+            },
+            {
+              "id": "c",
+              "label": "Un prêt à taux fixe"
+            },
+            {
+              "id": "d",
+              "label": "Un prêt dont le taux suit automatiquement un indice"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Un prêt à taux fixe : le taux d’intérêt prévu reste inchangé pendant la période convenue."
+      },
+      "origin": "PILOTE_ACCUEIL_70",
+      "category": "A",
+      "rationale": "Une décision quotidienne identifiable ; ne pas promettre que toute mensualité reste inchangée quelle que soit l’assurance.",
+      "difficulty_rationale": "Repère connu ou observation quotidienne, sans prérequis.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Pour son crédit immobilier, Léa veut un taux qui ne change pas. Quel prêt choisit-elle ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Un prêt à taux variable"
+            },
+            {
+              "id": "b",
+              "label": "Un prêt à taux révisable"
+            },
+            {
+              "id": "c",
+              "label": "Un prêt à taux fixe"
+            },
+            {
+              "id": "d",
+              "label": "Un crédit dont le taux suit un indice"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Un prêt à taux fixe. Le taux d’intérêt prévu reste stable pendant la durée convenue, contrairement à un taux révisable.",
+        "difficulty": 1
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.economie.gouv.fr/particuliers/gerer-mon-argent/emprunter-et-sassurer/credit-immobilier-comment-ca-marche",
+          "claim": "Taux fixe stable ; taux variable indexé sur une référence.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Trois désignations de taux pouvant varier ; une seule option garantit le taux contractuel fixe."
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "salaire-brut-net-cout-travail",
+      "interaction_slug": "salaire-brut-net-cout-travail-qcm",
+      "interaction_id": "437bc206-2653-4119-955a-88df426ec931",
+      "base": {
+        "prompt": "Sur une fiche de paie, quel montant correspond au salaire avant déduction des cotisations salariales ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le salaire net"
+            },
+            {
+              "id": "b",
+              "label": "Le coût total pour l’employeur"
+            },
+            {
+              "id": "c",
+              "label": "Le revenu disponible du foyer"
+            },
+            {
+              "id": "d",
+              "label": "Le salaire brut"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "C’est le salaire brut. Le net à payer avant impôt est obtenu après certains prélèvements sociaux."
+      },
+      "origin": "PILOTE_ACCUEIL_70",
+      "category": "A",
+      "rationale": "Conserver les quatre montants réellement rencontrés sur une fiche de paie.",
+      "difficulty_rationale": "Repère connu ou observation quotidienne, sans prérequis.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Sur une fiche de paie, quel montant apparaît avant le retrait des cotisations salariales ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le salaire net"
+            },
+            {
+              "id": "b",
+              "label": "Le net après impôt"
+            },
+            {
+              "id": "c",
+              "label": "Le coût total pour l’employeur"
+            },
+            {
+              "id": "d",
+              "label": "Le salaire brut"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "Le salaire brut. Le salaire net s’obtient après déduction des cotisations salariales ; le coût employeur inclut aussi d’autres cotisations.",
+        "difficulty": 1
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://blog.insee.fr/mesurer-l-evolution-des-salaires-a-court-terme/",
+          "claim": "Brut avant prélèvements sociaux salariés, net après.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Net, net après impôt et coût employeur correspondent à des étapes différentes."
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "inflation-mesure-pouvoir-achat",
+      "interaction_slug": "inflation-mesure-pouvoir-achat-vrai-faux",
+      "interaction_id": "97ef2571-c051-4ece-99c4-58e6176da1d0",
+      "base": {
+        "prompt": "Pendant une période d’inflation, tous les produits n’augmentent pas forcément au même rythme.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. L’inflation mesure une évolution d’ensemble : certains prix peuvent même rester stables ou baisser."
+      },
+      "origin": "PILOTE_ACCUEIL_70",
+      "category": "A",
+      "rationale": "Un vrai/faux utile qui distingue indice global et prix individuel, sans nier les pondérations.",
+      "difficulty_rationale": "Repère connu ou observation quotidienne, sans prérequis.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "En période d’inflation, certains produits peuvent tout de même devenir moins chers.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. L’inflation décrit une hausse générale des prix, mais le prix de certains produits peut baisser.",
+        "difficulty": 1
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me-more/html/what_is_inflation.en.html",
+          "claim": "Inflation mesurée par un panier de biens et services.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "monopole-pouvoir-marche",
+      "interaction_slug": "monopole-pouvoir-marche-vf",
+      "interaction_id": "0778528a-f3fb-477f-ae35-7e61ed1e5616",
+      "base": {
+        "prompt": "Même seul sur son marché, un vendeur doit tenir compte du prix que les clients sont prêts à payer.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le pouvoir de marché peut être important, mais la demande et les autres solutions limitent ce qu’il peut imposer."
+      },
+      "origin": "PILOTE_ACCUEIL_70",
+      "category": "B",
+      "rationale": "Remplacer sans jamais perdre par une réaction économique concrète ; changement de verdict explicitement tracé.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Même seule sur son marché, une entreprise peut perdre des clients si elle augmente ses prix.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Certains clients peuvent renoncer à acheter ou choisir une autre solution ; un monopole ne supprime pas leurs contraintes de budget.",
+        "difficulty": 2
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://books.core-econ.org/the-economy-v1/book/text/07.html",
+          "claim": "Prix choisis selon demande et sensibilité des clients.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "actions-obligations-differences",
+      "interaction_slug": "actions-obligations-differences-vrai-faux",
+      "interaction_id": "3c65750d-5086-4b0c-b703-2cdbc3754de3",
+      "base": {
+        "prompt": "Acheter une obligation revient généralement à prêter de l’argent à celui qui l’émet.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Une obligation est un titre de dette ; l’émetteur doit en principe payer les intérêts prévus et rembourser selon ses engagements."
+      },
+      "origin": "PILOTE_ACCUEIL_70",
+      "category": "A",
+      "rationale": "Conserver la distinction dette/propriété sans présenter le remboursement comme garanti.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Acheter une obligation revient généralement à prêter de l’argent à son émetteur.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Une obligation représente une part d’emprunt ; son émetteur doit la rembourser selon les conditions prévues, sous réserve du risque de défaut.",
+        "difficulty": 2
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.amf-france.org/fr/obligation",
+          "claim": "Obligation : part d’un emprunt, prêt à un émetteur.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "elasticite-prix-demande",
+      "interaction_slug": "elasticite-prix-demande-qcm",
+      "interaction_id": "76e03b27-7841-4c3d-aa68-72a3f62f82b9",
+      "base": {
+        "prompt": "Le prix d’un billet de concert augmente et les ventes chutent fortement. Que montre cet exemple ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Les achats peuvent réagir fortement aux variations de prix"
+            },
+            {
+              "id": "b",
+              "label": "Le prix ne joue aucun rôle dans les décisions"
+            },
+            {
+              "id": "c",
+              "label": "Les billets vendus augmentent toujours avec le prix"
+            },
+            {
+              "id": "d",
+              "label": "L’offre et la demande ne sont jamais liées"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "La demande peut être sensible au prix : une augmentation du tarif pousse certains acheteurs à renoncer."
+      },
+      "origin": "PILOTE_AVANCE_14",
+      "category": "C",
+      "rationale": "Rétablir autres facteurs inchangés pour ne pas attribuer arbitrairement tout changement de ventes au prix.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "À autres facteurs inchangés, deux prix augmentent de 10 %. Les ventes baissent de 2 % pour A et de 20 % pour B. Quelle demande réagit le plus ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Celle du produit A"
+            },
+            {
+              "id": "b",
+              "label": "Celle du produit B"
+            },
+            {
+              "id": "c",
+              "label": "Les deux réagissent autant"
+            },
+            {
+              "id": "d",
+              "label": "Aucune ne réagit au prix"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Celle du produit B. Pour une même hausse de prix, la quantité demandée y diminue davantage : la demande est plus élastique.",
+        "difficulty": 4
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://books.core-econ.org/the-economy-v1/book/text/07.html",
+          "claim": "Élasticité de la demande et sensibilité au prix.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Comparaisons de deux variations ; une seule plus forte en valeur relative."
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "avantage-comparatif-specialisation",
+      "interaction_slug": "avantage-comparatif-specialisation-qcm",
+      "interaction_id": "a31fad88-8561-43b9-aa3e-8c276f68c538",
+      "base": {
+        "prompt": "Pour fabriquer un tissu, le pays A renonce à deux sacs de blé et le pays B à quatre. Lequel sacrifie le moins de blé ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le pays A"
+            },
+            {
+              "id": "b",
+              "label": "Le pays B"
+            },
+            {
+              "id": "c",
+              "label": "Les deux autant"
+            },
+            {
+              "id": "d",
+              "label": "Il faut connaître leur population"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Le pays A. Il renonce à deux sacs contre quatre pour B : son coût relatif est plus faible."
+      },
+      "origin": "PILOTE_AVANCE_14",
+      "category": "C",
+      "rationale": "Conserver le mécanisme avancé, préciser le modèle et ne pas garantir un gain à tout prix d’échange ; niveau 4 qualitatif.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Un pays produit chaque bien plus vite qu’un autre. Dans le modèle de l’avantage comparatif, pourquoi un échange peut-il tout de même profiter aux deux ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Leurs monnaies ont la même valeur"
+            },
+            {
+              "id": "b",
+              "label": "Leurs coûts d’opportunité sont différents"
+            },
+            {
+              "id": "c",
+              "label": "Leurs coûts de transport deviennent nuls"
+            },
+            {
+              "id": "d",
+              "label": "Leurs salaires s’égalisent avant l’échange"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Leurs coûts d’opportunité sont différents. Chacun peut se spécialiser dans le bien qui lui fait renoncer à moins d’autres productions, avec des conditions d’échange favorables.",
+        "difficulty": 4
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://books.core-econ.org/the-economy-v1/book/text/01.html",
+          "claim": "Avantage comparatif défini par le coût relatif de deux productions.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre explications économiques ; monnaie, transport et salaires ne définissent pas l’avantage comparatif."
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "histoire-football-regles",
+      "interaction_slug": "histoire-football-regles-qcm",
+      "interaction_id": "3957e5f1-b675-4480-a2c1-942c57b09deb",
+      "base": {
+        "prompt": "Dans quelle région du monde les règles du football moderne se sont-elles organisées au XIXe siècle ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "En Amérique du Sud"
+            },
+            {
+              "id": "b",
+              "label": "En Grande-Bretagne"
+            },
+            {
+              "id": "c",
+              "label": "En Afrique du Nord"
+            },
+            {
+              "id": "d",
+              "label": "En Asie de l’Est"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "En Grande-Bretagne, surtout en Angleterre, les règles modernes du football ont été codifiées au XIXe siècle."
+      },
+      "origin": "PILOTE_ACCUEIL_70",
+      "category": "A",
+      "rationale": "Pays et sport connus ; distinguer codification moderne et invention de tous les jeux de ballon.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Dans quel pays les règles du football moderne ont-elles été codifiées au XIXe siècle ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Au Brésil"
+            },
+            {
+              "id": "b",
+              "label": "En Angleterre"
+            },
+            {
+              "id": "c",
+              "label": "En France"
+            },
+            {
+              "id": "d",
+              "label": "En Italie"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "En Angleterre. La Football Association, fondée en 1863, contribue à établir un code commun pour le football moderne.",
+        "difficulty": 2
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.thefa.com/about-football-association/who-we-are/history",
+          "claim": "Association fondée le 26 octobre 1863 pour établir des règles communes.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre pays de football ; aucun distracteur hors sujet."
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "maillot-jaune-tour-france",
+      "interaction_slug": "maillot-jaune-classement-qcm",
+      "interaction_id": "c7281453-10ec-4982-b5a7-c3c53f8eff1e",
+      "base": {
+        "prompt": "Au Tour de France, que signifie le maillot jaune porté par un coureur ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Il mène le classement général"
+            },
+            {
+              "id": "b",
+              "label": "Il a gagné le plus de sprints"
+            },
+            {
+              "id": "c",
+              "label": "Il est le plus jeune du peloton"
+            },
+            {
+              "id": "d",
+              "label": "Il a gagné l’étape de la veille"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Le maillot jaune désigne le leader du classement général, établi principalement au temps cumulé."
+      },
+      "origin": "PILOTE_ACCUEIL_70",
+      "category": "A",
+      "rationale": "Conserver les quatre rôles de coureurs, éviter de confondre victoire d’étape et classement général.",
+      "difficulty_rationale": "Repère connu ou observation quotidienne, sans prérequis.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Au Tour de France, que signifie le maillot jaune ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Son porteur mène le classement général"
+            },
+            {
+              "id": "b",
+              "label": "Son porteur mène le classement de la montagne"
+            },
+            {
+              "id": "c",
+              "label": "Son porteur a gagné la dernière étape"
+            },
+            {
+              "id": "d",
+              "label": "Son porteur mène le classement par points"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Son porteur mène le classement général. Ce classement repose sur les temps cumulés, avec les bonifications et pénalités prévues.",
+        "difficulty": 1
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.letourfemmes.fr/en/sporting-stakes",
+          "claim": "Organisateur : maillot jaune du classement général ; source ouverte concerne le Tour Femmes.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Compléter par le règlement du Tour masculin pour la portée exacte de la correction."
+      ],
+      "status": "A_ARBITRER",
+      "distractor_review": "Montagne, points et victoire d’étape sont de vraies distinctions cyclistes."
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "marathon-distance-42195",
+      "interaction_slug": "marathon-distance-qcm",
+      "interaction_id": "957f8534-f064-49ad-aab9-cc51ade0d5c8",
+      "base": {
+        "prompt": "Quelle distance officielle un marathonien doit-il parcourir ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "42,195 kilomètres"
+            },
+            {
+              "id": "b",
+              "label": "10 kilomètres"
+            },
+            {
+              "id": "c",
+              "label": "21,0975 kilomètres"
+            },
+            {
+              "id": "d",
+              "label": "100 kilomètres"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Un marathon mesure 42,195 kilomètres, soit un peu plus de 42 kilomètres."
+      },
+      "origin": "PILOTE_ACCUEIL_70",
+      "category": "A",
+      "rationale": "Question populaire ; quatre distances de courses plausibles.",
+      "difficulty_rationale": "Repère connu ou observation quotidienne, sans prérequis.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quelle est la distance officielle d’un marathon ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "42,195 kilomètres"
+            },
+            {
+              "id": "b",
+              "label": "21,0975 kilomètres"
+            },
+            {
+              "id": "c",
+              "label": "40 kilomètres"
+            },
+            {
+              "id": "d",
+              "label": "50 kilomètres"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "42,195 kilomètres, soit 42 kilomètres et 195 mètres. Un semi-marathon correspond à la moitié de cette distance.",
+        "difficulty": 1
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://worldathletics.org/disciplines/road-running/marathon",
+          "claim": "Page World Athletics non ouverte par l’outil ; distance officielle à confirmer dans le règlement.",
+          "access": "ACCES_REFUSE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Accès à la page officiel refusé ; consulter le règlement technique de World Athletics avant validation."
+      ],
+      "status": "A_ARBITRER",
+      "distractor_review": "Semi-marathon, 40 km et 50 km peuvent être confondus avec la distance précise."
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "premiers-jeux-olympiques-modernes-athenes-1896",
+      "interaction_slug": "jo-modernes-ville-qcm",
+      "interaction_id": "bc2cf2f8-b9f9-4046-9b00-0eaa66550c11",
+      "base": {
+        "prompt": "Quelle ville a accueilli les premiers Jeux olympiques de l’ère moderne en 1896 ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Athènes"
+            },
+            {
+              "id": "b",
+              "label": "Paris"
+            },
+            {
+              "id": "c",
+              "label": "Rome"
+            },
+            {
+              "id": "d",
+              "label": "Londres"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Athènes a accueilli les premiers Jeux olympiques modernes en 1896, en référence à leur héritage grec."
+      },
+      "origin": "PILOTE_ACCUEIL_70",
+      "category": "A",
+      "rationale": "Un repère sportif et géographique ; quatre villes hôtes historiques.",
+      "difficulty_rationale": "Repère connu ou observation quotidienne, sans prérequis.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quelle ville a accueilli les premiers Jeux olympiques modernes en 1896 ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Athènes"
+            },
+            {
+              "id": "b",
+              "label": "Paris"
+            },
+            {
+              "id": "c",
+              "label": "Londres"
+            },
+            {
+              "id": "d",
+              "label": "Rome"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Athènes. Les premiers Jeux olympiques modernes s’y déroulent en 1896, en référence aux Jeux de la Grèce antique.",
+        "difficulty": 1
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://library.olympics.com/Default/basicfilesdownload.ashx?itemGuid=2ECE9BE9-EA5F-4F0F-97DF-84C75B6BC60A",
+          "claim": "Archives du CIO sur organisation des Jeux d’Athènes de 1896.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Paris, Londres et Rome ont accueilli d’autres éditions."
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "goalball-ballon-sonore-masque",
+      "interaction_slug": "goalball-ballon-sonore-masque-qcm",
+      "interaction_id": "78a45c12-c53c-42dd-b9c1-73df68f7182e",
+      "base": {
+        "prompt": "Au goalball, pourquoi le ballon contient-il de petites clochettes ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Pour annoncer les points"
+            },
+            {
+              "id": "b",
+              "label": "Pour aider l’arbitre à mesurer les tirs"
+            },
+            {
+              "id": "c",
+              "label": "Pour indiquer la fin d’une période"
+            },
+            {
+              "id": "d",
+              "label": "Pour repérer le ballon grâce au son"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "Le son des clochettes permet aux joueurs de suivre le ballon à l’oreille. Tous portent un masque occultant."
+      },
+      "origin": "PILOTE_ACCUEIL_70",
+      "category": "B",
+      "rationale": "Retirer les lumières comme moyen de repérer sans voir ; comparer quatre sources sonores.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Au goalball, qu’est-ce qui permet aux joueurs de suivre le ballon à l’oreille ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Les consignes du gardien"
+            },
+            {
+              "id": "b",
+              "label": "Les annonces de l’arbitre"
+            },
+            {
+              "id": "c",
+              "label": "Les indications du public"
+            },
+            {
+              "id": "d",
+              "label": "Les clochettes dans le ballon"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "Les clochettes dans le ballon. Les joueurs portent des masques occultants et le public doit rester silencieux pendant l’action.",
+        "difficulty": 2
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.paralympic.org/goalball?page=1",
+          "claim": "Ballon à clochettes, masques et silence du public.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre signaux sonores ; seuls les sons du ballon donnent directement son déplacement."
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "basketball-24-secondes-possession",
+      "interaction_slug": "basketball-24-secondes-possession-qcm",
+      "interaction_id": "fff3fdd1-5d45-47d3-b73a-00b01594c0cf",
+      "base": {
+        "prompt": "Au basket international, combien de secondes une équipe a-t-elle normalement pour tenter un tir ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "8 secondes"
+            },
+            {
+              "id": "b",
+              "label": "14 secondes"
+            },
+            {
+              "id": "c",
+              "label": "24 secondes"
+            },
+            {
+              "id": "d",
+              "label": "30 secondes"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Une équipe dispose normalement de 24 secondes pour tirer selon les règles FIBA. Le chronomètre peut être remis à 14 secondes dans certains cas."
+      },
+      "origin": "PILOTE_ACCUEIL_70",
+      "category": "B",
+      "rationale": "Préciser le règlement FIBA et nouvelle possession ; ne pas généraliser à toutes les compétitions de basket.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Selon les règles FIBA, au début d’une nouvelle possession, quel est le délai habituel pour tenter un tir ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "8 secondes"
+            },
+            {
+              "id": "b",
+              "label": "14 secondes"
+            },
+            {
+              "id": "c",
+              "label": "24 secondes"
+            },
+            {
+              "id": "d",
+              "label": "30 secondes"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "24 secondes. Pour respecter le délai, le ballon doit ensuite entrer dans le panier ou toucher l’anneau ; certaines remises à zéro se font à 14 secondes.",
+        "difficulty": 2
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://about.fiba.basketball/en/regions/asia/news/fiba-official-basketball-rules-2026-to-take-effect-october-1",
+          "claim": "Nouvelle édition applicable au 1er octobre 2026 ; l’extrait ne vérifie pas la rédaction de l’article 29.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Lire l’article 29 de l’édition FIBA 2026 ; ne pas certifier une règle 2024 comme contrôle de l’édition courante."
+      ],
+      "status": "A_ARBITRER",
+      "distractor_review": "8 secondes pour remonter le terrain, 14 pour certaines reprises et 30 ancien délai."
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "jeux-olympiques-antiques-olympie",
+      "interaction_slug": "jeux-olympiques-antiques-olympie-short",
+      "interaction_id": "c71ba362-9fbb-4504-8335-b5bd9fa6edca",
+      "base": {
+        "prompt": "Dans la Grèce antique, les Jeux olympiques revenaient tous les combien d’années ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "quatre ans",
+            "4 ans",
+            "tous les quatre ans",
+            "4",
+            "quatre",
+            "tous les 4 ans"
+          ]
+        },
+        "explanation": "Tous les quatre ans : cet intervalle était appelé une olympiade."
+      },
+      "origin": "PILOTE_ACCUEIL_70",
+      "category": "A",
+      "rationale": "L’unité année figure dans la question : les réponses 4 et quatre sont justes et déjà acceptées.",
+      "difficulty_rationale": "Repère connu ou observation quotidienne, sans prérequis.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Dans la Grèce antique, tous les combien d’années les Jeux olympiques étaient-ils organisés ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "quatre ans",
+            "4 ans",
+            "tous les quatre ans",
+            "4",
+            "quatre",
+            "tous les 4 ans"
+          ]
+        },
+        "explanation": "Tous les quatre ans. Cet intervalle entre deux Jeux est appelé une olympiade.",
+        "difficulty": 1
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://whc.unesco.org/en/list/517/",
+          "claim": "Jeux à Olympie tous les quatre ans depuis 776 avant notre ère.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "4",
+          "quatre",
+          "4 ans",
+          "quatre ans",
+          "tous les quatre ans"
+        ],
+        "reject": [
+          "2",
+          "deux ans",
+          "annuellement",
+          "4 mois"
+        ]
+      }
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "jeux-olympiques-histoire-symboles",
+      "interaction_slug": "jeux-olympiques-histoire-symboles-qcm",
+      "interaction_id": "029fde12-9e0f-4e12-870e-c85e3ac1f570",
+      "base": {
+        "prompt": "Que représentent les cinq anneaux du drapeau olympique ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Les cinq sports des premiers Jeux modernes"
+            },
+            {
+              "id": "b",
+              "label": "L’union des continents et des athlètes"
+            },
+            {
+              "id": "c",
+              "label": "Les cinq médailles des vainqueurs"
+            },
+            {
+              "id": "d",
+              "label": "Les cinq premières villes olympiques"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Ils symbolisent l’union des continents et la rencontre des athlètes du monde entier."
+      },
+      "origin": "PILOTE_ACCUEIL_70",
+      "category": "A",
+      "rationale": "Conserver le symbole visible, ajouter une idée reçue dans la correction ; pas de carte couleur-continent inventée.",
+      "difficulty_rationale": "Repère connu ou observation quotidienne, sans prérequis.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Que représentent les cinq anneaux sur le drapeau olympique ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Les cinq sports des premiers Jeux modernes"
+            },
+            {
+              "id": "b",
+              "label": "L’union des continents et des athlètes"
+            },
+            {
+              "id": "c",
+              "label": "Les cinq premières villes olympiques"
+            },
+            {
+              "id": "d",
+              "label": "Les cinq médailles des champions"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "L’union des continents et la rencontre des athlètes du monde entier. Chaque couleur ne correspond pas officiellement à un continent particulier.",
+        "difficulty": 1
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.olympics.com/ioc/olympic-rings",
+          "claim": "Charte, règle 8 : union des cinq continents et rencontre des athlètes.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Sports, villes et médailles ne sont pas le sens officiel du symbole."
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "participation-femmes-jeux-olympiques-paris-1900",
+      "interaction_slug": "participation-femmes-jeux-olympiques-paris-1900-vf",
+      "interaction_id": "85285599-1650-42b8-bb9d-896df2de4de3",
+      "base": {
+        "prompt": "Les femmes participaient déjà aux premiers Jeux olympiques modernes, en 1896.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Leur première participation aux Jeux olympiques modernes date de Paris 1900."
+      },
+      "origin": "PILOTE_ACCUEIL_70",
+      "category": "A",
+      "rationale": "Fait historique moins évident ; Athènes 1896 distingue clairement cette édition de Paris.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Les femmes participaient déjà aux premiers Jeux olympiques modernes d’Athènes en 1896.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Les femmes participent pour la première fois aux Jeux modernes à Paris en 1900.",
+        "difficulty": 2
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.olympics.com.au/games/paris-1900/",
+          "claim": "Première participation des femmes aux Jeux modernes à Paris 1900.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "regle-hors-jeu-football",
+      "interaction_slug": "hors-jeu-touche-vf",
+      "interaction_id": "019399ce-32c2-4f4f-b4de-43af8d845339",
+      "base": {
+        "prompt": "Au football, un joueur peut être sanctionné pour hors-jeu en recevant directement une rentrée de touche.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Il n’y a pas de hors-jeu sur un ballon reçu directement d’une rentrée de touche."
+      },
+      "origin": "PILOTE_ACCUEIL_70",
+      "category": "A",
+      "rationale": "Conserver directement, précision décisive mais lisible ; règles actuelles consultées.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Au football, un joueur peut être sanctionné pour hors-jeu sur un ballon reçu directement d’une rentrée de touche.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. La loi 11 exclut le hors-jeu sur un ballon reçu directement d’une rentrée de touche.",
+        "difficulty": 2
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.theifab.com/laws/latest/offside/",
+          "claim": "Loi 11 et FAQ : aucune infraction si réception directement d’une touche.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "endurance-aerobie-anaerobie",
+      "interaction_slug": "endurance-aerobie-anaerobie-qcm",
+      "interaction_id": "a6a8da74-6f47-41a4-bfb6-ced659bd4af5",
+      "base": {
+        "prompt": "Lors d’une longue course à allure modérée, quel mode de production d’énergie est le plus sollicité ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La filière anaérobie lactique"
+            },
+            {
+              "id": "b",
+              "label": "La filière anaérobie alactique"
+            },
+            {
+              "id": "c",
+              "label": "La filière aérobie"
+            },
+            {
+              "id": "d",
+              "label": "Aucune production d’énergie"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "La filière aérobie utilise l’oxygène et devient prédominante pendant les efforts prolongés."
+      },
+      "origin": "PILOTE_AVANCE_14",
+      "category": "C",
+      "rationale": "Conserver la physiologie sportive avancée, supprimer aucune transformation chimique et chaleur du corps ; dominance, pas exclusivité.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Lors d’un effort prolongé d’intensité modérée, quelle voie fournit généralement l’essentiel de l’énergie musculaire ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le métabolisme aérobie utilisant l’oxygène"
+            },
+            {
+              "id": "b",
+              "label": "La dégradation anaérobie du glucose"
+            },
+            {
+              "id": "c",
+              "label": "La mobilisation immédiate de la phosphocréatine"
+            },
+            {
+              "id": "d",
+              "label": "La restitution d’énergie élastique par les tendons"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Le métabolisme aérobie. Il utilise l’oxygène pour produire de l’énergie à partir des nutriments ; les autres mécanismes ne cessent pas de contribuer.",
+        "difficulty": 4
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/books/n/nap4563/pdf/",
+          "claim": "Système aérobie surtout employé pendant activité prolongée de faible ou moyenne intensité.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Relire avec un spécialiste la comparaison production métabolique/restitution élastique, sans attribuer de pourcentages."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Mécanismes énergétiques réels ; phosphocréatine limitée et restitution élastique ne fournissent pas l’essentiel sur la durée."
+    },
+    {
+      "domain": "Sport",
+      "node_slug": "force-puissance-vitesse",
+      "interaction_slug": "force-puissance-vitesse-qcm",
+      "interaction_id": "5e45690b-ae3d-483c-958f-d1a4c3148301",
+      "base": {
+        "prompt": "Deux sportifs soulèvent la même charge sur la même hauteur, mais l’un est plus rapide. Quelle qualité exprime-t-il davantage ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La force maximale uniquement"
+            },
+            {
+              "id": "b",
+              "label": "La souplesse"
+            },
+            {
+              "id": "c",
+              "label": "La puissance"
+            },
+            {
+              "id": "d",
+              "label": "L’endurance de très longue durée"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "La puissance : à travail égal, réaliser le mouvement plus rapidement demande davantage de puissance."
+      },
+      "origin": "PILOTE_AVANCE_14",
+      "category": "C",
+      "rationale": "Le seul même poids et même distance ne réglait pas tous les états cinétiques ; donner même travail explicitement, sans forcer un niveau 5.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Deux athlètes effectuent le même travail mécanique en soulevant une charge. Le premier prend moins de temps. Quelle grandeur moyenne est plus élevée ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le travail mécanique effectué"
+            },
+            {
+              "id": "b",
+              "label": "La puissance mécanique"
+            },
+            {
+              "id": "c",
+              "label": "La masse de la charge"
+            },
+            {
+              "id": "d",
+              "label": "L’énergie potentielle gagnée par la charge"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "La puissance mécanique. Elle rapporte le travail effectué à la durée : un même travail réalisé plus vite correspond à une puissance moyenne plus grande.",
+        "difficulty": 4
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://openstax.org/books/university-physics-volume-1/pages/7-4-power",
+          "claim": "Puissance moyenne égale au travail divisé par la durée.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre grandeurs mécaniques ; le travail est égal par hypothèse, pas une force maximale inférée."
+    }
+  ]
+}

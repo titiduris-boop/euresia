@@ -102,6 +102,7 @@ export async function POST(
             session_type,
             status,
             engine_version,
+            content_release_id,
             started_at,
             completed_at
           `,
@@ -630,6 +631,7 @@ export async function POST(
             // V2 activation rejects the default protocol 1 before a run is created.
             // Mirror /api/mission-runs/start: this server-created run uses V2.
             ...(contentVersioningEnabledV2() ? { content_client_protocol: 2 } : {}),
+            ...(process.env.CONTENT_CATALOG_V3==='1'?{selection_release_expected_v3:session.content_release_id}:{}),
             user_id:
               user.id,
 

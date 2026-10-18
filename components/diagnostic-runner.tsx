@@ -1,5 +1,6 @@
 "use client";
 
+import { ReportQuestionV1 } from "@/components/learning/report-question-v1";
 import { APP_NAME } from "@/lib/config/app-config";
 
 import { Check, X, Circle } from "lucide-react";
@@ -683,7 +684,7 @@ const item =
           </div>
         </div>
 
-        <p className="text-sm text-muted-foreground">{kind === 'deep' ? '30 nouvelles questions pour affiner ton estimation, en complément de ton analyse initiale.' : 'On commence en douceur : 10 questions faciles pour découvrir tes connaissances. Ce n’est pas un examen !'}</p>
+        <p className="text-sm text-muted-foreground">{kind === 'deep' ? '30 questions inédites pour une nouvelle photographie de tes connaissances. Ton score officiel V4 reste calculé à partir des missions vérifiées.' : 'On commence en douceur : 10 questions faciles pour découvrir tes connaissances. Ce n’est pas un examen !'}</p>
         <Button asChild variant="ghost" className="min-h-11"><Link href={kind === 'deep' ? '/jeu/profil' : '/diagnostic/pause'}>Reprendre plus tard</Link></Button>
 
         {/* Question */}
@@ -697,6 +698,7 @@ const item =
                 interaction.prompt
               }
             </CardTitle>
+            <ReportQuestionV1 key={item.id} source="diagnostic" sourceId={item.id} />
           </CardHeader>
 
           <CardContent className="space-y-4 px-4 pb-4">

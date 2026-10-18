@@ -42,6 +42,15 @@ export async function resolveQuestionVersionV2(admin: Admin, userId: string, int
 }
 
 export function publicQuestionVersionV2(q: QuestionVersionV2) {
+  let payload:Record<string,unknown>={};
+  if(q.interaction_type==='qcm'){
+    const options=q.public_payload.options;
+    if(!Array.isArray(options))throw new Error('Public options unavailable');
+    payload={options:options.map(o=>{
+      if(!o||typeof o.id!=='string'||typeof o.label!=='string')throw new Error('Invalid public option');
+      return {id:o.id,label:o.label};
+    })};
+  }
   return { id: q.interaction_id, interactionType: q.interaction_type, prompt: q.prompt,
-    publicPayload: q.public_payload, baseDifficulty: Number(q.base_difficulty) };
+    publicPayload: payload, baseDifficulty: Number(q.base_difficulty) };
 }

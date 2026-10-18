@@ -1,0 +1,1796 @@
+{
+  "schema_version": "v3-editorial-batch-1",
+  "status": "EDITORIAL_DRAFT_NOT_FOR_IMPORT",
+  "source_release": "culture-g-v2-f67f6a8af8591ee4",
+  "entries": [
+    {
+      "domain": "Sciences",
+      "node_slug": "tableau-periodique-elements",
+      "interaction_slug": "tableau-periodique-elements-qcm",
+      "interaction_id": "52e92b3e-31d9-4059-bff8-44e116b7525a",
+      "base": {
+        "prompt": "Dans le tableau périodique moderne, quel nombre détermine l’ordre des éléments de gauche à droite puis d’une ligne à l’autre ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La masse volumique"
+            },
+            {
+              "id": "b",
+              "label": "La température de fusion"
+            },
+            {
+              "id": "c",
+              "label": "Le numéro atomique"
+            },
+            {
+              "id": "d",
+              "label": "L’abondance sur Terre"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Le numéro atomique. Il augmente d’une unité à chaque élément et correspond au nombre de protons du noyau."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "A",
+      "rationale": "Conserver l’organisation actuelle, distincte du classement historique par masses.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quel nombre détermine l’ordre des éléments dans le tableau périodique moderne ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La masse volumique"
+            },
+            {
+              "id": "b",
+              "label": "La température de fusion"
+            },
+            {
+              "id": "c",
+              "label": "Le numéro atomique"
+            },
+            {
+              "id": "d",
+              "label": "L’abondance sur Terre"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Le numéro atomique. Il correspond au nombre de protons dans le noyau."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://periodic-table.rsc.org/about",
+          "claim": "Tableau moderne ordonné par numéro atomique croissant.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Trois propriétés mesurables des éléments, mais aucune ne détermine cet ordre."
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "tableau-periodique-elements",
+      "interaction_slug": "tableau-periodique-elements-vrai-faux",
+      "interaction_id": "3b8806cc-8891-4d2c-884b-ce3d2abca886",
+      "base": {
+        "prompt": "Les éléments d’une même colonne du tableau périodique ont souvent des propriétés chimiques proches.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. La disposition du tableau fait ressortir des familles liées à l’organisation des électrons."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "A",
+      "rationale": "Garder souvent pour éviter une identité absolue ; lecture de colonne distincte de l’ordre.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Les éléments d’une même colonne ont souvent des propriétés chimiques proches.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les colonnes font ressortir des familles d’éléments aux comportements apparentés."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://periodic-table.rsc.org/about",
+          "claim": "Familles et similitudes de propriétés dans les colonnes.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "tableau-periodique-elements",
+      "interaction_slug": "tableau-periodique-elements-reponse-courte",
+      "interaction_id": "9b5cd2e0-73f9-4c47-8c88-1718110d2c69",
+      "base": {
+        "prompt": "Quel nom porte le nombre de protons du noyau qui identifie un élément chimique ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Numéro atomique",
+            "le numéro atomique",
+            "numéro atomique Z"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Le numéro atomique, souvent noté Z. Il permet de distinguer les éléments, même lorsque leurs atomes possèdent des nombres de neutrons différents."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "B",
+      "rationale": "Une découverte historique remplace la troisième demande de numéro atomique.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel chimiste publie en 1869 un tableau des éléments laissant des places pour des éléments encore inconnus ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Dmitri Mendeleïev",
+            "Dimitri Mendeleïev",
+            "Mendeleïev",
+            "Mendeleiev",
+            "Mendeleev",
+            "Dmitri Mendeleev"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Dmitri Mendeleïev. Il prédit même certaines propriétés des éléments manquants, sans être le seul savant à avoir cherché ce classement."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://periodic-table.rsc.org/about",
+          "claim": "Publication de 1869, lacunes et prédictions de Mendeleev.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Mendeleïev",
+          "Dmitri Mendeleev",
+          "Mendeleiev"
+        ],
+        "reject": [
+          "Lavoisier",
+          "Newton",
+          "Moseley"
+        ]
+      }
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "tectonique-plaques-cycle-roches",
+      "interaction_slug": "tectonique-plaques-cycle-roches-qcm",
+      "interaction_id": "77fba09a-8cef-423b-989c-e2a238facad1",
+      "base": {
+        "prompt": "Le marbre provient de la transformation d’un calcaire par la chaleur et la pression, sans fusion complète. À quelle famille appartient-il ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Aux roches magmatiques"
+            },
+            {
+              "id": "b",
+              "label": "Aux roches sédimentaires"
+            },
+            {
+              "id": "c",
+              "label": "Aux sédiments meubles"
+            },
+            {
+              "id": "d",
+              "label": "Aux roches métamorphiques"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "Aux roches métamorphiques. Le métamorphisme transforme une roche à l’état solide."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "A",
+      "rationale": "Conserver le matériau de sculptures comme exemple et distinguer transformation solide et fusion.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Le calcaire se transforme en marbre sous l’effet de la chaleur et de la pression, sans fondre complètement. Quelle famille de roches obtient-on ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Magmatiques"
+            },
+            {
+              "id": "b",
+              "label": "Sédimentaires"
+            },
+            {
+              "id": "c",
+              "label": "Sédiments meubles"
+            },
+            {
+              "id": "d",
+              "label": "Métamorphiques"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "Des roches métamorphiques. Le métamorphisme transforme des roches à l’état solide."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.usgs.gov/faqs/what-are-metamorphic-rocks",
+          "claim": "Métamorphisme sans fusion ; marbre parmi les roches métamorphiques.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Magmatiques impliquent cristallisation d’un liquide ; sédimentaires et sédiments ne décrivent pas cette transformation solide."
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "tectonique-plaques-cycle-roches",
+      "interaction_slug": "tectonique-plaques-cycle-roches-vrai-faux",
+      "interaction_id": "2301fb2e-7b6f-4b69-9536-2d48ca63f6a9",
+      "base": {
+        "prompt": "Une roche peut changer de famille au cours de son histoire géologique.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le cycle des roches relie notamment l’érosion, la formation des sédiments, le métamorphisme et la fusion."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "A",
+      "rationale": "Conserver le cycle sans faire croire à un trajet unique obligatoire.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Une roche peut subir plusieurs transformations et changer de famille pendant son histoire.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Une roche déjà formée peut être métamorphisée, ou fondre puis donner une roche magmatique."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.usgs.gov/faqs/what-are-metamorphic-rocks",
+          "claim": "Une roche métamorphique peut provenir de plusieurs familles et être à nouveau transformée.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "tectonique-plaques-cycle-roches",
+      "interaction_slug": "tectonique-plaques-cycle-roches-reponse-courte",
+      "interaction_id": "705027f9-181d-41ba-99f6-d0efc1cffef2",
+      "base": {
+        "prompt": "Quel adjectif qualifie les roches transformées à l’état solide par la chaleur et la pression ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Roches métamorphiques",
+            "métamorphiques",
+            "métamorphique",
+            "roche métamorphique",
+            "une roche métamorphique",
+            "les roches métamorphiques"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Métamorphiques. Leur transformation se distingue de la formation des roches magmatiques à partir d’un matériau fondu."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "B",
+      "rationale": "Ne pas redemander métamorphique ; relier le cycle à l’état fondu.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel nom général donne-t-on à une roche en fusion située sous la surface terrestre ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "magma",
+            "le magma",
+            "du magma"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Le magma. Sa cristallisation peut donner une roche magmatique ; le métamorphisme, lui, ne suppose pas une fusion complète."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.usgs.gov/faqs/what-difference-between-magma-and-lava",
+          "claim": "Magma : roche fondue sous la surface.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "magma",
+          "le magma"
+        ],
+        "reject": [
+          "lave",
+          "sédiment",
+          "marbre"
+        ]
+      }
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "theorie-big-bang-expansion",
+      "interaction_slug": "theorie-big-bang-expansion-qcm",
+      "interaction_id": "07fbe0f5-50a2-4815-b369-94576f1c6ac2",
+      "base": {
+        "prompt": "Quel modèle retrace l’évolution de l’Univers depuis une phase très chaude et très dense ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le Big Bang"
+            },
+            {
+              "id": "b",
+              "label": "Le modèle de l’état stationnaire"
+            },
+            {
+              "id": "c",
+              "label": "Le géocentrisme"
+            },
+            {
+              "id": "d",
+              "label": "Le modèle de l’atome de Bohr"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Le modèle du Big Bang. Il décrit notamment l’expansion et le refroidissement de l’Univers."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "B",
+      "rationale": "Conserver le grand repère et éviter de présenter une création à partir de rien comme fait établi.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quel modèle cosmologique décrit un passé très chaud et dense suivi de l’expansion de l’Univers ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le Big Bang"
+            },
+            {
+              "id": "b",
+              "label": "L’état stationnaire"
+            },
+            {
+              "id": "c",
+              "label": "Le géocentrisme"
+            },
+            {
+              "id": "d",
+              "label": "Le modèle planétaire de l’atome"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Le Big Bang. Il décrit l’évolution de l’Univers observable, sans résoudre à lui seul toutes les questions sur son origine."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://science.nasa.gov/universe/overview/",
+          "claim": "Phase chaude et dense, expansion et refroidissement.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "État stationnaire est un modèle concurrent historique ; géocentrisme et atome concernent d’autres échelles."
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "theorie-big-bang-expansion",
+      "interaction_slug": "theorie-big-bang-expansion-vrai-faux",
+      "interaction_id": "6f56f3ed-1faf-42ac-a834-9de3cd068f1d",
+      "base": {
+        "prompt": "Au cours de son expansion, l’Univers est passé d’un état plus chaud et plus dense à l’état que nous observons aujourd’hui.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. L’expansion s’accompagne d’un refroidissement de l’Univers à grande échelle."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "A",
+      "rationale": "Garder l’évolution thermique, distincte du nom du modèle.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "L’Univers était beaucoup plus chaud et dense dans son passé lointain qu’aujourd’hui.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le modèle du Big Bang retrace notamment son expansion et son refroidissement à grande échelle."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://science.nasa.gov/universe/overview/",
+          "claim": "Évolution depuis un état très chaud et dense.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "theorie-big-bang-expansion",
+      "interaction_slug": "theorie-big-bang-expansion-reponse-courte",
+      "interaction_id": "25ccd50e-f356-449d-b48a-e5d084cf8a7f",
+      "base": {
+        "prompt": "Quel modèle cosmologique est notamment étayé par le rayonnement fossile, vestige de l’Univers jeune ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Big Bang",
+            "le Big Bang",
+            "modèle du Big Bang",
+            "le modèle du Big Bang",
+            "théorie du Big Bang",
+            "la théorie du Big Bang"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Le Big Bang. Ce rayonnement est l’une des observations qui soutiennent l’existence d’un passé chaud et dense."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "B",
+      "rationale": "Remplacer la troisième demande de Big Bang par une observation majeure avec contexte.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel rayonnement, observé dans toutes les directions, constitue la plus ancienne lumière détectable de l’Univers ?",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "fond diffus cosmologique",
+            "le fond diffus cosmologique",
+            "fond cosmologique",
+            "rayonnement fossile",
+            "le rayonnement fossile",
+            "CMB",
+            "cosmic microwave background"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Le fond diffus cosmologique, aussi appelé rayonnement fossile. Il témoigne de l’époque où l’Univers est devenu transparent, environ 380 000 ans après le Big Bang."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://science.nasa.gov/universe/overview/",
+          "claim": "Fond cosmologique et transparence vers 380 000 ans.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "fond diffus cosmologique",
+          "rayonnement fossile",
+          "CMB"
+        ],
+        "reject": [
+          "rayonnement solaire",
+          "aurore polaire",
+          "rayons cosmiques"
+        ]
+      }
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "theorie-cellulaire-unite-vie",
+      "interaction_slug": "theorie-cellulaire-unite-vie-qcm",
+      "interaction_id": "24247e3a-667a-4ee7-a57f-c3d2cccac9c9",
+      "base": {
+        "prompt": "Comment une nouvelle cellule apparaît-elle normalement dans un organisme vivant ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "À partir d’une cellule préexistante"
+            },
+            {
+              "id": "b",
+              "label": "Par apparition spontanée dans l’eau pure"
+            },
+            {
+              "id": "c",
+              "label": "Par assemblage direct de minéraux dans les tissus"
+            },
+            {
+              "id": "d",
+              "label": "À partir de particules virales seules"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "À partir d’une cellule préexistante. La division des cellules permet notamment la croissance et le renouvellement des tissus."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "A",
+      "rationale": "Garder le contexte du vivant actuel, sans prétendre résoudre l’origine des toutes premières cellules.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Dans la croissance ordinaire d’un organisme, d’où provient une nouvelle cellule ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "D’une cellule préexistante"
+            },
+            {
+              "id": "b",
+              "label": "D’une apparition spontanée dans l’eau pure"
+            },
+            {
+              "id": "c",
+              "label": "D’un assemblage direct de minéraux"
+            },
+            {
+              "id": "d",
+              "label": "De particules virales seules"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "D’une cellule préexistante. Les divisions contribuent à la croissance et au renouvellement des tissus."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://openstax.org/books/biology-2e/pages/4-1-studying-cells",
+          "claim": "Théorie cellulaire et cellules provenant de cellules existantes.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Apparition spontanée, minéraux seuls et particules virales ne décrivent pas la croissance cellulaire habituelle."
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "theorie-cellulaire-unite-vie",
+      "interaction_slug": "theorie-cellulaire-unite-vie-vf",
+      "interaction_id": "4cbb4ba0-3f47-4037-a685-ac96b493973c",
+      "base": {
+        "prompt": "Une levure est un organisme qui peut vivre sous la forme d’une seule cellule.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Un être vivant peut être unicellulaire ; il n’a pas besoin d’avoir plusieurs tissus."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "A",
+      "rationale": "Remplacer la levure non documentée dans la page ouverte par le principe vérifié d’unicellularité.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Un organisme vivant peut être constitué d’une seule cellule.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les organismes unicellulaires accomplissent leurs fonctions vitales dans cette cellule."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://openstax.org/books/biology-2e/pages/4-1-studying-cells",
+          "claim": "Organismes unicellulaires et théorie cellulaire.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "theorie-cellulaire-unite-vie",
+      "interaction_slug": "theorie-cellulaire-unite-vie-short",
+      "interaction_id": "1c5f3513-1d57-493f-8a8a-d360bb3ec589",
+      "base": {
+        "prompt": "Quelle unité du vivant peut constituer à elle seule un organisme comme une bactérie ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "la cellule",
+            "cellule",
+            "une cellule",
+            "la cellule vivante"
+          ]
+        },
+        "explanation": "La cellule. Les organismes multicellulaires, comme les humains, en possèdent de très nombreuses."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "B",
+      "rationale": "Introduire l’outil de découverte au lieu de refaire cellule déjà dans chaque format.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel instrument a permis d’observer les cellules, trop petites pour être distinguées à l’œil nu dans la plupart des cas ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "microscope",
+            "le microscope",
+            "un microscope"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Le microscope. Son développement a rendu possible l’étude de la structure des cellules."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://openstax.org/books/biology-2e/pages/4-1-studying-cells",
+          "claim": "Histoire des observations microscopiques et étude des cellules.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "microscope",
+          "un microscope"
+        ],
+        "reject": [
+          "télescope",
+          "balance",
+          "thermomètre"
+        ]
+      }
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "theorie-microbienne-maladies-infectieuses",
+      "interaction_slug": "theorie-microbienne-maladies-infectieuses-qcm",
+      "interaction_id": "434fd342-1819-49ef-aaf2-2f682e5952ce",
+      "base": {
+        "prompt": "Quelle découverte a contribué à expliquer pourquoi nettoyer et stériliser le matériel médical limite certaines infections ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Des micro-organismes peuvent provoquer des maladies"
+            },
+            {
+              "id": "b",
+              "label": "Toute infection vient d’un changement de température"
+            },
+            {
+              "id": "c",
+              "label": "Le manque de lumière provoque toute infection"
+            },
+            {
+              "id": "d",
+              "label": "Les maladies infectieuses apparaissent sans agent transmissible"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Des micro-organismes peuvent provoquer des maladies. Leur transmission peut être réduite par des mesures d’hygiène adaptées."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "B",
+      "rationale": "Replacer la découverte dans l’histoire des explications, sans dire tous les microbes sont dangereux.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quelle idée de la théorie microbienne a transformé la prévention des infections ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Des micro-organismes peuvent provoquer des maladies"
+            },
+            {
+              "id": "b",
+              "label": "Les mauvaises odeurs seules expliquent toute infection"
+            },
+            {
+              "id": "c",
+              "label": "Toute infection est uniquement héréditaire"
+            },
+            {
+              "id": "d",
+              "label": "Toute infection dépend seulement de la température"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Des micro-organismes peuvent provoquer des maladies. Des mesures d’hygiène adaptées peuvent réduire leur transmission."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.pasteur.fr/fr/nous-connaitre/notre-adn/decouvertes",
+          "claim": "Travaux de Pasteur sur les maladies infectieuses et micro-organismes.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Trois explications exclusives qui ignorent les agents infectieux ; la proposition correcte dit peuvent."
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "theorie-microbienne-maladies-infectieuses",
+      "interaction_slug": "theorie-microbienne-maladies-infectieuses-vf",
+      "interaction_id": "3284182a-1ab5-4c5b-a860-ab83ca82efb6",
+      "base": {
+        "prompt": "Tous les microbes qui vivent sur notre peau sont responsables de maladies.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Beaucoup font partie de notre microbiote et ne provoquent pas de maladie dans les conditions habituelles."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "A",
+      "rationale": "Repère accessible contre une assimilation de tous les microbes aux infections.",
+      "difficulty_rationale": "Repère connu ou observation quotidienne, sans prérequis.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Tous les microbes présents sur notre peau provoquent des maladies.",
+        "difficulty": 1,
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. De nombreux micro-organismes font partie du microbiote habituel sans causer de maladie dans les conditions ordinaires."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.inserm.fr/dossier/microbiote-intestinal-flore-intestinale/",
+          "claim": "Microbiotes normaux de l’organisme, dont la peau.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Revoir le recouvrement avec la fiche microbiote lors de l’audit transversal."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "theorie-microbienne-maladies-infectieuses",
+      "interaction_slug": "theorie-microbienne-maladies-infectieuses-short",
+      "interaction_id": "62ea3d98-125d-463c-9806-716b7d244bf9",
+      "base": {
+        "prompt": "Quel mot courant désigne les agents minuscules auxquels la théorie microbienne relie certaines maladies infectieuses ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "les microorganismes",
+            "microorganismes",
+            "les microbes",
+            "microbes",
+            "micro-organismes",
+            "les micro-organismes",
+            "micro-organismes pathogènes",
+            "microorganismes pathogènes",
+            "microbes pathogènes"
+          ]
+        },
+        "explanation": "Les microbes, ou micro-organismes. Certains sont pathogènes, mais beaucoup ne le sont pas."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "B",
+      "rationale": "Un grand repère de découverte remplace le mot microbes déjà présent partout.",
+      "difficulty_rationale": "Repère connu ou observation quotidienne, sans prérequis.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel savant français a contribué à mettre au point le vaccin contre la rage utilisé en 1885 ?",
+        "difficulty": 1,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Louis Pasteur",
+            "Pasteur"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Louis Pasteur. Ce travail est collectif et contribue à la création de l’Institut Pasteur."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.pasteur.fr/fr/en-ce-moment/nos-actualites/actualites/lhistoire-de-la-premiere-vaccination-contre-la-rage-en-1885",
+          "claim": "Vaccin contre la rage mis au point par Pasteur et ses collaborateurs.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Louis Pasteur",
+          "Pasteur"
+        ],
+        "reject": [
+          "Jenner",
+          "Koch",
+          "Lavoisier"
+        ]
+      }
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "thermodynamique-premier-second-principe",
+      "interaction_slug": "thermodynamique-premier-second-principe-qcm",
+      "interaction_id": "d0d6cd34-f6d9-4c36-ba90-1ba7d69738b0",
+      "base": {
+        "prompt": "Un gaz reçoit 100 joules de chaleur et utilise 30 joules pour pousser un piston. Sans autre échange, combien de joules gagne-t-il en énergie interne ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "70 joules gagnés"
+            },
+            {
+              "id": "b",
+              "label": "130 joules gagnés"
+            },
+            {
+              "id": "c",
+              "label": "70 joules perdus"
+            },
+            {
+              "id": "d",
+              "label": "Aucun changement"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "70 joules. Des 100 joules reçus, 30 sont transférés au piston sous forme de travail : il en reste 70 au gaz."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "C",
+      "rationale": "Garder un bilan concret avec signes donnés par la scène ; pas une formule à réciter.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Un gaz reçoit 100 joules par chauffage et transmet 30 joules à un piston en le poussant. Sans autre échange, combien gagne-t-il en énergie interne ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "70 joules"
+            },
+            {
+              "id": "b",
+              "label": "130 joules"
+            },
+            {
+              "id": "c",
+              "label": "Il perd 70 joules"
+            },
+            {
+              "id": "d",
+              "label": "Aucun changement"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "70 joules. On retire aux 100 joules reçus les 30 joules cédés par le gaz au piston."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+          "claim": "Premier principe : variation d’énergie interne égale chaleur reçue moins travail fourni.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "130 additionne un apport et une sortie ; perte de 70 inverse le signe ; zéro ignore le solde."
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "thermodynamique-premier-second-principe",
+      "interaction_slug": "thermodynamique-premier-second-principe-vrai-faux",
+      "interaction_id": "b26aeae8-965a-41a9-90dc-23d72b85d8c9",
+      "base": {
+        "prompt": "Un gaz qui pousse un piston reçoit forcément de l’énergie de ce piston.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Quand le gaz fournit du travail au piston, il lui transfère de l’énergie ; ce transfert sort du gaz."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "A",
+      "rationale": "Vérifier le sens du transfert, sans convention de signe cachée.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Un gaz transfère de l’énergie au piston lorsqu’il le pousse en lui fournissant du travail.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le travail fourni au piston est une sortie d’énergie pour le gaz, à distinguer d’un éventuel apport par chauffage."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+          "claim": "Travail du système sur son environnement.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "thermodynamique-premier-second-principe",
+      "interaction_slug": "thermodynamique-premier-second-principe-reponse-courte",
+      "interaction_id": "ad4f148c-4463-4207-b485-e5f265d15bca",
+      "base": {
+        "prompt": "Comment appelle-t-on l’énergie associée aux mouvements et aux interactions microscopiques des particules d’un gaz ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Énergie interne",
+            "L'énergie interne"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "L’énergie interne. Elle peut changer lorsque le gaz échange de la chaleur ou du travail avec l’extérieur."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "C",
+      "rationale": "Conserver le concept avancé, sans appeler chaleur une énergie contenue dans le gaz.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel nom porte l’énergie associée aux mouvements et aux interactions microscopiques des particules d’un gaz ?",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "énergie interne",
+            "l’énergie interne",
+            "energie interne"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "L’énergie interne. Elle peut changer quand le gaz échange de l’énergie par chaleur ou par travail."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+          "claim": "Énergie interne comme grandeur du système.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "énergie interne",
+          "l’énergie interne"
+        ],
+        "reject": [
+          "chaleur",
+          "température",
+          "puissance"
+        ]
+      }
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "troisieme-loi-newton-action-reaction",
+      "interaction_slug": "newton-troisieme-loi-qcm",
+      "interaction_id": "e1c30c2f-ca3f-423f-a6cc-71af77c00007",
+      "base": {
+        "prompt": "Quand un nageur pousse l’eau vers l’arrière, comment l’eau agit-elle sur lui ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Elle ne lui transmet aucune force"
+            },
+            {
+              "id": "b",
+              "label": "Elle le pousse en sens opposé avec une force de même intensité"
+            },
+            {
+              "id": "c",
+              "label": "Elle le pousse dans le même sens que son geste"
+            },
+            {
+              "id": "d",
+              "label": "Elle lui transmet une force forcément deux fois plus grande"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Elle exerce une force de même intensité dans le sens opposé. Les deux forces agissent sur des objets différents : l’eau et le nageur."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "B",
+      "rationale": "Remplacer le nageur déjà présent ailleurs par la distinction force/masse, plus surprenante.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Un camion exerce une force sur une petite voiture. Pendant leur interaction, quelle force la voiture exerce-t-elle sur le camion ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Une force nulle"
+            },
+            {
+              "id": "b",
+              "label": "Une force de même intensité en sens opposé"
+            },
+            {
+              "id": "c",
+              "label": "Une force forcément plus faible car elle est légère"
+            },
+            {
+              "id": "d",
+              "label": "Une force dans le même sens"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Une force de même intensité en sens opposé. Leurs accélérations peuvent néanmoins différer, car leurs masses ne sont pas les mêmes."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/newtons-third-law-action-reaction/",
+          "claim": "Action-réaction : forces égales et opposées sur deux corps.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Masse plus faible ne signifie pas force réciproque plus faible ; sens et objets sont explicités."
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "troisieme-loi-newton-action-reaction",
+      "interaction_slug": "newton-forces-annulent-vf",
+      "interaction_id": "1844831a-3cb8-4336-9876-d04969bbad13",
+      "base": {
+        "prompt": "La force du nageur sur l’eau et celle de l’eau sur le nageur s’annulent, car elles agissent sur le même objet.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Elles agissent sur deux objets différents et ne s’annulent donc pas dans le bilan des forces sur le nageur."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "A",
+      "rationale": "Conserver la nuance des deux objets, sans affirmer absence de compensation dans un système global.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Les deux forces d’action-réaction s’annulent forcément dans le bilan des forces sur un seul des objets.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Elles s’exercent sur deux objets différents ; il faut choisir le système dont on fait le bilan."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/newtons-third-law-action-reaction/",
+          "claim": "Les forces réciproques agissent sur des objets différents.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "troisieme-loi-newton-action-reaction",
+      "interaction_slug": "newton-loi-numero-short",
+      "interaction_id": "e18fb19c-0d65-4a9b-b836-e26e64c2509b",
+      "base": {
+        "prompt": "Quel numéro porte la loi de Newton appelée « action-réaction » ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "troisième loi",
+            "la troisième loi",
+            "troisième loi de newton",
+            "3e loi de newton",
+            "3ème loi de newton",
+            "3",
+            "trois",
+            "3e",
+            "3ème",
+            "la 3e loi",
+            "troisième",
+            "la troisième loi de Newton"
+          ]
+        },
+        "explanation": "La troisième loi, soit la loi numéro 3. À chaque force correspond une force réciproque sur l’autre objet."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "B",
+      "rationale": "Éviter le numéro scolaire de la loi ; montrer une application et son vocabulaire usuel.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel nom courant donne-t-on à la force qui propulse un avion quand ses hélices accélèrent l’air vers l’arrière ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "poussée",
+            "la poussée",
+            "force de poussée",
+            "la force de poussée",
+            "thrust"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "La poussée. Les hélices accélèrent l’air et reçoivent en retour une force qui entraîne l’avion."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/newtons-third-law-action-reaction/",
+          "claim": "Hélices du Flyer et thrust par accélération de l’air.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "poussée",
+          "force de poussée",
+          "thrust"
+        ],
+        "reject": [
+          "poids",
+          "portance",
+          "traînée"
+        ]
+      }
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "vaccins-memoire-immunitaire",
+      "interaction_slug": "vaccins-memoire-immunitaire-qcm",
+      "interaction_id": "8ee50553-a433-4ec9-ae93-abc451381747",
+      "base": {
+        "prompt": "Quel « souvenir » une vaccination cherche-t-elle à laisser pour préparer une prochaine rencontre avec un agent infectieux ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Une mémoire visuelle"
+            },
+            {
+              "id": "b",
+              "label": "Une mémoire musculaire"
+            },
+            {
+              "id": "c",
+              "label": "Une mémoire immunitaire"
+            },
+            {
+              "id": "d",
+              "label": "Une mémoire autobiographique"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Une mémoire immunitaire. Elle peut permettre aux défenses de répondre plus vite et plus efficacement."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "B",
+      "rationale": "Conserver l’objectif sans promettre protection absolue ni délai universel.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quel mécanisme une vaccination cherche-t-elle notamment à préparer pour une future rencontre avec un agent infectieux ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Une amélioration de la mémoire visuelle"
+            },
+            {
+              "id": "b",
+              "label": "Un épaississement mécanique de la peau"
+            },
+            {
+              "id": "c",
+              "label": "Une mémoire immunitaire spécifique"
+            },
+            {
+              "id": "d",
+              "label": "La suppression de tous les microbes du corps"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Une mémoire immunitaire spécifique. Elle peut faciliter une réponse ultérieure ; sa durée et son efficacité varient."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.who.int/news-room/feature-stories/detail/how-do-vaccines-work",
+          "claim": "Cellules mémoire et reconnaissance ultérieure.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Mémoire visuelle, barrière mécanique et disparition de tous les microbes ne définissent pas l’objectif vaccinal."
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "vaccins-memoire-immunitaire",
+      "interaction_slug": "vaccins-memoire-immunitaire-vrai-faux",
+      "interaction_id": "7ac8ed59-04ca-4c61-becc-78051760af67",
+      "base": {
+        "prompt": "Certains vaccins présentent un antigène ; d’autres apportent les instructions permettant à nos cellules de le produire.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les différentes technologies vaccinales préparent ainsi la reconnaissance d’une cible par le système immunitaire."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "A",
+      "rationale": "Garder la diversité technologique sans limiter tous les vaccins aux microbes atténués.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Un vaccin peut apporter une cible immunitaire ou des instructions permettant à nos cellules de la produire.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Plusieurs technologies permettent ainsi de préparer la reconnaissance de cette cible par les défenses immunitaires."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.who.int/news-room/feature-stories/detail/how-do-vaccines-work",
+          "claim": "Antigènes et instructions génétiques comme moyens de vaccination.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "vaccins-memoire-immunitaire",
+      "interaction_slug": "vaccins-memoire-immunitaire-reponse-courte",
+      "interaction_id": "a88446cb-723b-4929-88ac-75cfe6175677",
+      "base": {
+        "prompt": "Comment appelle-t-on la capacité de nos défenses à conserver une trace d’une cible déjà rencontrée, notamment après un vaccin ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Mémoire immunitaire",
+            "la mémoire immunitaire",
+            "mémoire immunologique",
+            "la mémoire immunologique"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "La mémoire immunitaire. Sa durée et l’efficacité de la protection varient selon le vaccin et l’agent infectieux."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "B",
+      "rationale": "Éviter une troisième demande de mémoire immunitaire ; vocabulaire de santé courant, sans conseil individuel.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel mot désigne une dose vaccinale ultérieure destinée à entretenir ou renforcer une protection déjà amorcée ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "rappel",
+            "un rappel",
+            "rappel vaccinal",
+            "un rappel vaccinal",
+            "dose de rappel"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Un rappel vaccinal. Il peut réactiver les défenses préparées auparavant ; sa nécessité dépend du vaccin et de la situation."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.who.int/news-room/feature-stories/detail/how-do-vaccines-work",
+          "claim": "Certaines vaccinations demandent plusieurs doses pour anticorps durables et cellules mémoire.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Le texte lu décrit plusieurs doses sans distinguer explicitement primovaccination et rappel ; une définition institutionnelle précise du rappel doit compléter la source."
+      ],
+      "status": "A_ARBITRER",
+      "grading_examples": {
+        "accept": [
+          "rappel",
+          "rappel vaccinal",
+          "dose de rappel"
+        ],
+        "reject": [
+          "antibiotique",
+          "première injection",
+          "diagnostic"
+        ]
+      }
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "vitesse-lumiere-vide",
+      "interaction_slug": "vitesse-lumiere-vide-qcm",
+      "interaction_id": "75927c6a-62e7-4deb-b446-57f2543454fb",
+      "base": {
+        "prompt": "Dans le vide, quelle distance la lumière parcourt-elle en une seconde, à peu près ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "300 000 mètres"
+            },
+            {
+              "id": "b",
+              "label": "300 000 kilomètres"
+            },
+            {
+              "id": "c",
+              "label": "300 kilomètres"
+            },
+            {
+              "id": "d",
+              "label": "30 kilomètres"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "300 000 kilomètres. Sa vitesse exacte est de 299 792 458 mètres par seconde."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "A",
+      "rationale": "Garder un ordre de grandeur plutôt qu’exiger huit chiffres par cœur.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "À peu près quelle distance la lumière parcourt-elle dans le vide en une seconde ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "300 000 mètres"
+            },
+            {
+              "id": "b",
+              "label": "300 000 kilomètres"
+            },
+            {
+              "id": "c",
+              "label": "300 kilomètres"
+            },
+            {
+              "id": "d",
+              "label": "30 kilomètres"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "300 000 kilomètres. La valeur exacte fixée dans le SI est 299 792 458 mètres par seconde."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.bipm.org/en/si-base-units/metre",
+          "claim": "Vitesse fixée à 299 792 458 m/s.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Les unités et ordres de grandeur distinguent vitesse lumineuse et vitesses terrestres."
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "vitesse-lumiere-vide",
+      "interaction_slug": "vitesse-lumiere-vide-vf",
+      "interaction_id": "e78917c0-50c1-4764-9644-a6622a3405d3",
+      "base": {
+        "prompt": "La valeur de référence de la vitesse de la lumière dans le vide est changée tous les ans pour définir les unités.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Sa valeur numérique est fixée exactement dans le Système international."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "A",
+      "rationale": "Conserver définition et mesure comme notions distinctes, sans inventer une révision annuelle.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "La valeur numérique de référence de la vitesse de la lumière dans le vide est modifiée chaque année dans le Système international.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Elle est fixée exactement ; c’est l’une des constantes utilisées pour définir les unités."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.bipm.org/en/si-base-units/metre",
+          "claim": "Valeur numérique fixe de c dans la définition du mètre.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "vitesse-lumiere-vide",
+      "interaction_slug": "vitesse-lumiere-vide-short",
+      "interaction_id": "d9f1827f-3c41-41ab-8930-f4817e3b8a96",
+      "base": {
+        "prompt": "Quelle unité de longueur, utilisée pour mesurer la taille d’une pièce, est définie grâce à la vitesse de la lumière ? Donnez son nom en toutes lettres.",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "mètre",
+            "le mètre",
+            "un mètre",
+            "mètre SI"
+          ]
+        },
+        "explanation": "Le mètre. Sa définition repose sur la distance parcourue par la lumière dans le vide pendant une fraction précise de seconde."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "A",
+      "rationale": "Relier une unité quotidienne à la physique fondamentale ; le nom est demandé, sans symbole ambigu.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quelle unité de longueur, utilisée pour mesurer une pièce, est définie grâce à la vitesse de la lumière dans le vide ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "mètre",
+            "le mètre",
+            "un mètre",
+            "mètre SI"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Le mètre. Il correspond au trajet de la lumière dans le vide pendant une fraction précisément fixée d’une seconde."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.bipm.org/en/si-base-units/metre",
+          "claim": "Définition du mètre à partir de c et de la seconde.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "mètre",
+          "un mètre"
+        ],
+        "reject": [
+          "seconde",
+          "année-lumière",
+          "kilogramme"
+        ]
+      }
+    }
+  ]
+}

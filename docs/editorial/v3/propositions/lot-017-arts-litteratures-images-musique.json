@@ -1,0 +1,2013 @@
+{
+  "schema_version": "v3-editorial-batch-1",
+  "status": "EDITORIAL_DRAFT_NOT_FOR_IMPORT",
+  "source_release": "culture-g-v2-f67f6a8af8591ee4",
+  "entries": [
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "courant-de-conscience-litterature",
+      "interaction_slug": "courant-conscience-definition-qcm",
+      "interaction_id": "76e52886-7534-4806-aaf0-ba08a5822a91",
+      "base": {
+        "prompt": "En littérature, quelle technique permet au lecteur de suivre les pensées d’un personnage presque en direct ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le flux intérieur des pensées et perceptions d'un personnage"
+            },
+            {
+              "id": "b",
+              "label": "Uniquement la chronologie politique d'une époque"
+            },
+            {
+              "id": "c",
+              "label": "Des dialogues sans aucun accès à l'intériorité"
+            },
+            {
+              "id": "d",
+              "label": "Une liste objective de faits sans point de vue"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Le courant de conscience restitue sensations, souvenirs et associations d’idées sans toujours suivre un récit bien ordonné."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "B",
+      "rationale": "Demander la technique plutôt que donner un terme dont la réponse répète la définition.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Un roman suit les pensées, sensations et associations d’idées d’un personnage. Quelle technique reconnaît-on ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La description panoramique"
+            },
+            {
+              "id": "b",
+              "label": "Le dialogue théâtral"
+            },
+            {
+              "id": "c",
+              "label": "Le courant de conscience"
+            },
+            {
+              "id": "d",
+              "label": "Le récit historique chronologique"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Le courant de conscience. Le lecteur suit les mouvements de la vie intérieure du personnage."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.penguinrandomhouse.com/the-read-down/stream-of-consciousness-novels/",
+          "claim": "Présentation de la technique comme accès immédiat aux pensées et émotions.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre modes de récit ou de présentation ; seuls les mouvements intérieurs décrits ciblent le courant de conscience."
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "courant-de-conscience-litterature",
+      "interaction_slug": "courant-conscience-modernisme-vf",
+      "interaction_id": "57986091-1f7f-4455-9b99-4587c6e225f3",
+      "base": {
+        "prompt": "Le courant de conscience est une technique particulièrement associée aux écrivains modernistes du XXe siècle.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Virginia Woolf et James Joyce l’ont utilisée pour explorer la vie intérieure de leurs personnages."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "A",
+      "rationale": "Conserver un repère d’histoire littéraire ; ne pas prétendre que la technique appartient à une seule époque.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Le courant de conscience est notamment associé aux romans modernistes du XXe siècle.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Mrs Dalloway, publié en 1925, en est un exemple célèbre."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.penguinrandomhouse.com/the-read-down/stream-of-consciousness-novels/",
+          "claim": "Mrs Dalloway et autres exemples de narration du courant de conscience.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "L’exemple et sa date sont vérifiés ; compléter la source par une histoire du modernisme pour étayer la caractérisation du mouvement."
+      ],
+      "status": "A_ARBITRER"
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "courant-de-conscience-litterature",
+      "interaction_slug": "courant-conscience-woolf-short",
+      "interaction_id": "8f03c268-c7f6-493b-93ab-b5fffe8a1f4d",
+      "base": {
+        "prompt": "Quelle écrivaine britannique a écrit Mrs Dalloway, célèbre pour sa manière de raconter les pensées ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Virginia Woolf",
+            "Woolf",
+            "Virginia"
+          ]
+        },
+        "explanation": "Virginia Woolf. Ses romans plongent le lecteur dans les impressions et les souvenirs des personnages."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "A",
+      "rationale": "Conserver un nom majeur ; retirer Virginia seul, prénom insuffisant pour identifier l’autrice.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quelle écrivaine britannique a écrit Mrs Dalloway ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Virginia Woolf",
+            "Woolf"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Virginia Woolf. Le roman mêle les pensées et les souvenirs des personnages au fil d’une journée."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.penguinrandomhouse.com/the-read-down/stream-of-consciousness-novels/",
+          "claim": "Mrs Dalloway attribué à Virginia Woolf ; une journée racontée par pensées et souvenirs.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Virginia Woolf",
+          "Woolf"
+        ],
+        "reject": [
+          "Virginia",
+          "Jane Austen",
+          "Emily Brontë"
+        ]
+      }
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "cubisme-picasso-braque",
+      "interaction_slug": "cubisme-point-vue-vf",
+      "interaction_id": "4dca2dd4-9f9e-4249-8924-ee5d45444c22",
+      "base": {
+        "prompt": "Une peinture cubiste peut montrer plusieurs faces d’un objet dans une même image.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le cubisme fragmente les formes et réunit différents points de vue."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "B",
+      "rationale": "Éviter de refaire le QCM pilote sur les points de vue ; introduire la fabrication des œuvres.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Des œuvres cubistes incorporent de véritables morceaux de papier collés sur leur support.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Des journaux et d’autres papiers entrent ainsi dans la composition de certaines œuvres."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.metmuseum.org/essays/cubism",
+          "claim": "Œuvres reproduites : Man with a Hat and a Violin et Bottle and Wine Glass on a Table, papiers découpés et collés.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "cubisme-picasso-braque",
+      "interaction_slug": "cubisme-braque-short",
+      "interaction_id": "b4a37ce5-7d9d-404b-b5a7-5ce92323b02e",
+      "base": {
+        "prompt": "Quel peintre français a développé le cubisme en travaillant étroitement avec Picasso ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Georges Braque",
+            "Braque"
+          ]
+        },
+        "explanation": "Georges Braque. Leurs recherches communes ont transformé la peinture moderne."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "B",
+      "rationale": "Braque est déjà nommé dans le QCM pilote ; situer le foyer artistique apporte un autre angle.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Dans quelle capitale européenne Picasso et Braque développent-ils le cubisme au début du XXe siècle ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Paris",
+            "à Paris"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Paris. Leurs recherches communes y transforment la représentation des objets et de l’espace."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.metmuseum.org/essays/cubism",
+          "claim": "Cubisme créé par Picasso et Braque à Paris entre 1907 et 1914.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Paris",
+          "à Paris"
+        ],
+        "reject": [
+          "Madrid",
+          "Barcelone",
+          "Londres"
+        ]
+      }
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "dante-divine-comedie",
+      "interaction_slug": "dante-divine-comedie-qcm",
+      "interaction_id": "6a5e23ca-243b-43ef-b5d7-2db6c5a2c2a0",
+      "base": {
+        "prompt": "Dans quels trois mondes imaginaires Dante voyage-t-il dans la Divine Comédie ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Enfer, Purgatoire et Paradis"
+            },
+            {
+              "id": "b",
+              "label": "Passé, Présent et Futur"
+            },
+            {
+              "id": "c",
+              "label": "Jeunesse, Maturité et Vieillesse"
+            },
+            {
+              "id": "d",
+              "label": "Rome, Florence et Venise"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "À travers l’Enfer, le Purgatoire et le Paradis, au cours d’un voyage poétique et spirituel."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "A",
+      "rationale": "Conserver l’architecture d’une œuvre majeure avec des lieux issus de traditions religieuses ou mythologiques.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quels sont les trois grands royaumes parcourus dans la Divine Comédie de Dante ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "L’Enfer, le Purgatoire et le Paradis"
+            },
+            {
+              "id": "b",
+              "label": "L’Enfer, l’Olympe et le Valhalla"
+            },
+            {
+              "id": "c",
+              "label": "Le Purgatoire, l’Élysée et l’Olympe"
+            },
+            {
+              "id": "d",
+              "label": "Le Paradis, l’Atlantide et l’Élysée"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "L’Enfer, le Purgatoire et le Paradis. Ces trois parties organisent le voyage poétique du narrateur."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.bnf.fr/fr/dante-alighieri-bibliographie",
+          "claim": "Bibliographie : trois parties Enfer, Purgatoire et Paradis.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Trois autres combinaisons de lieux mythiques ou religieux ; aucune ne correspond aux parties de l’œuvre."
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "dante-divine-comedie",
+      "interaction_slug": "dante-divine-comedie-vf",
+      "interaction_id": "877af004-9d53-4982-afb9-9a500f7dd432",
+      "base": {
+        "prompt": "Dante a écrit la Divine Comédie dans une langue italienne de son époque, plutôt qu’en latin.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Ce choix a contribué à la place majeure de son œuvre dans l’histoire de la langue italienne."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "A",
+      "rationale": "Conserver le choix de langue, distinct du parcours imaginaire.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Dante a écrit la Divine Comédie en langue italienne de son époque, plutôt qu’en latin.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Ce choix contribue à faire de l’œuvre un jalon de l’histoire de la langue italienne."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.bnf.fr/fr/dante-alighieri-bibliographie",
+          "claim": "La BnF souligne le choix de la langue vulgaire et son rôle fondateur.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "dante-divine-comedie",
+      "interaction_slug": "dante-divine-comedie-reponse-courte",
+      "interaction_id": "1b4011f5-a55f-4316-b904-478fdbc3826a",
+      "base": {
+        "prompt": "Quel poète italien est l’auteur de la Divine Comédie ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Dante Alighieri",
+            "Dante"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Dante Alighieri. Son grand poème a été écrit au début du XIVe siècle."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "B",
+      "rationale": "L’auteur est déjà nommé ailleurs ; un épisode biographique évite la restitution circulaire.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "De quelle ville toscane Dante, l’auteur de la Divine Comédie, est-il exilé en 1302 ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Florence",
+            "Firenze"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Florence. L’exil marque durablement sa vie et son œuvre."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.bnf.fr/fr/dante-alighieri-bibliographie",
+          "claim": "Activité politique et exil de Florence en 1302.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Florence",
+          "Firenze"
+        ],
+        "reject": [
+          "Rome",
+          "Venise",
+          "Ravenne"
+        ]
+      }
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "dostoievski-roman-psychologique",
+      "interaction_slug": "dostoievski-roman-psychologique-qcm",
+      "interaction_id": "a43d6689-43c9-4f1f-af65-e8f8890f7d8e",
+      "base": {
+        "prompt": "Dans Crime et Châtiment, qu’est-ce qui tourmente particulièrement le personnage principal après son crime ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La culpabilité et la justification morale d’un crime"
+            },
+            {
+              "id": "b",
+              "label": "La conquête spatiale"
+            },
+            {
+              "id": "c",
+              "label": "La naissance de l’impressionnisme"
+            },
+            {
+              "id": "d",
+              "label": "La construction des chemins de fer en Chine uniquement"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "La culpabilité et la question de savoir s’il peut justifier moralement ce qu’il a fait."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "B",
+      "rationale": "Remplacer trois distracteurs sans rapport par des conflits romanesques comparables.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Dans Crime et Châtiment, quel conflit intérieur tourmente Raskolnikov après son meurtre ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La honte d’avoir perdu une bataille"
+            },
+            {
+              "id": "b",
+              "label": "La culpabilité face à ses justifications du crime"
+            },
+            {
+              "id": "c",
+              "label": "Le regret d’avoir abandonné son trône"
+            },
+            {
+              "id": "d",
+              "label": "La jalousie envers un frère devenu roi"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "La culpabilité face à ses justifications. Ses théories sur les êtres exceptionnels se heurtent à sa conscience."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.penguinrandomhouse.com/books/831713/crime-and-punishment-by-fyodor-dostoyevsky/",
+          "claim": "Résumé : meurtre, rationalisation, culpabilité et conscience de Raskolnikov.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Trois situations romanesques cohérentes, mais étrangères à l’histoire de Raskolnikov."
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "dostoievski-roman-psychologique",
+      "interaction_slug": "dostoievski-roman-psychologique-vf",
+      "interaction_id": "6a201597-7401-45c5-8335-296579dc467a",
+      "base": {
+        "prompt": "Les romans de Dostoïevski se limitent à la psychologie, sans parler de société ni de religion.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Ils explorent aussi la justice, la pauvreté, la foi et les idées politiques de leur époque."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "B",
+      "rationale": "Éviter l’absolu se limitent à et toute hiérarchie quantitative des thèmes ; relier personnage et société.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Dans Crime et Châtiment, la misère sociale fait partie du récit, au-delà du dilemme moral du meurtrier.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le roman associe dilemme moral, conditions sociales et enquête autour du meurtre."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.penguinrandomhouse.com/books/831713/crime-and-punishment-by-fyodor-dostoyevsky/",
+          "claim": "Résumé : ancien étudiant pauvre, justice, morale et inégalités sociales.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "dostoievski-roman-psychologique",
+      "interaction_slug": "dostoievski-roman-psychologique-reponse-courte",
+      "interaction_id": "8692a053-c97b-4956-8520-9b090dd675cd",
+      "base": {
+        "prompt": "Quel écrivain russe a écrit Crime et Châtiment ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Fiodor Dostoïevski",
+            "Dostoïevski",
+            "Fedor Dostoievski",
+            "Dostoevsky"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Fiodor Dostoïevski. Il met souvent en scène des personnages confrontés à des choix moraux difficiles."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "A",
+      "rationale": "Conserver une association culturelle connue et les principales translittérations.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel écrivain russe a écrit Crime et Châtiment ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Fiodor Dostoïevski",
+            "Dostoïevski",
+            "Fedor Dostoievski",
+            "Dostoevsky",
+            "Dostoyevsky",
+            "Fyodor Dostoyevsky"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Fiodor Dostoïevski. Le roman suit un meurtrier aux prises avec sa conscience."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.penguinrandomhouse.com/books/831713/crime-and-punishment-by-fyodor-dostoyevsky/",
+          "claim": "Titre et auteur dans la notice de l’éditeur.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Dostoïevski",
+          "Fedor Dostoievski",
+          "Dostoyevsky"
+        ],
+        "reject": [
+          "Tolstoï",
+          "Tchekhov",
+          "Gogol"
+        ]
+      }
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "estampe-japonaise-ukiyo-e",
+      "interaction_slug": "estampe-japonaise-ukiyo-e-qcm",
+      "interaction_id": "e1ebda4f-dd8e-4c07-b26d-af5fa59a0c8c",
+      "base": {
+        "prompt": "Dans le Japon de l’époque d’Edo, que représentait-on souvent sur les estampes ukiyo-e ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Acteurs de kabuki, courtisanes et paysages"
+            },
+            {
+              "id": "b",
+              "label": "Uniquement des scènes bibliques européennes"
+            },
+            {
+              "id": "c",
+              "label": "Seulement des cartes militaires secrètes"
+            },
+            {
+              "id": "d",
+              "label": "Exclusivement des portraits de dirigeants modernes"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Des acteurs, des courtisanes, des scènes de la vie urbaine et des paysages, destinés à un large public."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "B",
+      "rationale": "Conserver les sujets urbains et paysagers ; remplacer les propositions uniquement/exclusivement.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quels sujets rencontre-t-on fréquemment dans les estampes japonaises ukiyo-e de l’époque d’Edo ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Des saints chrétiens et des cathédrales"
+            },
+            {
+              "id": "b",
+              "label": "Des scènes de l’Égypte pharaonique"
+            },
+            {
+              "id": "c",
+              "label": "Des acteurs de kabuki, des courtisanes et des paysages"
+            },
+            {
+              "id": "d",
+              "label": "Des campagnes militaires napoléoniennes"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Des acteurs, des courtisanes et des paysages. Ces images circulent notamment auprès des citadins."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.metmuseum.org/essays/woodblock-prints-in-the-ukiyo-e-style",
+          "claim": "Acteurs, courtisanes, lieux de plaisir et paysages dans les estampes d’Edo.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Trois répertoires iconographiques réels, sans être les sujets fréquents de cette production japonaise."
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "estampe-japonaise-ukiyo-e",
+      "interaction_slug": "estampe-japonaise-ukiyo-e-vf",
+      "interaction_id": "eccf36e7-69a2-4913-acb3-270281c7532a",
+      "base": {
+        "prompt": "Pour produire une estampe japonaise en plusieurs couleurs, plusieurs artisans pouvaient travailler ensemble.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Dessinateurs, graveurs et imprimeurs participaient souvent à la réalisation."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "A",
+      "rationale": "Conserver la division du travail, distincte des sujets et du matériau.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "La fabrication d’une estampe ukiyo-e pouvait réunir dessinateur, graveur, imprimeur et éditeur.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. L’image imprimée résulte d’un travail collectif, même si l’on retient surtout le nom de l’artiste."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.metmuseum.org/essays/woodblock-prints-in-the-ukiyo-e-style",
+          "claim": "Collaboration des quatre spécialistes décrite dans l’essai.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "estampe-japonaise-ukiyo-e",
+      "interaction_slug": "estampe-japonaise-ukiyo-e-reponse-courte",
+      "interaction_id": "4c2b930d-07f3-4963-9903-88e66bb0eecf",
+      "base": {
+        "prompt": "Sur quel matériau gravait-on traditionnellement les plaques servant à imprimer les estampes ukiyo-e ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "bois",
+            "du bois",
+            "sur du bois",
+            "planche de bois",
+            "une planche de bois"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Sur du bois. On encravait la matrice avant d’imprimer l’image sur le papier."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "A",
+      "rationale": "Conserver un procédé concret et corriger la coquille encravait de la correction V2.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Dans quel matériau taille-t-on traditionnellement les blocs qui servent à imprimer les estampes ukiyo-e ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "bois",
+            "du bois",
+            "le bois",
+            "planche de bois",
+            "une planche de bois"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Dans du bois. Les parties en relief reçoivent l’encre avant l’impression sur papier."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.metmuseum.org/essays/woodblock-prints-in-the-ukiyo-e-style",
+          "claim": "Bloc de bois généralement de cerisier, taille et encrage des reliefs.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "bois",
+          "du bois",
+          "une planche de bois"
+        ],
+        "reject": [
+          "pierre",
+          "cuivre",
+          "papier"
+        ]
+      }
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "fugue-voix-sujet-musical",
+      "interaction_slug": "fugue-voix-sujet-musical-vrai-faux",
+      "interaction_id": "d494d760-0b8b-4c2e-bae7-6741cd68c117",
+      "base": {
+        "prompt": "Dans une fugue, plusieurs voix peuvent reprendre le même thème à tour de rôle.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le thème circule d’une voix à l’autre et se combine à d’autres lignes musicales."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "B",
+      "rationale": "Distinguer voix musicale et voix humaine plutôt que répéter l’entrée successive du thème.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Les différentes voix d’une fugue peuvent être jouées par des instruments, sans chanteur.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. En musique, une voix peut désigner une ligne mélodique, comme dans une fugue pour cordes."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.laphil.com/works/grosse-fuge-op-133",
+          "claim": "Grande Fugue de Beethoven composée pour quatuor à cordes ; superposition de lignes issues du même sujet.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "fugue-voix-sujet-musical",
+      "interaction_slug": "fugue-voix-sujet-musical-reponse-courte",
+      "interaction_id": "6ad7b5d5-e986-4bf6-9487-d9e1a6e50f13",
+      "base": {
+        "prompt": "Dans une fugue, comment appelle-t-on le thème principal que les différentes voix reprennent ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "sujet",
+            "le sujet",
+            "sujet musical",
+            "thème principal",
+            "le thème principal"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Le sujet. C’est le motif musical qui sert de point de départ à la construction de la fugue."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "C",
+      "rationale": "Conserver un terme musical avancé ; le nom précis est demandé pour ne pas refuser thème à une demande de définition ouverte.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Dans le vocabulaire de la fugue, quel nom précis donne-t-on au thème principal repris par les différentes voix ?",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "sujet",
+            "le sujet",
+            "sujet musical"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Le sujet. Il fournit la matière que les voix reprennent et transforment."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.laphil.com/works/grosse-fuge-op-133",
+          "claim": "Notice : main subject et lignes musicales dérivées du même sujet.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "La question de vocabulaire reste proche du QCM pilote sur la reprise du thème. Valider l’intérêt de conserver ce troisième angle ou proposer un exemple d’œuvre."
+      ],
+      "status": "A_ARBITRER",
+      "grading_examples": {
+        "accept": [
+          "sujet",
+          "le sujet",
+          "sujet musical"
+        ],
+        "reject": [
+          "contre-sujet",
+          "réponse",
+          "coda"
+        ]
+      }
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "gamelan-indonesien-rythmes-instruments",
+      "interaction_slug": "gamelan-indonesien-rythmes-instruments-qcm",
+      "interaction_id": "1838a365-c96e-4047-9ca7-6378a9fe9fa6",
+      "base": {
+        "prompt": "En Indonésie, que désigne le mot « gamelan » ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Des ensembles instrumentaux et les traditions musicales associées en Indonésie"
+            },
+            {
+              "id": "b",
+              "label": "Un seul instrument à cordes occidental"
+            },
+            {
+              "id": "c",
+              "label": "Un genre de chant grégorien médiéval"
+            },
+            {
+              "id": "d",
+              "label": "Une danse exclusivement pratiquée en Europe"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Un ensemble instrumental, souvent formé de gongs, de métallophones et de tambours, ainsi que sa tradition musicale."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "B",
+      "rationale": "Faire entendre une formation musicale dans l’imagination plutôt qu’opposer Indonésie et Europe sans raison.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Que désigne le mot gamelan dans la musique traditionnelle ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Une flûte jouée seule"
+            },
+            {
+              "id": "b",
+              "label": "Une forme de chant sans instruments"
+            },
+            {
+              "id": "c",
+              "label": "Une notation musicale sur cinq lignes"
+            },
+            {
+              "id": "d",
+              "label": "Un ensemble instrumental dominé par les percussions"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "Un ensemble instrumental dominé par les percussions. Gongs et instruments à lames en sont des éléments courants."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://ich.unesco.org/en/RL/gamelan-01607",
+          "claim": "UNESCO : orchestre traditionnel indonésien de percussion et instruments associés.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Instrument solo, chant et notation appartiennent au même univers musical mais ne définissent pas cet ensemble."
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "gamelan-indonesien-rythmes-instruments",
+      "interaction_slug": "gamelan-indonesien-rythmes-instruments-vf",
+      "interaction_id": "43dc8cd2-e3a4-4c90-8aa7-9dd3b8336df2",
+      "base": {
+        "prompt": "À Java et à Bali, tous les ensembles de gamelan jouent exactement avec les mêmes instruments.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Les formations et les styles musicaux varient selon les îles et les traditions."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "B",
+      "rationale": "Une composition instrumentale documentée remplace l’absolu tous identiques.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Un ensemble de gamelan peut comprendre des flûtes ou des instruments à cordes en plus des percussions.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les formations ne se réduisent pas aux seuls instruments métalliques frappés."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://ich.unesco.org/en/RL/gamelan-01607",
+          "claim": "Liste UNESCO : gongs, tambours, instruments à cordes et flûtes de bambou.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "gamelan-indonesien-rythmes-instruments",
+      "interaction_slug": "gamelan-indonesien-rythmes-instruments-reponse-courte",
+      "interaction_id": "9ba25d43-049e-4c5f-bd9c-8cd800ac8cbe",
+      "base": {
+        "prompt": "Dans quel pays peut-on entendre les traditions de gamelan de Java et de Bali ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Indonésie",
+            "l’Indonésie",
+            "en Indonésie"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "En Indonésie. Ces ensembles musicaux accompagnent notamment des danses et des spectacles de théâtre."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "A",
+      "rationale": "Conserver un repère géographique, sans donner le pays dans le QCM.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Dans quel pays se trouvent Java et Bali, deux îles célèbres pour leurs traditions de gamelan ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Indonésie",
+            "l’Indonésie",
+            "en Indonésie"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "L’Indonésie. Le gamelan appartient à son patrimoine musical, avec des traditions régionales variées."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://ich.unesco.org/en/RL/gamelan-01607",
+          "claim": "Pays de l’élément patrimonial : Indonésie.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "La page UNESCO complète oppose un contrôle automatisé ; le pays est attesté en extrait, mais la répartition détaillée Java/Bali doit être confirmée dans le dossier accessible."
+      ],
+      "status": "A_ARBITRER",
+      "grading_examples": {
+        "accept": [
+          "Indonésie",
+          "l’Indonésie"
+        ],
+        "reject": [
+          "Inde",
+          "Thaïlande",
+          "Malaisie"
+        ]
+      }
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "grande-mosquee-djenne-architecture-terre",
+      "interaction_slug": "grande-mosquee-djenne-architecture-terre-qcm",
+      "interaction_id": "d37aab0c-6e9f-4bf3-b325-9d52a466bac3",
+      "base": {
+        "prompt": "Avec quel matériau la Grande Mosquée de Djenné, au Mali, est-elle principalement construite ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Des briques de terre séchées au soleil recouvertes d’enduit"
+            },
+            {
+              "id": "b",
+              "label": "Des blocs de marbre importés"
+            },
+            {
+              "id": "c",
+              "label": "Du béton armé et du verre"
+            },
+            {
+              "id": "d",
+              "label": "Des briques de céramique émaillée"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Avec des briques de terre crue recouvertes d’un enduit. Cet immense bâtiment est un symbole de l’architecture en terre."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "B",
+      "rationale": "Un matériau reconnaissable dans des monuments, sans vocabulaire de chantier obligatoire.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quel matériau donne à la Grande Mosquée de Djenné son architecture si particulière ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La terre crue"
+            },
+            {
+              "id": "b",
+              "label": "Le marbre blanc"
+            },
+            {
+              "id": "c",
+              "label": "Le granit rose"
+            },
+            {
+              "id": "d",
+              "label": "Le verre et l’acier"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "La terre crue. Des briques séchées au soleil sont recouvertes d’un enduit de terre."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://whc.unesco.org/en/urban-heritage-atlas/djenne/",
+          "claim": "Briques de terre séchées au soleil et enduit de boue, y compris pour la Grande Mosquée.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Matériaux d’autres architectures monumentales, sans caricature ni indice technique caché."
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "grande-mosquee-djenne-architecture-terre",
+      "interaction_slug": "grande-mosquee-djenne-architecture-terre-vf",
+      "interaction_id": "2a7bec37-502f-4807-8f7e-0794fc779fe4",
+      "base": {
+        "prompt": "À Djenné, la Grande Mosquée a besoin d’un nouvel enduit de terre pour résister au temps.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Son entretien régulier mobilise traditionnellement les habitants de la ville."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "A",
+      "rationale": "Distinguer matériau et entretien collectif, sans annoncer une conservation définitive.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Le crépissage régulier de la Grande Mosquée de Djenné participe à sa conservation.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. L’enduit de terre protège les surfaces et son renouvellement mobilise la communauté."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://whc.unesco.org/en/urban-heritage-atlas/djenne/",
+          "claim": "Crépissage annuel et conservation par les maçons traditionnels.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "grande-mosquee-djenne-architecture-terre",
+      "interaction_slug": "grande-mosquee-djenne-architecture-terre-short",
+      "interaction_id": "cd54a0a2-6346-4767-a61d-1d00ec2db435",
+      "base": {
+        "prompt": "Dans quel pays d’Afrique de l’Ouest se trouve la Grande Mosquée de Djenné ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Mali",
+            "le Mali",
+            "au Mali"
+          ]
+        },
+        "explanation": "Au Mali. Cette mosquée est l’un des exemples les plus connus d’architecture monumentale en terre."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "A",
+      "rationale": "Conserver une localisation précise, désormais absente des deux autres énoncés.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Dans quel pays d’Afrique de l’Ouest se trouve la Grande Mosquée de Djenné ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Mali",
+            "le Mali",
+            "au Mali"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Au Mali. La ville et sa mosquée sont célèbres pour leur architecture en terre."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://whc.unesco.org/en/urban-heritage-atlas/djenne/",
+          "claim": "Old Towns of Djenné, Mali.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Mali",
+          "au Mali"
+        ],
+        "reject": [
+          "Niger",
+          "Sénégal",
+          "Maroc"
+        ]
+      }
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "grande-vague-hokusai-estampe",
+      "interaction_slug": "grande-vague-hokusai-estampe-vf",
+      "interaction_id": "fb28658b-922c-4c26-ac15-6a7f6594face",
+      "base": {
+        "prompt": "La Grande Vague fait partie d’une série d’Hokusai consacrée au mont Fuji.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Même si la vague occupe le premier plan, on aperçoit le mont Fuji au loin."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "A",
+      "rationale": "Conserver le lien entre une image célèbre et la série dont elle provient.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "La Grande Vague appartient à une série d’estampes consacrée au mont Fuji.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Elle fait partie des Trente-six vues du mont Fuji d’Hokusai."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/45434",
+          "claim": "Titre et série dans la notice du musée.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "grande-vague-hokusai-estampe",
+      "interaction_slug": "grande-vague-hokusai-estampe-short",
+      "interaction_id": "5c78b154-4684-492c-84b1-a5f5182c31a2",
+      "base": {
+        "prompt": "Quel artiste japonais a créé La Grande Vague de Kanagawa ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Hokusai",
+            "Katsushika Hokusai"
+          ]
+        },
+        "explanation": "Katsushika Hokusai. Cette estampe du XIXe siècle est devenue l’une des images les plus célèbres du Japon."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "A",
+      "rationale": "Le pilote situe le Japon ; le complément identifie l’artiste plutôt que redemander le pays.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel artiste a créé La Grande Vague de Kanagawa au XIXe siècle ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Hokusai",
+            "Katsushika Hokusai"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Katsushika Hokusai. Cette image a été imprimée à partir de blocs de bois gravés."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/45434",
+          "claim": "Attribution à Hokusai, date vers 1830–1832 et technique woodblock print.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Hokusai",
+          "Katsushika Hokusai"
+        ],
+        "reject": [
+          "Hiroshige",
+          "Utamaro",
+          "Sharaku"
+        ]
+      }
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "impressionnisme-lumiere-instant",
+      "interaction_slug": "impressionnisme-academique-vf",
+      "interaction_id": "0ca8ad0f-decc-4603-97a2-fdff2c6fece1",
+      "base": {
+        "prompt": "Les impressionnistes ont cherché à respecter scrupuleusement toutes les règles de la peinture académique.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Ils ont renouvelé les sujets, les couleurs et la manière de poser la peinture."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "B",
+      "rationale": "Remplacer une opposition caricaturale à toutes les règles académiques par un événement vérifiable.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "La première exposition des impressionnistes, en 1874, se tient en dehors du Salon officiel.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les artistes organisent leur propre exposition pour montrer leurs œuvres indépendamment de ce rendez-vous officiel."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.musee-orsay.fr/fr/programme/agenda/expositions/paris-1874-inventer-limpressionnisme",
+          "claim": "Exposition indépendante de 1874, en dehors des voies officielles.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "impressionnisme-lumiere-instant",
+      "interaction_slug": "impressionnisme-mouvement-short",
+      "interaction_id": "43367d6c-477f-4a16-9ddd-bec5b68ca9a2",
+      "base": {
+        "prompt": "Quel peintre a réalisé Impression, soleil levant, tableau qui a donné son nom à l’impressionnisme ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Claude Monet",
+            "Monet"
+          ]
+        },
+        "explanation": "Claude Monet. Le titre de cette toile a inspiré le nom du mouvement."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "B",
+      "rationale": "Monet est déjà cité dans le pilote ; découvrir le lieu apporte un autre fait culturel.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel port normand Monet peint-il dans Impression, soleil levant ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Le Havre",
+            "Havre",
+            "au Havre"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Le Havre. La toile représente l’avant-port au petit matin."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.marmottan.fr/notice/4014/",
+          "claim": "Notice de la toile : séjour au Havre et vue de l’avant-port.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Le Havre",
+          "Havre"
+        ],
+        "reject": [
+          "Honfleur",
+          "Rouen",
+          "Dieppe"
+        ]
+      }
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "leonard-de-vinci-renaissance",
+      "interaction_slug": "leonard-de-vinci-renaissance-qcm",
+      "interaction_id": "cca942eb-a918-4662-aada-b703571e7401",
+      "base": {
+        "prompt": "Pourquoi Léonard de Vinci est-il considéré comme un grand esprit de la Renaissance ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Il associe création artistique, observation et recherches sur la nature"
+            },
+            {
+              "id": "b",
+              "label": "Il se limite à la copie de modèles antiques sans expérimentation"
+            },
+            {
+              "id": "c",
+              "label": "Il est surtout connu pour avoir fondé l’impressionnisme"
+            },
+            {
+              "id": "d",
+              "label": "Il a laissé plusieurs centaines de peintures achevées"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Il associait peinture, dessin, anatomie et recherches sur la nature, comme le montrent ses carnets."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "B",
+      "rationale": "Remplacer l’énumération abstraite des qualités d’un esprit de Renaissance par une œuvre reconnaissable.",
+      "difficulty_rationale": "Repère connu ou observation quotidienne, sans prérequis.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quel célèbre portrait conservé au Louvre a été peint par Léonard de Vinci ?",
+        "difficulty": 1,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La Jeune Fille à la perle"
+            },
+            {
+              "id": "b",
+              "label": "Les Ménines"
+            },
+            {
+              "id": "c",
+              "label": "La Joconde"
+            },
+            {
+              "id": "d",
+              "label": "L’Arlésienne"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "La Joconde. Ce portrait est aussi connu sous le nom de Mona Lisa."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://collections.louvre.fr/ark:/53355/cl010062370",
+          "claim": "Notice du Louvre : portrait de Lisa Gherardini dit La Joconde ou Monna Lisa, Léonard de Vinci.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Trois œuvres réelles de Vermeer, Velázquez et Van Gogh, autres peintres et autres collections."
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "leonard-de-vinci-renaissance",
+      "interaction_slug": "leonard-de-vinci-renaissance-vf",
+      "interaction_id": "9baedfd3-089c-4c94-ba8e-85d4c25b949f",
+      "base": {
+        "prompt": "Léonard de Vinci notait ses observations et ses idées dans de nombreux carnets.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Ces pages contiennent notamment des dessins de machines, d’anatomie et de phénomènes naturels."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "A",
+      "rationale": "Conserver la curiosité du savant comme complément à une œuvre célèbre.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Les dessins et carnets de Léonard de Vinci comprennent aussi des études d’anatomie et de la nature.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Ses recherches portent notamment sur le corps, les plantes et l’eau, au-delà de la seule peinture."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.rct.uk/collection/themes/exhibitions/leonardo-da-vinci-a-life-in-drawing-0/the-drawings",
+          "claim": "Classement des dessins : cartographie, paysages, botanique, anatomie et eau.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "leonard-de-vinci-renaissance",
+      "interaction_slug": "leonard-de-vinci-renaissance-reponse-courte",
+      "interaction_id": "f86de7b1-a073-4434-b11f-c3ffd146c898",
+      "base": {
+        "prompt": "Quel nom donne-t-on à la manière de Léonard de Vinci d’adoucir les contours en peinture ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "sfumato",
+            "le sfumato",
+            "technique du sfumato"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Le sfumato : les formes semblent se fondre progressivement dans l’ombre, sans bord net."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "C",
+      "rationale": "Conserver une technique spécialisée en donnant un effet visuel plutôt qu’une définition obscure.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel terme italien désigne les contours fondus, comme enveloppés de fumée, caractéristiques de Léonard de Vinci ?",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "sfumato",
+            "le sfumato",
+            "technique du sfumato"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Le sfumato. Les contours s’adoucissent par de fines transitions au lieu d’être tracés nettement."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.nationalgallery.org.uk/paintings/leonardo-da-vinci-the-burlington-house-cartoon",
+          "claim": "Contours brouillés et effet de fumée nommé sfumato.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "sfumato",
+          "le sfumato"
+        ],
+        "reject": [
+          "clair-obscur",
+          "impasto",
+          "pointillisme"
+        ]
+      }
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "mahabharata-epopee-indienne",
+      "interaction_slug": "mahabharata-epopee-indienne-qcm",
+      "interaction_id": "17026786-4e18-4584-bf4f-9ad13bf74ecb",
+      "base": {
+        "prompt": "Quel célèbre dialogue entre Arjuna et Krishna trouve-t-on dans l’épopée du Mahabharata ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Ramayana"
+            },
+            {
+              "id": "b",
+              "label": "Iliade"
+            },
+            {
+              "id": "c",
+              "label": "Odyssée"
+            },
+            {
+              "id": "d",
+              "label": "Bhagavad-Gita"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "La Bhagavad-Gita, un texte majeur de la tradition hindoue où Krishna s’adresse au guerrier Arjuna."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "C",
+      "rationale": "Conserver un repère avancé en choisissant quatre ensembles textuels de la tradition indienne.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quel texte du Mahabharata met en dialogue le guerrier Arjuna et Krishna à la veille d’une bataille ?",
+        "difficulty": 4,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le Ramayana"
+            },
+            {
+              "id": "b",
+              "label": "La Bhagavad-Gita"
+            },
+            {
+              "id": "c",
+              "label": "Les Upanishads"
+            },
+            {
+              "id": "d",
+              "label": "Le Rig-Veda"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "La Bhagavad-Gita. Le dialogue porte notamment sur l’action, le devoir et la vie spirituelle."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.gutenberg.org/cache/epub/2388/pg2388-images.html",
+          "claim": "Titre, préface et dialogue Arjuna/Krishna inséré dans le Mahabharata.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Textes réels de traditions indiennes ; aucun des trois autres ne désigne cet épisode."
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "mahabharata-epopee-indienne",
+      "interaction_slug": "mahabharata-epopee-indienne-vrai-faux",
+      "interaction_id": "6fd9854d-8721-4ecc-a9ea-26c8a6f66bb6",
+      "base": {
+        "prompt": "Dans le Mahabharata, deux branches d’une même famille, les Pandava et les Kaurava, s’affrontent.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Leur rivalité est l’un des grands fils conducteurs de cette vaste épopée indienne."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "A",
+      "rationale": "Conserver le fil familial de l’épopée, distinct du texte philosophique et du pays.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "La rivalité entre les Pandava et leurs cousins les Kaurava est au centre du Mahabharata.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le conflit entre ces deux branches d’une famille conduit à une grande guerre."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.gutenberg.org/cache/epub/2388/pg2388-images.html",
+          "claim": "Préface : bataille entre les armées des Kaurava et des Pandava.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Le dialogue et les deux armées sont attestés dans la préface ; une source muséale sur les deux branches cousines doit être jointe, repérée dans The Gods of War du Met mais non relue intégralement."
+      ],
+      "status": "A_ARBITRER"
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "mahabharata-epopee-indienne",
+      "interaction_slug": "mahabharata-epopee-indienne-reponse-courte",
+      "interaction_id": "bdefe861-43a8-407e-8e0f-d614b1f3e4b7",
+      "base": {
+        "prompt": "À quel pays et à quelle tradition culturelle est associée l’épopée du Mahabharata ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Inde",
+            "l’Inde",
+            "en Inde",
+            "la tradition indienne",
+            "culture indienne"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "À l’Inde. Ce récit ancien occupe une place majeure dans la culture et les traditions de l’Asie du Sud."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "B",
+      "rationale": "Demander le pays seul évite d’exiger à la fois pays et tradition pour une réponse courte unique.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "À quel pays associe-t-on l’origine de la grande épopée du Mahabharata ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Inde",
+            "l’Inde",
+            "en Inde"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "L’Inde. Cette épopée en sanskrit occupe une place majeure dans ses traditions culturelles."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.gutenberg.org/cache/epub/2388/pg2388-images.html",
+          "claim": "Préface et titre : poème sanskrit, Mahabharata et Inde.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Inde",
+          "l’Inde"
+        ],
+        "reject": [
+          "Indonésie",
+          "Chine",
+          "Iran"
+        ]
+      }
+    }
+  ]
+}

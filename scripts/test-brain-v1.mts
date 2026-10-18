@@ -3,13 +3,15 @@ import { readFileSync } from "node:fs";
 import React from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { state } from "./player-progression-test-runtime.mts";
+// This suite uses frozen legacy knowledge fixtures; the independent V3 tests cover the live catalog.
+// Avoid loading the production V3 selection API through this intentionally minimal mock transport.
+process.env.CONTENT_CATALOG_V3 = "0";
 import type { PlayerProgressionV1, PlayerProgressionFactsV1 } from "../lib/progression/player-progression-model-v1.ts";
 import type { PlayerKnowledgeFactsV1 } from "../lib/progression/player-knowledge-model-v1.ts";
 
 const { buildPlayerProgressionV1 } = await import("../lib/progression/player-progression-model-v1.ts");
 const { buildPlayerKnowledgeV1 } = await import("../lib/progression/player-knowledge-model-v1.ts");
 const { presentBrainDomains, presentBrainThemes } = await import("../lib/progression/brain-presentation-v1.ts");
-const { BrainDomainContextV2 } = await import("../components/brain/brain-explorer-v2.tsx");
 const { BrainOverview } = await import("../components/brain/brain-overview.tsx");
 const { BrainDomainOverview } = await import("../components/brain/brain-domain-overview.tsx");
 const example: PlayerProgressionV1 = JSON.parse(readFileSync(new URL("../docs/player-progression-v1.example.json", import.meta.url), "utf8"));
@@ -36,10 +38,10 @@ for (const domain of domains) {
 const html = renderToStaticMarkup(React.createElement(BrainOverview, {domains}));
 assert.equal((html.match(/class="brain-control-v2/g) ?? []).length, 7);
 assert.doesNotMatch(html, /<dl|Vues|À revoir<|Maîtrisées/);
-for (const domain of domains) assert.ok(renderToStaticMarkup(React.createElement(BrainDomainContextV2, {domain})).includes(`href="${domain.href}"`));
+for (const domain of domains) assert.ok(html.includes(`href="${domain.href}"`));
 assert.match(html, /Politique &amp; Institutions/);
 assert.match(html, /Arts &amp; Culture/);
-assert.match(html, /Une vue d’ensemble de ta culture générale/);
+assert.match(html, /Explore tes forces dans les 7 domaines/);
 assert.doesNotMatch(html, /domainId|mastery|confidence|[0-9a-f]{8}-[0-9a-f-]{27}/i);
 assert.doesNotMatch(JSON.stringify(domains), /domainId|evidenceCount|snapshots/);
 const knowledgeFacts: PlayerKnowledgeFactsV1 = {user_id: "player", as_of: facts.as_of, nodes: []};
@@ -71,6 +73,8 @@ assert.match(renderToStaticMarkup(React.createElement(BrainDomainOverview, {doma
 // Validate the accessible domain controls used by the current Brain explorer.
 const renderer = readFileSync(new URL("../components/brain/brain-explorer-v2.tsx", import.meta.url), "utf8");
 assert.match(renderer, /DomainIconV1/);
+assert.doesNotMatch(renderer, /BrainDomainDialogV2|Tout afficher|showModal/);
+assert.equal((html.match(/href="\/jeu\/cerveau\//g)??[]).length,7);
 assert.doesNotMatch(renderer, /<img|<image|\.png|clipPath/i);
 assert.match(html, /brain-base.webp/);
 assert.equal((html.match(/data-zone=/g) ?? []).length, 0);

@@ -1,0 +1,1986 @@
+{
+  "schema_version": "v3-editorial-batch-1",
+  "status": "EDITORIAL_DRAFT_NOT_FOR_IMPORT",
+  "source_release": "culture-g-v2-f67f6a8af8591ee4",
+  "entries": [
+    {
+      "domain": "Géographie",
+      "node_slug": "energie-renouvelable-mix-energetique",
+      "interaction_slug": "energie-renouvelable-mix-energetique-qcm",
+      "interaction_id": "3108ac8f-53c3-4397-aac9-66e4cf0263f5",
+      "base": {
+        "prompt": "Parmi les sources d’énergie suivantes, laquelle se renouvelle naturellement grâce au vent ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le charbon"
+            },
+            {
+              "id": "b",
+              "label": "Le pétrole"
+            },
+            {
+              "id": "c",
+              "label": "L’énergie éolienne"
+            },
+            {
+              "id": "d",
+              "label": "Le gaz naturel"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "L’énergie éolienne. Elle utilise le mouvement de l’air pour produire de l’électricité."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "B",
+      "rationale": "Retirer grâce au vent qui donnait la réponse ; comparer les ressources plutôt que leurs adjectifs.",
+      "difficulty_rationale": "Repère connu ou observation quotidienne, sans prérequis.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Laquelle de ces sources d’énergie est renouvelable ?",
+        "difficulty": 1,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le charbon"
+            },
+            {
+              "id": "b",
+              "label": "Le pétrole"
+            },
+            {
+              "id": "c",
+              "label": "Le vent"
+            },
+            {
+              "id": "d",
+              "label": "Le gaz naturel"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Le vent. Une éolienne peut convertir son mouvement en électricité ; les trois autres sources sont fossiles."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.notre-environnement.gouv.fr/actualites/breves/article/l-energie-en-france-et-dans-le-monde-deux-bouquets-bien-differents",
+          "claim": "L’éolien est classé parmi les renouvelables ; charbon, pétrole et gaz parmi les fossiles.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Trois combustibles fossiles contre une ressource renouvelable ; aucune ambiguïté sur biomasse ou nucléaire."
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "energie-renouvelable-mix-energetique",
+      "interaction_slug": "energie-renouvelable-mix-energetique-vrai-faux",
+      "interaction_id": "8f31bf34-8162-45cc-95a6-e58733cf6830",
+      "base": {
+        "prompt": "Le mix énergétique d’un pays se limite à l’électricité qu’il produit.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Il prend aussi en compte les énergies utilisées pour le chauffage, les transports et l’industrie."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "A",
+      "rationale": "Préserver la distinction avec le mix électrique, utile dans les débats publics.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Le mix énergétique d’un pays décrit seulement la production de son électricité.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. L’énergie concerne aussi les carburants, le chauffage et les usages industriels."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.notre-environnement.gouv.fr/actualites/breves/article/l-energie-en-france-et-dans-le-monde-deux-bouquets-bien-differents",
+          "claim": "Consommation primaire de tous les secteurs, pas uniquement électricité.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "energie-renouvelable-mix-energetique",
+      "interaction_slug": "energie-renouvelable-mix-energetique-reponse-courte",
+      "interaction_id": "ca6ca51d-4e83-4a67-a472-baeb9ce3a7d2",
+      "base": {
+        "prompt": "Comment appelle-t-on la répartition des différentes sources d’énergie utilisées par un pays ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "mix énergétique",
+            "le mix énergétique",
+            "bouquet énergétique",
+            "le bouquet énergétique"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Le mix énergétique. Il peut inclure pétrole, gaz, nucléaire, hydraulique, solaire et éolien."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "A",
+      "rationale": "Deux appellations réellement équivalentes ; ne pas confondre avec le seul mix électrique.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel nom donne-t-on au « bouquet » des différentes sources d’énergie utilisées dans un pays ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "mix énergétique",
+            "le mix énergétique",
+            "bouquet énergétique",
+            "le bouquet énergétique"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Le mix énergétique, ou bouquet énergétique. Sa composition varie selon les ressources et les usages du pays."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.notre-environnement.gouv.fr/actualites/breves/article/l-energie-en-france-et-dans-le-monde-deux-bouquets-bien-differents",
+          "claim": "Définition du bouquet ou mix énergétique.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "mix énergétique",
+          "bouquet énergétique"
+        ],
+        "reject": [
+          "mix électrique",
+          "bilan carbone",
+          "efficacité énergétique"
+        ]
+      }
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "equateur-hemispheres-terre",
+      "interaction_slug": "equateur-latitude-zero-vf",
+      "interaction_id": "cdbd4b75-acde-4a00-bd67-2d16e61b280e",
+      "base": {
+        "prompt": "Sur une carte, un lieu situé exactement sur l’équateur a une latitude de 0°.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. La latitude mesure la position au nord ou au sud de cette ligne de référence."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "A",
+      "rationale": "Un repère simple, formulé sans carte nécessaire.",
+      "difficulty_rationale": "Repère connu ou observation quotidienne, sans prérequis.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Un point situé exactement sur l’équateur a une latitude de zéro degré.",
+        "difficulty": 1,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. La latitude mesure un angle vers le nord ou le sud à partir de l’équateur."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.rmg.co.uk/stories/time/what-longitude",
+          "claim": "Latitude 0° à l’équateur.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "equateur-hemispheres-terre",
+      "interaction_slug": "equateur-nom-short",
+      "interaction_id": "0d0976b2-b600-4e4e-bd0a-d19e8efd7edc",
+      "base": {
+        "prompt": "À Quito, en Équateur, on peut visiter un monument dédié à la latitude zéro. Quelle ligne imaginaire célèbre-t-il ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "équateur",
+            "l'équateur",
+            "l equateur"
+          ]
+        },
+        "explanation": "L’équateur. Le monument rappelle cette ligne, sans garantir que son emplacement coïncide exactement avec la latitude zéro."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "B",
+      "rationale": "Supprimer la visite de Quito qui exigeait un détail touristique et donnait presque le nom ; repère spatial autonome.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quelle ligne de latitude zéro sépare les hémisphères Nord et Sud ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "équateur",
+            "l’équateur",
+            "l equateur"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "L’équateur. Cette ligne imaginaire entoure la Terre à mi-chemin entre les pôles."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.rmg.co.uk/stories/time/what-longitude",
+          "claim": "Latitude mesurée vers le nord ou le sud depuis l’équateur.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Les formats de cette fiche restent proches ; envisager un angle sur un pays traversé après vérification géographique dédiée."
+      ],
+      "status": "A_ARBITRER",
+      "grading_examples": {
+        "accept": [
+          "équateur",
+          "l’équateur"
+        ],
+        "reject": [
+          "Greenwich",
+          "tropique du Cancer",
+          "méridien"
+        ]
+      }
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "fleuves-transfrontaliers-enjeux",
+      "interaction_slug": "fleuves-transfrontaliers-enjeux-qcm",
+      "interaction_id": "c14192b6-65cc-4d8a-872b-370682c3916f",
+      "base": {
+        "prompt": "Deux pays utilisent le même fleuve. Quel principe doit guider le partage de son eau ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le droit d’usage exclusif de l’État situé en amont"
+            },
+            {
+              "id": "b",
+              "label": "L’interdiction générale des barrages"
+            },
+            {
+              "id": "c",
+              "label": "L’utilisation équitable et raisonnable"
+            },
+            {
+              "id": "d",
+              "label": "L’absence de coopération entre États"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Une utilisation équitable et raisonnable : il faut considérer les besoins et les conséquences pour les pays concernés."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "C",
+      "rationale": "Nommer le cadre juridique et éviter que équitable signifie automatiquement moitié-moitié.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quel principe du droit international guide l’utilisation de l’eau d’un fleuve partagé entre États ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "L’usage exclusif par le pays situé à la source"
+            },
+            {
+              "id": "b",
+              "label": "L’interdiction de tout barrage"
+            },
+            {
+              "id": "c",
+              "label": "Une utilisation équitable et raisonnable"
+            },
+            {
+              "id": "d",
+              "label": "Un partage toujours identique, quels que soient les besoins"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Une utilisation équitable et raisonnable. Elle tient compte des circonstances et des besoins des pays concernés."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://unece.org/environment-policy/water/areas-work-convention/water-allocation-transboundary-context",
+          "claim": "L’UNECE cite l’utilisation équitable et raisonnable parmi les principes de partage.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Texte complet inaccessible ; portée juridique à relire, sans prétendre imposer la même convention à tous les États."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Exclusivité en amont, prohibition absolue et égalité arithmétique ne définissent pas ce principe."
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "fleuves-transfrontaliers-enjeux",
+      "interaction_slug": "fleuves-transfrontaliers-enjeux-reponse-courte",
+      "interaction_id": "b2077fa9-1869-49dd-b4c7-f150ed18d341",
+      "base": {
+        "prompt": "Comment appelle-t-on un fleuve qui traverse ou longe plusieurs pays ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "transfrontalier",
+            "fleuve transfrontalier",
+            "un fleuve transfrontalier",
+            "international",
+            "fleuve international"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Un fleuve transfrontalier. L’usage de ses eaux peut nécessiter des accords entre États."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "A",
+      "rationale": "Une cible adjectivale précise et deux appellations usuelles, sans demander une liste de pays.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel adjectif décrit un fleuve qui traverse ou sépare plusieurs pays ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "transfrontalier",
+            "international",
+            "fleuve transfrontalier",
+            "un fleuve transfrontalier",
+            "fleuve international"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Transfrontalier. Ses eaux relient plusieurs États, qui ont intérêt à coopérer."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.unwater.org/sites/default/files/2024-09/SDG6_Indicator_Report_652_Progress-on-Transboundary-Water-Cooperation_2024_EN.pdf",
+          "claim": "Rapport sur rivières, lacs et aquifères partagés par plusieurs pays.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "transfrontalier",
+          "international",
+          "fleuve transfrontalier"
+        ],
+        "reject": [
+          "national",
+          "endoreïque",
+          "intermittent"
+        ]
+      }
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "forets-deforestation-fragmentation",
+      "interaction_slug": "forets-deforestation-fragmentation-qcm",
+      "interaction_id": "b817908b-d3c3-4881-b48e-89fab95f13a4",
+      "base": {
+        "prompt": "Que se passe-t-il quand une route et des champs découpent une grande forêt en petits îlots ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Reforestation"
+            },
+            {
+              "id": "b",
+              "label": "Sédimentation"
+            },
+            {
+              "id": "c",
+              "label": "Afforestation"
+            },
+            {
+              "id": "d",
+              "label": "Fragmentation"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "La forêt se fragmente. Les animaux peuvent alors avoir davantage de difficultés à circuler entre les habitats."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "A",
+      "rationale": "Une scène concrète ; distinguer découpage, perte totale et plantation.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Une route et des champs divisent une forêt continue en plusieurs îlots. Quel phénomène cela illustre-t-il ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le reboisement"
+            },
+            {
+              "id": "b",
+              "label": "L’ensablement"
+            },
+            {
+              "id": "c",
+              "label": "L’afforestation"
+            },
+            {
+              "id": "d",
+              "label": "La fragmentation"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "La fragmentation. Des parcelles forestières subsistent, mais elles sont séparées par d’autres usages du sol."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.fao.org/4/y4171e/y4171e11.htm",
+          "claim": "Définition CBD de la fragmentation et exemples routes, agriculture et urbanisation.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Reboisement et afforestation ajoutent des boisements ; ensablement ne désigne pas leur découpage."
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "forets-deforestation-fragmentation",
+      "interaction_slug": "forets-deforestation-fragmentation-vrai-faux",
+      "interaction_id": "1f2deeaf-ab9e-4e06-9b15-fd06b22b18c8",
+      "base": {
+        "prompt": "Une forêt fragmentée a forcément perdu la totalité de ses arbres.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Des morceaux de forêt subsistent, mais ils sont séparés les uns des autres."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "B",
+      "rationale": "Remplacer la totalité des arbres trop manifestement fausse par une comparaison spatiale utile.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Deux paysages ayant la même surface totale de forêt peuvent être très différents si l’un est constitué de petits îlots isolés.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. La surface ne suffit pas à décrire la fragmentation : la disposition des parcelles compte aussi."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.fao.org/4/y4171e/y4171e11.htm",
+          "claim": "La fragmentation dépend des parcelles et de leur organisation, pas seulement de la superficie.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "forets-deforestation-fragmentation",
+      "interaction_slug": "forets-deforestation-fragmentation-reponse-courte",
+      "interaction_id": "8dcc4bc0-86dd-41dc-802e-058ebe763efe",
+      "base": {
+        "prompt": "Comment appelle-t-on la disparition durable d’une forêt remplacée par des cultures ou des bâtiments ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "déforestation",
+            "la déforestation"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "La déforestation. Elle ne doit pas être confondue avec la fragmentation, où des parcelles forestières restent présentes."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "A",
+      "rationale": "Préciser la durabilité et le changement d’usage, plutôt que toute disparition temporaire des arbres.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel mot désigne la conversion durable d’une forêt en cultures ou en terrain bâti ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "déforestation",
+            "la déforestation"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "La déforestation. Une coupe suivie d’une régénération forestière n’est pas nécessairement une déforestation."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.fao.org/4/ad665e/ad665e04.htm",
+          "claim": "Définition FAO de la déforestation ; les forêts en régénération restent des forêts.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "déforestation",
+          "la déforestation"
+        ],
+        "reject": [
+          "fragmentation",
+          "reforestation",
+          "taille"
+        ]
+      }
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "formation-himalaya-collision-plaques",
+      "interaction_slug": "himalaya-plaques-qcm",
+      "interaction_id": "ec9a2428-f42f-4fc0-9c63-a6a33f8f534a",
+      "base": {
+        "prompt": "Quelle rencontre de plaques a fait naître l’Himalaya, la chaîne où se trouve l’Everest ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Les plaques indienne et eurasienne"
+            },
+            {
+              "id": "b",
+              "label": "Les plaques pacifique et africaine"
+            },
+            {
+              "id": "c",
+              "label": "Les plaques antarctique et arabique"
+            },
+            {
+              "id": "d",
+              "label": "Les plaques sud-américaine et nord-américaine"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "La collision des plaques indienne et eurasienne. Leur rapprochement a comprimé et épaissi la croûte terrestre."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "B",
+      "rationale": "Remplacer les couples très éloignés sans rapport par d’autres contacts tectoniques réels.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quelles plaques entrent en collision à l’origine de l’Himalaya ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Les plaques indienne et eurasienne"
+            },
+            {
+              "id": "b",
+              "label": "Les plaques africaine et eurasienne"
+            },
+            {
+              "id": "c",
+              "label": "Les plaques pacifique et nord-américaine"
+            },
+            {
+              "id": "d",
+              "label": "Les plaques de Nazca et sud-américaine"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Les plaques indienne et eurasienne. Leur rapprochement comprime la croûte et contribue au soulèvement de cette région."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.usgs.gov/publications/seismicity-earth-1900-2010-himalaya-and-vicinity",
+          "claim": "Collision et rapprochement des plaques indienne et eurasienne.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Trois autres contacts de plaques réels, associés à d’autres régions ; seul le premier concerne l’Himalaya."
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "formation-himalaya-collision-plaques",
+      "interaction_slug": "himalaya-tectonique-vf",
+      "interaction_id": "9cb53e14-bd69-467a-b05b-abfb55eb9872",
+      "base": {
+        "prompt": "L’Himalaya continue d’être déformé par le rapprochement des plaques : sa formation n’est pas une histoire complètement terminée.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. La collision se poursuit ; les reliefs évoluent aussi sous l’effet de l’érosion."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "A",
+      "rationale": "Garder une dynamique actuelle plutôt qu’un événement figé.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Le rapprochement des plaques continue de déformer l’Himalaya aujourd’hui.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. La collision est toujours active et explique aussi la forte activité sismique de la région."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.usgs.gov/publications/seismicity-earth-1900-2010-himalaya-and-vicinity",
+          "claim": "Convergence et collision toujours actives.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "formation-himalaya-collision-plaques",
+      "interaction_slug": "himalaya-continent-short",
+      "interaction_id": "1e447a22-a3b3-42d2-b19d-e054b959f755",
+      "base": {
+        "prompt": "Avant de rencontrer l’Eurasie, quel sous-continent a voyagé vers le nord jusqu’à former l’Himalaya ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "inde",
+            "l'inde",
+            "l inde",
+            "sous-continent indien",
+            "sous continent indien"
+          ]
+        },
+        "explanation": "L’Inde. Ce déplacement a commencé bien avant la collision, sur des dizaines de millions d’années."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "B",
+      "rationale": "Éviter Inde déjà donnée par le QCM ; faire comprendre deux actions simultanées sur une montagne.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel processus use les reliefs de l’Himalaya et transporte leurs débris, même pendant leur soulèvement ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "érosion",
+            "l’érosion",
+            "erosion"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "L’érosion. L’eau, la glace et la gravité remanient les reliefs pendant que les mouvements tectoniques les déforment."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://pubs.usgs.gov/gip/dynamic/himalaya.html?dom=prime",
+          "claim": "Collision vérifiée ; rôle exact de l’érosion à confirmer dans une page institutionnelle accessible.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Référence USGS partiellement accessible ; ajouter une source lisible explicitant l’érosion himalayenne."
+      ],
+      "status": "A_ARBITRER",
+      "grading_examples": {
+        "accept": [
+          "érosion",
+          "l’érosion"
+        ],
+        "reject": [
+          "sédimentation",
+          "subduction",
+          "rotation"
+        ]
+      }
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "frontieres-etats-trace-fonctions",
+      "interaction_slug": "frontieres-etats-trace-fonctions-qcm",
+      "interaction_id": "fe2a421d-3e31-45b2-aec5-b5b4e79053a9",
+      "base": {
+        "prompt": "Sur une carte politique, comment appelle-t-on la ligne qui sépare les territoires de deux États ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Frontière"
+            },
+            {
+              "id": "b",
+              "label": "Équateur"
+            },
+            {
+              "id": "c",
+              "label": "Isobare"
+            },
+            {
+              "id": "d",
+              "label": "Méridien"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Une frontière. Elle peut suivre un cours d’eau, une montagne ou un tracé fixé par accord."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "A",
+      "rationale": "Repère d’entrée accessible ; quatre types de lignes cartographiques.",
+      "difficulty_rationale": "Repère connu ou observation quotidienne, sans prérequis.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Sur une carte politique, quelle ligne marque la séparation entre deux États ?",
+        "difficulty": 1,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Une frontière"
+            },
+            {
+              "id": "b",
+              "label": "Un parallèle"
+            },
+            {
+              "id": "c",
+              "label": "Une isobare"
+            },
+            {
+              "id": "d",
+              "label": "Une courbe de niveau"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Une frontière. Elle délimite les espaces où s’exercent les souverainetés des États."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://geoconfluences.ens-lyon.fr/glossaire/frontieres/%40%40openPDF?id=frontieres&uid=71a0f2c07102c780a0e0d732fe4037e5",
+          "claim": "Définition de la frontière politique ; source complète indisponible.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Extrait repéré sans définition complète ; consultation institutionnelle supplémentaire requise."
+      ],
+      "status": "A_ARBITRER",
+      "distractor_review": "Parallèle, isobare et courbe de niveau décrivent coordonnées, pression et altitude ; ils ne définissent pas une séparation politique."
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "frontieres-etats-trace-fonctions",
+      "interaction_slug": "frontieres-etats-trace-fonctions-vrai-faux",
+      "interaction_id": "8a9cbaa7-6a7d-44f5-a142-c43386b1047c",
+      "base": {
+        "prompt": "Une frontière entre deux pays peut parfois suivre un fleuve ou une chaîne de montagnes.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. D’autres frontières sont tracées par des accords sans correspondre à un relief particulier."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "B",
+      "rationale": "Distinguer relief naturel et décision politique au lieu de répéter une liste de supports.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Un fleuve forme automatiquement une frontière internationale dès qu’il sépare deux rives.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Un fleuve peut couler à l’intérieur d’un pays ; son rôle de frontière dépend d’un tracé politique."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://geoconfluences.ens-lyon.fr/glossaire/frontieres/%40%40openPDF?id=frontieres&uid=71a0f2c07102c780a0e0d732fe4037e5",
+          "claim": "Construction des frontières à vérifier au-delà du titre repéré.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Texte Géoconfluences inaccessible ; ajouter une référence sur les frontières fluviales."
+      ],
+      "status": "A_ARBITRER"
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "frontieres-etats-trace-fonctions",
+      "interaction_slug": "frontieres-etats-trace-fonctions-reponse-courte",
+      "interaction_id": "020102be-c9b0-410d-a292-26e9930bbb2e",
+      "base": {
+        "prompt": "Quel document de voyage permet souvent de prouver son identité lorsqu’on franchit une frontière internationale ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "passeport",
+            "un passeport",
+            "le passeport"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Un passeport. Les exigences varient selon les pays et les accords de circulation."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "B",
+      "rationale": "Exclure explicitement carte d’identité, réponse légitime à l’ancien énoncé ; ne pas prétendre passeport obligatoire partout.",
+      "difficulty_rationale": "Repère connu ou observation quotidienne, sans prérequis.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel document de voyage, distinct d’une carte d’identité, permet de prouver son identité à l’étranger ?",
+        "difficulty": 1,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "passeport",
+            "un passeport",
+            "le passeport"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Un passeport. Les documents requis pour entrer dans un pays varient selon la destination et les accords applicables."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F35171/4",
+          "claim": "Passeport ou carte d’identité selon destination ; document physique nécessaire à l’entrée dans un pays.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "passeport",
+          "un passeport"
+        ],
+        "reject": [
+          "carte d’identité",
+          "visa",
+          "permis de conduire"
+        ]
+      }
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "inegalites-territoriales-acces-services",
+      "interaction_slug": "inegalites-territoriales-acces-services-qcm",
+      "interaction_id": "bdc0c1b1-a03d-450d-b92d-260f9b1b10fa",
+      "base": {
+        "prompt": "Comment qualifie-t-on les inégalités qui dépendent du lieu où l’on habite, par exemple pour l’accès aux soins ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Saisonnières"
+            },
+            {
+              "id": "b",
+              "label": "Territoriales"
+            },
+            {
+              "id": "c",
+              "label": "Générationnelles"
+            },
+            {
+              "id": "d",
+              "label": "Chronologiques"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Des inégalités territoriales. La distance et les équipements disponibles varient d’une région à l’autre."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "B",
+      "rationale": "Remplacer la simple étiquette territoriales par une situation concrète compréhensible.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Deux communes ont autant d’habitants, mais l’une est à une heure du premier médecin. Quel écart cela illustre-t-il ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Une différence de climat"
+            },
+            {
+              "id": "b",
+              "label": "Une inégalité d’accès aux soins"
+            },
+            {
+              "id": "c",
+              "label": "Une différence de fuseau horaire"
+            },
+            {
+              "id": "d",
+              "label": "Une variation des marées"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Une inégalité d’accès aux soins. L’offre de services et leur éloignement influencent les possibilités des habitants."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://sante.gouv.fr/grands-dossiers/un-meilleur-acces-aux-soins-pour-tous-sur-le-territoire/article/pacte-de-lutte-contre-les-deserts-medicaux-151-zones-prioritaires-identifiees",
+          "claim": "L’accès aux soins dépend de la présence médicale sur les territoires.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Distracteurs très accessibles ; mesurer l’intérêt de cette entrée en bêta."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre écarts géographiques possibles ; seule la disponibilité du médecin est en cause."
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "inegalites-territoriales-acces-services",
+      "interaction_slug": "inegalites-territoriales-acces-services-vrai-faux",
+      "interaction_id": "5a285d3b-2dce-4706-93aa-497341091e2f",
+      "base": {
+        "prompt": "Vivre loin des transports et des hôpitaux peut réduire l’accès de certains habitants aux services.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le lieu de résidence joue souvent sur les possibilités de déplacement et de soins."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "B",
+      "rationale": "Éviter de refaire distance=accès limité ; distinguer population et équipement.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "L’éloignement des services peut poser problème même quand une commune n’a pas une population très faible.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le nombre d’habitants ne garantit pas à lui seul la présence de médecins ou l’accès aux services."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://sante.gouv.fr/grands-dossiers/un-meilleur-acces-aux-soins-pour-tous-sur-le-territoire/article/pacte-de-lutte-contre-les-deserts-medicaux-151-zones-prioritaires-identifiees",
+          "claim": "Répartition insuffisante des professionnels, sans équivalence mécanique avec la population.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Trouver une comparaison documentée de communes pour confirmer cet angle, au-delà de la politique ministérielle."
+      ],
+      "status": "A_ARBITRER"
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "inegalites-territoriales-acces-services",
+      "interaction_slug": "inegalites-territoriales-acces-services-reponse-courte",
+      "interaction_id": "d20fcaa8-0ee0-4e73-83a5-373db57a6463",
+      "base": {
+        "prompt": "Comment appelle-t-on couramment une zone où il est particulièrement difficile de trouver un médecin ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "désert médical",
+            "un désert médical",
+            "desert medical",
+            "zone sous-dotée en médecins",
+            "zone sous dotée en médecins"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Un désert médical. L’expression désigne les territoires insuffisamment pourvus en professionnels de santé."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "A",
+      "rationale": "Garder une expression du débat public et les équivalents réellement ciblés.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quelle expression courante désigne un territoire où l’offre de médecins est insuffisante ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "désert médical",
+            "un désert médical",
+            "le désert médical",
+            "zone sous-dotée en médecins",
+            "zone sous dotée en médecins"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Un désert médical. Il s’agit d’un manque d’offre de soins, pas d’un désert au sens climatique."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://sante.gouv.fr/grands-dossiers/un-meilleur-acces-aux-soins-pour-tous-sur-le-territoire/article/pacte-de-lutte-contre-les-deserts-medicaux-151-zones-prioritaires-identifiees",
+          "claim": "Territoires fragiles où la présence médicale est insuffisante.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "désert médical",
+          "zone sous-dotée en médecins"
+        ],
+        "reject": [
+          "désertification",
+          "zone aride",
+          "hôpital"
+        ]
+      }
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "latitude-longitude-coordonnees",
+      "interaction_slug": "latitude-longitude-coordonnees-vrai-faux",
+      "interaction_id": "908fcab7-781e-432f-b0c4-bf0c057a418f",
+      "base": {
+        "prompt": "Le méridien de Greenwich correspond à zéro degré de latitude.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Il correspond à zéro degré de longitude ; la latitude zéro est celle de l’équateur."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "A",
+      "rationale": "Conserver la distinction en lecture de coordonnées, sans répéter Greenwich dans deux formats.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Sur des coordonnées géographiques, la lettre N indique une position au nord de l’équateur.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. N et S accompagnent la latitude ; E et O, ou W en anglais, accompagnent la longitude."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.rmg.co.uk/stories/time/what-longitude",
+          "claim": "Lecture des coordonnées nord/sud et est/ouest.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "latitude-longitude-coordonnees",
+      "interaction_slug": "latitude-longitude-coordonnees-reponse-courte",
+      "interaction_id": "0f049bf2-a15b-453e-b356-45c1537a1057",
+      "base": {
+        "prompt": "Quel méridien sert de référence internationale pour mesurer la longitude ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Greenwich",
+            "méridien de Greenwich",
+            "le méridien de Greenwich",
+            "prime méridien"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Le méridien de Greenwich, qui correspond à 0° de longitude."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "B",
+      "rationale": "Lire une coordonnée réelle plutôt que redemander un méridien ; accepter le nombre sans unité.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Une position est notée 40° N, 74° O. Quelle est sa longitude, en degrés ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "74",
+            "74°",
+            "74 degrés",
+            "soixante-quatorze",
+            "soixante quatorze",
+            "-74",
+            "74 O",
+            "74° O",
+            "74 ouest",
+            "74 degrés ouest"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "74° ouest, aussi noté −74°. Les 40° N donnent la latitude : les deux coordonnées doivent être distinguées."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.rmg.co.uk/stories/time/what-longitude",
+          "claim": "Ordre latitude puis longitude et indication est/ouest.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Le nombre sans direction est admis car O figure dans la question ; la notation signée équivalente est acceptée."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "74",
+          "74°",
+          "soixante-quatorze",
+          "-74",
+          "74° O",
+          "74 ouest"
+        ],
+        "reject": [
+          "40",
+          "114",
+          "74 est"
+        ]
+      }
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "littoral-erosion-submersion",
+      "interaction_slug": "littoral-erosion-submersion-vrai-faux",
+      "interaction_id": "070c5e0f-b04a-491c-b768-ae320d108561",
+      "base": {
+        "prompt": "Des dunes en bon état peuvent contribuer à limiter les effets des tempêtes sur le littoral.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les dunes forment une protection naturelle qui peut atténuer certaines vagues et submersions, sans supprimer tout risque."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "A",
+      "rationale": "Conserver une protection naturelle sans promesse absolue de sécurité.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Un cordon de dunes peut réduire le risque de submersion sans garantir une protection contre toutes les tempêtes.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Sa protection dépend de sa hauteur, de son état et de l’intensité de l’événement."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.cerema.fr/fr/actualites/cordons-dunaires-evaluer-leur-comportement-leur-robustesse",
+          "claim": "Rôle d’obstacle et limites de performance des cordons dunaires.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "littoral-erosion-submersion",
+      "interaction_slug": "littoral-erosion-submersion-reponse-courte",
+      "interaction_id": "01d194a9-c8d3-49b6-837a-cbb3ac14bdb2",
+      "base": {
+        "prompt": "Après une forte tempête, l’eau de mer inonde un quartier côtier puis se retire. Comment nomme-t-on cette inondation venue de la mer ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Submersion marine"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "C’est une submersion marine. Elle se distingue de l’érosion, qui modifie ou fait reculer le rivage."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "B",
+      "rationale": "Ajouter articles et terme abrégé sans accepter tsunami qui serait seulement une cause possible.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Après une tempête, la mer inonde temporairement un quartier côtier. Quel nom précis porte cette inondation ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "submersion marine",
+            "une submersion marine",
+            "la submersion marine",
+            "submersion"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Une submersion marine. L’eau recouvre temporairement la terre ; l’érosion désigne une modification du rivage."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.cerema.fr/fr/actualites/cordons-dunaires-evaluer-leur-comportement-leur-robustesse",
+          "claim": "Envahissement par la mer des terrains situés derrière le cordon dunaire.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "submersion marine",
+          "une submersion marine",
+          "submersion"
+        ],
+        "reject": [
+          "érosion",
+          "marée",
+          "tsunami"
+        ]
+      }
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "meridien-greenwich-longitude-zero",
+      "interaction_slug": "greenwich-est-ouest-vf",
+      "interaction_id": "d12bd260-0e2a-4f70-b690-77d86aa4f67a",
+      "base": {
+        "prompt": "Une longitude indiquée « est » ou « ouest » se repère par rapport au méridien origine, historiquement celui de Greenwich.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. La longitude situe un lieu à l’est ou à l’ouest de cette référence, tandis que la latitude le situe au nord ou au sud de l’équateur."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "A",
+      "rationale": "Garder la fonction de la coordonnée sans confondre méridien historique et référence géodésique actuelle.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "La longitude indique une position à l’est ou à l’ouest d’un méridien de référence.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. La référence internationale a été fixée historiquement à Greenwich, contrairement à la latitude mesurée depuis l’équateur."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.rmg.co.uk/royal-observatory/attractions/stand-on-prime-meridian-line",
+          "claim": "Méridien et repérage est-ouest.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "meridien-greenwich-longitude-zero",
+      "interaction_slug": "greenwich-ville-short",
+      "interaction_id": "d814ad16-aec6-402b-916f-b81d7d5e0b96",
+      "base": {
+        "prompt": "Quel quartier de Londres abrite l’Observatoire royal célèbre pour son méridien historique ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Greenwich"
+          ]
+        },
+        "explanation": "Greenwich. Le méridien y a été retenu comme référence internationale en 1884."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "B",
+      "rationale": "Remplacer une réponse Greenwich donnée dans la question par une étape de l’histoire des cartes.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "En quelle année la conférence de Washington choisit-elle Greenwich comme méridien international de référence ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "1884",
+            "en 1884"
+          ],
+          "answer_kind": "date"
+        },
+        "explanation": "1884. Les cartes utilisaient auparavant plusieurs méridiens d’origine selon les pays."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.rmg.co.uk/royal-observatory/attractions/stand-on-prime-meridian-line",
+          "claim": "Choix international à Washington en 1884.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "1884",
+          "en 1884"
+        ],
+        "reject": [
+          "1789",
+          "1914",
+          "1844"
+        ]
+      }
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "metropolisation-fonctions-commandement",
+      "interaction_slug": "metropolisation-fonctions-commandement-qcm",
+      "interaction_id": "6d6b4ba9-92f9-4ba2-8238-63e050b60dd8",
+      "base": {
+        "prompt": "Quand les sièges de grandes entreprises et les centres de décision se concentrent dans quelques grandes villes, de quel phénomène parle-t-on ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Métropolisation"
+            },
+            {
+              "id": "b",
+              "label": "Périurbanisation"
+            },
+            {
+              "id": "c",
+              "label": "Exode urbain"
+            },
+            {
+              "id": "d",
+              "label": "Rurbanisation"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "De métropolisation. Certaines grandes villes concentrent les emplois de direction et exercent ainsi une influence bien au-delà de leur région."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "C",
+      "rationale": "Le processus exigeant est contextualisé ; périurbanisation concerne une autre transformation urbaine.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quel processus concentre dans de grandes villes la population, les activités et les fonctions de décision ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La métropolisation"
+            },
+            {
+              "id": "b",
+              "label": "La périurbanisation"
+            },
+            {
+              "id": "c",
+              "label": "La décentralisation politique"
+            },
+            {
+              "id": "d",
+              "label": "La désertification"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "La métropolisation. Elle renforce le poids de certaines grandes villes dans les réseaux économiques."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://geoconfluences.ens-lyon.fr/glossaire/metropolisation/%40%40openPDF?id=metropolisation&uid=9c233fadbb2a5784750f7042fe106f38",
+          "claim": "Définition indexée : concentration de populations, activités et valeur.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Périurbanisation concerne les périphéries, décentralisation les compétences publiques, désertification les terres sèches."
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "metropolisation-fonctions-commandement",
+      "interaction_slug": "metropolisation-fonctions-commandement-vrai-faux",
+      "interaction_id": "4a854e9b-f3e4-42cd-a8d5-cb56f7a3a630",
+      "base": {
+        "prompt": "Les grandes métropoles accueillent souvent des sièges d’entreprise et des services très spécialisés.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Ces activités renforcent leur rôle de centres de décision, même si leur concentration peut accentuer les écarts entre territoires."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "B",
+      "rationale": "Passer d’une répétition des sièges sociaux à une distinction entre taille et influence.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Le poids d’une métropole se mesure uniquement à son nombre d’habitants.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Ses fonctions économiques, ses connexions et ses centres de décision comptent aussi."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://geoconfluences.ens-lyon.fr/glossaire/metropolisation/%40%40openPDF?id=metropolisation&uid=9c233fadbb2a5784750f7042fe106f38",
+          "claim": "Concentration d’activités et de valeur au-delà de la seule population.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "metropolisation-fonctions-commandement",
+      "interaction_slug": "metropolisation-fonctions-commandement-reponse-courte",
+      "interaction_id": "d94d7d3c-75a1-493c-b9a3-ec31bf53d817",
+      "base": {
+        "prompt": "Paris, Londres ou Tokyo attirent de plus en plus d’activités de direction : quel processus géographique cela illustre-t-il ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Métropolisation"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "La métropolisation. Elle renforce le poids économique et décisionnel des grandes villes dans les réseaux mondiaux."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "B",
+      "rationale": "Un nom culturel courant, distinct du nom du processus déjà testé.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Comment appelle-t-on une grande ville qui concentre des activités et exerce une influence sur un territoire ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "métropole",
+            "une métropole",
+            "la métropole"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Une métropole. Son rôle dépasse sa seule population : elle organise des échanges et des activités autour d’elle."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://geoconfluences.ens-lyon.fr/glossaire/metropolisation/%40%40openPDF?id=metropolisation&uid=9c233fadbb2a5784750f7042fe106f38",
+          "claim": "Concept de métropole à distinguer de métropolisation ; définition spécifique à compléter.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Ajouter une source définissant spécifiquement métropole ; distinguer le sens géographique du statut administratif français."
+      ],
+      "status": "A_ARBITRER",
+      "grading_examples": {
+        "accept": [
+          "métropole",
+          "une métropole"
+        ],
+        "reject": [
+          "métropolisation",
+          "mégalopole",
+          "village"
+        ]
+      }
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "migration-solde-migratoire",
+      "interaction_slug": "migration-solde-migratoire-qcm",
+      "interaction_id": "80881570-90b8-4f37-bf30-0ab134a6c66e",
+      "base": {
+        "prompt": "Pour mesurer les migrations d’un pays, quel indicateur calcule-t-on en soustrayant les départs aux arrivées ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Solde naturel"
+            },
+            {
+              "id": "b",
+              "label": "Solde migratoire"
+            },
+            {
+              "id": "c",
+              "label": "Taux de natalité"
+            },
+            {
+              "id": "d",
+              "label": "Densité de population"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Le solde migratoire. Il est positif lorsque les entrées de population sont plus nombreuses que les sorties."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "A",
+      "rationale": "Conserver quatre indicateurs démographiques cohérents, sans confondre migrants et seuls étrangers.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quel indicateur obtient-on en soustrayant les départs aux arrivées sur un territoire au cours d’une année ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le solde naturel"
+            },
+            {
+              "id": "b",
+              "label": "Le solde migratoire"
+            },
+            {
+              "id": "c",
+              "label": "Le taux de natalité"
+            },
+            {
+              "id": "d",
+              "label": "La densité de population"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Le solde migratoire. Il compare les entrées et les sorties de personnes sur la période."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.insee.fr/fr/metadonnees/definition/c1450",
+          "claim": "Définition du solde migratoire entrées moins sorties.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Naissances/décès, natalité et habitants par surface ne mesurent pas ces mouvements."
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "migration-solde-migratoire",
+      "interaction_slug": "migration-solde-migratoire-vrai-faux",
+      "interaction_id": "3aae50e5-ca36-4dc2-9d56-1a31d4a43c00",
+      "base": {
+        "prompt": "Un pays peut accueillir des migrants tout en ayant un solde migratoire négatif.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Il suffit que davantage de personnes quittent ce pays que de personnes n’y arrivent."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "A",
+      "rationale": "Une distinction utile entre flux d’entrées et bilan, sans opinion sur la migration.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Un pays peut accueillir des personnes tout en ayant un solde migratoire négatif.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. C’est le cas lorsque les départs sont plus nombreux que les arrivées."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.insee.fr/fr/metadonnees/definition/c1450",
+          "claim": "Conséquence de la définition entrées moins sorties.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "migration-solde-migratoire",
+      "interaction_slug": "migration-solde-migratoire-reponse-courte",
+      "interaction_id": "2ff71134-3975-4529-b170-d98494a27258",
+      "base": {
+        "prompt": "On compare les personnes entrées et sorties d’un territoire au cours d’une année. Comment appelle-t-on la différence obtenue ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Solde migratoire"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Le solde migratoire. À ne pas confondre avec le solde naturel, qui compare les naissances et les décès."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "B",
+      "rationale": "Appliquer le sens de l’indicateur dans une scène concrète plutôt que répéter son nom.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "En un an, 12 000 personnes s’installent dans une région et 9 000 la quittent. Quel est son solde migratoire ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "3000",
+            "3 000",
+            "+3000",
+            "+3 000",
+            "3000 personnes",
+            "3 000 personnes",
+            "trois mille",
+            "plus trois mille"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "+3 000 personnes. On soustrait les 9 000 départs aux 12 000 arrivées ; ce bilan ne comprend pas les naissances et les décès."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.insee.fr/fr/metadonnees/definition/c1450",
+          "claim": "Application arithmétique de la définition Insee.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "3000",
+          "3 000",
+          "+3000",
+          "trois mille"
+        ],
+        "reject": [
+          "-3000",
+          "21000",
+          "9000"
+        ]
+      }
+    }
+  ]
+}

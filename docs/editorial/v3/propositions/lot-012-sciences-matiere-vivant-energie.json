@@ -1,0 +1,2088 @@
+{
+  "schema_version": "v3-editorial-batch-1",
+  "status": "EDITORIAL_DRAFT_NOT_FOR_IMPORT",
+  "source_release": "culture-g-v2-f67f6a8af8591ee4",
+  "entries": [
+    {
+      "domain": "Sciences",
+      "node_slug": "antibiotiques-resistance-selection",
+      "interaction_slug": "antibiotiques-resistance-selection-qcm",
+      "interaction_id": "a92567f0-e568-4d72-bf4e-67df651f54de",
+      "base": {
+        "prompt": "Certaines bactéries survivent à un antibiotique qui les éliminait auparavant. Comment appelle-t-on cette résistance ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La tolérance du patient"
+            },
+            {
+              "id": "b",
+              "label": "La résistance aux antiviraux"
+            },
+            {
+              "id": "c",
+              "label": "L’antibiorésistance"
+            },
+            {
+              "id": "d",
+              "label": "La réaction allergique"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "L’antibiorésistance. Ce sont les bactéries qui deviennent résistantes, pas le corps du patient."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "A",
+      "rationale": "Garder une distinction utile et éviter la confusion avec une mauvaise tolérance du traitement.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quel terme désigne la capacité de bactéries à résister à un ou plusieurs antibiotiques ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "L’allergie du patient"
+            },
+            {
+              "id": "b",
+              "label": "L’immunité vaccinale"
+            },
+            {
+              "id": "c",
+              "label": "L’antibiorésistance"
+            },
+            {
+              "id": "d",
+              "label": "La résistance aux antiviraux"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "L’antibiorésistance. La résistance appartient aux bactéries, pas au corps de la personne traitée."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.inserm.fr/dossier/resistance-antibiotiques/",
+          "claim": "Résistance bactérienne naturelle ou acquise à un ou plusieurs antibiotiques.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Allergie et immunité concernent d’autres phénomènes ; antiviraux visent des virus."
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "antibiotiques-resistance-selection",
+      "interaction_slug": "antibiotiques-resistance-selection-reponse-courte",
+      "interaction_id": "30bb66d9-7225-4fc6-a52e-d3c8467a1717",
+      "base": {
+        "prompt": "Quel nom désigne le problème qui rend certaines infections bactériennes plus difficiles à traiter parce que les bactéries résistent aux antibiotiques ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Antibiorésistance",
+            "Résistance aux antibiotiques",
+            "l’antibiorésistance",
+            "la résistance aux antibiotiques",
+            "résistance bactérienne aux antibiotiques"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "L’antibiorésistance, ou résistance aux antibiotiques. Elle peut concerner un ou plusieurs antibiotiques selon la bactérie."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "C",
+      "rationale": "Ne pas redemander antibiorésistance ; comprendre le mécanisme sans prétendre que toutes les résistances préexistaient.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel mécanisme évolutif favorise les bactéries résistantes quand un antibiotique élimine surtout les bactéries sensibles ?",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "sélection naturelle",
+            "la sélection naturelle",
+            "sélection",
+            "pression de sélection",
+            "la pression de sélection"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "La sélection naturelle. Les bactéries qui survivent peuvent se multiplier : l’antibiotique ne leur apprend pas volontairement à résister."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.inserm.fr/dossier/resistance-antibiotiques/",
+          "claim": "Pression de sélection sur les populations bactériennes et multiplication des survivantes.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "sélection naturelle",
+          "pression de sélection",
+          "sélection"
+        ],
+        "reject": [
+          "vaccination",
+          "apprentissage volontaire",
+          "allergie"
+        ]
+      }
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "atome-noyau-electrons",
+      "interaction_slug": "atome-noyau-electrons-qcm",
+      "interaction_id": "d305ee8b-cbe4-4eb5-869b-2cfb022f2227",
+      "base": {
+        "prompt": "Qu’est-ce qui distingue l’oxygène du carbone par leur numéro atomique ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le nombre de neutrons"
+            },
+            {
+              "id": "b",
+              "label": "Le nombre d’électrons libres"
+            },
+            {
+              "id": "c",
+              "label": "Le nombre de photons"
+            },
+            {
+              "id": "d",
+              "label": "Le nombre de protons"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "Le nombre de protons dans le noyau. Il définit l’élément chimique, alors que le nombre de neutrons peut varier entre ses isotopes."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "A",
+      "rationale": "Conserver le repère atomique et éviter de faire confondre élément et isotope.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quel nombre permet de distinguer un élément chimique d’un autre, par exemple le carbone de l’oxygène ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le nombre de neutrons"
+            },
+            {
+              "id": "b",
+              "label": "Le nombre d’électrons libres"
+            },
+            {
+              "id": "c",
+              "label": "Le nombre de photons émis"
+            },
+            {
+              "id": "d",
+              "label": "Le nombre de protons du noyau"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "Le nombre de protons. Il définit le numéro atomique et l’identité de l’élément."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.energy.gov/science/doe-explainsprotons",
+          "claim": "Le nombre de protons définit le numéro atomique.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Neutrons varient entre isotopes ; électrons libres et photons ne définissent pas l’élément."
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "atome-noyau-electrons",
+      "interaction_slug": "atome-noyau-electrons-vrai-faux",
+      "interaction_id": "d102e29b-f634-46d2-9f16-78bf313c577b",
+      "base": {
+        "prompt": "Dans un atome, les électrons se trouvent en dehors du noyau.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le noyau contient des protons et, le plus souvent, des neutrons ; les électrons occupent la région qui l’entoure."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "A",
+      "rationale": "Garder la séparation spatiale sans représenter les électrons comme de petites planètes.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Les électrons d’un atome se trouvent dans la région qui entoure son noyau.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le noyau concentre les protons et, sauf certains noyaux comme l’hydrogène ordinaire, des neutrons."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism",
+          "claim": "Les électrons portent une charge négative et occupent la région qui entoure le noyau.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Représentation simplifiée de l’atome, sans orbites planétaires ; calibration bêta requise."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "atome-noyau-electrons",
+      "interaction_slug": "atome-noyau-electrons-reponse-courte",
+      "interaction_id": "1ad4b9d4-ae27-4d8d-8077-3bc6717a5a7e",
+      "base": {
+        "prompt": "Quelles particules du noyau d’un atome portent une charge électrique positive ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Protons",
+            "Proton",
+            "les protons",
+            "un proton",
+            "le proton"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Les protons. Les neutrons sont électriquement neutres, et les électrons portent une charge négative."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "B",
+      "rationale": "Ne pas répéter protons déjà demandé ; compléter le repère électrique.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quelles particules de l’atome portent une charge électrique négative ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "électrons",
+            "les électrons",
+            "électron",
+            "un électron"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Les électrons. Leur charge est opposée à celle des protons ; les neutrons sont neutres."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism",
+          "claim": "Les électrons portent une charge négative et occupent la région qui entoure le noyau.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Représentation simplifiée de l’atome, sans orbites planétaires ; calibration bêta requise."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "électrons",
+          "un électron"
+        ],
+        "reject": [
+          "protons",
+          "neutrons",
+          "photons"
+        ]
+      }
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "bacteries-virus-differences",
+      "interaction_slug": "bacteries-virus-differences-vrai-faux",
+      "interaction_id": "d1370b30-f729-4ee7-ab73-f2a4b50945fb",
+      "base": {
+        "prompt": "Les bactéries sont des cellules dont l’ADN n’est pas enfermé dans un noyau.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Ce sont des cellules procaryotes, contrairement aux cellules animales ou végétales."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "A",
+      "rationale": "Préserver la différence de structure, sans assimiler bactérie et virus.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Une bactérie est une cellule dont l’ADN n’est pas enfermé dans un noyau.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Son organisation diffère de celle des cellules animales et végétales, qui possèdent un noyau."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://openstax.org/books/biology-2e/pages/4-2-prokaryotic-cells",
+          "claim": "Les cellules procaryotes ne possèdent pas de noyau entouré d’une membrane.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "bacteries-virus-differences",
+      "interaction_slug": "bacteries-virus-differences-reponse-courte",
+      "interaction_id": "1ae6ec00-2ed2-4461-9d16-1496d2686be4",
+      "base": {
+        "prompt": "Un virus peut infecter une bactérie ou une cellule humaine. Quel nom donne-t-on à la cellule qu’il utilise pour se reproduire ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Cellule hôte",
+            "la cellule hôte",
+            "une cellule hôte",
+            "cellule infectée",
+            "la cellule infectée"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Une cellule hôte. Le type de cellule utilisable dépend du virus."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "A",
+      "rationale": "Garder le rôle de la cellule, distinct du noyau bactérien.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel nom donne-t-on à la cellule qu’un virus infecte et utilise pour produire de nouveaux virus ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "cellule hôte",
+            "la cellule hôte",
+            "une cellule hôte",
+            "cellule infectée",
+            "la cellule infectée"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Une cellule hôte. Les virus dépendent de cellules pour se multiplier, et chaque virus n’infecte pas tous les types de cellules."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7123905/",
+          "claim": "Chapitre de virologie repéré ; lecture bloquée par une vérification de navigateur.",
+          "access": "ACCES_REFUSE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Référence NCBI inaccessible ; seconde source de virologie requise."
+      ],
+      "status": "A_ARBITRER",
+      "grading_examples": {
+        "accept": [
+          "cellule hôte",
+          "cellule infectée"
+        ],
+        "reject": [
+          "anticorps",
+          "bactériophage",
+          "vaccin"
+        ]
+      }
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "biodiversite-especes-ecosystemes",
+      "interaction_slug": "biodiversite-especes-ecosystemes-qcm",
+      "interaction_id": "e98bd843-5bbb-48c9-8687-ec1ac1ce91ff",
+      "base": {
+        "prompt": "Des individus d’une même espèce peuvent avoir des caractères héréditaires différents. Quelle dimension de la biodiversité cela illustre-t-il ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La diversité des paysages urbains"
+            },
+            {
+              "id": "b",
+              "label": "La diversité génétique"
+            },
+            {
+              "id": "c",
+              "label": "La diversité linguistique"
+            },
+            {
+              "id": "d",
+              "label": "La diversité des activités économiques"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "La diversité génétique. La biodiversité inclut les différences au sein des espèces, entre espèces et entre écosystèmes."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "B",
+      "rationale": "Remplacer les activités économiques et langues par des dimensions écologiques plausibles.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Des individus d’une même espèce ont des caractères héréditaires différents. Quelle diversité cela illustre-t-il ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La diversité des écosystèmes"
+            },
+            {
+              "id": "b",
+              "label": "La diversité génétique"
+            },
+            {
+              "id": "c",
+              "label": "La diversité des espèces"
+            },
+            {
+              "id": "d",
+              "label": "La diversité des habitats"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "La diversité génétique. La biodiversité comprend aussi les différences entre espèces et entre écosystèmes."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.cbd.int/convention/articles?a=cbd-02",
+          "claim": "Biodiversité au sein des espèces, entre espèces et entre écosystèmes.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Les trois autres portent sur des milieux ou des espèces distinctes ; ici la différence est interne à une espèce."
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "biodiversite-especes-ecosystemes",
+      "interaction_slug": "biodiversite-especes-ecosystemes-vrai-faux",
+      "interaction_id": "33300bbf-0f96-4473-8184-1a585f1265c3",
+      "base": {
+        "prompt": "Préserver la biodiversité concerne aussi les milieux de vie, comme les forêts et les récifs.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les écosystèmes sont une dimension de la biodiversité, au même titre que les espèces et leur diversité génétique."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "A",
+      "rationale": "Conserver une vision du vivant au-delà du seul inventaire d’animaux.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "La protection de la biodiversité concerne les milieux de vie autant que les espèces qui les habitent.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les interactions entre les organismes et leur environnement font partie des écosystèmes."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.cbd.int/convention/articles?a=cbd-02",
+          "claim": "Diversité des écosystèmes et définition de leurs interactions.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "biodiversite-especes-ecosystemes",
+      "interaction_slug": "biodiversite-especes-ecosystemes-reponse-courte",
+      "interaction_id": "420798f9-59ae-4a58-a9b6-28a523dbe397",
+      "base": {
+        "prompt": "Quel nom donne-t-on à la variété des versions des gènes au sein d’une espèce ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Diversité génétique",
+            "la diversité génétique",
+            "diversité des gènes",
+            "la diversité des gènes"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "La diversité génétique. Elle contribue notamment aux différences héréditaires entre individus."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "B",
+      "rationale": "Remplacer la répétition de diversité génétique par l’échelle des interactions, avec une correction concrète.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel nom donne-t-on à l’ensemble formé par des êtres vivants, leur milieu et leurs interactions ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "écosystème",
+            "un écosystème",
+            "l’écosystème"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Un écosystème. Une mare, par exemple, associe des organismes, de l’eau et d’autres éléments qui interagissent."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.cbd.int/convention/articles?a=cbd-02",
+          "claim": "Définition de l’écosystème comme unité fonctionnelle d’organismes et d’environnement.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "écosystème",
+          "un écosystème"
+        ],
+        "reject": [
+          "espèce",
+          "population",
+          "gène"
+        ]
+      }
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "catalyseur-voie-reactionnelle-alternative",
+      "interaction_slug": "catalyseur-voie-reactionnelle-alternative-qcm",
+      "interaction_id": "294a7153-0c40-46a6-a768-2e2d82a5a1be",
+      "base": {
+        "prompt": "En chimie, à quoi sert un catalyseur ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "À accélérer la réaction sans être consommé"
+            },
+            {
+              "id": "b",
+              "label": "À changer obligatoirement les produits de l’équilibre"
+            },
+            {
+              "id": "c",
+              "label": "À augmenter la masse totale des produits"
+            },
+            {
+              "id": "d",
+              "label": "À empêcher toute réaction chimique"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Il accélère une réaction chimique sans être consommé globalement au cours de celle-ci."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "A",
+      "rationale": "Garder le rôle avec globalement, plutôt que prétendre qu’il ne participe jamais à la réaction.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quel rôle joue un catalyseur dans une réaction chimique ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Il l’accélère sans être consommé dans le bilan global"
+            },
+            {
+              "id": "b",
+              "label": "Il augmente la masse totale des éléments présents"
+            },
+            {
+              "id": "c",
+              "label": "Il rend tout produit impossible à transformer"
+            },
+            {
+              "id": "d",
+              "label": "Il change nécessairement l’équilibre final"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Il accélère la réaction sans être consommé globalement. Il intervient dans les étapes de réaction et est régénéré."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://openstax.org/books/chemistry-atoms-first-2e/pages/17-7-catalysis",
+          "claim": "Un catalyseur modifie la cinétique ; il est régénéré dans le mécanisme.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Masse, impossibilité de réaction et déplacement nécessaire de l’équilibre ne définissent pas la catalyse."
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "catalyseur-voie-reactionnelle-alternative",
+      "interaction_slug": "catalyseur-voie-reactionnelle-alternative-vf",
+      "interaction_id": "3f08b6dc-9779-4f1c-9082-ccaca6f817cc",
+      "base": {
+        "prompt": "Un catalyseur peut accélérer une réaction chimique sans modifier son état d’équilibre final.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Il permet d’atteindre l’équilibre plus rapidement, sans déplacer sa position."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "C",
+      "rationale": "Conserver la distinction cinétique/équilibre avec la condition de température.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "À température identique, un catalyseur peut aider à atteindre l’équilibre plus vite sans modifier sa position.",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Il accélère les réactions dans les deux sens sans changer la constante d’équilibre."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://openstax.org/books/chemistry-atoms-first-2e/pages/17-7-catalysis",
+          "claim": "Un catalyseur ne change ni constante ni concentrations d’équilibre.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "catalyseur-voie-reactionnelle-alternative",
+      "interaction_slug": "catalyseur-voie-reactionnelle-alternative-short",
+      "interaction_id": "06334d40-23ab-4cb2-8c6c-3d585e62decf",
+      "base": {
+        "prompt": "Comment appelle-t-on une substance qui accélère une réaction chimique sans être consommée à la fin ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "catalyseur",
+            "un catalyseur",
+            "catalyseurs",
+            "un agent catalytique"
+          ]
+        },
+        "explanation": "C’est un catalyseur : il aide la réaction à se produire plus vite et peut être réutilisé."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "B",
+      "rationale": "Un exemple quotidien remplace une troisième demande de catalyseur.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel nom donne-t-on aux catalyseurs biologiques qui accélèrent notamment les réactions de la digestion ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "enzymes",
+            "les enzymes",
+            "enzyme",
+            "une enzyme"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Les enzymes. Ces catalyseurs biologiques rendent possibles des réactions rapides dans les conditions du vivant."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://openstax.org/books/chemistry-atoms-first-2e/pages/17-7-catalysis",
+          "claim": "Enzymes comme catalyseurs biologiques ; exemple digestif à relire dans les sources du vivant.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "enzymes",
+          "une enzyme"
+        ],
+        "reject": [
+          "vitamines",
+          "anticorps",
+          "hormones"
+        ]
+      }
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "cellule-organites-fonctions",
+      "interaction_slug": "cellule-organites-fonctions-qcm",
+      "interaction_id": "e3b914a5-9c6b-4809-81aa-189678bb63fa",
+      "base": {
+        "prompt": "Dans une cellule humaine qui en possède un, quel compartiment abrite la majeure partie de l’ADN ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La membrane plasmique"
+            },
+            {
+              "id": "b",
+              "label": "Un ribosome"
+            },
+            {
+              "id": "c",
+              "label": "Le noyau"
+            },
+            {
+              "id": "d",
+              "label": "Un lysosome"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Le noyau. Une petite quantité d’ADN se trouve aussi dans les mitochondries."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "A",
+      "rationale": "Garder la nuance sur les cellules sans noyau et l’ADN mitochondrial.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Dans une cellule humaine qui en possède un, où se trouve la majeure partie de l’ADN ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Dans la membrane externe"
+            },
+            {
+              "id": "b",
+              "label": "Dans un ribosome"
+            },
+            {
+              "id": "c",
+              "label": "Dans le noyau"
+            },
+            {
+              "id": "d",
+              "label": "Dans un lysosome"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Dans le noyau. Une petite quantité d’ADN se trouve également dans les mitochondries."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells",
+          "claim": "Noyau et mitochondries contiennent de l’ADN.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Ribosomes, membrane et lysosomes ne sont pas le principal compartiment de l’ADN."
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "cellule-organites-fonctions",
+      "interaction_slug": "cellule-organites-fonctions-vrai-faux",
+      "interaction_id": "4fb05f4e-4809-4488-b597-1a48f10df849",
+      "base": {
+        "prompt": "Une bactérie est elle aussi constituée d’une cellule.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Elle est unicellulaire, alors que notre corps rassemble un très grand nombre de cellules."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "A",
+      "rationale": "Repère Découverte clair qui n’exige pas de nom d’organite.",
+      "difficulty_rationale": "Repère connu ou observation quotidienne, sans prérequis.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Une bactérie est elle aussi constituée d’une cellule.",
+        "difficulty": 1,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Elle est unicellulaire, tandis que le corps humain rassemble un très grand nombre de cellules."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://openstax.org/books/biology-2e/pages/4-2-prokaryotic-cells",
+          "claim": "Organisation cellulaire des bactéries.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "cellule-organites-fonctions",
+      "interaction_slug": "cellule-organites-fonctions-reponse-courte",
+      "interaction_id": "a3708ba1-2686-4572-93d2-902414f874f1",
+      "base": {
+        "prompt": "Quel compartiment de la cellule a une enveloppe percée de pores et contient les chromosomes chez les animaux et les plantes ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Noyau",
+            "le noyau",
+            "noyau cellulaire",
+            "le noyau cellulaire"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Le noyau. Son enveloppe sépare ce compartiment du reste de la cellule."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "B",
+      "rationale": "Varier les fonctions au lieu de redemander noyau ; donner muscle et ATP comme contexte.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quels organites, nombreux dans les cellules musculaires, produisent une grande part de leur ATP grâce à la respiration cellulaire ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "mitochondries",
+            "les mitochondries",
+            "mitochondrie",
+            "une mitochondrie"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Les mitochondries. Elles participent à la production d’ATP, une molécule qui permet les transferts d’énergie dans la cellule."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells",
+          "claim": "Production d’ATP par mitochondries et forte concentration dans cellules musculaires.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "mitochondries",
+          "une mitochondrie"
+        ],
+        "reject": [
+          "noyaux",
+          "ribosomes",
+          "lysosomes"
+        ]
+      }
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "conservation-energie-transformation",
+      "interaction_slug": "conservation-energie-transformation-qcm",
+      "interaction_id": "cdde1b64-f540-441a-986a-70dc28ed687d",
+      "base": {
+        "prompt": "Une balle lâchée en hauteur accélère pendant sa chute. En négligeant l’air, que devient l’énergie liée à sa hauteur ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Elle se transforme en énergie cinétique"
+            },
+            {
+              "id": "b",
+              "label": "Elle augmente en restant une énergie de hauteur"
+            },
+            {
+              "id": "c",
+              "label": "Elle se transforme principalement en énergie chimique"
+            },
+            {
+              "id": "d",
+              "label": "Elle se transforme principalement en énergie électrique"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Elle devient de l’énergie cinétique, liée au mouvement. La diminution de hauteur s’accompagne d’une augmentation de vitesse."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "A",
+      "rationale": "Garder un phénomène visible et nommer le concept dans la correction.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Une balle prend de la vitesse en tombant. Si on néglige l’air, que devient l’énergie liée à sa hauteur ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Elle se transforme en énergie de mouvement"
+            },
+            {
+              "id": "b",
+              "label": "Elle est entièrement détruite"
+            },
+            {
+              "id": "c",
+              "label": "Elle devient surtout de l’énergie chimique"
+            },
+            {
+              "id": "d",
+              "label": "Elle devient surtout de l’énergie électrique"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Elle se transforme en énergie de mouvement, ou énergie cinétique. La vitesse augmente à mesure que la balle descend."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.eia.gov/energyexplained/what-is-energy/laws-of-energy.php",
+          "claim": "Transformation et conservation de l’énergie ; application à une chute idéale.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Destruction contredit conservation ; les formes chimique et électrique ne décrivent pas cette chute idéale."
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "conservation-energie-transformation",
+      "interaction_slug": "conservation-energie-transformation-vf",
+      "interaction_id": "280fcbcf-4ff5-4240-9e06-69b51b6c1356",
+      "base": {
+        "prompt": "Quand des freins ralentissent une roue, son énergie de mouvement disparaît du bilan total.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Elle est notamment transformée en énergie interne : les freins et leur environnement s’échauffent."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "A",
+      "rationale": "Conserver une expérience quotidienne sans confondre chaleur transférée et énergie stockée.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Quand des freins ralentissent une roue, son énergie de mouvement disparaît de tout bilan énergétique.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Elle est notamment transformée en énergie interne : les freins et leur environnement chauffent."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.eia.gov/energyexplained/what-is-energy/laws-of-energy.php",
+          "claim": "L’énergie change de forme sans être détruite.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "conservation-energie-transformation",
+      "interaction_slug": "conservation-energie-transformation-short",
+      "interaction_id": "95cbcf92-7807-489c-be55-c50f92ce97d2",
+      "base": {
+        "prompt": "Quel principe explique que l’énergie totale reste constante quand un système n’échange ni matière ni énergie avec l’extérieur ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "la conservation de l’énergie",
+            "conservation de l’énergie",
+            "le principe de conservation de l’énergie",
+            "conservation énergétique",
+            "principe de conservation de l’énergie",
+            "la loi de conservation de l’énergie",
+            "loi de conservation de l’énergie"
+          ]
+        },
+        "explanation": "La conservation de l’énergie. L’énergie peut changer de forme, mais son bilan total reste constant dans ce système isolé."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "C",
+      "rationale": "Préserver la distinction isolé/fermé avec une image concrète plutôt qu’une loi à réciter.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Pour faire un bilan, on imagine une boîte qui n’échange ni matière ni énergie avec l’extérieur. Comment qualifie-t-on ce système ?",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "isolé",
+            "un système isolé",
+            "système isolé",
+            "isole"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Un système isolé. Son énergie totale se conserve, même si elle change de forme à l’intérieur."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.eia.gov/energyexplained/what-is-energy/laws-of-energy.php",
+          "claim": "Conservation de l’énergie ; définition du système isolé à compléter.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Ajouter une référence thermodynamique sur isolé/fermé/adiabatique ; ces trois notions ne sont pas synonymes."
+      ],
+      "status": "A_ARBITRER",
+      "grading_examples": {
+        "accept": [
+          "isolé",
+          "système isolé"
+        ],
+        "reject": [
+          "fermé",
+          "ouvert",
+          "adiabatique"
+        ]
+      }
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "cycle-carbone-reservoirs-terre",
+      "interaction_slug": "cycle-carbone-reservoirs-terre-qcm",
+      "interaction_id": "df255723-b2eb-443c-ad1d-aad2337d1b24",
+      "base": {
+        "prompt": "Par quelle activité un arbre incorpore-t-il du carbone de l’air dans sa matière ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La photosynthèse"
+            },
+            {
+              "id": "b",
+              "label": "La respiration"
+            },
+            {
+              "id": "c",
+              "label": "La combustion"
+            },
+            {
+              "id": "d",
+              "label": "L’évaporation"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "La photosynthèse. L’arbre utilise du dioxyde de carbone pour fabriquer des molécules organiques grâce à la lumière."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "A",
+      "rationale": "Conserver un mécanisme du vivant et quatre processus familiers.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Par quel processus un arbre incorpore-t-il le carbone du CO2 de l’air dans sa matière ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La photosynthèse"
+            },
+            {
+              "id": "b",
+              "label": "La respiration"
+            },
+            {
+              "id": "c",
+              "label": "La combustion"
+            },
+            {
+              "id": "d",
+              "label": "L’évaporation"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "La photosynthèse. Grâce à la lumière, l’arbre fabrique des molécules organiques à partir notamment du dioxyde de carbone."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://science.nasa.gov/earth/earth-observatory/the-carbon-cycle/",
+          "claim": "Photosynthèse et stockage du carbone dans la matière végétale.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Respiration et combustion libèrent du CO2 ; évaporation décrit un changement d’état."
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "cycle-carbone-reservoirs-terre",
+      "interaction_slug": "cycle-carbone-reservoirs-terre-vf",
+      "interaction_id": "b0803f41-0c74-4e0e-903b-c71da58d6e5b",
+      "base": {
+        "prompt": "Le carbone peut circuler rapidement entre l’air et les êtres vivants, mais rester bien plus longtemps dans certaines roches.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le cycle du carbone associe des échanges rapides et des processus géologiques beaucoup plus lents."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "A",
+      "rationale": "Préserver différentes échelles de temps sans imposer une durée unique à tous les réservoirs.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Le carbone circule entre l’air et les êtres vivants bien plus vite que dans certains échanges impliquant les roches.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le cycle associe des échanges biologiques rapides à des processus géologiques beaucoup plus lents."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://science.nasa.gov/earth/earth-observatory/the-carbon-cycle/",
+          "claim": "Cycles rapides et lents du carbone.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "cycle-carbone-reservoirs-terre",
+      "interaction_slug": "cycle-carbone-reservoirs-terre-short",
+      "interaction_id": "1bf3a7f3-3f98-4a44-8915-c6077b3f4a86",
+      "base": {
+        "prompt": "Quel nom donne-t-on aux échanges qui font passer le carbone entre l’atmosphère, les océans, les êtres vivants et les roches ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "cycle du carbone",
+            "le cycle du carbone",
+            "cycle biogéochimique du carbone",
+            "le cycle biogéochimique du carbone"
+          ]
+        },
+        "explanation": "Le cycle du carbone. Ces différents réservoirs stockent du carbone et en échangent à des rythmes très variés."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "B",
+      "rationale": "Une transformation observable, distincte de la capture végétale et du stockage dans les roches.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel processus libère rapidement du CO2 quand on brûle du bois ou un combustible fossile ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "combustion",
+            "la combustion"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "La combustion. Elle transforme le carbone du combustible et en libère une partie sous forme de dioxyde de carbone."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://science.nasa.gov/earth/earth-observatory/the-carbon-cycle/",
+          "claim": "Brûler matière organique et combustibles libère du carbone vers l’atmosphère.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "combustion",
+          "la combustion"
+        ],
+        "reject": [
+          "photosynthèse",
+          "condensation",
+          "sédimentation"
+        ]
+      }
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "echelle-ph-logarithmique",
+      "interaction_slug": "ph-logarithmique-qcm",
+      "interaction_id": "56cf4898-4a4e-4d58-9f09-b381540dc50f",
+      "base": {
+        "prompt": "Que signifie une différence d’une unité de pH pour l’activité des ions hydrogène ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Un facteur dix pour l’activité des ions hydrogène"
+            },
+            {
+              "id": "b",
+              "label": "Un facteur deux pour l’activité des ions hydrogène"
+            },
+            {
+              "id": "c",
+              "label": "Une différence fixe d’un gramme d’acide"
+            },
+            {
+              "id": "d",
+              "label": "Une différence fixe d’un degré de température"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Un facteur dix. L’échelle est logarithmique : une baisse d’une unité multiplie cette activité par dix."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "C",
+      "rationale": "Garder activité plutôt que concentration ; transformer le jargon en question de facteur.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quand le pH baisse d’une unité, par quel facteur l’activité des ions hydrogène est-elle multipliée ?",
+        "difficulty": 4,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "10"
+            },
+            {
+              "id": "b",
+              "label": "2"
+            },
+            {
+              "id": "c",
+              "label": "100"
+            },
+            {
+              "id": "d",
+              "label": "Elle ne change pas"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Par 10. Le pH suit une échelle logarithmique : une petite variation du nombre peut représenter un grand changement chimique."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://goldbook.iupac.org/terms/view/P04524/PDF",
+          "claim": "Définition logarithmique du pH en fonction de l’activité des ions hydrogène.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Définition repérée dans l’extrait IUPAC, PDF inaccessible ; consulter le texte complet et sa convention d’activité."
+      ],
+      "status": "A_ARBITRER",
+      "distractor_review": "2 évoque un doublement ; 100 correspond à deux unités ; la dernière nie le changement."
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "echelle-ph-logarithmique",
+      "interaction_slug": "ph-echelle-lineaire-vf",
+      "interaction_id": "9027b698-3e3d-4be5-87f1-ddc2643cdaf6",
+      "base": {
+        "prompt": "À température identique, une solution de pH 3 est moins acide qu’une solution de pH 4.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Un pH plus bas correspond à une activité plus élevée des ions hydrogène."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "C",
+      "rationale": "Conserver le sens de l’échelle dans une comparaison, sans remplacer activité par masse d’acide.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "À température identique, une solution de pH 3 est moins acide qu’une solution de pH 4.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Le pH plus bas correspond à une activité plus élevée des ions hydrogène."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://goldbook.iupac.org/terms/view/P04524/PDF",
+          "claim": "Relation logarithmique inverse entre pH et activité.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Accès complet IUPAC indisponible ; la relation doit rester exprimée en activité."
+      ],
+      "status": "A_ARBITRER"
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "echelle-ph-logarithmique",
+      "interaction_slug": "ph-ion-short",
+      "interaction_id": "e0eff559-a55e-4287-a3eb-3116c464af2a",
+      "base": {
+        "prompt": "Quels ions positifs servent de référence dans la définition du pH ? Donnez leur nom ou leur symbole.",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "ion hydrogène",
+            "ions hydrogène",
+            "h+",
+            "ion h+",
+            "hydrogène",
+            "H+",
+            "ions H+",
+            "protons",
+            "les ions hydrogène"
+          ]
+        },
+        "explanation": "Les ions hydrogène, notés H+. Le pH est défini à partir de leur activité, et pas simplement de la quantité d’acide ajoutée."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "C",
+      "rationale": "Une cible chimique précise ; dans ce contexte ionique, hydrogène est un raccourci recevable, contrairement au symbole neutre H.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Selon la définition du pH, de quels ions positifs mesure-t-on l’activité ? Donne leur nom ou leur symbole.",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "ions hydrogène",
+            "les ions hydrogène",
+            "ion hydrogène",
+            "hydrogène",
+            "H+",
+            "h+",
+            "H⁺",
+            "ions H+",
+            "protons",
+            "les protons"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Les ions hydrogène, ou protons. En solution aqueuse, ils sont associés aux molécules d’eau ; H+ est une notation conventionnelle."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://goldbook.iupac.org/terms/view/P04524/PDF",
+          "claim": "Le pH est défini par l’activité des ions hydrogène positifs.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Définition en activité ; convention des ions hydratés et accès complet IUPAC à relire avant validation."
+      ],
+      "status": "A_ARBITRER",
+      "grading_examples": {
+        "accept": [
+          "ions hydrogène",
+          "hydrogène",
+          "H+",
+          "H⁺",
+          "protons"
+        ],
+        "reject": [
+          "H",
+          "ions hydroxyde",
+          "électrons"
+        ]
+      }
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "effet-doppler-frequence-onde",
+      "interaction_slug": "effet-doppler-frequence-onde-vrai-faux",
+      "interaction_id": "808f79f4-0565-47f4-9e7c-58442ffc5bb5",
+      "base": {
+        "prompt": "Si une source sonore et un observateur restent immobiles dans l’air au repos, leur mouvement relatif produit un effet Doppler.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Dans ce cas, il n’y a pas de mouvement relatif susceptible de produire ce décalage de fréquence."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "B",
+      "rationale": "Remplacer une absence triviale de mouvement par l’extension du phénomène à l’astronomie.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "L’effet Doppler peut modifier la fréquence observée d’une lumière aussi bien que celle d’un son.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Pour la lumière, on observe notamment un décalage du spectre lorsque la source se rapproche ou s’éloigne."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.jpl.nasa.gov/edu/resources/lesson-plan/exploring-the-doppler-effect-with-nasa/",
+          "claim": "Effet Doppler sur son et lumière.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "effet-doppler-frequence-onde",
+      "interaction_slug": "effet-doppler-frequence-onde-reponse-courte",
+      "interaction_id": "0b9821ab-a881-43e9-8d19-98b26fb32480",
+      "base": {
+        "prompt": "Quel effet permet d’étudier le mouvement d’une étoile grâce au décalage de fréquence de sa lumière ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Effet Doppler",
+            "l’effet Doppler",
+            "Doppler",
+            "effet Doppler-Fizeau",
+            "l’effet Doppler-Fizeau"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "L’effet Doppler. Il concerne la lumière comme le son et permet de mesurer une composante du mouvement d’une source."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "B",
+      "rationale": "Ne pas redemander le nom Doppler déjà piloté par la sirène ; appliquer à la lumière avec direction explicite.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Une source lumineuse se rapproche de nous : vers quelle couleur se décale son spectre par effet Doppler ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "bleu",
+            "le bleu",
+            "vers le bleu"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Vers le bleu. Un rapprochement augmente la fréquence observée ; un éloignement produit un décalage vers le rouge."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.jpl.nasa.gov/edu/resources/lesson-plan/exploring-the-doppler-effect-with-nasa/",
+          "claim": "Rapprochement et éloignement : décalages vers bleu et rouge.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "bleu",
+          "vers le bleu"
+        ],
+        "reject": [
+          "rouge",
+          "vert",
+          "jaune"
+        ]
+      }
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "effet-serre-naturel-renforce",
+      "interaction_slug": "effet-serre-naturel-renforce-vrai-faux",
+      "interaction_id": "cf99539e-e080-4919-ab8d-f12848dd3803",
+      "base": {
+        "prompt": "La surface terrestre émet de l’énergie sous forme de rayonnement infrarouge.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. L’atmosphère en absorbe une partie, ce qui intervient dans l’effet de serre."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "B",
+      "rationale": "Une distinction culturelle entre phénomène naturel et renforcement, sans chiffre sans hypothèses.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Sans effet de serre naturel, la surface de la Terre serait en moyenne nettement plus froide.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Cet effet naturel contribue à maintenir une température compatible avec la vie ; son renforcement actuel modifie le bilan énergétique."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://science.nasa.gov/climate-change/faq/what-is-the-greenhouse-effect/",
+          "claim": "Rôle réchauffant de l’effet de serre naturel et perturbation anthropique.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "effet-serre-naturel-renforce",
+      "interaction_slug": "effet-serre-naturel-renforce-reponse-courte",
+      "interaction_id": "240c326c-da1d-41ba-bb5a-2da30dbcdb7b",
+      "base": {
+        "prompt": "Quel nom donne-t-on au phénomène renforcé par l’ajout de gaz comme le CO2 dans l’atmosphère, qui contribue au réchauffement climatique ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Effet de serre",
+            "l’effet de serre",
+            "effet de serre renforcé",
+            "l’effet de serre renforcé"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "L’effet de serre. Il existe naturellement ; son renforcement par les activités humaines modifie le bilan énergétique de la Terre."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "B",
+      "rationale": "Viser un repère de lecture des débats climatiques, différent du mécanisme et du phénomène naturel.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel gaz à effet de serre est désigné par la formule CO2 ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "dioxyde de carbone",
+            "le dioxyde de carbone",
+            "gaz carbonique",
+            "le gaz carbonique"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Le dioxyde de carbone. Sa concentration augmente notamment avec la combustion des énergies fossiles."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://science.nasa.gov/climate-change/faq/what-is-the-greenhouse-effect/",
+          "claim": "CO2 et hausse liée principalement à la combustion fossile.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "dioxyde de carbone",
+          "gaz carbonique"
+        ],
+        "reject": [
+          "monoxyde de carbone",
+          "méthane",
+          "dioxygène"
+        ]
+      }
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "empreinte-carbone-cycle-vie",
+      "interaction_slug": "empreinte-carbone-cycle-vie-qcm",
+      "interaction_id": "884baf04-76c9-47b4-8c23-1a78608c3410",
+      "base": {
+        "prompt": "Quel indicateur peut comparer les émissions de gaz à effet de serre associées à un voyage en train ou en avion ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "L’empreinte carbone"
+            },
+            {
+              "id": "b",
+              "label": "L’emprise au sol"
+            },
+            {
+              "id": "c",
+              "label": "La densité de population"
+            },
+            {
+              "id": "d",
+              "label": "L’indice de réfraction"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "L’empreinte carbone. La comparaison doit préciser ce qui est compté, par exemple le trajet et les étapes de production incluses."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "B",
+      "rationale": "Remplacer réfraction et population sans rapport par d’autres impacts environnementaux.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quel indicateur rassemble les émissions de gaz à effet de serre associées à un produit ou à une activité ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "L’empreinte carbone"
+            },
+            {
+              "id": "b",
+              "label": "L’empreinte au sol"
+            },
+            {
+              "id": "c",
+              "label": "La consommation d’eau"
+            },
+            {
+              "id": "d",
+              "label": "La masse des déchets"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "L’empreinte carbone. Il faut préciser les étapes et les émissions incluses dans le calcul."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://batizoom.ademe.fr/chiffres-cles/emissions-de-ges",
+          "claim": "Émissions et empreinte carbone couvrant des étapes du cycle de vie.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Surface, eau et déchets sont d’autres indicateurs environnementaux ; ils ne comptent pas les GES."
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "empreinte-carbone-cycle-vie",
+      "interaction_slug": "empreinte-carbone-cycle-vie-vrai-faux",
+      "interaction_id": "96a0a86f-9c98-4194-a213-dde05ca2df3c",
+      "base": {
+        "prompt": "Pour comparer deux empreintes carbone, il faut vérifier qu’elles comptent les mêmes étapes et services.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Un bilan limité à l’utilisation n’est pas directement comparable à un bilan couvrant tout le cycle de vie."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "A",
+      "rationale": "Garder la comparabilité des périmètres, distincte du nom de l’indicateur.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Comparer le seul usage d’un produit au cycle de vie complet d’un autre peut donner une comparaison trompeuse.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. La fabrication, le transport et la fin de vie peuvent aussi émettre des gaz à effet de serre."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://batizoom.ademe.fr/chiffres-cles/emissions-de-ges",
+          "claim": "Émissions sur le cycle de vie, au-delà de la phase d’exploitation.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "empreinte-carbone-cycle-vie",
+      "interaction_slug": "empreinte-carbone-cycle-vie-reponse-courte",
+      "interaction_id": "063a3236-c924-4ad4-abc4-9f69558d91ba",
+      "base": {
+        "prompt": "Comment s’appelle le bilan des émissions de gaz à effet de serre associées à un produit, à une personne ou à une activité, sur un périmètre précisé ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Empreinte carbone",
+            "l’empreinte carbone",
+            "une empreinte carbone"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "L’empreinte carbone. Elle peut inclure plusieurs gaz, exprimés en équivalent CO2 pour les comparer."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "B",
+      "rationale": "Lire un bilan concret plutôt que compléter une formule de cours ou redemander empreinte carbone.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Sur un bilan climatique, on lit « 12 kg CO2e ». Que signifie l’abréviation CO2e ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "équivalent CO2",
+            "équivalent dioxyde de carbone",
+            "CO2 équivalent"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Équivalent CO2. Cette unité commune dépend notamment de l’horizon temporel retenu pour comparer les gaz."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://batizoom.ademe.fr/chiffres-cles/emissions-de-ges",
+          "claim": "Emploi de MtCO2eq pour les émissions ; définition détaillée à compléter.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Ajouter une source explicite sur le sens de CO2e et l’horizon temporel ; les unités sans préfixe kg sont admises ici."
+      ],
+      "status": "A_ARBITRER",
+      "grading_examples": {
+        "accept": [
+          "équivalent CO2",
+          "CO2 équivalent"
+        ],
+        "reject": [
+          "CO2 pur",
+          "carbone élémentaire",
+          "équivalent oxygène"
+        ]
+      }
+    }
+  ]
+}
