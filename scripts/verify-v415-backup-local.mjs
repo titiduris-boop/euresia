@@ -81,13 +81,32 @@ try{
  const identity=postgres("psql",["-X","-A","-t","-w","-v","ON_ERROR_STOP=1",
   "-c","select current_database()||':'||current_user"]);
  if(!identity.includes("postgres:postgres"))throw Error("Refusing unexpected local DB identity.");
- console.log("3/6 Restoring local roles and critical Auth account tables...");
- postgres("psql",["-X","-q","-w","-v","ON_ERROR_STOP=1","--single-transaction","-f","/backup/roles.sql"]);
- // Auth schema exists in the newly initialized LOCAL Supabase. Restore just the
- // identity-critical tables, not Supabase-managed schema migration state.
- postgres("pg_restore",["--exit-on-error","--single-transaction","--data-only",
-  "--disable-triggers","--no-owner","--no-acl","--schema=auth",
-  "--table=users","--table=identities","--dbname=postgres","/backup/auth-data.dump"]);
+ console.log("3/6 Checking built-in local roles and restoring critical Auth accounts...");
+ // The CLI-generated roles.sql contains session-level pg_dump settings such as
+ // SET log_min_messages, which require superuser privileges on local Supabase.
+ // Local Supabase ALREADY provides its managed roles. Do not replay privileged
+ // session settings into a managed database; verify the roles exist instead.
+ const rolesDump=readFileSync(join(backup,"roles.sql"),"utf8");
+ if(/^\s*(?!--)\s*(?:CREATE|ALTER|DROP)\s+(?:ROLE|USER)\b/im.test(rolesDump) ||
+    /^\s*(?!--)\s*GRANT\s+\S+\s+TO\s+\S+/im.test(rolesDump))
+   throw Error("roles.sql includes custom role definitions/grants; cannot skip restoring it.");
+ const builtIns=postgres("psql",["-X","-A","-t","-w","-v","ON_ERROR_STOP=1",
+  "-c","select count(*) from pg_roles where rolname in ('anon','authenticated','service_role','supabase_auth_admin','supabase_admin','postgres')"]);
+ if(Number(builtIns.trim())!==6)throw Error("Fresh local Supabase is missing a required built-in role.");
+ report.roles={sourceRoleCommands:false,localBuiltInsVerified:true,sourceFilePreserved:true,
+  note:"Local Supabase provides managed roles; skipped pg_dump superuser-only session settings."};
+ save();
+ // Restore the parent Auth users BEFORE dependent identities. Neither table
+ // needs --disable-triggers in a fresh empty Supabase local stack, avoiding
+ // superuser-only ALTER TABLE DISABLE TRIGGER ALL.
+ for(const table of ["users","identities"]) {
+  const targetCount=postgres("psql",["-X","-A","-t","-w","-v","ON_ERROR_STOP=1",
+   "-c","select count(*) from auth."+table]);
+  if(targetCount.trim()!=="0")throw Error("Local auth."+table+" not empty; refusing to overwrite any accounts.");
+  postgres("pg_restore",["--exit-on-error","--single-transaction","--data-only",
+   "--no-owner","--no-acl","--schema=auth","--table="+table,
+   "--dbname=postgres","/backup/auth-data.dump"]);
+ }
  console.log("4/6 Restoring the original application schema and data...");
  postgres("psql",["-X","-q","-w","-v","ON_ERROR_STOP=1","--single-transaction",
   "-f","/backup/schema.sql"]);
@@ -113,7 +132,7 @@ try{
  const output=postgres("psql",["-X","-A","-t","-w","-v","ON_ERROR_STOP=1","-c",query]);
  const counts=JSON.parse(output.trim().split(/\r?\n/).at(-1));
  report.counts=counts;
- if(counts.auth_users<24||counts.profiles<24||counts.attempts<500||
+ if(counts.auth_users<24||counts.auth_identities<12||counts.profiles<24||counts.attempts<500||
     counts.v3_questions!==900||counts.versioned_questions<1800||
     counts.global_ratings<20||counts.orphan_profiles!==0)
   throw Error("Restored count/integrity check failed. Inspect restore-verification.json (not the data dumps).");
