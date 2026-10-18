@@ -16,7 +16,7 @@ export type ProfileOverviewV1 = {
   identity: { username: string | null };
   primaryStats: { cultureScore: number | null; level: number; currentStreak: number };
   xpProgress: { totalXp: number; currentLevelXp: number; nextLevelXp: number; progress: number };
-  secondaryStats: { known: number; leagueRank: number | null | undefined; friends: number | null; completedDuels: number; wonDuels: number };
+  secondaryStats: { known: number; expressSessions: number; mastered?: number; dailyAverageScore: number | null; dailyChallengeSample: number; leagueRank: number | null | undefined; friends: number | null; completedDuels: number; wonDuels: number };
   badges: ReturnType<typeof buildProfileBadgesV1>;
 };
 
@@ -30,9 +30,17 @@ export function buildProfileBadgesV1(facts: ProfileBadgeFactsV1) {
   });
 }
 
-export function buildProfileOverviewV1(input: { username: string | null; cultureScore: number | null; currentStreak: number; xp: ProfileOverviewV1["xpProgress"] & { level: number }; totalKnown: number; leagueRank: number | null | undefined; friends: number | null; facts: Omit<ProfileBadgeFactsV1, "totalKnown" | "level" | "longestStreak"> & { longestStreak: number } }): ProfileOverviewV1 {
+export function buildProfileOverviewV1(input: { username: string | null; cultureScore: number | null; currentStreak: number; xp: ProfileOverviewV1["xpProgress"] & { level: number }; totalKnown: number; leagueRank: number | null | undefined; friends: number | null; dailyChallenge?: { averageScore: number | null; sampleSize: number }; facts: Omit<ProfileBadgeFactsV1, "totalKnown" | "level" | "longestStreak"> & { longestStreak: number } }): ProfileOverviewV1 {
   const badgeFacts = { ...input.facts, totalKnown: input.totalKnown, level: input.xp.level, longestStreak: input.facts.longestStreak };
   return { identity: { username: input.username }, primaryStats: { cultureScore: input.cultureScore, level: input.xp.level, currentStreak: input.currentStreak },
     xpProgress: { totalXp: input.xp.totalXp, currentLevelXp: input.xp.currentLevelXp, nextLevelXp: input.xp.nextLevelXp, progress: input.xp.progress },
-    secondaryStats: { known: input.totalKnown, leagueRank: input.leagueRank, friends: input.friends, completedDuels: input.facts.completedDuels, wonDuels: input.facts.wonDuels }, badges: buildProfileBadgesV1(badgeFacts) };
+    secondaryStats: {
+      known: input.totalKnown,
+      expressSessions: input.facts.completedExpressSessions,
+      dailyAverageScore: input.dailyChallenge && input.dailyChallenge.sampleSize > 0 && input.dailyChallenge.averageScore !== null && Number.isFinite(input.dailyChallenge.averageScore)
+        ? input.dailyChallenge.averageScore : null,
+      dailyChallengeSample: input.dailyChallenge ? Math.max(0, Math.trunc(input.dailyChallenge.sampleSize)) : 0,
+      leagueRank: input.leagueRank, friends: input.friends,
+      completedDuels: input.facts.completedDuels, wonDuels: input.facts.wonDuels,
+    }, badges: buildProfileBadgesV1(badgeFacts) };
 }

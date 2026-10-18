@@ -9,12 +9,12 @@ export const PRODUCT_DESTINATIONS_V1 = [
   { href: "/jeu", label: "Accueil", mobileLabel: "Accueil" },
   { href: "/jeu/cerveau", label: "Mon cerveau", mobileLabel: "Cerveau" },
   { href: "/jeu/savoirs", label: "Savoirs", mobileLabel: "Savoirs" },
-  { href: "/jeu/progression", label: "Progression", mobileLabel: "Progression" },
+  { href: "/jeu/profil", label: "Profil", mobileLabel: "Profil" },
   { href: "/jeu/ligue", label: "Ligue" },
   { href: "/jeu/communaute", label: "Social" },
 ] as const;
 
-export const PRODUCT_NAVIGATION_ICONS_V1 = ["home", "brain", "explore", "progress", "trophy", "friends"] as const;
+export const PRODUCT_NAVIGATION_ICONS_V1 = ["home", "brain", "explore", "profile", "trophy", "friends"] as const;
 
 type NavigationMode = "full" | "desktop-only";
 

@@ -4,6 +4,7 @@ import { getCurrentPublicIdentityV1 } from "@/lib/auth/public-identity-v1";
 import { getPlayerProgressionV1 } from "@/lib/progression/player-progression-v1";
 import { getWeeklyLeagueV1 } from "@/lib/gamification/weekly-league-v1";
 import { getFriendsOverviewV1 } from "@/lib/social/friends-v1";
+import { getDailyChallengeHistoryV1 } from "@/lib/daily-challenge/daily-challenge-v1";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { buildProfileOverviewV1, type ProfileBadgeFactsV1 } from "./profile-presentation-v1";
 
@@ -17,14 +18,15 @@ function record(value: unknown): Record<string, unknown> {
 }
 
 /** Private read model for the current authenticated player. Internal IDs stay on the server. */
-export const getProfileV1 = cache(async () => {
+export const getProfileDashboardV12 = cache(async () => {
   const identity = await getCurrentPublicIdentityV1();
   if (!identity) throw new Error("Authentication required for profile");
-  const [progression, achievements, league, friends] = await Promise.all([
+  const [progression, achievements, league, friends, dailyHistory] = await Promise.all([
     getPlayerProgressionV1(),
     createAdminClient().rpc("get_profile_achievement_facts_v1", { p_user_id: identity.userId }),
     getWeeklyLeagueV1().catch(() => null),
     getFriendsOverviewV1().catch(() => null),
+    getDailyChallengeHistoryV1().catch(() => null),
   ]);
   if (achievements.error || !achievements.data) throw new Error("Impossible de lire les statistiques du profil.");
   const raw = record(achievements.data);
@@ -37,12 +39,25 @@ export const getProfileV1 = cache(async () => {
     bestGlobalRating: best !== null && Number.isFinite(best) ? best : null,
     completedDuels: numberFact(raw.completed_duels), wonDuels: numberFact(raw.won_duels),
   };
-  return buildProfileOverviewV1({ username: identity.username, cultureScore: progression.knowledgeRating.rating,
+  // The existing RPC returns up to seven completed daily challenges. Do not
+  // invent a lifetime average or include unfinished sessions.
+  const recentScores = (dailyHistory ?? []).map(row => row.score).filter(score => typeof score === "number" && Number.isFinite(score));
+  const dailyChallenge = {
+    averageScore: recentScores.length ? recentScores.reduce((sum, score) => sum + score, 0) / recentScores.length : null,
+    sampleSize: recentScores.length,
+  };
+  const profile = buildProfileOverviewV1({ username: identity.username, cultureScore: progression.knowledgeRating.rating,
     currentStreak: progression.streak.currentStreak, xp: { ...progression.xp.playerProgress, level: progression.xp.playerProgress.level },
     totalKnown: progression.knowledge.totalKnown,
     leagueRank: league ? league.standings.find(row => row.isCurrentUser)?.rank ?? null : undefined,
     friends: friends?.friends.length ?? null,
+    dailyChallenge,
     facts: { completedExpressSessions: facts.completedExpressSessions, bestGlobalRating: facts.bestGlobalRating,
       completedDuels: facts.completedDuels, wonDuels: facts.wonDuels, longestStreak: facts.longestStreak },
   });
+  return { profile, progression };
 });
+
+// Keep the existing service contract while giving the unified dashboard a
+// single, request-cached progression snapshot (XP, V4 KR and badges agree).
+export const getProfileV1 = cache(async () => (await getProfileDashboardV12()).profile);

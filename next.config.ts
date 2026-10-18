@@ -7,11 +7,16 @@ const nextConfig: NextConfig = {
   cacheComponents: true,
   // Show clean French URLs while preserving the tested internal page tree.
   async redirects() {
-    return PLAYER_ROUTE_ALIASES_V1.map(([legacy, canonical]) => ({
+    return [
+      // Keep old Progression bookmarks and CTA links, but render a single
+      // authenticated dashboard under Profil. No data migration required.
+      { source: "/jeu/progression", destination: "/jeu/profil", permanent: false },
+      ...PLAYER_ROUTE_ALIASES_V1.map(([legacy, canonical]) => ({
       source: legacy + "/:path*",
       destination: canonical + "/:path*",
       permanent: true,
-    }));
+    })),
+    ];
   },
   async rewrites() {
     return PLAYER_ROUTE_ALIASES_V1.map(([legacy, canonical]) => ({

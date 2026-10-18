@@ -822,3 +822,17 @@
     box-shadow: var(--shadow-card), 0 0 20px color-mix(in srgb, var(--domain-color) 20%, transparent);
   }
 }
+
+/* UX V1.2 — one Profile/Progression dashboard, without changing legacy cards. */
+@layer components {
+  .profile-dashboard-v12 .progression-player-hero > *,
+  .profile-dashboard-v12 .rating-history-panel { height: 100%; }
+  .profile-dashboard-v12 .progression-player-hero .player-progress-card {
+    display: flex; flex-direction: column; justify-content: space-between;
+  }
+  .profile-dashboard-v12 [aria-label="Mes statistiques"] > * { min-width: 0; }
+  .profile-dashboard-v12 [data-badge-key] { min-width: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .profile-dashboard-v12 [data-badge-key] { transition: none; }
+}
