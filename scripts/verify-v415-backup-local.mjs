@@ -87,20 +87,41 @@ try{
  // Local Supabase ALREADY provides its managed roles. Do not replay privileged
  // session settings into a managed database; verify the roles exist instead.
  const rolesDump=readFileSync(join(backup,"roles.sql"),"utf8");
- // Permit Supabase's standard CLI login role grant (managed locally), but
- // refuse unexpected custom role definitions or authorization changes.
- if(/\b(?:CREATE|ALTER|DROP)\s+(?:ROLE|USER)\b/i.test(rolesDump))
-   throw Error("roles.sql contains custom role definitions; manual role restore review required.");
- const grants=rolesDump.match(/\bGRANT\s+[^;]+;/gi)||[];
- for(const grant of grants) {
-  if(!/^GRANT\s+"?postgres"?\s+TO\s+"?cli_login_postgres"?\s+/i.test(grant.trim()))
-   throw Error("roles.sql contains a nonstandard role grant; manual review required.");
+ // The role-only CLI dump can include built-in role statements (including
+ // a transient cli_login_postgres role) in addition to SET log_min_messages.
+ // These must NOT be replayed onto a fresh Supabase-managed local stack.
+ // Only recognize a narrow allowlist; any site-specific role is a hard stop.
+ const sourceSql=rolesDump.replace(/^\s*--[^\r\n]*/gm,"");
+ const managedRoleNames=new Set([
+  "postgres","anon","authenticated","service_role","supabase_admin",
+  "supabase_auth_admin","cli_login_postgres","cli_login_postgres_readonly"
+ ]);
+ const statements=sourceSql.split(";").map(x=>x.trim()).filter(Boolean);
+ const mentionedRoleNames=[];
+ for(const stmt of statements) {
+  const roleOperation=stmt.match(/^(?:CREATE|ALTER|DROP)\s+(?:ROLE|USER)\s+"?([a-z0-9_]+)"?/i);
+  if(roleOperation){
+   const name=roleOperation[1].toLowerCase();
+   if(!managedRoleNames.has(name))
+    throw Error("roles.sql names a nonstandard role; cannot verify its restore automatically: "+name);
+   mentionedRoleNames.push(name);
+  }else if(/^GRANT\s+/i.test(stmt)){
+   if(!/^GRANT\s+"?postgres"?\s+TO\s+"?cli_login_postgres"?\b/i.test(stmt))
+    throw Error("roles.sql includes a nonstandard GRANT; manual review required.");
+  }else if(/^(?:REVOKE|DROP)\s+/i.test(stmt)){
+   throw Error("roles.sql includes a privilege/drop statement needing manual review.");
+  }
  }
+ console.log("Role preflight: "+mentionedRoleNames.length+
+  " Supabase-managed role statements identified; they will NOT be replayed.");
+
  const builtIns=postgres("psql",["-X","-A","-t","-w","-v","ON_ERROR_STOP=1",
   "-c","select count(*) from pg_roles where rolname in ('anon','authenticated','service_role','supabase_auth_admin','supabase_admin','postgres')"]);
  if(Number(builtIns.trim())!==6)throw Error("Fresh local Supabase is missing a required built-in role.");
  report.roles={sourceRoleCommands:false,localBuiltInsVerified:true,sourceFilePreserved:true,
-  note:"Local Supabase provides managed roles; skipped pg_dump superuser-only session settings."};
+  managedRoleStatementCount:mentionedRoleNames.length,managedRolesReplayed:false,
+  customRoleParityVerified:false,
+  note:"Fresh local Supabase provides managed roles; CLI role settings are retained in backup but not replayed. This is a critical-data recovery check, not complete role/privilege disaster recovery."};
  save();
  // Restore the parent Auth users BEFORE dependent identities. Neither table
  // needs --disable-triggers in a fresh empty Supabase local stack, avoiding
