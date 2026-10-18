@@ -1,3 +1,6 @@
+"use client";
+
+import { useState } from "react";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { DomainIconV1 } from "@/components/design/domain-icon-v1";
@@ -5,8 +8,8 @@ import { BrainVisualV2 } from "./brain-visual-v2";
 import type { BrainDomainPresentationV1 } from "@/lib/progression/brain-presentation-v1";
 import type { CSSProperties } from "react";
 
-// The visual belongs in the middle again on desktop, while all seven cards
-// remain genuine links. DOM order is stable for keyboard and screen-reader users.
+// Restore the proven card -> lit brain area preview without bringing back
+// redundant dialogs or changing the seven direct domain destinations.
 const ORBIT = [
   { slug: "history", slot: "left-top" },
   { slug: "geography", slot: "left-middle" },
@@ -17,11 +20,37 @@ const ORBIT = [
   { slug: "sport", slot: "bottom" },
 ] as const;
 
-export function BrainExplorerV2({ domains }: { domains: readonly BrainDomainPresentationV1[] }) {
+type ExplorerProps = { domains: readonly BrainDomainPresentationV1[] };
+type ExplorerViewProps = ExplorerProps & {
+  hoveredSlug: string | null;
+  keyboardSlug: string | null;
+  onHover: (slug: string | null) => void;
+  onKeyboardFocus: (slug: string | null) => void;
+};
+
+export function BrainExplorerV2({ domains }: ExplorerProps) {
+  const [hoveredSlug, setHoveredSlug] = useState<string | null>(null);
+  const [keyboardSlug, setKeyboardSlug] = useState<string | null>(null);
+  return <BrainExplorerViewV2
+    domains={domains}
+    hoveredSlug={hoveredSlug}
+    keyboardSlug={keyboardSlug}
+    onHover={setHoveredSlug}
+    onKeyboardFocus={setKeyboardSlug}
+  />;
+}
+
+/** Pure view, also used by regression tests to validate each highlight. */
+export function BrainExplorerViewV2({
+  domains, hoveredSlug, keyboardSlug, onHover, onKeyboardFocus,
+}: ExplorerViewProps) {
   const ordered = ORBIT.flatMap(({ slug, slot }) => {
     const domain = domains.find(item => item.slug === slug);
     return domain ? [{ domain, slot }] : [];
   });
+  // Mouse/hover is temporary; keyboard focus stays highlighted until blur.
+  const activeSlug = hoveredSlug ?? keyboardSlug;
+  const activeDomain = ordered.find(({ domain }) => domain.slug === activeSlug)?.domain ?? null;
 
   return <section className="brain-explorer-v2 space-y-4" aria-label="Explorer les domaines du cerveau">
     <p className="text-center text-sm text-muted-foreground">
@@ -30,7 +59,7 @@ export function BrainExplorerV2({ domains }: { domains: readonly BrainDomainPres
     <nav aria-label="Domaines du cerveau" className="brain-orbit-v11">
       <div className="brain-orbit-center-v11" aria-hidden="true">
         <BrainVisualV2
-          activeSlug={null}
+          activeSlug={activeDomain?.slug ?? null}
           ratings={domains.map(domain => ({ slug: domain.slug, rating: domain.ratingValue }))}
           sizes="(min-width: 1024px) 400px, (min-width: 640px) 200px, 176px"
           priority
@@ -42,8 +71,23 @@ export function BrainExplorerV2({ domains }: { domains: readonly BrainDomainPres
           href={domain.href}
           data-domain={domain.slug}
           data-orbit={slot}
+          data-active={activeDomain?.slug === domain.slug}
           className="brain-control-v2 brain-domain-link-v11 min-w-0 flex h-full min-h-[116px] flex-col items-start gap-1 rounded-card border border-card-border p-3 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
           style={{ "--domain-color": `var(${domain.colorToken})` } as CSSProperties}
+          onPointerEnter={event => {
+            if (event.pointerType === "mouse" || event.pointerType === "pen") onHover(domain.slug);
+          }}
+          onPointerLeave={event => {
+            if (event.pointerType === "mouse" || event.pointerType === "pen") onHover(null);
+          }}
+          onPointerCancel={() => onHover(null)}
+          onFocus={event => {
+            if (event.currentTarget.matches(":focus-visible")) onKeyboardFocus(domain.slug);
+          }}
+          onBlur={() => onKeyboardFocus(null)}
+          onKeyDown={event => {
+            if (event.key === "Escape") { onHover(null); onKeyboardFocus(null); }
+          }}
         >
           <span className="flex w-full items-center justify-between gap-1">
             <DomainIconV1 slug={domain.slug} />
@@ -55,5 +99,8 @@ export function BrainExplorerV2({ domains }: { domains: readonly BrainDomainPres
         </Link>
       ))}
     </nav>
+    <p aria-live="polite" className="sr-only">
+      {activeDomain ? `Aperçu du domaine : ${activeDomain.name}` : "Tous les domaines du cerveau"}
+    </p>
   </section>;
 }

@@ -47,6 +47,13 @@ for (const slot of ["left-top","left-middle","left-bottom","right-top","right-mi
   assert.ok(html.includes(`data-orbit="${slot}"`),`Expected positioned domain ${slot}`);
 }
 assert.equal((html.match(/data-orbit=/g)??[]).length,7,"Exactly seven navigable cards around the brain");
+assert.match(html,/Tous les domaines du cerveau/);
+const interactiveCode=readFileSync("components/brain/brain-explorer-v2.tsx","utf8");
+assert.match(interactiveCode,/onPointerEnter=/);
+assert.match(interactiveCode,/onPointerLeave=/);
+assert.match(interactiveCode,/onFocus=/);
+assert.match(interactiveCode,/onBlur=/);
+assert.match(interactiveCode,/activeSlug=\{activeDomain\?\.slug \?\? null\}/);
 assert.doesNotMatch(html,/<dialog|Tout afficher|Explorer ce domaine|aria-haspopup="dialog"|brain-domain-dialog/);
 assert.doesNotMatch(html,/🧠|mastery|confidence/i);
 assert.match(readFileSync("app/protected/brain/page.tsx","utf8"),/presentBrainDomains/);

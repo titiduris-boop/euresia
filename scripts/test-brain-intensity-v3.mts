@@ -44,7 +44,8 @@ assert.match(global, /--brain-opacity:0\.05/);
 const sportRatings = ratings.map(entry => entry.slug === "sport" ? { ...entry, rating: 230 } : entry);
 const focused = renderToStaticMarkup(React.createElement(BrainVisualV2, { activeSlug: "sport", ratings: sportRatings }));
 const activeSport = focused.match(/data-domain="sport"[^>]*style="[^"]*--brain-opacity:([^;]+)/)?.[1];
-assert.equal(Number(activeSport), brainRatingIntensity(230) * 1.35);
+assert.equal(Number(activeSport), Math.max(0.42, brainRatingIntensity(230) * 1.35),
+  "A temporary spotlight must light even a low-rated domain");
 assert.match(focused, /brain-base-v3[^>]*style="[^"]*opacity:0\.58/);
 const inactiveHistory = focused.match(/data-domain="history"[^>]*--brain-opacity:([^;]+)/)?.[1];
 assert.ok(inactiveHistory);
@@ -65,5 +66,9 @@ for (const file of ["brain-base.webp", ...ratings.map(({ slug }) => `brain-layer
 const css = readFileSync("app/globals.css", "utf8");
 assert.match(css, /prefers-reduced-motion: reduce/);
 assert.match(css, /brain-visual-v3 \.brain-layer-v3/);
-assert.match(readFileSync("components/brain/brain-explorer-v2.tsx", "utf8"), /preview \?\? selected/);
+assert.match(readFileSync("components/brain/brain-explorer-v2.tsx", "utf8"), /hoveredSlug \?\? keyboardSlug/);
+const focusedUnknown = renderToStaticMarkup(React.createElement(BrainVisualV2, { activeSlug: "sport", ratings }));
+const unknownOpacity = focusedUnknown.match(/data-domain="sport"[^>]*--brain-opacity:([^;]+)/)?.[1];
+assert.ok(Number(unknownOpacity) >= 0.42, "Focus must reveal a domain with no score");
+assert.ok(global.includes("--brain-opacity:0.05"), "Ordinary intensity remains untouched outside focus");
 console.log("Brain intensity V3: enhancement-only opacity, visible base, absolute scale, seven layers, focused attenuation and Home fallback PASS");

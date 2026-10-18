@@ -15,3 +15,10 @@ Branche `feat/ux-v11-clarity-home-brain-knowledge` construite sur V4.15 `2cb4cf9
 - Sur mobile/tablette, le cerveau reste compact au-dessus des cartes afin d'éviter les colonnes trop étroites.
 - Les 7 cartes demeurent des liens directs : pas de modale, de clic inactif ou de changement des scores et données.
 - Tests SSR et CSS renforcés pour figer la grille centrale et la navigation au clavier.
+
+## V1.1.2 — Interaction lumineuse restaurée
+
+- Régression reconnue : le passage des boutons/modal aux liens directs avait perdu `preview`/hover, alors que `BrainVisualV2` prenait déjà un `activeSlug`.
+- Restauration sur les sept cartes : survol souris ou stylet = illumination temporaire de la couche du domaine et atténuation des six autres. Sortie = affichage global ; focus clavier = même aperçu, blur/Echap = reset ; toucher = navigation directe, pas de sélection collante.
+- L'effet visuel a un minimum de lisibilité pendant le survol, y compris pour un domaine sans score. L'intensité calculée hors focus demeure inchangée, et le score V4 officiel n'est jamais recalculé par cet effet.
+- Tests de non-régression des sept interactions, des liens, des sept calques, des positions desktop/mobile et des raccourcis clavier dans `scripts/test-brain-hover-v11.mts`, `test-brain-intensity-v3.mts`, `test-brain-design-v1.mts`.

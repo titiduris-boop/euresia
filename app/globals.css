@@ -813,3 +813,12 @@
     }
   }
 }
+
+/* UX V1.1.2 — restored hovered/focused card and corresponding brain spotlight. */
+@layer components {
+  .brain-domain-link-v11[data-active="true"] {
+    border-color: var(--domain-color);
+    background: color-mix(in srgb, var(--domain-color) 12%, var(--deep-surface));
+    box-shadow: var(--shadow-card), 0 0 20px color-mix(in srgb, var(--domain-color) 20%, transparent);
+  }
+}
