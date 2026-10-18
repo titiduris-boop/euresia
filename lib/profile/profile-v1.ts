@@ -50,7 +50,7 @@ export const getProfileDashboardV12 = cache(async () => {
     averageScore: recentScores.length ? recentScores.reduce((sum, score) => sum + score, 0) / recentScores.length : null,
     sampleSize: recentScores.length,
   };
-  const profile = buildProfileOverviewV1({ username: identity.username, cultureScore: progression.knowledgeRating.rating,
+  const profileLegacy = buildProfileOverviewV1({ username: identity.username, cultureScore: progression.knowledgeRating.rating,
     currentStreak: progression.streak.currentStreak, xp: { ...progression.xp.playerProgress, level: progression.xp.playerProgress.level },
     totalKnown: progression.knowledge.totalKnown,
     leagueRank: league ? league.standings.find(row => row.isCurrentUser)?.rank ?? null : undefined,
@@ -59,18 +59,16 @@ export const getProfileDashboardV12 = cache(async () => {
     facts: { completedExpressSessions: facts.completedExpressSessions, bestGlobalRating: facts.bestGlobalRating,
       completedDuels: facts.completedDuels, wonDuels: facts.wonDuels, longestStreak: facts.longestStreak },
   });
-  return {
-    profile:{
-      ...profile,
-      badges:buildProfileBadgesV14({
-        ...facts,
-        completedDailyChallenges:numberFact(dailyRaw.completed_daily_challenges),
-        perfectDailyChallenges:numberFact(dailyRaw.perfect_daily_challenges),
-        dailyCorrectAnswers:numberFact(dailyRaw.daily_correct_answers),
-      }),
-    },
-    progression,
+  const profile = {
+    ...profileLegacy,
+    badges:buildProfileBadgesV14({
+      ...facts,
+      completedDailyChallenges:numberFact(dailyRaw.completed_daily_challenges),
+      perfectDailyChallenges:numberFact(dailyRaw.perfect_daily_challenges),
+      dailyCorrectAnswers:numberFact(dailyRaw.daily_correct_answers),
+    }),
   };
+  return { profile, progression };
 });
 
 // Keep the existing service contract while giving the unified dashboard a

@@ -114,7 +114,7 @@ assert.doesNotMatch(view,/PlayerAlpha.*private.*answer/);
 const legacyHtml=renderToStaticMarkup(React.createElement(YesterdayLeaderboardViewV13,{board:projectYesterdayLeaderboardV13(boardData,date)}));
 assert.doesNotMatch(legacyHtml,/Comment sont départagés les joueurs|<th[^>]*>Durée<\/th>/);
 assert.match(legacyHtml,/Même nombre de bonnes réponses, même rang/);
-const sql=read("supabase/migrations/20261018152000_daily_challenge_timed_badges_v14.sql");
+const sql=read("supabase/migrations/20261018130612_daily_challenge_timed_badges_v14.sql");
 for(const part of [
  /create or replace function public\.get_daily_challenge_yesterday_leaderboard_v1_5/,
  /create or replace function public\.get_profile_daily_badge_facts_v14/,
