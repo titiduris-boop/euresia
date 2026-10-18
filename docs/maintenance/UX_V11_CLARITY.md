@@ -1,0 +1,10 @@
+# Eurésia — UX V1.1 Clarté (18 octobre 2026)
+
+Branche `feat/ux-v11-clarity-home-brain-knowledge` construite sur V4.15 `2cb4cf9`. Aucun changement des règles de scoring, de mission, de révision ni des données Supabase.
+
+- Accueil : « Une nouvelle découverte t'attend », KPI score/niveau/série rééquilibrés (score pleine largeur sur mobile), regroupement de l'accès au Cerveau avec les sept domaines, suppression du doublon visuel, bloc « Reprends ton apprentissage », CTA « Voir mes savoirs » et « Réviser maintenant ».
+- Défi du jour : détails HTML natifs accessibles depuis la médaille obtenue et avant de jouer. Seuils issus de `summarizeExpressGameplayV2` : 7 réponses exactes Or ; 6 Argent ; 4–5 Bronze ; 0–3 aucune. Les points et ex aequo existants ne changent pas. Un départage au temps nécessite une spécification de mesure/équité séparée.
+- Cerveau : titre et description condensés, illustration réduite, chaque domaine devient un vrai lien vers sa page détaillée en un seul clic ; retrait des boutons sans effet perceptible et de la modale de détails redondante. CTA « Explorer mes savoirs » visible en bas.
+- Savoirs : filtres par état et par domaine cumulables par paramètres d'URL, domaines déduits des connaissances effectivement découvertes, état et date de rappel explicitement distingués. Aucun moteur de maîtrise modifié.
+- Tests statiques `scripts/test-ux-v11-clarity.mts` intégrés au prebuild. Les anciens tests UI attendent une mise à jour des assertions de wording/interaction sans changer les tests métier historiques.
+- Production en cours initialement `457eff1` (V0.1). Aucun déploiement en production n'est autorisé par ce simple chantier UX. Prévisualisation via Vercel après build READY.

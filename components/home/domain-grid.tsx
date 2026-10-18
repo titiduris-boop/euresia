@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ArrowUpRight } from "lucide-react";
 import { DomainIconV1 } from "@/components/design/domain-icon-v1";
 import type { CSSProperties } from "react";
 import { getHomeDomainAppearance, presentHomeRating } from "@/lib/progression/home-presentation-v1";
@@ -7,7 +8,11 @@ import type { PlayerProgressionV1 } from "@/lib/progression/player-progression-m
 export function DomainGrid({ domains }: { domains: PlayerProgressionV1["domains"] }) {
   return (
     <section aria-labelledby="domains-title">
-      <h2 id="domains-title" className="mb-3 text-xl lg:text-2xl font-semibold">Mes domaines</h2>
+      <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
+        <div><h2 id="domains-title" className="text-xl font-semibold lg:text-2xl">Explore ton cerveau</h2>
+          <p className="mt-1 text-xs text-muted-foreground sm:text-sm">Sept domaines pour découvrir tes forces.</p></div>
+        <Link href="/jeu/cerveau" className="progression-link min-h-11 shrink-0 gap-1 text-sm">Voir l&apos;ensemble <ArrowUpRight aria-hidden="true" className="size-4" /></Link>
+      </div>
       <ul className="grid grid-cols-2 gap-3 lg:grid-cols-4">
         {domains.map((domain) => {
           const rating = presentHomeRating(domain);

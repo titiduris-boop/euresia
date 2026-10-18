@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight, Check, Medal, Sparkles } from "lucide-react";
+import { ArrowRight, Check, Medal, Sparkles, Info } from "lucide-react";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 
@@ -46,16 +46,31 @@ export function DailyChallengeCardV1({ status = "available", score, medal, embed
 
       {normalizedStatus === "completed" && (
         <div className="daily-challenge-reward flex min-h-14 items-center gap-3 sm:col-start-1 sm:row-start-3" aria-label="Résultat du défi">
-          {rewardMedal && medalTone && (
-            <span className={`daily-challenge-medallion daily-challenge-medallion-${medalTone}`} aria-label={`Médaille ${rewardMedal}`}>
-              <span className="daily-challenge-medallion-face"><Medal className="size-5" strokeWidth={2.25} aria-hidden="true" /></span>
-              <span className="daily-challenge-medallion-label">{rewardMedal}</span>
-            </span>
-          )}
+          <details className="daily-challenge-medal-details min-w-0">
+            <summary className="daily-challenge-medal-trigger flex min-h-11 cursor-pointer items-center gap-2 rounded-lg px-1 focus-visible:outline focus-visible:outline-2 focus-visible:outline-ring" aria-label="Comprendre les conditions des médailles">
+              {rewardMedal && medalTone
+                ? <span className={`daily-challenge-medallion daily-challenge-medallion-${medalTone}`} aria-label={`Médaille ${rewardMedal}`}>
+                    <span className="daily-challenge-medallion-face"><Medal className="size-5" strokeWidth={2.25} aria-hidden="true" /></span>
+                    <span className="daily-challenge-medallion-label">{rewardMedal}</span>
+                  </span>
+                : <span className="text-xs font-semibold">Médailles</span>}
+              <Info className="size-4 shrink-0 text-muted-foreground" aria-hidden="true" />
+            </summary>
+            <p className="daily-challenge-medal-guide mt-2 text-xs leading-relaxed text-muted-foreground">
+              Or : 7 bonnes réponses ; Argent : 6 ; Bronze : 4 ou 5. De 0 à 3 : pas de médaille.
+              Les points dépendent aussi des séries de bonnes réponses. Le classement utilise le nombre de bonnes réponses.
+            </p>
+          </details>
           <span className="daily-challenge-score">{score ?? "—"}<span>pts</span></span>
         </div>
       )}
 
+      {normalizedStatus!=="completed"&&<details className="daily-challenge-medal-details sm:col-start-1">
+        <summary className="inline-flex min-h-11 cursor-pointer items-center gap-2 text-xs font-semibold text-brand-link focus-visible:outline focus-visible:outline-2 focus-visible:outline-ring">
+          <Medal className="size-4" aria-hidden="true"/> Comment gagner une médaille ? <Info className="size-4" aria-hidden="true"/>
+        </summary>
+        <p className="mt-1 text-xs leading-relaxed text-muted-foreground">Or : 7 bonnes réponses ; Argent : 6 ; Bronze : 4 ou 5. De 0 à 3 : pas de médaille.</p>
+      </details>}
       <div className="daily-challenge-actions sm:col-start-2 sm:row-span-3 sm:row-start-1">
         {normalizedStatus === "completed" && (
           <span className="daily-challenge-status-completed">
