@@ -49,7 +49,7 @@ async function ProfileContent() {
           </div>
         </aside>
       )}
-      <ProfileOverviewV1 profile={profile} progression={progression} analysis={<DeepAnalysisCardV1_6 status={analysis.status} />} />
+      <ProfileOverviewV1 profile={profile} progression={progression} analysis={<DeepAnalysisCardV1_6 status={analysis.status} nextEligibleAt={analysis.nextEligibleAt} />} />
     </>
   );
 }

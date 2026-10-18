@@ -20,6 +20,7 @@ import { excludeDiagnosticKnowledgeV1_6, type DiagnosticKnowledgeReferenceV1_6 }
 import { loadUserDiagnosticReservationsV1_6 } from "@/lib/learning/diagnostic-history-exclusions-v1-6";
 import { KNOWLEDGE_EQUIVALENCE_VERSION } from "@/lib/learning/knowledge-equivalence-registry-v1-6";
 import { prepareAnalysisV1_6, DiagnosticUnavailableV1_6, repairDiagnosticCompletionV1_6 } from "@/lib/learning/diagnostic-two-stage-v1-6";
+import { weeklyDeepAnalysisEnabledV17 } from "@/lib/learning/deep-analysis-retake-v17";
 import { contentVersioningEnabledV2, resolveQuestionVersionV2 } from "@/lib/learning/content-version-v2";
 import {loadSelectionCatalogV3,loadActiveReleaseIdV3} from '@/lib/learning/selection-catalog-v3';
 
@@ -720,9 +721,19 @@ export async function POST(request?: Request) {
     if (activeError) throw new DiagnosticUnavailableV1_6('Migration nécessaire');
     if (kind === 'initial' && active && (!active.analysis_kind || active.analysis_kind === 'legacy_initial')) return legacyPOST();
     const expectedRelease=await loadActiveReleaseIdV3(admin);
-    const { data: run, error } = await admin.rpc(expectedRelease?'ensure_diagnostic_run_v3':'ensure_diagnostic_run_v1_6', {
-      p_actor_id: user.id, p_kind: kind,...(expectedRelease?{p_expected_release:expectedRelease}:{}) });
-    if (error || !run) throw new DiagnosticUnavailableV1_6('Analyse indisponible');
+    const retake = kind === "deep" && weeklyDeepAnalysisEnabledV17({
+      flag:process.env.V417_WEEKLY_DEEP_ANALYSIS,vercelEnv:process.env.VERCEL_ENV,
+    });
+    if (retake && !expectedRelease) throw new DiagnosticUnavailableV1_6("Catalogue versionné obligatoire");
+    const rpcName = retake ? "ensure_deep_retake_v1_7"
+      : expectedRelease ? "ensure_diagnostic_run_v3" : "ensure_diagnostic_run_v1_6";
+    const rpcArguments = retake
+      ? {p_actor_id:user.id,p_expected_release:expectedRelease}
+      : {p_actor_id:user.id,p_kind:kind,...(expectedRelease?{p_expected_release:expectedRelease}:{})};
+    const { data: run, error } = await admin.rpc(rpcName,rpcArguments);
+    if (error?.message?.includes("WEEKLY_DEEP_COOLDOWN"))
+      return NextResponse.json({error:"Ton analyse approfondie sera renouvelable sept jours après la précédente.",code:"DEEP_ANALYSIS_COOLDOWN"}, {status:429});
+    if (error || !run) throw new DiagnosticUnavailableV1_6("Analyse indisponible");
     if (run.status === 'completed') return NextResponse.json({ completed: true, resultPath: kind === 'deep' ? '/jeu/profil/analyse/resultat' : '/diagnostic/result' });
     if (run.status !== 'in_progress') throw new DiagnosticUnavailableV1_6('Analyse indisponible');
     return NextResponse.json(await prepareAnalysisV1_6(admin, user.id, run));

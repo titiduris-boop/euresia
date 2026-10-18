@@ -7,7 +7,9 @@ import { redirect } from 'next/navigation';
 async function AnalysisContent() {
   await requirePlayerEntryV1('/jeu/profil/analyse');
   const state = await getDeepAnalysisStateV1_6();
-  if (state.status === 'completed') redirect('/jeu/profil/analyse/resultat');
+  if (state.status === 'completed' || state.status === 'cooldown') redirect('/jeu/profil/analyse/resultat');
+  if (state.status === 'unavailable')
+    return <main className="mx-auto max-w-3xl p-4"><p role="alert">L’analyse est momentanément indisponible. Tes résultats restent conservés.</p></main>;
   const client = await createClient();
   const { data, error } = await client.from('domains').select('id,name').eq('is_active', true).order('sort_order');
   if (error) return <main className="mx-auto max-w-3xl p-4"><p role="alert">Analyse temporairement indisponible. Ta progression reste enregistrée.</p></main>;

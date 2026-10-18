@@ -1,4 +1,5 @@
 import "server-only";
+import { deepRetakeAvailabilityV17, weeklyDeepAnalysisEnabledV17 } from "./deep-analysis-retake-v17";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { createClient } from "@/lib/supabase/server";
 import { loadUserDiagnosticReservationsV1_6 } from "./diagnostic-history-exclusions-v1-6";
@@ -99,11 +100,31 @@ export async function prepareAnalysisV1_6(admin: Admin, userId: string, run: Run
 
 export async function getDeepAnalysisStateV1_6() {
   try {
-    const client=await createClient();const {data:{user},error:authError}=await client.auth.getUser();if(authError||!user)throw new Error('Unauthorized');
-    const {data,error}=await client.from('diagnostic_runs').select('status').eq('user_id',user.id).eq('analysis_kind','deep').maybeSingle();
-    if(error)throw error;
-    return {status:data?.status==='completed'?'completed' as const:data?.status==='in_progress'?'in_progress' as const:data?'unavailable' as const:'not_started' as const};
-  } catch {return {status:'unavailable' as const};}
+    const client = await createClient();
+    const { data: { user }, error: authError } = await client.auth.getUser();
+    if (authError || !user) throw new Error("Unauthorized");
+
+    // The historical single-run index becomes a single-initial index in V1.7.
+    // Read the active run and latest immutable completion independently,
+    // never .maybeSingle() across every deep run.
+    const [active, latest] = await Promise.all([
+      client.from("diagnostic_runs").select("id")
+        .eq("user_id",user.id).eq("analysis_kind","deep").eq("status","in_progress").maybeSingle(),
+      client.from("diagnostic_runs").select("completed_at")
+        .eq("user_id",user.id).eq("analysis_kind","deep").eq("status","completed")
+        .order("completed_at",{ascending:false}).limit(1).maybeSingle(),
+    ]);
+    if (active.error || latest.error) throw new Error("Diagnostic state read failed");
+    if (active.data) return {status:"in_progress" as const,nextEligibleAt:null};
+    if (!latest.data) return {status:"not_started" as const,nextEligibleAt:null};
+    if (!latest.data.completed_at) throw new Error("Incomplete diagnostic history");
+    if (!weeklyDeepAnalysisEnabledV17({flag:process.env.V417_WEEKLY_DEEP_ANALYSIS,vercelEnv:process.env.VERCEL_ENV}))
+      return {status:"completed" as const,nextEligibleAt:null};
+    return deepRetakeAvailabilityV17(latest.data.completed_at);
+  } catch {
+    // Fail closed instead of incorrectly offering a new evaluation.
+    return {status:"unavailable" as const,nextEligibleAt:null};
+  }
 }
 
 export async function getAnalysisResultV1_6(kind:AnalysisKindV1_6) {
