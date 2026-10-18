@@ -1,3 +1,4 @@
+import type { ProfileBadgeCategoryV14, ProfileBadgeViewV14 } from "./badges-v14";
 export const PROFILE_BADGE_DEFINITIONS_V1 = [
   { key: "first-session", title: "Étincelle", asset: "/brand/badges/profile-v1/badge-etincelle.webp", description: "Termine ta première Session Express.", target: 1, unit: "session Express", value: (f: ProfileBadgeFactsV1) => f.completedExpressSessions, progressLabel: (v: number, t: number) => `${v} / ${t} session Express` },
   { key: "knowledge-10", title: "Curieux", asset: "/brand/badges/profile-v1/badge-curieux.webp", description: "Découvre 10 connaissances.", target: 10, unit: "connaissance", value: (f: ProfileBadgeFactsV1) => f.totalKnown, progressLabel: (v: number, t: number) => `${v} / ${t} connaissances` },
@@ -17,14 +18,18 @@ export type ProfileOverviewV1 = {
   primaryStats: { cultureScore: number | null; level: number; currentStreak: number };
   xpProgress: { totalXp: number; currentLevelXp: number; nextLevelXp: number; progress: number };
   secondaryStats: { known: number; expressSessions: number; mastered?: number; dailyAverageScore: number | null; dailyChallengeSample: number; leagueRank: number | null | undefined; friends: number | null; completedDuels: number; wonDuels: number };
-  badges: ReturnType<typeof buildProfileBadgesV1>;
+  badges: ProfileBadgeViewV14[];
 };
 
-export function buildProfileBadgesV1(facts: ProfileBadgeFactsV1) {
+export function buildProfileBadgesV1(facts: ProfileBadgeFactsV1):ProfileBadgeViewV14[] {
   return PROFILE_BADGE_DEFINITIONS_V1.map(definition => {
     const raw = definition.value(facts);
     const value = Math.max(0, raw);
-    return { key: definition.key, title: definition.title, asset: definition.asset, description: definition.description,
+    const key=definition.key;
+    const category:ProfileBadgeCategoryV14=key.startsWith("knowledge-")?"knowledge"
+      :key.startsWith("streak-")?"streak":key.startsWith("level-")?"level"
+      :key.startsWith("duel-")?"duels":"sessions";
+    return { key, title: definition.title, asset: definition.asset, icon:null,category,description: definition.description,
       unlocked: value >= definition.target, value: Math.min(value, definition.target), target: definition.target,
       progress: Math.min(1, Math.max(0, value / definition.target)), progressLabel: definition.progressLabel(Math.min(value, definition.target), definition.target) };
   });

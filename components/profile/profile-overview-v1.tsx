@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, Zap, BookOpen, Flame, Mountain, Swords, Crown, CalendarDays, BadgeCheck, Target } from "lucide-react";
+import { PROFILE_BADGE_CATEGORIES_V14, type ProfileBadgeIconV14 } from "@/lib/profile/badges-v14";
 import { PlayerProgressCard } from "@/components/home/player-progress-card";
 import { GlobalRatingHistory } from "@/components/progression/global-rating-history";
 import { DomainEvolutionList } from "@/components/progression/domain-evolution-list";
@@ -15,10 +16,28 @@ function Metric({ label, value, detail }: { label: string; value: string; detail
   </div>;
 }
 
+const BADGE_GLYPHS_V14={
+  zap:Zap,book:BookOpen,flame:Flame,mountain:Mountain,swords:Swords,crown:Crown,
+  calendar:CalendarDays,check:BadgeCheck,target:Target,
+} satisfies Record<ProfileBadgeIconV14,typeof Zap>;
+const BADGE_COLOR_V14={
+  sessions:"from-violet-500/30 via-indigo-500/15 to-transparent text-violet-300 border-violet-400/35",
+  knowledge:"from-sky-500/30 via-cyan-500/15 to-transparent text-cyan-300 border-sky-400/35",
+  streak:"from-amber-500/30 via-rose-500/15 to-transparent text-amber-300 border-amber-400/35",
+  level:"from-fuchsia-500/30 via-violet-500/15 to-transparent text-fuchsia-300 border-fuchsia-400/35",
+  duels:"from-rose-500/30 via-purple-500/15 to-transparent text-rose-300 border-rose-400/35",
+  daily:"from-emerald-500/30 via-teal-500/15 to-transparent text-emerald-300 border-emerald-400/35",
+} as const;
 function BadgeCard({ badge }: { badge: ProfileOverviewV1["badges"][number] }) {
   return <article data-badge-key={badge.key} data-unlocked={badge.unlocked} className={`flex min-w-0 flex-col rounded-card border p-3 sm:p-4 ${badge.unlocked ? "border-brand-link/50 bg-card shadow-sm" : "border-card-border bg-card"}`}>
     <div className="mx-auto flex aspect-square w-full max-w-32 items-center justify-center">
-      <Image src={badge.asset} alt="" width={128} height={128} className={`size-full object-contain ${badge.unlocked ? "" : "grayscale saturate-0 opacity-35 brightness-75"}`} />
+      {badge.asset
+        ? <Image src={badge.asset} alt="" width={128} height={128}
+            className={`size-full object-contain ${badge.unlocked ? "" : "grayscale saturate-0 opacity-35 brightness-75"}`} />
+        : <div data-badge-category={badge.category} className={`flex size-28 max-w-full flex-col items-center justify-center gap-1 rounded-full border bg-gradient-to-br shadow-inner ${BADGE_COLOR_V14[badge.category]} ${badge.unlocked ? "ring-2 ring-brand-link/30 shadow-glow-brand" : "grayscale opacity-45"}`}>
+            {badge.icon ? (()=>{const Glyph=BADGE_GLYPHS_V14[badge.icon];return <Glyph aria-hidden="true" className="size-11" strokeWidth={1.7}/>;})() : null}
+            <span className="text-xs font-extrabold tabular-nums">{badge.target}</span>
+          </div>}
     </div>
     <div className="mt-2 flex min-h-12 items-start justify-between gap-1">
       <h3 className="text-sm font-semibold leading-snug">{badge.title}</h3>
@@ -44,6 +63,9 @@ export function ProfileOverviewV1({ profile, progression, analysis }: {
   const cultureScore = primaryStats.cultureScore === null ? "—"
     : new Intl.NumberFormat("fr-FR", { maximumFractionDigits: 1 }).format(primaryStats.cultureScore);
   const unlocked = profile.badges.filter(badge => badge.unlocked).length;
+  const categories=PROFILE_BADGE_CATEGORIES_V14.map(category=>({
+    ...category,badges:profile.badges.filter(badge=>badge.category===category.key),
+  })).filter(category=>category.badges.length>0);
   const challengeAverage = secondaryStats.dailyAverageScore === null ? "—"
     : new Intl.NumberFormat("fr-FR", { maximumFractionDigits: 0 }).format(secondaryStats.dailyAverageScore);
 
@@ -124,18 +146,30 @@ export function ProfileOverviewV1({ profile, progression, analysis }: {
       </div>
     </section>
 
-    <section aria-labelledby="profile-badges-title" id="mes-badges">
-      <div className="mb-3 flex items-end justify-between gap-3">
+    <section aria-labelledby="profile-badges-title" id="mes-badges" className="space-y-4">
+      <div className="flex flex-wrap items-end justify-between gap-3">
         <div><h2 id="profile-badges-title" className="text-lg font-semibold">Mes badges</h2>
-          <p className="mt-1 text-xs text-muted-foreground">Découvre aussi ceux qu&apos;il te reste à débloquer.</p>
+          <p className="mt-1 text-xs text-muted-foreground">Débloqués ou à conquérir : tous tes objectifs restent visibles.</p>
         </div>
-        <p className="text-sm font-medium text-muted-foreground tabular-nums">{unlocked} / 10 débloqués</p>
+        <p className="text-sm font-medium text-muted-foreground tabular-nums">{unlocked} / {profile.badges.length} débloqués</p>
       </div>
-      <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 sm:gap-3 xl:grid-cols-5">
-        {profile.badges.map(badge => <BadgeCard key={badge.key} badge={badge} />)}
-      </div>
-      <p className="mt-3 text-xs leading-relaxed text-muted-foreground">
-        Les badges historiques restent acquis. Certains reposent sur des performances enregistrées avec l&apos;ancien barème de score.
+      {profile.badges.length>10 && <nav aria-label="Catégories de badges" className="flex flex-wrap gap-2">
+        {categories.map(category=><a key={category.key} href={`#badges-${category.key}`}
+          className="inline-flex min-h-11 items-center rounded-full border border-card-border bg-card px-3 text-xs font-semibold text-muted-foreground hover:border-brand-link hover:text-foreground focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2">
+          {category.label} <span className="ml-1 tabular-nums">({category.badges.filter(b=>b.unlocked).length}/{category.badges.length})</span>
+        </a>)}
+      </nav>}
+      {categories.map(category=><section key={category.key} id={`badges-${category.key}`} aria-label={category.label} className="space-y-3 scroll-mt-24">
+        {profile.badges.length>10 && <div>
+          <h3 className="font-semibold">{category.label}</h3>
+          <p className="mt-1 text-xs text-muted-foreground">{category.description}</p>
+        </div>}
+        <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 sm:gap-3 xl:grid-cols-5">
+          {category.badges.map(badge=><BadgeCard key={badge.key} badge={badge}/>)}
+        </div>
+      </section>)}
+      <p className="text-xs leading-relaxed text-muted-foreground">
+        Les 10 badges historiques et leurs seuils restent inchangés. Les nouveaux badges utilisent des résultats vérifiés : ils n&apos;attribuent ni XP, ni nouveau score de culture.
       </p>
     </section>
   </main>;
