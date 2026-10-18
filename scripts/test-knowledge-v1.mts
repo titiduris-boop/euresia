@@ -3,6 +3,9 @@ import { readFileSync } from "node:fs";
 import React from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { state } from "./player-progression-test-runtime.mts";
+// This suite uses frozen legacy knowledge fixtures; the independent V3 tests cover the live catalog.
+// Avoid loading the production V3 selection API through this intentionally minimal mock transport.
+process.env.CONTENT_CATALOG_V3 = "0";
 import type { PlayerKnowledgeFactsV1 } from "../lib/progression/player-knowledge-model-v1.ts";
 
 const { buildPlayerKnowledgeV1 } = await import("../lib/progression/player-knowledge-model-v1.ts");
