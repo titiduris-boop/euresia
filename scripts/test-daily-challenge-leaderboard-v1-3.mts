@@ -1,3 +1,5 @@
+// Legacy score-only behavior remains intentionally covered while the V1.4 time tie-break is opt-in.
+process.env.V14_TIMED_DAILY_LEADERBOARD="0";
 import assert from "node:assert/strict";
 import { readFileSync, existsSync } from "node:fs";
 import { registerHooks } from "node:module";
