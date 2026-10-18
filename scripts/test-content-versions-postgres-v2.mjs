@@ -10,6 +10,16 @@ import {assertIsolatedV3Environment,testV3Postgres} from './content/culture-g-v3
 if(process.argv.includes('--v3-staging'))assertIsolatedV3Environment();
 const exec=promisify(execFile),name=`euresia-versions-pg-${process.pid}`;
 const migration='20261013080035_interaction_catalog_versions_v2.sql';
+// The V2 harness validates a historical pre-V2 database and its upgrade,
+// so newer V4 migrations must be replayed only AFTER the V2 upgrade.
+// All phases use isolated PostgreSQL databases; no production connection.
+const migrationFiles=readdirSync('supabase/migrations')
+ .filter(f=>f.endsWith('.sql')&&!f.includes('deduplicate_bastille')).sort();
+assert.equal(migrationFiles.filter(f=>f===migration).length,1,'V2 migration must exist exactly once');
+const beforeVersioning=migrationFiles.filter(f=>f<migration);
+const afterVersioning=migrationFiles.filter(f=>f>migration);
+assert.ok(afterVersioning.includes('20261017201952_v411_atomic_presentation_shadow.sql'),
+ 'V4.11 must run after V2; never silently omit release migrations');
 const native=process.argv.includes('--native');
 const nativeBin=resolve('.editorial-backups/pg-portable/pgsql/bin');
 const nativeData=resolve('.editorial-backups/pg-test-'+process.pid);
@@ -53,7 +63,7 @@ try {
   create table auth.users(id uuid primary key,created_at timestamptz not null default now());create function auth.uid() returns uuid language sql as $$select null::uuid$$;
   grant usage on schema public,auth to service_role,authenticated;`);
  const args=['exec',name,'psql','-U','postgres','-v','ON_ERROR_STOP=1'];
- for(const file of readdirSync('supabase/migrations').filter(f=>f.endsWith('.sql')&&!f.includes('deduplicate_bastille')&&f!==migration).sort())args.push('-f','/workspace/supabase/migrations/'+file);
+ for(const file of beforeVersioning)args.push('-f','/workspace/supabase/migrations/'+file);
  await docker(args);
  await sql(`insert into auth.users(id) select ('81000000-0000-4000-8000-'||lpad(n::text,12,'0'))::uuid from generate_series(1,22)n;
   insert into mission_runs(user_id,mission_id) select id,'77777777-7777-4777-8777-777777777777' from auth.users where id<=${actor(18)};
@@ -186,6 +196,41 @@ try {
   assert.equal(await sql(snapshot,'restored_versioned'),await sql(snapshot),`Exact native restore: ${table}`);
  }
  if(process.argv.includes('--v3-staging'))await testV3Postgres({sql,docker,name,native,nativeData});
+ // Replay every subsequent production migration on the independently
+ // restored VERSIONED database, not the pre-V2 historical snapshot.
+ // No migration is skipped:  pre-V2 -> V2 -> post-V2 chronological order.
+ const releaseDb='restored_versioned';
+ const postCounts=`select jsonb_build_object('attempts',(select count(*) from public.attempts),
+  'mission_runs',(select count(*) from public.mission_runs),
+  'interaction_versions',(select count(*) from public.interaction_versions_v2),
+  'question_presentations',(select count(*) from public.question_presentations_v2),
+  'daily_runs',(select count(*) from public.daily_challenge_runs_v1))`;
+ const beforePost=await sql(postCounts,releaseDb);
+ const postArgs=['exec',name,'psql','-U','postgres','-d',releaseDb,'-v','ON_ERROR_STOP=1'];
+ for(const file of afterVersioning)postArgs.push('-f','/workspace/supabase/migrations/'+file);
+ await docker(postArgs);
+ assert.equal(await sql(postCounts,releaseDb),beforePost,
+  'Post-V2 migrations must not erase or duplicate historical fixture rows');
+ for(const rel of ['v411_mission_presentations','v411_shadow_attempt_events','v414_pilot_invites']){
+  assert.equal(await sql(`select to_regclass('public.${rel}') is not null`,releaseDb),'t',
+   'Expected real post-V2 migration object: '+rel);
+ }
+ for(const signature of [
+  'public.v411_issue_presentations(uuid,uuid,jsonb)',
+  'public.v414_cohort_report()',
+  'public.ensure_deep_retake_v1_7(uuid,text)',
+  'public.get_daily_challenge_yesterday_leaderboard_v1_5(uuid)',
+  'public.get_profile_daily_badge_facts_v14(uuid)'
+ ]){
+  assert.equal(await sql(`select to_regprocedure('${signature}') is not null`,releaseDb),'t',
+   'Missing post-V2 RPC: '+signature);
+  assert.equal(await sql(`select has_function_privilege('anon',to_regprocedure('${signature}'),'EXECUTE')`,releaseDb),'f',
+   'Privileged RPC callable by anonymous browser: '+signature);
+  assert.equal(await sql(`select has_function_privilege('service_role',to_regprocedure('${signature}'),'EXECUTE')`,releaseDb),'t',
+   'Privileged RPC inaccessible to server: '+signature);
+ }
+ console.log('PASS full ordered local migrations: '+beforeVersioning.length+' pre-V2, V2, '+afterVersioning.length+
+  ' post-V2 including V4.11/V4.12/V4.14/V1.7/UX V1.4, verified private RPCs and stable row counts.');
  await sql(`update interactions set prompt='Unexpected edit' where id='${q}'`);
  await assert.rejects(role(`select activate_content_release_v2('test-v2','legacy-v1')`),/Unexpected concurrent editorial change/);
  // Optional real coherent editorial snapshot: never uploaded to CI or Git.
@@ -201,7 +246,7 @@ try {
   await docker(['exec',name,'createdb','-U','postgres',db]);
   await sql('create schema auth;create table auth.users(id uuid primary key,created_at timestamptz not null default now());create function auth.uid() returns uuid language sql as $$select null::uuid$$;grant usage on schema public,auth to service_role,authenticated;',db);
   const restoreSchema=['exec',name,'psql','-U','postgres','-d',db,'-v','ON_ERROR_STOP=1'];
-  for(const file of readdirSync('supabase/migrations').filter(f=>f.endsWith('.sql')&&!f.includes('deduplicate_bastille')&&f!==migration).sort())restoreSchema.push('-f','/workspace/supabase/migrations/'+file);
+  for(const file of beforeVersioning)restoreSchema.push('-f','/workspace/supabase/migrations/'+file);
   await docker(restoreSchema);
   await sql('truncate public.domains cascade;',db); // Isolated empty schema only.
   const tables=['domains','themes','chapters','knowledge_nodes','knowledge_node_sources','interactions','interaction_solutions','missions','mission_steps'];
