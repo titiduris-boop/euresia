@@ -10,7 +10,7 @@ const original=structuredClone(profile);
 for(const [status,label,cta,path] of [
  ['not_started','À réaliser','Lancer','/jeu/profil/analyse'],
  ['in_progress','En cours','Reprendre','/jeu/profil/analyse'],
- ['completed','Terminée','Voir les résultats','/jeu/profil/analyse/resultat'],
+ ['completed','Terminée','Voir mon dernier résultat','/jeu/profil/analyse/resultat'],
  ['unavailable','Indisponible',null,null],
 ] as const){
  const card=React.createElement(DeepAnalysisCardV1_6,{status});

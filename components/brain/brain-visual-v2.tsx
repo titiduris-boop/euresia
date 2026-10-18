@@ -10,6 +10,10 @@ const LAYER_FILES: Record<(typeof DOMAIN_SLUGS)[number], string> = {
 const DIM_FACTOR = 0.72;
 const ACTIVE_DIM_FACTOR = 0.08;
 const ACTIVE_BOOST = 1.35;
+// Hover/focus is a temporary visual spotlight, NOT a change to the rating.
+// Keep unobserved/low-score domains visibly discoverable while focused.
+const FOCUSED_PREVIEW_MIN_OPACITY = 0.42;
+const FOCUSED_PREVIEW_MIN_GLOW = 0.3;
 const BASE_OPACITY = 0.85;
 const ACTIVE_BASE_OPACITY = 0.58;
 
@@ -33,16 +37,17 @@ export function BrainVisualV2({ activeSlug, ratings, priority = false, sizes = "
       const isActive = activeSlug === slug;
       const isFocused = activeSlug !== null;
       const opacity = isFocused
-        ? intensity * (isActive ? ACTIVE_BOOST : ACTIVE_DIM_FACTOR)
+        ? (isActive ? Math.max(FOCUSED_PREVIEW_MIN_OPACITY, intensity * ACTIVE_BOOST) : intensity * ACTIVE_DIM_FACTOR)
         : intensity;
+      const glowStrength = isActive ? Math.max(FOCUSED_PREVIEW_MIN_GLOW, intensity) : intensity;
       return <Image key={slug} src={`/brand/brain/layers/brain-layer-${LAYER_FILES[slug]}.webp`} alt="" width={1254} height={1254} sizes={sizes}
         loading={priority ? "eager" : "lazy"} className="brain-image-v2 brain-layer-v3" data-domain={slug}
         style={{ "--brain-intensity": intensity, "--brain-opacity": opacity,
           "--brain-dim-factor": isFocused && !isActive ? ACTIVE_DIM_FACTOR : DIM_FACTOR,
           "--brain-saturation": 1 + intensity * (isActive ? 0.65 : 0.45),
           "--brain-brightness": 1 + intensity * (isActive ? 0.4 : 0.25),
-          "--brain-glow-blur": `${intensity * (isActive ? 14 : 10)}px`,
-          "--brain-glow-alpha": intensity * (isActive ? 0.28 : 0.18) } as React.CSSProperties} />;
+          "--brain-glow-blur": `${glowStrength * (isActive ? 14 : 10)}px`,
+          "--brain-glow-alpha": glowStrength * (isActive ? 0.28 : 0.18) } as React.CSSProperties} />;
     })}
   </div>;
 }

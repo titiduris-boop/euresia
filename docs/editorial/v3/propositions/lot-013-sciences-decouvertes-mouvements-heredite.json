@@ -1,0 +1,2002 @@
+{
+  "schema_version": "v3-editorial-batch-1",
+  "status": "EDITORIAL_DRAFT_NOT_FOR_IMPORT",
+  "source_release": "culture-g-v2-f67f6a8af8591ee4",
+  "entries": [
+    {
+      "domain": "Sciences",
+      "node_slug": "energie-puissance-difference",
+      "interaction_slug": "energie-puissance-difference-qcm",
+      "interaction_id": "ea33037d-3d42-47d8-9e38-9752c43bd3ee",
+      "base": {
+        "prompt": "Un appareil porte l’indication « 1 000 W ». Que signifie le W, l’unité de puissance ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Watt"
+            },
+            {
+              "id": "b",
+              "label": "Joule"
+            },
+            {
+              "id": "c",
+              "label": "Newton"
+            },
+            {
+              "id": "d",
+              "label": "Kelvin"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Watt. La puissance indique à quel rythme l’appareil reçoit ou transfère de l’énergie."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "A",
+      "rationale": "Lecture d’une étiquette quotidienne, sans formule à réciter.",
+      "difficulty_rationale": "Repère connu ou observation quotidienne, sans prérequis.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Sur un appareil électrique, que signifie le W de l’indication « 1 000 W » ?",
+        "difficulty": 1,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Watt"
+            },
+            {
+              "id": "b",
+              "label": "Joule"
+            },
+            {
+              "id": "c",
+              "label": "Newton"
+            },
+            {
+              "id": "d",
+              "label": "Kelvin"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Watt. Cette unité mesure la puissance, c’est-à-dire un rythme de transfert d’énergie."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://openstax.org/books/physics/pages/9-1-work-power-and-the-work-energy-theorem",
+          "claim": "Puissance et unité watt.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre unités SI ; joule mesure énergie, newton force, kelvin température."
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "energie-puissance-difference",
+      "interaction_slug": "energie-puissance-difference-vrai-faux",
+      "interaction_id": "cea62954-42b1-48ce-87a6-b1ab1b2488eb",
+      "base": {
+        "prompt": "Une puissance d’un watt correspond à un transfert d’un joule chaque seconde.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le watt mesure un rythme de transfert d’énergie, pas une quantité d’énergie accumulée."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "A",
+      "rationale": "Garder la distinction entre quantité et débit avec une relation simple.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Une puissance d’un watt correspond à un transfert d’un joule par seconde.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le watt indique un rythme ; le joule indique une quantité d’énergie."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://openstax.org/books/physics/pages/9-1-work-power-and-the-work-energy-theorem",
+          "claim": "Watt égal joule par seconde.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "energie-puissance-difference",
+      "interaction_slug": "energie-puissance-difference-reponse-courte",
+      "interaction_id": "a52626a6-1899-4244-9796-a5108edb9188",
+      "base": {
+        "prompt": "Quelle unité d’énergie du Système international porte le nom d’un physicien britannique et s’abrège J ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Joule",
+            "Le joule",
+            "J",
+            "joule",
+            "le joule",
+            "joules",
+            "des joules"
+          ],
+          "answer_kind": "unit"
+        },
+        "explanation": "Le joule. Il sert à mesurer l’énergie, alors que le watt mesure la puissance."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "A",
+      "rationale": "Conserver l’unité utile et tester nom et symbole avec le correcteur réel.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quelle unité d’énergie du Système international porte le symbole J ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "joule",
+            "Joule",
+            "le joule",
+            "Le joule",
+            "joules",
+            "J"
+          ],
+          "answer_kind": "unit"
+        },
+        "explanation": "Le joule. Une énergie et une puissance sont deux grandeurs différentes, mesurées respectivement en joules et en watts."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://openstax.org/books/physics/pages/9-1-work-power-and-the-work-energy-theorem",
+          "claim": "Unité SI d’énergie joule.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "joule",
+          "Joule",
+          "J"
+        ],
+        "reject": [
+          "watt",
+          "W",
+          "newton"
+        ]
+      }
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "entropie-seconde-loi-thermodynamique",
+      "interaction_slug": "entropie-seconde-loi-qcm",
+      "interaction_id": "dcadc092-f3b7-4c40-8174-f4495b0bd94f",
+      "base": {
+        "prompt": "Un système est isolé : il n’échange ni matière ni énergie avec l’extérieur. Selon le deuxième principe, que peut faire son entropie totale ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Augmenter ou rester constante"
+            },
+            {
+              "id": "b",
+              "label": "Diminuer au cours de toute transformation"
+            },
+            {
+              "id": "c",
+              "label": "Revenir à zéro après chaque transformation"
+            },
+            {
+              "id": "d",
+              "label": "Suivre uniquement les variations de température"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Augmenter ou rester constante. Elle augmente lors d’une transformation irréversible ; elle reste constante dans la limite réversible idéale."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "C",
+      "rationale": "Préserver le résultat exigeant et la condition d’isolement, sans définir entropie comme simple désordre.",
+      "difficulty_rationale": "Loi thermodynamique avancée avec hypothèses explicites et distinction irréversible/réversible ; niveau Expert à éprouver en bêta.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Un système n’échange ni matière ni énergie avec l’extérieur. Selon le deuxième principe, que peut faire son entropie totale ?",
+        "difficulty": 5,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Augmenter ou rester constante"
+            },
+            {
+              "id": "b",
+              "label": "Diminuer à chaque transformation"
+            },
+            {
+              "id": "c",
+              "label": "Revenir automatiquement à zéro"
+            },
+            {
+              "id": "d",
+              "label": "Dépendre uniquement de sa température"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Augmenter ou rester constante. Elle augmente lors d’une transformation irréversible ; la limite réversible idéale conserve l’entropie totale."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://openstax.org/books/physics/pages/12-3-second-law-of-thermodynamics-entropy",
+          "claim": "Deuxième principe et bilan total d’entropie.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Diminution systématique, remise à zéro et température seule ne respectent pas ce bilan."
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "entropie-seconde-loi-thermodynamique",
+      "interaction_slug": "entropie-locale-vf",
+      "interaction_id": "122bd61a-d762-4bef-aab0-89ce3890c1f2",
+      "base": {
+        "prompt": "Le deuxième principe interdit à l’entropie de diminuer dans une partie du monde, même si elle augmente davantage ailleurs.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Il faut considérer le bilan total : une diminution locale peut être compensée par une augmentation plus grande dans l’environnement."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "C",
+      "rationale": "Préserver local/global, nuance essentielle souvent perdue dans les vulgarisations.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "L’entropie d’une partie d’un système peut diminuer si l’augmentation ailleurs compense cette baisse dans le bilan total.",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le deuxième principe concerne le bilan total d’un système isolé ; une baisse locale ne le contredit pas forcément."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://openstax.org/books/physics/pages/12-3-second-law-of-thermodynamics-entropy",
+          "claim": "Une diminution locale peut être compensée par une hausse plus grande dans l’environnement.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "entropie-seconde-loi-thermodynamique",
+      "interaction_slug": "entropie-chaleur-short",
+      "interaction_id": "65e38993-ea0f-457b-92ad-b22b735bd4d9",
+      "base": {
+        "prompt": "Sans apport de travail, la chaleur passe spontanément d’un objet chaud vers un objet plus… ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "froid",
+            "plus froid",
+            "corps froid",
+            "un corps plus froid",
+            "un objet plus froid"
+          ]
+        },
+        "explanation": "Froid. Une tasse chaude réchauffe son environnement ; un réfrigérateur doit recevoir du travail pour déplacer la chaleur dans l’autre sens."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "A",
+      "rationale": "Un phénomène vécu complète les deux questions théoriques ; ne pas imposer un calcul d’entropie.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Sans dispositif extérieur, une tasse chaude transfère spontanément de l’énergie par chaleur vers un objet plus chaud ou plus froid ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "froid",
+            "plus froid",
+            "un objet plus froid",
+            "l’objet plus froid",
+            "vers le plus froid"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Plus froid. Pour faire passer de la chaleur dans l’autre sens, un réfrigérateur reçoit de l’énergie de l’extérieur."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://openstax.org/books/physics/pages/12-3-second-law-of-thermodynamics-entropy",
+          "claim": "Transfert spontané du chaud vers le froid et travail des réfrigérateurs.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "plus froid",
+          "froid",
+          "un objet plus froid"
+        ],
+        "reject": [
+          "plus chaud",
+          "chaud",
+          "à la même température"
+        ]
+      }
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "galilee-lunette-astronomique",
+      "interaction_slug": "galilee-observations",
+      "interaction_id": "ac6b46e9-cb0e-468b-95dc-b8a8682ab064",
+      "base": {
+        "prompt": "Qu’a vu Galilée autour de Jupiter, montrant que des astres pouvaient tourner autour d’un autre centre que la Terre ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Des satellites de Jupiter"
+            },
+            {
+              "id": "b",
+              "label": "Les anneaux de Neptune"
+            },
+            {
+              "id": "c",
+              "label": "Les détails de la surface de Mars"
+            },
+            {
+              "id": "d",
+              "label": "Des planètes autour d’une autre étoile"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Des satellites de Jupiter. Il observe les quatre grandes lunes aujourd’hui appelées satellites galiléens."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "A",
+      "rationale": "Garder la découverte et sa portée ; ne pas prétendre preuve unique de tout l’héliocentrisme.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Qu’observe Galilée autour de Jupiter, montrant que tout ne tourne pas autour de la Terre ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Quatre satellites"
+            },
+            {
+              "id": "b",
+              "label": "Les anneaux de Neptune"
+            },
+            {
+              "id": "c",
+              "label": "Des planètes autour d’une autre étoile"
+            },
+            {
+              "id": "d",
+              "label": "Des continents à la surface de Mars"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Quatre satellites de Jupiter. Leur mouvement montre qu’un autre astre peut être le centre d’orbites."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://galileo.library.rice.edu/sci/instruments/telescope.html",
+          "claim": "Observations des quatre satellites de Jupiter.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Autres observations astronomiques hors portée de ses instruments ou d’une autre planète."
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "galilee-lunette-astronomique",
+      "interaction_slug": "galilee-invention-lunette",
+      "interaction_id": "0dd6a01f-f349-47c3-88e3-507d5ad52d58",
+      "base": {
+        "prompt": "La toute première lunette d’observation a été inventée par Galilée.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Des lunettes apparaissent aux Pays-Bas avant qu’il ne perfectionne l’instrument pour ses observations."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "A",
+      "rationale": "Distinguer invention et amélioration, sans attribuer une priorité individuelle contestée.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Galilée a inventé la toute première lunette d’observation.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. L’instrument apparaît aux Pays-Bas avant qu’il ne le perfectionne et ne l’utilise pour ses observations astronomiques."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://galileo.library.rice.edu/sci/instruments/telescope.html",
+          "claim": "Origine néerlandaise de la lunette et travaux de Galilée.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "genes-alleles-heredite",
+      "interaction_slug": "genes-alleles-heredite-qcm",
+      "interaction_id": "85214c29-5c3d-4189-999d-7f99778dbe77",
+      "base": {
+        "prompt": "Deux personnes possèdent le même gène, mais des versions différentes de ce gène. Quel mot désigne chacune de ces versions ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Un organite"
+            },
+            {
+              "id": "b",
+              "label": "Un tissu"
+            },
+            {
+              "id": "c",
+              "label": "Un allèle"
+            },
+            {
+              "id": "d",
+              "label": "Une espèce"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Un allèle. Deux allèles d’un même gène peuvent présenter des différences dans leur séquence d’ADN."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "B",
+      "rationale": "Remplacer espèce par chromosome, distracteur génétique plus plausible.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quel terme désigne une version particulière d’un même gène ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Un organite"
+            },
+            {
+              "id": "b",
+              "label": "Un chromosome entier"
+            },
+            {
+              "id": "c",
+              "label": "Un allèle"
+            },
+            {
+              "id": "d",
+              "label": "Un tissu"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Un allèle. Deux versions d’un gène peuvent différer par leur séquence d’ADN."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.genome.gov/genetics-glossary/Allele",
+          "claim": "Définition d’un allèle comme version d’une séquence.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Organite et tissu sont d’autres niveaux d’organisation ; chromosome entier porte de nombreux gènes."
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "genes-alleles-heredite",
+      "interaction_slug": "genes-alleles-heredite-vrai-faux",
+      "interaction_id": "ec9e8fcb-881a-468f-af30-3b389e64dfec",
+      "base": {
+        "prompt": "La taille d’une personne dépend de nombreux gènes et aussi de son environnement.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Beaucoup de caractères associent plusieurs influences génétiques à des facteurs comme la nutrition."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "A",
+      "rationale": "Garder un trait familier et éviter le modèle un gène=un caractère.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "La taille humaine dépend de nombreux gènes et peut aussi être influencée par l’environnement.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Des facteurs comme la nutrition interviennent avec les influences génétiques."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.genome.gov/genetics-glossary/Polygenic-Trait",
+          "claim": "Taille comme trait polygénique et influences environnementales.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "genes-alleles-heredite",
+      "interaction_slug": "genes-alleles-heredite-reponse-courte",
+      "interaction_id": "ee513586-a8de-462d-8037-6213ac425722",
+      "base": {
+        "prompt": "Pour certains groupes sanguins, on parle des versions A, B et O d’un même gène. Quel terme scientifique désigne ces versions ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Allèle",
+            "Allèles",
+            "un allèle",
+            "les allèles",
+            "des allèles",
+            "l’allèle"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Des allèles. Ils peuvent être transmis des parents aux enfants et contribuer à leurs caractères."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "C",
+      "rationale": "Une application réelle et contextualisée remplace allèles déjà demandé.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Chez une personne de groupe sanguin AB, les versions A et B s’expriment toutes les deux. Quel nom porte ce mode d’expression ?",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "codominance",
+            "la codominance",
+            "co-dominance"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "La codominance. Les deux allèles s’expriment, sans que l’un masque l’autre."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.genome.gov/genetics-glossary/Codominance",
+          "claim": "Groupe AB : expression simultanée des allèles A et B.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "codominance",
+          "co-dominance"
+        ],
+        "reject": [
+          "dominance complète",
+          "récessivité",
+          "mutation"
+        ]
+      }
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "lois-newton-mouvement",
+      "interaction_slug": "lois-newton-mouvement-qcm",
+      "interaction_id": "6276d11c-dc94-4c31-9059-461a526e7040",
+      "base": {
+        "prompt": "Quel savant a formulé les trois lois classiques qui relient les forces au mouvement des objets ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Albert Einstein"
+            },
+            {
+              "id": "b",
+              "label": "Galilée"
+            },
+            {
+              "id": "c",
+              "label": "Johannes Kepler"
+            },
+            {
+              "id": "d",
+              "label": "Isaac Newton"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "Isaac Newton. Ces lois permettent de décrire de nombreux mouvements à notre échelle."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "A",
+      "rationale": "Conserver un repère historique et quatre physiciens/astronomes plausibles.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quel savant a formulé les trois lois classiques reliant les forces aux mouvements ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Albert Einstein"
+            },
+            {
+              "id": "b",
+              "label": "Galilée"
+            },
+            {
+              "id": "c",
+              "label": "Johannes Kepler"
+            },
+            {
+              "id": "d",
+              "label": "Isaac Newton"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "Isaac Newton. Ses lois décrivent de nombreux mouvements à notre échelle, dans les conditions de la mécanique classique."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/newtons-laws-of-motion/",
+          "claim": "Trois lois de Newton.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre savants liés aux mouvements ; Newton est l’auteur des trois lois nommées."
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "lois-newton-mouvement",
+      "interaction_slug": "lois-newton-mouvement-vrai-faux",
+      "interaction_id": "3bb8aeaf-3629-4418-97ae-bb20c1e27e3c",
+      "base": {
+        "prompt": "Si les forces sur un objet se compensent, il peut continuer à avancer en ligne droite à vitesse constante.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Dans un référentiel inertiel, aucune force résultante n’est nécessaire pour maintenir ce mouvement."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "C",
+      "rationale": "Garder la condition de référentiel et distinguer mouvement et accélération.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Dans un référentiel inertiel, un objet peut avancer en ligne droite à vitesse constante lorsque les forces se compensent.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Une force résultante n’est pas nécessaire pour entretenir ce mouvement ; elle est nécessaire pour modifier sa vitesse vectorielle."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/newtons-laws-of-motion/",
+          "claim": "Première loi, force résultante nulle et mouvement uniforme.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "lois-newton-mouvement",
+      "interaction_slug": "lois-newton-mouvement-reponse-courte",
+      "interaction_id": "b9a585f8-ac6c-4ac5-8eec-aa8febbf6ec6",
+      "base": {
+        "prompt": "Quel savant anglais a formulé la loi de gravitation universelle, qui relie notamment la chute des objets au mouvement des astres ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Isaac Newton",
+            "Newton",
+            "sir Isaac Newton"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Isaac Newton. Ses travaux réunissent la description des mouvements terrestres et célestes dans un même cadre."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "B",
+      "rationale": "Remplacer Newton déjà demandé par une expérience humaine ; éviter de dire que les forces s’annulent sur le même objet.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Un nageur pousse l’eau vers l’arrière et l’eau le pousse vers l’avant. Quel principe de Newton illustre cette interaction ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "action-réaction",
+            "action réaction",
+            "principe d’action-réaction",
+            "le principe d’action-réaction",
+            "troisième loi de Newton",
+            "la troisième loi de Newton",
+            "3e loi de Newton"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Le principe d’action-réaction. Les deux forces sont opposées et s’exercent sur des objets différents : l’eau et le nageur."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/newtons-laws-of-motion/",
+          "claim": "Troisième loi : forces réciproques égales et opposées sur deux objets.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "action-réaction",
+          "troisième loi de Newton"
+        ],
+        "reject": [
+          "inertie",
+          "gravitation",
+          "deuxième loi de Newton"
+        ]
+      }
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "lumiere-refraction-reflexion",
+      "interaction_slug": "lumiere-refraction-reflexion-qcm",
+      "interaction_id": "fef5ce79-e32c-41ff-8977-b2fb3a599be1",
+      "base": {
+        "prompt": "Quel phénomène permet à un miroir de nous renvoyer notre image ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La réflexion"
+            },
+            {
+              "id": "b",
+              "label": "La réfraction"
+            },
+            {
+              "id": "c",
+              "label": "L’absorption"
+            },
+            {
+              "id": "d",
+              "label": "L’émission"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "La réflexion. La lumière repart de la surface du miroir vers nos yeux."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "A",
+      "rationale": "Un phénomène quotidien et quatre interactions optiques.",
+      "difficulty_rationale": "Repère connu ou observation quotidienne, sans prérequis.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quel phénomène permet à un miroir de renvoyer la lumière vers nos yeux ?",
+        "difficulty": 1,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La réflexion"
+            },
+            {
+              "id": "b",
+              "label": "La réfraction"
+            },
+            {
+              "id": "c",
+              "label": "L’absorption"
+            },
+            {
+              "id": "d",
+              "label": "L’émission"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "La réflexion. La lumière repart de la surface du miroir au lieu de simplement la traverser."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://openstax.org/books/physics/pages/16-2-refraction",
+          "claim": "Réflexion de la lumière, distincte de réfraction.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Réfraction change la direction lors du passage, absorption retire de la lumière, émission en produit."
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "lumiere-refraction-reflexion",
+      "interaction_slug": "lumiere-refraction-reflexion-reponse-courte",
+      "interaction_id": "f768592b-3bd0-469a-ad12-6f5d0a3c9bce",
+      "base": {
+        "prompt": "Dans une fibre optique, quel phénomène peut être « total interne » et renvoyer la lumière vers l’intérieur de la fibre ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Réflexion",
+            "la réflexion",
+            "réflexion totale interne",
+            "la réflexion totale interne",
+            "réflexion totale"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "La réflexion. La réflexion totale interne permet de guider la lumière dans certaines conditions."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "C",
+      "rationale": "Viser le mécanisme précis qui guide la lumière plutôt que réflexion déjà donné par le miroir.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Dans une fibre optique, un rayon peut être entièrement renvoyé à l’intérieur au-delà d’un angle limite. Comment s’appelle ce phénomène ?",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "réflexion totale interne",
+            "la réflexion totale interne",
+            "réflexion totale",
+            "la réflexion totale"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "La réflexion totale interne. Elle exige notamment un passage vers un milieu d’indice plus faible et un angle d’incidence suffisant."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://openstax.org/books/physics/pages/16-2-refraction",
+          "claim": "Angle critique, indices et guidage dans les fibres.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Réflexion seule est trop générale pour la cible totale/interne ; revue humaine des variantes requise."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "réflexion totale interne",
+          "réflexion totale"
+        ],
+        "reject": [
+          "réfraction",
+          "diffraction",
+          "absorption"
+        ]
+      }
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "mercure-planete-plus-proche-soleil",
+      "interaction_slug": "mercure-planete-plus-proche-soleil-vf",
+      "interaction_id": "5e0473d4-7490-4b26-af58-c5026623da9f",
+      "base": {
+        "prompt": "Mercure est la planète la plus chaude, puisqu’elle est la plus proche du Soleil.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Vénus est plus chaude en raison de son atmosphère dense et de son puissant effet de serre."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "A",
+      "rationale": "Conserver une idée reçue et distinguer distance et température.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Mercure est la planète la plus chaude parce qu’elle est la plus proche du Soleil.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Vénus est plus chaude, notamment grâce à son atmosphère dense et à son puissant effet de serre."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://science.nasa.gov/mercury/facts/",
+          "claim": "Mercure n’est pas la plus chaude ; Vénus a une atmosphère dense.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "mercure-planete-plus-proche-soleil",
+      "interaction_slug": "mercure-planete-plus-proche-soleil-short",
+      "interaction_id": "df3e9b66-9e96-40b5-9bf9-c0a0a33b8c0b",
+      "base": {
+        "prompt": "En combien de jours terrestres environ Mercure fait-elle le tour du Soleil ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "88",
+            "88 jours",
+            "88 jours terrestres",
+            "environ 88 jours",
+            "88 jours terrestres environ",
+            "environ 88",
+            "quatre-vingt-huit",
+            "quatre vingt huit",
+            "quatre-vingt-huit jours"
+          ]
+        },
+        "explanation": "88 jours terrestres. Cette durée est celle de sa révolution autour du Soleil, pas de sa rotation sur elle-même."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "A",
+      "rationale": "Une année sur une autre planète est plus naturelle qu’une durée de révolution à réciter.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Combien de jours terrestres dure environ une année sur Mercure ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "88",
+            "88 jours",
+            "88 jours terrestres",
+            "environ 88",
+            "environ 88 jours",
+            "quatre-vingt-huit",
+            "quatre vingt huit",
+            "quatre-vingt-huit jours"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "88 jours terrestres. C’est la durée de son tour du Soleil, distincte de sa rotation sur elle-même."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://science.nasa.gov/mercury/facts/",
+          "claim": "Mercure orbite autour du Soleil en 88 jours terrestres.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "88",
+          "88 jours",
+          "quatre-vingt-huit"
+        ],
+        "reject": [
+          "59",
+          "176",
+          "365"
+        ]
+      }
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "methode-scientifique-hypothese-reproductibilite",
+      "interaction_slug": "methode-scientifique-hypothese-reproductibilite-qcm",
+      "interaction_id": "03227e68-eded-4cd9-8a3e-1a79b3b0fcee",
+      "base": {
+        "prompt": "Une chercheuse propose une explication et imagine une expérience pour la mettre à l’épreuve. Comment appelle-t-on cette proposition ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Un dogme"
+            },
+            {
+              "id": "b",
+              "label": "Une hypothèse"
+            },
+            {
+              "id": "c",
+              "label": "Un résultat déjà mesuré"
+            },
+            {
+              "id": "d",
+              "label": "Une conclusion définitive"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Une hypothèse. Elle doit pouvoir être confrontée à des observations ou à des résultats expérimentaux."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "A",
+      "rationale": "Conserver un geste scientifique compréhensible, sans méthode unique caricaturale.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Une chercheuse propose une explication qu’elle va mettre à l’épreuve. Comment appelle-t-on cette proposition ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Un dogme"
+            },
+            {
+              "id": "b",
+              "label": "Une hypothèse"
+            },
+            {
+              "id": "c",
+              "label": "Un résultat déjà observé"
+            },
+            {
+              "id": "d",
+              "label": "Une conclusion définitive"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Une hypothèse. Elle produit des prédictions que l’on peut confronter à des observations."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://openstax.org/books/biology-2e/pages/1-1-the-science-of-biology",
+          "claim": "Hypothèses et confrontation aux données.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Dogme et conclusion figée ne sont pas des propositions à tester ; résultat est une observation."
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "methode-scientifique-hypothese-reproductibilite",
+      "interaction_slug": "methode-scientifique-hypothese-reproductibilite-vrai-faux",
+      "interaction_id": "709babbf-6e4e-4c73-a83e-0fe4c42b4d4d",
+      "base": {
+        "prompt": "Décrire précisément une expérience aide d’autres équipes à vérifier ses résultats.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Rendre les méthodes accessibles permet de tester la robustesse des résultats, en tenant compte des incertitudes."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "A",
+      "rationale": "Conserver une exigence de transparence, sans promettre identicité parfaite de toute mesure.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Décrire précisément une expérience permet à d’autres équipes de mieux vérifier les résultats.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les méthodes et les incertitudes doivent être accessibles pour apprécier la robustesse des conclusions."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://openstax.org/books/biology-2e/pages/1-1-the-science-of-biology",
+          "claim": "Méthodes expérimentales et vérification des hypothèses.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "methode-scientifique-hypothese-reproductibilite",
+      "interaction_slug": "methode-scientifique-hypothese-reproductibilite-reponse-courte",
+      "interaction_id": "0f0e0e13-c400-4f0d-b0f1-2308fdbedf24",
+      "base": {
+        "prompt": "Quel terme désigne une explication provisoire dont on peut tester les prédictions ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Hypothèse",
+            "une hypothèse",
+            "l’hypothèse"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Une hypothèse. Si les observations la contredisent, il faut la revoir ou l’abandonner."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "B",
+      "rationale": "Un exemple de jardinage introduit le contrôle expérimental sans répéter hypothèse.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Pour tester un engrais, on garde aussi des plantes comparables sans cet engrais. Comment appelle-t-on ce groupe de comparaison ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "groupe témoin",
+            "le groupe témoin",
+            "un groupe témoin",
+            "témoin",
+            "groupe contrôle",
+            "groupe de contrôle"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Le groupe témoin. Il aide à distinguer l’effet de l’engrais de celui des autres conditions, qui doivent être comparables."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://openstax.org/books/biology-2e/pages/1-1-the-science-of-biology",
+          "claim": "Groupe contrôle soumis aux mêmes conditions sauf manipulation étudiée.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "groupe témoin",
+          "témoin",
+          "groupe de contrôle"
+        ],
+        "reject": [
+          "groupe expérimental",
+          "hypothèse",
+          "échantillon traité"
+        ]
+      }
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "microbiome-humain-ecosysteme",
+      "interaction_slug": "microbiome-humain-ecosysteme-qcm",
+      "interaction_id": "9797b3eb-ae6c-46f2-808f-5410a68d5d05",
+      "base": {
+        "prompt": "Quel mot désigne la communauté de micro-organismes vivant dans notre intestin ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le chromosome intestinal"
+            },
+            {
+              "id": "b",
+              "label": "Le microbiome au sens de l’ensemble des génomes"
+            },
+            {
+              "id": "c",
+              "label": "Le microbiote intestinal"
+            },
+            {
+              "id": "d",
+              "label": "Le métabolisme intestinal"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Le microbiote intestinal. Cette communauté comprend notamment de nombreuses bactéries qui participent au fonctionnement de l’organisme."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "B",
+      "rationale": "Simplifier l’option microbiome réduit aux génomes sans faire disparaître la nuance, documentée séparément.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quel nom désigne la communauté de micro-organismes vivant dans notre intestin ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le génome humain"
+            },
+            {
+              "id": "b",
+              "label": "Le système immunitaire"
+            },
+            {
+              "id": "c",
+              "label": "Le microbiote intestinal"
+            },
+            {
+              "id": "d",
+              "label": "Le système nerveux"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Le microbiote intestinal. Il réunit des organismes qui interagissent entre eux et avec notre corps."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.inserm.fr/dossier/microbiote-intestinal-flore-intestinale/",
+          "claim": "Communauté de micro-organismes intestinaux.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Les définitions de microbiome varient selon les publications ; ne pas transformer ce mot en synonyme toujours faux."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Génome, systèmes immunitaire et nerveux ne désignent pas cette communauté."
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "microbiome-humain-ecosysteme",
+      "interaction_slug": "microbiome-humain-ecosysteme-vrai-faux",
+      "interaction_id": "47942d9e-ac96-4f91-b341-26ab340c9e67",
+      "base": {
+        "prompt": "Dans toutes les publications, les mots « microbiote » et « microbiome » ont une définition parfaitement identique.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Le microbiote désigne la communauté de micro-organismes ; le microbiome peut désigner leurs génomes ou un ensemble plus large selon les définitions."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "B",
+      "rationale": "Un fait biologique distinct du nom de la communauté ; les divergences microbiome/microbiote restent une réserve terminologique.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Le microbiote intestinal est composé uniquement de bactéries.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Il comprend aussi notamment des champignons et des virus associés à cet écosystème."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.inserm.fr/dossier/microbiote-intestinal-flore-intestinale/",
+          "claim": "Microbiote non seulement bactérien : champignons et virus.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "microbiome-humain-ecosysteme",
+      "interaction_slug": "microbiome-humain-ecosysteme-reponse-courte",
+      "interaction_id": "4c9f8aed-9f3b-44b4-aedd-0f710f65db4e",
+      "base": {
+        "prompt": "Nous n’hébergeons pas des microbes uniquement dans l’intestin : la peau possède aussi sa communauté. Quel terme désigne une telle communauté de micro-organismes ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Microbiote",
+            "le microbiote",
+            "un microbiote",
+            "microbiote cutané",
+            "le microbiote cutané",
+            "flore microbienne",
+            "la flore microbienne"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Un microbiote. Chaque milieu peut abriter sa propre communauté."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "B",
+      "rationale": "Relier l’écosystème à l’alimentation plutôt que redemander microbiote.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Dans l’intestin, quel type de composants végétaux non digérés par nos enzymes sert de nourriture à une partie du microbiote ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "fibres",
+            "les fibres",
+            "fibres alimentaires",
+            "les fibres alimentaires",
+            "fibres végétales"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Les fibres alimentaires. Une partie peut être fermentée par le microbiote, ce qui participe au fonctionnement intestinal."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.inserm.fr/dossier/microbiote-intestinal-flore-intestinale/",
+          "claim": "Le microbiote utilise notamment les fibres et fermente des résidus non digestibles.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "fibres",
+          "fibres alimentaires"
+        ],
+        "reject": [
+          "protéines",
+          "vitamines",
+          "sel"
+        ]
+      }
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "mitose-repartition-chromosomes",
+      "interaction_slug": "mitose-repartition-chromosomes-qcm",
+      "interaction_id": "1162d46d-24fb-44cc-a057-9598ff5ffa1f",
+      "base": {
+        "prompt": "Quelle division prépare les cellules reproductrices humaines en réduisant de moitié leur nombre de jeux de chromosomes ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La mitose"
+            },
+            {
+              "id": "b",
+              "label": "La méiose"
+            },
+            {
+              "id": "c",
+              "label": "L’osmose"
+            },
+            {
+              "id": "d",
+              "label": "La diffusion"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "La méiose. Elle contribue à former des cellules reproductrices avec un seul jeu de chromosomes."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "C",
+      "rationale": "Conserver le contraste avec mitose, en donnant sa fonction plutôt qu’une phase à réciter.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quelle division réduit le nombre de jeux de chromosomes pour former les cellules reproductrices humaines ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La mitose"
+            },
+            {
+              "id": "b",
+              "label": "La méiose"
+            },
+            {
+              "id": "c",
+              "label": "L’osmose"
+            },
+            {
+              "id": "d",
+              "label": "La diffusion"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "La méiose. Les cellules reproductrices possèdent normalement un seul jeu de chromosomes."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.genome.gov/genetics-glossary/Meiosis",
+          "claim": "Méiose et production de cellules haploïdes.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Mitose conserve normalement les jeux ; osmose et diffusion sont des transports, pas des divisions."
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "mitose-repartition-chromosomes",
+      "interaction_slug": "mitose-repartition-chromosomes-vrai-faux",
+      "interaction_id": "02a3f085-91db-445e-b946-235368bba6e9",
+      "base": {
+        "prompt": "La mitose réduit de moitié le nombre de jeux de chromosomes, comme la méiose.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. La mitose conserve normalement ce nombre, tandis que la méiose le réduit."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "B",
+      "rationale": "Distinguer duplication et partage, sans dire que la synthèse d’ADN se fait pendant la mitose.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Avant une mitose, les chromosomes ont déjà été dupliqués.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. La mitose répartit ensuite les copies entre les deux nouveaux noyaux ; la duplication précède cette répartition."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.genome.gov/genetics-glossary/Mitosis",
+          "claim": "Chromosomes copiés puis répartis entre deux noyaux.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "mitose-repartition-chromosomes",
+      "interaction_slug": "mitose-repartition-chromosomes-reponse-courte",
+      "interaction_id": "3c76935b-8c06-4dff-8b87-b56660a0bf73",
+      "base": {
+        "prompt": "Lors de la croissance ou du renouvellement de nos tissus, quelle division répartit les chromosomes dupliqués entre deux nouveaux noyaux ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Mitose",
+            "la mitose"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "La mitose. Elle permet aux deux noyaux de recevoir normalement le même jeu de chromosomes."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "A",
+      "rationale": "Préserver la fonction, distincte de la formation des gamètes ; normalement laisse place aux erreurs possibles.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quelle division du noyau accompagne la croissance et le renouvellement de nombreux tissus en répartissant les chromosomes dupliqués ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "mitose",
+            "la mitose"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "La mitose. Les deux noyaux reçoivent normalement le même ensemble de chromosomes."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.genome.gov/genetics-glossary/Mitosis",
+          "claim": "Répartition des chromosomes et deux noyaux de même génome.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "mitose",
+          "la mitose"
+        ],
+        "reject": [
+          "méiose",
+          "fécondation",
+          "osmose"
+        ]
+      }
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "ondes-electromagnetiques-spectre",
+      "interaction_slug": "ondes-electromagnetiques-spectre-qcm",
+      "interaction_id": "714c89cd-390a-40dd-bda5-79c22e2dff72",
+      "base": {
+        "prompt": "Les ondes radio d’un poste et la lumière d’une lampe appartiennent à quelle même famille ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Aux ondes sonores"
+            },
+            {
+              "id": "b",
+              "label": "Aux ondes sismiques"
+            },
+            {
+              "id": "c",
+              "label": "Aux ondes de surface de l’eau"
+            },
+            {
+              "id": "d",
+              "label": "Aux ondes électromagnétiques"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "Aux ondes électromagnétiques. Elles diffèrent notamment par leur fréquence et leur longueur d’onde."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "A",
+      "rationale": "Un rapprochement culturel utile entre radio et lumière.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Les ondes radio et la lumière visible appartiennent à quelle même famille ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Les ondes sonores"
+            },
+            {
+              "id": "b",
+              "label": "Les ondes sismiques"
+            },
+            {
+              "id": "c",
+              "label": "Les vagues à la surface de l’eau"
+            },
+            {
+              "id": "d",
+              "label": "Les ondes électromagnétiques"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "Les ondes électromagnétiques. Elles se distinguent notamment par leur fréquence et leur longueur d’onde."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://science.nasa.gov/ems/02_anatomy/",
+          "claim": "Rayonnement électromagnétique incluant ondes radio et lumière.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Les trois autres sont des ondes mécaniques qui nécessitent un milieu matériel."
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "ondes-electromagnetiques-spectre",
+      "interaction_slug": "ondes-electromagnetiques-spectre-vrai-faux",
+      "interaction_id": "480bc93f-b7c8-428a-a08a-e94dfb1f1436",
+      "base": {
+        "prompt": "La lumière du Soleil peut nous parvenir en traversant le vide spatial.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les ondes électromagnétiques n’ont pas besoin d’un milieu matériel pour se propager."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "A",
+      "rationale": "Conserver une observation familière avec sa distinction physique.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "La lumière du Soleil peut traverser le vide spatial pour nous parvenir.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les ondes électromagnétiques peuvent se propager sans milieu matériel, contrairement au son."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://science.nasa.gov/ems/02_anatomy/",
+          "claim": "Les ondes électromagnétiques traversent le vide.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Sciences",
+      "node_slug": "ondes-electromagnetiques-spectre",
+      "interaction_slug": "ondes-electromagnetiques-spectre-reponse-courte",
+      "interaction_id": "8125593e-331b-48b5-a05f-5ccedb0438ba",
+      "base": {
+        "prompt": "Quel nom porte la famille d’ondes auxquelles appartiennent les rayons X utilisés en radiographie ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Ondes électromagnétiques",
+            "les ondes électromagnétiques",
+            "onde électromagnétique",
+            "une onde électromagnétique",
+            "rayonnement électromagnétique",
+            "le rayonnement électromagnétique"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Les ondes électromagnétiques. Les rayons X ont des fréquences plus élevées que la lumière visible."
+      },
+      "origin": "COMPLEMENT_SCIENCES",
+      "category": "B",
+      "rationale": "Ne pas redemander la famille d’ondes ; introduire la complémentarité sans opposer deux lumières différentes.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel nom donne-t-on aux paquets d’énergie qui décrivent l’aspect particulaire de la lumière ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "photons",
+            "les photons",
+            "photon",
+            "un photon"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Les photons. La lumière présente des propriétés ondulatoires et particulaires, selon ce que l’on observe."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://science.nasa.gov/ems/02_anatomy/",
+          "claim": "La lumière est constituée de paquets d’énergie appelés photons.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "photons",
+          "un photon"
+        ],
+        "reject": [
+          "électrons",
+          "protons",
+          "neutrons"
+        ]
+      }
+    }
+  ]
+}

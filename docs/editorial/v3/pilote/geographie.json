@@ -1,0 +1,623 @@
+{
+  "schema_version": "v3-proposals-2",
+  "source_release": "culture-g-v2-f67f6a8af8591ee4",
+  "status": "EDITORIAL_DRAFT_NOT_FOR_IMPORT",
+  "domain": "Géographie",
+  "editorial_track": "ACCUEIL_ACCESSIBLE",
+  "entries": [
+    {
+      "domain": "Géographie",
+      "node_slug": "equateur-hemispheres-terre",
+      "interaction_slug": "equateur-hemispheres-qcm",
+      "interaction_id": "fe97568e-186d-43fc-8ef0-57c67fbd11b1",
+      "type": "qcm",
+      "base": {
+        "prompt": "En traversant l’équateur, on passe entre quelles deux moitiés du globe ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Les hémisphères Est et Ouest"
+            },
+            {
+              "id": "b",
+              "label": "Les hémisphères Nord et Sud"
+            },
+            {
+              "id": "c",
+              "label": "Les zones tropicales et polaires"
+            },
+            {
+              "id": "d",
+              "label": "Les faces éclairée et sombre"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Les hémisphères Nord et Sud. Cette ligne imaginaire fait le tour de la Terre à mi-chemin des pôles."
+      },
+      "proposed": {
+        "prompt": "L’équateur sépare la Terre en quelles deux grandes moitiés ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Est et Ouest"
+            },
+            {
+              "id": "b",
+              "label": "Nord et Sud"
+            },
+            {
+              "id": "c",
+              "label": "Terre et mer"
+            },
+            {
+              "id": "d",
+              "label": "Jour et nuit"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "L’équateur est une ligne imaginaire à mi-chemin entre les pôles Nord et Sud.",
+        "player_level": "Découverte"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Repère géographique de base",
+        "topic_simplified": true,
+        "answer_target_changed": true,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "meridien-greenwich-longitude-zero",
+      "interaction_slug": "greenwich-longitude-qcm",
+      "interaction_id": "191088c6-4e4b-469d-9c83-631cde753848",
+      "type": "qcm",
+      "base": {
+        "prompt": "Sur les cartes traditionnelles, quelle longitude sert de point de départ au méridien de Greenwich ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "0°"
+            },
+            {
+              "id": "b",
+              "label": "45° est"
+            },
+            {
+              "id": "c",
+              "label": "90° ouest"
+            },
+            {
+              "id": "d",
+              "label": "180°"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "0°. Greenwich est la référence historique des longitudes ; les systèmes géodésiques modernes utilisent un méridien légèrement décalé."
+      },
+      "proposed": {
+        "prompt": "Sur un globe, quelle longitude correspond au méridien de Greenwich ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "0°"
+            },
+            {
+              "id": "b",
+              "label": "45°"
+            },
+            {
+              "id": "c",
+              "label": "90°"
+            },
+            {
+              "id": "d",
+              "label": "180°"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Le méridien de Greenwich sert de référence historique pour compter les longitudes.",
+        "player_level": "Curiosité"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Repère clair, sans détour scientifique",
+        "topic_simplified": true,
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "pacifique-plus-grand-bassin-oceanique",
+      "interaction_slug": "pacifique-plus-grand-bassin-oceanique-qcm",
+      "interaction_id": "1cb3300c-aa25-4b73-b7e8-1edff0050f19",
+      "type": "qcm",
+      "base": {
+        "prompt": "Quelle affirmation est juste à propos de la taille de l’océan Pacifique ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Sa superficie dépasse celle des terres émergées réunies"
+            },
+            {
+              "id": "b",
+              "label": "Il couvre moins d’un dixième de la surface de la Terre"
+            },
+            {
+              "id": "c",
+              "label": "Il est moins vaste que l’Atlantique"
+            },
+            {
+              "id": "d",
+              "label": "Il se trouve uniquement au sud de l’équateur"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Sa superficie dépasse celle de toutes les terres émergées réunies. Le Pacifique est le plus vaste bassin océanique du globe."
+      },
+      "proposed": {
+        "prompt": "Quel est le plus grand océan de notre planète ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "L’océan Pacifique"
+            },
+            {
+              "id": "b",
+              "label": "L’océan Atlantique"
+            },
+            {
+              "id": "c",
+              "label": "L’océan Indien"
+            },
+            {
+              "id": "d",
+              "label": "L’océan Arctique"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Le Pacifique est si vaste que sa superficie dépasse celle de toutes les terres émergées réunies.",
+        "player_level": "Découverte"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Un record du monde facile et mémorable",
+        "topic_simplified": true,
+        "answer_target_changed": true,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "climat-meteo-difference",
+      "interaction_slug": "climat-meteo-difference-qcm",
+      "interaction_id": "2cd762b8-e462-4243-9964-5d9985e34b79",
+      "type": "qcm",
+      "base": {
+        "prompt": "Quand on annonce de la pluie pour demain, parle-t-on de météo ou de climat ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Météo"
+            },
+            {
+              "id": "b",
+              "label": "Climat"
+            },
+            {
+              "id": "c",
+              "label": "Latitude"
+            },
+            {
+              "id": "d",
+              "label": "Relief"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "De météo. Elle décrit l’état de l’atmosphère à court terme ; le climat s’étudie sur de longues périodes."
+      },
+      "proposed": {
+        "prompt": "Quand on annonce de la pluie pour demain, parle-t-on de météo ou de climat ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "De météo"
+            },
+            {
+              "id": "b",
+              "label": "De climat"
+            },
+            {
+              "id": "c",
+              "label": "De latitude"
+            },
+            {
+              "id": "d",
+              "label": "De saisonnalité"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "La météo prévoit le temps à court terme. Le climat décrit des tendances sur de longues périodes.",
+        "player_level": "Découverte"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Distinction du quotidien",
+        "topic_simplified": true,
+        "answer_target_changed": true,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "latitude-longitude-coordonnees",
+      "interaction_slug": "latitude-longitude-coordonnees-qcm",
+      "interaction_id": "c05c465e-ee84-4807-8f17-eeec62cd4d76",
+      "type": "qcm",
+      "base": {
+        "prompt": "Sur un globe terrestre, quelle coordonnée indique si vous êtes au nord ou au sud de l’équateur ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Longitude"
+            },
+            {
+              "id": "b",
+              "label": "Altitude"
+            },
+            {
+              "id": "c",
+              "label": "Latitude"
+            },
+            {
+              "id": "d",
+              "label": "Profondeur"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "La latitude. Elle se mesure en degrés vers le nord ou le sud."
+      },
+      "proposed": {
+        "prompt": "Quelle coordonnée indique si une ville est au nord ou au sud de l’équateur ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La longitude"
+            },
+            {
+              "id": "b",
+              "label": "L’altitude"
+            },
+            {
+              "id": "c",
+              "label": "La latitude"
+            },
+            {
+              "id": "d",
+              "label": "La profondeur"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "La latitude situe un point vers le nord ou le sud, en degrés.",
+        "player_level": "Curiosité"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Apprendre une notion cartographique utilisable",
+        "topic_simplified": true,
+        "answer_target_changed": true,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "plaques-tectoniques-frontieres",
+      "interaction_slug": "plaques-tectoniques-frontieres-qcm",
+      "interaction_id": "ca3b68c4-f65d-4c22-9645-ab2a36261b34",
+      "type": "qcm",
+      "base": {
+        "prompt": "Les plaques tectoniques regroupent la croûte terrestre et la partie supérieure rigide du manteau. Comment s’appelle cette enveloppe ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Lithosphère"
+            },
+            {
+              "id": "b",
+              "label": "Asthénosphère"
+            },
+            {
+              "id": "c",
+              "label": "Hydrosphère"
+            },
+            {
+              "id": "d",
+              "label": "Manteau inférieur"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "La lithosphère. Elle est découpée en plaques qui se déplacent lentement à la surface du globe."
+      },
+      "proposed": {
+        "prompt": "Le mouvement des plaques terrestres est à l’origine de quel phénomène ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "De nombreux séismes"
+            },
+            {
+              "id": "b",
+              "label": "Des marées quotidiennes"
+            },
+            {
+              "id": "c",
+              "label": "Des éclipses solaires"
+            },
+            {
+              "id": "d",
+              "label": "Des changements de saison"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Les plaques tectoniques se déplacent lentement ; les contraintes qui s’accumulent peuvent provoquer des séismes.",
+        "player_level": "Découverte"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Phénomène naturel concret avant les termes géologiques",
+        "topic_simplified": true,
+        "answer_target_changed": true,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "nil-mer-mediterranee",
+      "interaction_slug": "nil-pays-embouchure-short",
+      "interaction_id": "29894f5d-c0e5-409b-8498-7522a98bf6f7",
+      "type": "short_answer",
+      "base": {
+        "prompt": "Dans quel pays se trouve le grand delta du Nil, visible comme un éventail vert sur les images satellites ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "égypte",
+            "l'égypte",
+            "l egypte"
+          ]
+        },
+        "explanation": "L’Égypte. Les terres irriguées du delta contrastent avec les régions désertiques qui l’entourent."
+      },
+      "proposed": {
+        "prompt": "Dans quel pays le Nil termine-t-il son cours avant de se jeter dans la Méditerranée ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "égypte",
+            "l'égypte",
+            "l egypte"
+          ]
+        },
+        "explanation": "Le Nil se jette dans la Méditerranée en Égypte, où il forme un vaste delta.",
+        "player_level": "Découverte"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Réponse libre sur un pays connu, variantes déjà enregistrées",
+        "topic_simplified": true,
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "littoral-erosion-submersion",
+      "interaction_slug": "littoral-erosion-submersion-qcm",
+      "interaction_id": "4bf9fef1-ab62-4051-a616-268023d46ad1",
+      "type": "qcm",
+      "base": {
+        "prompt": "Lors d’une tempête, l’eau de mer recouvre temporairement la promenade d’une ville côtière. Quel phénomène se produit ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Érosion littorale"
+            },
+            {
+              "id": "b",
+              "label": "Accrétion sédimentaire"
+            },
+            {
+              "id": "c",
+              "label": "Intrusion saline"
+            },
+            {
+              "id": "d",
+              "label": "Submersion marine"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "Une submersion marine. La mer envahit temporairement des terres normalement émergées, notamment lors de fortes tempêtes."
+      },
+      "proposed": {
+        "prompt": "Pendant une tempête, la mer recouvre une rue normalement sèche. Que s’est-il passé ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Une crue d’une rivière"
+            },
+            {
+              "id": "b",
+              "label": "Un recul lent de la côte"
+            },
+            {
+              "id": "c",
+              "label": "Une baisse du niveau marin"
+            },
+            {
+              "id": "d",
+              "label": "Une inondation par la mer"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "On parle aussi de submersion marine lorsque la mer inonde temporairement des terres normalement émergées.",
+        "player_level": "Découverte"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Situation visuelle et correction qui enseigne le mot technique",
+        "topic_simplified": true,
+        "answer_target_changed": true,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "fleuves-transfrontaliers-enjeux",
+      "interaction_slug": "fleuves-transfrontaliers-enjeux-vrai-faux",
+      "interaction_id": "ad85f4a8-f794-4db1-818a-7fb00cb07c2a",
+      "type": "true_false",
+      "base": {
+        "prompt": "Un pays situé à la source d’un fleuve peut toujours l’utiliser sans tenir compte des pays en aval.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. La coopération internationale prévoit notamment de prévenir les dommages importants aux autres États."
+      },
+      "proposed": {
+        "prompt": "Un barrage sur un fleuve peut modifier la quantité d’eau reçue dans un autre pays, en aval.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Les aménagements d’un fleuve en amont peuvent changer les débits et les usages de l’eau plus loin.",
+        "player_level": "Curiosité"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Conséquence simple, enjeu environnemental concret",
+        "topic_simplified": true,
+        "answer_target_changed": false,
+        "truth_value_changed": true,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "tourisme-masse-impacts-territoires",
+      "interaction_slug": "tourisme-masse-impacts-territoires-vrai-faux",
+      "interaction_id": "1b5c186d-65db-4f14-af86-01ba3008290d",
+      "type": "true_false",
+      "base": {
+        "prompt": "Le tourisme de masse peut créer des emplois tout en accentuant la pression sur l’eau, les transports et les logements.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Ses effets dépendent notamment du nombre de visiteurs, de la saison et des choix d’aménagement."
+      },
+      "proposed": {
+        "prompt": "Le tourisme peut créer des emplois et, en même temps, rendre les logements plus chers pour les habitants.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "L’arrivée de nombreux visiteurs peut soutenir l’économie locale tout en augmentant la pression sur l’habitat et les services.",
+        "player_level": "Découverte"
+      },
+      "review": {
+        "status": "A_VALIDER",
+        "priority": "P1",
+        "reason": "Problème de la vie réelle et pas une définition",
+        "topic_simplified": true,
+        "answer_target_changed": false,
+        "truth_value_changed": false,
+        "source_check_required": true,
+        "scoring_check_required": true
+      }
+    }
+  ]
+}

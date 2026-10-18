@@ -1,0 +1,2138 @@
+{
+  "schema_version": "v3-editorial-batch-1",
+  "status": "EDITORIAL_DRAFT_NOT_FOR_IMPORT",
+  "source_release": "culture-g-v2-f67f6a8af8591ee4",
+  "entries": [
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "allegorie-caverne-platon",
+      "interaction_slug": "allegorie-caverne-platon-qcm",
+      "interaction_id": "cab3cb88-b3fa-4ff1-9839-d23ab22f73f4",
+      "base": {
+        "prompt": "Dans l’histoire de la caverne imaginée par Platon, que prennent les prisonniers pour la réalité ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Les apparences prises à tort pour la réalité"
+            },
+            {
+              "id": "b",
+              "label": "Une preuve scientifique de l’existence d’un monde souterrain"
+            },
+            {
+              "id": "c",
+              "label": "Les instruments de musique de la cité"
+            },
+            {
+              "id": "d",
+              "label": "Les lois écrites de l’Empire romain"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Des ombres projetées sur un mur. Platon s’en sert pour montrer combien les apparences peuvent nous tromper."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "B",
+      "rationale": "Remplacer une réponse abstraite par un élément concret du récit.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Dans la caverne de Platon, que voient les prisonniers enchaînés devant eux ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Les objets derrière leur dos"
+            },
+            {
+              "id": "b",
+              "label": "Les ombres projetées sur la paroi"
+            },
+            {
+              "id": "c",
+              "label": "Le paysage à l’entrée"
+            },
+            {
+              "id": "d",
+              "label": "Leur reflet dans un bassin"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Les ombres sur la paroi. Les prisonniers prennent ces apparences pour toute la réalité."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://classics.mit.edu/Plato/republic.8.vii.html",
+          "claim": "Livre VII : prisonniers immobilisés face aux ombres.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Objets, paysage et reflets renvoient à des perceptions distinctes ; les prisonniers ne voient ici que les ombres."
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "allegorie-caverne-platon",
+      "interaction_slug": "allegorie-caverne-platon-vf",
+      "interaction_id": "10a959d6-8f89-4d46-bc29-8bc58148ca5a",
+      "base": {
+        "prompt": "Dans le récit de Platon, le prisonnier qui sort de la caverne comprend immédiatement tout ce qu’il voit.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. La lumière l’éblouit d’abord : apprendre demande du temps et remet en cause ses anciennes certitudes."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "A",
+      "rationale": "Conserver l’apprentissage progressif, distinct de la scène des ombres.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Chez Platon, le prisonnier libéré comprend immédiatement tout ce qu’il voit hors de la caverne.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. La lumière l’éblouit ; il lui faut du temps pour s’habituer à ce monde nouveau."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://classics.mit.edu/Plato/republic.8.vii.html",
+          "claim": "Livre VII : éblouissement et adaptation progressive.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "allegorie-caverne-platon",
+      "interaction_slug": "allegorie-caverne-platon-reponse-courte",
+      "interaction_id": "924ac52c-d823-4e04-8b0b-4127ab966944",
+      "base": {
+        "prompt": "Quel philosophe grec raconte l’allégorie de la caverne dans La République ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Platon",
+            "le philosophe Platon"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Platon. Cette histoire fait réfléchir à la différence entre ce qu’on croit voir et ce qu’on sait vraiment."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "B",
+      "rationale": "Le titre évite de redemander un auteur déjà nommé.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Dans quel dialogue de Platon trouve-t-on l’allégorie de la caverne ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "La République",
+            "République",
+            "The Republic"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "La République. Cette histoire figure au livre VII du dialogue."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://classics.mit.edu/Plato/republic.8.vii.html",
+          "claim": "Titre et livre VII du texte.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "La République",
+          "République"
+        ],
+        "reject": [
+          "Le Banquet",
+          "La Politique",
+          "Éthique à Nicomaque"
+        ]
+      }
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "angkor-ville-temples-hydraulique",
+      "interaction_slug": "angkor-ville-temples-hydraulique-qcm",
+      "interaction_id": "7b60c4f6-b351-4905-9afe-5d9328e3bd5c",
+      "base": {
+        "prompt": "Au Cambodge, qu’est-ce qui montre qu’Angkor était bien plus qu’un ensemble de temples ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Il comprend aussi des plans urbains et de grands ouvrages hydrauliques"
+            },
+            {
+              "id": "b",
+              "label": "Il est constitué uniquement de palais royaux"
+            },
+            {
+              "id": "c",
+              "label": "Il s’agit d’une ville portuaire construite sur la côte"
+            },
+            {
+              "id": "d",
+              "label": "Il ne contient que des monuments de l’époque coloniale"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Le site comprend d’anciennes villes et de nombreux aménagements de l’eau, dont des canaux et de grands bassins."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "B",
+      "rationale": "Faire découvrir l’urbanisme plutôt que reconnaître seulement une photographie de temple.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "À Angkor, quels vestiges témoignent de la gestion de l’eau à l’échelle d’une grande ville ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Des aqueducs à arcades et des thermes romains"
+            },
+            {
+              "id": "b",
+              "label": "Des canaux à écluses pour franchir les reliefs"
+            },
+            {
+              "id": "c",
+              "label": "Des bassins, des digues et des canaux"
+            },
+            {
+              "id": "d",
+              "label": "Des moulins à marée et des ports maritimes"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Des bassins, des digues et des canaux. Angkor associait temples, quartiers et grands aménagements hydrauliques."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://whc.unesco.org/en/list/668/",
+          "claim": "UNESCO : structures hydrauliques, bassins, digues, réservoirs et canaux.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre ensembles d’ouvrages hydrauliques ; les bassins, digues et canaux correspondent aux vestiges documentés. Les autres ajoutent des équipements étrangers au site."
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "angkor-ville-temples-hydraulique",
+      "interaction_slug": "angkor-ville-temples-hydraulique-vf",
+      "interaction_id": "312fbe87-9736-4dd9-81fa-c22242e4522b",
+      "base": {
+        "prompt": "Le célèbre temple d’Angkor Vat représente à lui seul tout le site historique d’Angkor.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Angkor regroupe de multiples temples, cités anciennes, réservoirs et canaux sur une vaste zone."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "A",
+      "rationale": "Distinguer le monument emblématique du vaste ensemble archéologique.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Angkor Vat est un temple parmi les nombreux vestiges du site historique d’Angkor.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le site comprend aussi d’autres temples, des traces de villes et des ouvrages hydrauliques."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://whc.unesco.org/en/list/668/",
+          "claim": "Angkor Vat, Bayon et autres vestiges urbains du site.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "angkor-ville-temples-hydraulique",
+      "interaction_slug": "angkor-ville-temples-hydraulique-short",
+      "interaction_id": "1a83ce07-deba-4f12-bea7-632ccab6c6df",
+      "base": {
+        "prompt": "À Angkor, cite un type d’aménagement construit pour retenir ou faire circuler l’eau.",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "bassins",
+            "un bassin",
+            "des bassins",
+            "bassin",
+            "réservoir",
+            "réservoirs",
+            "un réservoir",
+            "des réservoirs",
+            "canal",
+            "canaux",
+            "un canal",
+            "des canaux",
+            "digue",
+            "digues",
+            "une digue",
+            "des digues",
+            "baray",
+            "barays",
+            "un baray"
+          ]
+        },
+        "explanation": "Des bassins, des réservoirs, des canaux et des digues faisaient partie du système hydraulique d’Angkor."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "B",
+      "rationale": "Une civilisation remplace une liste ouverte d’ouvrages dont les synonymes étaient difficiles à délimiter.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel empire avait Angkor pour l’une de ses grandes capitales ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Empire khmer",
+            "l’Empire khmer",
+            "khmer",
+            "empire des Khmers"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "L’Empire khmer. Angkor conserve les vestiges de plusieurs de ses anciennes capitales."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://whc.unesco.org/en/list/668/",
+          "claim": "Capitales du royaume khmer conservées à Angkor.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Empire khmer",
+          "khmer"
+        ],
+        "reject": [
+          "Empire ottoman",
+          "Empire moghol",
+          "Empire romain"
+        ]
+      }
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "architecture-gothique-caracteristiques",
+      "interaction_slug": "architecture-gothique-caracteristiques-qcm",
+      "interaction_id": "11258762-0bdb-4a96-b777-b8a350f388ab",
+      "base": {
+        "prompt": "Dans une cathédrale gothique, à quoi servent les grands arcs construits à l’extérieur des murs ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Reprendre une partie des poussées latérales de la structure"
+            },
+            {
+              "id": "b",
+              "label": "Remplacer tous les piliers intérieurs"
+            },
+            {
+              "id": "c",
+              "label": "Servir uniquement de supports aux cloches"
+            },
+            {
+              "id": "d",
+              "label": "Empêcher toute entrée de lumière"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Les arcs-boutants aident à reprendre le poids et les poussées des voûtes : l’édifice peut ainsi s’élever plus haut."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "B",
+      "rationale": "Expliquer un élément visible du monument avec des mots courants.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Pourquoi des arcs-boutants entourent-ils de nombreuses cathédrales gothiques ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Pour porter directement le poids des vitraux"
+            },
+            {
+              "id": "b",
+              "label": "Pour soutenir les voûtes en reprenant leur poussée sur les côtés"
+            },
+            {
+              "id": "c",
+              "label": "Pour évacuer la pluie comme des gouttières"
+            },
+            {
+              "id": "d",
+              "label": "Pour suspendre les cloches au-dessus du parvis"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Pour reprendre la poussée des voûtes. Ces appuis extérieurs aident les murs à résister."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.vam.ac.uk/articles/the-gothic-style-an-introduction",
+          "claim": "Flying buttresses counteract the outward thrust of the vault.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Trois fonctions d’éléments de cathédrale (baies, évacuation de l’eau, clocher) ; seule la reprise des poussées définit le rôle des arcs-boutants."
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "architecture-gothique-caracteristiques",
+      "interaction_slug": "architecture-gothique-caracteristiques-vf",
+      "interaction_id": "64cca6ed-d310-4ed9-988d-72906ab54d1b",
+      "base": {
+        "prompt": "Les techniques de construction gothiques ont permis de laisser davantage de place aux grandes fenêtres.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les voûtes et les arcs-boutants renforcent la structure tout en libérant des espaces pour les vitraux."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "A",
+      "rationale": "Relier construction et expérience lumineuse, sans prétendre que tous les murs sont supprimés.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Les techniques de construction gothiques ont permis d’ouvrir de grandes fenêtres dans les églises.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les appuis et les voûtes permettent notamment d’alléger les murs et d’accueillir de vastes vitraux."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.vam.ac.uk/articles/the-gothic-style-an-introduction",
+          "claim": "Grandes ouvertures et vitraux permis par les innovations gothiques.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "architecture-gothique-caracteristiques",
+      "interaction_slug": "architecture-gothique-caracteristiques-reponse-courte",
+      "interaction_id": "76418bc3-a7b8-4876-938b-d219bdba8d93",
+      "base": {
+        "prompt": "Comment appelle-t-on les fenêtres décorées de morceaux de verre coloré, célèbres dans les cathédrales ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "vitraux",
+            "les vitraux",
+            "vitrail",
+            "un vitrail",
+            "des vitraux"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Des vitraux. Ils diffusent une lumière colorée et représentent souvent des personnages ou des récits."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "A",
+      "rationale": "Un repère visuel accessible complète le mécanisme architectural.",
+      "difficulty_rationale": "Repère connu ou observation quotidienne, sans prérequis.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Comment appelle-t-on les assemblages de verre coloré qui décorent les fenêtres des cathédrales ?",
+        "difficulty": 1,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "vitraux",
+            "vitrail",
+            "les vitraux",
+            "un vitrail"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Des vitraux. Ils composent des images ou des motifs traversés par la lumière."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.vam.ac.uk/articles/the-gothic-style-an-introduction",
+          "claim": "Stained-glass windows dans les cathédrales gothiques.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "vitraux",
+          "un vitrail"
+        ],
+        "reject": [
+          "fresques",
+          "mosaïques",
+          "rosaces en pierre"
+        ]
+      }
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "arcs-voutes-architecture-romaine",
+      "interaction_slug": "arcs-voutes-architecture-romaine-qcm",
+      "interaction_id": "81cdde3f-5dec-4fe3-93f1-80745eb8cc9e",
+      "base": {
+        "prompt": "Comment appelle-t-on la voûte obtenue quand deux voûtes en berceau se croisent ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Voûte en berceau"
+            },
+            {
+              "id": "b",
+              "label": "Coupole"
+            },
+            {
+              "id": "c",
+              "label": "Voûte d’arêtes"
+            },
+            {
+              "id": "d",
+              "label": "Plafond plat"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Une voûte d’arêtes. Les Romains l’utilisaient pour couvrir des salles tout en répartissant leur poids."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "C",
+      "rationale": "Conserver cette distinction architecturale au niveau avancé en donnant la géométrie nécessaire.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Deux voûtes en berceau, chacune en forme de demi-cylindre, se croisent à angle droit. Quel type de voûte obtient-on ?",
+        "difficulty": 4,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Une coupole"
+            },
+            {
+              "id": "b",
+              "label": "Une voûte en cul-de-four"
+            },
+            {
+              "id": "c",
+              "label": "Une voûte en berceau unique"
+            },
+            {
+              "id": "d",
+              "label": "Une voûte d’arêtes"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "Une voûte d’arêtes. Les lignes de rencontre des deux surfaces forment ses arêtes."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://smarthistory.org/roman-architecture/",
+          "claim": "Définition de la voûte d’arêtes à confirmer ; accès automatisé refusé.",
+          "access": "ACCES_REFUSE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "La page de référence ne s’ouvre pas. Confirmer la terminologie et le mécanisme auprès d’une source de construction patrimoniale accessible avant validation."
+      ],
+      "status": "A_ARBITRER",
+      "distractor_review": "Quatre couvertures voûtées ; seule la voûte d’arêtes décrit cette intersection."
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "arcs-voutes-architecture-romaine",
+      "interaction_slug": "arcs-voutes-architecture-romaine-vrai-faux",
+      "interaction_id": "ec4b265f-0994-449b-bd65-38e5aa4b42f3",
+      "base": {
+        "prompt": "Dans l’architecture romaine, les arcs permettent de reporter le poids de la construction vers leurs appuis.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les pierres en forme de coin transmettent les charges vers les supports placés de chaque côté."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "A",
+      "rationale": "Conserver le principe des appuis plutôt qu’une seconde demande de nom de voûte.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Dans un arc de pierre, les charges sont transmises vers les appuis situés de chaque côté.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. L’arc travaille principalement en compression et ses appuis doivent aussi résister aux poussées latérales."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://smarthistory.org/roman-architecture/",
+          "claim": "Transmission des charges d’un arc à ses appuis, à documenter dans une source accessible.",
+          "access": "ACCES_REFUSE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "La page de référence ne s’ouvre pas. Confirmer la terminologie et le mécanisme auprès d’une source de construction patrimoniale accessible avant validation."
+      ],
+      "status": "A_ARBITRER"
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "arcs-voutes-architecture-romaine",
+      "interaction_slug": "arcs-voutes-architecture-romaine-reponse-courte",
+      "interaction_id": "44ebe1c7-9bef-412b-a455-0f258aa7d347",
+      "base": {
+        "prompt": "Quel nom donne-t-on à une longue voûte arrondie, comme un demi-cylindre ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "voûte en berceau",
+            "une voûte en berceau",
+            "voute en berceau",
+            "berceau"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Une voûte en berceau : sa forme prolonge celle d’un arc et permet de couvrir un passage ou une salle."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "B",
+      "rationale": "Passer d’un troisième terme géométrique isolé à un monument que l’on peut visiter.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel type de couverture arrondie, en forme de calotte, coiffe la grande salle circulaire du Panthéon de Rome ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "coupole",
+            "une coupole",
+            "la coupole",
+            "dôme",
+            "un dôme",
+            "le dôme"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Une coupole. Celle du Panthéon couvre une salle circulaire sans rangée de colonnes au centre."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://direzionemuseiroma.cultura.gov.it/en/pantheon/",
+          "claim": "La rotonde porte une grande coupole de 43,30 m de diamètre.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "coupole",
+          "un dôme"
+        ],
+        "reject": [
+          "voûte en berceau",
+          "flèche",
+          "toit plat"
+        ]
+      }
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "art-conceptuel-idee-oeuvre",
+      "interaction_slug": "art-conceptuel-idee-oeuvre-qcm",
+      "interaction_id": "74e12fe9-4d2f-40db-b29a-d1dbc26bf704",
+      "base": {
+        "prompt": "Dans l’art conceptuel, qu’est-ce qui peut compter davantage que la beauté d’un objet exposé ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "L’idée ou le protocole peut être plus important que l’objet matériel"
+            },
+            {
+              "id": "b",
+              "label": "Toute œuvre doit être une peinture à l’huile"
+            },
+            {
+              "id": "c",
+              "label": "L’artiste doit reproduire fidèlement la nature"
+            },
+            {
+              "id": "d",
+              "label": "Une œuvre ne peut exister que si elle est unique et permanente"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "L’idée qui se cache derrière l’œuvre. Certains artistes choisissent des objets ou des textes pour faire réfléchir."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "B",
+      "rationale": "Une entrée autonome dans un courant exigeant, sans imposer une définition universitaire.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Dans l’art conceptuel, qu’est-ce qui peut être au cœur de l’œuvre, même si l’objet exposé est très simple ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le prix des matériaux"
+            },
+            {
+              "id": "b",
+              "label": "La taille du cadre"
+            },
+            {
+              "id": "c",
+              "label": "La ressemblance avec une photographie"
+            },
+            {
+              "id": "d",
+              "label": "L’idée proposée par l’artiste"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "L’idée proposée par l’artiste. La réflexion peut compter davantage que la beauté ou la fabrication d’un objet."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://plato.stanford.edu/entries/conceptual-art/",
+          "claim": "Sections 1.2 et 1.4 : œuvre située au niveau des idées plutôt que des objets.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Coût, format et imitation sont des critères possibles dans d’autres discussions, sans définir cette démarche."
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "art-conceptuel-idee-oeuvre",
+      "interaction_slug": "art-conceptuel-idee-oeuvre-vf",
+      "interaction_id": "00f900af-46a4-484c-9f78-08ea83539fc1",
+      "base": {
+        "prompt": "Une œuvre d’art conceptuel peut être présentée sous forme d’instructions ou de documents.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. L’œuvre peut reposer sur une idée, une action ou des consignes plutôt que sur un tableau traditionnel."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "B",
+      "rationale": "Tester la diversité des supports sur des exemples explicitement documentés.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Une démarche d’art conceptuel peut passer par une photographie ou une performance, sans tableau ni sculpture traditionnelle.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Ces artistes explorent de nombreux supports pour transmettre une idée."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://plato.stanford.edu/entries/conceptual-art/",
+          "claim": "Section 1.3 : performances, photographie, films et autres médias.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "art-conceptuel-idee-oeuvre",
+      "interaction_slug": "art-conceptuel-idee-oeuvre-reponse-courte",
+      "interaction_id": "7eefd94e-c503-4553-bd10-209e0264f5b8",
+      "base": {
+        "prompt": "Quel artiste a présenté l’urinoir intitulé Fontaine en 1917, devenu célèbre dans l’histoire de l’art ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Marcel Duchamp",
+            "Duchamp"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Marcel Duchamp. Avec ses « ready-made », il a profondément changé la façon de penser ce qui peut être une œuvre d’art."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "A",
+      "rationale": "Garder un précédent célèbre, sans faire de Duchamp un membre d’un mouvement né plusieurs décennies plus tard.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "À quel artiste associe-t-on Fontaine, l’urinoir proposé comme œuvre d’art en 1917 ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Marcel Duchamp",
+            "Duchamp"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Marcel Duchamp. Ce ready-made remet en question ce qui peut être reconnu comme une œuvre d’art."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.moma.org/audio/playlist/352/4931",
+          "claim": "Notice audio : Fontaine créée en avril 1917 et soumise à une exposition sous pseudonyme.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Duchamp",
+          "Marcel Duchamp"
+        ],
+        "reject": [
+          "Andy Warhol",
+          "Salvador Dalí",
+          "Pablo Picasso"
+        ]
+      }
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "brecht-distanciation-theatrale",
+      "interaction_slug": "brecht-distanciation-theatrale-qcm",
+      "interaction_id": "cd789861-c62e-4fbe-b5bb-b677ad1a9661",
+      "base": {
+        "prompt": "Au théâtre, pourquoi Bertolt Brecht voulait-il parfois casser l’illusion du spectacle ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Encourager le public à examiner de manière critique les situations représentées"
+            },
+            {
+              "id": "b",
+              "label": "Faire croire que le spectacle n’est pas une représentation"
+            },
+            {
+              "id": "c",
+              "label": "Supprimer obligatoirement toute parole"
+            },
+            {
+              "id": "d",
+              "label": "Rendre tous les personnages moralement parfaits"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Pour inviter le public à réfléchir aux situations sociales montrées sur scène plutôt qu’à seulement s’identifier aux personnages."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "B",
+      "rationale": "Faire comprendre une intention de mise en scène ; ni absence d’émotion ni indifférence imposée.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Au théâtre, à quoi sert l’effet de distanciation associé à Brecht ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "À faire oublier toute présence d’acteurs"
+            },
+            {
+              "id": "b",
+              "label": "À encourager le public à prendre du recul sur la scène"
+            },
+            {
+              "id": "c",
+              "label": "À rendre tous les dialogues inaudibles"
+            },
+            {
+              "id": "d",
+              "label": "À remplacer systématiquement les acteurs par un film"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "À encourager une prise de recul. Le spectacle peut montrer ses artifices au lieu de laisser croire à une réalité intacte."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://bam.files.bbci.co.uk/bam/live/content/zy4yvcw/transcript",
+          "claim": "La transcription décrit le maintien de l’illusion et de la conscience de son artifice.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Illusion intégrale, inaudibilité et remplacement systématique des acteurs ne constituent pas ce principe."
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "brecht-distanciation-theatrale",
+      "interaction_slug": "brecht-distanciation-theatrale-vf",
+      "interaction_id": "5305f6ac-aae6-4309-829a-9f26330701f2",
+      "base": {
+        "prompt": "Chez Brecht, une chanson ou un panneau sur scène peut rappeler au public qu’il regarde une pièce.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Ces procédés interrompent l’illusion théâtrale et encouragent le regard critique."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "B",
+      "rationale": "Choisir un exemple observé dans une mise en scène plutôt qu’une liste de procédés non vérifiée.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Laisser voir les techniciens et les coulisses peut être un procédé de distanciation théâtrale.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le public voit alors comment le spectacle est fabriqué, tout en suivant l’histoire."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://bam.files.bbci.co.uk/bam/live/content/zy4yvcw/transcript",
+          "claim": "Techniciens visibles, murs retirés et théâtre montré comme théâtre dans Mère Courage.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "brecht-distanciation-theatrale",
+      "interaction_slug": "brecht-distanciation-theatrale-reponse-courte",
+      "interaction_id": "6210ebe1-1705-4716-887c-1bf8e2be081f",
+      "base": {
+        "prompt": "Quel dramaturge allemand est connu pour son « effet de distanciation » au théâtre ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Bertolt Brecht",
+            "Brecht"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Bertolt Brecht. Son théâtre invite le spectateur à observer et à questionner les comportements représentés."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "C",
+      "rationale": "Une œuvre remplace la troisième question sur le même effet ; nom propre exigeant, sans indice donnant la réponse.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel dramaturge allemand a écrit Mère Courage et ses enfants ?",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Bertolt Brecht",
+            "Brecht",
+            "Bertold Brecht"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Bertolt Brecht. Cette pièce est l’un des grands exemples de son théâtre épique."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://bam.files.bbci.co.uk/bam/live/content/zy4yvcw/transcript",
+          "claim": "Transcription consacrée à une mise en scène de Mère Courage et à la théorie de Brecht.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "La transcription relie explicitement la pièce et Brecht mais ne présente pas une notice bibliographique d’auteur ; ajouter cette notice avant validation du changement de cible."
+      ],
+      "status": "A_ARBITRER",
+      "grading_examples": {
+        "accept": [
+          "Brecht",
+          "Bertolt Brecht"
+        ],
+        "reject": [
+          "Goethe",
+          "Schiller",
+          "Samuel Beckett"
+        ]
+      }
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "chanson-de-geste-roland",
+      "interaction_slug": "chanson-de-geste-roland-qcm",
+      "interaction_id": "d081e4f4-112c-433a-8f61-411c08aced31",
+      "base": {
+        "prompt": "Dans La Chanson de Roland, quel empereur commande l’armée dont Roland protège l’arrière-garde ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Napoléon"
+            },
+            {
+              "id": "b",
+              "label": "Charlemagne"
+            },
+            {
+              "id": "c",
+              "label": "Auguste"
+            },
+            {
+              "id": "d",
+              "label": "Constantin"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Charlemagne. Cette épopée médiévale transforme un épisode historique en récit de bravoure et de loyauté."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "A",
+      "rationale": "Conserver un personnage connu avec quatre souverains ou chefs francs et français.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Dans La Chanson de Roland, quel souverain commande l’armée dont Roland protège l’arrière-garde ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Charles Martel"
+            },
+            {
+              "id": "b",
+              "label": "Louis IX"
+            },
+            {
+              "id": "c",
+              "label": "Charlemagne"
+            },
+            {
+              "id": "d",
+              "label": "Philippe Auguste"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Charlemagne. L’épopée raconte notamment le destin de son arrière-garde au retour d’Espagne."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.gutenberg.org/cache/epub/23819/pg23819-images.html",
+          "claim": "Préface et récit : Roland commande l’arrière-garde de Charlemagne.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Personnages réels de périodes distinctes ; aucun des trois autres ne commande cette armée dans le poème."
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "chanson-de-geste-roland",
+      "interaction_slug": "chanson-de-geste-roland-vrai-faux",
+      "interaction_id": "39d2d502-d111-4aa5-8c40-7f9a7d0cb4b3",
+      "base": {
+        "prompt": "Au Moyen Âge, les chansons de geste racontaient notamment les exploits de héros et de guerriers.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Ces longs poèmes épiques mettaient en scène des personnages exemplaires et des batailles mémorables."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "B",
+      "rationale": "Distinguer fiction épique et document factuel, sans présenter les adversaires du poème comme les adversaires historiques.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "La Chanson de Roland est une chronique qui reproduit exactement le déroulement historique de la bataille.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. C’est une épopée : le souvenir d’un événement historique y est transformé par la légende."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.gutenberg.org/cache/epub/23819/pg23819-images.html",
+          "claim": "Préface : la légende travaille le souvenir de la défaite de Roncevaux.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "chanson-de-geste-roland",
+      "interaction_slug": "chanson-de-geste-roland-reponse-courte",
+      "interaction_id": "6d0557a5-1fba-4fc5-a345-688257f90935",
+      "base": {
+        "prompt": "Comment appelle-t-on le genre de poème médiéval auquel appartient La Chanson de Roland ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "chanson de geste",
+            "une chanson de geste",
+            "les chansons de geste"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Une chanson de geste : un long poème qui raconte des exploits héroïques."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "B",
+      "rationale": "Un lieu remplace le genre presque donné par le titre de la question.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Dans quelle vallée pyrénéenne se déroule le dernier combat de Roland dans la célèbre épopée ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Roncevaux",
+            "Ronceval",
+            "Roncesvalles",
+            "Roncevalles"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Roncevaux. Le poème fait de cet épisode un récit héroïque bien différent d’un compte rendu historique."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.gutenberg.org/cache/epub/23819/pg23819-images.html",
+          "claim": "Ronceval/Roncevaux comme lieu de la bataille et du dernier combat.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Roncevaux",
+          "Roncesvalles"
+        ],
+        "reject": [
+          "Azincourt",
+          "Poitiers",
+          "Alésia"
+        ]
+      }
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "chinua-achebe-roman-postcolonial",
+      "interaction_slug": "chinua-achebe-roman-postcolonial-qcm",
+      "interaction_id": "336a9932-7a9f-4939-9379-d3460cd4cb0e",
+      "base": {
+        "prompt": "Dans Le Monde s’effondre, quel bouleversement touche la communauté igbo racontée par Chinua Achebe ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Les transformations d’une société igbo face à la colonisation"
+            },
+            {
+              "id": "b",
+              "label": "La Révolution française vue depuis Paris"
+            },
+            {
+              "id": "c",
+              "label": "La conquête de Mars"
+            },
+            {
+              "id": "d",
+              "label": "La naissance de la photographie numérique"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "L’arrivée de missionnaires et du pouvoir colonial. Le roman décrit aussi la richesse et les tensions de la société igbo."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "B",
+      "rationale": "Un récit et un personnage donnent du contexte à une œuvre du patrimoine mondial.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Dans Le Monde s’effondre de Chinua Achebe, quel bouleversement atteint la communauté d’Okonkwo ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La colonisation britannique et l’arrivée de missionnaires"
+            },
+            {
+              "id": "b",
+              "label": "La guerre du Biafra dans les années 1960"
+            },
+            {
+              "id": "c",
+              "label": "La conquête romaine de l’Afrique"
+            },
+            {
+              "id": "d",
+              "label": "La fin de l’apartheid en Afrique du Sud"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "La colonisation britannique et l’arrivée de missionnaires. Le roman suit leurs effets sur une communauté igbo."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.penguinrandomhouse.com/books/565351/things-fall-apart-by-chinua-achebe/paperback/",
+          "claim": "Résumé : Okonkwo, communauté igbo et colonisation politique et religieuse britannique à la fin du XIXe siècle.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Trois événements africains réels, mais extérieurs à la période et au lieu de l’intrigue."
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "chinua-achebe-roman-postcolonial",
+      "interaction_slug": "chinua-achebe-roman-postcolonial-vf",
+      "interaction_id": "bd2d9da8-0719-45ef-880c-f79840fb50bd",
+      "base": {
+        "prompt": "Dans Le Monde s’effondre, la communauté igbo est décrite comme une société sans aucun conflit interne.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Le livre raconte aussi les règles, les rivalités et les tensions qui existaient avant la domination coloniale."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "B",
+      "rationale": "Explorer le point de vue narratif, distinct de l’événement et du pays de l’auteur.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Le Monde s’effondre raconte la rencontre coloniale depuis le point de vue d’une communauté africaine.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Achebe place la vie des personnages igbo au centre du récit, plutôt que le regard du colonisateur."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.penguinrandomhouse.com/books/565351/things-fall-apart-by-chinua-achebe/paperback/",
+          "claim": "Le résumé de l’éditeur souligne la perspective de la communauté colonisée.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "chinua-achebe-roman-postcolonial",
+      "interaction_slug": "chinua-achebe-roman-postcolonial-reponse-courte",
+      "interaction_id": "7c85d4cc-b608-4653-9860-0899ca01a2ac",
+      "base": {
+        "prompt": "Quel écrivain nigérian a écrit Le Monde s’effondre, publié en 1958 ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Chinua Achebe",
+            "Achebe"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Chinua Achebe. Ce roman majeur raconte la colonisation depuis la perspective d’une communauté africaine."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "B",
+      "rationale": "Un repère culturel et géographique remplace un auteur déjà nommé dans le QCM.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "À quel pays africain associe-t-on l’écrivain Chinua Achebe, auteur du Monde s’effondre ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Nigeria",
+            "Nigéria",
+            "le Nigeria",
+            "le Nigéria"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Le Nigeria. Achebe est l’un des grands écrivains nigérians de langue anglaise."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://thebookerprizes.com/the-booker-library/authors/chinua-achebe",
+          "claim": "Notice des Booker Prizes : Nigerian author.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Nigeria",
+          "Nigéria"
+        ],
+        "reject": [
+          "Niger",
+          "Ghana",
+          "Afrique du Sud"
+        ]
+      }
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "cinema-bollywood-industrie-codes",
+      "interaction_slug": "cinema-bollywood-industrie-codes-qcm",
+      "interaction_id": "5c85f29f-fec8-4a1d-abed-eb888088ef98",
+      "base": {
+        "prompt": "Quand on parle de Bollywood, de quelle industrie du cinéma s’agit-il ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "L’industrie cinématographique hindi associée à Mumbai"
+            },
+            {
+              "id": "b",
+              "label": "Tous les films produits dans toutes les langues de l’Inde"
+            },
+            {
+              "id": "c",
+              "label": "Uniquement les films muets indiens"
+            },
+            {
+              "id": "d",
+              "label": "Le cinéma indépendant japonais"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Principalement du cinéma en hindi produit autour de Mumbai. L’Inde possède aussi de nombreuses autres industries du film."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "B",
+      "rationale": "Séparer langue et ville ; les autres langues correspondent à de véritables cinémas indiens.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "À quelle langue est principalement associée l’industrie cinématographique appelée Bollywood ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le tamoul"
+            },
+            {
+              "id": "b",
+              "label": "Le bengali"
+            },
+            {
+              "id": "c",
+              "label": "Le télougou"
+            },
+            {
+              "id": "d",
+              "label": "Le hindi"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "Le hindi. Bollywood désigne une partie du cinéma indien, et non toutes ses industries régionales."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.bfi.org.uk/lists/10-great-films-set-mumbai",
+          "claim": "Article BFI sur Mumbai, Bollywood et les films du cinéma hindi.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Trois langues d’importantes industries indiennes, sans assimiler tout le pays à Bollywood."
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "cinema-bollywood-industrie-codes",
+      "interaction_slug": "cinema-bollywood-industrie-codes-reponse-courte",
+      "interaction_id": "fbd5fc29-b138-40ab-ba39-18fbb1667859",
+      "base": {
+        "prompt": "Dans quelle ville indienne se trouve le principal centre de l’industrie de Bollywood ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Mumbai",
+            "Bombay",
+            "à Mumbai",
+            "à Bombay"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "À Mumbai, anciennement Bombay. Le nom Bollywood combine Bombay et Hollywood."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "A",
+      "rationale": "Conserver les deux noms équivalents de la ville ; le QCM ne la donne plus.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quelle grande ville indienne est le principal centre de Bollywood ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Mumbai",
+            "Bombay",
+            "Mumbaï"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Mumbai, également connue sous son ancien nom de Bombay. C’est un grand centre du cinéma indien de langue hindi."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.bfi.org.uk/lists/10-great-films-set-mumbai",
+          "claim": "Mumbai présentée comme home of Bollywood.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Mumbai",
+          "Bombay",
+          "Mumbaï"
+        ],
+        "reject": [
+          "New Delhi",
+          "Chennai",
+          "Calcutta"
+        ]
+      }
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "clair-obscur-peinture-baroque",
+      "interaction_slug": "clair-obscur-peinture-baroque-qcm",
+      "interaction_id": "cbce65a2-cd39-4a72-91ad-3da8f9f75ebf",
+      "base": {
+        "prompt": "En peinture, comment appelle-t-on le jeu de lumière et d’ombre qui donne du relief aux personnages ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Clair-obscur"
+            },
+            {
+              "id": "b",
+              "label": "Perspective linéaire"
+            },
+            {
+              "id": "c",
+              "label": "Pointillisme"
+            },
+            {
+              "id": "d",
+              "label": "Collage"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Le clair-obscur. Les peintres l’utilisent pour faire ressortir les volumes et parfois accentuer le drame."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "A",
+      "rationale": "Conserver une clé de lecture visuelle plutôt qu’une date de mouvement.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "En peinture, quel procédé joue sur les contrastes de lumière et d’ombre pour suggérer les volumes ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le pointillisme"
+            },
+            {
+              "id": "b",
+              "label": "Le clair-obscur"
+            },
+            {
+              "id": "c",
+              "label": "La perspective linéaire"
+            },
+            {
+              "id": "d",
+              "label": "Le collage"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Le clair-obscur. Les écarts entre zones claires et sombres donnent du relief aux formes."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.nationalgallery.org.uk/paintings/glossary/chiaroscuro",
+          "claim": "Chiaroscuro : contrastes de tons suggérant volume et modelé.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Autres procédés artistiques ; ils ne désignent pas le contraste clair/sombre."
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "clair-obscur-peinture-baroque",
+      "interaction_slug": "clair-obscur-peinture-baroque-vrai-faux",
+      "interaction_id": "acc726f4-0c5f-4693-ac43-fe213393724e",
+      "base": {
+        "prompt": "Le clair-obscur utilise les zones éclairées et sombres pour donner une impression de volume.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les contrastes et les passages progressifs entre lumière et ombre aident à modeler les formes."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "B",
+      "rationale": "Une fonction expressive complète la question de volume.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Chez le Caravage, les contrastes de lumière peuvent renforcer le caractère dramatique d’une scène.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Dans son Souper à Emmaüs, l’éclairage souligne notamment la surprise des personnages."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.nationalgallery.org.uk/paintings/michelangelo-merisi-da-caravaggio-the-supper-at-emmaus",
+          "claim": "Notice : contrastes de lumière et d’ombre pour accroître le drame de la scène.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "clair-obscur-peinture-baroque",
+      "interaction_slug": "clair-obscur-peinture-baroque-reponse-courte",
+      "interaction_id": "b6b61ddb-5c9f-4abb-a6d1-7b3eaded6cbc",
+      "base": {
+        "prompt": "Quel peintre italien du Baroque est célèbre pour ses scènes dramatiquement éclairées ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Caravage",
+            "Le Caravage",
+            "Caravaggio",
+            "Michelangelo Merisi",
+            "Michelangelo Merisi da Caravaggio"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Le Caravage. Ses personnages surgissent souvent de l’obscurité sous une lumière très contrastée."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "B",
+      "rationale": "Remplacer un indice stylistique partagé par plusieurs peintres par une œuvre précisément identifiée.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel peintre italien a réalisé Le Souper à Emmaüs de 1601 conservé à la National Gallery de Londres ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Le Caravage",
+            "Caravage",
+            "Caravaggio",
+            "Michelangelo Merisi",
+            "Michelangelo Merisi da Caravaggio"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Le Caravage. Son éclairage très contrasté donne une grande intensité à cette scène."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.nationalgallery.org.uk/paintings/michelangelo-merisi-da-caravaggio-the-supper-at-emmaus",
+          "claim": "Attribution et date 1601 du tableau NG172.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Caravage",
+          "Le Caravage",
+          "Caravaggio"
+        ],
+        "reject": [
+          "Rembrandt",
+          "Georges de La Tour",
+          "Léonard de Vinci"
+        ]
+      }
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "composantes-opera",
+      "interaction_slug": "composantes-opera-qcm",
+      "interaction_id": "0f8e6a11-4d91-4063-afc2-d2777b5c093f",
+      "base": {
+        "prompt": "À l’opéra, à quoi sert souvent un récitatif, chanté sur un rythme proche de la parole ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Faire avancer l’action dramatique par un chant proche de la parole"
+            },
+            {
+              "id": "b",
+              "label": "Remplacer obligatoirement tout l’orchestre"
+            },
+            {
+              "id": "c",
+              "label": "Servir uniquement à saluer le public"
+            },
+            {
+              "id": "d",
+              "label": "Présenter exclusivement une danse sans texte"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "À faire avancer l’histoire en transmettant dialogues et informations entre les moments musicaux."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "C",
+      "rationale": "Conserver un terme d’écoute avancé, avec trois autres éléments de spectacle comme repères.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Dans un opéra, qu’est-ce qui caractérise un récitatif ?",
+        "difficulty": 4,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Un passage instrumental sans voix"
+            },
+            {
+              "id": "b",
+              "label": "Un chœur chanté à l’unisson"
+            },
+            {
+              "id": "c",
+              "label": "Un chant au rythme proche de la parole"
+            },
+            {
+              "id": "d",
+              "label": "Une danse sans accompagnement"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Un chant au rythme proche de la parole. Le récitatif se distingue ainsi d’un air plus développé."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.operaphila.org/your-visit/opera-101/the-language-of-opera/",
+          "claim": "RECITATIVE : paroles chantées selon le rythme de la parole naturelle.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Instrumental, chœur et danse correspondent à d’autres composantes musicales ou scéniques."
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "composantes-opera",
+      "interaction_slug": "composantes-opera-vf",
+      "interaction_id": "721f1361-1478-4dd9-b68a-b9b6d2b43ce4",
+      "base": {
+        "prompt": "Un opéra mêle le chant à des éléments de théâtre et de mise en scène.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Musique, interprétation, décors et costumes contribuent ensemble au spectacle."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "A",
+      "rationale": "Conserver la dimension de spectacle ; ne pas confondre opéra et simple concert.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "À l’opéra, les chanteurs incarnent aussi des personnages sur scène.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. L’opéra associe la musique à une action théâtrale et à une mise en scène."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.operaphila.org/your-visit/opera-101/the-language-of-opera/",
+          "claim": "Glossaire : actes, jeu sur scène, scènes et répétitions des chanteurs/acteurs.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Arts & Culture",
+      "node_slug": "composantes-opera",
+      "interaction_slug": "composantes-opera-reponse-courte",
+      "interaction_id": "334c6df5-e699-4960-a810-658fdcb331bd",
+      "base": {
+        "prompt": "À l’opéra, comment appelle-t-on le morceau où un personnage chante généralement seul pour exprimer une émotion ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "air",
+            "un air",
+            "aria",
+            "une aria",
+            "air d’opéra"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Un air, ou une aria. À la différence du récitatif, il met souvent l’expression musicale au premier plan."
+      },
+      "origin": "COMPLEMENT_ARTS",
+      "category": "A",
+      "rationale": "Conserver les deux termes réellement équivalents ; un morceau soliste se distingue d’un chœur et du récitatif.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "À l’opéra, quel terme, en français ou en italien, désigne un morceau chanté en solo ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "air",
+            "un air",
+            "aria",
+            "une aria"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Un air, ou aria. C’est un morceau confié à une voix soliste dans l’opéra."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.operaphila.org/your-visit/opera-101/the-language-of-opera/",
+          "claim": "ARIA : chant solo dans un opéra.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "air",
+          "un air",
+          "aria"
+        ],
+        "reject": [
+          "duo",
+          "chœur",
+          "ouverture"
+        ]
+      }
+    }
+  ]
+}

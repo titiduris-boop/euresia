@@ -1,0 +1,28 @@
+{
+  "status": "DESIGN_PROPOSAL_NOT_CONNECTED_TO_RUNTIME",
+  "anchors": [300, 450, 600, 750, 900],
+  "trusted_domain": {"estimate_status": "established", "min_confidence": 0.65, "min_evidence": 8},
+  "untrusted_domain_cycle": [1, 1, 2],
+  "cycles_by_nearest_anchor": {
+    "1": [1, 1, 2],
+    "2": [1, 2, 2],
+    "3": [2, 3, 3],
+    "4": [3, 4, 4, 3, 4, 5],
+    "5": [3, 4, 5, 4, 5, 5]
+  },
+  "max_upward_step": 1,
+  "failure_window": 3,
+  "failures_for_temporary_easing": 2,
+  "temporary_easing_levels": 1,
+  "writes_to_rating": false,
+  "duel_duration_seconds": 20,
+  "duel_shared_plan_required": true,
+  "initial_diagnostic_max_level": 2,
+  "unresolved": [
+    "Calibrer les cycles et la fenêtre d’échecs en bêta : ce ne sont pas des seuils de déblocage.",
+    "Définir la difficulté de mission lorsque ses trois interactions ont des niveaux distincts.",
+    "Définir la sélection commune des duels avant toute implémentation.",
+    "Résoudre les catégories D avec une nouvelle identité de connaissance : aucune maîtrise ancienne transférée automatiquement.",
+    "Prévoir un catalogue V3 immuable avec types et niveaux versionnés, sans assouplir les protections V2."
+  ]
+}

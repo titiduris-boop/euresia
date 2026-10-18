@@ -17,6 +17,11 @@ const check = name => { proof.checks.push(name); console.log(`PASS ${name}`); };
 const admin = createClient(process.env.NEXT_PUBLIC_SUPABASE_URL, process.env.SUPABASE_SECRET_KEY,
   { auth: { persistSession: false } });
 const checked = result => { if (result.error) throw result.error; return result.data; };
+const contentRelease=process.env.CULTURE_G_V3_E2E==='1'
+  ? checked(await admin.from('content_activation_v2').select('release_id').single()).release_id : 'e2e-v2';
+if(process.env.CULTURE_G_V3_E2E==='1'){
+  assert.equal(process.env.CONTENT_CATALOG_V3,'1');assert.match(contentRelease,/^culture-g-v3-browser-/);
+}
 const uuidLiteral = value => {
   assert.match(value, /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i);
   return `'${value}'`;
@@ -122,7 +127,7 @@ try {
   for (let position = 0; position < 10; position++) {
     for (let n = 0; !diagnostic?.item; n++) { assert.ok(n < 100, 'Diagnostic item unavailable'); await delay(100); }
     const item = diagnostic.item;
-    const version = checked(await admin.from('interaction_versions_v2').select('*').eq('release_id', 'e2e-v2')
+    const version = checked(await admin.from('interaction_versions_v2').select('*').eq('release_id', contentRelease)
       .eq('interaction_id', item.interaction.id).single());
     assert.equal(item.interaction.prompt, version.prompt);
     await page.locator('input[name="quiz-answer"], input[placeholder="Ta réponse…"]').first().fill(version.solution_payload.accepted_answers[0]);
@@ -135,7 +140,7 @@ try {
     await page.getByRole('button', { name: position === 9 ? 'Voir mon profil' : 'Continuer', exact: true }).click();
   }
   const runs = checked(await admin.from('diagnostic_runs').select('status,content_release_id').eq('user_id', user.id));
-  assert.ok(runs.some(r => r.status === 'completed' && r.content_release_id === 'e2e-v2'));
+  assert.ok(runs.some(r => r.status === 'completed' && r.content_release_id === contentRelease));
   check('Ten browser diagnostic questions: V2 prompts, grading, corrections, completion');
   const mission = checked(await admin.from('missions').select('id').eq('validation_status', 'validated')
     .eq('slug', 'externalite-effet-hors-marche').single());
@@ -147,7 +152,7 @@ try {
   await page.getByRole('button', { name: 'Continuer', exact: true }).click();
   const seenTypes = new Set();
   for (const step of steps.filter(s => s.interaction_id)) {
-    const version = checked(await admin.from('interaction_versions_v2').select('*').eq('release_id', 'e2e-v2')
+    const version = checked(await admin.from('interaction_versions_v2').select('*').eq('release_id', contentRelease)
       .eq('interaction_id', step.interaction_id).single());
     seenTypes.add(version.interaction_type); await page.getByText(version.prompt, { exact: true }).waitFor();
     const submitted = page.waitForResponse(r => r.url().endsWith('/api/attempts') && r.request().method() === 'POST');
@@ -166,7 +171,7 @@ try {
   assert.equal(seenTypes.size, 3);
   await page.getByText('Mission terminée', { exact: true }).waitFor();
   const attempts = checked(await admin.from('attempts').select('content_release_id,is_correct').eq('user_id', user.id));
-  assert.ok(attempts.length >= 13 && attempts.every(a => a.content_release_id === 'e2e-v2' && a.is_correct));
+  assert.ok(attempts.length >= 13 && attempts.every(a => a.content_release_id === contentRelease && a.is_correct));
   assert.ok(checked(await admin.from('xp_events').select('id').eq('user_id', user.id)).length);
   check('Browser mission: QCM / true-false / short answer; V2 attempt pinning and XP');
   // Production regression: the Express /next route creates the mission run on
@@ -190,7 +195,7 @@ try {
   assert.equal(expressRun.mission_id, expressNext.mission.id);
   assert.equal(expressRun.learning_session_id, expressCreated.sessionId);
   assert.equal(expressRun.session_slot_id, expressNext.currentSlot.id);
-  assert.equal(expressRun.content_release_id, 'e2e-v2');
+  assert.equal(expressRun.content_release_id, contentRelease);
   assert.equal(expressRun.content_client_protocol, 2);
   const expressRetryResponse = await page.request.post(origin + '/api/sessions/express-v1/next', {
     data: { sessionId: expressCreated.sessionId },
@@ -200,6 +205,11 @@ try {
   assert.equal(expressRetry.missionRun.id, expressNext.missionRun.id);
   assert.equal(expressRetry.missionRun.resumed, true);
   check('Express start and next: V2 run protocol 2, pinned V2 release and idempotent retry');
+  if(process.env.CULTURE_G_V3_E2E==='1'){
+    const {extraV3Recipe}=await import('./test-content-v3-browser-extra.mjs');
+    await extraV3Recipe({page,admin,origin,release:contentRelease,userId:user.id,missionId:mission.id,expressRunId:expressRun.id??expressNext.missionRun.id,check});
+    await page.reload();await acknowledgeRewards(page);
+  }
   const day = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(new Date());
   await page.goto(origin + '/jeu/defi-du-jour');
   await page.getByRole('button', { name: 'Commencer le défi', exact: true }).click();
@@ -220,7 +230,7 @@ try {
   await waitForData(async () => checked(await admin.rpc('get_daily_challenge_state_v1',
     { p_actor_id: user.id, p_date: day })), s => s.status === 'completed');
   await page.reload(); await page.getByRole('heading', { name: 'Correction', exact: true }).waitFor();
-  assert.equal(readIsolatedSql(`select c.content_release_id from public.daily_challenges_v1 c join public.daily_challenge_runs_v1 r on r.challenge_id=c.id where r.user_id=${uuidLiteral(user.id)}`), 'e2e-v2');
+  assert.equal(readIsolatedSql(`select c.content_release_id from public.daily_challenges_v1 c join public.daily_challenge_runs_v1 r on r.challenge_id=c.id where r.user_id=${uuidLiteral(user.id)}`), contentRelease);
   check('Browser daily challenge: seven answers, correction and V2 snapshot');
   // The second participant is an isolated fixture; signup/onboarding were exercised above.
   const other = checked(await admin.auth.admin.createUser({ email: friendEmail,
@@ -228,7 +238,7 @@ try {
   await checked(await admin.from('profiles').update({ username: friendName }).eq('id', other.id));
   const onboarding = checked(await admin.from('user_onboarding_profiles').select('*').eq('user_id', user.id).single());
   await checked(await admin.from('user_onboarding_profiles').insert({ ...onboarding, user_id: other.id }));
-  const completed = checked(await admin.from('diagnostic_runs').select('*').eq('user_id', user.id).eq('status', 'completed').single());
+  const completed = checked(await admin.from('diagnostic_runs').select('*').eq('user_id', user.id).eq('status', 'completed').eq('analysis_kind','initial').single());
   const { id: ignoredId, ...completedFixture } = completed; void ignoredId;
   await checked(await admin.from('diagnostic_runs').insert({ ...completedFixture, user_id: other.id }));
   const otherContext = await browser.newContext(); const otherPage = await otherContext.newPage();
@@ -243,9 +253,16 @@ try {
     overview => overview.friends.some(f => f.username === friendName));
   check('Browser friendship request and acceptance');
   await page.reload(); await page.getByRole('button', { name: `Défier ${friendName}`, exact: true }).first().click();
-  const duel = await waitForData(async () => JSON.parse(readIsolatedSql(`select coalesce(jsonb_agg(to_jsonb(d)),'[]') from public.duels d where challenger_id=${uuidLiteral(user.id)}`)), rows => rows.length === 1);
+  let duel;
+  try {
+    duel=await waitForData(async () => JSON.parse(readIsolatedSql(`select coalesce(jsonb_agg(to_jsonb(d)),'[]') from public.duels d where challenger_id=${uuidLiteral(user.id)}`)), rows => rows.length === 1);
+  } catch(error) {
+    // Diagnostic only on the disposable stack, never mask a failed UI action.
+    const probe=await admin.rpc('create_duel_v1',{p_actor_id:user.id,p_username:friendName});
+    throw new Error(`${error.message}; isolated RPC diagnostic: ${probe.error?.code??'RPC_OK'} ${probe.error?.message??'UI action did not create its duel'}`);
+  }
   const duelId = duel[0].id;
-  assert.equal(duel[0].content_release_id, 'e2e-v2');
+  assert.equal(duel[0].content_release_id, contentRelease);
   await otherPage.goto(origin + '/jeu/duels'); await otherPage.getByRole('button', { name: /Accepter/ }).first().click();
   // Do not cancel the acceptance server action by navigating immediately after click.
   // The UI navigates only once acceptance has committed.
@@ -268,7 +285,9 @@ try {
           q.publicPayload.options.find(o => o.id === solution.correct_option_id).label;
         await participant.getByLabel(label, { exact: true }).check();
       }
-      await participant.getByRole('button', { name: 'Valider', exact: true }).click();
+      // QCM/true-false submit immediately on selection; only text answers use the form button.
+      if (q.interactionType === 'short_answer')
+        await participant.getByRole('button', { name: 'Valider', exact: true }).click();
     }
   }
   await waitForData(async () => checked(await admin.rpc('get_duel_play_state_v1', {

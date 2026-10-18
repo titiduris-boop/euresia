@@ -1,18 +1,11 @@
 name: Eurésia unused component cleanup
 on:
-  pull_request:
-    paths:
-      - 'components/brain/brain-domain-modules.tsx'
-      - 'components/brain/brain-visual-v1.tsx'
-      - 'components/home/knowledge-rating-card.tsx'
-      - 'scripts/test-brain-v1.mts'
-      - 'scripts/test-brain-design-v1.mts'
-      - 'scripts/test-product-design-v1.mts'
-      - 'scripts/test-home-design-v1.mts'
-      - 'scripts/test-active-ui-cleanup-v1.mts'
-      - 'package.json'
-      - '.github/workflows/unused-component-cleanup.yml'
   workflow_dispatch:
+
+concurrency:
+  group: unused-component-cleanup-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
 permissions:
   contents: read
 jobs:

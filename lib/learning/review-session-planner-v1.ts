@@ -53,7 +53,7 @@ export function planReviewSessionV1({ candidates, now, globalRating, maxSlots = 
     priorityScore: selectedScores.get(candidate.missionId) ?? 0,
     selectionReason: reasons(candidate, now).join("|") || "consolidation",
     candidateCount: eligible.length,
-    targetDifficulty: ratingToTargetDifficultyV1(candidate.domainRating ?? globalRating),
+    targetDifficulty: candidate.targetDifficultyOverride ?? ratingToTargetDifficultyV1(candidate.domainRating ?? globalRating),
   }));
   return { slots, eligibleCount: eligible.length };
 }

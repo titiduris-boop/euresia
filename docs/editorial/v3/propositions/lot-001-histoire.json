@@ -1,0 +1,2437 @@
+{
+  "schema_version": "v3-editorial-batch-1",
+  "status": "EDITORIAL_DRAFT_NOT_FOR_IMPORT",
+  "source_release": "culture-g-v2-f67f6a8af8591ee4",
+  "entries": [
+    {
+      "domain": "Histoire",
+      "node_slug": "premieres-villes-ecriture-mesopotamie",
+      "interaction_slug": "premieres-villes-ecriture-mesopotamie-qcm",
+      "interaction_id": "4a4d32e9-afd7-4251-96d1-0a835c2c71b7",
+      "base": {
+        "prompt": "À quoi servaient beaucoup des premiers documents écrits en Mésopotamie ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "À tenir les comptes des récoltes et des biens"
+            },
+            {
+              "id": "b",
+              "label": "À raconter les voyages de Marco Polo"
+            },
+            {
+              "id": "c",
+              "label": "À publier les débats du Sénat romain"
+            },
+            {
+              "id": "d",
+              "label": "À traduire les poèmes d’Homère"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "À tenir des comptes. Ces documents permettaient notamment de suivre les biens stockés et distribués."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "B",
+      "rationale": "Les distracteurs anachroniques sont remplacés par des usages réels de l’écriture, mais postérieurs aux premiers comptes.",
+      "difficulty_rationale": "Fait moins évident, contexte concret et vocabulaire courant.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "À quoi servaient beaucoup des premières tablettes écrites en Mésopotamie ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "À compter les récoltes et les biens"
+            },
+            {
+              "id": "b",
+              "label": "À recueillir des récits héroïques"
+            },
+            {
+              "id": "c",
+              "label": "À consigner des lois royales"
+            },
+            {
+              "id": "d",
+              "label": "À noter des observations du ciel"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "À compter les récoltes et les biens. Beaucoup des premiers écrits conservés sont des comptes, bien avant les grands récits littéraires.",
+        "difficulty": 2
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://sites.utexas.edu/dsb/tokens/from-accounting-to-writing/",
+          "claim": "Origines comptables des premiers signes écrits ; ne pas prétendre que toute écriture est comptable.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Niveau perçu et intérêt à confirmer en bêta ; aucune approbation humaine V3."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Récits, lois et astronomie sont des usages authentiques ultérieurs ; « premières » et « beaucoup » rendent la comptabilité seule défendable."
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "premieres-villes-ecriture-mesopotamie",
+      "interaction_slug": "premieres-villes-ecriture-mesopotamie-vf",
+      "interaction_id": "c0a9889e-32c5-446e-b985-da65b4027a1c",
+      "base": {
+        "prompt": "La Mésopotamie a été gouvernée par un seul peuple pendant toute son histoire.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Des peuples et des royaumes différents s’y sont succédé, notamment les Sumériens et les Babyloniens."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "B",
+      "rationale": "Remplacer l’absolu « un seul peuple pendant toute son histoire » par une distinction utile entre région et peuple.",
+      "difficulty_rationale": "Fait moins évident, contexte concret et vocabulaire courant.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "La Mésopotamie est le nom d’une région, plutôt que celui d’un peuple unique.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Cette région entre le Tigre et l’Euphrate a accueilli plusieurs sociétés au fil des siècles.",
+        "difficulty": 2
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.britishmuseum.org/collection/galleries/mesopotamia",
+          "claim": "Région entre Tigre et Euphrate ; sociétés et villes anciennes. Page refusée, extrait indexé consulté.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Niveau perçu et intérêt à confirmer en bêta ; aucune approbation humaine V3."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "premieres-villes-ecriture-mesopotamie",
+      "interaction_slug": "premieres-villes-ecriture-mesopotamie-reponse-courte",
+      "interaction_id": "45cd3e6c-0074-420b-b8a1-b2c15f73babf",
+      "base": {
+        "prompt": "Quel fleuve coule en Mésopotamie aux côtés de l’Euphrate ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Tigre",
+            "le Tigre"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Le Tigre. Le nom Mésopotamie signifie « entre les fleuves »."
+      },
+      "origin": "PILOTE_ACCUEIL_70",
+      "category": "A",
+      "rationale": "Conserver un nom géographique identifiable ; Tigris est la même rivière, pas un synonyme inventé.",
+      "difficulty_rationale": "Fait moins évident, contexte concret et vocabulaire courant.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "La Mésopotamie s’étend entre l’Euphrate et un autre grand fleuve. Lequel ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Tigre",
+            "le Tigre",
+            "Tigris"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Le Tigre. Avec l’Euphrate, il donne son sens au nom Mésopotamie : « entre les fleuves ».",
+        "difficulty": 2
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.britishmuseum.org/collection/galleries/mesopotamia",
+          "claim": "Région entre Tigre et Euphrate ; sociétés et villes anciennes. Page refusée, extrait indexé consulté.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Niveau perçu et intérêt à confirmer en bêta ; aucune approbation humaine V3."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Tigre",
+          "le Tigre",
+          "Tigris"
+        ],
+        "reject": [
+          "Nil",
+          "Euphrate",
+          "Gange"
+        ]
+      }
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "chute-mur-berlin-1989",
+      "interaction_slug": "mur-berlin-date-qcm",
+      "interaction_id": "42261066-108a-4fec-bf1e-68c03ab27a3f",
+      "base": {
+        "prompt": "Que séparait le mur de Berlin au cœur de la ville ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Berlin-Est et Berlin-Ouest"
+            },
+            {
+              "id": "b",
+              "label": "L’Allemagne et la France"
+            },
+            {
+              "id": "c",
+              "label": "La Pologne et l’Union soviétique"
+            },
+            {
+              "id": "d",
+              "label": "Berlin et Munich"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Berlin-Est et Berlin-Ouest. Le mur matérialisait la division de la ville pendant la guerre froide."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "B",
+      "rationale": "Conserver le repère connu, remplacer des frontières entre pays par des divisions urbaines comparables.",
+      "difficulty_rationale": "Repère familier, sans prérequis spécialisé.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Au cœur de Berlin, quelles parties de la ville le mur séparait-il ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Berlin-Est et Berlin-Ouest"
+            },
+            {
+              "id": "b",
+              "label": "Berlin-Nord et Berlin-Sud"
+            },
+            {
+              "id": "c",
+              "label": "Le centre-ville et les quartiers périphériques"
+            },
+            {
+              "id": "d",
+              "label": "Les quartiers résidentiels et les quartiers industriels"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Berlin-Est et Berlin-Ouest. Le mur est devenu un symbole de la division de la ville pendant la guerre froide.",
+        "difficulty": 1
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.chronik-der-mauer.de/en/chronicle/_year1989/_month11/?moc=1&month=11&opennid=182527&year=1989",
+          "claim": "Ouverture des passages du mur en novembre 1989.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Niveau perçu et intérêt à confirmer en bêta ; aucune approbation humaine V3."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre réponses de même nature ; la correction distingue la cible des autres propositions."
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "chute-mur-berlin-1989",
+      "interaction_slug": "mur-berlin-reunification-vf",
+      "interaction_id": "cb9946f9-5c58-46e4-91fc-d559741395ba",
+      "base": {
+        "prompt": "L’Allemagne est réunifiée dès le soir de l’ouverture du mur, le 9 novembre 1989.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. L’ouverture du mur précède la réunification officielle, le 3 octobre 1990."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "A",
+      "rationale": "Distinguer deux événements souvent confondus sans ajouter de piège syntaxique.",
+      "difficulty_rationale": "Fait moins évident, contexte concret et vocabulaire courant.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "L’Allemagne est réunifiée le soir où s’ouvrent les passages du mur de Berlin, en novembre 1989.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. La réunification officielle intervient le 3 octobre 1990, près d’un an après l’ouverture du mur.",
+        "difficulty": 2
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.chronik-der-mauer.de/en/chronicle/_year1989/_month11/?moc=1&month=11&opennid=182527&year=1989",
+          "claim": "Ouverture des passages du mur en novembre 1989.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        },
+        {
+          "url": "https://www.bundesregierung.de/breg-de/service/newsletter-und-abos/bulletin/staatsakt-in-berlin-zum-tag-der-deutschen-einheit-am-3-oktober-1990-ansprache-des-bundespraesidenten-787736",
+          "claim": "Réunification allemande le 3 octobre 1990.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Niveau perçu et intérêt à confirmer en bêta ; aucune approbation humaine V3."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "chute-mur-berlin-1989",
+      "interaction_slug": "mur-berlin-mois-short",
+      "interaction_id": "6dd44fde-ad99-4845-8f2d-0847193938dd",
+      "base": {
+        "prompt": "Durant quel mois de 1989 les Berlinois peuvent-ils enfin franchir librement le mur ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "novembre",
+            "en novembre",
+            "novembre 1989",
+            "en novembre 1989"
+          ]
+        },
+        "explanation": "Novembre. Les points de passage s’ouvrent dans la soirée du 9 novembre 1989."
+      },
+      "origin": "PILOTE_ACCUEIL_70",
+      "category": "A",
+      "rationale": "Le verbe ouvrir décrit les passages ; le mois numérique 11 est juste lorsque l’année figure déjà dans la question.",
+      "difficulty_rationale": "Fait moins évident, contexte concret et vocabulaire courant.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "En quel mois de 1989 les passages du mur de Berlin s’ouvrent-ils ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "novembre",
+            "en novembre",
+            "novembre 1989",
+            "en novembre 1989",
+            "11"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Novembre. Les passages s’ouvrent dans la soirée du 9 novembre 1989 ; le mur n’est pas démoli d’un seul coup.",
+        "difficulty": 2
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.chronik-der-mauer.de/en/chronicle/_year1989/_month11/?moc=1&month=11&opennid=182527&year=1989",
+          "claim": "Ouverture des passages du mur en novembre 1989.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Niveau perçu et intérêt à confirmer en bêta ; aucune approbation humaine V3."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "novembre",
+          "en novembre",
+          "novembre 1989",
+          "en novembre 1989",
+          "11"
+        ],
+        "reject": [
+          "octobre",
+          "1990",
+          "9",
+          "décembre"
+        ]
+      }
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "invention-imprimerie-gutenberg",
+      "interaction_slug": "gutenberg-innovation-qcm",
+      "interaction_id": "eb213f1a-8387-4bcf-b93e-d4da6253652a",
+      "base": {
+        "prompt": "Quelle technique Gutenberg perfectionne-t-il en Europe au XVe siècle ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "L’impression avec des caractères métalliques mobiles et une presse"
+            },
+            {
+              "id": "b",
+              "label": "L’impression avec des planches de bois gravées pour chaque page"
+            },
+            {
+              "id": "c",
+              "label": "La copie des textes à la main sur du parchemin"
+            },
+            {
+              "id": "d",
+              "label": "La reproduction des textes par la photographie"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "L’impression avec des caractères métalliques mobiles et une presse. Les lettres peuvent être réutilisées pour composer d’autres pages."
+      },
+      "origin": "PILOTE_ACCUEIL_70",
+      "category": "B",
+      "rationale": "Reprendre le pilote accessible en gardant la précision Europe : éviter l’attribution mondiale abusive.",
+      "difficulty_rationale": "Repère familier, sans prérequis spécialisé.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Qui perfectionne l’imprimerie à caractères métalliques mobiles en Europe au XVe siècle ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Johannes Gutenberg"
+            },
+            {
+              "id": "b",
+              "label": "Léonard de Vinci"
+            },
+            {
+              "id": "c",
+              "label": "Nicolas Copernic"
+            },
+            {
+              "id": "d",
+              "label": "Albrecht Dürer"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Johannes Gutenberg. Son système permet de recomposer des pages avec des lettres réutilisables ; d’autres techniques d’impression existaient déjà en Asie.",
+        "difficulty": 1
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.bnf.fr/fr/agenda/imprimer-leurope-de-gutenberg",
+          "claim": "Gutenberg, caractères mobiles métalliques et Bible vers 1455 ; impression asiatique antérieure, Jikji 1377.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Niveau perçu et intérêt à confirmer en bêta ; aucune approbation humaine V3."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Personnalités européennes des XVe-XVIe siècles, aucune n’a mis au point le système de Gutenberg."
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "invention-imprimerie-gutenberg",
+      "interaction_slug": "gutenberg-premiere-imprimerie-monde-vf",
+      "interaction_id": "124f7293-afe4-4491-88d4-73ef03378130",
+      "base": {
+        "prompt": "Avant Gutenberg, aucune forme d’impression n’avait été utilisée dans le monde.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Des techniques d’impression existaient déjà en Asie, notamment en Chine et en Corée."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "B",
+      "rationale": "Faire découvrir un objet réel plutôt que tester l’absolu « aucune impression dans le monde ».",
+      "difficulty_rationale": "Fait moins évident, contexte concret et vocabulaire courant.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Le Jikji, livre imprimé en Corée en 1377, est antérieur à la Bible de Gutenberg.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Ce livre coréen utilise des caractères métalliques mobiles plusieurs décennies avant la Bible imprimée à Mayence.",
+        "difficulty": 2
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.bnf.fr/fr/agenda/imprimer-leurope-de-gutenberg",
+          "claim": "Gutenberg, caractères mobiles métalliques et Bible vers 1455 ; impression asiatique antérieure, Jikji 1377.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Niveau perçu et intérêt à confirmer en bêta ; aucune approbation humaine V3."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "invention-imprimerie-gutenberg",
+      "interaction_slug": "gutenberg-ville-short",
+      "interaction_id": "8db32565-6a3b-44c7-9a72-60894ffbc362",
+      "base": {
+        "prompt": "Dans quelle ville allemande Gutenberg met-il au point son système d’impression ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Mayence",
+            "Mainz",
+            "à Mayence",
+            "à Mainz"
+          ]
+        },
+        "explanation": "Mayence, appelée Mainz en allemand. Son atelier y produit notamment une célèbre Bible au milieu du XVe siècle."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "A",
+      "rationale": "Le lieu précis mérite le niveau 3 ; les deux appellations usuelles sont acceptées.",
+      "difficulty_rationale": "Repère historique précis ou distinction exigeant des connaissances du domaine.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Dans quelle ville allemande l’atelier de Gutenberg imprime-t-il sa célèbre Bible ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Mayence",
+            "Mainz",
+            "à Mayence",
+            "à Mainz"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Mayence, ou Mainz en allemand. Son atelier y produit cette Bible au milieu du XVe siècle.",
+        "difficulty": 3
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.gutenberg.de/en/zeit/gutenberg_mainz",
+          "claim": "Premiers imprimés et atelier de Gutenberg à Mayence.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        },
+        {
+          "url": "https://www.bnf.fr/fr/agenda/imprimer-leurope-de-gutenberg",
+          "claim": "Gutenberg, caractères mobiles métalliques et Bible vers 1455 ; impression asiatique antérieure, Jikji 1377.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Niveau perçu et intérêt à confirmer en bêta ; aucune approbation humaine V3."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Mayence",
+          "Mainz",
+          "à Mayence",
+          "à Mainz"
+        ],
+        "reject": [
+          "Strasbourg",
+          "Berlin",
+          "Francfort"
+        ]
+      }
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "premier-tour-du-monde-magellan-elcano",
+      "interaction_slug": "premier-tour-monde-magellan",
+      "interaction_id": "7f10c477-538b-42bb-8f76-cf2f5bd43e07",
+      "base": {
+        "prompt": "Qui dirige au départ l’expédition qui quitte l’Espagne en 1519 et accomplira le premier tour du monde ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Christophe Colomb"
+            },
+            {
+              "id": "b",
+              "label": "Ferdinand Magellan"
+            },
+            {
+              "id": "c",
+              "label": "Vasco de Gama"
+            },
+            {
+              "id": "d",
+              "label": "Marco Polo"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Ferdinand Magellan. Il lance l’expédition, mais meurt avant qu’elle ne revienne en Espagne."
+      },
+      "origin": "PILOTE_ACCUEIL_70",
+      "category": "A",
+      "rationale": "« Au départ » évite de faire croire que Magellan a personnellement bouclé le voyage ; Marco Polo est remplacé par un navigateur.",
+      "difficulty_rationale": "Fait moins évident, contexte concret et vocabulaire courant.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quel navigateur dirige au départ l’expédition du premier tour du monde, partie en 1519 ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Christophe Colomb"
+            },
+            {
+              "id": "b",
+              "label": "Ferdinand Magellan"
+            },
+            {
+              "id": "c",
+              "label": "Vasco de Gama"
+            },
+            {
+              "id": "d",
+              "label": "James Cook"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Ferdinand Magellan. Il lance l’expédition, mais c’est Elcano qui ramène le Victoria en Espagne en 1522.",
+        "difficulty": 2
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.defensa.gob.es/agredwas/en/novedades/2019/09/listado/V_CENTENARIO_DE_LA_PRIMERA_VUELTA_AL_MUNDO.html?__locale=en",
+          "claim": "Départ sous Magellan en 1519, retour du Victoria sous Elcano en 1522.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Niveau perçu et intérêt à confirmer en bêta ; aucune approbation humaine V3."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre réponses de même nature ; la correction distingue la cible des autres propositions."
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "premier-tour-du-monde-magellan-elcano",
+      "interaction_slug": "premier-tour-monde-elcano",
+      "interaction_id": "0b1fe8f5-d646-4f61-81bb-27d3b083c5d9",
+      "base": {
+        "prompt": "Quel navigateur ramène en Espagne le navire Victoria, achevant le premier tour du monde ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Juan Sebastián Elcano",
+            "Elcano",
+            "Juan Sebastian de Elcano",
+            "Juan Sebastián del Cano",
+            "Juan Elcano",
+            "Sebastián Elcano"
+          ]
+        },
+        "explanation": "Juan Sebastián Elcano. Il termine en 1522 le voyage commencé sous le commandement de Magellan."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "A",
+      "rationale": "Rendre sa place à Elcano et accepter son nom seul ; fait moins familier que le départ.",
+      "difficulty_rationale": "Repère historique précis ou distinction exigeant des connaissances du domaine.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel navigateur ramène le Victoria en Espagne en 1522, achevant le premier tour du monde ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Elcano",
+            "Juan Sebastián Elcano",
+            "Juan Sebastian Elcano",
+            "Juan Sebastián de Elcano",
+            "Juan Sebastián del Cano",
+            "Juan Elcano",
+            "Sebastián Elcano",
+            "Juan Sebastián de El Cano",
+            "Juan Sebastián delcano"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Juan Sebastián Elcano. Il achève l’expédition commencée sous le commandement de Magellan.",
+        "difficulty": 3
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.defensa.gob.es/agredwas/en/novedades/2019/09/listado/V_CENTENARIO_DE_LA_PRIMERA_VUELTA_AL_MUNDO.html?__locale=en",
+          "claim": "Départ sous Magellan en 1519, retour du Victoria sous Elcano en 1522.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Niveau perçu et intérêt à confirmer en bêta ; aucune approbation humaine V3."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Elcano",
+          "Juan Sebastián Elcano",
+          "Juan Sebastian Elcano",
+          "Juan Sebastián de Elcano",
+          "Juan Sebastián del Cano",
+          "Juan Elcano",
+          "Sebastián Elcano",
+          "Juan Sebastián de El Cano",
+          "Juan Sebastián delcano"
+        ],
+        "reject": [
+          "Magellan",
+          "Colomb",
+          "Cook"
+        ]
+      }
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "premier-tour-du-monde-magellan-elcano",
+      "interaction_slug": "premier-tour-monde-magellan-mort",
+      "interaction_id": "53eaa616-3d03-4bb8-9ba6-dd3f660de09a",
+      "base": {
+        "prompt": "Magellan est encore vivant lorsque l’expédition revient en Espagne en 1522.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Il est tué aux Philippines en 1521, avant la fin du voyage."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "B",
+      "rationale": "Corriger une idée reçue en évitant une date de décès non nécessaire dans l’énoncé.",
+      "difficulty_rationale": "Fait moins évident, contexte concret et vocabulaire courant.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Magellan a lui-même achevé le premier tour du monde en revenant en Espagne.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Il meurt avant la fin du voyage ; Elcano ramène le navire survivant en 1522.",
+        "difficulty": 2
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.defensa.gob.es/agredwas/en/novedades/2019/09/listado/V_CENTENARIO_DE_LA_PRIMERA_VUELTA_AL_MUNDO.html?__locale=en",
+          "claim": "Départ sous Magellan en 1519, retour du Victoria sous Elcano en 1522.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Niveau perçu et intérêt à confirmer en bêta ; aucune approbation humaine V3."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "empire-romain-occident-476",
+      "interaction_slug": "empire-romain-occident-476-qcm",
+      "interaction_id": "5a9b6887-2758-49d5-a187-e827808e9951",
+      "base": {
+        "prompt": "Pourquoi l’année 476 sert-elle de repère à la fin de l’Empire romain d’Occident ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Rome est fondée par Romulus"
+            },
+            {
+              "id": "b",
+              "label": "Odoacre dépose l’empereur Romulus Augustule"
+            },
+            {
+              "id": "c",
+              "label": "Les Ottomans prennent Constantinople"
+            },
+            {
+              "id": "d",
+              "label": "Charlemagne est couronné empereur"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Odoacre dépose Romulus Augustule. Cette date résume une transformation politique qui s’étend sur plusieurs décennies."
+      },
+      "origin": "PILOTE_ACCUEIL_70",
+      "category": "B",
+      "rationale": "Le pilote opposait des empires ne faisant pas partie de Rome et répétait la réponse courte ; garder un événement avec des distracteurs romains.",
+      "difficulty_rationale": "Fait moins évident, contexte concret et vocabulaire courant.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quel événement fait de 476 une date repère pour la fin de l’Empire romain d’Occident ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le partage de l’Empire entre deux empereurs"
+            },
+            {
+              "id": "b",
+              "label": "La déposition de Romulus Augustule"
+            },
+            {
+              "id": "c",
+              "label": "La prise de Rome par les Wisigoths"
+            },
+            {
+              "id": "d",
+              "label": "Le déplacement de la capitale à Constantinople"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "La déposition de Romulus Augustule. C’est une date conventionnelle : la transformation du pouvoir romain ne s’est pas faite en un jour.",
+        "difficulty": 2
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.livius.org/articles/person/romulus-augustulus/",
+          "claim": "Déposition de Romulus Augustule par Odoacre en 476 ; distinction entre Orient et Occident.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Niveau perçu et intérêt à confirmer en bêta ; aucune approbation humaine V3."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Partage, sac de Rome et capitale orientale sont des événements de l’histoire romaine, mais ne correspondent pas à 476."
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "empire-romain-occident-476",
+      "interaction_slug": "empire-romain-occident-476-vf",
+      "interaction_id": "7c623bad-1970-4a04-a6c6-fe9bac6a7dcf",
+      "base": {
+        "prompt": "Après 476, le latin cesse aussitôt d’être utilisé en Europe occidentale.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Il reste utilisé pendant des siècles, notamment dans l’Église et les textes savants."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "A",
+      "rationale": "Tester la continuité culturelle plutôt qu’un arrêt « aussitôt » caricatural.",
+      "difficulty_rationale": "Fait moins évident, contexte concret et vocabulaire courant.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Après la fin de l’Empire romain d’Occident, le latin reste utilisé pendant des siècles.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le latin reste notamment une langue de l’Église et des textes savants en Europe occidentale.",
+        "difficulty": 2
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.livius.org/articles/person/romulus-augustulus/",
+          "claim": "La page sur la déposition ne documente pas suffisamment les usages médiévaux du latin.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Compléter par une source institutionnelle sur le latin médiéval avant validation."
+      ],
+      "status": "A_ARBITRER"
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "empire-romain-occident-476",
+      "interaction_slug": "empire-romain-occident-476-short",
+      "interaction_id": "e01373ed-f705-496f-852f-d865d123b418",
+      "base": {
+        "prompt": "Quelle moitié de l’Empire romain continue d’exister après 476 : l’Orient ou l’Occident ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Orient",
+            "l’Orient",
+            "Empire romain d’Orient",
+            "l’Empire romain d’Orient",
+            "Empire d’Orient",
+            "l’Empire d’Orient",
+            "Empire byzantin",
+            "l’Empire byzantin",
+            "Byzance",
+            "la partie orientale",
+            "la moitié orientale",
+            "l’Est",
+            "Est"
+          ]
+        },
+        "explanation": "L’Orient. Cet empire, dont la capitale est Constantinople, est aujourd’hui appelé Empire byzantin."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "B",
+      "rationale": "Changer la cible du pilote pour éviter de demander deux fois Orient/Occident ; demander la ville, pas l’empire.",
+      "difficulty_rationale": "Fait moins évident, contexte concret et vocabulaire courant.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quelle ville est la capitale de l’Empire romain d’Orient après la fin de l’Empire d’Occident ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Constantinople",
+            "Byzance",
+            "Constantinopolis"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Constantinople. L’Empire romain d’Orient poursuit son histoire bien après 476.",
+        "difficulty": 2
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.livius.org/articles/person/romulus-augustulus/",
+          "claim": "Déposition de Romulus Augustule par Odoacre en 476 ; distinction entre Orient et Occident.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Vérifier une source dédiée à Constantinople ; décider humainement si le nom actuel Istanbul est recevable pour une question historique."
+      ],
+      "status": "A_ARBITRER",
+      "grading_examples": {
+        "accept": [
+          "Constantinople",
+          "Byzance",
+          "Constantinopolis"
+        ],
+        "reject": [
+          "Rome",
+          "Athènes",
+          "Istanbul",
+          "Empire byzantin"
+        ]
+      }
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "haiti-independance-1804",
+      "interaction_slug": "haiti-independance-1804-qcm",
+      "interaction_id": "22a84791-5e8e-4913-9e5f-cdf11f1998df",
+      "base": {
+        "prompt": "Qui proclame en 1804 l’indépendance de l’ancienne colonie française de Saint-Domingue ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Jean-Jacques Dessalines"
+            },
+            {
+              "id": "b",
+              "label": "Toussaint Louverture"
+            },
+            {
+              "id": "c",
+              "label": "Henri Christophe"
+            },
+            {
+              "id": "d",
+              "label": "Simón Bolívar"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Jean-Jacques Dessalines. Il mène les forces qui achèvent la lutte pour l’indépendance après l’arrestation de Toussaint Louverture."
+      },
+      "origin": "PILOTE_ACCUEIL_70",
+      "category": "B",
+      "rationale": "La porte d’entrée est un pays identifiable ; les autres propositions sont des pays caribéens.",
+      "difficulty_rationale": "Fait moins évident, contexte concret et vocabulaire courant.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quel pays des Caraïbes proclame son indépendance en 1804, après une révolution contre l’esclavage ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Haïti"
+            },
+            {
+              "id": "b",
+              "label": "Cuba"
+            },
+            {
+              "id": "c",
+              "label": "La Jamaïque"
+            },
+            {
+              "id": "d",
+              "label": "La République dominicaine"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Haïti. Sa déclaration d’indépendance est proclamée le 1er janvier 1804.",
+        "difficulty": 2
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://images.nationalarchives.gov.uk/asset/17180/",
+          "claim": "Exemplaire de la déclaration d’indépendance d’Haïti datée du 1er janvier 1804.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Niveau perçu et intérêt à confirmer en bêta ; aucune approbation humaine V3."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre réponses de même nature ; la correction distingue la cible des autres propositions."
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "haiti-independance-1804",
+      "interaction_slug": "haiti-independance-1804-vf",
+      "interaction_id": "10fc1ee4-c65a-465c-8568-3fad54cf4e5f",
+      "base": {
+        "prompt": "Haïti proclame son indépendance le jour de l’An de 1804.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Elle est proclamée après une longue révolution contre l’esclavage et la domination coloniale."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "B",
+      "rationale": "Distinguer deux personnages souvent confondus plutôt que redemander la date du QCM.",
+      "difficulty_rationale": "Repère historique précis ou distinction exigeant des connaissances du domaine.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "L’indépendance d’Haïti est proclamée par Toussaint Louverture.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Jean-Jacques Dessalines la proclame en 1804 ; Toussaint Louverture, acteur majeur de la révolution, est mort auparavant.",
+        "difficulty": 3
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://history.state.gov/historicaldocuments/frus1880/d396",
+          "claim": "Dessalines déclare l’indépendance le 1er janvier 1804 ; extrait ne suffit pas pour la date de décès de Louverture.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Source complémentaire sur Louverture et son décès nécessaire."
+      ],
+      "status": "A_ARBITRER"
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "haiti-independance-1804",
+      "interaction_slug": "haiti-independance-1804-short",
+      "interaction_id": "29fe2204-d660-4ea3-a316-95a0fe0449cc",
+      "base": {
+        "prompt": "Quel pays des Caraïbes naît de la révolution menée dans l’ancienne colonie française de Saint-Domingue ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Haïti",
+            "la république d’Haïti",
+            "république d’Haïti"
+          ]
+        },
+        "explanation": "Haïti. Son indépendance marque une victoire historique contre l’esclavage colonial."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "B",
+      "rationale": "Éviter de demander Haïti une deuxième fois ; préciser colonie française pour ne pas confondre avec Santo Domingo.",
+      "difficulty_rationale": "Repère historique précis ou distinction exigeant des connaissances du domaine.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel nom portait la colonie française qui devient Haïti en 1804 ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Saint-Domingue",
+            "Saint Domingue",
+            "la colonie de Saint-Domingue"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Saint-Domingue. Le nom Haïti est adopté à l’indépendance pour rompre avec l’ordre colonial.",
+        "difficulty": 3
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://images.nationalarchives.gov.uk/asset/17180/",
+          "claim": "Exemplaire de la déclaration d’indépendance d’Haïti datée du 1er janvier 1804.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "L’extrait de la déclaration ne vérifie pas à lui seul l’ancien nom et l’explication du choix de nom ; compléter les sources."
+      ],
+      "status": "A_ARBITRER",
+      "grading_examples": {
+        "accept": [
+          "Saint-Domingue",
+          "Saint Domingue",
+          "la colonie de Saint-Domingue"
+        ],
+        "reject": [
+          "Santo Domingo",
+          "République dominicaine",
+          "Martinique"
+        ]
+      }
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "premiere-guerre-mondiale-guerre-totale",
+      "interaction_slug": "premiere-guerre-mondiale-guerre-totale-qcm",
+      "interaction_id": "8da8841c-bb55-445b-82d2-c7e9176d0f7f",
+      "base": {
+        "prompt": "Comment appelle-t-on une guerre qui mobilise largement les usines et la population civile, en plus des armées ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Une guerre de succession"
+            },
+            {
+              "id": "b",
+              "label": "Une guerre de mouvement"
+            },
+            {
+              "id": "c",
+              "label": "Une guerre totale"
+            },
+            {
+              "id": "d",
+              "label": "Une guerre de siège"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Une guerre totale. La Première Guerre mondiale mobilise l’ensemble de la société pour soutenir l’effort militaire."
+      },
+      "origin": "PILOTE_ACCUEIL_70",
+      "category": "B",
+      "rationale": "Supprimer les réponses absurde jour/nuit et équilibrer les longueurs ; enseigner la mobilisation de la société.",
+      "difficulty_rationale": "Fait moins évident, contexte concret et vocabulaire courant.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Pourquoi parle-t-on de « guerre totale » à propos de la Première Guerre mondiale ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "L’essentiel des combats a lieu en haute mer"
+            },
+            {
+              "id": "b",
+              "label": "Les frontières du front restent immobiles"
+            },
+            {
+              "id": "c",
+              "label": "L’armée, les civils et l’industrie sont mobilisés"
+            },
+            {
+              "id": "d",
+              "label": "Les combats reposent surtout sur des soldats de métier"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "L’armée, les civils et l’industrie sont mobilisés. L’effort de guerre dépasse largement le champ de bataille.",
+        "difficulty": 2
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.iwm.org.uk/sites/default/files/files/2023-10/first_world_war_large_print_guide.pdf",
+          "claim": "Guerre totale ; mobilisation industrielle et civile durant la Première Guerre mondiale.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        },
+        {
+          "url": "https://www.iwm.org.uk/collections/item/object/1500043725",
+          "claim": "Ouvrières des munitions pendant la Première Guerre mondiale.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Niveau perçu et intérêt à confirmer en bêta ; aucune approbation humaine V3."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Combat naval, immobilité du front et armée professionnelle décrivent d’autres dimensions militaires ; aucune ne définit la guerre totale."
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "premiere-guerre-mondiale-guerre-totale",
+      "interaction_slug": "premiere-guerre-mondiale-guerre-totale-vrai-faux",
+      "interaction_id": "32f284cc-be20-422c-9114-3ee0d8a1adf6",
+      "base": {
+        "prompt": "Pendant la Première Guerre mondiale, des usines civiles sont reconverties pour produire des armes et des munitions.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. L’industrie et la main-d’œuvre civile jouent un rôle essentiel dans l’effort de guerre."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "B",
+      "rationale": "Montrer un aspect concret de la mobilisation civile plutôt que répéter le principe général.",
+      "difficulty_rationale": "Fait moins évident, contexte concret et vocabulaire courant.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Pendant la Première Guerre mondiale, des femmes travaillent à la fabrication de munitions.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les ouvrières des usines de munitions contribuent directement à l’effort de guerre, loin des tranchées.",
+        "difficulty": 2
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.iwm.org.uk/collections/item/object/1500043725",
+          "claim": "Ouvrières des munitions pendant la Première Guerre mondiale.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Niveau perçu et intérêt à confirmer en bêta ; aucune approbation humaine V3."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "premiere-guerre-mondiale-guerre-totale",
+      "interaction_slug": "premiere-guerre-mondiale-guerre-totale-reponse-courte",
+      "interaction_id": "c0ca965e-e0b8-444d-8914-435a224f7a97",
+      "base": {
+        "prompt": "Quel surnom est devenu emblématique des soldats français de la Première Guerre mondiale ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "poilus",
+            "les poilus",
+            "poilu",
+            "un poilu"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Les poilus. Ce surnom reste associé aux hommes qui ont combattu, notamment dans les tranchées."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "A",
+      "rationale": "Un nom de mémoire collective accessible ; accepter le singulier et le pluriel.",
+      "difficulty_rationale": "Fait moins évident, contexte concret et vocabulaire courant.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel surnom est resté associé aux soldats français des tranchées de la Première Guerre mondiale ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "poilus",
+            "les poilus",
+            "poilu",
+            "un poilu"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Les poilus. Ce surnom est devenu emblématique des combattants français de la Grande Guerre.",
+        "difficulty": 2
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.memoiredeshommes.sga.defense.gouv.fr/fr/article.php?laref=9",
+          "claim": "Exposition « Au front, une vie de poilus », rattachée au centenaire de la Grande Guerre.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Niveau perçu et intérêt à confirmer en bêta ; aucune approbation humaine V3."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "poilus",
+          "les poilus",
+          "poilu",
+          "un poilu"
+        ],
+        "reject": [
+          "tommy",
+          "doughboys",
+          "grognards"
+        ]
+      }
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "alexandre-grand-conquetes-heritage",
+      "interaction_slug": "alexandre-grand-conquetes-heritage-qcm",
+      "interaction_id": "e7028802-725a-45eb-8fcd-db930bcc20b7",
+      "base": {
+        "prompt": "De quel royaume Alexandre le Grand était-il roi avant de conquérir une grande partie de l’Empire perse ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "De l’Égypte"
+            },
+            {
+              "id": "b",
+              "label": "De Macédoine"
+            },
+            {
+              "id": "c",
+              "label": "De Perse"
+            },
+            {
+              "id": "d",
+              "label": "De Rome"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "De Macédoine. Alexandre en devient roi en 336 avant notre ère et lance ensuite de vastes conquêtes."
+      },
+      "origin": "PILOTE_ACCUEIL_70",
+      "category": "A",
+      "rationale": "Cadre temporel explicite : Alexandre a aussi régné sur des terres conquises ; remplacer Rome par une monarchie antique.",
+      "difficulty_rationale": "Fait moins évident, contexte concret et vocabulaire courant.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "De quel royaume Alexandre le Grand devient-il roi en 336 avant notre ère ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "D’Égypte"
+            },
+            {
+              "id": "b",
+              "label": "De Macédoine"
+            },
+            {
+              "id": "c",
+              "label": "De Perse"
+            },
+            {
+              "id": "d",
+              "label": "De Lydie"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "De Macédoine. Il conquiert ensuite un immense territoire, notamment l’Empire perse.",
+        "difficulty": 2
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.metmuseum.org/fr/perspectives/mediterranean-game-of-thrones",
+          "claim": "Alexandre roi de Macédoine à partir de 336 ; conquêtes contre Darius III.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Niveau perçu et intérêt à confirmer en bêta ; aucune approbation humaine V3."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre réponses de même nature ; la correction distingue la cible des autres propositions."
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "alexandre-grand-conquetes-heritage",
+      "interaction_slug": "alexandre-grand-conquetes-heritage-vrai-faux",
+      "interaction_id": "ad17d0a0-a846-4f5b-95d7-18c31b40d908",
+      "base": {
+        "prompt": "Les conquêtes d’Alexandre ont favorisé la diffusion de la culture grecque sans faire disparaître toutes les traditions locales.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le monde hellénistique a mêlé des influences grecques et des traditions déjà présentes."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "A",
+      "rationale": "Conserver la nuance des échanges plutôt qu’une uniformisation de la culture.",
+      "difficulty_rationale": "Repère historique précis ou distinction exigeant des connaissances du domaine.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Après les conquêtes d’Alexandre, des traditions grecques se mêlent à celles des régions conquises.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. L’époque hellénistique voit se développer des échanges culturels, sans disparition de toutes les traditions locales.",
+        "difficulty": 3
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.metmuseum.org/fr/essays/art-of-the-hellenistic-age-and-the-hellenistic-tradition",
+          "claim": "Conquêtes en Asie et traditions artistiques hellénistiques.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Niveau perçu et intérêt à confirmer en bêta ; aucune approbation humaine V3."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "alexandre-grand-conquetes-heritage",
+      "interaction_slug": "alexandre-grand-conquetes-heritage-reponse-courte",
+      "interaction_id": "bf9740b8-9283-4dea-b124-99bd441ef875",
+      "base": {
+        "prompt": "Quel grand empire Alexandre le Grand a-t-il vaincu lors de ses conquêtes en Asie ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Empire perse",
+            "l’Empire perse",
+            "Perse",
+            "la Perse",
+            "empire achéménide",
+            "l’empire achéménide"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "L’Empire perse, dont la conquête a profondément transformé l’équilibre politique de la région."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "A",
+      "rationale": "Ajouter Darius III comme contexte ; accepter dynastie et appellation usuelle du même empire.",
+      "difficulty_rationale": "Repère historique précis ou distinction exigeant des connaissances du domaine.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel grand empire d’Asie Alexandre le Grand conquiert-il en affrontant Darius III ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Empire perse",
+            "l’Empire perse",
+            "Perse",
+            "la Perse",
+            "empire achéménide",
+            "l’empire achéménide",
+            "les Perses"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "L’Empire perse, aussi appelé Empire achéménide. Sa conquête bouleverse les pouvoirs dans la région.",
+        "difficulty": 3
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.metmuseum.org/fr/perspectives/mediterranean-game-of-thrones",
+          "claim": "Alexandre roi de Macédoine à partir de 336 ; conquêtes contre Darius III.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Niveau perçu et intérêt à confirmer en bêta ; aucune approbation humaine V3."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Empire perse",
+          "l’Empire perse",
+          "Perse",
+          "la Perse",
+          "empire achéménide",
+          "l’empire achéménide",
+          "les Perses"
+        ],
+        "reject": [
+          "Empire romain",
+          "Empire mongol",
+          "Empire ottoman"
+        ]
+      }
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "revolution-industrielle-charbon-usine",
+      "interaction_slug": "revolution-industrielle-charbon-usine-qcm",
+      "interaction_id": "768d46b3-717f-4312-bdbe-e56135dd1c4f",
+      "base": {
+        "prompt": "Quelle invention a permis de faire fonctionner de nombreuses machines et usines au début de la révolution industrielle ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La machine à vapeur"
+            },
+            {
+              "id": "b",
+              "label": "Le moteur électrique"
+            },
+            {
+              "id": "c",
+              "label": "La turbine à gaz"
+            },
+            {
+              "id": "d",
+              "label": "Le réacteur nucléaire"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "La machine à vapeur a transformé la chaleur produite par le charbon en force motrice pour de nombreux usages."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "B",
+      "rationale": "Remplacer les technologies anachroniques par des sources de force motrice plausibles ; ne pas oublier l’énergie hydraulique.",
+      "difficulty_rationale": "Fait moins évident, contexte concret et vocabulaire courant.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quelle machine transforme la chaleur du charbon en mouvement dans de nombreuses usines au XIXe siècle ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La machine à vapeur"
+            },
+            {
+              "id": "b",
+              "label": "La roue hydraulique"
+            },
+            {
+              "id": "c",
+              "label": "L’éolienne"
+            },
+            {
+              "id": "d",
+              "label": "Le moulin à bras"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "La machine à vapeur. Elle permet d’entraîner des machines sans dépendre directement du courant d’une rivière.",
+        "difficulty": 2
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://blog.sciencemuseum.org.uk/james-watt-and-the-separate-condenser/",
+          "claim": "Watt améliore le rendement par le condenseur séparé ; machines brûlant du charbon, usage industriel.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Niveau perçu et intérêt à confirmer en bêta ; aucune approbation humaine V3."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre réponses de même nature ; la correction distingue la cible des autres propositions."
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "revolution-industrielle-charbon-usine",
+      "interaction_slug": "revolution-industrielle-charbon-usine-vrai-faux",
+      "interaction_id": "95fe515d-f8f2-4d59-b120-e9381440c3b8",
+      "base": {
+        "prompt": "Le charbon a joué un rôle majeur dans le développement des usines pendant la première révolution industrielle.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Il alimentait notamment des machines à vapeur utilisées dans les mines, les usines et les transports."
+      },
+      "origin": "PILOTE_ACCUEIL_70",
+      "category": "A",
+      "rationale": "Conserver le lien observable combustible/machine, sans prétendre que toutes les usines utilisaient la vapeur.",
+      "difficulty_rationale": "Repère familier, sans prérequis spécialisé.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Le charbon alimente de nombreuses machines à vapeur pendant la révolution industrielle.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Sa combustion chauffe l’eau : la vapeur produite sert à faire fonctionner les machines.",
+        "difficulty": 1
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://blog.sciencemuseum.org.uk/james-watt-and-the-separate-condenser/",
+          "claim": "Watt améliore le rendement par le condenseur séparé ; machines brûlant du charbon, usage industriel.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Niveau perçu et intérêt à confirmer en bêta ; aucune approbation humaine V3."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "revolution-industrielle-charbon-usine",
+      "interaction_slug": "revolution-industrielle-charbon-usine-reponse-courte",
+      "interaction_id": "14a7ae99-04df-4509-ab7a-f4c771bb95cb",
+      "base": {
+        "prompt": "Quel combustible fossile alimentait de nombreuses machines à vapeur des premières usines ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "charbon",
+            "le charbon",
+            "houille",
+            "la houille"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Le charbon était une source d’énergie majeure au début de l’industrialisation."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "B",
+      "rationale": "Le charbon est déjà testé dans le vrai/faux ; introduire une découverte précise en contextualisant la pièce technique.",
+      "difficulty_rationale": "Repère historique précis ou distinction exigeant des connaissances du domaine.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel ingénieur écossais améliore la machine à vapeur grâce à un condenseur séparé au XVIIIe siècle ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "James Watt",
+            "Watt"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "James Watt. Son amélioration réduit la consommation de combustible ; il n’est pas l’inventeur de la première machine à vapeur.",
+        "difficulty": 3
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://blog.sciencemuseum.org.uk/james-watt-and-the-separate-condenser/",
+          "claim": "Watt améliore le rendement par le condenseur séparé ; machines brûlant du charbon, usage industriel.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Cible de réponse changée : à contrôler lors de la future release, sans altérer la solution V2."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "James Watt",
+          "Watt"
+        ],
+        "reject": [
+          "Thomas Newcomen",
+          "James Newcomen",
+          "Gutenberg"
+        ]
+      }
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "declaration-droits-homme-1789",
+      "interaction_slug": "declaration-droits-homme-1789-qcm",
+      "interaction_id": "6c1ca117-13df-40f0-aebe-550e24bf239f",
+      "base": {
+        "prompt": "Quel grand principe la Déclaration des droits de l’homme et du citoyen de 1789 proclame-t-elle ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La naissance dans la noblesse donne des droits supérieurs"
+            },
+            {
+              "id": "b",
+              "label": "Les êtres humains sont libres et égaux en droits"
+            },
+            {
+              "id": "c",
+              "label": "Seul le roi peut disposer de droits"
+            },
+            {
+              "id": "d",
+              "label": "La loi n’a aucune limite ni principe à respecter"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Elle affirme notamment que les êtres humains naissent et demeurent libres et égaux en droits."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "B",
+      "rationale": "Transformer des caricatures de privilèges en distinctions entre égalité juridique et égalité matérielle.",
+      "difficulty_rationale": "Fait moins évident, contexte concret et vocabulaire courant.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Que proclame l’article premier de la Déclaration des droits de l’homme et du citoyen de 1789 ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "L’égalité des revenus de tous les habitants"
+            },
+            {
+              "id": "b",
+              "label": "La liberté et l’égalité en droits"
+            },
+            {
+              "id": "c",
+              "label": "L’égalité des patrimoines de toutes les familles"
+            },
+            {
+              "id": "d",
+              "label": "L’identité des fonctions exercées par chacun"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "La liberté et l’égalité en droits. L’égalité juridique ne signifie pas que tous possèdent les mêmes revenus ou les mêmes biens.",
+        "difficulty": 2
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006527426/",
+          "claim": "Déclaration du 26 août 1789 : liberté et égalité en droits.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Niveau perçu et intérêt à confirmer en bêta ; aucune approbation humaine V3."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre réponses de même nature ; la correction distingue la cible des autres propositions."
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "declaration-droits-homme-1789",
+      "interaction_slug": "declaration-droits-homme-1789-vrai-faux",
+      "interaction_id": "917cdc0f-627b-46d1-bda2-563cb158cb70",
+      "base": {
+        "prompt": "En 1789, les droits proclamés par la Déclaration n’étaient pas appliqués de façon égale à toutes les populations.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les femmes et les personnes esclavisées, notamment, n’ont pas immédiatement bénéficié de tous les droits annoncés."
+      },
+      "origin": "PILOTE_ACCUEIL_70",
+      "category": "B",
+      "rationale": "La formulation pilote sur tous les droits est trop vaste ; cibler clairement le vote.",
+      "difficulty_rationale": "Fait moins évident, contexte concret et vocabulaire courant.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "En 1789, les femmes obtiennent le droit de voter aux mêmes élections politiques que les hommes.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Elles n’obtiennent le droit de vote et d’éligibilité en France qu’en 1944, malgré les principes proclamés en 1789.",
+        "difficulty": 2
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/deuxieme-guerre-mondiale/l-accession-des-femmes-au-droit-de-vote",
+          "claim": "Droit de vote et d’éligibilité des femmes accordé en 1944, pas en 1789.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        },
+        {
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006527426/",
+          "claim": "Déclaration du 26 août 1789 : liberté et égalité en droits.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Niveau perçu et intérêt à confirmer en bêta ; aucune approbation humaine V3."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "declaration-droits-homme-1789",
+      "interaction_slug": "declaration-droits-homme-1789-reponse-courte",
+      "interaction_id": "826a4560-1830-4f5b-ace2-3bd11b094e48",
+      "base": {
+        "prompt": "En quelle année a été adoptée la Déclaration des droits de l’homme et du citoyen en France ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "1789",
+            "en 1789",
+            "mille sept cent quatre-vingt-neuf"
+          ],
+          "answer_kind": "date"
+        },
+        "explanation": "En 1789, dès les premiers mois de la Révolution française, ce texte majeur a été adopté."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "A",
+      "rationale": "Une date culturelle centrale ; conserver les nombres et la forme écrite sans tolérance numérique approximative.",
+      "difficulty_rationale": "Repère familier, sans prérequis spécialisé.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "En quelle année la France adopte-t-elle la Déclaration des droits de l’homme et du citoyen ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "1789",
+            "en 1789",
+            "mille sept cent quatre-vingt-neuf"
+          ],
+          "answer_kind": "date"
+        },
+        "explanation": "1789. Ce texte est adopté le 26 août, au début de la Révolution française.",
+        "difficulty": 1
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006527426/",
+          "claim": "Déclaration du 26 août 1789 : liberté et égalité en droits.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Niveau perçu et intérêt à confirmer en bêta ; aucune approbation humaine V3."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "1789",
+          "en 1789",
+          "mille sept cent quatre-vingt-neuf"
+        ],
+        "reject": [
+          "1788",
+          "1791",
+          "1989",
+          "89"
+        ]
+      }
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "pax-romana-empire",
+      "interaction_slug": "pax-romana-empire-qcm",
+      "interaction_id": "400a9e3a-930a-46a9-b0e3-6fcbf61f1d5b",
+      "base": {
+        "prompt": "Que désigne l’expression latine « Pax Romana » ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La paix conclue entre Rome et Carthage"
+            },
+            {
+              "id": "b",
+              "label": "Une période de stabilité relative de l’Empire romain"
+            },
+            {
+              "id": "c",
+              "label": "La trêve observée pendant les Jeux olympiques"
+            },
+            {
+              "id": "d",
+              "label": "L’accord mettant fin aux guerres de religion"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Une période de stabilité relative de l’Empire romain. Elle facilite les échanges, sans faire disparaître les conflits."
+      },
+      "origin": "PILOTE_AVANCE_14",
+      "category": "C",
+      "rationale": "Le pilote avancé proposait une armée disparue et aucune guerre : remplacer ces caricatures ; niveau 3 plutôt que 4 pour une reconnaissance contextualisée.",
+      "difficulty_rationale": "Repère historique précis ou distinction exigeant des connaissances du domaine.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Que désigne la « Pax Romana » dans l’histoire de Rome ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La trêve conclue avec Carthage après les guerres puniques"
+            },
+            {
+              "id": "b",
+              "label": "Une longue période de stabilité relative de l’Empire"
+            },
+            {
+              "id": "c",
+              "label": "L’accord qui partage l’Empire entre Orient et Occident"
+            },
+            {
+              "id": "d",
+              "label": "La période où Rome passe des rois à la République"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Une longue période de stabilité relative de l’Empire. Cette « paix romaine » n’exclut ni les guerres aux frontières ni les révoltes.",
+        "difficulty": 3
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/255617",
+          "claim": "Pax Romana : paix, stabilité et prospérité impériales ; cet objet ne suffit pas pour la périodisation complète.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "La source consultée confirme la stabilité mais pas toutes ses limites ; ouvrir une source dédiée avant validation."
+      ],
+      "status": "A_ARBITRER",
+      "distractor_review": "Quatre réponses de même nature ; la correction distingue la cible des autres propositions."
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "pax-romana-empire",
+      "interaction_slug": "pax-romana-empire-vrai-faux",
+      "interaction_id": "291acb11-2e97-4072-8d88-c99b18656267",
+      "base": {
+        "prompt": "La Pax Romana couvre notamment les deux premiers siècles de notre ère.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. On la situe habituellement entre le règne d’Auguste et la mort de Marc Aurèle en 180."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "C",
+      "rationale": "Préserver la distinction stabilité/absence de violence ; assertion utile mais à remplacer si jugée trop répétitive avec le QCM.",
+      "difficulty_rationale": "Repère historique précis ou distinction exigeant des connaissances du domaine.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "La Pax Romana correspond à une paix sans aucun conflit dans tout l’Empire romain.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Cette expression décrit une stabilité relative, pas la disparition des guerres et des révoltes.",
+        "difficulty": 3
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/255617",
+          "claim": "Pax Romana : paix, stabilité et prospérité impériales ; cet objet ne suffit pas pour la périodisation complète.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Même notion que le QCM : choisir en revue une assertion plus distincte et sourcée."
+      ],
+      "status": "A_ARBITRER"
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "pax-romana-empire",
+      "interaction_slug": "pax-romana-empire-reponse-courte",
+      "interaction_id": "807b43ef-d102-4cf4-8aa3-121ddb77e542",
+      "base": {
+        "prompt": "Quel empereur, premier à régner sur Rome, ouvre la période appelée Pax Romana ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Auguste",
+            "Augustus",
+            "Octave",
+            "Octavien",
+            "l’empereur Auguste"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Auguste. Son accession au pouvoir marque la fin des guerres civiles de la République."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "C",
+      "rationale": "Conserver le personnage et ses noms successifs, sans importer une nouvelle définition de date.",
+      "difficulty_rationale": "Repère historique précis ou distinction exigeant des connaissances du domaine.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel premier empereur romain ouvre habituellement la période appelée Pax Romana ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Auguste",
+            "Augustus",
+            "Octave",
+            "Octavien",
+            "l’empereur Auguste"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Auguste. Son règne suit les guerres civiles qui ont déchiré la fin de la République.",
+        "difficulty": 3
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/255617",
+          "claim": "Pax Romana : paix, stabilité et prospérité impériales ; cet objet ne suffit pas pour la périodisation complète.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Périodisation et rôle d’Auguste à vérifier dans une source dédiée."
+      ],
+      "status": "A_ARBITRER",
+      "grading_examples": {
+        "accept": [
+          "Auguste",
+          "Augustus",
+          "Octave",
+          "Octavien",
+          "l’empereur Auguste"
+        ],
+        "reject": [
+          "Jules César",
+          "Marc Aurèle",
+          "Néron"
+        ]
+      }
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "guerres-mediques-grece-perse",
+      "interaction_slug": "guerres-mediques-grece-perse-qcm",
+      "interaction_id": "cd6be6ca-7610-4208-9586-4d0e76cb05b7",
+      "base": {
+        "prompt": "Quelle bataille navale oppose les cités grecques aux Perses en 480 avant notre ère ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Marathon"
+            },
+            {
+              "id": "b",
+              "label": "Platées"
+            },
+            {
+              "id": "c",
+              "label": "Thermopyles"
+            },
+            {
+              "id": "d",
+              "label": "Salamine"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "Salamine. La flotte grecque y remporte une victoire décisive dans un détroit proche d’Athènes."
+      },
+      "origin": "PILOTE_AVANCE_14",
+      "category": "C",
+      "rationale": "Reprendre l’accès avancé par les acteurs, avec des conflits antiques plausibles ; pas de niveau 4 artificiel.",
+      "difficulty_rationale": "Repère historique précis ou distinction exigeant des connaissances du domaine.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Lors des guerres médiques, quelles puissances s’affrontent principalement ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Rome et Carthage"
+            },
+            {
+              "id": "b",
+              "label": "Athènes et Sparte"
+            },
+            {
+              "id": "c",
+              "label": "Les cités grecques et l’Empire perse"
+            },
+            {
+              "id": "d",
+              "label": "Les royaumes d’Égypte et de Macédoine"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Les cités grecques et l’Empire perse. Les grandes invasions perses ont lieu au début du Ve siècle avant notre ère.",
+        "difficulty": 3
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.worldhistory.org/Persian_Wars/",
+          "claim": "Campagnes perses de 490 et 480 ; cités grecques et Empire perse.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Niveau perçu et intérêt à confirmer en bêta ; aucune approbation humaine V3."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre réponses de même nature ; la correction distingue la cible des autres propositions."
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "guerres-mediques-grece-perse",
+      "interaction_slug": "guerres-mediques-grece-perse-vrai-faux",
+      "interaction_id": "d7e98254-c620-437f-831c-cf9d4dffb2c4",
+      "base": {
+        "prompt": "Les cités grecques affrontent les grandes invasions perses au début du Ve siècle avant notre ère.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les campagnes de 490 et de 480-479 avant notre ère sont les grands épisodes des guerres médiques."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "C",
+      "rationale": "Situer les événements dans un siècle ; la difficulté tient au repère historique, pas au vocabulaire.",
+      "difficulty_rationale": "Repère historique précis ou distinction exigeant des connaissances du domaine.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Les grandes invasions perses en Grèce ont lieu au Ve siècle avant notre ère.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les campagnes de 490 et de 480-479 avant notre ère comprennent notamment les batailles de Marathon et de Salamine.",
+        "difficulty": 3
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.worldhistory.org/Persian_Wars/",
+          "claim": "Campagnes perses de 490 et 480 ; cités grecques et Empire perse.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Niveau perçu et intérêt à confirmer en bêta ; aucune approbation humaine V3."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "guerres-mediques-grece-perse",
+      "interaction_slug": "guerres-mediques-grece-perse-reponse-courte",
+      "interaction_id": "db4b8424-6967-40d9-84dc-4ef235f75177",
+      "base": {
+        "prompt": "Quel empire affrontait les cités grecques pendant les guerres médiques ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Empire perse",
+            "l’Empire perse",
+            "les Perses",
+            "la Perse",
+            "Perse",
+            "Perses",
+            "Empire achéménide",
+            "l’Empire achéménide"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "L’Empire perse. Ses souverains Darius Ier puis Xerxès Ier lancent des campagnes contre la Grèce."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "C",
+      "rationale": "Éviter de répéter Empire perse après le QCM ; réserver la bataille précise à un joueur qui connaît cette période.",
+      "difficulty_rationale": "Repère historique précis ou distinction exigeant des connaissances du domaine.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quelle bataille navale de 480 avant notre ère voit les Grecs vaincre la flotte perse près d’Athènes ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Salamine",
+            "la bataille de Salamine",
+            "Salamis"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Salamine. La flotte grecque l’emporte dans un détroit ; Marathon était une bataille terrestre.",
+        "difficulty": 4
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.worldhistory.org/Battle%255Fof%255FSalamis/",
+          "claim": "Bataille de Salamine et contexte des guerres médiques ; extrait consulté.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Confirmer le détail 480/détroit dans la page complète ; URL indexée doublement encodée."
+      ],
+      "status": "A_ARBITRER",
+      "grading_examples": {
+        "accept": [
+          "Salamine",
+          "la bataille de Salamine",
+          "Salamis"
+        ],
+        "reject": [
+          "Marathon",
+          "Platées",
+          "Thermopyles"
+        ]
+      }
+    }
+  ]
+}

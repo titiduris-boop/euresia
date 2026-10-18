@@ -1,0 +1,1995 @@
+{
+  "schema_version": "v3-editorial-batch-1",
+  "status": "EDITORIAL_DRAFT_NOT_FOR_IMPORT",
+  "source_release": "culture-g-v2-f67f6a8af8591ee4",
+  "entries": [
+    {
+      "domain": "Histoire",
+      "node_slug": "empire-mongol-expansion",
+      "interaction_slug": "empire-mongol-expansion-qcm",
+      "interaction_id": "2af0223f-0e8a-4c51-b682-21827ce86a3a",
+      "base": {
+        "prompt": "Quel atout militaire favorise les conquêtes mongoles au XIIIe siècle ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Une flotte de guerre dominant les océans"
+            },
+            {
+              "id": "b",
+              "label": "Une cavalerie très mobile, avec d’habiles archers"
+            },
+            {
+              "id": "c",
+              "label": "Des légions combattant comme dans la Rome antique"
+            },
+            {
+              "id": "d",
+              "label": "Des armées équipées de fusils modernes"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Une cavalerie très mobile, avec d’habiles archers. L’organisation des armées contribue aussi à leurs succès."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "B",
+      "rationale": "Remplacer fusils modernes et légions romaines par des stratégies militaires comparables.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quel atout contribue aux conquêtes mongoles du XIIIe siècle ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Des navires capables de traverser les océans"
+            },
+            {
+              "id": "b",
+              "label": "Des cavaliers mobiles et habiles au tir à l’arc"
+            },
+            {
+              "id": "c",
+              "label": "Des forteresses qui remplacent les troupes mobiles"
+            },
+            {
+              "id": "d",
+              "label": "Des fantassins spécialisés dans les formations serrées"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Des cavaliers mobiles et habiles au tir à l’arc. Leur mobilité compte autant que l’organisation de l’armée."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.metmuseum.org/fr/essays/the-legacy-of-genghis-khan",
+          "claim": "Cavalerie résiliente, archers et organisation.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre moyens militaires ; flotte, défense statique et infanterie serrée ne sont pas l’atout caractéristique des campagnes décrites."
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "empire-mongol-expansion",
+      "interaction_slug": "empire-mongol-expansion-vrai-faux",
+      "interaction_id": "4518a029-486a-4c72-b466-7d4843f6d4d7",
+      "base": {
+        "prompt": "L’Empire mongol devient le plus vaste empire terrestre d’un seul tenant de l’histoire.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Gengis Khan et ses successeurs étendent leur pouvoir sur une immense partie de l’Eurasie."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "A",
+      "rationale": "Conserver la précision qui évite de le confondre avec l’Empire britannique.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "À son apogée, l’Empire mongol forme le plus vaste empire terrestre d’un seul tenant de l’histoire.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Il s’étend sur une immense partie de l’Eurasie ; « d’un seul tenant » le distingue des empires répartis outre-mer."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.metmuseum.org/fr/essays/the-legacy-of-genghis-khan",
+          "claim": "Plus vaste empire contigu, extension eurasienne.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "empire-mongol-expansion",
+      "interaction_slug": "empire-mongol-expansion-reponse-courte",
+      "interaction_id": "9a9cab01-2f1c-44a1-b22b-ee8f55d994bd",
+      "base": {
+        "prompt": "Quel chef unifie les tribus mongoles avant de lancer de grandes conquêtes au XIIIe siècle ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Gengis Khan",
+            "Genghis Khan",
+            "Chinggis Khan",
+            "Gengis",
+            "Temüjin",
+            "Temoudjin",
+            "Temudjin"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Gengis Khan. Ses successeurs poursuivent l’expansion après sa mort en 1227."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "A",
+      "rationale": "Personnage connu ; noms de naissance et translittérations identifient le même homme.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel chef mongol est à l’origine des grandes conquêtes du XIIIe siècle ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Gengis Khan",
+            "Genghis Khan",
+            "Chinggis Khan",
+            "Gengis",
+            "Temüjin",
+            "Temudjin",
+            "Temoudjin"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Gengis Khan. Ses successeurs poursuivent l’expansion de l’empire."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.metmuseum.org/fr/essays/the-legacy-of-genghis-khan",
+          "claim": "Genghis Khan et ses successeurs.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Gengis Khan",
+          "Temüjin",
+          "Genghis Khan"
+        ],
+        "reject": [
+          "Kubilai Khan",
+          "Attila",
+          "Tamerlan"
+        ]
+      }
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "guerre-froide-blocs-crises",
+      "interaction_slug": "guerre-froide-blocs-crises-qcm",
+      "interaction_id": "d20305bb-8bfa-4695-a99b-39136bf2dcb1",
+      "base": {
+        "prompt": "Pendant la guerre froide, quel mouvement cherche à garder son autonomie face aux blocs américain et soviétique ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le pacte de Varsovie"
+            },
+            {
+              "id": "b",
+              "label": "L’OTAN"
+            },
+            {
+              "id": "c",
+              "label": "Le Mouvement des non-alignés"
+            },
+            {
+              "id": "d",
+              "label": "La Société des Nations"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Le Mouvement des non-alignés. Ses membres veulent éviter de dépendre de l’un des deux blocs."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "C",
+      "rationale": "Maintenir une troisième voie, sans confondre non-alignement et neutralité dans tous les conflits.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Pendant la guerre froide, quel mouvement cherche à préserver son autonomie face aux blocs américain et soviétique ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le pacte de Varsovie"
+            },
+            {
+              "id": "b",
+              "label": "L’OTAN"
+            },
+            {
+              "id": "c",
+              "label": "Le Mouvement des non-alignés"
+            },
+            {
+              "id": "d",
+              "label": "Le Conseil d’assistance économique mutuelle"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Le Mouvement des non-alignés. Il rassemble des pays qui revendiquent une position indépendante des deux blocs."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://nam.go.ug/history",
+          "claim": "Page officielle du Mouvement non accessible pendant cette recherche.",
+          "access": "ACCES_REFUSE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Vérifier la portée du non-alignement auprès d’une source accessible ; aucun accord humain présumé."
+      ],
+      "status": "A_ARBITRER",
+      "distractor_review": "Trois organisations liées aux blocs, contre un mouvement revendiquant l’autonomie."
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "guerre-froide-blocs-crises",
+      "interaction_slug": "guerre-froide-blocs-crises-vrai-faux",
+      "interaction_id": "b6f8cd00-0e1e-41ae-84b0-3e87b90adf48",
+      "base": {
+        "prompt": "La crise des missiles de Cuba, en 1962, fait craindre une guerre nucléaire.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. L’installation de missiles soviétiques à Cuba provoque une confrontation majeure avec les États-Unis."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "A",
+      "rationale": "Conserver un épisode marquant ; assertion unique, sans nier les autres conflits de la période.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "En 1962, la crise des missiles de Cuba fait craindre une guerre nucléaire.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Des missiles soviétiques à Cuba provoquent une confrontation dangereuse avec les États-Unis."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://history.state.gov/milestones/1961-1968/cuban-missile-crisis",
+          "claim": "Confrontation nucléaire d’octobre 1962.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "guerre-froide-blocs-crises",
+      "interaction_slug": "guerre-froide-blocs-crises-reponse-courte",
+      "interaction_id": "6ce88580-0774-43ef-880e-ff48c7e15666",
+      "base": {
+        "prompt": "Quelle grande puissance dirige le bloc opposé aux États-Unis pendant la guerre froide ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Union soviétique",
+            "l’Union soviétique",
+            "URSS",
+            "l’URSS",
+            "Union des républiques socialistes soviétiques",
+            "l’Union des républiques socialistes soviétiques"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "L’Union soviétique, ou URSS. La rivalité entre ces puissances structure une grande partie des relations internationales après 1945."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "A",
+      "rationale": "Un repère majeur, plus accessible que le mouvement non-aligné ; acronymes et nom complet acceptés.",
+      "difficulty_rationale": "Repère connu ou observation quotidienne, sans prérequis.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quelle grande puissance s’oppose aux États-Unis pendant la guerre froide ?",
+        "difficulty": 1,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Union soviétique",
+            "l’Union soviétique",
+            "URSS",
+            "l’URSS",
+            "Union des républiques socialistes soviétiques",
+            "l’Union des républiques socialistes soviétiques"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "L’Union soviétique, ou URSS. Leur rivalité structure les relations internationales après 1945."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://history.state.gov/milestones/1961-1968/cuban-missile-crisis",
+          "claim": "Rivalité États-Unis/Union soviétique durant la guerre froide.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "La Russie actuelle n’est pas équivalente à l’ensemble de l’URSS."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "URSS",
+          "urss",
+          "Union soviétique",
+          "l’URSS"
+        ],
+        "reject": [
+          "Russie",
+          "Chine",
+          "Allemagne"
+        ]
+      }
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "guerres-religion-france",
+      "interaction_slug": "guerres-religion-france-qcm",
+      "interaction_id": "77f4c5e4-fb00-4161-a8fd-63c3232252fe",
+      "base": {
+        "prompt": "Quel texte de 1598 autorise le culte protestant dans certains lieux du royaume de France ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "L’édit de Nantes"
+            },
+            {
+              "id": "b",
+              "label": "L’édit de Fontainebleau"
+            },
+            {
+              "id": "c",
+              "label": "L’édit de Milan"
+            },
+            {
+              "id": "d",
+              "label": "L’édit de Worms"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "L’édit de Nantes. Il organise une coexistence religieuse limitée après des décennies de guerre civile."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "A",
+      "rationale": "Question déjà précise : conserver certains lieux, sans promettre une liberté religieuse moderne.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quel texte de 1598 autorise le culte protestant dans certains lieux du royaume de France ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "L’édit de Nantes"
+            },
+            {
+              "id": "b",
+              "label": "L’édit de Fontainebleau"
+            },
+            {
+              "id": "c",
+              "label": "L’édit de Milan"
+            },
+            {
+              "id": "d",
+              "label": "L’édit de Worms"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "L’édit de Nantes. Il organise une coexistence religieuse limitée après les guerres de Religion."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://museeprotestant.org/notice/les-huit-guerres-de-religion-1562-1598/",
+          "claim": "Édit de Nantes, 1598 et coexistence confessionnelle.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre édits historiques liés à la religion ; leur date et leur portée diffèrent."
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "guerres-religion-france",
+      "interaction_slug": "guerres-religion-france-vrai-faux",
+      "interaction_id": "f7ab8789-177d-4612-adf2-874416f57c82",
+      "base": {
+        "prompt": "En France, les guerres de Religion du XVIe siècle opposent notamment catholiques et protestants.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les rivalités politiques et dynastiques se mêlent aussi aux divisions religieuses."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "A",
+      "rationale": "Conserver notamment pour ne pas réduire des conflits complexes à deux camps parfaitement homogènes.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Les guerres de Religion du XVIe siècle en France opposent notamment catholiques et protestants.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Ces divisions religieuses se mêlent aussi aux rivalités politiques."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://museeprotestant.org/notice/les-huit-guerres-de-religion-1562-1598/",
+          "claim": "Guerres de Religion françaises, catholiques et réformés.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "guerres-religion-france",
+      "interaction_slug": "guerres-religion-france-reponse-courte",
+      "interaction_id": "80a79554-97e6-40c9-8a20-a99ab27c5474",
+      "base": {
+        "prompt": "Quel roi de France promulgue l’édit de Nantes en 1598 ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Henri IV",
+            "Henri 4",
+            "Henri quatre",
+            "Henri de Navarre",
+            "Henry IV",
+            "le roi Henri IV",
+            "henri 4"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Henri IV. Ancien protestant converti au catholicisme, il cherche à rétablir la paix civile."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "A",
+      "rationale": "Un roi familier et une action identifiable ; conserver les variantes usuelles.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel roi de France promulgue l’édit de Nantes en 1598 ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Henri IV",
+            "Henri 4",
+            "Henri quatre",
+            "Henri de Navarre",
+            "Henry IV",
+            "le roi Henri IV",
+            "henri 4"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Henri IV. Il cherche à rétablir la paix dans un royaume divisé."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://museeprotestant.org/notice/les-huit-guerres-de-religion-1562-1598/",
+          "claim": "Henri IV et promulgation de l’édit.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Henri IV",
+          "Henri 4",
+          "Henri de Navarre"
+        ],
+        "reject": [
+          "Louis XIV",
+          "Henri III",
+          "Henri 3"
+        ]
+      }
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "imprimerie-gutenberg-revolution",
+      "interaction_slug": "imprimerie-gutenberg-revolution-qcm",
+      "interaction_id": "5dc357f4-d34a-428c-9b36-edba420078b4",
+      "base": {
+        "prompt": "Quel changement l’imprimerie apporte-t-elle à la circulation des livres en Europe au XVe siècle ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Elle réserve les livres aux monastères"
+            },
+            {
+              "id": "b",
+              "label": "Elle permet de produire davantage d’exemplaires d’un même texte"
+            },
+            {
+              "id": "c",
+              "label": "Elle remplace le papier par le parchemin"
+            },
+            {
+              "id": "d",
+              "label": "Elle impose une langue unique à tous les auteurs"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Elle permet de produire davantage d’exemplaires d’un même texte. Les livres et les idées peuvent ainsi toucher un public plus large."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "B",
+      "rationale": "Séparer le mécanisme de multiplication des copies de la question sur l’inventeur déjà traitée.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Pourquoi les lettres métalliques réutilisables changent-elles la fabrication des livres au XVe siècle ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Chaque exemplaire doit être recopié à la main"
+            },
+            {
+              "id": "b",
+              "label": "Une page composée peut être imprimée en plusieurs exemplaires"
+            },
+            {
+              "id": "c",
+              "label": "Chaque page exige une nouvelle planche de bois gravée"
+            },
+            {
+              "id": "d",
+              "label": "Chaque lecteur doit composer son propre exemplaire"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Une page composée peut être imprimée en plusieurs exemplaires. Les lettres sont ensuite réemployées pour d’autres pages."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.bnf.fr/fr/quand-leurope-decouvrait-limprimerie",
+          "claim": "Composition à caractères mobiles et multiplication des livres.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Copie manuscrite et planche gravée sont d’autres procédés ; le lecteur ne compose pas les pages de l’atelier."
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "imprimerie-gutenberg-revolution",
+      "interaction_slug": "imprimerie-gutenberg-revolution-vrai-faux",
+      "interaction_id": "ca7664ce-b5a2-41e9-8ec2-bbd752669471",
+      "base": {
+        "prompt": "Avec l’imprimerie, les livres manuscrits continuent d’exister en Europe.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le livre imprimé se développe sans faire disparaître immédiatement la copie à la main."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "A",
+      "rationale": "Conserver une transition culturelle différente de l’origine asiatique étudiée dans l’autre fiche.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "En Europe, le développement de l’imprimerie fait immédiatement disparaître les livres copiés à la main.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Manuscrits et livres imprimés continuent de coexister ; une innovation ne remplace pas tout en un jour."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.bnf.fr/fr/quand-leurope-decouvrait-limprimerie",
+          "claim": "Imprimé et traditions manuscrites ; coexistence à corroborer dans la page.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "La page consultée traite surtout la naissance de l’imprimé ; compléter la preuve de coexistence durable."
+      ],
+      "status": "A_ARBITRER"
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "imprimerie-gutenberg-revolution",
+      "interaction_slug": "imprimerie-gutenberg-revolution-reponse-courte",
+      "interaction_id": "c93b45a9-dd26-41d0-8ed9-50ca9eff8b96",
+      "base": {
+        "prompt": "Quel artisan allemand est associé à l’essor de l’imprimerie à caractères métalliques mobiles en Europe ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Gutenberg",
+            "Johannes Gutenberg",
+            "Johann Gutenberg",
+            "Jean Gutenberg"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Johannes Gutenberg. Il met au point son système au XVe siècle, alors que l’impression existe déjà en Asie."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "B",
+      "rationale": "Éviter de redemander Gutenberg : découvrir l’ouvrage, sans le présenter comme le premier imprimé mondial.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel livre religieux devient l’ouvrage emblématique imprimé par Gutenberg au milieu du XVe siècle ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Bible",
+            "la Bible",
+            "Bible de Gutenberg",
+            "la Bible de Gutenberg",
+            "Bible à 42 lignes",
+            "la Bible à 42 lignes"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "La Bible. L’édition de Gutenberg compte parmi les premiers grands livres imprimés en Europe."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.bnf.fr/fr/quand-leurope-decouvrait-limprimerie",
+          "claim": "Bible de Gutenberg, vers 1455.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Bible",
+          "la Bible",
+          "Bible à 42 lignes"
+        ],
+        "reject": [
+          "Coran",
+          "Évangile selon Jean",
+          "L’Odyssée"
+        ]
+      }
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "magna-carta-1215",
+      "interaction_slug": "magna-carta-roi-qcm",
+      "interaction_id": "77294dd8-cd16-4994-8229-1d07c0a861d2",
+      "base": {
+        "prompt": "Quel roi anglais doit accepter la Magna Carta face à ses barons ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Jean sans Terre"
+            },
+            {
+              "id": "b",
+              "label": "Richard Cœur de Lion"
+            },
+            {
+              "id": "c",
+              "label": "Henri VIII"
+            },
+            {
+              "id": "d",
+              "label": "Édouard III"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Jean, dit Jean sans Terre. Les barons lui imposent une charte qui limite certaines décisions royales."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "C",
+      "rationale": "Personnage précis, avec contexte pour reconnaître la situation.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quel roi anglais doit accepter la première Magna Carta face à ses barons ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Jean sans Terre"
+            },
+            {
+              "id": "b",
+              "label": "Richard Cœur de Lion"
+            },
+            {
+              "id": "c",
+              "label": "Henri VIII"
+            },
+            {
+              "id": "d",
+              "label": "Édouard III"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Jean sans Terre. La charte naît d’une crise politique entre le roi et des barons."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.parliament.uk/magnacarta/",
+          "claim": "Charte de 1215 issue d’une crise ; identité du roi à confirmer dans les pages liées.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Ouvrir la section How did Magna Carta come about pour confirmer explicitement Jean."
+      ],
+      "status": "A_ARBITRER",
+      "distractor_review": "Quatre rois anglais connus, un seul règne lors de la première charte."
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "magna-carta-1215",
+      "interaction_slug": "magna-carta-roi-loi-vf",
+      "interaction_id": "4420f69d-f86e-44c2-9e19-114c7384649c",
+      "base": {
+        "prompt": "La Magna Carta contribue à affirmer que le roi lui-même doit respecter la loi.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Elle limite l’arbitraire royal, sans être pour autant une déclaration de droits égaux pour toute la population."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "A",
+      "rationale": "Préserver la limite du pouvoir plutôt que confondre la charte avec une démocratie moderne.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "La Magna Carta affirme que le roi et son gouvernement doivent eux aussi respecter la loi.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Elle limite le pouvoir royal, sans accorder pour autant des droits égaux à toute la population."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.parliament.uk/magnacarta/",
+          "claim": "Roi et gouvernement non au-dessus de la loi.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "magna-carta-1215",
+      "interaction_slug": "magna-carta-annee-short",
+      "interaction_id": "3ef02ee7-50a6-4b48-b73e-6b519012f855",
+      "base": {
+        "prompt": "En quelle année la première Magna Carta est-elle scellée en Angleterre ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "1215",
+            "en 1215"
+          ]
+        },
+        "explanation": "1215. La charte est scellée à Runnymede, à la suite d’un conflit entre le roi et ses barons."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "C",
+      "rationale": "La date précise relève d’une culture historique approfondie, pas du niveau 2 ancien.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "En quelle année la première Magna Carta est-elle scellée en Angleterre ?",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "1215",
+            "en 1215"
+          ],
+          "answer_kind": "date"
+        },
+        "explanation": "1215. Elle est scellée à Runnymede, après le conflit entre le roi et ses barons."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.parliament.uk/magnacarta/",
+          "claim": "1215, première version à Runnymede.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "1215",
+          "en 1215"
+        ],
+        "reject": [
+          "1214",
+          "1225",
+          "1512"
+        ]
+      }
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "mansa-musa-pelerinage-mali",
+      "interaction_slug": "mansa-musa-pelerinage-mali-qcm",
+      "interaction_id": "5a134ad4-e4f5-4e04-b253-76fb52fbbfe7",
+      "base": {
+        "prompt": "Pourquoi Mansa Musa est-il représenté avec une pépite d’or dans l’Atlas catalan du XIVe siècle ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Pour souligner la richesse de son empire"
+            },
+            {
+              "id": "b",
+              "label": "Pour le présenter comme un marchand plutôt qu’un souverain"
+            },
+            {
+              "id": "c",
+              "label": "Pour indiquer que l’or est l’emblème de sa religion"
+            },
+            {
+              "id": "d",
+              "label": "Pour signaler qu’il gouverne les mines d’or d’Espagne"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "L’image souligne la richesse de son empire. Les auteurs européens associent le Mali au commerce de l’or."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "B",
+      "rationale": "Introduire souverain et Mali ; éviter les mines d’Espagne comme distracteur trop facile.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Dans l’Atlas catalan, que suggère la pépite d’or tenue par Mansa Musa, souverain du Mali ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La richesse de son empire"
+            },
+            {
+              "id": "b",
+              "label": "La monnaie utilisée dans toute l’Europe"
+            },
+            {
+              "id": "c",
+              "label": "L’emblème d’un ordre religieux"
+            },
+            {
+              "id": "d",
+              "label": "Le paiement d’une rançon au cartographe"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "La richesse de son empire. Les cartographes européens associent ce souverain au commerce de l’or."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.metmuseum.org/perspectives/visualizing-a-sahelian-past",
+          "claim": "Monarque, or et vision européenne de sa richesse.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre interprétations d’un attribut figuré ; seule la richesse correspond à l’image commentée."
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "mansa-musa-pelerinage-mali",
+      "interaction_slug": "mansa-musa-pelerinage-mali-vf",
+      "interaction_id": "59bd26e3-8c79-416a-b440-2a0c189a10e3",
+      "base": {
+        "prompt": "L’image de Mansa Musa dans un atlas européen reflète aussi la vision de ses auteurs.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Une carte est une source historique, mais ses images expriment un point de vue plutôt qu’un portrait neutre."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "B",
+      "rationale": "Remplacer la remarque générale toute image reflète ses auteurs par les attributs précis du portrait.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Le portrait de Mansa Musa dans l’Atlas catalan reflète une représentation européenne de la royauté.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Couronne et trône traduisent la vision des cartographes, pas un portrait neutre du souverain."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.metmuseum.org/perspectives/visualizing-a-sahelian-past",
+          "claim": "Représentation occidentale d’un monarque avec couronne et trône.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "mansa-musa-pelerinage-mali",
+      "interaction_slug": "mansa-musa-pelerinage-mali-short",
+      "interaction_id": "e0cdcc14-0b47-41d1-8493-41997c034b42",
+      "base": {
+        "prompt": "Vers quelle ville sainte de l’islam Mansa Musa se rend-il en pèlerinage au XIVe siècle ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "La Mecque",
+            "Mecque",
+            "Mecca",
+            "à La Mecque"
+          ]
+        },
+        "explanation": "La Mecque. Son voyage rend célèbre, bien au-delà du Mali, la richesse de son empire."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "A",
+      "rationale": "Le contexte du pèlerinage rend la question accessible ; ne pas exiger une date discutée.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Vers quelle ville sainte de l’islam Mansa Musa se rend-il en pèlerinage ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "La Mecque",
+            "Mecque",
+            "Mecca",
+            "à La Mecque"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "La Mecque. Ce voyage contribue à faire connaître au loin le souverain du Mali."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.metmuseum.org/perspectives/visualizing-a-sahelian-past",
+          "claim": "Pèlerinage de Mansa Musa à La Mecque.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "La notice évoque 1325 ; ne pas transformer cette datation en question sans recoupement."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "La Mecque",
+          "Mecque",
+          "Mecca"
+        ],
+        "reject": [
+          "Médine",
+          "Jérusalem",
+          "Le Caire"
+        ]
+      }
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "mesopotamie-premieres-villes-ecriture",
+      "interaction_slug": "mesopotamie-premieres-villes-ecriture-qcm",
+      "interaction_id": "5e53d006-9b72-4fc9-83cb-74116fda3d56",
+      "base": {
+        "prompt": "Sur quel matériau les scribes de Mésopotamie traçaient-ils souvent leurs signes ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Des feuilles de papyrus"
+            },
+            {
+              "id": "b",
+              "label": "Des plaques de métal"
+            },
+            {
+              "id": "c",
+              "label": "Des tablettes d’argile"
+            },
+            {
+              "id": "d",
+              "label": "Des feuilles de parchemin"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Des tablettes d’argile. Un outil permettait d’y imprimer des signes avant que l’argile ne sèche."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "A",
+      "rationale": "Des supports réels, quatre options comparables ; distinguer la matière de la fonction comptable déjà traitée.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Sur quel matériau les scribes de Mésopotamie écrivent-ils souvent leurs textes ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le papyrus"
+            },
+            {
+              "id": "b",
+              "label": "Le métal"
+            },
+            {
+              "id": "c",
+              "label": "L’argile"
+            },
+            {
+              "id": "d",
+              "label": "Le parchemin"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "L’argile. Elle permet de conserver des tablettes portant des textes administratifs ou d’autres écrits."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.britishmuseum.org/collection/object/W_1895-1017-145",
+          "claim": "Tablette d’argile d’Uruk, inventaire de laine et vêtements.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre supports d’écriture connus ; l’adverbe souvent n’exclut pas les inscriptions sur d’autres matériaux."
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "mesopotamie-premieres-villes-ecriture",
+      "interaction_slug": "mesopotamie-premieres-villes-ecriture-vrai-faux",
+      "interaction_id": "f2199932-4e51-4003-ad09-eb67ee8886c5",
+      "base": {
+        "prompt": "Uruk comptait parmi les grandes villes de la Mésopotamie antique.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Cette ville joue un rôle majeur dans l’essor urbain et les débuts de l’écriture."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "A",
+      "rationale": "Conserver le site historique, sans le qualifier de première ville absolue.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Uruk compte parmi les grandes villes de la Mésopotamie ancienne.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le site est associé aux débuts de l’urbanisation et de l’écriture dans la région."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.britishmuseum.org/sites/default/files/2020-11/British_Museum_Magazine_Autumn2020_reducedsize.pdf",
+          "claim": "Tablette proto-cunéiforme de la période d’Uruk ; contexte urbain à compléter.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Recouper l’importance urbaine d’Uruk avec une notice archéologique."
+      ],
+      "status": "A_ARBITRER"
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "mesopotamie-premieres-villes-ecriture",
+      "interaction_slug": "mesopotamie-premieres-villes-ecriture-reponse-courte",
+      "interaction_id": "4325ccf4-bec8-4dc0-a036-2290f3bf3c90",
+      "base": {
+        "prompt": "Quelle écriture mésopotamienne doit son nom à ses signes en forme de coins ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "cunéiforme",
+            "le cunéiforme",
+            "écriture cunéiforme",
+            "l’écriture cunéiforme"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "L’écriture cunéiforme. Son nom renvoie à la forme des signes imprimés dans l’argile."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "C",
+      "rationale": "Le terme mérite d’être connu et son origine fournit un indice ; pas une définition grammaticale obscure.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quelle écriture mésopotamienne est connue pour ses signes en forme de coins ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "cunéiforme",
+            "le cunéiforme",
+            "écriture cunéiforme",
+            "l’écriture cunéiforme"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "L’écriture cunéiforme. Son nom évoque la forme des marques imprimées dans l’argile."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.britishmuseum.org/blog/how-write-cuneiform",
+          "claim": "Page How to write cuneiform non accessible pendant le contrôle.",
+          "access": "ACCES_REFUSE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Vérifier la notice d’écriture et son étymologie sur une source accessible."
+      ],
+      "status": "A_ARBITRER",
+      "grading_examples": {
+        "accept": [
+          "cunéiforme",
+          "cuneiforme",
+          "écriture cunéiforme"
+        ],
+        "reject": [
+          "hiéroglyphes",
+          "alphabet latin",
+          "idéogrammes chinois"
+        ]
+      }
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "monarchie-absolue-louis-xiv",
+      "interaction_slug": "monarchie-absolue-louis-xiv-qcm",
+      "interaction_id": "0e4c9140-946f-4045-bd25-b09a4358098f",
+      "base": {
+        "prompt": "Que signifie la monarchie absolue sous Louis XIV ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Les ministres élisent le roi"
+            },
+            {
+              "id": "b",
+              "label": "Les provinces deviennent des États indépendants"
+            },
+            {
+              "id": "c",
+              "label": "Un parlement élu gouverne à la place du roi"
+            },
+            {
+              "id": "d",
+              "label": "Le roi concentre l’autorité politique"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "Le roi concentre l’autorité politique. Il ne partage pas la souveraineté avec un parlement élu, mais rencontre des limites dans l’exercice de son pouvoir."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "B",
+      "rationale": "Comparer quatre répartitions de l’autorité, plutôt que provinces devenant indépendantes et ministres élisant le roi.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Que signifie la monarchie absolue sous Louis XIV ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Les ministres détiennent la souveraineté"
+            },
+            {
+              "id": "b",
+              "label": "Les provinces se partagent la souveraineté"
+            },
+            {
+              "id": "c",
+              "label": "Une assemblée élue partage la souveraineté"
+            },
+            {
+              "id": "d",
+              "label": "Le roi concentre l’autorité politique"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "Le roi concentre l’autorité politique. L’absolutisme affirme la souveraineté royale, sans effacer toutes les contraintes."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.chateauversailles.fr/decouvrir/histoire/grands-personnages/louis-xiv",
+          "claim": "Louis XIV, image de roi absolu et pouvoir royal.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre organisations politiques ; ne pas interpréter absolu comme matériellement sans limite."
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "monarchie-absolue-louis-xiv",
+      "interaction_slug": "monarchie-absolue-louis-xiv-vrai-faux",
+      "interaction_id": "b1a7d7cf-5115-4006-ac6b-4062695a7164",
+      "base": {
+        "prompt": "Sous Louis XIV, certaines institutions et certains privilèges locaux continuent de limiter l’action du roi.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. L’absolutisme est une ambition de pouvoir, pas la disparition de toutes les contraintes."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "A",
+      "rationale": "Conserver la distinction ambition de pouvoir/exercice effectif, pour un niveau intermédiaire.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "La monarchie absolue de Louis XIV n’efface pas toutes les institutions et tous les privilèges locaux.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. La souveraineté royale se heurte encore à des traditions, des institutions et des contraintes pratiques."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.chateauversailles.fr/decouvrir/histoire/grands-personnages/louis-xiv",
+          "claim": "Notice centrée sur le règne ; limites locales pas suffisamment établies dans l’extrait.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Compléter par une source sur parlements et privilèges provinciaux."
+      ],
+      "status": "A_ARBITRER"
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "monarchie-absolue-louis-xiv",
+      "interaction_slug": "monarchie-absolue-louis-xiv-reponse-courte",
+      "interaction_id": "9be59abe-5ee1-4852-acb4-0358c2c66475",
+      "base": {
+        "prompt": "Dans quel château Louis XIV installe-t-il durablement sa cour en 1682 ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Versailles",
+            "palais de Versailles",
+            "le palais de Versailles",
+            "château de Versailles",
+            "le château de Versailles",
+            "à Versailles"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Versailles. La présence de la cour en fait un centre politique et un symbole de la puissance royale."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "A",
+      "rationale": "Lieu célèbre pour l’accueil des débutants ; conserver l’année en contexte, sans la demander.",
+      "difficulty_rationale": "Repère connu ou observation quotidienne, sans prérequis.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Dans quel château Louis XIV installe-t-il sa cour en 1682 ?",
+        "difficulty": 1,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Versailles",
+            "palais de Versailles",
+            "le palais de Versailles",
+            "château de Versailles",
+            "le château de Versailles",
+            "à Versailles"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Versailles. Le château devient un centre politique et un symbole de la puissance royale."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.chateauversailles.fr/decouvrir/histoire/grands-personnages/louis-xiv",
+          "claim": "Installation de la cour à Versailles en 1682.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Versailles",
+          "château de Versailles",
+          "à Versailles"
+        ],
+        "reject": [
+          "Chambord",
+          "Fontainebleau",
+          "Le Louvre"
+        ]
+      }
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "nalanda-transmission-savoir-asie",
+      "interaction_slug": "nalanda-transmission-savoir-asie-qcm",
+      "interaction_id": "b3f9ab73-d7e2-4bfe-a7ab-16b0affc207e",
+      "base": {
+        "prompt": "Pendant des siècles, à quoi servait principalement le grand site de Nalanda, en Inde ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "À accueillir des moines et des étudiants venus apprendre"
+            },
+            {
+              "id": "b",
+              "label": "À organiser des courses de chars"
+            },
+            {
+              "id": "c",
+              "label": "À stocker uniquement des armes"
+            },
+            {
+              "id": "d",
+              "label": "À servir exclusivement de résidence royale"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Nalanda était à la fois un ensemble monastique et un grand centre de transmission des savoirs."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "B",
+      "rationale": "Supprimer courses de chars et armes uniquement ; faire découvrir un centre de savoir asiatique.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "À Nalanda, en Inde, quelle activité accompagne la vie des moines pendant des siècles ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "L’enseignement et l’étude"
+            },
+            {
+              "id": "b",
+              "label": "L’entraînement d’une armée royale"
+            },
+            {
+              "id": "c",
+              "label": "L’administration d’un grand port"
+            },
+            {
+              "id": "d",
+              "label": "La fabrication de monnaie impériale"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "L’enseignement et l’étude. Nalanda associe vie monastique et transmission organisée des savoirs."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://whc.unesco.org/en/list/1502",
+          "claim": "Ensemble monastique et enseignement organisé.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre fonctions de centres anciens, pas des caricatures impossibles."
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "nalanda-transmission-savoir-asie",
+      "interaction_slug": "nalanda-transmission-savoir-asie-vf",
+      "interaction_id": "b7962265-7253-4d5e-a97a-6a4850d34ecb",
+      "base": {
+        "prompt": "Nalanda était seulement un lieu religieux où aucun enseignement n’était dispensé.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Nalanda a été un grand centre d’enseignement et de vie monastique pendant des siècles."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "B",
+      "rationale": "Ne pas répéter enseignement du QCM : découvrir la tradition religieuse associée.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Nalanda se rattache à la tradition monastique bouddhiste.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Son histoire témoigne du développement de traditions religieuses et éducatives bouddhistes."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://whc.unesco.org/en/list/1502",
+          "claim": "Tradition monastique bouddhiste du site.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "nalanda-transmission-savoir-asie",
+      "interaction_slug": "nalanda-transmission-savoir-asie-short",
+      "interaction_id": "1f985351-a2b3-4f6a-9a5e-62895e4919e4",
+      "base": {
+        "prompt": "Dans quel pays se trouvent les vestiges du grand centre d’enseignement de Nalanda ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Inde",
+            "en Inde",
+            "l’Inde"
+          ]
+        },
+        "explanation": "En Inde, dans l’État du Bihar. Ce centre d’enseignement a rayonné pendant plusieurs siècles."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "B",
+      "rationale": "L’ancien énoncé donnait Inde dans la question précédente ; demander la localisation régionale pour les joueurs avancés.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Dans quel État indien se trouvent les vestiges de Nalanda ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Bihar",
+            "le Bihar",
+            "au Bihar"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Le Bihar. Les vestiges de Nalanda se trouvent dans le nord-est de l’Inde."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://whc.unesco.org/en/list/1502",
+          "claim": "Site à Nalanda dans le Bihar.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Bihar",
+          "le Bihar",
+          "au Bihar"
+        ],
+        "reject": [
+          "Inde",
+          "Bengale",
+          "Rajasthan"
+        ]
+      }
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "neolithique-sedentarisation-agriculture",
+      "interaction_slug": "neolithique-sedentarisation-agriculture-qcm",
+      "interaction_id": "e656f1bb-5730-4ae3-aa22-d99c3aabfc82",
+      "base": {
+        "prompt": "Quel changement transforme la manière de se nourrir au Néolithique ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le développement de l’agriculture et de l’élevage"
+            },
+            {
+              "id": "b",
+              "label": "L’apparition des usines alimentaires"
+            },
+            {
+              "id": "c",
+              "label": "La généralisation du commerce par monnaie"
+            },
+            {
+              "id": "d",
+              "label": "L’introduction de la pomme de terre en Europe"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Le développement de l’agriculture et de l’élevage. Les humains produisent une part croissante de leur nourriture, à des rythmes différents selon les régions."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "B",
+      "rationale": "Remplacer usines et pommes de terre par des façons anciennes de se nourrir.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quel changement alimentaire caractérise le Néolithique dans de nombreuses régions ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Cultiver des plantes et élever des animaux"
+            },
+            {
+              "id": "b",
+              "label": "Chasser surtout du gros gibier sauvage"
+            },
+            {
+              "id": "c",
+              "label": "Récolter seulement des plantes sauvages"
+            },
+            {
+              "id": "d",
+              "label": "Vivre surtout des ressources de la pêche"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Cultiver des plantes et élever des animaux. Les humains produisent davantage de nourriture, sans abandonner partout la chasse et la cueillette."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://openstax.org/books/world-history-volume-1/pages/2-3-the-neolithic-revolution",
+          "claim": "Cultures, élevage et diversité des modes de subsistance.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre stratégies de subsistance réelles ; la production agricole distingue le changement."
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "neolithique-sedentarisation-agriculture",
+      "interaction_slug": "neolithique-sedentarisation-agriculture-vrai-faux",
+      "interaction_id": "ea2a9f78-f2fc-489c-b26b-9a77f8c9da6c",
+      "base": {
+        "prompt": "L’agriculture apparaît progressivement dans plusieurs régions du monde.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Elle se développe dans plusieurs foyers, à des périodes différentes."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "A",
+      "rationale": "Conserver des trajectoires multiples plutôt qu’une révolution unique mondiale.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "L’agriculture apparaît dans plusieurs régions du monde, à des périodes différentes.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les plantes domestiquées et les rythmes de transformation varient selon les régions."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://openstax.org/books/world-history-volume-1/pages/2-3-the-neolithic-revolution",
+          "claim": "Domestication de plantes dans différentes régions.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Histoire",
+      "node_slug": "neolithique-sedentarisation-agriculture",
+      "interaction_slug": "neolithique-sedentarisation-agriculture-reponse-courte",
+      "interaction_id": "cead032d-7a06-44bd-919f-d558037e5abd",
+      "base": {
+        "prompt": "Comment appelle-t-on le processus qui transforme, au fil des générations, des espèces sauvages en plantes cultivées ou en animaux d’élevage ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "domestication",
+            "la domestication"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "La domestication. La sélection par les humains modifie les caractères des plantes et des animaux au fil des générations."
+      },
+      "origin": "COMPLEMENT_HISTOIRE",
+      "category": "B",
+      "rationale": "Introduire l’action et la durée avant de demander le terme, utile pour comprendre l’histoire humaine.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Au fil des générations, les humains sélectionnent des espèces sauvages pour les cultiver ou les élever. Quel processus est décrit ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "domestication",
+            "la domestication"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "La domestication. Cette sélection modifie progressivement les caractères des plantes et des animaux."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://openstax.org/books/world-history-volume-1/pages/2-3-the-neolithic-revolution",
+          "claim": "Sélection de caractéristiques de plantes et d’animaux.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "domestication",
+          "la domestication"
+        ],
+        "reject": [
+          "sédentarisation",
+          "apprivoisement",
+          "industrialisation"
+        ]
+      }
+    }
+  ]
+}

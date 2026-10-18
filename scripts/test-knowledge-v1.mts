@@ -3,11 +3,14 @@ import { readFileSync } from "node:fs";
 import React from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { state } from "./player-progression-test-runtime.mts";
+// This suite uses frozen legacy knowledge fixtures; the independent V3 tests cover the live catalog.
+// Avoid loading the production V3 selection API through this intentionally minimal mock transport.
+process.env.CONTENT_CATALOG_V3 = "0";
 import type { PlayerKnowledgeFactsV1 } from "../lib/progression/player-knowledge-model-v1.ts";
 
 const { buildPlayerKnowledgeV1 } = await import("../lib/progression/player-knowledge-model-v1.ts");
 const { getPlayerKnowledgeV1 } = await import("../lib/progression/player-knowledge-v1.ts");
-const { filterKnowledge, parseKnowledgeFilter, knowledgeTrainingPath } = await import("../lib/progression/knowledge-presentation-v1.ts");
+const { filterKnowledge, parseKnowledgeFilter, parseKnowledgeDomain, knowledgeFilterHref, knowledgeTrainingPath } = await import("../lib/progression/knowledge-presentation-v1.ts");
 const { KnowledgeOverview } = await import("../components/knowledge/knowledge-overview.tsx");
 const asOf = "2026-10-01T12:00:00Z";
 const facts: PlayerKnowledgeFactsV1 = {user_id: "player", as_of: asOf, nodes: []};
@@ -36,19 +39,35 @@ assert.equal(model.nodes[0].reviewDue, true);
 assert.equal(model.nodes[1].reviewDue, false);
 for (const [filter, count] of [["review", 1], ["fragile", 1], ["learning", 1], ["mastered", 2], ["all", 4]] as const) {
   assert.equal(filterKnowledge(model.nodes, filter).length, count);
-  assert.match(render(facts, filter), new RegExp(`<a[^>]*aria-current="page"[^>]*href="/protected/knowledge\\?filter=${filter}"`));
+  assert.match(render(facts, filter), new RegExp(`<a[^>]*aria-current="page"[^>]*href="/jeu/savoirs\\?filter=${filter}"`));
 }
 assert.equal(parseKnowledgeFilter(["review"]), "all");
 assert.equal(parseKnowledgeFilter("unknown"), "all");
+assert.equal(parseKnowledgeDomain("history",["history","sport"]),"history");
+assert.equal(parseKnowledgeDomain("unknown",["history","sport"]),"all");
+assert.equal(parseKnowledgeDomain(["history"],["history"]),"all");
+assert.equal(knowledgeFilterHref("review","history"),"/jeu/savoirs?filter=review&domain=history");
+const scoped=[...model.nodes,{...model.nodes[1],knowledgeNodeId:"sport-test",domain:{...model.nodes[1].domain,slug:"sport",name:"Sport"}}];
+assert.equal(filterKnowledge(scoped,"all","sport").length,1);
+assert.equal(filterKnowledge(scoped,"review","sport").length,0);
+assert.equal(filterKnowledge(scoped,"mastered","history").length,2);
+const filteredHtml=renderToStaticMarkup(React.createElement(KnowledgeOverview,{knowledge:buildPlayerKnowledgeV1("player",{...facts,nodes:[...facts.nodes,{...base,knowledge_node_id:"sports-test",domain:{...base.domain,slug:"sport",name:"Sport",sort_order:2}}]}),filter:"learning",domain:"sport"}));
+// URL composition is asserted as a pure function above. SSR renders links with
+// Next-specific escaping, so verify the controls and domain label independently.
+assert.ok(filteredHtml.includes("Sport"));
+assert.match(filteredHtml,/aria-current="page"/);
+assert.equal(knowledgeFilterHref("learning","sport"),"/jeu/savoirs?filter=learning&domain=sport");
+assert.match(filteredHtml,/aria-label="Filtrer par domaine"/);
+
 assert.equal(model.nodes[0].domain.name, "Histoire");
 assert.equal(model.nodes[0].theme.name, "Histoire de France");
-assert.equal(knowledgeTrainingPath(model.nodes[0]), "/protected/knowledge/train/history/france/religion/b");
+assert.equal(knowledgeTrainingPath(model.nodes[0]), "/jeu/savoirs/entrainement/history/france/religion/b");
 const html = render();
 const reviewCtaHtml = renderToStaticMarkup(React.createElement(KnowledgeOverview, {knowledge: model, filter: "all", reviewEligibleCount: 3}));
 assert.match(reviewCtaHtml, /3 notions méritent ton attention/);
 assert.match(reviewCtaHtml, /Réviser mes priorités/);
 for (const filter of ["review", "fragile", "learning", "mastered", "all"]) assert.match(reviewCtaHtml, new RegExp(`filter=${filter}`));
-assert.match(html, /Maîtrisé.*À revoir/);
+assert.match(html, /Maîtrisé.*Révision à faire/);
 assert.match(html, /Prochaine révision/);
 assert.match(html, /S’entraîner/);
 assert.doesNotMatch(html, /Cette notion n’est pas encore disponible à l’entraînement/);

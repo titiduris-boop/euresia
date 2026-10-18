@@ -1,0 +1,2030 @@
+{
+  "schema_version": "v3-editorial-batch-1",
+  "status": "EDITORIAL_DRAFT_NOT_FOR_IMPORT",
+  "source_release": "culture-g-v2-f67f6a8af8591ee4",
+  "entries": [
+    {
+      "domain": "Géographie",
+      "node_slug": "mondialisation-flux-reseaux",
+      "interaction_slug": "mondialisation-flux-reseaux-qcm",
+      "interaction_id": "f01409cd-8a3b-4896-b54d-ec47a0b26a13",
+      "base": {
+        "prompt": "Un vêtement est conçu dans un pays, fabriqué dans un autre puis vendu sur plusieurs continents. Quel phénomène cela illustre-t-il ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Autarcie"
+            },
+            {
+              "id": "b",
+              "label": "Repli commercial"
+            },
+            {
+              "id": "c",
+              "label": "Mondialisation"
+            },
+            {
+              "id": "d",
+              "label": "Isolationnisme"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "La mondialisation. La conception, la production et la vente peuvent s’organiser entre plusieurs pays liés par des échanges."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "A",
+      "rationale": "Conserver l’exemple quotidien et une première reconnaissance du processus.",
+      "difficulty_rationale": "Repère connu ou observation quotidienne, sans prérequis.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Un vêtement est conçu dans un pays, fabriqué dans un autre et vendu sur plusieurs continents. Quel phénomène illustre cette organisation ?",
+        "difficulty": 1,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "L’autarcie"
+            },
+            {
+              "id": "b",
+              "label": "Le repli commercial"
+            },
+            {
+              "id": "c",
+              "label": "La mondialisation"
+            },
+            {
+              "id": "d",
+              "label": "L’isolement économique"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "La mondialisation. Les étapes de production et de vente relient ici plusieurs économies."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.imf.org/en/publications/fandd/issues/2024/06/b2b-globalization-today-adam-jakubik-and-elizabeth-van-heuvelen",
+          "claim": "Flux de biens, services, investissements et savoirs entre économies.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Les trois autres propositions décrivent une fermeture, incompatible avec les étapes internationales données."
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "mondialisation-flux-reseaux",
+      "interaction_slug": "mondialisation-flux-reseaux-vrai-faux",
+      "interaction_id": "516f8642-5abf-4354-876e-b9a1c88beb79",
+      "base": {
+        "prompt": "La mondialisation concerne aussi les flux d’informations et de capitaux, pas seulement les marchandises.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les réseaux numériques et financiers relient les pays autant que les routes maritimes et les échanges de produits."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "A",
+      "rationale": "Garder l’élargissement au-delà des seuls biens matériels.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "La mondialisation concerne aussi la circulation des informations et des capitaux.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les réseaux financiers et numériques relient les territoires, comme le font les transports de marchandises."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.imf.org/en/publications/fandd/issues/2024/06/b2b-globalization-today-adam-jakubik-and-elizabeth-van-heuvelen",
+          "claim": "Investissements, données, technologies et idées font partie des flux.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "mondialisation-flux-reseaux",
+      "interaction_slug": "mondialisation-flux-reseaux-reponse-courte",
+      "interaction_id": "01f97eb1-3149-47cf-970b-5c2e64a4d315",
+      "base": {
+        "prompt": "Comment appelle-t-on l’intensification des liens économiques, humains et informationnels entre les régions du monde ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Mondialisation"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "La mondialisation. Ces liens créent de nouvelles possibilités, mais aussi des dépendances entre territoires."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "B",
+      "rationale": "Éviter la troisième demande du mot mondialisation ; introduire son contraire précis.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel terme économique désigne une situation où un pays cherche à satisfaire ses besoins sans échanges avec l’extérieur ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "autarcie",
+            "l’autarcie"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "L’autarcie. Elle s’oppose à l’ouverture économique et aux échanges internationaux."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.imf.org/en/publications/fandd/issues/2024/06/b2b-globalization-today-adam-jakubik-and-elizabeth-van-heuvelen",
+          "claim": "La source traite l’intégration économique ; définition spécifique de l’autarcie à compléter.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Une politique protectionniste peut conserver des échanges ; vérifier le terme autarcie dans une source dédiée."
+      ],
+      "status": "A_ARBITRER",
+      "grading_examples": {
+        "accept": [
+          "autarcie",
+          "l’autarcie"
+        ],
+        "reject": [
+          "mondialisation",
+          "protectionnisme",
+          "libre-échange"
+        ]
+      }
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "mousson-renversement-saisonnier-vents",
+      "interaction_slug": "mousson-definition-qcm",
+      "interaction_id": "1f41fb98-4bb3-41c5-8dac-143b956a9966",
+      "base": {
+        "prompt": "En Inde, la mousson ne se résume pas aux pluies. Quel changement en est la caractéristique essentielle ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Un changement saisonnier marqué des vents"
+            },
+            {
+              "id": "b",
+              "label": "Un changement quotidien lié aux brises côtières"
+            },
+            {
+              "id": "c",
+              "label": "Un déplacement permanent des courants océaniques"
+            },
+            {
+              "id": "d",
+              "label": "Une hausse uniforme de la température toute l’année"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Un changement saisonnier marqué des vents. En été, ils apportent souvent de l’air humide depuis l’océan."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "A",
+      "rationale": "Conserver le mécanisme avec une question courte ; ne pas définir la mousson par les seules pluies.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "La mousson indienne est d’abord caractérisée par quel changement saisonnier ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Un changement marqué de direction des vents"
+            },
+            {
+              "id": "b",
+              "label": "Une alternance quotidienne de marées"
+            },
+            {
+              "id": "c",
+              "label": "Un déplacement des plaques continentales"
+            },
+            {
+              "id": "d",
+              "label": "Un arrêt complet des courants océaniques"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Un changement de direction des vents. Sa phase estivale peut apporter beaucoup d’humidité depuis l’océan."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.nesdis.noaa.gov/about/k-12-education/severe-weather/what-monsoon",
+          "claim": "La mousson est un changement saisonnier des vents.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Marées, tectonique et arrêt des courants ne définissent pas ce régime atmosphérique."
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "mousson-renversement-saisonnier-vents",
+      "interaction_slug": "mousson-pluie-seulement-vf",
+      "interaction_id": "97f154ce-5d06-4905-a9b4-086cb2087cef",
+      "base": {
+        "prompt": "On peut définir la mousson uniquement par la quantité de pluie, sans tenir compte des vents.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. La mousson est un régime saisonnier de vents. Les fortes pluies sont une conséquence fréquente de sa phase humide."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "B",
+      "rationale": "Un fait géographique surprenant remplace une répétition de la définition.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Des moussons existent aussi dans certaines régions d’Amérique du Nord.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le nord-ouest du Mexique et le sud-ouest des États-Unis connaissent un régime de mousson estivale."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.nesdis.noaa.gov/about/k-12-education/severe-weather/what-monsoon",
+          "claim": "Mousson nord-américaine au Mexique, en Arizona et au Nouveau-Mexique.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "mousson-renversement-saisonnier-vents",
+      "interaction_slug": "mousson-contraste-short",
+      "interaction_id": "fe78fc9a-8675-4700-b3a1-c34d73fc8614",
+      "base": {
+        "prompt": "La mousson doit notamment son rythme au réchauffement différent de deux grandes surfaces. Lesquelles ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "continents et océans",
+            "continent et océan",
+            "terre et mer",
+            "terres et océans"
+          ]
+        },
+        "explanation": "Les continents et les océans. Les terres chauffent et refroidissent plus vite, ce qui contribue aux variations de pression et de vents."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "C",
+      "rationale": "Préserver un mécanisme avancé sans en faire une cause unique de toutes les moussons.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "La mousson est favorisée par un contraste saisonnier de température entre quelles deux grandes surfaces ?",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "terre et mer",
+            "la terre et la mer",
+            "continents et océans",
+            "les continents et les océans",
+            "continent et océan",
+            "terres et océans",
+            "océan et continent",
+            "mer et terre"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Les continents et les océans. Ils ne se réchauffent pas au même rythme, ce qui contribue aux changements de pression et de vents."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.nesdis.noaa.gov/about/k-12-education/severe-weather/what-monsoon",
+          "claim": "Températures différentes des terres et de l’eau au fil des saisons.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "terre et mer",
+          "continents et océans",
+          "mer et terre"
+        ],
+        "reject": [
+          "nord et sud",
+          "jour et nuit",
+          "Soleil et Lune"
+        ]
+      }
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "nil-mer-mediterranee",
+      "interaction_slug": "nil-mer-qcm",
+      "interaction_id": "3ec4c400-d2f3-4c07-b648-61d87641b904",
+      "base": {
+        "prompt": "Après avoir traversé l’Égypte, dans quelle mer les eaux du Nil arrivent-elles ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La mer Rouge"
+            },
+            {
+              "id": "b",
+              "label": "La mer Méditerranée"
+            },
+            {
+              "id": "c",
+              "label": "La mer Noire"
+            },
+            {
+              "id": "d",
+              "label": "La mer d’Arabie"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "La Méditerranée. Le fleuve se partage en plusieurs bras dans son delta avant de rejoindre la mer."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "A",
+      "rationale": "Un repère de carte utile ; garder les mers voisines comme distracteurs.",
+      "difficulty_rationale": "Repère connu ou observation quotidienne, sans prérequis.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Dans quelle mer débouche le Nil, au nord de l’Égypte ?",
+        "difficulty": 1,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La mer Rouge"
+            },
+            {
+              "id": "b",
+              "label": "La Méditerranée"
+            },
+            {
+              "id": "c",
+              "label": "La mer Noire"
+            },
+            {
+              "id": "d",
+              "label": "La mer d’Arabie"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "La Méditerranée. Le Nil s’y jette par les bras de son delta."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://modis.gsfc.nasa.gov/gallery/individual.php?db_date=2021-05-26",
+          "claim": "Les bras du delta rejoignent la Méditerranée.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre mers régionales ; la mer Rouge est proche mais ne reçoit pas le Nil."
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "nil-mer-mediterranee",
+      "interaction_slug": "nil-direction-vf",
+      "interaction_id": "155f2e97-95cc-49e1-9c0d-84338720fecc",
+      "base": {
+        "prompt": "Sur une carte d’Afrique, suivre le Nil du Soudan vers l’Égypte revient globalement à aller vers le nord.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Un fleuve suit la pente du terrain ; il n’est pas obligé de couler vers le sud."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "A",
+      "rationale": "Conserver une idée reçue cartographique et le globalement qui évite les méandres.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Dans son parcours du Soudan vers l’Égypte, le Nil coule globalement vers le nord.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le sens d’écoulement d’un fleuve dépend du relief, pas d’une obligation de couler vers le sud."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://modis.gsfc.nasa.gov/gallery/individual.php?db_date=2021-05-26",
+          "claim": "Le delta au nord de l’Égypte est l’aboutissement du fleuve.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "La page du delta ne détaille pas le parcours soudanais : revoir l’itinéraire sur une carte institutionnelle."
+      ],
+      "status": "A_ARBITRER"
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "pacifique-plus-grand-bassin-oceanique",
+      "interaction_slug": "pacifique-plus-grand-bassin-oceanique-vf",
+      "interaction_id": "af6948d4-da94-49c3-8c5e-707e40572007",
+      "base": {
+        "prompt": "L’océan Pacifique s’étend à la fois au nord et au sud de l’équateur.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Il s’étire sur les deux hémisphères, de l’Asie et de l’Océanie vers les Amériques."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "B",
+      "rationale": "Remplacer le recouvrement avec équateur par un ordre de grandeur culturel.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "La superficie du Pacifique dépasse celle de toutes les terres émergées réunies.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Il couvre à lui seul plus de 30 % de la surface terrestre."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://oceanexplorer.noaa.gov/ocean-fact/pacific-size/",
+          "claim": "Le Pacifique est plus grand que toutes les terres continentales combinées.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "pacifique-plus-grand-bassin-oceanique",
+      "interaction_slug": "pacifique-plus-grand-bassin-oceanique-short",
+      "interaction_id": "5694c82a-da41-4360-9416-a9ae8c42da85",
+      "base": {
+        "prompt": "Quel océan sépare notamment le Japon de la côte ouest des États-Unis ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "océan Pacifique",
+            "le Pacifique",
+            "Pacifique"
+          ]
+        },
+        "explanation": "Le Pacifique. C’est aussi le plus grand bassin océanique de la planète."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "B",
+      "rationale": "Ne pas refaire nommer le Pacifique déjà donné ; découvrir un lieu marquant.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Dans quelle fosse du Pacifique se trouve Challenger Deep, le point océanique le plus profond connu ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "fosse des Mariannes",
+            "la fosse des Mariannes",
+            "Mariannes",
+            "les Mariannes",
+            "Mariana Trench"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "La fosse des Mariannes. Challenger Deep se trouve dans cette fosse du Pacifique occidental."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://oceanexplorer.noaa.gov/ocean-fact/pacific-size/",
+          "claim": "Challenger Deep se situe dans la fosse des Mariannes.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "fosse des Mariannes",
+          "Mariannes",
+          "Mariana Trench"
+        ],
+        "reject": [
+          "fosse de Java",
+          "Atlantique",
+          "fosse de Porto Rico"
+        ]
+      }
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "pib-par-habitant-limites",
+      "interaction_slug": "pib-par-habitant-limites-qcm",
+      "interaction_id": "a1663155-17c6-4908-88f3-d211ee0bf97a",
+      "base": {
+        "prompt": "Pour calculer le PIB par habitant d’un pays, par quel nombre divise-t-on son PIB ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Superficie"
+            },
+            {
+              "id": "b",
+              "label": "Nombre d’entreprises"
+            },
+            {
+              "id": "c",
+              "label": "Nombre de personnes ayant un emploi"
+            },
+            {
+              "id": "d",
+              "label": "Population totale"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "Par sa population. Le résultat donne une moyenne de production économique par personne, pas un salaire moyen."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "A",
+      "rationale": "Conserver la moyenne et quatre dénominateurs plausibles.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Pour obtenir un PIB par habitant, par quoi divise-t-on le PIB du pays ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Sa superficie"
+            },
+            {
+              "id": "b",
+              "label": "Son nombre d’entreprises"
+            },
+            {
+              "id": "c",
+              "label": "Son nombre de personnes employées"
+            },
+            {
+              "id": "d",
+              "label": "Sa population totale"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "Par sa population totale. Ce résultat est une moyenne de production, pas le revenu personnel de chaque habitant."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD",
+          "claim": "Indicateur PIB par habitant ; métadonnées de calcul à compléter.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "La page de données ouverte n’affiche pas la formule ; contrôler les métadonnées détaillées."
+      ],
+      "status": "A_ARBITRER",
+      "distractor_review": "Surface, entreprises et seuls actifs produisent d’autres ratios, pas un PIB par habitant."
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "pib-par-habitant-limites",
+      "interaction_slug": "pib-par-habitant-limites-vrai-faux",
+      "interaction_id": "cdabf425-d46f-4c4b-a501-8352b22ef7e7",
+      "base": {
+        "prompt": "Deux pays ayant le même PIB par habitant peuvent connaître des inégalités de revenus très différentes.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Cette moyenne ne dit pas comment les richesses sont réparties entre les habitants."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "A",
+      "rationale": "Une limite essentielle, sans assimiler PIB et somme des revenus disponibles.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Deux pays avec le même PIB par habitant peuvent avoir des inégalités de revenus très différentes.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Une moyenne ne décrit pas la répartition entre les personnes."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://hdr.undp.org/data-center/human-development-index",
+          "claim": "Le PNUD rappelle les limites des indicateurs moyens et la pluralité des dimensions de développement.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "pib-par-habitant-limites",
+      "interaction_slug": "pib-par-habitant-limites-reponse-courte",
+      "interaction_id": "163a1799-b687-4b9e-9686-59fed3546249",
+      "base": {
+        "prompt": "Un économiste veut ramener la production annuelle d’un pays à une valeur « par habitant ». Par quoi doit-il diviser le PIB ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Population"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Par la population du pays. Le PIB par habitant ne suffit pas, à lui seul, pour mesurer le bien-être ou les inégalités."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "B",
+      "rationale": "Éviter le dénominateur répété ; introduire un complément culturel en distinguant PIB et RNB.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel indice du PNUD combine santé, éducation et niveau de vie pour comparer le développement humain ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "IDH",
+            "l’IDH",
+            "indice de développement humain",
+            "l’indice de développement humain",
+            "Human Development Index",
+            "HDI"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "L’indice de développement humain, ou IDH. Sa dimension monétaire utilise le revenu national brut par habitant, pas directement le PIB."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://hdr.undp.org/data-center/human-development-index",
+          "claim": "Trois dimensions de l’IDH : santé, éducation et niveau de vie mesuré par RNB.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "IDH",
+          "indice de développement humain",
+          "HDI"
+        ],
+        "reject": [
+          "PIB",
+          "coefficient de Gini",
+          "taux de chômage"
+        ]
+      }
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "plaques-tectoniques-frontieres",
+      "interaction_slug": "plaques-tectoniques-frontieres-vrai-faux",
+      "interaction_id": "81c22217-57f5-4217-87ce-723435c4d5c6",
+      "base": {
+        "prompt": "Deux plaques tectoniques peuvent s’écarter, se rapprocher ou coulisser l’une contre l’autre.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Selon le type de frontière, leurs mouvements forment notamment des dorsales, des chaînes de montagnes ou des failles."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "A",
+      "rationale": "Trois gestes faciles à visualiser ; ne pas faire des plaques des continents seulement.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Deux plaques peuvent s’écarter, se rapprocher ou glisser l’une contre l’autre.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Ces mouvements correspondent à différents types de frontières tectoniques."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://pubs.usgs.gov/gip/dynamic/understanding.html",
+          "claim": "Frontières divergentes, convergentes et transformantes.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "plaques-tectoniques-frontieres",
+      "interaction_slug": "plaques-tectoniques-frontieres-reponse-courte",
+      "interaction_id": "6d243928-5f58-4942-8690-7b36c9241291",
+      "base": {
+        "prompt": "Comment nomme-t-on la couche rigide de la Terre découpée en plaques, au-dessus d’une partie plus déformable du manteau ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Lithosphère"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "La lithosphère. Elle comprend la croûte et la partie supérieure rigide du manteau."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "C",
+      "rationale": "Conserver une distinction avancée utile avec suffisamment de contexte.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel nom porte l’enveloppe rigide formée de la croûte et du sommet du manteau, découpée en plaques ?",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "lithosphère",
+            "la lithosphère"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "La lithosphère. Les plaques comprennent la croûte et une partie rigide du manteau : elles ne sont pas de simples morceaux de croûte."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://pubs.usgs.gov/gip/dynamic/tectonic.html",
+          "claim": "Une plaque est une portion de lithosphère, comprenant croûte et manteau supérieur rigide.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "lithosphère",
+          "la lithosphère"
+        ],
+        "reject": [
+          "croûte",
+          "asthénosphère",
+          "noyau"
+        ]
+      }
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "projection-mercator-distortions",
+      "interaction_slug": "projection-mercator-distortions-vrai-faux",
+      "interaction_id": "03a5d99c-ac74-4c7a-9c62-051e11a3c996",
+      "base": {
+        "prompt": "Sur une carte de Mercator, comparer directement la taille dessinée du Groenland et celle de l’Afrique donne une comparaison fiable de leurs superficies.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Les régions proches des pôles sont agrandies davantage. Le Groenland paraît donc disproportionné par rapport à l’Afrique."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "A",
+      "rationale": "Garder la limite concrète de cette carte, sans retirer les distinctions locales.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Sur une carte de Mercator, la taille dessinée du Groenland permet de comparer fidèlement sa superficie à celle de l’Afrique.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Les superficies sont de plus en plus exagérées quand on s’approche des pôles."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://doc.esri.com/en/arcgis-pro/latest/help/mapping/properties/mercator.html",
+          "claim": "Distorsion croissante des superficies vers les pôles.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "projection-mercator-distortions",
+      "interaction_slug": "projection-mercator-distortions-reponse-courte",
+      "interaction_id": "6605d4ce-866c-4e55-a88e-0513d278d429",
+      "base": {
+        "prompt": "Pour la navigation, Mercator préserve localement une propriété géométrique essentielle. Laquelle : les angles, les distances ou les superficies ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "les angles",
+            "angles",
+            "la conformité",
+            "conformité"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Les angles. On dit que cette projection est conforme ; elle ne conserve ni toutes les distances ni les superficies."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "C",
+      "rationale": "Une question experte autonome sur l’usage nautique ; distinguer cap constant, angles locaux et distance minimale.",
+      "difficulty_rationale": "Terme spécialisé de navigation, explicité par le comportement du trajet ; distinction avancée avec l’orthodromie.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Sur une carte de Mercator classique, comment nomme-t-on une route qui garde un cap constant et apparaît comme une droite, sans être en général le trajet le plus court ?",
+        "difficulty": 5,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "loxodromie",
+            "une loxodromie",
+            "la loxodromie",
+            "ligne loxodromique",
+            "une ligne loxodromique",
+            "rhumb line"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Une loxodromie. Elle coupe les méridiens sous un angle constant ; le plus court chemin sur une sphère suit en général un arc de grand cercle."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://doc.esri.com/en/arcgis-pro/latest/help/mapping/properties/mercator.html",
+          "claim": "Les droites de Mercator sont des rhumb lines et ne représentent généralement pas les plus courtes distances.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Porte sur Mercator classique ; ne pas généraliser sans nuance à Web Mercator sur ellipsoïde. Revue humaine du niveau Expert requise."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "loxodromie",
+          "une loxodromie",
+          "rhumb line"
+        ],
+        "reject": [
+          "orthodromie",
+          "géodésique",
+          "parallaxe"
+        ]
+      }
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "relief-erosion-sedimentation",
+      "interaction_slug": "relief-erosion-sedimentation-qcm",
+      "interaction_id": "d18e4460-94d8-4ff7-a352-eb9a7956f439",
+      "base": {
+        "prompt": "À l’embouchure d’un fleuve, du sable et de la vase s’accumulent et peuvent former un delta. Quel processus est à l’œuvre ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Érosion"
+            },
+            {
+              "id": "b",
+              "label": "Altération"
+            },
+            {
+              "id": "c",
+              "label": "Sédimentation"
+            },
+            {
+              "id": "d",
+              "label": "Ruissellement"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "La sédimentation. Les matériaux transportés se déposent lorsque les conditions du courant ne permettent plus de les emporter."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "A",
+      "rationale": "Un phénomène visible ; décrire une étape distincte de l’arrachement ou du transport.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Du sable et de la vase transportés par un fleuve se déposent dans son delta. Quel processus décrit ce dépôt ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "L’érosion"
+            },
+            {
+              "id": "b",
+              "label": "L’altération"
+            },
+            {
+              "id": "c",
+              "label": "La sédimentation"
+            },
+            {
+              "id": "d",
+              "label": "Le ruissellement"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "La sédimentation. Des matériaux transportés s’accumulent et forment des dépôts."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.usgs.gov/publications/sediment-transport-and-deposition",
+          "claim": "Transport et dépôt sédimentaire dans les eaux de surface.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Érosion arrache ou transporte, altération transforme la roche, ruissellement décrit l’écoulement ; dépôt vise sédimentation."
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "relief-erosion-sedimentation",
+      "interaction_slug": "relief-erosion-sedimentation-vrai-faux",
+      "interaction_id": "41c28fe8-29e9-4ba4-8ddb-4fafbc88534a",
+      "base": {
+        "prompt": "Des particules transportées par une rivière peuvent se déposer quand le courant ralentit.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Un courant moins énergique peut laisser tomber une partie de sa charge de sédiments."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "B",
+      "rationale": "Remplacer une répétition de dépôt par une conséquence concrète pour les barrages.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "L’accumulation de sédiments peut réduire le volume d’eau qu’un réservoir est capable de stocker.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les dépôts occupent progressivement une partie du volume disponible."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.usgs.gov/publications/sediment-transport-and-deposition",
+          "claim": "La sédimentation réduit le volume de stockage des réservoirs.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "relief-erosion-sedimentation",
+      "interaction_slug": "relief-erosion-sedimentation-reponse-courte",
+      "interaction_id": "07e5a9be-af9a-4d4b-847d-c90d758711ba",
+      "base": {
+        "prompt": "Dans un lac, de fines particules s’accumulent progressivement au fond. Comment appelle-t-on ce dépôt de matériaux ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Sédimentation"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "La sédimentation. Ces dépôts peuvent former des couches qui enregistrent l’histoire d’un milieu."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "B",
+      "rationale": "Cibler les matériaux et non une troisième récitation de sédimentation.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel mot désigne les particules de sable, de vase ou d’autres matériaux qui sont transportées puis déposées par l’eau ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "sédiments",
+            "les sédiments",
+            "sédiment",
+            "un sédiment"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Des sédiments. Leur taille et leur quantité influencent les cours d’eau et les milieux aquatiques."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.usgs.gov/publications/sediment-transport-and-deposition",
+          "claim": "Quantité et taille des particules de sédiment et effets sur les écosystèmes.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "sédiments",
+          "les sédiments",
+          "sédiment"
+        ],
+        "reject": [
+          "sédimentation",
+          "lave",
+          "magma"
+        ]
+      }
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "ressources-minieres-enjeux-geopolitiques",
+      "interaction_slug": "ressources-minieres-enjeux-geopolitiques-qcm",
+      "interaction_id": "44900553-82e3-4de2-b175-233d8b92364c",
+      "base": {
+        "prompt": "Certains minerais stratégiques sont extraits surtout dans quelques régions du monde. Comment qualifier leur répartition entre les pays ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Équilibrée"
+            },
+            {
+              "id": "b",
+              "label": "Uniforme"
+            },
+            {
+              "id": "c",
+              "label": "Égalitaire"
+            },
+            {
+              "id": "d",
+              "label": "Inégale"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "Elle est inégale. La concentration des gisements ou du raffinage peut créer des dépendances entre États."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "B",
+      "rationale": "Remplacer trois synonymes de régulier par une question sur un enjeu réel.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Pourquoi la concentration du raffinage d’un minerai dans quelques pays peut-elle inquiéter ses importateurs ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Elle rend le minerai renouvelable"
+            },
+            {
+              "id": "b",
+              "label": "Elle supprime tous les besoins de transport"
+            },
+            {
+              "id": "c",
+              "label": "Elle garantit des prix constants"
+            },
+            {
+              "id": "d",
+              "label": "Elle crée une dépendance envers peu de fournisseurs"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "Elle crée une dépendance. Une interruption de production ou des échanges peut fragiliser l’approvisionnement."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.iea.org/reports/the-role-of-critical-minerals-in-clean-energy-transitions/reliable-supply-of-minerals",
+          "claim": "Concentration des chaînes d’approvisionnement et risques de rupture.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Renouvellement, absence de transport et prix garantis ne résultent pas d’une concentration du raffinage."
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "ressources-minieres-enjeux-geopolitiques",
+      "interaction_slug": "ressources-minieres-enjeux-geopolitiques-vrai-faux",
+      "interaction_id": "38a21ae7-9b14-4f85-adef-3cbe23893a94",
+      "base": {
+        "prompt": "Un pays peut dépendre de l’étranger pour le raffinage d’un minerai, même s’il possède des gisements.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. L’extraction et la transformation se font parfois dans des pays différents, ce qui crée plusieurs formes de dépendance."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "A",
+      "rationale": "Conserver la distinction entre réserves géologiques et capacité industrielle.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Posséder un gisement ne garantit pas de disposer aussi des usines nécessaires pour transformer le minerai.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. L’extraction et la transformation sont deux étapes distinctes, parfois réalisées dans des pays différents."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.iea.org/reports/the-role-of-critical-minerals-in-clean-energy-transitions/reliable-supply-of-minerals",
+          "claim": "Les capacités de transformation et sites d’extraction ne se répartissent pas de la même façon.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "ressources-minieres-enjeux-geopolitiques",
+      "interaction_slug": "ressources-minieres-enjeux-geopolitiques-reponse-courte",
+      "interaction_id": "c5166def-586b-4bc4-9abb-afd3e35dea5b",
+      "base": {
+        "prompt": "Si les gisements de minerais sont concentrés dans quelques pays plutôt que répartis partout de la même façon, leur distribution est dite comment ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Inégale"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Inégale. Cette concentration peut peser sur l’approvisionnement, les prix et les relations commerciales."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "B",
+      "rationale": "Un exemple industriel concret remplace l’adjectif inégale déjà testé ; le symbole cible sans ambiguïté un seul métal.",
+      "difficulty_rationale": "Associer un symbole chimique à une ressource industrielle demande un repère du domaine, avec contexte accessible.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel métal de symbole chimique Li entre dans la composition de nombreuses batteries de véhicules électriques ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "lithium",
+            "le lithium"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Le lithium. Ses composés font l’objet d’une chaîne d’approvisionnement qui va des gisements aux matériaux de batterie."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.iea.org/reports/the-role-of-critical-minerals-in-clean-energy-transitions/reliable-supply-of-minerals",
+          "claim": "Usage du lithium dans les batteries de véhicules électriques.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Revue humaine et difficulté ressentie à vérifier en bêta."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "lithium",
+          "le lithium"
+        ],
+        "reject": [
+          "cobalt",
+          "nickel",
+          "cuivre"
+        ]
+      }
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "ressources-renouvelables-non-renouvelables",
+      "interaction_slug": "ressources-renouvelables-non-renouvelables-qcm",
+      "interaction_id": "667d4c38-1a7f-4904-af77-5d9a26e43e9e",
+      "base": {
+        "prompt": "Une forêt peut repousser après une coupe si les prélèvements restent compatibles avec sa régénération. Comment qualifie-t-on cette ressource ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Renouvelable"
+            },
+            {
+              "id": "b",
+              "label": "Non renouvelable"
+            },
+            {
+              "id": "c",
+              "label": "Fossile"
+            },
+            {
+              "id": "d",
+              "label": "Minérale"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Renouvelable. Elle peut se reconstituer naturellement, mais seulement si on lui en laisse le temps."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "A",
+      "rationale": "Conserver le cas concret sans affirmer toute coupe durable.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Une forêt se reconstitue après une coupe si on lui en laisse le temps. Comment qualifie-t-on alors cette ressource ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Renouvelable"
+            },
+            {
+              "id": "b",
+              "label": "Non renouvelable"
+            },
+            {
+              "id": "c",
+              "label": "Fossile"
+            },
+            {
+              "id": "d",
+              "label": "Minérale"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Renouvelable. La reconstitution dépend du rythme des prélèvements et des conditions du milieu."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.britannica.com/science/renewable-resource",
+          "claim": "Tentative de consultation sans contenu accessible ; la définition n’est pas déclarée vérifiée par cette page.",
+          "access": "ACCES_REFUSE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Référence du catalogue repérée, non réouverte dans ce lot ; vérification primaire du rythme de régénération requise."
+      ],
+      "status": "A_ARBITRER",
+      "distractor_review": "Le bois vivant n’est ni une énergie fossile ni une ressource minérale ; le cas précise sa régénération."
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "ressources-renouvelables-non-renouvelables",
+      "interaction_slug": "ressources-renouvelables-non-renouvelables-vrai-faux",
+      "interaction_id": "47b5d34a-775b-49c5-91a9-50dc86ec1851",
+      "base": {
+        "prompt": "Une ressource renouvelable peut malgré tout être surexploitée si on la prélève trop rapidement.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Une forêt ou une nappe d’eau peut se dégrader si les prélèvements dépassent son rythme de renouvellement."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "A",
+      "rationale": "La distinction est essentielle et mérite d’être gardée.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Une ressource renouvelable peut être épuisée localement si on la prélève plus vite qu’elle ne se reconstitue.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Renouvelable ne signifie ni inépuisable, ni disponible sans limite."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.britannica.com/science/renewable-resource",
+          "claim": "Tentative de consultation sans contenu accessible ; la définition n’est pas déclarée vérifiée par cette page.",
+          "access": "ACCES_REFUSE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Ne pas déclarer la page consultée ; source institutionnelle sur la surexploitation à ajouter."
+      ],
+      "status": "A_ARBITRER"
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "ressources-renouvelables-non-renouvelables",
+      "interaction_slug": "ressources-renouvelables-non-renouvelables-reponse-courte",
+      "interaction_id": "4081793e-11d1-4e04-97e7-5a30163d97c5",
+      "base": {
+        "prompt": "Quel adjectif désigne une ressource que la nature peut reconstituer à une échelle de temps utile aux humains ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Renouvelable"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Renouvelable. Ce mot ne signifie pas que la ressource est illimitée ou sans impact sur l’environnement."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "B",
+      "rationale": "Distinguer un exemple non renouvelable du cas forestier, au lieu de répéter renouvelable.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel combustible fossile liquide est raffiné notamment pour produire de l’essence et du gazole ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "pétrole",
+            "le pétrole",
+            "pétrole brut",
+            "le pétrole brut"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Le pétrole. Il se forme sur des durées géologiques et ne se renouvelle pas au rythme de notre consommation."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.notre-environnement.gouv.fr/actualites/breves/article/l-energie-en-france-et-dans-le-monde-deux-bouquets-bien-differents",
+          "claim": "Le pétrole est classé comme fossile ; formation et raffinage à compléter par une source dédiée.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Source lue sur le bouquet énergétique ; vérifier séparément formation et raffinage."
+      ],
+      "status": "A_ARBITRER",
+      "grading_examples": {
+        "accept": [
+          "pétrole",
+          "le pétrole",
+          "pétrole brut"
+        ],
+        "reject": [
+          "gaz naturel",
+          "charbon",
+          "éthanol"
+        ]
+      }
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "risques-naturels-vulnerabilite",
+      "interaction_slug": "risques-naturels-vulnerabilite-qcm",
+      "interaction_id": "57aa0aaf-a50f-43b1-8e04-760e95de2440",
+      "base": {
+        "prompt": "Un séisme menace une ville. Comment appelle-t-on le phénomène dangereux lui-même, avant de considérer les dégâts possibles ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "L’exposition"
+            },
+            {
+              "id": "b",
+              "label": "L’aléa"
+            },
+            {
+              "id": "c",
+              "label": "La vulnérabilité"
+            },
+            {
+              "id": "d",
+              "label": "La résilience"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "L’aléa. L’exposition situe les personnes et les biens concernés ; leur vulnérabilité et les moyens de prévention influencent les dommages."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "C",
+      "rationale": "Conserver les distinctions Mathis et éviter de réduire le risque à la seule nature.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "En prévention des catastrophes, quel terme désigne un phénomène potentiellement dangereux, comme un séisme ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "L’exposition"
+            },
+            {
+              "id": "b",
+              "label": "L’aléa"
+            },
+            {
+              "id": "c",
+              "label": "La vulnérabilité"
+            },
+            {
+              "id": "d",
+              "label": "La résilience"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "L’aléa. Les dégâts dépendent aussi des personnes et biens exposés, de leur vulnérabilité et de leurs capacités de protection."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.undrr.org/terminology/hazard",
+          "claim": "Définition du phénomène pouvant causer des dommages.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Exposition : présence ; vulnérabilité : propension aux dommages ; résilience : capacité de résistance et récupération."
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "risques-naturels-vulnerabilite",
+      "interaction_slug": "risques-naturels-vulnerabilite-vrai-faux",
+      "interaction_id": "1e3a802c-74ef-4600-bd98-392965501810",
+      "base": {
+        "prompt": "Deux villes frappées par un séisme comparable subiront forcément les mêmes dégâts.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. La population exposée, la solidité des bâtiments et la préparation aux secours peuvent changer fortement les conséquences."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "A",
+      "rationale": "Préciser secousses comparables plutôt que séismes comparables : éviter une équivalence de magnitude.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Deux villes soumises à des secousses comparables peuvent subir des dégâts très différents.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. La solidité des bâtiments et la situation des habitants modifient leur vulnérabilité."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.undrr.org/terminology/vulnerability",
+          "claim": "Conditions physiques et sociales qui accroissent la vulnérabilité.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "risques-naturels-vulnerabilite",
+      "interaction_slug": "risques-naturels-vulnerabilite-reponse-courte",
+      "interaction_id": "4cce1a8c-14b1-4422-bbe3-27697f7aaeda",
+      "base": {
+        "prompt": "Des maisons sont construites dans une zone inondable. Quel terme désigne leur présence dans la zone menacée, indépendamment de leur solidité ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "exposition",
+            "l’exposition"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "L’exposition. La vulnérabilité décrit, elle, leur propension à subir des dommages."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "C",
+      "rationale": "Conserver une distinction avancée illustrée par une situation réelle.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Des logements se trouvent dans une zone inondable. Quel terme décrit leur présence dans cette zone, sans juger leur solidité ?",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "exposition",
+            "l’exposition"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "L’exposition. La vulnérabilité concerne plutôt les conditions qui rendent ces logements susceptibles de subir des dommages."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.undrr.org/terminology/exposure",
+          "claim": "Présence de personnes, logements et infrastructures dans les zones d’aléa.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "exposition",
+          "l’exposition"
+        ],
+        "reject": [
+          "aléa",
+          "vulnérabilité",
+          "résilience"
+        ]
+      }
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "sahel-zone-transition-climatique",
+      "interaction_slug": "sahel-position-qcm",
+      "interaction_id": "cae473e5-d566-484a-a7e9-aabaf7f16a17",
+      "base": {
+        "prompt": "Entre le Sahara et les savanes plus humides, où trouve-t-on la bande semi-aride appelée Sahel ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Au sud du Sahara"
+            },
+            {
+              "id": "b",
+              "label": "Au nord du Sahara, sur la côte méditerranéenne"
+            },
+            {
+              "id": "c",
+              "label": "Au sud du bassin du Congo"
+            },
+            {
+              "id": "d",
+              "label": "Sur les hauts plateaux d’Afrique australe"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Au sud du Sahara. Cette vaste région africaine connaît une longue saison sèche et des pluies saisonnières variables."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "A",
+      "rationale": "Conserver le positionnement sans imposer une liste variable de pays.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Dans quelle partie de l’Afrique se trouve le Sahel, cette bande de transition vers des milieux plus humides ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Au sud du Sahara"
+            },
+            {
+              "id": "b",
+              "label": "Au nord du Sahara"
+            },
+            {
+              "id": "c",
+              "label": "Au sud du bassin du Congo"
+            },
+            {
+              "id": "d",
+              "label": "Sur les hauts plateaux d’Afrique australe"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Au sud du Sahara. Le Sahel forme une vaste zone de transition climatique et végétale."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.fao.org/4/w4442f/w4442f05.htm",
+          "claim": "Zone de transition du Sahel ; limites climatiques à croiser avec rapport ONU.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre positions africaines ; le Sahel borde au sud le Sahara."
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "sahel-zone-transition-climatique",
+      "interaction_slug": "sahel-pays-vf",
+      "interaction_id": "c1387af0-1eb7-4178-917c-51e9e2ae8833",
+      "base": {
+        "prompt": "Le Sahel possède une capitale et des frontières fixes, comme un pays.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. C’est une région qui traverse plusieurs États. Ses limites dépendent notamment du climat et de la végétation."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "A",
+      "rationale": "Abaisser l’ancien niveau 4 : reconnaître région et pays est une entrée Découverte.",
+      "difficulty_rationale": "Repère connu ou observation quotidienne, sans prérequis.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Le Sahel est un pays disposant d’une capitale unique.",
+        "difficulty": 1,
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. C’est une région qui s’étend sur plusieurs États ; ses contours varient selon la définition utilisée."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.fao.org/4/w4442f/w4442f05.htm",
+          "claim": "Sahel décrit comme une zone de transition, pas un État.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "sahel-zone-transition-climatique",
+      "interaction_slug": "sahel-desert-short",
+      "interaction_id": "c9bba0d9-8eaf-4b77-85ea-293da4e2f9c9",
+      "base": {
+        "prompt": "Quel désert longe le Sahel sur son bord nord, de l’Afrique de l’Ouest vers l’est du continent ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Sahara",
+            "le Sahara"
+          ]
+        },
+        "explanation": "Le Sahara. Le Sahel assure la transition entre ce désert et des milieux plus humides vers le sud."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "B",
+      "rationale": "Ne pas redemander Sahara déjà donné ; situer un État de cette région sans figer ses frontières climatiques.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel pays d’Afrique de l’Ouest, souvent associé au Sahel, a Bamako pour capitale ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Mali",
+            "le Mali"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Le Mali. Bamako est sa capitale, au sud d’un territoire qui s’étend jusqu’au Sahara."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://whc.unesco.org/document/127744",
+          "claim": "Bamako est la capitale politique et administrative du Mali.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Mali",
+          "le Mali"
+        ],
+        "reject": [
+          "Niger",
+          "Burkina Faso",
+          "Sénégal"
+        ]
+      }
+    }
+  ]
+}

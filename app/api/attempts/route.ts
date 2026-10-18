@@ -19,7 +19,11 @@ import { createClient } from "@/lib/supabase/server";
 // =========================================================
 
 import { validateAnswer } from "@/lib/learning/answer-validation-v1";
-import { contentVersioningEnabledV2, resolveQuestionVersionV2 } from "@/lib/learning/content-version-v2";
+import { contentVersioningEnabledV2, publicQuestionVersionV2, resolveQuestionVersionV2 } from "@/lib/learning/content-version-v2";
+import {publicContractV4105, publicContractPreviewEligibleV4105} from "@/lib/learning/v4105-public-contract";
+import { publicQuestionProofV4107 } from "@/lib/learning/v4107-public-proof";
+import { previewLiveMissionV4108 } from "@/lib/learning/v4108-live-preflight-loader";
+import {v415CanCapture,v415IsOfficialScoring} from "@/lib/learning/v415-official-scoring";
 
 // =========================================================
 // POST /api/attempts
@@ -88,6 +92,9 @@ export async function POST(
       diagnosticRunId = null,
       diagnosticItemId = null,
       presentationId = null,
+      v411PresentationId = null,
+      v4105ReadOnlyPreview = false,
+      v4108ReadOnlyPreview = false,
     } = body;
 
     if (
@@ -289,8 +296,69 @@ export async function POST(
       ), startedAt);
     }
 
+    if (v411PresentationId !== null &&
+      (typeof v411PresentationId !== "string" ||
+       !/^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(v411PresentationId) ||
+       !missionRunId || !missionStepId || diagnosticRunId ||
+       (!v415IsOfficialScoring() && process.env.V411_CAPTURE_ENABLED !== "1"))) {
+      return NextResponse.json({error:"Invalid V4.11 presentation"}, {status:400});
+    }
     const admin =
       createAdminClient();
+    // Consent may be withdrawn after the browser loaded a receipt.
+    // Continue the official V0.1 answer, but omit V4 evidence after withdrawal.
+    const verifiedV411PresentationId: string | null =
+      v411PresentationId !== null && await v415CanCapture(admin,user.id)
+        ? v411PresentationId : null;
+
+    // V4.10.8.1 PREEMPTS official attempts/XP only when admin opts in.
+    if (v4108ReadOnlyPreview !== false && v4108ReadOnlyPreview !== true) {
+      return withServerTiming(NextResponse.json({error:"Invalid preview request"},{status:400}),startedAt);
+    }
+    if (v4108ReadOnlyPreview) {
+      if (v4105ReadOnlyPreview || !missionRunId || !missionStepId || diagnosticRunId ||
+          Object.keys(body).some(k=>!["interactionId","answerPayload","missionRunId","missionStepId","v4108ReadOnlyPreview"].includes(k))) {
+        return withServerTiming(NextResponse.json({error:"Invalid preview request"},{status:400}),startedAt);
+      }
+      try {
+        const result = await previewLiveMissionV4108({
+          admin, verifiedUserId:user.id, missionRunId, requestedStepId:missionStepId,
+          requestedInteractionId:interactionId,
+        });
+        // No persisted receipt yet. Deliberately NEVER return HTTP 200 for a shadow answer.
+        return withServerTiming(NextResponse.json({code:"V4108_NO_PERSISTED_PRESENTATION",v4108ReadOnlyPreview:result},
+          {status:409,headers:{"Cache-Control":"no-store"}}),startedAt);
+      } catch {
+        return withServerTiming(NextResponse.json({error:"Preview unavailable"},{status:404}),startedAt);
+      }
+    }
+    // V4.10.5 is opt-in only and disabled by default. It never writes V4 data.
+    if (typeof v4105ReadOnlyPreview !== "boolean") {
+      return withServerTiming(NextResponse.json({ error: "Invalid preview request" }, { status: 400 }), startedAt);
+    }
+    let v4105Authorized = false;
+    if (v4105ReadOnlyPreview) {
+      if (!publicContractPreviewEligibleV4105({
+        optIn: true, setting: process.env.V4105_READ_ONLY_PREVIEW,
+        vercelEnvironment: process.env.VERCEL_ENV, nodeEnvironment: process.env.NODE_ENV, hasAdminMembership: true,
+        hasMissionContext: typeof missionRunId === "string" && typeof missionStepId === "string",
+        versioningActive: contentVersioningEnabledV2(),
+      })) {
+        return withServerTiming(NextResponse.json({ error: "Preview unavailable" }, { status: 404 }), startedAt);
+      }
+      const {data: member, error: memberError} = await admin.from("admin_members_v1")
+        .select("role").eq("user_id", user.id).maybeSingle();
+      v4105Authorized = publicContractPreviewEligibleV4105({
+        optIn: true, setting: process.env.V4105_READ_ONLY_PREVIEW,
+        vercelEnvironment: process.env.VERCEL_ENV, nodeEnvironment: process.env.NODE_ENV,
+        hasAdminMembership: !memberError && (member?.role === "owner" || member?.role === "admin"),
+        hasMissionContext: typeof missionRunId === "string" && typeof missionStepId === "string",
+        versioningActive: contentVersioningEnabledV2(),
+      });
+      if (!v4105Authorized) {
+        return withServerTiming(NextResponse.json({ error: "Preview unavailable" }, { status: 404 }), startedAt);
+      }
+    }
 
     // ------------------------------------------------------
     // 3. Retrieve Interaction
@@ -317,6 +385,8 @@ export async function POST(
     ]);
     let { data: solution, error: solutionError } = solutionResult;
     let contentReleaseId: string | null = null;
+    let v4105ReadOnlyContract: ReturnType<typeof publicContractV4105> | null = null;
+    let v4107CanonicalProof: ReturnType<typeof publicQuestionProofV4107> | null = null;
 
     if (
       interactionError ||
@@ -339,7 +409,7 @@ export async function POST(
     // 4. Resolve server-side context
     // =====================================================
 
-    if (interaction.interaction_type === 'short_answer' && (typeof answerPayload.value !== 'string' || !answerPayload.value.trim())) {
+    if (!contentVersioningEnabledV2() && interaction.interaction_type === 'short_answer' && (typeof answerPayload.value !== 'string' || !answerPayload.value.trim())) {
       return NextResponse.json({ error: 'Saisis une réponse avant de valider.' }, { status: 400 });
     }
 
@@ -719,6 +789,20 @@ export async function POST(
         missionRunId: resolvedMissionRunId, diagnosticRunId: resolvedDiagnosticRunId, presentationId,
       });
       contentReleaseId = version.release_id;
+      if (v4105Authorized && resolvedMissionRunId && resolvedMissionStepId) {
+        const previewContext = {
+          missionRunId: resolvedMissionRunId, missionStepId: resolvedMissionStepId,
+          releaseId: version.release_id, question: publicQuestionVersionV2(version),
+        };
+        v4105ReadOnlyContract = publicContractV4105(previewContext);
+        v4107CanonicalProof = publicQuestionProofV4107(previewContext);
+      }
+      // Type, identity and difficulty belong to the presented version too.
+      Object.assign(interaction, {knowledge_node_id:version.knowledge_node_id,
+        interaction_type:version.interaction_type,base_difficulty:version.base_difficulty});
+      if (interaction.interaction_type === 'short_answer' && (typeof answerPayload.value !== 'string' || !answerPayload.value.trim())) {
+        return NextResponse.json({ error: 'Saisis une réponse avant de valider.' }, { status: 400 });
+      }
       solution = { solution_payload: version.solution_payload, explanation: version.explanation };
       solutionError = null;
     }
@@ -804,6 +888,7 @@ export async function POST(
         .from("attempts")
         .insert({
           ...(contentReleaseId ? { content_release_id: contentReleaseId, presentation_id: resolvedMissionRunId || resolvedDiagnosticRunId ? null : presentationId } : {}),
+          ...(verifiedV411PresentationId ? {v411_presentation_id:verifiedV411PresentationId} : {}),
           ...(resolvedMissionRunId && resolvedMissionStepId ? {
             id: mutationIdV1("mission-answer", user.id, resolvedMissionRunId, resolvedMissionStepId),
           } : {}),
@@ -1314,6 +1399,8 @@ export async function POST(
     // ------------------------------------------------------
 
     return withServerTiming(NextResponse.json({
+      ...(v4105ReadOnlyContract ? {v4105ReadOnlyPreview: v4105ReadOnlyContract} : {}),
+      ...(v4107CanonicalProof ? {v4107CanonicalProof} : {}),
       attemptId:
         attempt.id,
 

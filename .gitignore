@@ -40,6 +40,9 @@ yarn-error.log*
 # Local editorial database backups; never publish their contents.
 /.editorial-backups/
 
+# Reproducible offline V3 catalogues (include private solutions).
+/artifacts/culture-g-v3/
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts

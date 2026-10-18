@@ -4,14 +4,23 @@ import { cache } from "react";
 import { getRequestUserV1 } from "@/lib/auth/request-user-v1";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { buildPlayerKnowledgeV1, type PlayerKnowledgeFactsV1 } from "./player-knowledge-model-v1";
+import {loadSelectionCatalogV3} from '@/lib/learning/selection-catalog-v3';
 
 export const getPlayerKnowledgeV1 = cache(async (asOf?: string) => {
   const { data: { user }, error: authError } = await getRequestUserV1();
   if (authError) throw authError;
   if (!user) throw new Error("Authentication required for player knowledge");
-  const { data, error } = await createAdminClient().rpc("get_player_knowledge_facts_v1", {
+  const admin=createAdminClient();
+  const selection=await loadSelectionCatalogV3(admin);
+  let selectedCatalog:unknown=catalog;
+  if(selection?.isV3){
+    const {data,error}=await admin.rpc('selection_trainable_catalog_v3');
+    if(error||!Array.isArray(data)||data.length!==300)throw new Error('Knowledge catalogue unavailable');
+    selectedCatalog=data;
+  }
+  const { data, error } = await admin.rpc("get_player_knowledge_facts_v1", {
     p_user_id: user.id,
-    p_catalog: catalog,
+    p_catalog: selectedCatalog,
     ...(asOf ? { p_as_of: asOf } : {}),
   });
   if (error) throw error;

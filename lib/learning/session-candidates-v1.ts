@@ -3,6 +3,8 @@ import { trustedDomainRatingV1 } from "@/lib/learning/domain-rating-trust-v1";
 import type { MissionCandidateV1 } from "@/lib/learning/session-planner-v1";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { selectInBatchesV1 } from "./supabase-batched-ids-v1";
+import {loadSelectionCatalogV3} from './selection-catalog-v3';
+import {targetDifficultyV3,adaptiveMissionCeilingV3} from './progression-policy-v3';
 
 type AdminClient = ReturnType<typeof createAdminClient>;
 const RECENT_MISSION_DAYS = 7;
@@ -16,11 +18,16 @@ export async function loadEditorialMissionCandidates({
   admin,
   userId,
   now,
+  selectionReleaseId,
+  forReview=false,
 }: {
   admin: AdminClient;
   userId: string;
   now: Date;
+  selectionReleaseId?:string;
+  forReview?:boolean;
 }) {
+  const catalog=await loadSelectionCatalogV3(admin,{releaseId:selectionReleaseId});
   // ==========================================================
   // 1–4. Validated catalog (bounded PostgREST URLs + explicit pagination)
   // ==========================================================
@@ -56,11 +63,13 @@ export async function loadEditorialMissionCandidates({
     .filter((value): value is string => typeof value === "string"));
   if (!interactionIds.length) return [];
 
-  const interactions = await selectInBatchesV1(interactionIds, batch => admin
+  let interactions = await selectInBatchesV1(interactionIds, batch => admin
     .from("interactions")
     .select("id,knowledge_node_id,validation_status")
     .in("id", batch)
     .eq("validation_status", "validated"));
+  if(catalog)interactions=interactions.filter(i=>catalog.interactions.has(i.id))
+    .map(i=>({...i,knowledge_node_id:catalog.interactions.get(i.id)!.knowledge_node_id}));
   const interactionMap = new Map(interactions.map(interaction => [interaction.id, interaction]));
 
   const nodeIds = unique(interactions.map(interaction => interaction.knowledge_node_id));
@@ -565,5 +574,37 @@ export async function loadEditorialMissionCandidates({
     });
   }
 
+  if(catalog?.isV3){
+    const {data:recent,error}=await admin.from('attempts').select('knowledge_node_id,interaction_difficulty,is_correct,created_at')
+      .eq('user_id',userId).order('created_at',{ascending:false}).order('id',{ascending:false}).limit(300);
+    if(error)throw error;
+    const domainByNode=new Map(candidates.map(c=>[c.knowledgeNodeId,c.domainId]));
+    for(const c of candidates){
+      const history=(recent??[]).filter(a=>domainByNode.get(a.knowledge_node_id)===c.domainId);
+      const levels=[...catalog.interactions.values()].filter(v=>v.knowledge_node_id===c.knowledgeNodeId).map(v=>v.base_difficulty);
+      // All three questions are played: use the hardest interaction, never the old node rating.
+      c.baseDifficulty=Math.max(...levels);
+      c.targetDifficultyOverride=targetDifficultyV3({trustedDomainRating:c.domainRating,
+        previousDifficulty:Number(history[0]?.interaction_difficulty??1),recentCorrect:history.slice(0,3).map(a=>a.is_correct),
+        offset:Math.floor(history.length/3)});
+    }
+    // Keep a domain playable when its pool is sparse, preferring its closest
+    // available mission rather than silently borrowing another domain's KR.
+    if(forReview)return candidates;
+    const peersByDomain=new Map<string,MissionCandidateV1[]>();
+    for(const candidate of candidates){
+      const peers=peersByDomain.get(candidate.domainId)??[];
+      peers.push(candidate);peersByDomain.set(candidate.domainId,peers);
+    }
+    return candidates.filter(c=>{
+      const peers=peersByDomain.get(c.domainId)!;
+      const planned=c.targetDifficultyOverride!;
+      const eligibleCount=peers.filter(p=>p.baseDifficulty<=planned).length;
+      const ceiling=adaptiveMissionCeilingV3({target:planned,eligibleCount,
+        completedInDomain:c.recentDomainCompletionCount??0,trustedDomainRating:c.domainRating});
+      const available=peers.some(p=>p.baseDifficulty<=ceiling);
+      return available?c.baseDifficulty<=ceiling:c.baseDifficulty===Math.min(...peers.map(p=>p.baseDifficulty));
+    });
+  }
   return candidates;
 }

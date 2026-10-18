@@ -1,0 +1,1930 @@
+{
+  "schema_version": "v3-editorial-batch-1",
+  "status": "EDITORIAL_DRAFT_NOT_FOR_IMPORT",
+  "source_release": "culture-g-v2-f67f6a8af8591ee4",
+  "entries": [
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "corruption-transparence-integrite-publique",
+      "interaction_slug": "corruption-transparence-integrite-publique-qcm",
+      "interaction_id": "2e62dd6d-e90e-41f9-a6ff-07080d2f810f",
+      "base": {
+        "prompt": "Un responsable utilise le pouvoir qui lui a été confié pour obtenir un avantage privé indu. Quel problème cela illustre-t-il ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La décentralisation"
+            },
+            {
+              "id": "b",
+              "label": "La corruption"
+            },
+            {
+              "id": "c",
+              "label": "La délibération"
+            },
+            {
+              "id": "d",
+              "label": "La médiation"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "La corruption. Dans cette définition générale, l’abus du pouvoir confié procure un bénéfice privé ; la qualification juridique dépend des faits."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "B",
+      "rationale": "Une situation concrète remplace une définition abstraite ; la qualification pénale précise dépend des faits.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Un responsable public accepte un avantage privé en échange d’une décision favorable. Quel problème cela illustre-t-il ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Une médiation"
+            },
+            {
+              "id": "b",
+              "label": "Une délibération publique"
+            },
+            {
+              "id": "c",
+              "label": "Une consultation citoyenne"
+            },
+            {
+              "id": "d",
+              "label": "La corruption"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "La corruption. Un pouvoir confié est utilisé pour obtenir un avantage privé indu."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.transparency.org/en/what-is-corruption",
+          "claim": "Abus de pouvoir confié et faveurs ou argent en échange de services.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Trois pratiques de décision ou de consultation qui n’impliquent pas cet échange d’avantage indu."
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "corruption-transparence-integrite-publique",
+      "interaction_slug": "corruption-transparence-integrite-publique-vrai-faux",
+      "interaction_id": "bc1ed1f9-a0f7-4398-bfc9-b304bfd9514d",
+      "base": {
+        "prompt": "Une faveur non financière peut entrer dans une affaire de corruption, même sans enveloppe d’argent.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Un avantage indu peut prendre d’autres formes que de l’argent, par exemple un service accordé en échange d’une décision."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "A",
+      "rationale": "Conserver la distinction entre avantage et seul paiement monétaire.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Une faveur en échange d’une décision peut relever de la corruption même sans versement d’argent.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. L’avantage indu peut aussi prendre la forme d’un service ou d’une faveur."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.transparency.org/en/what-is-corruption",
+          "claim": "Fonctionnaires demandant ou recevant argent ou faveurs en échange de services.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "corruption-transparence-integrite-publique",
+      "interaction_slug": "corruption-transparence-integrite-publique-reponse-courte",
+      "interaction_id": "cc072743-a2fe-4d45-b23d-5920ceea710e",
+      "base": {
+        "prompt": "Quelle ONG est connue pour son Indice de perception de la corruption, publié à l’échelle internationale ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Transparency International"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Transparency International. Son indice porte sur la perception de la corruption du secteur public ; il ne compte pas directement tous les actes de corruption."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "A",
+      "rationale": "Conserver une source de classement connue et sa limite de mesure.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quelle ONG publie l’Indice de perception de la corruption à l’échelle internationale ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Transparency International"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Transparency International. Son indice porte sur la perception de la corruption du secteur public, pas sur un décompte exhaustif des délits."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.transparency.org/en/what-is-corruption",
+          "claim": "Indice CPI présenté parmi les outils de Transparency International.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Transparency International",
+          "transparency international"
+        ],
+        "reject": [
+          "Amnesty International",
+          "Human Rights Watch",
+          "OCDE"
+        ]
+      }
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "decentralisation-deconcentration",
+      "interaction_slug": "decentralisation-deconcentration-vrai-faux",
+      "interaction_id": "09b92350-4d0f-4f2b-bbc3-60c2d554b07b",
+      "base": {
+        "prompt": "Un service déconcentré de l’État devient une collectivité autonome, indépendante de la hiérarchie de l’État.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. La déconcentration répartit les décisions au sein de l’État ; ses services territoriaux restent dans sa hiérarchie."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "B",
+      "rationale": "Une règle positive remplace devient autonome ; le pilote a déjà identifié le nom du mécanisme.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Les services déconcentrés restent soumis à la hiérarchie de l’État.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Ils exercent des pouvoirs de l’État sur le territoire, sans devenir des collectivités autonomes."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.vie-publique.fr/fiches/20167-quest-ce-que-la-deconcentration",
+          "claim": "Autorités déconcentrées soumises au contrôle hiérarchique de l’État.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "decentralisation-deconcentration",
+      "interaction_slug": "decentralisation-deconcentration-reponse-courte",
+      "interaction_id": "a6ef0516-c895-4d87-880c-2d0a00b150ac",
+      "base": {
+        "prompt": "Pour décider plus près du terrain, l’État donne des pouvoirs à ses préfets et à ses services locaux. Quel mécanisme utilise-t-il ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "déconcentration",
+            "la déconcentration"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "La déconcentration. Les décisions restent prises au nom de l’État, et non d’une collectivité autonome."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "B",
+      "rationale": "Cibler l’autre mécanisme plutôt que refaire exactement le QCM pilote sur le préfet.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel mouvement transfère des compétences de l’État à des collectivités territoriales qui disposent de leurs propres élus ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "décentralisation",
+            "la décentralisation"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "La décentralisation. Elle se distingue de la déconcentration, où les décisions restent prises au nom de l’État."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.vie-publique.fr/rapport/282330-differenciation-decentralisation-deconcentration-action-publique-locale",
+          "claim": "Décentralisation : transfert de compétences et de ressources au profit des collectivités territoriales.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "décentralisation",
+          "la décentralisation"
+        ],
+        "reject": [
+          "déconcentration",
+          "privatisation",
+          "centralisation"
+        ]
+      }
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "declaration-universelle-droits-homme",
+      "interaction_slug": "declaration-universelle-droits-homme-qcm",
+      "interaction_id": "925d74da-de8a-489d-a941-6990a920ac0c",
+      "base": {
+        "prompt": "Après la Seconde Guerre mondiale, l’ONU adopte la Déclaration universelle des droits de l’homme. En quelle année ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "1948"
+            },
+            {
+              "id": "b",
+              "label": "1919"
+            },
+            {
+              "id": "c",
+              "label": "1966"
+            },
+            {
+              "id": "d",
+              "label": "2001"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "1948. Adoptée le 10 décembre à Paris, elle proclame un ensemble de droits pour tous les êtres humains."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "A",
+      "rationale": "Conserver une date majeure avec quatre jalons plausibles de l’après-guerre.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Après la Seconde Guerre mondiale, en quelle année l’ONU adopte-t-elle la Déclaration universelle des droits de l’homme ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "1945"
+            },
+            {
+              "id": "b",
+              "label": "1948"
+            },
+            {
+              "id": "c",
+              "label": "1950"
+            },
+            {
+              "id": "d",
+              "label": "1966"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "1948. Son adoption intervient trois ans après la création de l’ONU."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.un.org/fr/about-us/universal-declaration-of-human-rights",
+          "claim": "Adoption le 10 décembre 1948 par l’Assemblée générale.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Création de l’ONU, Convention européenne et pactes internationaux correspondent aux trois autres années."
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "declaration-universelle-droits-homme",
+      "interaction_slug": "declaration-universelle-droits-homme-vf",
+      "interaction_id": "756308c6-8431-43eb-866c-8aa355ebe64e",
+      "base": {
+        "prompt": "La Déclaration universelle a servi de référence à des traités qui, eux, imposent des obligations juridiques aux États qui les ratifient.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. La Déclaration n’est pas elle-même un traité ; elle a notamment inspiré les deux pactes internationaux adoptés en 1966."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "A",
+      "rationale": "Conserver la distinction importante entre déclaration et traité, sans nier toute portée juridique à la Déclaration.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "La Déclaration universelle a inspiré des traités qui imposent des obligations juridiques à leurs États parties.",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les deux pactes internationaux adoptés en 1966 prolongent notamment cette référence ; la Déclaration n’est pas elle-même un traité."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.ohchr.org/Documents/Publications/FactSheet15rev.1fr.pdf",
+          "claim": "Présentation de la Déclaration et des pactes adoptés en 1966, instruments conventionnels.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "La distinction est étayée par l’extrait institutionnel, mais le statut juridique détaillé de la Déclaration doit être relu dans le document complet avant validation."
+      ],
+      "status": "A_ARBITRER"
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "declaration-universelle-droits-homme",
+      "interaction_slug": "declaration-universelle-droits-homme-short",
+      "interaction_id": "7197efe7-287b-48f8-b50a-2be0846966a0",
+      "base": {
+        "prompt": "Sous l’égide de quelle organisation internationale la Déclaration universelle a-t-elle été adoptée à Paris en 1948 ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "l’Assemblée générale des Nations unies",
+            "Assemblée générale de l’ONU",
+            "les Nations unies",
+            "ONU",
+            "l’ONU",
+            "Nations unies",
+            "Organisation des Nations unies"
+          ]
+        },
+        "explanation": "Les Nations unies. C’est leur Assemblée générale qui l’a adoptée."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "B",
+      "rationale": "Le QCM nomme déjà l’ONU ; découvrir le lieu complète la date et la portée du texte.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Dans quelle capitale la Déclaration universelle des droits de l’homme est-elle adoptée en décembre 1948 ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Paris",
+            "à Paris"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Paris. L’Assemblée générale de l’ONU l’adopte au Palais de Chaillot."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.un.org/fr/about-us/universal-declaration-of-human-rights",
+          "claim": "Adoption à Paris au Palais de Chaillot.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Paris",
+          "à Paris"
+        ],
+        "reject": [
+          "New York",
+          "Genève",
+          "Strasbourg"
+        ]
+      }
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "democratie-representative-principes",
+      "interaction_slug": "democratie-representative-principes-qcm",
+      "interaction_id": "aac0e460-5069-4104-9fa9-61ba17b155ed",
+      "base": {
+        "prompt": "Les citoyens confient par des élections les décisions publiques à des élus. Quelle forme de démocratie pratiquent-ils ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La démocratie représentative"
+            },
+            {
+              "id": "b",
+              "label": "La démocratie directe seule"
+            },
+            {
+              "id": "c",
+              "label": "La monarchie absolue"
+            },
+            {
+              "id": "d",
+              "label": "L’oligarchie héréditaire"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "La démocratie représentative. La représentation peut être complétée par des référendums ou des dispositifs participatifs."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "B",
+      "rationale": "Quatre modes de désignation ou de décision plutôt qu’une opposition entre un régime et trois caricatures.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Les citoyens choisissent des élus pour prendre des décisions publiques en leur nom. Quel principe de démocratie est à l’œuvre ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La représentation"
+            },
+            {
+              "id": "b",
+              "label": "La décision directe par référendum"
+            },
+            {
+              "id": "c",
+              "label": "Le tirage au sort des gouvernants"
+            },
+            {
+              "id": "d",
+              "label": "La succession héréditaire"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "La représentation. Les élus reçoivent la mission de décider au nom des citoyens, sous des règles de responsabilité et de contrôle."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.coe.int/fr/web/compasito/democratic-citizenship",
+          "claim": "Démocratie représentative : citoyens élisant des représentants qui élaborent lois et politiques.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Référendum, tirage au sort et hérédité ne décrivent pas la délégation par choix d’élus."
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "democratie-representative-principes",
+      "interaction_slug": "democratie-representative-principes-vrai-faux",
+      "interaction_id": "39225e9c-91eb-4dbf-9557-aa89c62f502d",
+      "base": {
+        "prompt": "Dans une démocratie représentative, les citoyens doivent attendre la prochaine élection pour avoir le droit d’influencer le débat public.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Ils peuvent aussi s’exprimer, se mobiliser, participer à des associations ou interpeller leurs élus."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "B",
+      "rationale": "Remplacer doivent attendre par un droit d’action réel, sans confondre participation et pouvoir de décision final.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Dans une démocratie représentative, les citoyens peuvent aussi agir dans le débat public entre deux élections.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. La participation passe également par l’expression, les associations ou les manifestations pacifiques."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.coe.int/fr/web/compasito/democratic-citizenship",
+          "claim": "Participation hors élections : manifester et influer sur les décisions.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "democratie-representative-principes",
+      "interaction_slug": "democratie-representative-principes-reponse-courte",
+      "interaction_id": "192e0760-de52-413c-ba7d-bffc3b780340",
+      "base": {
+        "prompt": "Par quel rendez-vous régulier les citoyens choisissent-ils leurs élus et peuvent-ils renouveler leurs mandats ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "élections",
+            "les élections",
+            "élection",
+            "l'élection",
+            "vote",
+            "le vote",
+            "suffrage"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Les élections. Le vote permet de désigner les représentants et, lorsqu’elles sont libres et pluralistes, de rendre possible l’alternance."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "A",
+      "rationale": "Conserver un repère accessible ; demander le rendez-vous exclut une demande abstraite de suffrage.",
+      "difficulty_rationale": "Repère connu ou observation quotidienne, sans prérequis.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel rendez-vous démocratique permet aux citoyens de choisir leurs représentants par le vote ?",
+        "difficulty": 1,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "élections",
+            "les élections",
+            "élection",
+            "une élection",
+            "scrutin électoral",
+            "un scrutin électoral"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Les élections. Leur caractère libre et pluraliste permet aux citoyens de choisir entre des candidats."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.coe.int/fr/web/compasito/democratic-citizenship",
+          "claim": "Élection libre et équitable des représentants.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "La procédure de choix reste très proche du QCM. Remplacer par un angle sur le mandat ou l’alternance après vérification d’une source précise."
+      ],
+      "status": "A_ARBITRER",
+      "grading_examples": {
+        "accept": [
+          "élections",
+          "une élection",
+          "scrutin électoral"
+        ],
+        "reject": [
+          "référendum",
+          "recensement",
+          "sondage"
+        ]
+      }
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "droit-international-traite-coutume",
+      "interaction_slug": "droit-international-traite-coutume-qcm",
+      "interaction_id": "2fec9c6b-1bc0-4fa3-9b8e-76e0ba6cdbef",
+      "base": {
+        "prompt": "Des États suivent une pratique générale parce qu’ils la considèrent comme une obligation juridique. Quelle source du droit international cela peut-il former ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Un traité écrit"
+            },
+            {
+              "id": "b",
+              "label": "Une coutume internationale"
+            },
+            {
+              "id": "c",
+              "label": "Un décret national"
+            },
+            {
+              "id": "d",
+              "label": "Une circulaire administrative"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "La coutume internationale. Elle associe une pratique générale à la conviction d’agir selon le droit, pas simplement par habitude."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "A",
+      "rationale": "Conserver les deux éléments sans réduire la coutume à une habitude diplomatique.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Des États suivent une pratique générale parce qu’ils la considèrent comme une obligation juridique. Quelle source du droit cela peut-il former ?",
+        "difficulty": 4,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Un traité écrit"
+            },
+            {
+              "id": "b",
+              "label": "Un règlement municipal"
+            },
+            {
+              "id": "c",
+              "label": "Une coutume internationale"
+            },
+            {
+              "id": "d",
+              "label": "Une directive européenne"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Une coutume internationale. La pratique doit être accompagnée de son acceptation comme règle de droit."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.icj-cij.org/fr/node/105989",
+          "claim": "Discours du président de la CIJ : pratique générale acceptée comme étant le droit, source non écrite.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Trois sources ou actes écrits d’autres cadres ; seule la coutume correspond aux deux éléments décrits."
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "droit-international-traite-coutume",
+      "interaction_slug": "droit-international-traite-coutume-vrai-faux",
+      "interaction_id": "2d92e303-907d-493d-b570-dcb58d75ea2d",
+      "base": {
+        "prompt": "Une habitude répétée entre États devient forcément une coutume juridique, même s’ils ne la considèrent pas comme une obligation.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. La pratique doit aussi être acceptée comme du droit : la répétition seule ne suffit pas."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "B",
+      "rationale": "Conserver le rôle de la conviction juridique au moyen d’un contre-exemple concret.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "La répétition d’une pratique de courtoisie entre États suffit à en faire une obligation coutumière.",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Il faut aussi que cette pratique soit acceptée comme du droit, et non seulement comme un usage courtois."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.icj-cij.org/fr/node/105989",
+          "claim": "Distinction entre pratique et acceptation comme étant le droit.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "droit-international-traite-coutume",
+      "interaction_slug": "droit-international-traite-coutume-reponse-courte",
+      "interaction_id": "39d743bb-37f3-4ed3-bf7b-dcbf15819c48",
+      "base": {
+        "prompt": "Dans le Statut de la Cour internationale de Justice, l’article 38 ou 36 énumère-t-il les traités et la coutume parmi les sources du droit ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "38",
+            "article 38",
+            "l'article 38"
+          ],
+          "answer_kind": "number"
+        },
+        "explanation": "L’article 38. Il indique le droit que la Cour applique pour régler les différends qui lui sont soumis."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "B",
+      "rationale": "Une institution utile remplace le choix scolaire entre deux numéros d’article.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quelle cour des Nations unies règle des différends juridiques entre États, lorsqu’elle est compétente ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Cour internationale de Justice",
+            "Cour internationale de justice",
+            "la Cour internationale de Justice",
+            "CIJ"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "La Cour internationale de Justice. Elle applique notamment les traités et la coutume internationale."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.icj-cij.org/fr/fonctionnement",
+          "claim": "Fonctionnement et droit applicable de la Cour internationale de Justice.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "CIJ",
+          "Cour internationale de Justice"
+        ],
+        "reject": [
+          "Cour pénale internationale",
+          "CEDH",
+          "Cour de justice de l’Union européenne"
+        ]
+      }
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "droits-fondamentaux-conventions",
+      "interaction_slug": "droits-fondamentaux-conventions-qcm",
+      "interaction_id": "39d6784d-8fd6-4a80-b53d-4461c59b247b",
+      "base": {
+        "prompt": "La Déclaration universelle des droits de l’homme appartient à l’après-guerre. Quelle date correspond à son adoption par l’ONU ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "1789"
+            },
+            {
+              "id": "b",
+              "label": "1919"
+            },
+            {
+              "id": "c",
+              "label": "1948"
+            },
+            {
+              "id": "d",
+              "label": "1958"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "1948. Elle pose une référence internationale, distincte de la Déclaration française de 1789."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "D",
+      "rationale": "Remplacer le doublon de 1948 par un principe concret du traité sur les droits de l’enfant.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Selon la Convention relative aux droits de l’enfant, quelle considération doit être primordiale dans les décisions qui concernent un enfant ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La commodité de l’administration"
+            },
+            {
+              "id": "b",
+              "label": "Le coût pour l’établissement seul"
+            },
+            {
+              "id": "c",
+              "label": "La préférence des adultes seule"
+            },
+            {
+              "id": "d",
+              "label": "L’intérêt supérieur de l’enfant"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "L’intérêt supérieur de l’enfant. Ce principe guide les décisions qui le concernent, sans effacer les autres droits garantis."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.unicef.org/fr/convention-droits-enfant/texte-convention",
+          "claim": "Article 3 : intérêt supérieur de l’enfant comme considération primordiale.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Remplacement proposé à valider humainement ; nouvelle connaissance et correspondance versionnée nécessaires, sans transfert automatique des acquis historiques."
+      ],
+      "status": "A_ARBITRER",
+      "distractor_review": "Trois intérêts pouvant intervenir en pratique, mais aucun ne remplace la considération primordiale prévue par l’article 3.",
+      "replacement": {
+        "title": "La Convention relative aux droits de l’enfant",
+        "proposed_node_slug": "convention-droits-enfant-1989",
+        "mapping_reason": "La fiche générale répétait deux fois 1948, déjà couvert dans la fiche DUDH. Proposer une connaissance distincte sur les droits de l’enfant, sans transférer la maîtrise de l’ancienne fiche."
+      }
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "droits-fondamentaux-conventions",
+      "interaction_slug": "droits-fondamentaux-conventions-vrai-faux",
+      "interaction_id": "d7db8cb8-7616-4355-b620-7caad4edbb6c",
+      "base": {
+        "prompt": "Une Constitution peut protéger des libertés fondamentales contre les décisions des pouvoirs publics.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Ces garanties peuvent être complétées par des traités ; les recours et les institutions contribuent à les rendre effectives."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "D",
+      "rationale": "Un droit de participation complète le principe de protection et la définition de l’enfance.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "La Convention relative aux droits de l’enfant prévoit que l’enfant capable de discernement puisse exprimer son opinion sur les questions qui le concernent.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Son avis doit être pris en considération selon son âge et sa maturité ; cela ne signifie pas décider seul."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.unicef.org/fr/convention-droits-enfant/texte-convention",
+          "claim": "Article 12 : expression libre de l’enfant capable de discernement, âge et maturité.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Remplacement proposé à valider humainement ; nouvelle connaissance et correspondance versionnée nécessaires, sans transfert automatique des acquis historiques."
+      ],
+      "status": "A_ARBITRER",
+      "replacement": {
+        "title": "La Convention relative aux droits de l’enfant",
+        "proposed_node_slug": "convention-droits-enfant-1989",
+        "mapping_reason": "La fiche générale répétait deux fois 1948, déjà couvert dans la fiche DUDH. Proposer une connaissance distincte sur les droits de l’enfant, sans transférer la maîtrise de l’ancienne fiche."
+      }
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "droits-fondamentaux-conventions",
+      "interaction_slug": "droits-fondamentaux-conventions-reponse-courte",
+      "interaction_id": "767fff6d-b0d6-4ad2-9529-f5ff151f542e",
+      "base": {
+        "prompt": "La Déclaration française date de 1789 ; en quelle année a été adoptée la Déclaration universelle des droits de l’homme ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "1948",
+            "en 1948"
+          ],
+          "answer_kind": "date"
+        },
+        "explanation": "1948. La Déclaration universelle a ensuite inspiré des traités imposant des obligations aux États parties."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "D",
+      "rationale": "Remplacer la deuxième demande de 1948 ; nombre accepté avec ou sans unité, exception juridique visible.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel âge limite définit en principe l’enfance dans la Convention relative aux droits de l’enfant, sauf majorité légale atteinte plus tôt ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "18",
+            "18 ans",
+            "dix-huit",
+            "dix huit",
+            "dix-huit ans",
+            "dix huit ans"
+          ],
+          "answer_kind": "number"
+        },
+        "explanation": "18 ans. La Convention vise les personnes de moins de cet âge, avec l’exception de majorité anticipée qu’elle précise."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.unicef.org/fr/convention-droits-enfant/texte-convention",
+          "claim": "Article premier : moins de dix-huit ans sauf majorité atteinte plus tôt.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Remplacement proposé à valider humainement ; nouvelle connaissance et correspondance versionnée nécessaires, sans transfert automatique des acquis historiques."
+      ],
+      "status": "A_ARBITRER",
+      "grading_examples": {
+        "accept": [
+          "18",
+          "18 ans",
+          "dix-huit ans"
+        ],
+        "reject": [
+          "16",
+          "21",
+          "18 mois"
+        ]
+      },
+      "replacement": {
+        "title": "La Convention relative aux droits de l’enfant",
+        "proposed_node_slug": "convention-droits-enfant-1989",
+        "mapping_reason": "La fiche générale répétait deux fois 1948, déjà couvert dans la fiche DUDH. Proposer une connaissance distincte sur les droits de l’enfant, sans transférer la maîtrise de l’ancienne fiche."
+      }
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "etat-de-droit-principes",
+      "interaction_slug": "etat-de-droit-principes-qcm",
+      "interaction_id": "8de49c2d-169c-4302-b57a-14c07ee0770f",
+      "base": {
+        "prompt": "Dans un pays, les dirigeants sont eux aussi soumis au droit et leurs décisions peuvent être contrôlées par des juges indépendants. Quel principe cela illustre-t-il ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le pouvoir absolu"
+            },
+            {
+              "id": "b",
+              "label": "La raison du plus fort"
+            },
+            {
+              "id": "c",
+              "label": "L’immunité générale du gouvernement"
+            },
+            {
+              "id": "d",
+              "label": "L’État de droit"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "L’État de droit. La seule existence de lois ne suffit pas : le pouvoir doit être effectivement limité et les recours accessibles."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "B",
+      "rationale": "Remplacer raison du plus fort par des notions politiques cohérentes entre elles.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Les autorités publiques doivent respecter le droit et leurs actes peuvent être contrôlés par une justice indépendante. Quel principe reconnaît-on ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "L’état d’exception"
+            },
+            {
+              "id": "b",
+              "label": "L’État de droit"
+            },
+            {
+              "id": "c",
+              "label": "La monarchie absolue"
+            },
+            {
+              "id": "d",
+              "label": "L’État policier"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "L’État de droit. Le pouvoir est lui aussi soumis à des règles et à des contrôles."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.coe.int/en/web/portal/themes/rule-of-law",
+          "claim": "Autorités soumises au droit, justice indépendante et prévention des abus.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Trois modes ou situations politiques qui ne définissent pas ce principe de limitation juridique du pouvoir."
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "etat-de-droit-principes",
+      "interaction_slug": "etat-de-droit-principes-vrai-faux",
+      "interaction_id": "81f0e546-8090-4726-b02e-71ea6835f254",
+      "base": {
+        "prompt": "Pouvoir saisir un tribunal indépendant et impartial est une garantie essentielle de l’État de droit.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Une justice indépendante permet de faire respecter les règles et de contester les abus de pouvoir."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "A",
+      "rationale": "Conserver une garantie effective plutôt que la seule existence de lois écrites.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "L’accès à une justice indépendante et impartiale fait partie des garanties de l’État de droit.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Un recours doit permettre de faire contrôler les atteintes aux droits, y compris lorsqu’elles viennent du pouvoir."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.coe.int/en/web/portal/themes/rule-of-law",
+          "claim": "Accès à des tribunaux indépendants et impartiaux.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "etat-de-droit-principes",
+      "interaction_slug": "etat-de-droit-principes-reponse-courte",
+      "interaction_id": "66e1be42-32d3-43bd-9bc1-2db91daed5be",
+      "base": {
+        "prompt": "Pour organiser sa vie, chacun doit pouvoir comprendre les règles et prévoir leurs effets. Quel principe juridique protège cette prévisibilité ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "sécurité juridique",
+            "la sécurité juridique"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "La sécurité juridique. Elle exige notamment des règles suffisamment claires, accessibles et prévisibles."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "C",
+      "rationale": "Conserver un concept avancé en l’ancrant dans ses conséquences pratiques.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel principe juridique vise des règles suffisamment claires, accessibles et prévisibles pour que chacun puisse organiser sa vie ?",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "sécurité juridique",
+            "la sécurité juridique",
+            "principe de sécurité juridique"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "La sécurité juridique. Elle protège notamment la possibilité de prévoir les effets des règles applicables."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.conseil-etat.fr/site/publications-colloques/etudes/etudes-annuelles/securite-juridique-et-complexite-du-droit",
+          "claim": "Prévisibilité, clarté, accessibilité et stabilité comme applications de la sécurité juridique.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "sécurité juridique",
+          "principe de sécurité juridique"
+        ],
+        "reject": [
+          "sécurité routière",
+          "souveraineté",
+          "secret de la loi"
+        ]
+      }
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "etat-unitaire-etat-federal",
+      "interaction_slug": "etat-unitaire-etat-federal-qcm",
+      "interaction_id": "8f30dedb-9494-4cab-a281-1a4cdcf0b703",
+      "base": {
+        "prompt": "Aux États-Unis, les États disposent de compétences garanties par la Constitution, aux côtés du pouvoir national. Quel type d’État cela illustre-t-il ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Un État fédéral"
+            },
+            {
+              "id": "b",
+              "label": "Un État unitaire"
+            },
+            {
+              "id": "c",
+              "label": "Une cité-État"
+            },
+            {
+              "id": "d",
+              "label": "Un empire colonial"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Un État fédéral. La Constitution partage les compétences entre la fédération et les entités fédérées."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "B",
+      "rationale": "Un exemple documenté remplace un second pays ; ne pas confondre fédération et simple décentralisation.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "En Allemagne, la Constitution partage les compétences entre le pouvoir national et les États régionaux. Quel type d’État cela illustre-t-il ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Un État fédéral"
+            },
+            {
+              "id": "b",
+              "label": "Un État unitaire centralisé"
+            },
+            {
+              "id": "c",
+              "label": "Une confédération sans pouvoir commun"
+            },
+            {
+              "id": "d",
+              "label": "Une cité-État"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Un État fédéral. La Loi fondamentale organise les compétences de la Fédération et des Länder."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.bundestag.de/en/parliament/function/legislation/competencies-245700",
+          "claim": "Allemagne fédérale et répartition détaillée des compétences par la Loi fondamentale.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Trois organisations territoriales différentes, sans partage fédéral constitutionnel comparable."
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "etat-unitaire-etat-federal",
+      "interaction_slug": "etat-unitaire-etat-federal-vrai-faux",
+      "interaction_id": "df56ff41-04cc-4762-a986-d900bbde9e99",
+      "base": {
+        "prompt": "Dans une fédération, le partage des compétences entre le niveau fédéral et les entités fédérées est fixé par la Constitution.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Ce partage varie selon les pays ; avoir des collectivités décentralisées ne suffit pas à rendre un État fédéral."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "B",
+      "rationale": "Explorer la relation entre les deux niveaux plutôt que répéter leur existence.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "En Allemagne, une loi d’un Land ne peut pas contredire une loi fédérale qui s’applique dans ce domaine.",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. La Loi fondamentale prévoit la primauté du droit fédéral ; cela s’inscrit dans une répartition des compétences."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.bundestag.de/en/parliament/function/legislation/competencies-245700",
+          "claim": "Article 31 : droit fédéral prime le droit des Länder ; répartition des compétences.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "etat-unitaire-etat-federal",
+      "interaction_slug": "etat-unitaire-etat-federal-reponse-courte",
+      "interaction_id": "83ff0cfd-7636-4a13-9acd-2e6cb0c92ed3",
+      "base": {
+        "prompt": "L’Allemagne réunit des Länder dont les compétences sont garanties constitutionnellement. Comment qualifie-t-on ce type d’État ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "État fédéral",
+            "un État fédéral",
+            "fédération",
+            "une fédération"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Un État fédéral. Les Länder participent aussi à la législation fédérale par le Bundesrat."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "B",
+      "rationale": "La forme fédérale est déjà ciblée par le QCM ; découvrir le nom des entités apporte un autre repère.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel nom allemand donne-t-on aux États régionaux qui composent la République fédérale d’Allemagne ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Länder",
+            "Lander",
+            "les Länder",
+            "Land",
+            "un Land"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Les Länder, au singulier Land. Ce sont les États fédérés allemands."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.bundestag.de/en/parliament/function/legislation/competencies-245700",
+          "claim": "Seize États constituants appelés Länder.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Länder",
+          "Lander",
+          "Land"
+        ],
+        "reject": [
+          "cantons",
+          "régions françaises",
+          "Bundestag"
+        ]
+      }
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "gouvernement-politique-nation-article-20",
+      "interaction_slug": "article20-responsable-parlement-vf",
+      "interaction_id": "af109e83-3f8c-4f5e-873a-596861367a82",
+      "base": {
+        "prompt": "Le Gouvernement français doit rendre des comptes au Parlement dans les conditions fixées par la Constitution.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les articles 49 et 50 organisent cette responsabilité ; l’Assemblée nationale peut notamment provoquer sa démission par une motion de censure."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "A",
+      "rationale": "Conserver le principe de responsabilité sans effet automatique de tout vote défavorable.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Le Gouvernement français est responsable devant le Parlement selon les procédures de la Constitution.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Cette responsabilité politique s’exerce dans des conditions précises ; une critique parlementaire n’entraîne pas à elle seule une démission."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.assemblee-nationale.fr/dyn/synthese/fonctionnement-assemblee-nationale/evaluation-politiques-publiques-controle-gouvernement/la-mise-en-cause-de-la-responsabilite-du-gouvernement",
+          "claim": "Article 20 et procédures des articles 49 et 50.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "gouvernement-politique-nation-article-20",
+      "interaction_slug": "article20-numero-short",
+      "interaction_id": "2c38ca32-afd6-4ca3-9b05-dd34f7c41c9f",
+      "base": {
+        "prompt": "La Constitution attribue au Gouvernement la conduite de la politique nationale : est-ce l’article 20 ou l’article 21 ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "20",
+            "article 20",
+            "l'article 20",
+            "l article 20"
+          ]
+        },
+        "explanation": "L’article 20. L’article 21 concerne, lui, la direction de l’action du Gouvernement par le Premier ministre."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "B",
+      "rationale": "Une compétence institutionnelle remplace une demande de numéro d’article.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quelle assemblée française peut provoquer la démission du Gouvernement en adoptant une motion de censure ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Assemblée nationale",
+            "l’Assemblée nationale",
+            "l'Assemblée nationale",
+            "assemblee nationale"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "L’Assemblée nationale. Le Sénat contrôle aussi l’action du Gouvernement, mais ne peut pas le renverser par ce vote."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.assemblee-nationale.fr/dyn/synthese/fonctionnement-assemblee-nationale/evaluation-politiques-publiques-controle-gouvernement/la-mise-en-cause-de-la-responsabilite-du-gouvernement",
+          "claim": "Article 50 : seul un vote de l’Assemblée nationale peut entraîner la démission du Gouvernement.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Assemblée nationale",
+          "l’Assemblée nationale"
+        ],
+        "reject": [
+          "Sénat",
+          "Conseil constitutionnel",
+          "Conseil des ministres"
+        ]
+      }
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "habeas-corpus-controle-detention",
+      "interaction_slug": "habeas-corpus-controle-detention-vrai-faux",
+      "interaction_id": "819cca56-146d-4a45-9545-1ebe2bb8e71c",
+      "base": {
+        "prompt": "Une procédure d’habeas corpus sert à répartir les sièges d’une assemblée après une élection.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Elle concerne le contrôle de la légalité d’une détention, et non un mode de scrutin."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "B",
+      "rationale": "Remplacer les sièges électoraux sans rapport par une confusion juridique plausible.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "L’habeas corpus a pour objet de déterminer la culpabilité pénale de la personne détenue.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Il porte sur la légalité de la détention, ce qui se distingue du jugement de la culpabilité."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.law.cornell.edu/wex/habeas_corpus",
+          "claim": "Déterminer si l’emprisonnement ou la détention est légal.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "habeas-corpus-controle-detention",
+      "interaction_slug": "habeas-corpus-controle-detention-reponse-courte",
+      "interaction_id": "8f56aba2-baa9-4b2a-90af-28825528b2db",
+      "base": {
+        "prompt": "Quel recours de la tradition anglaise, au nom latin célèbre, permet de faire vérifier une détention par un juge ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Habeas corpus",
+            "l’habeas corpus"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "L’habeas corpus. Ses modalités dépendent du système juridique ; une détention illégale peut conduire à une remise en liberté."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "B",
+      "rationale": "Le pilote explique déjà le recours ; situer son origine complète son objet.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "À quelle nation constitutive du Royaume-Uni associe-t-on les origines de l’habeas corpus ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Angleterre",
+            "l’Angleterre",
+            "England"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "L’Angleterre. Cette garantie s’inscrit dans l’histoire de la limitation des détentions arbitraires."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.law.cornell.edu/wex/habeas_corpus",
+          "claim": "Antécédents anglais et développement de la tradition anglo-américaine.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Angleterre",
+          "l’Angleterre",
+          "England"
+        ],
+        "reject": [
+          "France",
+          "Allemagne",
+          "États-Unis"
+        ]
+      }
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "justice-judiciaire-administrative",
+      "interaction_slug": "justice-judiciaire-administrative-qcm",
+      "interaction_id": "39c1d783-277f-4270-b281-0a88c09e3725",
+      "base": {
+        "prompt": "Vous contestez le refus d’un permis de construire délivré par une mairie française. Vers quel ordre de justice vous tournez-vous en principe ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "L’ordre judiciaire"
+            },
+            {
+              "id": "b",
+              "label": "La justice militaire"
+            },
+            {
+              "id": "c",
+              "label": "L’ordre administratif"
+            },
+            {
+              "id": "d",
+              "label": "Un arbitrage privé"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "L’ordre administratif. Il contrôle notamment les décisions administratives ; la répartition des compétences comporte des exceptions."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "B",
+      "rationale": "Quatre juridictions réelles remplacent ordres, arbitrage et justice militaire mélangés.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Une mairie refuse votre permis de construire. Quel tribunal peut en principe examiner votre contestation de cette décision administrative ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le tribunal de commerce"
+            },
+            {
+              "id": "b",
+              "label": "Le conseil de prud’hommes"
+            },
+            {
+              "id": "c",
+              "label": "Le tribunal judiciaire"
+            },
+            {
+              "id": "d",
+              "label": "Le tribunal administratif"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "Le tribunal administratif. Il connaît notamment des recours contre les décisions administratives de ce type."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.justice.gouv.fr/sites/default/files/2024-09/Guide_justice_des_mineurs.pdf",
+          "claim": "Ordre administratif et tribunaux administratifs dans l’organisation de la justice.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "L’organisation des juridictions est vérifiée ; ajouter la source Service-Public ou Conseil d’État spécifique au refus de permis de construire."
+      ],
+      "status": "A_ARBITRER",
+      "distractor_review": "Commerce, travail et justice civile générale correspondent à d’autres litiges."
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "justice-judiciaire-administrative",
+      "interaction_slug": "justice-judiciaire-administrative-vrai-faux",
+      "interaction_id": "366d203b-3bdf-4c35-982c-846d4bc7e9a9",
+      "base": {
+        "prompt": "Un litige entre particuliers, par exemple un désaccord sur une dette privée, relève en principe de la justice judiciaire.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Ses juridictions civiles règlent notamment ces conflits ; ses juridictions pénales jugent les infractions."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "A",
+      "rationale": "Conserver en principe et distinguer les deux branches de l’ordre judiciaire.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Un désaccord sur une dette privée entre particuliers relève en principe des juridictions civiles de l’ordre judiciaire.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. La justice civile tranche notamment des litiges privés ; la justice pénale juge des infractions."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.justice.gouv.fr/sites/default/files/2024-09/Guide_justice_des_mineurs.pdf",
+          "claim": "Juridictions civiles : litiges privés ; juridictions pénales : infractions.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Politique & Institutions",
+      "node_slug": "justice-judiciaire-administrative",
+      "interaction_slug": "justice-judiciaire-administrative-reponse-courte",
+      "interaction_id": "5da38748-57d9-4fd4-8da9-dcd1f03950f3",
+      "base": {
+        "prompt": "Les tribunaux administratifs, les cours administratives d’appel et le Conseil d’État appartiennent à quel ordre de justice français ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Ordre administratif",
+            "l’ordre administratif",
+            "administratif",
+            "justice administrative",
+            "la justice administrative"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "L’ordre administratif. Il est distinct de l’ordre judiciaire, dont la Cour de cassation est la juridiction suprême."
+      },
+      "origin": "COMPLEMENT_INSTITUTIONS",
+      "category": "B",
+      "rationale": "Le QCM cible une juridiction de premier ressort ; la réponse libre identifie le sommet, au lieu de redemander administratif.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quelle institution se trouve au sommet de l’ordre administratif français ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Conseil d’État",
+            "le Conseil d’État",
+            "Conseil d'État",
+            "Conseil d Etat"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Le Conseil d’État. Il joue notamment le rôle de juge de cassation dans cet ordre."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.justice.gouv.fr/sites/default/files/2024-09/Guide_justice_des_mineurs.pdf",
+          "claim": "Trois échelons de l’ordre administratif : tribunaux, cours d’appel et Conseil d’État.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Conseil d’État",
+          "Conseil d Etat"
+        ],
+        "reject": [
+          "Cour de cassation",
+          "Conseil constitutionnel",
+          "Cour des comptes"
+        ]
+      }
+    }
+  ]
+}

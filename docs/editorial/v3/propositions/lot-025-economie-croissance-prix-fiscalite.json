@@ -1,0 +1,1948 @@
+{
+  "schema_version": "v3-editorial-batch-1",
+  "status": "EDITORIAL_DRAFT_NOT_FOR_IMPORT",
+  "source_release": "culture-g-v2-f67f6a8af8591ee4",
+  "entries": [
+    {
+      "domain": "Économie",
+      "node_slug": "croissance-extensive-intensive",
+      "interaction_slug": "croissance-extensive-intensive-qcm",
+      "interaction_id": "26fc2235-a936-4b09-ad3f-a7c89850de76",
+      "base": {
+        "prompt": "Une usine produit davantage avec les mêmes machines et le même personnel grâce à une meilleure organisation. Quelle croissance cela illustre-t-il ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La croissance intensive"
+            },
+            {
+              "id": "b",
+              "label": "La croissance extensive"
+            },
+            {
+              "id": "c",
+              "label": "Une hausse du nombre d’habitants"
+            },
+            {
+              "id": "d",
+              "label": "Une augmentation des prix uniquement"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Une croissance intensive : l’usine produit davantage en utilisant plus efficacement ses moyens."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Conserver le mécanisme avec la quantité de travail explicitement constante.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Une usine produit plus avec les mêmes machines et le même temps de travail grâce à une meilleure organisation. Quelle forme de croissance cela illustre-t-il ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La croissance intensive"
+            },
+            {
+              "id": "b",
+              "label": "La croissance extensive"
+            },
+            {
+              "id": "c",
+              "label": "Une simple hausse des prix"
+            },
+            {
+              "id": "d",
+              "label": "Une baisse de la production"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "La croissance intensive. Les moyens existants sont utilisés plus efficacement."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.citeco.fr/IMG/pdf/Dossier_de_presse_Krach_boom_mue.pdf",
+          "claim": "Croissance intensive par les gains de productivité.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Extensive augmente les facteurs ; prix et baisse de production ne décrivent pas la hausse réelle observée."
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "croissance-extensive-intensive",
+      "interaction_slug": "croissance-extensive-intensive-vrai-faux",
+      "interaction_id": "62d97aa4-f3af-4944-8503-33439e049466",
+      "base": {
+        "prompt": "Une économie peut produire davantage en employant plus de travailleurs ou en utilisant plus de machines.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. C’est le principe de la croissance extensive : mobiliser davantage de moyens de production."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "A",
+      "rationale": "Conserver l’autre source de croissance avec un exemple simple.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Une économie peut accroître sa production en mobilisant davantage de travailleurs et de machines.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Cette augmentation des moyens de production est appelée croissance extensive."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.citeco.fr/IMG/pdf/Dossier_de_presse_Krach_boom_mue.pdf",
+          "claim": "Croissance extensive par augmentation quantitative des facteurs.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "croissance-extensive-intensive",
+      "interaction_slug": "croissance-extensive-intensive-reponse-courte",
+      "interaction_id": "f4b73520-b9fb-4ba5-b082-3a4fdf995cdb",
+      "base": {
+        "prompt": "Comment appelle-t-on une croissance obtenue surtout en utilisant davantage de travailleurs et de machines ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "croissance extensive",
+            "la croissance extensive",
+            "extensive"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "C’est la croissance extensive, à la différence de la croissance intensive fondée sur une meilleure efficacité."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Un moyen de production complète les deux mécanismes, sans redemander extensive.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel terme désigne les équipements durables utilisés pour produire, comme les machines et les bâtiments d’une usine ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "capital physique",
+            "le capital physique",
+            "capital technique",
+            "le capital technique"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Le capital physique. Il se distingue du travail humain et du seul argent disponible pour financer l’activité."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.citeco.fr/IMG/pdf/Dossier_de_presse_Krach_boom_mue.pdf",
+          "claim": "Facteurs de production et capital.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Ajouter une source définissant explicitement capital physique et l’équivalent capital technique."
+      ],
+      "status": "A_ARBITRER",
+      "grading_examples": {
+        "accept": [
+          "capital physique",
+          "capital technique"
+        ],
+        "reject": [
+          "capital humain",
+          "travail",
+          "chiffre d’affaires"
+        ]
+      }
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "cycle-economique-recession",
+      "interaction_slug": "cycle-economique-recession-qcm",
+      "interaction_id": "ec46e786-aee9-4887-87d2-13ff5cebed34",
+      "base": {
+        "prompt": "Après une période difficile, les entreprises vendent et embauchent davantage. Dans quelle phase économique entre-t-on ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Une contraction"
+            },
+            {
+              "id": "b",
+              "label": "Une expansion"
+            },
+            {
+              "id": "c",
+              "label": "Une récession"
+            },
+            {
+              "id": "d",
+              "label": "Une dépression économique"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "On parle d’expansion lorsque l’activité économique augmente ; elle peut suivre une période de ralentissement."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "A",
+      "rationale": "Conserver un vocabulaire utile pour comprendre l’actualité.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Après un creux, l’activité repart : les entreprises produisent, vendent et embauchent davantage. Dans quelle phase entre-t-on ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Une contraction"
+            },
+            {
+              "id": "b",
+              "label": "Une expansion"
+            },
+            {
+              "id": "c",
+              "label": "Une récession"
+            },
+            {
+              "id": "d",
+              "label": "Une dépression"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Une expansion. Le cycle économique alterne des phases d’augmentation et de recul de l’activité."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.imf.org/external/pubs/ft/fandd/2009/03/basics.htm",
+          "claim": "Phases du cycle et recul de l’activité en récession.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Contraction, récession et dépression décrivent des reculs, de durée ou ampleur différentes."
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "cycle-economique-recession",
+      "interaction_slug": "cycle-economique-recession-vrai-faux",
+      "interaction_id": "09a510b7-8a1b-4dbf-943b-6eb551d18125",
+      "base": {
+        "prompt": "Une récession correspond à une période où l’activité économique se contracte.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les critères précis varient selon les pays, mais la récession correspond à un recul de l’activité."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Conserver une nuance importante au lieu de présenter une règle technique comme universelle.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Deux trimestres consécutifs de baisse du PIB réel sont un repère courant de récession, mais pas une définition universelle utilisée par tous les pays.",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Certains organismes examinent aussi l’ampleur, la durée et la diffusion du recul de l’activité."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.imf.org/external/pubs/ft/fandd/2009/03/basics.htm",
+          "claim": "Règle pratique des deux trimestres et absence de définition unique.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "cycle-economique-recession",
+      "interaction_slug": "cycle-economique-recession-reponse-courte",
+      "interaction_id": "e201c93e-bf04-4c39-b8aa-b7f68abcab07",
+      "base": {
+        "prompt": "Comment appelle-t-on une période où l’activité économique recule de manière marquée ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "récession",
+            "une récession",
+            "phase de récession"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Une récession. Elle peut s’accompagner d’une baisse de la production, de l’emploi ou de l’investissement."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Un repère du cycle remplace une deuxième définition de récession.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Dans les cycles économiques, comment appelle-t-on le point le plus bas de l’activité avant qu’elle ne reparte : un pic ou un creux ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "creux",
+            "un creux",
+            "le creux",
+            "creux du cycle"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Un creux. Il marque le passage du recul à la reprise, lorsqu’on peut le dater."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.imf.org/external/pubs/ft/fandd/2009/03/basics.htm",
+          "claim": "Retournements du cycle et points bas.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Compléter la référence par le passage précis définissant creux et sommet du cycle."
+      ],
+      "status": "A_ARBITRER",
+      "grading_examples": {
+        "accept": [
+          "creux",
+          "creux du cycle"
+        ],
+        "reject": [
+          "pic",
+          "sommet",
+          "plateau"
+        ]
+      }
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "deficit-public-dette-publique",
+      "interaction_slug": "deficit-public-dette-publique-qcm",
+      "interaction_id": "cae1b578-9f63-45cc-969a-558e8ca98c55",
+      "base": {
+        "prompt": "Si les administrations publiques dépensent plus qu’elles ne reçoivent pendant une année, comment appelle-t-on cet écart ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Une baisse automatique de la dette"
+            },
+            {
+              "id": "b",
+              "label": "Un excédent budgétaire"
+            },
+            {
+              "id": "c",
+              "label": "Un déficit public"
+            },
+            {
+              "id": "d",
+              "label": "Une hausse garantie des recettes"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "C’est un déficit public, mesuré sur une période. La dette correspond, elle, aux emprunts accumulés."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Quatre notions de finances publiques remplacent les propositions sans rapport.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Les administrations publiques dépensent plus qu’elles ne reçoivent au cours d’une année. Comment nomme-t-on cet écart annuel ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La dette publique"
+            },
+            {
+              "id": "b",
+              "label": "Un excédent public"
+            },
+            {
+              "id": "c",
+              "label": "Un déficit public"
+            },
+            {
+              "id": "d",
+              "label": "Le patrimoine public"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Un déficit public. C’est un solde sur une période, distinct du stock de dette restant à rembourser."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.insee.fr/fr/metadonnees/definition/c1750",
+          "claim": "Déficit : différence entre dépenses et ressources non financières.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Dette et patrimoine sont des stocks ; excédent est le solde de signe opposé."
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "deficit-public-dette-publique",
+      "interaction_slug": "deficit-public-dette-publique-vrai-faux",
+      "interaction_id": "b1cb282a-b1a2-4b0f-a3f2-7a5a3763493d",
+      "base": {
+        "prompt": "Des déficits publics répétés peuvent contribuer à accroître la dette publique.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les déficits peuvent nécessiter des emprunts, même si la dette évolue aussi pour d’autres raisons."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Distinguer amélioration du flux et baisse du stock.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Un déficit public plus faible que l’année précédente peut encore s’accompagner d’une augmentation de la dette.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Réduire le besoin d’emprunter n’est pas la même chose que rembourser le stock de dette."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.insee.fr/fr/metadonnees/definition/c1750",
+          "claim": "Déficit annuel et financement ; lien stock-flux à documenter directement.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Ajouter une référence dédiée au lien entre déficit, financement et dette ; ne pas réduire la dette à la somme exacte des déficits."
+      ],
+      "status": "A_ARBITRER"
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "deficit-public-dette-publique",
+      "interaction_slug": "deficit-public-dette-publique-reponse-courte",
+      "interaction_id": "e14d01e1-5fdb-4de7-9562-db2e06774107",
+      "base": {
+        "prompt": "Comment appelle-t-on l’ensemble des sommes empruntées par les administrations publiques et qui restent à rembourser ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "dette publique",
+            "la dette publique",
+            "endettement public"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "C’est la dette publique : contrairement au déficit annuel, elle correspond à un encours accumulé."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "A",
+      "rationale": "Conserver une distinction pratique dans les débats budgétaires.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Comment appelle-t-on les sommes empruntées par les administrations publiques qui restent à rembourser ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "dette publique",
+            "la dette publique",
+            "endettement public"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "La dette publique. Elle correspond à un encours, alors que le déficit est calculé sur une période."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://insee.fr/fr/statistiques/documentation/D%C3%A9ficit%20et%20dette%20des%20administrations%20publiques%20en%202023-Compl%C3%A9ments.pdf",
+          "claim": "Dette brute, dette nette et titres de créance.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "dette publique",
+          "endettement public"
+        ],
+        "reject": [
+          "déficit public",
+          "dépenses publiques",
+          "PIB"
+        ]
+      }
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "elasticite-prix-demande",
+      "interaction_slug": "elasticite-prix-demande-vf",
+      "interaction_id": "0c7e9d8c-9d1c-4ac3-be8f-732a141290af",
+      "base": {
+        "prompt": "Une demande peu sensible au prix ne change absolument jamais lorsque le prix varie.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Une demande inélastique réagit peu en proportion, mais pas nécessairement pas du tout."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Supprimer le piège jamais et préciser la comparaison proportionnelle.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Une demande dite inélastique peut diminuer quand le prix monte, tout en variant moins que lui en proportion.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. « Peu sensible » ne signifie pas « sans aucune réaction » : la comparaison porte sur des variations relatives."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://books.core-econ.org/the-economy-v1/book/text/07.html",
+          "claim": "Demande inélastique : élasticité en valeur absolue inférieure à 1.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "elasticite-prix-demande",
+      "interaction_slug": "elasticite-prix-demande-short",
+      "interaction_id": "2da89637-82f8-442b-a577-7f74b6eff975",
+      "base": {
+        "prompt": "Quand les achats varient fortement en réaction à un changement de prix, comment qualifie-t-on la demande ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "élastique",
+            "demande élastique",
+            "une demande élastique",
+            "très élastique"
+          ]
+        },
+        "explanation": "On dit qu’elle est élastique : la quantité demandée réagit fortement aux variations du prix."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Rendre précise une forte variation, sans exiger de formule récitée.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Le prix augmente de 5 % et la quantité achetée diminue de 10 %. Comment qualifie-t-on cette demande : élastique ou inélastique ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "élastique",
+            "demande élastique",
+            "une demande élastique"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Élastique. La quantité varie proportionnellement davantage que le prix ; ici, le rapport des variations vaut 2 en valeur absolue."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://books.core-econ.org/the-economy-v1/book/text/07.html",
+          "claim": "Élasticité de demande et seuil de 1 en valeur absolue.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "élastique",
+          "demande élastique"
+        ],
+        "reject": [
+          "inélastique",
+          "rigide",
+          "unitaire"
+        ]
+      }
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "externalite-effet-hors-marche",
+      "interaction_slug": "externalite-effet-hors-marche-qcm",
+      "interaction_id": "68eb82e1-d013-4a78-be5e-2de9b64c34ba",
+      "base": {
+        "prompt": "Une usine pollue l’air du quartier sans payer les dommages subis par les habitants. Qu’illustre cette situation ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Une conséquence subie par d’autres sans être incluse dans le prix"
+            },
+            {
+              "id": "b",
+              "label": "Une remise commerciale accordée aux clients"
+            },
+            {
+              "id": "c",
+              "label": "Une hausse automatique des salaires"
+            },
+            {
+              "id": "d",
+              "label": "Une baisse des ventes à l’étranger"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "C’est un effet négatif sur des personnes extérieures à l’échange, qui n’est pas intégré au prix du produit."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Conserver la pollution mais demander un phénomène, avec des concepts économiques distincts.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Une usine dégrade l’air du quartier sans supporter les dommages subis par les voisins. De quel phénomène s’agit-il ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Une externalité négative"
+            },
+            {
+              "id": "b",
+              "label": "Une remise commerciale"
+            },
+            {
+              "id": "c",
+              "label": "Un dividende"
+            },
+            {
+              "id": "d",
+              "label": "Une dépense interne de maintenance"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Une externalité négative. Une partie du coût de l’activité est supportée par des tiers sans compensation dans l’échange."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.imf.org/external/pubs/ft/fandd/basics/38-externalities.htm",
+          "claim": "Externalités et dommages non pris en compte par le décideur.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Remise concerne clients ; dividende rémunère actionnaires ; maintenance est un coût interne."
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "externalite-effet-hors-marche",
+      "interaction_slug": "externalite-effet-hors-marche-vf",
+      "interaction_id": "e2a27e91-9090-43ba-8ae2-1bae37212ea8",
+      "base": {
+        "prompt": "Une activité peut aussi avoir des effets positifs sur les voisins sans qu’ils paient pour cela.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Un jardin entretenu ou des connaissances partagées peuvent profiter à d’autres personnes."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "A",
+      "rationale": "Conserver la possibilité d’un effet positif pour éviter externalité égale pollution.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Une activité peut aussi profiter à des tiers sans qu’ils paient pour cet avantage.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Des connaissances diffusées, par exemple, peuvent bénéficier à d’autres que leurs producteurs."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.imf.org/external/pubs/ft/fandd/basics/38-externalities.htm",
+          "claim": "Externalités positives et diffusion des connaissances.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "externalite-effet-hors-marche",
+      "interaction_slug": "externalite-effet-hors-marche-short",
+      "interaction_id": "0e205ed5-6f7d-4a88-a54c-2c61c043f29f",
+      "base": {
+        "prompt": "Comment appelle-t-on en économie un effet d’une activité sur d’autres personnes, sans qu’il soit pris en compte dans le prix ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "externalité",
+            "une externalité",
+            "effet externe",
+            "un effet externe"
+          ]
+        },
+        "explanation": "C’est une externalité : elle peut être positive ou négative pour des personnes extérieures à l’échange."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "A",
+      "rationale": "Conserver les équivalents déjà réconciliés en V2 ; la validation humaine doit comparer la proximité avec le QCM.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Comment appelle-t-on l’effet d’une activité sur des tiers qui n’est pas pris en compte dans les conditions de l’échange ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "externalité",
+            "une externalité",
+            "effet externe",
+            "un effet externe"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Une externalité, ou effet externe. Elle peut être favorable ou défavorable aux tiers concernés."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.imf.org/external/pubs/ft/fandd/basics/38-externalities.htm",
+          "claim": "Effets externes positifs ou négatifs.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "QCM et réponse courte ciblent la même notion ; préserver les variantes Mathis mais relire la complémentarité des formats."
+      ],
+      "status": "A_ARBITRER",
+      "grading_examples": {
+        "accept": [
+          "externalité",
+          "effet externe"
+        ],
+        "reject": [
+          "inflation",
+          "profit",
+          "monopole"
+        ]
+      }
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "externalites-couts-sociaux",
+      "interaction_slug": "externalites-couts-sociaux-qcm",
+      "interaction_id": "1cec947e-7f07-495b-9888-4d29a66c6315",
+      "base": {
+        "prompt": "Pour calculer ce que coûte réellement une usine à la société, que faut-il ajouter à ses propres dépenses ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Seulement le prix affiché en magasin"
+            },
+            {
+              "id": "b",
+              "label": "Uniquement les salaires des dirigeants"
+            },
+            {
+              "id": "c",
+              "label": "Les dommages supportés par les habitants et l’environnement"
+            },
+            {
+              "id": "d",
+              "label": "Le nombre de produits vendus"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Il faut aussi compter les dommages qu’elle impose aux autres, par exemple la pollution subie par les habitants."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "La seconde fiche explore la comptabilité des coûts plutôt qu’une nouvelle reconnaissance de pollution.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Une production impose une pollution non indemnisée aux riverains. Quel calcul représente son coût social dans ce cas simplifié ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Les coûts du producteur moins les dommages"
+            },
+            {
+              "id": "b",
+              "label": "Les coûts du producteur seuls"
+            },
+            {
+              "id": "c",
+              "label": "Les coûts du producteur plus les dommages externes"
+            },
+            {
+              "id": "d",
+              "label": "Les dommages externes seuls"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Les coûts du producteur plus les dommages externes. La facture privée ne couvre pas nécessairement tout ce que l’activité coûte à la société."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.imf.org/external/pubs/ft/fandd/basics/38-externalities.htm",
+          "claim": "Écart entre coûts privés et coûts sociaux.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Soustraction inverse l’effet ; deux réponses omettent une composante."
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "externalites-couts-sociaux",
+      "interaction_slug": "externalites-couts-sociaux-vrai-faux",
+      "interaction_id": "395cbeaf-c712-454b-9e6b-eb0a8b634e0d",
+      "base": {
+        "prompt": "La pollution d’une entreprise peut coûter cher aux riverains, même si elle n’apparaît pas dans ses comptes.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Ces coûts externes s’ajoutent aux dépenses de l’entreprise lorsqu’on évalue les conséquences pour la société."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Introduire le levier d’incitation au lieu de répéter que les comptes privés ignorent les dommages.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Taxer une émission polluante peut inciter son producteur à réduire cette émission, même si la taxe n’interdit pas l’activité.",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. En donnant un prix à la pollution, on modifie l’intérêt économique des choix de production."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.imf.org/external/pubs/ft/issues/issues25/index.htm",
+          "claim": "Taxes sur les émissions comme instrument de réduction de la pollution.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "externalites-couts-sociaux",
+      "interaction_slug": "externalites-couts-sociaux-reponse-courte",
+      "interaction_id": "c6bc57a6-7bfa-4f08-881d-82a779ad5270",
+      "base": {
+        "prompt": "Comment appelle-t-on le coût d’une activité quand on ajoute aussi les dommages qu’elle cause aux autres ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "coût social",
+            "le coût social",
+            "cout social",
+            "coût social total"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "C’est le coût social : les coûts supportés par le producteur plus ceux qu’il impose à d’autres."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Le repère de pensée économique complète le calcul et l’instrument, sans une troisième définition.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel économiste britannique a proposé de taxer les pollueurs pour leur faire prendre en compte les dommages causés aux autres ?",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Arthur Pigou",
+            "Arthur Cecil Pigou",
+            "Pigou",
+            "A. C. Pigou"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Arthur Pigou. L’idée est d’intégrer le coût externe aux décisions privées ; sa mise en œuvre soulève des difficultés de mesure."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.imf.org/external/pubs/ft/fandd/basics/38-externalities.htm",
+          "claim": "Pigou, The Economics of Welfare, proposition de taxation des pollueurs.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Pigou",
+          "Arthur Cecil Pigou"
+        ],
+        "reject": [
+          "Ricardo",
+          "Keynes",
+          "Adam Smith"
+        ]
+      }
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "impot-progressif-taux-moyen-revenu",
+      "interaction_slug": "impot-progressif-taux-moyen-revenu-qcm",
+      "interaction_id": "22f97860-3249-4f92-9148-59de9c07c492",
+      "base": {
+        "prompt": "Un impôt prélève en moyenne une part plus importante du revenu chez les personnes qui gagnent davantage. Comment le qualifie-t-on ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Un impôt progressif"
+            },
+            {
+              "id": "b",
+              "label": "Un impôt identique en euros pour tous"
+            },
+            {
+              "id": "c",
+              "label": "Un impôt supprimé pour tous"
+            },
+            {
+              "id": "d",
+              "label": "Une taxe à montant fixe par achat"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "C’est un impôt progressif : la part du revenu versée en impôt augmente avec le revenu."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Quatre structures fiscales réelles, sans proposition caricaturale.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quand la part du revenu payée en impôt augmente avec le revenu, comment qualifie-t-on l’impôt ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Progressif"
+            },
+            {
+              "id": "b",
+              "label": "Proportionnel"
+            },
+            {
+              "id": "c",
+              "label": "Régressif"
+            },
+            {
+              "id": "d",
+              "label": "Forfaitaire à montant fixe"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Progressif. Le taux moyen augmente avec le revenu, contrairement à un prélèvement proportionnel."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.impots.gouv.fr/particulier/questions/quoi-correspondent-le-taux-moyen-et-le-taux-marginal-dimposition-affiches-sur",
+          "claim": "Taux moyen, taux marginal et barème progressif.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Proportionnel garde une part constante ; régressif la réduit ; montant fixe n’augmente pas avec le revenu."
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "impot-progressif-taux-moyen-revenu",
+      "interaction_slug": "impot-progressif-taux-moyen-revenu-vf",
+      "interaction_id": "39fd1a01-3214-4301-877c-e8c27572f864",
+      "base": {
+        "prompt": "Le taux moyen d’imposition indique quelle part du revenu total est payée en impôt.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Il rapporte l’impôt payé à l’ensemble du revenu, et non à sa seule dernière tranche."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Répondre à une idée reçue concrète plutôt que répéter la définition du taux moyen.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Dans un barème par tranches, passer dans une tranche supérieure ne soumet pas tout le revenu au taux de cette dernière tranche.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Le taux marginal s’applique à la partie du revenu située dans la tranche concernée."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.impots.gouv.fr/particulier/questions/quoi-correspondent-le-taux-moyen-et-le-taux-marginal-dimposition-affiches-sur",
+          "claim": "Taux marginal appliqué à la tranche supérieure des revenus.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "impot-progressif-taux-moyen-revenu",
+      "interaction_slug": "impot-progressif-taux-moyen-revenu-short",
+      "interaction_id": "3c8fa5bc-cb1e-422e-bce6-4b2b46d1f625",
+      "base": {
+        "prompt": "Quel taux indique la part de son revenu qu’une personne paie effectivement en impôt au total ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "taux moyen",
+            "le taux moyen",
+            "taux moyen d’imposition",
+            "le taux moyen d’imposition",
+            "taux d’imposition moyen"
+          ]
+        },
+        "explanation": "C’est le taux moyen d’imposition, qui ne doit pas être confondu avec le taux de la dernière tranche."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Un calcul courant distingue taux effectif global et taux de la dernière tranche.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Dans un exemple simplifié, une personne paie 2 000 € d’impôt sur 20 000 € de revenu. Quel est son taux moyen, en pourcentage ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "10",
+            "10 %",
+            "10 pour cent",
+            "dix",
+            "dix pour cent"
+          ],
+          "answer_kind": "number"
+        },
+        "explanation": "10 %. On rapporte l’impôt payé au revenu total : 2 000 sur 20 000."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.impots.gouv.fr/particulier/questions/quoi-correspondent-le-taux-moyen-et-le-taux-marginal-dimposition-affiches-sur",
+          "claim": "Taux moyen : part du revenu payée en impôt.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "10",
+          "10 %",
+          "dix pour cent"
+        ],
+        "reject": [
+          "20",
+          "2",
+          "10 euros"
+        ]
+      }
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "impots-directs-indirects",
+      "interaction_slug": "impots-directs-indirects-qcm",
+      "interaction_id": "372e4707-f08a-4e0d-85ea-e1acb87a2f7c",
+      "base": {
+        "prompt": "Quand vous payez la TVA en achetant un produit, à quel type d’impôt avez-vous affaire ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Un impôt indirect"
+            },
+            {
+              "id": "b",
+              "label": "Un impôt sur la fortune"
+            },
+            {
+              "id": "c",
+              "label": "Une cotisation patronale"
+            },
+            {
+              "id": "d",
+              "label": "Une subvention"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "La TVA est un impôt indirect : elle est collectée lors de l’achat, puis reversée par l’entreprise."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Les distracteurs deviennent des catégories fiscales, sans confondre impôt et subvention.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "La TVA est collectée par l’entreprise lors d’une vente puis reversée à l’administration. Comment classe-t-on cet impôt ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Indirect"
+            },
+            {
+              "id": "b",
+              "label": "Direct sur le revenu"
+            },
+            {
+              "id": "c",
+              "label": "Direct sur le patrimoine"
+            },
+            {
+              "id": "d",
+              "label": "Direct sur le bénéfice"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Indirect. L’entreprise le collecte à l’occasion de la consommation."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.economie.gouv.fr/facileco/dossiers-economiques/tout-savoir-sur-la-tva",
+          "claim": "Fonctionnement de la TVA, impôt sur la consommation.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Les autres catégories portent directement sur revenu, patrimoine ou bénéfice, pas sur cette vente."
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "impots-directs-indirects",
+      "interaction_slug": "impots-directs-indirects-vrai-faux",
+      "interaction_id": "441b0cd1-4602-4e8f-a4e1-92f5e0a24f1f",
+      "base": {
+        "prompt": "En France, l’impôt sur le revenu est un exemple d’impôt direct.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Il est calculé pour un contribuable identifié, contrairement à la TVA prélevée lors des achats."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "A",
+      "rationale": "Conserver la distinction avec l’impôt collecté lors d’un achat.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "L’impôt sur le revenu est un exemple d’impôt direct en France.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Il est établi pour un contribuable identifié à partir de ses revenus."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.economie.gouv.fr/aqsmi/les-impots-de-quoi-parle-t",
+          "claim": "Présentation des impôts directs et indirects.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "impots-directs-indirects",
+      "interaction_slug": "impots-directs-indirects-reponse-courte",
+      "interaction_id": "fe7cd7a3-cb56-4990-8da5-1cedb0dfa106",
+      "base": {
+        "prompt": "Dans la distinction entre impôts directs et indirects, comment classe-t-on l’impôt sur le revenu ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "impôt direct",
+            "un impôt direct",
+            "impots directs",
+            "les impôts directs"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "C’est un impôt direct, calculé sur les revenus du contribuable."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Le sigle courant complète les deux classements sans redemander impôt direct.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Sur un ticket de caisse, que signifient les lettres TVA ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "taxe sur la valeur ajoutée",
+            "la taxe sur la valeur ajoutée"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "Taxe sur la valeur ajoutée. Son montant est inclus dans le prix TTC payé par le consommateur."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.economie.gouv.fr/facileco/dossiers-economiques/tout-savoir-sur-la-tva",
+          "claim": "Nom complet de la TVA.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "taxe sur la valeur ajoutée"
+        ],
+        "reject": [
+          "taxe sur les ventes annuelles",
+          "taxe sur la valeur acquise",
+          "taxe de séjour"
+        ]
+      }
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "inflation-mesure-pouvoir-achat",
+      "interaction_slug": "inflation-mesure-pouvoir-achat-qcm",
+      "interaction_id": "29c008a9-650e-4899-a755-4bf6628007c5",
+      "base": {
+        "prompt": "Si les prix de nombreux produits augmentent durablement, comment appelle-t-on ce phénomène ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La déflation"
+            },
+            {
+              "id": "b",
+              "label": "L’inflation"
+            },
+            {
+              "id": "c",
+              "label": "La désinflation uniquement"
+            },
+            {
+              "id": "d",
+              "label": "La stagnation"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "C’est l’inflation : une hausse générale des prix, qui ne touche pas nécessairement chaque produit de la même façon."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "A",
+      "rationale": "Conserver un repère Découverte ; les autres formats s’intéressent à sa mesure.",
+      "difficulty_rationale": "Repère connu ou observation quotidienne, sans prérequis.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quel mot désigne une augmentation générale et durable des prix ?",
+        "difficulty": 1,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La déflation"
+            },
+            {
+              "id": "b",
+              "label": "L’inflation"
+            },
+            {
+              "id": "c",
+              "label": "La désinflation"
+            },
+            {
+              "id": "d",
+              "label": "La stagnation"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "L’inflation. Elle décrit un mouvement d’ensemble, sans supposer que chaque prix évolue de la même façon."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.insee.fr/fr/metadonnees/definition/c1473",
+          "claim": "Définition de l’inflation.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Déflation : baisse ; désinflation : ralentissement de la hausse ; stagnation : absence de progression."
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "inflation-mesure-pouvoir-achat",
+      "interaction_slug": "inflation-mesure-pouvoir-achat-reponse-courte",
+      "interaction_id": "44cca06c-ffac-44ce-b4b0-7d8506ade631",
+      "base": {
+        "prompt": "Si les prix montent mais pas votre revenu, qu’est-ce qui diminue : votre capacité à acheter des biens, autrement dit votre… ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "pouvoir d’achat",
+            "le pouvoir d’achat",
+            "pouvoir d achat",
+            "capacité d’achat"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Votre pouvoir d’achat : avec la même somme, vous pouvez acheter moins de biens et de services."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "La mesure remplace une définition du pouvoir d’achat déjà demandée dans la fiche voisine.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel indice, souvent abrégé IPC, suit l’évolution des prix d’un panier de biens et services consommés par les ménages ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "indice des prix à la consommation",
+            "l’indice des prix à la consommation",
+            "indice des prix a la consommation",
+            "IPC"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "L’indice des prix à la consommation. Il résume l’évolution d’un panier, avec un poids différent pour chaque catégorie."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.insee.fr/fr/statistiques/documentation/Indice%20des%20prix%20%C3%A0%20la%20consommation%20-%20changements%20de%20l%27ann%C3%A9e%202023.pdf",
+          "claim": "IPC : panier de biens et services.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "indice des prix à la consommation",
+          "IPC"
+        ],
+        "reject": [
+          "PIB",
+          "indice de développement humain",
+          "taux directeur"
+        ]
+      }
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "inflation-pouvoir-achat",
+      "interaction_slug": "inflation-pouvoir-achat-qcm",
+      "interaction_id": "98739947-2eb0-4ecb-b8db-7f02d896f246",
+      "base": {
+        "prompt": "Vous gagnez le même salaire, mais votre panier de courses coûte plus cher. Que devient votre pouvoir d’achat ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Il diminue"
+            },
+            {
+              "id": "b",
+              "label": "Il double automatiquement"
+            },
+            {
+              "id": "c",
+              "label": "Il devient forcément nul"
+            },
+            {
+              "id": "d",
+              "label": "Il reste toujours identique"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Il diminue : avec la même somme d’argent, vous pouvez acheter moins de biens et de services."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Supprimer les options double automatiquement et devient nul ; conserver un effet vécu.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Votre revenu reste identique tandis que le coût de votre panier habituel augmente. Comment évolue votre pouvoir d’achat ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Il baisse"
+            },
+            {
+              "id": "b",
+              "label": "Il augmente au même rythme que les prix"
+            },
+            {
+              "id": "c",
+              "label": "Il reste constant"
+            },
+            {
+              "id": "d",
+              "label": "Il augmente plus vite que les prix"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Il baisse. Le même revenu permet d’acheter une quantité plus faible de biens et services."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://blog.insee.fr/mesurer-l-evolution-du-pouvoir-d-achat-des-menages/",
+          "claim": "Pouvoir d’achat : revenu rapporté aux prix de consommation.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Trois autres trajectoires incompatibles avec revenu fixe et panier plus cher."
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "inflation-pouvoir-achat",
+      "interaction_slug": "inflation-tous-prix-vf",
+      "interaction_id": "3d840f1d-343c-4efb-b933-ae2041500ca3",
+      "base": {
+        "prompt": "Pendant une période d’inflation, tous les prix augmentent exactement au même rythme.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. L’inflation est une tendance d’ensemble : certains prix montent plus vite, d’autres moins, et certains peuvent baisser."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Faire distinguer niveau des prix et vitesse de hausse plutôt qu’un tous évident.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Si l’inflation passe de 6 % à 2 % tout en restant positive, le niveau général des prix continue d’augmenter, mais plus lentement.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Ce ralentissement s’appelle désinflation ; il ne correspond pas à un retour automatique aux prix précédents."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/inflation-et-deflation",
+          "claim": "Désinflation : diminution du taux d’inflation.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "inflation-pouvoir-achat",
+      "interaction_slug": "inflation-concept-short",
+      "interaction_id": "c1429376-b468-4c6b-89ec-ba988b28fc4b",
+      "base": {
+        "prompt": "Comment appelle-t-on la quantité de produits et de services qu’une somme d’argent permet d’acheter ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "pouvoir d'achat",
+            "le pouvoir d'achat",
+            "pouvoir d achat"
+          ]
+        },
+        "explanation": "C’est le pouvoir d’achat. Il dépend à la fois des revenus et du niveau des prix."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Remplacer la seconde définition du pouvoir d’achat par le phénomène opposé à l’inflation.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel mot désigne une baisse générale et durable des prix, par opposition à une inflation simplement ralentie ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "déflation",
+            "la déflation",
+            "une déflation"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "La déflation. Elle se distingue de la désinflation, qui est un ralentissement de la hausse des prix."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/inflation-et-deflation",
+          "claim": "Distinction déflation et désinflation.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "déflation"
+        ],
+        "reject": [
+          "désinflation",
+          "inflation",
+          "récession"
+        ]
+      }
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "interets-composes",
+      "interaction_slug": "interets-composes-temps-vf",
+      "interaction_id": "834d4f3e-f496-444f-8396-63c5875fc78a",
+      "base": {
+        "prompt": "À taux positif constant, les intérêts composés peuvent faire croître l’épargne plus vite au fil des années.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les intérêts déjà gagnés produisent à leur tour des intérêts lorsque ceux-ci sont capitalisés."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Préciser les hypothèses et le montant annuel, sans promesse de rendement d’un placement réel.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "À taux positif constant, sans retrait ni frais, le montant des intérêts annuels augmente si chaque année les intérêts sont ajoutés au capital.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les intérêts déjà acquis entrent à leur tour dans le calcul : c’est la capitalisation."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.amf-france.org/sites/institutionnel/files/private/2022-01/STIMULER%20LA%20DIVERSIFICATION%20DE%20L%E2%80%99%C3%89PARGNE%20DE%20LONG%20TERME%20EN%20ACTIONS_DECEMBRE%202021_3.pdf",
+          "claim": "Effet de capitalisation des intérêts composés.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Économie",
+      "node_slug": "interets-composes",
+      "interaction_slug": "interets-composes-nom-short",
+      "interaction_id": "ea2736fd-36dc-4b35-8737-9a0f09e4b84b",
+      "base": {
+        "prompt": "Comment appelle-t-on les intérêts qui, une fois ajoutés à l’épargne, produisent eux-mêmes des intérêts ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "intérêts composés",
+            "les intérêts composés",
+            "intérêts capitalisés"
+          ]
+        },
+        "explanation": "Ce sont les intérêts composés : les gains des années précédentes entrent à leur tour dans le calcul."
+      },
+      "origin": "COMPLEMENT_ECONOMIE",
+      "category": "B",
+      "rationale": "Un exemple de composition complète le mécanisme, au lieu d’en répéter le nom.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Dans un exemple sans frais ni impôt, 100 € rapportent 10 % par an, avec capitalisation annuelle. Après deux ans, quel est le capital en euros ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "121",
+            "121 €",
+            "121 euros",
+            "cent vingt et un",
+            "cent vingt et un euros"
+          ],
+          "answer_kind": "number"
+        },
+        "explanation": "121 €. La première année porte le capital à 110 € ; la seconde rapporte 11 €, calculés sur ces 110 €."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.amf-france.org/sites/institutionnel/files/private/2022-01/STIMULER%20LA%20DIVERSIFICATION%20DE%20L%E2%80%99%C3%89PARGNE%20DE%20LONG%20TERME%20EN%20ACTIONS_DECEMBRE%202021_3.pdf",
+          "claim": "Capitalisation ; exemple numérique calculé 100 × 1,1 × 1,1.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "121",
+          "121 euros"
+        ],
+        "reject": [
+          "120",
+          "110",
+          "121 %"
+        ]
+      }
+    }
+  ]
+}

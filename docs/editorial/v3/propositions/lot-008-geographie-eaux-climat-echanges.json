@@ -1,0 +1,2019 @@
+{
+  "schema_version": "v3-editorial-batch-1",
+  "status": "EDITORIAL_DRAFT_NOT_FOR_IMPORT",
+  "source_release": "culture-g-v2-f67f6a8af8591ee4",
+  "entries": [
+    {
+      "domain": "Géographie",
+      "node_slug": "agriculture-intensive-agroecologie",
+      "interaction_slug": "agriculture-intensive-agroecologie-qcm",
+      "interaction_id": "9b3f0c56-06f8-4908-9c2d-39a336ded2ea",
+      "base": {
+        "prompt": "Quelle façon de cultiver cherche à travailler avec les équilibres naturels plutôt qu’à les ignorer ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Agriculture intensive"
+            },
+            {
+              "id": "b",
+              "label": "Monoculture systématique"
+            },
+            {
+              "id": "c",
+              "label": "Artificialisation"
+            },
+            {
+              "id": "d",
+              "label": "Agroécologie"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "d"
+        },
+        "explanation": "L’agroécologie. Elle mobilise les principes de l’écologie tout en tenant compte des agriculteurs et des territoires."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "B",
+      "rationale": "Une démarche identifiable ; remplacer artificialisation par des modes agricoles comparables.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quelle démarche agricole s’appuie sur les interactions entre les cultures, les animaux et leur milieu ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La monoculture sans rotation"
+            },
+            {
+              "id": "b",
+              "label": "La culture hors-sol en milieu contrôlé"
+            },
+            {
+              "id": "c",
+              "label": "L’agroécologie"
+            },
+            {
+              "id": "d",
+              "label": "La spécialisation dans une seule production"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "L’agroécologie. Elle cherche à organiser la production en tenant compte des écosystèmes et des personnes qui en vivent."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.fao.org/agroecology/overview/the-10-elements-of-agroecology/en",
+          "claim": "Interactions écologiques, diversité et valeurs humaines.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Démarches agricoles réelles ; aucune des trois autres ne désigne cette approche globale."
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "agriculture-intensive-agroecologie",
+      "interaction_slug": "agriculture-intensive-agroecologie-vrai-faux",
+      "interaction_id": "5bfe3b4f-8dc9-4223-8e33-275447523fb1",
+      "base": {
+        "prompt": "L’agroécologie ne concerne que les plantes cultivées et ne s’intéresse pas aux conditions sociales.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Elle prend aussi en compte les agriculteurs, l’alimentation et les relations avec les milieux naturels."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "A",
+      "rationale": "Garder la dimension sociale, distincte de la reconnaissance du nom.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "L’agroécologie ne s’intéresse qu’aux plantes, sans prendre en compte les conditions de vie des agriculteurs.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Les dimensions humaines et sociales font aussi partie de cette démarche."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.fao.org/agroecology/overview/the-10-elements-of-agroecology/en",
+          "claim": "Les valeurs humaines et sociales sont un des dix éléments.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "agriculture-intensive-agroecologie",
+      "interaction_slug": "agriculture-intensive-agroecologie-reponse-courte",
+      "interaction_id": "07add8a1-b2f9-4c70-b363-d339fa5aa733",
+      "base": {
+        "prompt": "Comment appelle-t-on la diversité des êtres vivants que l’agroécologie cherche notamment à préserver ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "biodiversité",
+            "la biodiversité",
+            "diversité biologique",
+            "la diversité biologique"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "La biodiversité. Elle comprend les plantes, les animaux, les champignons et les micro-organismes."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "A",
+      "rationale": "Une notion courante illustrée par le vivant agricole plutôt qu’une définition abstraite.",
+      "difficulty_rationale": "Repère connu ou observation quotidienne, sans prérequis.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel mot désigne la diversité des êtres vivants, des abeilles aux micro-organismes du sol ?",
+        "difficulty": 1,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "biodiversité",
+            "la biodiversité",
+            "diversité biologique",
+            "la diversité biologique"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "La biodiversité. Elle concerne aussi bien les organismes visibles que ceux que l’on observe au microscope."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.fao.org/agriculture/crops/thematic-sitemap/theme/spi/scpi-home/managing-ecosystems/biodiversity-and-ecosystem-services/what1/en/",
+          "claim": "Biodiversité : diversité des animaux, plantes et micro-organismes à plusieurs niveaux.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "biodiversité",
+          "diversité biologique"
+        ],
+        "reject": [
+          "biomasse",
+          "monoculture",
+          "fertilité"
+        ]
+      }
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "bassin-versant-exutoire-commun",
+      "interaction_slug": "bassin-versant-exutoire-commun-qcm",
+      "interaction_id": "bb38a2cb-a716-4034-8d7a-170eecc8328d",
+      "base": {
+        "prompt": "Quand plusieurs ruisseaux rejoignent une même rivière, quel territoire forment-ils avec leurs affluents ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Un territoire situé partout à la même altitude"
+            },
+            {
+              "id": "b",
+              "label": "Un territoire drainé vers un même exutoire"
+            },
+            {
+              "id": "c",
+              "label": "Un territoire à l’intérieur d’une même frontière administrative"
+            },
+            {
+              "id": "d",
+              "label": "Un territoire ayant partout le même climat"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Un bassin versant : toute l’eau qui s’écoule à sa surface rejoint un même point de sortie."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "B",
+      "rationale": "Corriger l’ancien décalage entre une demande de nom et quatre descriptions.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Sur une carte, qu’est-ce qui permet de regrouper des terrains dans un même bassin versant ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Ils appartiennent au même département"
+            },
+            {
+              "id": "b",
+              "label": "Leurs eaux de surface rejoignent un même point de sortie"
+            },
+            {
+              "id": "c",
+              "label": "Ils se trouvent tous à la même altitude"
+            },
+            {
+              "id": "d",
+              "label": "Ils reçoivent la même quantité de pluie"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Leurs eaux rejoignent un même point de sortie. Le relief organise cet espace autour d’un réseau de cours d’eau."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.usgs.gov/water-science-school/science/watersheds-and-drainage-basins",
+          "claim": "Définition d’un watershed et exutoire commun.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Frontières, altitude et pluie ne définissent pas un bassin ; seule la destination commune des eaux convient."
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "bassin-versant-exutoire-commun",
+      "interaction_slug": "bassin-versant-exutoire-commun-vf",
+      "interaction_id": "82ce701f-3a46-4393-9e0c-3aa5fbe74473",
+      "base": {
+        "prompt": "Les bassins versants correspondent forcément aux frontières entre départements ou pays.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Leurs limites suivent surtout le relief et le chemin que prend l’eau."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "A",
+      "rationale": "Une assertion affirmative évite le forcément de l’original et explore les limites.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Un bassin versant peut s’étendre sur plusieurs départements ou plusieurs pays.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Ses limites suivent le relief plutôt que les frontières administratives."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.usgs.gov/water-science-school/what-a-huc",
+          "claim": "Les limites naturelles peuvent traverser les frontières politiques.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "bassin-versant-exutoire-commun",
+      "interaction_slug": "bassin-versant-exutoire-commun-short",
+      "interaction_id": "2fe2ff09-0fe8-4e13-8b99-ec657f9b6f87",
+      "base": {
+        "prompt": "Comment appelle-t-on la ligne de relief qui sépare deux bassins versants ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "ligne de partage des eaux",
+            "la ligne de partage des eaux",
+            "partage des eaux",
+            "ligne de crête",
+            "une ligne de crête"
+          ]
+        },
+        "explanation": "La ligne de partage des eaux. La pluie qui tombe de chaque côté peut rejoindre des cours d’eau différents."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "B",
+      "rationale": "Retirer ligne de crête : toute crête locale ne délimite pas les deux bassins considérés ; viser le terme hydrologique.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel nom donne-t-on à la limite qui sépare les eaux s’écoulant vers deux bassins versants différents ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "ligne de partage des eaux",
+            "la ligne de partage des eaux",
+            "partage des eaux"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "La ligne de partage des eaux. De part et d’autre, la pluie peut rejoindre deux réseaux de cours d’eau différents."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.usgs.gov/water-science-school/science/watersheds-and-drainage-basins",
+          "claim": "Drainage divide entre bassins versants.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Ligne de crête retirée des variantes : expression plus générale à discuter lors de la revue humaine."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "ligne de partage des eaux",
+          "partage des eaux"
+        ],
+        "reject": [
+          "frontière administrative",
+          "équateur",
+          "exutoire"
+        ]
+      }
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "ceinture-feu-pacifique",
+      "interaction_slug": "ring-fire-ocean-qcm",
+      "interaction_id": "adf10a4d-aade-4d35-a8c1-ef749466da3e",
+      "base": {
+        "prompt": "Du Japon au Chili, la « ceinture de feu » dessine un vaste arc autour de quel océan ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le Pacifique"
+            },
+            {
+              "id": "b",
+              "label": "L’Atlantique"
+            },
+            {
+              "id": "c",
+              "label": "L’Arctique"
+            },
+            {
+              "id": "d",
+              "label": "L’Indien"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Le Pacifique. Ses bordures concentrent de nombreuses limites de plaques actives."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "A",
+      "rationale": "Conserver un repère mondial imagé avec quatre océans plausibles.",
+      "difficulty_rationale": "Repère connu ou observation quotidienne, sans prérequis.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Du Japon au Chili, la « ceinture de feu » borde quel océan ?",
+        "difficulty": 1,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Le Pacifique"
+            },
+            {
+              "id": "b",
+              "label": "L’Atlantique"
+            },
+            {
+              "id": "c",
+              "label": "L’Arctique"
+            },
+            {
+              "id": "d",
+              "label": "L’Indien"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Le Pacifique. Ses bordures concentrent de nombreuses limites de plaques actives."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.usgs.gov/faqs/what-ring-fire?page=1",
+          "claim": "Activité sismique et volcanique circum-Pacifique.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre océans ; les deux lieux situent le bon bassin."
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "ceinture-feu-pacifique",
+      "interaction_slug": "ring-fire-seismes-volcans-vf",
+      "interaction_id": "29c8bb0d-c994-40a9-b0e1-9485cb8571f0",
+      "base": {
+        "prompt": "Au Japon comme au Chili, la ceinture de feu aide à expliquer la fréquence des séismes et la présence de nombreux volcans.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Les mouvements des plaques, notamment lorsqu’une plaque plonge sous une autre, alimentent cette activité."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "B",
+      "rationale": "Vérifier les deux phénomènes sans refaire reconnaître l’océan.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "La ceinture de feu du Pacifique est une zone particulièrement active pour les séismes comme pour les éruptions.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Elle suit de nombreuses frontières de plaques tectoniques."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.usgs.gov/faqs/what-ring-fire?page=1",
+          "claim": "Zone la plus active au monde pour séismes et volcanisme.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "ceinture-feu-pacifique",
+      "interaction_slug": "ring-fire-processus-short",
+      "interaction_id": "99ef4ba2-f8b6-4c4b-bbb8-5c24c9ccbab1",
+      "base": {
+        "prompt": "Autour du Pacifique, une plaque peut s’enfoncer sous une autre. Quel nom porte ce mouvement ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "subduction",
+            "la subduction"
+          ]
+        },
+        "explanation": "La subduction. Elle peut former une fosse océanique et favoriser séismes et volcanisme."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "C",
+      "rationale": "Garder le mécanisme avancé avec une situation géographique et une description accessible.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Au large du Japon, une plaque tectonique plonge sous une autre. Comment s’appelle ce phénomène ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "subduction",
+            "la subduction"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "La subduction. Ce mouvement peut produire de puissants séismes et alimenter un arc volcanique."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.usgs.gov/special-topics/subduction-zone-science/science/introduction-subduction-zones-amazing-events",
+          "claim": "Une plaque descend sous une autre dans une zone de subduction.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "subduction",
+          "la subduction"
+        ],
+        "reject": [
+          "divergence",
+          "érosion",
+          "collision continentale"
+        ]
+      }
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "circulation-thermohaline-oceanique",
+      "interaction_slug": "circulation-thermohaline-oceanique-qcm",
+      "interaction_id": "7c3feb85-eec5-4638-a0aa-b9c5f2516001",
+      "base": {
+        "prompt": "Pourquoi une eau de mer très froide et salée peut-elle plonger sous une eau moins froide ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Sa densité plus élevée"
+            },
+            {
+              "id": "b",
+              "label": "Sa transparence"
+            },
+            {
+              "id": "c",
+              "label": "Sa faible pression atmosphérique"
+            },
+            {
+              "id": "d",
+              "label": "La présence de marées uniquement"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Parce qu’elle est plus dense. Les différences de densité participent à la circulation des eaux profondes."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "B",
+      "rationale": "Isoler la température et préciser le contexte marin ; éviter une règle universelle sur toute eau.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "À salinité comparable, pourquoi une eau de mer qui refroidit peut-elle s’enfoncer sous une eau plus chaude ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Elle devient plus dense"
+            },
+            {
+              "id": "b",
+              "label": "Elle devient plus transparente"
+            },
+            {
+              "id": "c",
+              "label": "Elle perd tout son sel"
+            },
+            {
+              "id": "d",
+              "label": "Elle cesse de subir la gravité"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Elle devient plus dense. Dans certaines régions, ce refroidissement contribue à la formation d’eaux profondes."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://oceanservice.noaa.gov/facts/conveyor.html",
+          "claim": "L’eau froide et salée est dense et peut plonger.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Transparence et gravité ne changent pas ainsi ; le refroidissement ne supprime pas le sel."
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "circulation-thermohaline-oceanique",
+      "interaction_slug": "circulation-thermohaline-oceanique-vf",
+      "interaction_id": "aed83c86-c78b-4855-9134-194e462bad7a",
+      "base": {
+        "prompt": "La température et la salinité de l’eau peuvent influencer les courants océaniques profonds.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Elles modifient sa densité, ce qui aide certaines masses d’eau à s’enfoncer."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "B",
+      "rationale": "Éviter de réduire le tapis roulant mondial à un moteur unique ; aspect distinct de la densité.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "La grande circulation océanique dépend uniquement de la température et du sel : les vents n’y jouent aucun rôle.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Les différences de densité interviennent en profondeur, tandis que les vents contribuent aussi au mouvement des eaux."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://oceanservice.noaa.gov/facts/conveyor.html",
+          "claim": "Le convoyeur associe circulation thermohaline profonde et courants de surface poussés par les vents.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "circulation-thermohaline-oceanique",
+      "interaction_slug": "circulation-thermohaline-oceanique-short",
+      "interaction_id": "8fdcdc66-c24d-4bd8-87ca-86918c14ef88",
+      "base": {
+        "prompt": "Comment appelle-t-on la circulation océanique profonde liée aux différences de chaleur et de salinité ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "circulation thermohaline",
+            "la circulation thermohaline",
+            "circulation océanique thermohaline"
+          ]
+        },
+        "explanation": "La circulation thermohaline. Ce terme associe les idées de température et de sel."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "C",
+      "rationale": "Conserver la notion exigeante en éclairant son nom ; ne pas demander de répéter la circulation déjà nommée.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Dans « circulation thermohaline », quelle propriété de l’eau est désignée par la partie « haline » ?",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "salinité",
+            "la salinité",
+            "teneur en sel",
+            "la teneur en sel",
+            "concentration en sel",
+            "la concentration en sel"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "La salinité, c’est-à-dire la teneur en sel. Elle intervient, avec la température, dans la densité de l’eau de mer."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://oceanservice.noaa.gov/facts/conveyor.html",
+          "claim": "Thermo signifie température et haline salinité.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "salinité",
+          "teneur en sel",
+          "concentration en sel"
+        ],
+        "reject": [
+          "température",
+          "pression",
+          "densité"
+        ]
+      }
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "climat-meteo-difference",
+      "interaction_slug": "climat-meteo-difference-vrai-faux",
+      "interaction_id": "855aa120-decf-449f-bc3f-bbca037322c3",
+      "base": {
+        "prompt": "Une seule journée froide suffit à prouver que la Terre ne se réchauffe pas sur plusieurs décennies.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. La météo d’un jour ne permet pas de conclure sur l’évolution du climat à long terme."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "A",
+      "rationale": "Une confusion quotidienne pertinente ; préciser les échelles spatiale et temporelle.",
+      "difficulty_rationale": "Repère connu ou observation quotidienne, sans prérequis.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Une journée très froide suffit à montrer que le climat mondial ne se réchauffe pas.",
+        "difficulty": 1,
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Un événement météorologique local ne permet pas de conclure sur une tendance mondiale à long terme."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://meteofrance.com/actualites/de-nouvelles-normales-pour-qualifier-le-climat-en-france",
+          "claim": "Distinction entre fluctuations quotidiennes et moyennes climatiques.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "climat-meteo-difference",
+      "interaction_slug": "climat-meteo-difference-reponse-courte",
+      "interaction_id": "ba0ea0bc-b7ef-41f4-8ec4-96a5c9cddb35",
+      "base": {
+        "prompt": "Sur combien d’années calcule-t-on généralement les normales climatiques utilisées par les météorologues ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "30",
+            "30 ans",
+            "trente",
+            "trente ans",
+            "30 années"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Sur 30 ans. Cette durée permet de comparer des tendances plutôt que des événements isolés."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "A",
+      "rationale": "Conserver un nombre utile ; accepter chiffres et lettres sans imposer une unité.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Sur combien d’années s’étend la période de référence habituelle des normales climatiques ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "30",
+            "30 ans",
+            "trente",
+            "trente ans",
+            "30 années",
+            "trente années"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "30 ans. Ces moyennes servent de repères pour comparer les conditions météorologiques."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://meteofrance.com/actualites/de-nouvelles-normales-pour-qualifier-le-climat-en-france",
+          "claim": "Normales calculées sur une période de trente ans.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "30",
+          "trente",
+          "30 ans"
+        ],
+        "reject": [
+          "3",
+          "10",
+          "100"
+        ]
+      }
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "conteneurisation-commerce-mondial",
+      "interaction_slug": "conteneurisation-commerce-mondial-qcm",
+      "interaction_id": "a6bee398-3af1-448d-af95-d94890944d6e",
+      "base": {
+        "prompt": "Comment transporte-t-on une même cargaison par bateau, train et camion sans devoir tout déballer à chaque étape ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Délocalisation"
+            },
+            {
+              "id": "b",
+              "label": "Conteneurisation"
+            },
+            {
+              "id": "c",
+              "label": "Urbanisation"
+            },
+            {
+              "id": "d",
+              "label": "Déforestation"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Grâce aux conteneurs standardisés. Leur format facilite le chargement et les changements de transport."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "B",
+      "rationale": "Remplacer les trois distracteurs sans rapport ; nom concret avant vocabulaire abstrait.",
+      "difficulty_rationale": "Repère connu ou observation quotidienne, sans prérequis.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quelle boîte de transport standardisée peut passer d’un navire à un train puis à un camion ?",
+        "difficulty": 1,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Une péniche"
+            },
+            {
+              "id": "b",
+              "label": "Un oléoduc"
+            },
+            {
+              "id": "c",
+              "label": "Un conteneur"
+            },
+            {
+              "id": "d",
+              "label": "Une palette sans emballage"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "c"
+        },
+        "explanation": "Un conteneur. Ses dimensions standardisées facilitent son transfert entre plusieurs moyens de transport."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://unece.org/sites/default/files/2021-12/Glossary_for_Transport_Statistics_EN_FINAL_WEB2_1.pdf",
+          "claim": "Un conteneur est une boîte de transport conçue pour le fret et la manutention.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Tous liés au fret ; seule une boîte standardisée correspond au conteneur."
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "conteneurisation-commerce-mondial",
+      "interaction_slug": "conteneurisation-commerce-mondial-vrai-faux",
+      "interaction_id": "3dff33c4-e467-45de-a1df-827409285803",
+      "base": {
+        "prompt": "Pour passer d’un navire à un camion, il faut toujours ouvrir un conteneur et vider sa marchandise.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Un conteneur peut rester fermé pendant les transferts, sauf contrôle ou nécessité particulière."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "B",
+      "rationale": "Ne pas répéter le déballage du QCM initial ; comprendre la compatibilité entre modes.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Un conteneur est réservé au transport maritime : il ne peut pas voyager par voie ferrée.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Il peut passer entre bateau, train et camion sans que son contenu soit déchargé à chaque transfert."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://unece.org/DAM/trans/wp24/documents/wp24-00-1e.pdf",
+          "claim": "Transport intermodal utilisant une même unité de chargement.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "conteneurisation-commerce-mondial",
+      "interaction_slug": "conteneurisation-commerce-mondial-reponse-courte",
+      "interaction_id": "51da7b49-ba51-4bce-ad92-ce9d365fca83",
+      "base": {
+        "prompt": "Comment appelle-t-on le transport de marchandises passant du bateau au train ou au camion dans le même conteneur ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "transport intermodal",
+            "le transport intermodal",
+            "intermodalité",
+            "l’intermodalité"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Le transport intermodal. Le conteneur change de véhicule, mais les produits restent à l’intérieur."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "C",
+      "rationale": "Distinguer le terme précis de multimodal, qui ne garantit pas la même unité ; garder cette notion au niveau 3.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel terme précis désigne un transport qui change de mode en gardant les marchandises dans la même unité de chargement ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "transport intermodal",
+            "le transport intermodal",
+            "intermodalité",
+            "l’intermodalité",
+            "intermodal"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Le transport intermodal. Il combine plusieurs modes sans manutentionner les marchandises elles-mêmes lors du changement."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://unece.org/DAM/trans/wp24/documents/wp24-00-1e.pdf",
+          "claim": "Définition 1.1 du transport intermodal, distincte de multimodal 1.0.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "PDF complet inaccessible ; définition vérifiée dans l’extrait indexé. Revoir la distinction intermodal/multimodal en bêta."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "transport intermodal",
+          "intermodalité",
+          "intermodal"
+        ],
+        "reject": [
+          "transport multimodal",
+          "cabotage",
+          "délocalisation"
+        ]
+      }
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "courants-marins-thermohaline",
+      "interaction_slug": "courants-marins-thermohaline-qcm",
+      "interaction_id": "6380d1f4-4e10-459a-a440-a9c05cdd34b2",
+      "base": {
+        "prompt": "Comment appelle-t-on un immense mouvement circulaire de courants à la surface des océans ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Gyre océanique"
+            },
+            {
+              "id": "b",
+              "label": "Bassin versant"
+            },
+            {
+              "id": "c",
+              "label": "Dorsale océanique"
+            },
+            {
+              "id": "d",
+              "label": "Marée de vive-eau"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Un gyre océanique. Plusieurs grands gyres parcourent les bassins de l’Atlantique, du Pacifique et de l’océan Indien."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "C",
+      "rationale": "Le titre V2 vise déjà les gyres malgré son slug ; conserver ce sujet distinct de la circulation profonde.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Quel nom porte un vaste système de courants qui tournent dans un bassin océanique ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Un gyre"
+            },
+            {
+              "id": "b",
+              "label": "Une marée"
+            },
+            {
+              "id": "c",
+              "label": "Une houle"
+            },
+            {
+              "id": "d",
+              "label": "Un tsunami"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Un gyre. Ce nom désigne une grande circulation tournante, et non une vague isolée."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://oceanservice.noaa.gov/facts/gyre.html",
+          "claim": "Définition d’un gyre comme système de courants tournants.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Quatre mouvements océaniques connus ; marée, houle et tsunami ne sont pas des systèmes de courants tournants."
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "courants-marins-thermohaline",
+      "interaction_slug": "courants-marins-thermohaline-vrai-faux",
+      "interaction_id": "962fd0f2-8a23-4967-a63d-9c8bb44da70a",
+      "base": {
+        "prompt": "Les grands courants tournants de surface sont uniquement dus à l’eau froide et salée qui plonge en profondeur.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Les vents et la rotation de la Terre jouent un rôle majeur dans la circulation de surface."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "B",
+      "rationale": "Remplacer la répétition du rôle des vents par une idée reçue liée aux déchets.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "Un gyre océanique désigne forcément une île compacte de déchets sur laquelle on pourrait marcher.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Un gyre est un système de courants ; des débris peuvent s’y concentrer, sans former une île solide."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://oceanservice.noaa.gov/facts/gyre.html",
+          "claim": "Usage impropre de gyre pour les concentrations de débris ; l’absence de sol compact doit être documentée.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        },
+        {
+          "url": "https://marinedebris.noaa.gov/discover-marine-debris/garbage-patches",
+          "claim": "Les déchets dispersés ne forment pas des îles solides ; on peut traverser la zone sans en voir.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Revue humaine et calibration bêta requises."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "courants-marins-thermohaline",
+      "interaction_slug": "courants-marins-thermohaline-reponse-courte",
+      "interaction_id": "8eaf7c12-59f0-4722-83e6-183b313703dc",
+      "base": {
+        "prompt": "Quel phénomène atmosphérique met directement en mouvement de nombreux courants marins de surface ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "vent",
+            "le vent",
+            "vents",
+            "les vents"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Le vent. Il pousse les eaux superficielles et contribue à l’organisation des grands courants."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "A",
+      "rationale": "Garder une cause physique quotidienne, distincte du nom gyre et des débris.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel mouvement de l’air pousse directement l’eau et alimente de nombreux courants de surface ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "vent",
+            "le vent",
+            "vents",
+            "les vents"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Le vent. En entraînant l’eau de surface, il contribue aux grands courants océaniques."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.noaa.gov/education/resource-collections/ocean-coasts/ocean-currents",
+          "claim": "Les systèmes de vents entraînent les courants de surface.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "vent",
+          "les vents"
+        ],
+        "reject": [
+          "salinité",
+          "gravité",
+          "marée"
+        ]
+      }
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "desertification-causes-consequences",
+      "interaction_slug": "desertification-causes-consequences-qcm",
+      "interaction_id": "3a6a255d-f7a2-4891-a2f8-3f2233872336",
+      "base": {
+        "prompt": "Que signifie la désertification dans les régions sèches de la planète ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Désertification"
+            },
+            {
+              "id": "b",
+              "label": "Urbanisation"
+            },
+            {
+              "id": "c",
+              "label": "Glaciation"
+            },
+            {
+              "id": "d",
+              "label": "Reforestation"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "La dégradation des terres, sous l’effet de facteurs climatiques et humains. Ce n’est pas seulement l’avancée du sable."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "B",
+      "rationale": "Réparer le QCM circulaire : la réponse ne doit pas être le mot déjà donné dans la question.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Que désigne la désertification, au sens de la convention des Nations unies ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "La dégradation des terres dans les régions sèches"
+            },
+            {
+              "id": "b",
+              "label": "La formation de tous les déserts depuis leur origine"
+            },
+            {
+              "id": "c",
+              "label": "La baisse des températures dans les régions polaires"
+            },
+            {
+              "id": "d",
+              "label": "Le remplacement des cultures par des constructions"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "La dégradation des terres dans les régions sèches. Des facteurs climatiques et des activités humaines peuvent y contribuer."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.unccd.int/article-1-use-terms",
+          "claim": "Article 1 : dégradation en zones arides, semi-arides et subhumides sèches.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Définition actuelle, formation naturelle des déserts, refroidissement et artificialisation sont distingués."
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "desertification-causes-consequences",
+      "interaction_slug": "desertification-causes-consequences-vrai-faux",
+      "interaction_id": "1a2cfbd8-3d95-487b-8912-0a6d1e2d7300",
+      "base": {
+        "prompt": "La désertification se résume à l’avancée naturelle des dunes sur les terres cultivées.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Elle peut aussi toucher les sols et la végétation sans progression visible d’un désert de sable."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "A",
+      "rationale": "Conserver la distinction avec l’avancée du sable en formulation affirmative.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "La désertification peut dégrader les sols sans qu’un front de dunes avance sur le paysage.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Elle ne se réduit pas à l’expansion d’un désert de sable : la perte de végétation ou de productivité compte aussi."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.unccd.int/unccd-faq",
+          "claim": "La désertification n’est pas l’expansion naturelle des déserts.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "desertification-causes-consequences",
+      "interaction_slug": "desertification-causes-consequences-reponse-courte",
+      "interaction_id": "d4a1f22e-e973-4d8d-a0ac-4636285f91a1",
+      "base": {
+        "prompt": "Dans quels milieux climatiques la désertification peut-elle se produire ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "zones sèches",
+            "les zones sèches",
+            "régions sèches",
+            "les régions sèches",
+            "zones arides",
+            "régions arides",
+            "zones semi-arides",
+            "zones arides et semi-arides"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Dans les régions sèches, notamment arides et semi-arides."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "B",
+      "rationale": "Éviter une liste de milieux incomplète qui refusait subhumide sec ; distinguer aléa et dégradation.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel mot désigne une période où les précipitations restent nettement inférieures à la normale ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "sécheresse",
+            "la sécheresse",
+            "une sécheresse"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Une sécheresse. Elle peut contribuer à la dégradation des terres, mais ne se confond pas avec la désertification."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://www.unccd.int/article-1-use-terms",
+          "claim": "Article 1 : sécheresse définie par des précipitations significativement inférieures aux valeurs normales.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "sécheresse",
+          "une sécheresse"
+        ],
+        "reject": [
+          "désertification",
+          "aridité",
+          "canicule"
+        ]
+      }
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "dorsale-medio-atlantique-divergence-plaques",
+      "interaction_slug": "dorsale-medio-atlantique-divergence-plaques-qcm",
+      "interaction_id": "4a19fb64-abf7-4074-9baa-70668ea6c2a4",
+      "base": {
+        "prompt": "Au milieu de l’Atlantique, les plaques tectoniques de chaque côté de la dorsale font-elles route l’une vers l’autre ou s’éloignent-elles ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Elles se rapprochent"
+            },
+            {
+              "id": "b",
+              "label": "Elles s’écartent"
+            },
+            {
+              "id": "c",
+              "label": "Elles restent immobiles"
+            },
+            {
+              "id": "d",
+              "label": "Elles coulissent sans s’écarter"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Elles s’écartent. De la nouvelle croûte océanique se forme progressivement à cette frontière."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "B",
+      "rationale": "Une seule demande dans l’énoncé et quatre mouvements comparables.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Au niveau de la dorsale médio-atlantique, quel mouvement permet de créer de la nouvelle croûte océanique ?",
+        "difficulty": 2,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Les plaques se rapprochent"
+            },
+            {
+              "id": "b",
+              "label": "Les plaques s’écartent"
+            },
+            {
+              "id": "c",
+              "label": "Les plaques restent immobiles"
+            },
+            {
+              "id": "d",
+              "label": "Les plaques coulissent seulement côte à côte"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "b"
+        },
+        "explanation": "Les plaques s’écartent. Du magma remonte et forme de la croûte à cette frontière divergente."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://pubs.usgs.gov/gip/dynamic/ridge.html",
+          "claim": "Dorsale décrite comme une frontière divergente.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Convergence, immobilité, coulissage et divergence ; une seule réponse correspond à la dorsale."
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "dorsale-medio-atlantique-divergence-plaques",
+      "interaction_slug": "dorsale-medio-atlantique-divergence-plaques-vf",
+      "interaction_id": "def55414-16c5-4089-bd64-5b0d2d20c799",
+      "base": {
+        "prompt": "La dorsale médio-atlantique se trouve presque entièrement à l’air libre, au-dessus de la mer.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Elle est principalement sous l’océan ; l’Islande est l’un de ses rares segments émergés."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "B",
+      "rationale": "Ne pas donner Islande dans la correction juste avant la réponse courte ; éviter la quasi-totalité à l’air libre trop facile.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "La dorsale médio-atlantique est principalement une chaîne de reliefs sous-marins.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Certains segments émergent, mais l’essentiel se trouve sous l’Atlantique."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://pubs.usgs.gov/gip/dynamic/ridge.html",
+          "claim": "La dorsale parcourt le fond de l’Atlantique.",
+          "access": "EXTRAIT_RECHERCHE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Accès complet USGS refusé ; confirmer la description des portions émergées avec une seconde source accessible."
+      ],
+      "status": "A_ARBITRER"
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "dorsale-medio-atlantique-divergence-plaques",
+      "interaction_slug": "dorsale-medio-atlantique-divergence-plaques-short",
+      "interaction_id": "732d4cc4-7103-4866-93a4-fb22ec79a950",
+      "base": {
+        "prompt": "Quel pays insulaire de l’Atlantique Nord se trouve directement sur cette dorsale ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Islande",
+            "l’Islande",
+            "en Islande"
+          ]
+        },
+        "explanation": "L’Islande. Sa position explique une partie de son activité volcanique et sismique."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "A",
+      "rationale": "Garder un lieu culturel concret ; ne pas attribuer tout le volcanisme à la dorsale seule.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel pays insulaire de l’Atlantique Nord est traversé par la dorsale médio-atlantique ?",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Islande",
+            "l’Islande",
+            "en Islande"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "L’Islande. La dorsale y est visible à terre, dans une région de forte activité volcanique."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://science.nasa.gov/earth/earth-observatory/a-volcanic-potpourri-146278/",
+          "claim": "La dorsale médio-atlantique peut être explorée à terre en Islande ; volcanisme de dorsale et de point chaud.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Ne pas attribuer le volcanisme islandais uniquement à la divergence : un point chaud intervient également."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "Islande",
+          "l’Islande"
+        ],
+        "reject": [
+          "Irlande",
+          "Groenland",
+          "Royaume-Uni"
+        ]
+      }
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "effet-coriolis-hemispheres",
+      "interaction_slug": "effet-coriolis-hemispheres-vrai-faux",
+      "interaction_id": "0d0e246c-38d3-434f-acb0-56043a5309b4",
+      "base": {
+        "prompt": "L’effet de Coriolis dévie les vents du même côté dans l’hémisphère Nord et dans l’hémisphère Sud.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. La déviation se fait vers la droite dans le Nord et vers la gauche dans le Sud."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "B",
+      "rationale": "Préciser le référentiel du côté et la grande échelle, sans généraliser aux petits tourbillons.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "À grande échelle, l’effet de Coriolis dévie les vents vers la droite dans le Nord et vers la gauche dans le Sud.",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "value": true
+        },
+        "explanation": "Vrai. Il résulte de la rotation de la Terre ; les directions sont données par rapport au déplacement de l’air."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.noaa.gov/jetstream/synoptic/origin-of-wind",
+          "claim": "Déviation droite/gauche par hémisphère liée à la rotation terrestre.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "effet-coriolis-hemispheres",
+      "interaction_slug": "effet-coriolis-hemispheres-reponse-courte",
+      "interaction_id": "7da09121-9fcb-483c-84b0-23de7b2aa2bd",
+      "base": {
+        "prompt": "Dans l’hémisphère Nord, vers quel côté les grands mouvements d’air sont-ils déviés par l’effet de Coriolis ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "droite",
+            "à droite",
+            "vers la droite",
+            "la droite"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "Vers la droite. Cette déviation joue un rôle dans la circulation atmosphérique."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "C",
+      "rationale": "Remplacer la répétition de droite par la cause physique ; distinguer rotation et révolution.",
+      "difficulty_rationale": "Mécanisme ou distinction à comprendre au-delà de la reconnaissance d’un nom.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quel mouvement de la Terre est à l’origine de l’effet de Coriolis observé dans les vents ?",
+        "difficulty": 4,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "rotation",
+            "la rotation",
+            "rotation terrestre",
+            "la rotation terrestre",
+            "rotation de la Terre",
+            "la rotation de la Terre",
+            "rotation sur elle-même",
+            "la rotation sur elle-même"
+          ],
+          "answer_kind": "term"
+        },
+        "explanation": "La rotation de la Terre sur elle-même. Dans ce repère tournant, la trajectoire de l’air apparaît déviée."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://www.noaa.gov/jetstream/synoptic/origin-of-wind",
+          "claim": "La rotation terrestre produit l’effet de Coriolis.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "rotation",
+          "rotation de la Terre",
+          "rotation sur elle-même"
+        ],
+        "reject": [
+          "révolution",
+          "translation",
+          "gravitation"
+        ]
+      }
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "el-nino-couplage-ocean-atmosphere",
+      "interaction_slug": "el-nino-couplage-ocean-atmosphere-qcm",
+      "interaction_id": "b5b54211-1739-4d1e-99be-e5764fccdf15",
+      "base": {
+        "prompt": "Pourquoi El Niño peut-il modifier la météo dans plusieurs régions du monde ?",
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Une interaction entre températures océaniques et circulation atmosphérique"
+            },
+            {
+              "id": "b",
+              "label": "Une éruption volcanique sous-marine annuelle"
+            },
+            {
+              "id": "c",
+              "label": "Un déplacement permanent de l’équateur"
+            },
+            {
+              "id": "d",
+              "label": "Une variation de l’orbite terrestre chaque saison"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Parce qu’il s’accompagne de changements dans la température de l’océan Pacifique et dans les vents qui le surplombent."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "C",
+      "rationale": "Passer du terme technique couplage à un phénomène observable, sans confondre tout le Pacifique avec sa zone équatoriale.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "qcm",
+        "prompt": "Pendant un épisode El Niño, quel changement touche le Pacifique équatorial central et oriental ?",
+        "difficulty": 3,
+        "public_payload": {
+          "options": [
+            {
+              "id": "a",
+              "label": "Ses eaux de surface sont plus chaudes que la normale"
+            },
+            {
+              "id": "b",
+              "label": "Il se refroidit jusqu’à geler chaque hiver"
+            },
+            {
+              "id": "c",
+              "label": "Il perd définitivement ses courants marins"
+            },
+            {
+              "id": "d",
+              "label": "Ses eaux deviennent douces sous l’effet des pluies"
+            }
+          ]
+        },
+        "solution_payload": {
+          "correct_option_id": "a"
+        },
+        "explanation": "Les eaux de surface sont plus chaudes que la normale. Le phénomène s’accompagne de changements des vents tropicaux."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://oceanservice.noaa.gov/facts/ninonina.html",
+          "claim": "Réchauffement du Pacifique équatorial et affaiblissement des alizés.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "distractor_review": "Une anomalie relative de température ; les autres propositions exagèrent des changements physiques impossibles à cette échelle."
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "el-nino-couplage-ocean-atmosphere",
+      "interaction_slug": "el-nino-couplage-ocean-atmosphere-vf",
+      "interaction_id": "f2df0d63-aae2-42b5-a12e-827e350fa85a",
+      "base": {
+        "prompt": "El Niño provoque exactement les mêmes sécheresses et pluies dans tous les pays.",
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Ses effets varient beaucoup selon les régions et les saisons."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "A",
+      "rationale": "Conserver la variabilité géographique sans présenter chaque effet comme certain.",
+      "difficulty_rationale": "Curiosité accessible, un fait moins familier ou une comparaison simple.",
+      "proposed": {
+        "type": "true_false",
+        "prompt": "El Niño provoque partout les mêmes changements de pluie et de température.",
+        "difficulty": 2,
+        "public_payload": {},
+        "solution_payload": {
+          "value": false
+        },
+        "explanation": "Faux. Ses effets varient selon les régions et les saisons ; certaines zones deviennent plus sèches, d’autres plus humides."
+      },
+      "changes": {
+        "type": false,
+        "solution": false,
+        "difficulty": true
+      },
+      "sources": [
+        {
+          "url": "https://oceanservice.noaa.gov/facts/ninonina.html",
+          "claim": "Effets différents selon régions et saisons.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER"
+    },
+    {
+      "domain": "Géographie",
+      "node_slug": "el-nino-couplage-ocean-atmosphere",
+      "interaction_slug": "el-nino-couplage-ocean-atmosphere-short",
+      "interaction_id": "f0081607-f40d-496a-b1ea-87f67891e497",
+      "base": {
+        "prompt": "Dans quel océan prend naissance le phénomène El Niño ?",
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "Pacifique",
+            "le Pacifique",
+            "océan Pacifique",
+            "l’océan Pacifique",
+            "dans le Pacifique"
+          ]
+        },
+        "explanation": "Dans le Pacifique équatorial. Ses variations peuvent influencer la météo bien au-delà de cette région."
+      },
+      "origin": "COMPLEMENT_GEOGRAPHIE",
+      "category": "B",
+      "rationale": "Éviter de redemander le Pacifique déjà fourni ; faire découvrir la phase froide.",
+      "difficulty_rationale": "Connaissance du domaine nécessaire, énoncé autonome.",
+      "proposed": {
+        "type": "short_answer",
+        "prompt": "Quelle phase opposée à El Niño se caractérise par un refroidissement du Pacifique équatorial central et oriental ?",
+        "difficulty": 3,
+        "public_payload": {},
+        "solution_payload": {
+          "accepted_answers": [
+            "La Niña",
+            "La Nina",
+            "Niña",
+            "Nina"
+          ],
+          "answer_kind": "name"
+        },
+        "explanation": "La Niña. Ces phases appartiennent à une même oscillation océan-atmosphère, séparées aussi par des périodes neutres."
+      },
+      "changes": {
+        "type": false,
+        "solution": true,
+        "difficulty": false
+      },
+      "sources": [
+        {
+          "url": "https://oceanservice.noaa.gov/facts/ninonina.html",
+          "claim": "La Niña : phase froide opposée à El Niño.",
+          "access": "PAGE_CONSULTEE",
+          "checked_at": "2026-10-14"
+        }
+      ],
+      "risks": [
+        "Validation humaine V3 et difficulté ressentie en bêta encore nécessaires."
+      ],
+      "status": "A_VALIDER",
+      "grading_examples": {
+        "accept": [
+          "La Niña",
+          "La Nina",
+          "Nina"
+        ],
+        "reject": [
+          "El Niño",
+          "mousson",
+          "Gulf Stream"
+        ]
+      }
+    }
+  ]
+}

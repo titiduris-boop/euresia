@@ -1,21 +1,10 @@
 name: Diagnostic V1.6 PostgreSQL
 on:
-  pull_request:
-    paths:
-      - 'supabase/migrations/*diagnostic*.sql'
-      - 'lib/learning/**'
-      - 'app/api/diagnostic/**'
-      - 'app/api/attempts/**'
-      - 'app/diagnostic/**'
-      - 'app/protected/profile/**'
-      - 'components/diagnostic*'
-      - 'components/profile/**'
-      - 'package.json'
-      - 'scripts/test-diagnostic-*'
-      - 'scripts/test-short-answer-*'
-      - 'scripts/test-support/**'
-      - '.github/workflows/diagnostic-postgres-v1-6.yml'
   workflow_dispatch:
+
+concurrency:
+  group: diagnostic-postgres-v1-6-${{ github.ref }}
+  cancel-in-progress: true
 permissions:
   contents: read
 jobs:

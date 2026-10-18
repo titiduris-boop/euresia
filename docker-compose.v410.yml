@@ -1,0 +1,21 @@
+# Disposable isolated PostgreSQL. No production access, no published ports.
+services:
+  postgres:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: euresia_lab
+      POSTGRES_PASSWORD: ${EURESIA_V410_DB_PASSWORD:?Password is set by local QA runner}
+      POSTGRES_DB: euresia_v496_sandbox
+      PGDATA: /var/lib/postgresql/data/pgdata
+    tmpfs:
+      - /var/lib/postgresql/data:rw,size=512m
+    networks:
+      - v410_isolated
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U euresia_lab -d euresia_v496_sandbox"]
+      interval: 2s
+      timeout: 3s
+      retries: 25
+networks:
+  v410_isolated:
+    internal: true
