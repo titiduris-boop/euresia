@@ -763,3 +763,53 @@
 @media (prefers-reduced-motion:reduce) {
   .brain-domain-link-v11 { transition: none; }
 }
+
+/* UX V1.1.1: restore the central brain with seven direct-link cards orbiting it. */
+@layer components {
+  .brain-orbit-v11 {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 10px;
+  }
+  .brain-orbit-center-v11 {
+    grid-column: 1 / -1;
+    justify-self: center;
+    align-self: center;
+    width: min(100%, 176px);
+  }
+  .brain-orbit-center-v11 .brain-visual-v2 { width: 100%; max-width: none; }
+  .brain-domain-link-v11[data-orbit="bottom"] {
+    grid-column: 1 / -1;
+    width: min(100%, 350px);
+    justify-self: center;
+  }
+  @media (min-width: 640px) and (max-width: 1023px) {
+    .brain-orbit-v11 { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .brain-orbit-center-v11 { width: min(100%, 200px); }
+    .brain-domain-link-v11[data-orbit="bottom"] { grid-column: 2; width: 100%; }
+  }
+  @media (min-width: 1024px) {
+    .brain-orbit-v11 {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr) minmax(0, 1fr);
+      grid-template-rows: repeat(3, minmax(126px, auto)) auto;
+      gap: 14px 16px;
+    }
+    .brain-orbit-center-v11 {
+      grid-column: 2;
+      grid-row: 1 / span 3;
+      width: min(100%, 400px);
+    }
+    .brain-domain-link-v11[data-orbit="left-top"] { grid-column: 1; grid-row: 1; }
+    .brain-domain-link-v11[data-orbit="left-middle"] { grid-column: 1; grid-row: 2; }
+    .brain-domain-link-v11[data-orbit="left-bottom"] { grid-column: 1; grid-row: 3; }
+    .brain-domain-link-v11[data-orbit="right-top"] { grid-column: 3; grid-row: 1; }
+    .brain-domain-link-v11[data-orbit="right-middle"] { grid-column: 3; grid-row: 2; }
+    .brain-domain-link-v11[data-orbit="right-bottom"] { grid-column: 3; grid-row: 3; }
+    .brain-domain-link-v11[data-orbit="bottom"] {
+      grid-column: 2;
+      grid-row: 4;
+      width: 100%;
+    }
+  }
+}

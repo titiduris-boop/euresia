@@ -40,7 +40,13 @@ for(const domain of domains){
 }
 assert.match(html,/Explore tes forces dans les 7 domaines/);
 assert.match(html,/Explorer mes savoirs/);
-assert.match(html,/max-w-\[152px\]/);
+assert.match(html,/class="brain-orbit-v11"/);
+assert.match(html,/class="brain-orbit-center-v11"/);
+assert.match(html,/sizes="\(min-width: 1024px\) 400px/);
+for (const slot of ["left-top","left-middle","left-bottom","right-top","right-middle","right-bottom","bottom"]) {
+  assert.ok(html.includes(`data-orbit="${slot}"`),`Expected positioned domain ${slot}`);
+}
+assert.equal((html.match(/data-orbit=/g)??[]).length,7,"Exactly seven navigable cards around the brain");
 assert.doesNotMatch(html,/<dialog|Tout afficher|Explorer ce domaine|aria-haspopup="dialog"|brain-domain-dialog/);
 assert.doesNotMatch(html,/🧠|mastery|confidence/i);
 assert.match(readFileSync("app/protected/brain/page.tsx","utf8"),/presentBrainDomains/);
@@ -51,6 +57,9 @@ for(const name of ["brain-overview","brain-domain-overview","brain-visual-v2","b
 }
 const css=readFileSync("app/globals.css","utf8");
 assert.match(css,/\.brain-domain-link-v11/);
+assert.match(css,/\.brain-orbit-center-v11\s*\{\s*grid-column:\s*2;\s*grid-row:\s*1 \/ span 3;/);
+assert.match(css,/\.brain-domain-link-v11\[data-orbit="bottom"\]\s*\{\s*grid-column:\s*2;/);
+assert.match(css,/@media \(min-width: 640px\) and \(max-width: 1023px\)/);
 assert.match(css,/\.brain-visual-v2 \{ position: relative; aspect-ratio: 1/);
 assert.match(css,/prefers-reduced-motion/);
 console.log("PASS Brain UX V1.1: compact visual, seven accessible direct domain links, no redundant modal, protected domain pages and assets");

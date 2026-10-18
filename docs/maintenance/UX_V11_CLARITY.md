@@ -8,3 +8,10 @@ Branche `feat/ux-v11-clarity-home-brain-knowledge` construite sur V4.15 `2cb4cf9
 - Savoirs : filtres par état et par domaine cumulables par paramètres d'URL, domaines déduits des connaissances effectivement découvertes, état et date de rappel explicitement distingués. Aucun moteur de maîtrise modifié.
 - Tests statiques `scripts/test-ux-v11-clarity.mts` intégrés au prebuild. Les tests de référence Accueil, Cerveau et Savoirs ont été adaptés aux nouvelles interactions et exécutés dans le prebuild Vercel, en conservant la vérification des règles métier.
 - Production en cours initialement `457eff1` (V0.1). Aucun déploiement en production n'est autorisé par ce simple chantier UX. Prévisualisation via Vercel après build READY.
+
+## Ajustement V1.1.1 : disposition du cerveau (retour joueur)
+
+- Sur écran large, le cerveau coloré est à nouveau **au centre**, avec 3 cartes domaines à gauche, 3 à droite et Sport sous le cerveau, comme dans la version antérieure.
+- Sur mobile/tablette, le cerveau reste compact au-dessus des cartes afin d'éviter les colonnes trop étroites.
+- Les 7 cartes demeurent des liens directs : pas de modale, de clic inactif ou de changement des scores et données.
+- Tests SSR et CSS renforcés pour figer la grille centrale et la navigation au clavier.
