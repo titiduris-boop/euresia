@@ -82,7 +82,8 @@ const suites = [
 ];
 // Validate the SQL-focused release harness JavaScript syntax without Docker.
  // Integration SQL and concurrency assertions still run on isolated PostgreSQL only.
-for (const file of ["scripts/qa-v415-release-local.mjs","scripts/test-content-versions-postgres-v2.mjs","scripts/test-diagnostic-postgres-v1-6.mjs","scripts/test-daily-challenge-postgres-v1.mjs","scripts/test-duels-postgres-v1.mjs","scripts/test-reward-events-postgres-v1.mjs","scripts/test-auth-public-identity-postgres-v1.mjs","scripts/test-friends-postgres-v1.mjs","scripts/test-weekly-leagues-postgres-v1.mjs","scripts/test-rc1-mission-postgres-v1.mjs"]) {
+for (const file of ["scripts/qa-v415-release-local.mjs",
+ "scripts/verify-v415-backup-local.mjs","scripts/test-content-versions-postgres-v2.mjs","scripts/test-diagnostic-postgres-v1-6.mjs","scripts/test-daily-challenge-postgres-v1.mjs","scripts/test-duels-postgres-v1.mjs","scripts/test-reward-events-postgres-v1.mjs","scripts/test-auth-public-identity-postgres-v1.mjs","scripts/test-friends-postgres-v1.mjs","scripts/test-weekly-leagues-postgres-v1.mjs","scripts/test-rc1-mission-postgres-v1.mjs"]) {
   const check = spawnSync(process.execPath, ["--check", file], {cwd:process.cwd(),stdio:"inherit",timeout:15000});
   if(check.error || check.status!==0) {
     console.error("FAIL FREE-CI JS syntax",file,check.error?.message ?? check.status);
