@@ -87,9 +87,15 @@ try{
  // Local Supabase ALREADY provides its managed roles. Do not replay privileged
  // session settings into a managed database; verify the roles exist instead.
  const rolesDump=readFileSync(join(backup,"roles.sql"),"utf8");
- if(/^\s*(?!--)\s*(?:CREATE|ALTER|DROP)\s+(?:ROLE|USER)\b/im.test(rolesDump) ||
-    /^\s*(?!--)\s*GRANT\s+\S+\s+TO\s+\S+/im.test(rolesDump))
-   throw Error("roles.sql includes custom role definitions/grants; cannot skip restoring it.");
+ // Permit Supabase's standard CLI login role grant (managed locally), but
+ // refuse unexpected custom role definitions or authorization changes.
+ if(/\b(?:CREATE|ALTER|DROP)\s+(?:ROLE|USER)\b/i.test(rolesDump))
+   throw Error("roles.sql contains custom role definitions; manual role restore review required.");
+ const grants=rolesDump.match(/\bGRANT\s+[^;]+;/gi)||[];
+ for(const grant of grants) {
+  if(!/^GRANT\s+"?postgres"?\s+TO\s+"?cli_login_postgres"?\s+/i.test(grant.trim()))
+   throw Error("roles.sql contains a nonstandard role grant; manual review required.");
+ }
  const builtIns=postgres("psql",["-X","-A","-t","-w","-v","ON_ERROR_STOP=1",
   "-c","select count(*) from pg_roles where rolname in ('anon','authenticated','service_role','supabase_auth_admin','supabase_admin','postgres')"]);
  if(Number(builtIns.trim())!==6)throw Error("Fresh local Supabase is missing a required built-in role.");
