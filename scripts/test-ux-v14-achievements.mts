@@ -33,7 +33,7 @@ for(const def of PROFILE_BADGE_DEFINITIONS_V14){
  assert.equal(earned.unlocked,true,def.key);
  assert.equal(earned.value,def.target);
  assert.equal(earned.progress,1);
- assert.equal(earned.asset,null);
+ assert.equal(earned.asset,`/brand/badges/profile-v14/${def.key}.webp`);
  assert.equal(typeof earned.icon,"string");
  const more=buildProfileBadgesV14({...zero,[def.metric]:def.target+10000}).find(b=>b.key===def.key)!;
  assert.equal(more.unlocked,true);assert.equal(more.value,def.target);
@@ -62,7 +62,8 @@ for(const category of PROFILE_BADGE_CATEGORIES_V14){
  assert.match(html,new RegExp('id="badges-'+category.key+'"'));
  assert.ok(html.includes(category.label.replaceAll("&","&amp;")));
 }
-assert.match(html,/badge-medallion|bg-gradient-to-br/);
+assert.match(html,/profile-v14/);
+assert.equal((html.match(/profile-v14%2F/g)??[]).length>=30 || (html.match(/profile-v14\//g)??[]).length>=30,true,"30 badge illustrations rendered");
 assert.match(html,/Débloqué/);
 assert.match(html,/Verrouillé/);
 assert.match(html,/grayscale saturate-0 opacity-35/);

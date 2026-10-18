@@ -66,7 +66,7 @@ export function buildProfileBadgesV14(facts:ProfileBadgeFactsV14):ProfileBadgeVi
     if(typeof raw!=="number"||!Number.isFinite(raw)||raw<0)throw new Error("Statistiques de badges invalides.");
     const value=Math.min(Math.floor(raw),definition.target);
     return {
-      key:definition.key,title:definition.title,description:definition.description,asset:null,
+      key:definition.key,title:definition.title,description:definition.description,asset:`/brand/badges/profile-v14/${definition.key}.webp`,
       icon:definition.icon,category:definition.category,target:definition.target,
       value,unlocked:raw>=definition.target,progress:value/definition.target,
       progressLabel:`${value} / ${definition.target} ${definition.unit}`,
