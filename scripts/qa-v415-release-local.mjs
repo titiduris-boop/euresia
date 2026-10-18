@@ -38,7 +38,7 @@ try {
   ["V2/V3 release, 900 questions, versioned answers","node",["scripts/test-content-versions-postgres-v2.mjs","--v3-staging","--v3-application"]],
   ["Diagnostic multi-run and RLS","node",["scripts/test-diagnostic-postgres-v1-6.mjs"]],
   ["Daily Challenge V1.4 and historical leaderboard","node",["scripts/test-daily-challenge-postgres-v1.mjs"]],
-  ["Duels 20-second timeouts and concurrency","node",["scripts/test-duels-postgres-v1.mjs"]],
+  ["Duels 20-second timeouts and concurrency","node",["scripts/test-duels-postgres-v1.mjs","--skip-replay-covered-by-suite2"]],
   ["Rewards and badge events","node",["scripts/test-reward-events-postgres-v1.mjs"]],
   ["Pseudo and auth SQL ownership","node",["scripts/test-auth-public-identity-postgres-v1.mjs"]],
   ["Friends/social constraints","node",["scripts/test-friends-postgres-v1.mjs"]],
