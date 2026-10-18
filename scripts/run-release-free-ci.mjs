@@ -84,6 +84,7 @@ for (const [index, test] of suites.entries()) {
   const env = { ...process.env };
   if (test.mode === "legacy") {
     env.CONTENT_CATALOG_V3 = "0";
+    env.CONTENT_VERSIONING_V2 = "0";
     env.V415_OFFICIAL_SCORING_V4 = "0";
   } else if (test.mode === "v3") {
     env.CONTENT_CATALOG_V3 = "1";
