@@ -30,6 +30,11 @@ async function learningSnapshot(){const out={};for(const table of neutralTables)
 try {
  await exec('docker',['run','--detach','--rm','--name',name,'--network','none','-e','POSTGRES_HOST_AUTH_METHOD=trust','-v',`${root}:/workspace:ro`,'postgres:17']);
  for(let n=0;;n++){if(spawnSync('docker',['exec',name,'pg_isready','-h','127.0.0.1','-U','postgres']).status===0)break;if(n>100)throw new Error('Postgres not ready');await new Promise(r=>setTimeout(r,100));}
+ // The complete migration chain is already exercised by release QA suite 2.
+ // For fast suite-5 runs, skip this redundant replay but retain all real Duels
+ // fixture, concurrency, ownership and 10s->20s upgrade assertions below.
+ const skipRedundantReplay=process.argv.includes('--skip-replay-covered-by-suite2');
+ if(!skipRedundantReplay){
  // Independent empty database: replay the real schema/prerequisite chain, no content fixture.
  // Editorial Bastille dedup is excluded: it requires imported content absent from a new DB,
  // and defines no schema prerequisite referenced by Friends or Duels.
@@ -37,13 +42,16 @@ try {
  const replayArgs=['exec',name,'psql','-U','postgres','-d','migration_replay','-v','ON_ERROR_STOP=1','-c',
   // Mock the minimum real auth.users schema required by current analytics migrations.
   // The separate historical Duel fixture below retains its original legacy schema.
-  'create role anon; create role authenticated; create role service_role; create schema auth; create table auth.users(id uuid primary key, created_at timestamptz not null default now()); create function auth.uid() returns uuid language sql as $ select null::uuid $;'];
+  'create role anon; create role authenticated; create role service_role; create schema auth; create table auth.users(id uuid primary key, created_at timestamptz not null default now()); create function auth.uid() returns uuid language sql as \'select null::uuid\';'];
  for(const file of readdirSync(`${root}/supabase/migrations`).filter(f=>f.endsWith('.sql')&&!f.includes('deduplicate_bastille')).sort()) replayArgs.push('-f',`/workspace/supabase/migrations/${file}`);
  try { await exec('docker',replayArgs,{maxBuffer:16*1024*1024}); } catch(e) {console.error(e.stdout,e.stderr);throw e;}
  // Roles are cluster-wide; the fixture bootstrap below creates its own names.
  await sql('drop database migration_replay');
  await sql('drop role anon; drop role authenticated; drop role service_role;');
  console.log('Empty PostgreSQL database: necessary sorted migration chain replayed before any fixture (editorial Bastille dedup excluded)');
+ } else {
+  console.log('SKIP duplicate all-migration replay in duels suite: release suite 2 runs full ordered migrations. Duels gameplay / SQL upgrade assertions still run.');
+ }
  try{await exec('docker',['exec',name,'psql','-U','postgres','-v','ON_ERROR_STOP=1','-f','/workspace/scripts/test-duels-v1.sql'],{maxBuffer:8*1024*1024});}catch(e){console.error(e.stdout,e.stderr);throw e;}
  await exec('docker',['exec',name,'psql','-U','postgres','-v','ON_ERROR_STOP=1','-f','/workspace/supabase/migrations/20261005190000_duel_question_timer_v1.sql']);
  const before=await learningSnapshot();
