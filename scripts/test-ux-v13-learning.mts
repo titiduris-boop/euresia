@@ -51,7 +51,7 @@ for(const [status,label,action] of [
  if(status==="unavailable")assert.doesNotMatch(html,/href=/);
 }
 
-const migration=read("supabase/migrations/20261018144500_weekly_deep_analysis_v1_7.sql");
+const migration=read("supabase/migrations/20261018124750_weekly_deep_analysis_v1_7.sql");
 assert.match(migration,/drop index if exists public\.diagnostic_runs_stage_v1_6_unique/);
 assert.match(migration,/create unique index if not exists diagnostic_runs_initial_stage_unique_v1_7/);
 assert.match(migration,/where analysis_kind='initial'/);

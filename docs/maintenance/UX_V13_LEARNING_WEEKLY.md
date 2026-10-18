@@ -7,7 +7,7 @@
 - Réservations de connaissances : la sélection existante exclut **toutes les questions/nœuds/groupes** déjà vus dans les diagnostics antérieurs, même interrompus ; si moins de trente questions valides et sept domaines, aucune nouvelle analyse partielle ne doit être prise pour une analyse complète.
 - La nouvelle RPC `ensure_deep_retake_v1_7(uuid,text)` est réservée à `service_role`, exige la release V3 courante et utilise le même verrou par joueur que l'ancien flux V1.6.
 - Le vieux point d'entrée `ensure_diagnostic_run_v1_6` conserve le comportement « une seule analyse approfondie ». Le nouveau flux est **désactivé par défaut**, activable via `V417_WEEKLY_DEEP_ANALYSIS=1` uniquement sur preview/prod souhaité.
-- Changement de schéma à livrer avec le code : `supabase/migrations/20261018144500_weekly_deep_analysis_v1_7.sql`. Retrait du seul index d'unicité qui interdisait toute nouvelle analyse profonde (sans effacer les runs), remplacement par une unicité des runs `initial`. L'unicité `in_progress` par joueur est conservée. Aucune suppression d'événements ou de résultats.
+- Changement de schéma à livrer avec le code : `supabase/migrations/20261018124750_weekly_deep_analysis_v1_7.sql`. Retrait du seul index d'unicité qui interdisait toute nouvelle analyse profonde (sans effacer les runs), remplacement par une unicité des runs `initial`. L'unicité `in_progress` par joueur est conservée. Aucune suppression d'événements ou de résultats.
 - Le diagnostic **ne produit pas un score V4**. Son instantané demeure une mesure héritée V0.1 et ne peut ni enrichir Candidate 4 par conversion ni modifier ses observations. Le libellé de résultat et la carte Profil le précisent.
 
 ## Portée non traitée et limites
