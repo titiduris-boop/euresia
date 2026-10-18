@@ -7,8 +7,6 @@ import "./player-progression-test-runtime.mts";
 const {deepRetakeAvailabilityV17,weeklyDeepAnalysisEnabledV17,DEEP_ANALYSIS_RETAKE_WAIT_MS_V17} =
   await import("../lib/learning/deep-analysis-retake-v17.ts");
 const {DeepAnalysisCardV1_6}=await import("../components/profile/deep-analysis-card-v1-6.tsx");
-const {KnowledgeOverview}=await import("../components/knowledge/knowledge-overview.tsx");
-const {buildPlayerKnowledgeV1}=await import("../lib/progression/player-knowledge-model-v1.ts");
 const read=(path:string)=>readFileSync(new URL("../"+path,import.meta.url),"utf8");
 
 const start="2026-10-10T15:00:00.000Z";
