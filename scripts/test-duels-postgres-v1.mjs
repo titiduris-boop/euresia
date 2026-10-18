@@ -35,7 +35,9 @@ try {
  // and defines no schema prerequisite referenced by Friends or Duels.
  await sql('create database migration_replay');
  const replayArgs=['exec',name,'psql','-U','postgres','-d','migration_replay','-v','ON_ERROR_STOP=1','-c',
-  'create role anon; create role authenticated; create role service_role; create schema auth; create table auth.users(id uuid primary key); create function auth.uid() returns uuid language sql as $$ select null::uuid $$;'];
+  // Mock the minimum real auth.users schema required by current analytics migrations.
+  // The separate historical Duel fixture below retains its original legacy schema.
+  'create role anon; create role authenticated; create role service_role; create schema auth; create table auth.users(id uuid primary key, created_at timestamptz not null default now()); create function auth.uid() returns uuid language sql as $ select null::uuid $;'];
  for(const file of readdirSync(`${root}/supabase/migrations`).filter(f=>f.endsWith('.sql')&&!f.includes('deduplicate_bastille')).sort()) replayArgs.push('-f',`/workspace/supabase/migrations/${file}`);
  try { await exec('docker',replayArgs,{maxBuffer:16*1024*1024}); } catch(e) {console.error(e.stdout,e.stderr);throw e;}
  // Roles are cluster-wide; the fixture bootstrap below creates its own names.
