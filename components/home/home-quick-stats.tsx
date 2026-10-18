@@ -7,8 +7,8 @@ export function HomeQuickStats({ progression }: { progression: PlayerProgression
   const rating = presentHomeRating(progression.knowledgeRating);
   const { playerProgress: level } = progression.xp;
   const streak = progression.streak.currentStreak;
-  return <section aria-label="Mes repères de progression" className="home-quick-stats grid grid-cols-2 gap-2.5 lg:grid-cols-1">
-    <Link href="/jeu/progression" className="progression-link quick-stat euresia-rating-card col-span-2 lg:col-span-1">
+  return <section aria-label="Mes repères de progression" className="home-quick-stats grid grid-cols-2 gap-2.5 lg:auto-rows-min">
+    <Link href="/jeu/progression" className="progression-link quick-stat euresia-rating-card col-span-2">
       <span className="text-xs font-semibold text-muted-foreground">Score de culture</span>
       <strong className="euresia-score text-3xl tabular-nums">{rating.value}</strong>
       <span className="text-xs leading-4 text-muted-foreground">{rating.status}</span>

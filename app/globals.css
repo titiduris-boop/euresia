@@ -711,20 +711,20 @@
 .home-daily-challenge-premium { border-radius: var(--radius-hero); border-color: var(--border-glow); background: radial-gradient(ellipse at 100% 0%, color-mix(in srgb, var(--cosmic-violet) 13%, transparent), transparent 60%), radial-gradient(ellipse at 0% 100%, color-mix(in srgb, var(--electric-blue) 7%, transparent), transparent 60%), var(--foundation-surface); box-shadow: var(--shadow-elevated), var(--glow-brand); }
 .home-yesterday-podium { border-top-color: color-mix(in srgb, var(--brand-primary) 18%, var(--foundation-border-color)); }
 .home-podium-content > header { align-items: center; }
-.daily-leaderboard-podium[data-premium="true"] { max-width: 760px; padding-top: 8px; }
-.daily-leaderboard-podium[data-premium="true"][data-count="1"] { max-width: 260px; }
-.daily-leaderboard-podium[data-premium="true"][data-count="2"] { max-width: 500px; }
-.daily-leaderboard-podium[data-premium="true"][data-count="3"] { grid-template-columns: minmax(0, 1fr) minmax(0, 1.16fr) minmax(0, 1fr); }
-.daily-leaderboard-podium[data-premium="true"] .daily-leaderboard-finalist { position: relative; min-height: 180px; padding-top: 14px; border-color: color-mix(in srgb, var(--podium-color) 32%, var(--foundation-border-color)); background: radial-gradient(ellipse at 50% 0%, color-mix(in srgb, var(--podium-color) 11%, transparent), transparent 70%), var(--foundation-surface-elevated); box-shadow: var(--shadow-card); }
-.daily-leaderboard-podium[data-premium="true"] [data-seat="1"] { min-height: 210px; padding-top: 20px; border-color: color-mix(in srgb, var(--podium-color) 58%, var(--foundation-border-color)); box-shadow: var(--shadow-elevated), 0 0 18px color-mix(in srgb, var(--podium-color) 8%, transparent); }
-.daily-leaderboard-podium[data-premium="true"] .daily-leaderboard-rank { width: 44px; height: 44px; }
-.daily-leaderboard-podium[data-premium="true"] [data-seat="1"] .daily-leaderboard-rank { width: 52px; height: 52px; font-size: 1.5rem; }
+.daily-leaderboard-podium[data-premium="true"] { max-width: 640px; padding-top: 2px; }
+.daily-leaderboard-podium[data-premium="true"][data-count="1"] { max-width: 210px; }
+.daily-leaderboard-podium[data-premium="true"][data-count="2"] { max-width: 390px; }
+.daily-leaderboard-podium[data-premium="true"][data-count="3"] { grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr) minmax(0, 1fr); }
+.daily-leaderboard-podium[data-premium="true"] .daily-leaderboard-finalist { position: relative; min-height: 140px; padding-top: 10px; border-color: color-mix(in srgb, var(--podium-color) 32%, var(--foundation-border-color)); background: radial-gradient(ellipse at 50% 0%, color-mix(in srgb, var(--podium-color) 11%, transparent), transparent 70%), var(--foundation-surface-elevated); box-shadow: var(--shadow-card); }
+.daily-leaderboard-podium[data-premium="true"] [data-seat="1"] { min-height: 156px; padding-top: 12px; border-color: color-mix(in srgb, var(--podium-color) 58%, var(--foundation-border-color)); box-shadow: var(--shadow-elevated), 0 0 18px color-mix(in srgb, var(--podium-color) 8%, transparent); }
+.daily-leaderboard-podium[data-premium="true"] .daily-leaderboard-rank { width: 34px; height: 34px; }
+.daily-leaderboard-podium[data-premium="true"] [data-seat="1"] .daily-leaderboard-rank { width: 38px; height: 38px; font-size: 1.125rem; }
 .daily-leaderboard-podium[data-premium="true"] .home-podium-decoration { color: var(--podium-color); }
 .daily-leaderboard-podium[data-premium="true"] .text-muted-foreground { color: hsl(var(--surface-muted-foreground)); }
 .home-podium-content .daily-challenge-cta { display: flex; margin-inline: auto; }
 @media (min-width: 640px) {
-  .daily-leaderboard-podium[data-premium="true"] .daily-leaderboard-finalist { min-height: 200px; }
-  .daily-leaderboard-podium[data-premium="true"] [data-seat="1"] { min-height: 240px; }
+  .daily-leaderboard-podium[data-premium="true"] .daily-leaderboard-finalist { min-height: 148px; }
+  .daily-leaderboard-podium[data-premium="true"] [data-seat="1"] { min-height: 164px; }
 }
 
 /* UX V1.1 — precise mobile density and direct domain exploration; no game logic changes. */

@@ -99,11 +99,11 @@ export function ExpressSessionLauncher({ variant = "default", hasActiveSession =
   }
 
   return (
-    <Card className={variant === "home" ? "home-session-card rounded-card bg-elevated shadow-elevated h-full lg:grid lg:grid-cols-[minmax(0,1fr)_200px] xl:grid-cols-[minmax(0,1fr)_240px] lg:gap-x-4 lg:gap-y-3 lg:p-5" : undefined}>
-      <CardHeader className={variant === "home" ? "space-y-1 p-4 pb-2 lg:p-0" : undefined}>
+    <Card className={variant === "home" ? "home-session-card rounded-card bg-elevated shadow-elevated lg:grid lg:min-h-[184px] lg:grid-cols-[minmax(0,1fr)_180px] xl:grid-cols-[minmax(0,1fr)_200px] lg:items-center lg:gap-x-4 lg:gap-y-1 lg:p-4" : undefined}>
+      <CardHeader className={variant === "home" ? "space-y-1 p-4 pb-2 lg:col-start-1 lg:row-start-1 lg:p-0" : undefined}>
         <CardTitle className="text-2xl sm:text-3xl">
-          <h2 className={variant === "home" ? "flex items-center gap-3 text-xl font-extrabold leading-tight lg:text-[28px]" : undefined}>
-            {variant === "home" ? <span className="home-session-icon inline-flex size-12 shrink-0 items-center justify-center rounded-control"><ProductIcon name="mission" sizes="48px" className="size-12" /></span> : "⚡ "}
+          <h2 className={variant === "home" ? "flex items-center gap-3 text-xl font-extrabold leading-tight lg:text-[23px]" : undefined}>
+            {variant === "home" ? <span className="home-session-icon inline-flex size-10 shrink-0 items-center justify-center rounded-control"><ProductIcon name="mission" sizes="40px" className="size-10" /></span> : "⚡ "}
             <span><span className="euresia-eyebrow block text-xs">SESSION EXPRESS</span>Ta session Express</span>
           </h2>
         </CardTitle>
@@ -115,7 +115,7 @@ export function ExpressSessionLauncher({ variant = "default", hasActiveSession =
 
       <CardContent className={variant === "home" ? "flex flex-col gap-2 p-4 pt-0 text-sm leading-[1.45] lg:contents" : "space-y-5"}>
         <div className="space-y-2">
-          <p className={variant === "home" ? "hidden max-w-sm text-muted-foreground lg:block lg:text-base" : "text-muted-foreground"}>
+          <p className={variant === "home" ? "hidden max-w-sm text-muted-foreground lg:block lg:text-sm" : "text-muted-foreground"}>
             Quelques minutes pour revoir, consolider ou découvrir ce qui compte aujourd’hui.
           </p>
 
@@ -131,7 +131,7 @@ export function ExpressSessionLauncher({ variant = "default", hasActiveSession =
           )}
 
           <Button
-            className={variant === "home" ? "h-11 min-h-11 w-full py-2 text-base lg:h-12" : "min-h-12 w-full text-base"}
+            className={variant === "home" ? "h-11 min-h-11 w-full py-2 text-sm sm:text-base" : "min-h-12 w-full text-base"}
             size={variant === "home" ? "default" : "lg"}
             disabled={isLoading}
             aria-busy={isLoading}

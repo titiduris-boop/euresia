@@ -17,13 +17,13 @@ export function HomeOverview({ progression, hasActiveSession = false, dailyChall
         <h1 className="mt-2 max-w-xl text-[30px] font-extrabold leading-[1.12] tracking-tight lg:text-[36px]">Une nouvelle découverte t&apos;attend.</h1>
         <p className="mt-2 hidden text-sm leading-snug text-muted-foreground sm:block lg:text-base">Apprends quelque chose de nouveau, à ton rythme.</p>
       </header>
-      <div className="grid items-stretch gap-2.5 home-primary-grid sm:gap-3 lg:grid-cols-[minmax(0,2fr)_minmax(0,1fr)] lg:gap-5">
+      <div className="grid items-start gap-2.5 home-primary-grid sm:gap-3 lg:grid-cols-[minmax(0,2fr)_minmax(0,1fr)] lg:gap-4">
         <section aria-label="Ta session Express" className="min-w-0"><ExpressSessionLauncher variant="home" hasActiveSession={hasActiveSession} /></section>
         <HomeQuickStats progression={progression} />
       </div>
       <Card className="home-daily-challenge-premium min-w-0 overflow-hidden" role="region" aria-label="Défi du jour et podium de la veille">
         <DailyChallengeCardV1 {...dailyChallenge} embedded />
-        {yesterdayPodium ? <div className="home-yesterday-podium min-w-0 border-t border-card-border p-4 sm:p-5">{yesterdayPodium}</div> : null}
+        {yesterdayPodium ? <div className="home-yesterday-podium min-w-0 border-t border-card-border p-3 sm:p-4">{yesterdayPodium}</div> : null}
       </Card>
       <DomainGrid domains={progression.domains} />
       <section aria-label="Continuer à apprendre">
