@@ -60,7 +60,7 @@ assert.match(html,/\d+ \/ 40 débloqués/);
 assert.equal((html.match(/href="#badges-/g)??[]).length,6,"Accessible category navigation");
 for(const category of PROFILE_BADGE_CATEGORIES_V14){
  assert.match(html,new RegExp('id="badges-'+category.key+'"'));
- assert.ok(html.includes(category.label));
+ assert.ok(html.includes(category.label.replaceAll("&","&amp;")));
 }
 assert.match(html,/badge-medallion|bg-gradient-to-br/);
 assert.match(html,/Débloqué/);
