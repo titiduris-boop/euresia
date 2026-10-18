@@ -45,13 +45,20 @@ try {
   ["Weekly leagues and points","node",["scripts/test-weekly-leagues-postgres-v1.mjs"]],
   ["Mission retries and unique answers","node",["scripts/test-rc1-mission-postgres-v1.mjs"]]
  ];
+ // Focused diagnostics re-run a single suite without declaring full release success.
+ // Final production gate ALWAYS requires an unfiltered 10/10 run.
+ const onlyArg=process.argv.indexOf("--only-suite");
+ if(onlyArg!==-1&&(onlyArg+1>=process.argv.length||!/^\d+$/.test(process.argv[onlyArg+1])||
+  Number(process.argv[onlyArg+1])<1||Number(process.argv[onlyArg+1])>suites.length))stop("Usage: --only-suite 1.."+suites.length);
+ const onlySuite=onlyArg===-1?0:Number(process.argv[onlyArg+1]);
  const dir=join(root,".editorial-backups","v415-local-qa",new Date().toISOString().replaceAll(":","-"));
  mkdirSync(dir,{recursive:true});
- const report={kind:"euresia-v415-local-postgres",sha,utc:new Date().toISOString(),dockerContext:context,productionWrites:false,status:"RUNNING",tests:[]};
+ const report={kind:"euresia-v415-local-postgres",sha,utc:new Date().toISOString(),dockerContext:context,productionWrites:false,onlySuite:onlySuite||null,status:"RUNNING",tests:[]};
  function persist(){writeFileSync(join(dir,"summary.json"),JSON.stringify(report,null,2)+"\n");}
  persist();
  console.log("\nEurésia V4.15 local QA / release SHA "+sha+"\nReport: "+join(dir,"summary.json"));
  for(let i=0;i<suites.length;i++){
+  if(onlySuite&&onlySuite!==i+1)continue;
   const [name,program,args]=suites[i],start=Date.now();
   console.log("\n===== "+(i+1)+"/"+suites.length+" "+name+" =====");
   let status="PASS",message=null;
@@ -60,7 +67,8 @@ try {
   if(status==="FAIL"){report.status="FAILED";persist();stop("Suite "+(i+1)+" failed. Share the error and summary.json, NEVER a DB dump. "+message);}
   persist();
  }
- report.status="PASS";report.finishedUtc=new Date().toISOString();persist();
- console.log("\nPASS "+suites.length+"/"+suites.length+" isolated PostgreSQL suites. Report: "+join(dir,"summary.json"));
+ report.status=onlySuite?"PARTIAL_PASS":"PASS";report.finishedUtc=new Date().toISOString();persist();
+ if(onlySuite)console.log("\nPARTIAL_PASS suite "+onlySuite+" only. This does NOT approve production. Run the complete QA suite next. Report: "+join(dir,"summary.json"));
+ else console.log("\nPASS "+suites.length+"/"+suites.length+" isolated PostgreSQL suites. Report: "+join(dir,"summary.json"));
  console.log("A real Supabase backup/restore and authenticated UI acceptance remain mandatory.");
 }catch(err){stop(err?.message||String(err));}
