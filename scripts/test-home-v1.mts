@@ -80,7 +80,7 @@ assert.doesNotMatch(emptyHtml, /connaissances à revoir|depuis la dernière esti
 assert.equal((emptyHtml.match(/<button/g) ?? []).length, 1, "Only the session action in Home content");
 assert.match(emptyHtml, /href="\/jeu\/progression"/);
 assert.match(emptyHtml, /home-quick-stats/);
-assert.equal((emptyHtml.match(/href=/g) ?? []).length, 13, "Daily Challenge, navigation shortcuts and seven direct domain links");
+assert.equal((emptyHtml.match(/href=/g) ?? []).length, 12, "Daily Challenge, progression, Brain overview, Savoirs and seven direct domain links");
 assert.match(emptyHtml, /href="\/jeu\/defi-du-jour"/);
 const combinedHtml = renderToStaticMarkup(React.createElement(HomeOverview, {
  progression: emptyModel, dailyChallenge: { status: "completed", score: 850, medal: "Or" },
@@ -98,7 +98,7 @@ for (const domain of example.domains) {
   lastPosition = position;
   assert.notEqual(getHomeDomainAppearance(domain).token, "--domain-neutral");
 }
-for (const heading of ["Fais monter ton niveau.", "Ta session Express", "Score de culture", "Mes domaines", "Ce qui mérite ton attention"]) {
+for (const heading of ["Une nouvelle découverte", "Ta session Express", "Score de culture", "Explore ton cerveau", "Reprends ton apprentissage"]) {
   assert.ok(emptyHtml.includes(heading));
 }
 assert.ok(emptyHtml.indexOf("Ta session Express") < emptyHtml.indexOf("Score de culture"));
@@ -176,7 +176,7 @@ serverState.knowledge = {asOf: example.asOf, nodes: [], summary: emptyModel.know
 assert.equal(serverState.knowledgeCalls, 0, "No canonical read before entry guards");
 const historicalBefore = structuredClone(example);
 const loadedHomeHtml = renderToStaticMarkup(await loadHome());
-assert.match(loadedHomeHtml, /Fais monter ton niveau\./);
+assert.match(loadedHomeHtml, /Une nouvelle découverte/);
 assert.match(loadedHomeHtml, /DÉFI DU JOUR/);
 assert.match(loadedHomeHtml, /href="\/jeu\/defi-du-jour"/);
 assert.deepEqual(example, historicalBefore, "21A read model remains unchanged");

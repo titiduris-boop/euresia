@@ -40,9 +40,9 @@ for (const active of [false, true]) {
   assert.match(mission, /h-11 min-h-11 w-full/);
   assert.ok(html.includes(active ? "Reprendre" : ">Commencer<"));
   for (const value of ["Score de culture", " XP", "jours de suite"]) assert.ok(html.includes(value), value);
-  for (const route of ["progression", "brain", "knowledge", "league"]) assert.equal((html.match(new RegExp(`href="/protected/${route}"`, "g")) ?? []).length, 1);
+  for (const route of ["progression", "brain", "knowledge"]) assert.equal((html.match(new RegExp(`href="/protected/${route}"`, "g")) ?? []).length, 1);
   assert.doesNotMatch(html, /mastery|confidence|<image|<canvas/i);
-  const order = ["Ta session Express", "Score de culture", "Niveau ", "Mes domaines", "Voir mon cerveau", "Ce qui mérite ton attention"].map(text => html.indexOf(text));
+  const order = ["Ta session Express", "Score de culture", "Niveau ", "Explore ton cerveau", "Reprends ton apprentissage"].map(text => html.indexOf(text));
   assert.ok(order.every((position, i) => position >= 0 && (i === 0 || position > order[i - 1])));
 }
 for (const variant of ["wordmark", "emblem", "compact"] as const) {
@@ -94,7 +94,7 @@ assert.match(css, /prefers-reduced-motion/);
 assert.match(read("app/protected/layout.tsx"), /lg:pl-\[232px\]/);
 assert.match(read("components/product-navigation-v1.tsx"), /lg:w-\[232px\].*lg:flex-col/);
 assert.match(read("components/home/home-overview.tsx"), /EuresiaBrand variant="wordmark"/);
-assert.match(read("components/home/home-quick-stats.tsx"), /grid-cols-3/);
+assert.match(read("components/home/home-quick-stats.tsx"), /grid-cols-2/);
 console.log("PASS Home design: branded domain mappings, real KR/XP/streak, routes, one primary CTA and unchanged creation request and authoritative direct next navigation");
 
 // Formatting changed; the history compatibility, score and domain appearance rules stay exact.
