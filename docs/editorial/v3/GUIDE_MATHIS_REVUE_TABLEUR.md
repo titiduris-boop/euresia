@@ -19,6 +19,7 @@ Le tableau de relecture consolidé et figé à la date de cet export est :
 - 30 fichiers sources ;
 - 7 domaines : Histoire 135, Géographie 126, Sciences 138, Arts & Culture 132, Politique & Institutions 126, Économie 126, Sport 117 ;
 - 96 lignes portent le statut éditorial historique `A_ARBITRER` (et 804 `A_VALIDER`). **Ces statuts ne valent pas approbation humaine.**
+- Contrôle effectué en lecture seule sur Supabase : les **900 énoncés, types et difficultés** de l’export correspondent aux **900 interactions** de la vue active `public.selection_interactions_v3` (0 écart détecté).
 
 ### Attention aux identifiants
 
