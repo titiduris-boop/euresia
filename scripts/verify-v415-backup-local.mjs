@@ -88,6 +88,12 @@ const dockerPrefix=[
 function postgres(program,args){
  return exec("docker",[...dockerPrefix,program,...args]);
 }
+// Local Supabase Docker initializes supabase_admin as the database superuser.
+// Its credentials are tried against host.docker.internal ONLY, never remote.
+function localAdmin(program,args){
+ const prefix=dockerPrefix.map(x=>x==="PGUSER=postgres"?"PGUSER=supabase_admin":x);
+ return exec("docker",[...prefix,program,...args]);
+}
 const report={kind:"euresia-v415-restore-check",utc:new Date().toISOString(),
  mode:"isolated-local-only",backupFolder:name,status:"RUNNING",scope:"critical Auth accounts + application schema/data",
  files:Object.fromEntries(files.map(f=>{
@@ -139,9 +145,23 @@ try{
  console.log("4/6 Restoring the original application schema and data...");
  postgres("psql",["-X","-q","-w","-v","ON_ERROR_STOP=1","--single-transaction",
   "-f","/backup/schema.sql"]);
- // Disable FK triggers ONLY in this disposable LOCAL restore transaction.
- // The source DB is never connected to by the restore tools.
- postgres("psql",["-X","-q","-w","-v","ON_ERROR_STOP=1","--single-transaction",
+ // Circular foreign keys in diagnostic_runs require the documented
+ // replica-mode import. On Supabase local, the default postgres role is not
+ // necessarily permitted to SET session_replication_role. Use the superuser
+ // on the disposable local stack ONLY if it really authenticates and can SET.
+ const privilegeCheck=["-X","-A","-t","-w","-v","ON_ERROR_STOP=1",
+  "-c","select has_parameter_privilege(current_user,'session_replication_role','SET')"];
+ let writeData=postgres;
+ if(postgres("psql",privilegeCheck).trim()!=="t"){
+  let adminCanSet=false;
+  try{adminCanSet=localAdmin("psql",privilegeCheck).trim()==="t";}
+  catch{adminCanSet=false;}
+  if(!adminCanSet)throw Error("Neither local restore role can SET session_replication_role; data restore stopped safely. Source production never contacted.");
+  writeData=localAdmin;
+  report.localDataRole="supabase_admin";
+ }else report.localDataRole="postgres";
+ save();
+ writeData("psql",["-X","-q","-w","-v","ON_ERROR_STOP=1","--single-transaction",
   "-c","SET session_replication_role = replica;",
   "-f","/backup/data.sql",
   "-c","SET session_replication_role = origin;"]);
