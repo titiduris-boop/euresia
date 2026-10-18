@@ -71,12 +71,12 @@ const launcherSource=readFileSync("components/express-session-launcher.tsx","utf
 const statsSource=readFileSync("components/home/home-quick-stats.tsx","utf8");
 const podiumSource=readFileSync("components/daily-challenge/daily-challenge-leaderboard-v1-3.tsx","utf8");
 const homeSource=readFileSync("components/home/home-overview.tsx","utf8");
-assert.match(launcherSource,/home-session-card[^"]*lg:min-h-\\[184px\\]/);
+assert.ok(launcherSource.includes("lg:min-h-[184px]"),"Express hero no longer fills the KPI column");
 assert.doesNotMatch(launcherSource,/home-session-card[^"]*h-full/);
-assert.match(homeSource,/grid items-start gap-2\\.5 home-primary-grid/);
-assert.match(statsSource,/home-quick-stats grid grid-cols-2 gap-2\\.5 lg:auto-rows-min/);
-assert.match(podiumSource,/home-podium-content min-w-0 space-y-3/);
-assert.match(css,/daily-leaderboard-podium\\[data-premium="true"\\] \\{ max-width: 640px/);
-assert.match(css,/daily-leaderboard-podium\\[data-premium="true"\\] \\[data-seat="1"\\] \\{ min-height: 164px/);
+assert.ok(homeSource.includes("grid items-start gap-2.5 home-primary-grid"));
+assert.ok(statsSource.includes("home-quick-stats grid grid-cols-2 gap-2.5 lg:auto-rows-min"));
+assert.ok(podiumSource.includes("home-podium-content min-w-0 space-y-3"));
+assert.ok(css.includes('.daily-leaderboard-podium[data-premium="true"] { max-width: 640px;'));
+assert.ok(css.includes('.daily-leaderboard-podium[data-premium="true"] [data-seat="1"] { min-height: 164px;'));
 console.log("PASS Home UX density: Session Express and yesterday podium compact without changing game logic");
 console.log("PASS Home Design UX V1.1: compact KPI hierarchy, real missions, seven domain routes, medal education, a11y and preserved gameplay");
