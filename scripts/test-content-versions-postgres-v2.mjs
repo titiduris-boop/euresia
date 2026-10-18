@@ -195,7 +195,6 @@ try {
   const snapshot=`select coalesce(jsonb_agg(to_jsonb(t) order by to_jsonb(t)::text),'[]') from public.${table} t`;
   assert.equal(await sql(snapshot,'restored_versioned'),await sql(snapshot),`Exact native restore: ${table}`);
  }
- if(process.argv.includes('--v3-staging'))await testV3Postgres({sql,docker,name,native,nativeData});
  // Replay every subsequent production migration on the independently
  // restored VERSIONED database, not the pre-V2 historical snapshot.
  // No migration is skipped:  pre-V2 -> V2 -> post-V2 chronological order.
@@ -231,6 +230,10 @@ try {
  }
  console.log('PASS full ordered local migrations: '+beforeVersioning.length+' pre-V2, V2, '+afterVersioning.length+
   ' post-V2 including V4.11/V4.12/V4.14/V1.7/UX V1.4, verified private RPCs and stable row counts.');
+ // V3 test databases are cloned from restored_versioned. Migrate the template
+ // FIRST so V3 gameplay tests exercise the ACTUAL active 20-second duel trigger,
+ // rather than stale 10-second logic from the pre-V2 schema snapshot.
+ if(process.argv.includes('--v3-staging'))await testV3Postgres({sql,docker,name,native,nativeData});
  await sql(`update interactions set prompt='Unexpected edit' where id='${q}'`);
  await assert.rejects(role(`select activate_content_release_v2('test-v2','legacy-v1')`),/Unexpected concurrent editorial change/);
  // Optional real coherent editorial snapshot: never uploaded to CI or Git.
