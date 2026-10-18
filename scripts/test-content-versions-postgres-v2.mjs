@@ -50,12 +50,12 @@ try {
   try{assert.equal(await sql('select 1'),'1');break;}catch{if(n>100)throw new Error('PostgreSQL not ready');await new Promise(r=>setTimeout(r,100));}
  }
  await sql(`create role anon;create role authenticated;create role service_role bypassrls;create schema auth;
-  create table auth.users(id uuid primary key);create function auth.uid() returns uuid language sql as $$select null::uuid$$;
+  create table auth.users(id uuid primary key,created_at timestamptz not null default now());create function auth.uid() returns uuid language sql as $$select null::uuid$$;
   grant usage on schema public,auth to service_role,authenticated;`);
  const args=['exec',name,'psql','-U','postgres','-v','ON_ERROR_STOP=1'];
  for(const file of readdirSync('supabase/migrations').filter(f=>f.endsWith('.sql')&&!f.includes('deduplicate_bastille')&&f!==migration).sort())args.push('-f','/workspace/supabase/migrations/'+file);
  await docker(args);
- await sql(`insert into auth.users select ('81000000-0000-4000-8000-'||lpad(n::text,12,'0'))::uuid from generate_series(1,22)n;
+ await sql(`insert into auth.users(id) select ('81000000-0000-4000-8000-'||lpad(n::text,12,'0'))::uuid from generate_series(1,22)n;
   insert into mission_runs(user_id,mission_id) select id,'77777777-7777-4777-8777-777777777777' from auth.users where id<=${actor(18)};
   insert into diagnostic_runs(user_id,target_question_count,engine_version) values(${actor(19)},7,'v0');
   insert into learning_sessions(user_id,engine_version) values(${actor(20)},'v1');
@@ -199,7 +199,7 @@ try {
   assert.equal(snapshot.consistency,'SINGLE_STATEMENT_MVCC_SNAPSHOT');
   const db='actual_editorial_input',restored='actual_editorial_restored';
   await docker(['exec',name,'createdb','-U','postgres',db]);
-  await sql('create schema auth;create table auth.users(id uuid primary key);create function auth.uid() returns uuid language sql as $$select null::uuid$$;grant usage on schema public,auth to service_role,authenticated;',db);
+  await sql('create schema auth;create table auth.users(id uuid primary key,created_at timestamptz not null default now());create function auth.uid() returns uuid language sql as $$select null::uuid$$;grant usage on schema public,auth to service_role,authenticated;',db);
   const restoreSchema=['exec',name,'psql','-U','postgres','-d',db,'-v','ON_ERROR_STOP=1'];
   for(const file of readdirSync('supabase/migrations').filter(f=>f.endsWith('.sql')&&!f.includes('deduplicate_bastille')&&f!==migration).sort())restoreSchema.push('-f','/workspace/supabase/migrations/'+file);
   await docker(restoreSchema);
