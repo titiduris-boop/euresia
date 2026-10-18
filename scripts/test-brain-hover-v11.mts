@@ -1,6 +1,5 @@
 import assert from "node:assert/strict";
 import React from "react";
-import Link from "next/link";
 import { renderToStaticMarkup } from "react-dom/server";
 
 await import("./player-progression-test-runtime.mts");
@@ -44,7 +43,7 @@ const nav=React.Children.toArray(jsx.props.children).find((child):child is React
   React.isValidElement(child)&&child.type==="nav");
 assert.ok(nav,"The centered brain and controls must live in one navigation element");
 const links=React.Children.toArray(nav.props.children).filter((child):child is React.ReactElement=>
-  React.isValidElement(child)&&child.type===Link);
+  React.isValidElement(child)&&Boolean(child.props["data-orbit"]));
 assert.equal(links.length,7);
 for(const slug of ordered){
  const card=links.find(link=>link.props["data-domain"]===slug);
