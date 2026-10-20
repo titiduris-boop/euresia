@@ -27,7 +27,7 @@ registerHooks({
     if (specifier === "next/link") return nextResolve("next/link.js", context);
     const mocks: Record<string, string> = {
       "next/headers": "export const cookies = async () => ({get: () => undefined});",
-      "next/navigation": 'export const redirect = path => { throw new Error("redirect:" + path); };',
+      "next/navigation": 'export const redirect = path => { throw new Error("redirect:" + path); }; export const useRouter = () => ({ replace: () => {}, push: () => {}, prefetch: () => {}, refresh: () => {}, back: () => {}, forward: () => {} });',
       "@/lib/progression/player-knowledge-v1": "export const getPlayerKnowledgeV1 = async (asOf) => { const s = globalThis.__homeTest; s.knowledgeCalls++; s.knowledgeAsOf = asOf; return s.knowledge; };",
       "@/lib/progression/player-progression-v1": "export const getPlayerProgressionV1 = async () => { const s = globalThis.__homeTest; s.progressionCalls++; if(s.progressionGate) await s.progressionGate; return s.progression; };",
       "@/lib/supabase/server": `export const createClient = async () => ({
