@@ -341,7 +341,7 @@ export async function ensureReviewSessionV1({ userId }: { userId: string }) {
   const now = new Date();
   const selectionCatalog=await loadSelectionCatalogV3(admin);
   const [candidates, globalRating] = await Promise.all([
-    loadEditorialMissionCandidates({ admin, userId, now,forReview:true,selectionReleaseId:selectionCatalog?.releaseId }), loadGlobalRating({ admin, userId }),
+    loadEditorialMissionCandidates({ admin, userId, now,forReview:true,selectionReleaseId:selectionCatalog?.releaseId,selectionCatalog }), loadGlobalRating({ admin, userId }),
   ]);
   const { planReviewSessionV1 } = await import("@/lib/learning/review-session-planner-v1");
   const plan = planReviewSessionV1({ candidates, now: now.toISOString(), globalRating, maxSlots: 3 });
@@ -422,6 +422,7 @@ export async function ensureExpressSessionV1({
         userId,
         now,
         selectionReleaseId:selectionCatalog?.releaseId,
+        selectionCatalog,
       }),
 
       loadGlobalRating({

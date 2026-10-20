@@ -3,6 +3,7 @@
 import { ReportQuestionV1 } from "@/components/learning/report-question-v1";
 import { Check, X, Circle, Flame, Sparkles, ArrowLeft } from "lucide-react";
 import Link from 'next/link';
+import { useRouter } from 'next/navigation';
 import { missionResumeIndexV1 } from "@/lib/learning/mission-journey-v1";
 import { DiscoveryCard, type DiscoveryPayload } from "@/components/learning/learning-card-v1";
 
@@ -220,16 +221,17 @@ function SessionMissionTransition({
   correctAnswers: number; totalAnswers: number;
   sessionType: "express" | "review";
 }) {
+  const router = useRouter();
   useEffect(() => {
     const timeout = window.setTimeout(() => {
       if (sessionType === "review") {
-        window.location.replace(`/review/continue?sessionId=${encodeURIComponent(sessionId)}`);
+        router.replace(`/review/continue?sessionId=${encodeURIComponent(sessionId)}`);
       } else {
-        window.location.replace(`/express/continue?sessionId=${encodeURIComponent(sessionId)}`);
+        router.replace(`/express/continue?sessionId=${encodeURIComponent(sessionId)}`);
       }
-    }, 1000);
+    }, 700);
     return () => window.clearTimeout(timeout);
-  }, [sessionId, sessionType]);
+  }, [sessionId, sessionType, router]);
 
   return (
     <div className="mission-design-v1 mx-auto max-w-xl space-y-5 px-2 py-8 text-center motion-safe:animate-in motion-safe:fade-in motion-safe:slide-in-from-bottom-2" data-testid="session-mission-transition" aria-live="polite">

@@ -94,8 +94,8 @@ assert.match(runner, /missions terminées/); assert.match(runner, /notions révi
 const sessionTransitionBranch = runner.slice(runner.indexOf("if (sessionId) {", runner.indexOf("// Mission completed")), runner.indexOf("if (\n    isFinished", runner.indexOf("// Mission completed") + 1));
 assert.doesNotMatch(sessionTransitionBranch, /<Card/);
 assert.doesNotMatch(runner, /Mission suivante<\/Button>/);
-assert.match(runner, /window\.location\.replace\(`\/express\/continue\?sessionId=[\s\S]*}, 1000\);/);
-assert.match(runner, /window\.location\.replace\(`\/review\/continue\?sessionId=/);
+assert.match(runner, /router\.replace\(`\/express\/continue\?sessionId=[\s\S]*}, 700\);/);
+assert.match(runner, /router\.replace\(`\/review\/continue\?sessionId=/);
 assert.match(runner, /if \(sessionId\) \{[\s\S]*setMissionCompletion\(completion\);[\s\S]*setIsFinished\(true\)/);
 assert.match(runner, /motion-safe:animate-in motion-safe:fade-in motion-safe:slide-in-from-bottom-2/);
 assert.match(finalScreen, /Score de session/); assert.match(finalScreen, /Meilleur combo/); assert.match(finalScreen, /précision/);

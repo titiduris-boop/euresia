@@ -1,0 +1,25 @@
+// Static regression checks. No remote database use or credentials.
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+const read=(path: string)=>readFileSync(new URL("../"+path,import.meta.url),"utf8");
+const loader=read("lib/learning/session-candidates-v1.ts");
+const service=read("lib/learning/session-service-v1.ts");
+const launcher=read("components/express-session-launcher.tsx");
+const runner=read("components/mission-runner.tsx");
+const express=read("app/express/page.tsx");
+const mission=read("app/missions/[missionId]/page.tsx");
+const api=read("app/api/sessions/express-v1/route.ts");
+assert.ok(loader.includes("selectionCatalog === undefined"));
+assert.ok(loader.includes("catalog.releaseId !== selectionReleaseId"));
+assert.ok(service.includes("selectionReleaseId:selectionCatalog?.releaseId,\n        selectionCatalog"));
+assert.ok(service.includes("forReview:true,selectionReleaseId:selectionCatalog?.releaseId,selectionCatalog"));
+assert.ok(launcher.includes("router.replace(next.completed"));
+assert.ok(!launcher.includes("window.location.replace"));
+for (const stage of ["planning","opening","navigating"]) assert.ok(launcher.includes('setStage("'+stage+'")'));
+assert.ok(launcher.includes('role="status" aria-live="polite"'));
+assert.ok(runner.includes("router.replace(") && runner.includes("}, 700);"));
+assert.ok(mission.includes("Mission en préparation") && mission.includes('role="status" aria-live="polite"'));
+assert.ok(express.includes("await getRequestUserV1()") && !express.includes("supabase.auth.getUser()"));
+assert.ok(api.includes('"Server-Timing"'));
+assert.ok(read("app/api/mission-runs/questions/route.ts").includes("v411_issue_presentations"));
+console.log("PASS EXPRESS FLUIDITY V1: pinned catalogue reused, auth request cached, SPA transitions, stage feedback, official scoring receipts preserved");

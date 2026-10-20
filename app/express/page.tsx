@@ -13,9 +13,7 @@ import {
   ExpressSessionLauncher,
 } from "@/components/express-session-launcher";
 
-import {
-  createClient,
-} from "@/lib/supabase/server";
+import { getRequestUserV1 } from "@/lib/auth/request-user-v1";
 
 function ExpressLoading() {
   return (
@@ -30,13 +28,10 @@ function ExpressLoading() {
 async function ExpressContent() {
   await requirePlayerEntryV1();
 
-  const supabase =
-    await createClient();
-
+  // The entry gate already validates the user. Reuse request-scoped identity.
   const {
     data: { user },
-  } =
-    await supabase.auth.getUser();
+  } = await getRequestUserV1();
 
   if (!user) {
     redirect(

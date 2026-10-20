@@ -1,6 +1,8 @@
 "use client";
 
 import { ProductIcon } from "@/components/brand/product-icon";
+import { useRouter } from "next/navigation";
+import { LoaderCircle } from "lucide-react";
 
 import {
   useState,
@@ -27,7 +29,9 @@ type ExpressSessionResponse = {
 };
 
 export function ExpressSessionLauncher({ variant = "default", hasActiveSession = false }: { variant?: "default" | "home"; hasActiveSession?: boolean }) {
+  const router = useRouter();
   const launchPending = useRef(false);
+  const [stage, setStage] = useState<"planning" | "opening" | "navigating" | null>(null);
   const [
     isLoading,
     setIsLoading,
@@ -47,6 +51,7 @@ export function ExpressSessionLauncher({ variant = "default", hasActiveSession =
 
     launchPending.current = true;
     setIsLoading(true);
+    setStage("planning");
     setError(null);
 
     try {
@@ -74,6 +79,7 @@ export function ExpressSessionLauncher({ variant = "default", hasActiveSession =
 
       const session =
         data as ExpressSessionResponse;
+      setStage("opening");
 
       // Resolve the authoritative next slot from the click, before navigating.
       // No work runs on hover/prefetch; /next keeps ownership, order and idempotence.
@@ -85,13 +91,16 @@ export function ExpressSessionLauncher({ variant = "default", hasActiveSession =
       });
       if (!nextResponse.ok) throw new Error("Impossible de préparer la session.");
       const next = await nextResponse.json() as { completed: boolean; mission?: { id: string } };
-      // Replace the launcher so Back cannot restore its loading state from bfcache.
-      window.location.replace(next.completed
+      // Next.js client navigation keeps the app shell mounted and replaces Back history.
+      // The authoritative /next POST still decides the mission on click only.
+      setStage("navigating");
+      router.replace(next.completed
         ? `/express/continue?sessionId=${encodeURIComponent(session.sessionId)}`
         : `/missions/${encodeURIComponent(next.mission!.id)}?sessionId=${encodeURIComponent(session.sessionId)}`);
     } catch (err) {
       console.error("Unable to prepare Express session", err);
       setError("Impossible de préparer la session. Réessaie dans un instant.");
+      setStage(null);
 
       launchPending.current = false;
       setIsLoading(false);
@@ -139,10 +148,18 @@ export function ExpressSessionLauncher({ variant = "default", hasActiveSession =
               void startSession();
             }}
           >
-            {isLoading
-              ? "Préparation…"
-              : hasActiveSession ? "Reprendre" : "Commencer"}
+            {isLoading ? (
+              <span className="inline-flex items-center justify-center gap-2">
+                <LoaderCircle aria-hidden="true" className="size-4 motion-safe:animate-spin" />
+                {stage === "planning" ? "Préparation du parcours…" : stage === "opening" ? "Chargement de la mission…" : "Ouverture…"}
+              </span>
+            ) : hasActiveSession ? "Reprendre" : "Commencer"}
           </Button>
+          {isLoading && (
+            <p role="status" aria-live="polite" className="text-center text-xs text-muted-foreground">
+              {stage === "planning" ? "Sélection des connaissances adaptées à ton niveau" : stage === "opening" ? "Création de ta mission et récupération du parcours" : "Ta mission arrive…"}
+            </p>
+          )}
         </div>
       </CardContent>
     </Card>
