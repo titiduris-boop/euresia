@@ -110,6 +110,7 @@ const root = new URL("../../", import.meta.url);
 (globalThis as Record<string, unknown>).__sessionMemory = { admin, state };
 const mocks: Record<string, string> = {
   "server-only": "export {};",
+    "next/cache": "export const cacheLife = () => {};";
   "next/server": "export const NextResponse = { json: (body, init) => Response.json(body, init) };",
   "@/lib/supabase/admin": "export const createAdminClient = () => globalThis.__sessionMemory.admin;",
   "@/lib/supabase/server": "export const createClient = async () => ({ from: table => globalThis.__sessionMemory.admin.from(table), auth: { getUser: async () => ({ data: { user: globalThis.__sessionMemory.state.user }, error: null }) } });",
