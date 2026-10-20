@@ -9,10 +9,18 @@ import { getDeepAnalysisStateV1_6 } from "@/lib/learning/diagnostic-two-stage-v1
 import { DeepAnalysisCardV1_6 } from "@/components/profile/deep-analysis-card-v1-6";
 import { getRequestUserV1 } from "@/lib/auth/request-user-v1";
 
+async function DeepAnalysisSection() {
+  const analysis = await getDeepAnalysisStateV1_6();
+  return <DeepAnalysisCardV1_6 status={analysis.status} nextEligibleAt={analysis.nextEligibleAt} />;
+}
+
 async function ProfileContent() {
   await requirePlayerEntryV1("/jeu/profil");
-  const [{ profile, progression }, analysis] = await Promise.all([getProfileDashboardV12(), getDeepAnalysisStateV1_6()]);
-  const { data: { user } } = await getRequestUserV1();
+  // Profile and identity load together. Deep analysis has an independent
+  // server stream and must not hold the full profile behind its RPC latency.
+  const [{ profile, progression }, { data: { user } }] = await Promise.all([
+    getProfileDashboardV12(), getRequestUserV1(),
+  ]);
 
   return (
     <>
@@ -49,7 +57,11 @@ async function ProfileContent() {
           </div>
         </aside>
       )}
-      <ProfileOverviewV1 profile={profile} progression={progression} analysis={<DeepAnalysisCardV1_6 status={analysis.status} nextEligibleAt={analysis.nextEligibleAt} />} />
+      <ProfileOverviewV1 profile={profile} progression={progression} analysis={
+        <Suspense fallback={<p role="status" className="text-sm text-muted-foreground">Préparation de ton analyse…</p>}>
+          <DeepAnalysisSection />
+        </Suspense>
+      } />
     </>
   );
 }

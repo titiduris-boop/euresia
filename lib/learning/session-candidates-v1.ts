@@ -4,6 +4,7 @@ import type { MissionCandidateV1 } from "@/lib/learning/session-planner-v1";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { selectInBatchesV1 } from "./supabase-batched-ids-v1";
 import {loadSelectionCatalogV3} from './selection-catalog-v3';
+type SelectionCatalogV3 = Awaited<ReturnType<typeof loadSelectionCatalogV3>>;
 import {targetDifficultyV3,adaptiveMissionCeilingV3} from './progression-policy-v3';
 
 type AdminClient = ReturnType<typeof createAdminClient>;
@@ -19,15 +20,24 @@ export async function loadEditorialMissionCandidates({
   userId,
   now,
   selectionReleaseId,
+  selectionCatalog,
   forReview=false,
 }: {
   admin: AdminClient;
   userId: string;
   now: Date;
   selectionReleaseId?:string;
+  selectionCatalog?: SelectionCatalogV3;
   forReview?:boolean;
 }) {
-  const catalog=await loadSelectionCatalogV3(admin,{releaseId:selectionReleaseId});
+  // Reuse the session's validated and pinned V3 catalogue.
+  // This avoids refetching 900 questions in three paginated round trips.
+  const catalog = selectionCatalog === undefined
+    ? await loadSelectionCatalogV3(admin, { releaseId: selectionReleaseId })
+    : selectionCatalog;
+  if (catalog && selectionReleaseId && catalog.releaseId !== selectionReleaseId) {
+    throw new Error("Selection release mismatch");
+  }
   // ==========================================================
   // 1–4. Validated catalog (bounded PostgREST URLs + explicit pagination)
   // ==========================================================

@@ -1,10 +1,12 @@
 "use client";
 
 import { ProductIcon } from "@/components/brand/product-icon";
+import { LoaderCircle } from "lucide-react";
 
 import {
   useState,
   useRef,
+  useEffect,
 } from "react";
 
 import {
@@ -24,10 +26,17 @@ type ExpressSessionResponse = {
   status: string;
   engineVersion: string;
   resumed: boolean;
+  slots?: Array<{ position: number; missionId: string; status: string }>;
 };
 
 export function ExpressSessionLauncher({ variant = "default", hasActiveSession = false }: { variant?: "default" | "home"; hasActiveSession?: boolean }) {
   const launchPending = useRef(false);
+  const navigationTimeout = useRef<number | null>(null);
+  const [destination, setDestination] = useState<string | null>(null);
+  useEffect(() => () => {
+    if (navigationTimeout.current !== null) window.clearTimeout(navigationTimeout.current);
+  }, []);
+  const [stage, setStage] = useState<"planning" | "opening" | "navigating" | null>(null);
   const [
     isLoading,
     setIsLoading,
@@ -40,59 +49,73 @@ export function ExpressSessionLauncher({ variant = "default", hasActiveSession =
     string | null
   >(null);
 
-  async function startSession() {
-    if (launchPending.current) {
-      return;
-    }
+  function openMission(url: string) {
+    // A full document navigation is intentional here: an App Router transition
+    // sometimes left the client button disabled without changing routes.
+    // The destination is server-authorized; preserve this native recovery path.
+    setDestination(url);
+    setStage("navigating");
+    navigationTimeout.current = window.setTimeout(() => {
+      launchPending.current = false;
+      setIsLoading(false);
+      setStage(null);
+      setError("L'ouverture prend trop de temps. Utilise le lien direct ci-dessous ou réessaie.");
+    }, 8_000);
+    window.location.replace(url);
+  }
 
+  async function startSession() {
+    if (launchPending.current) return;
     launchPending.current = true;
+    if (navigationTimeout.current !== null) {
+      window.clearTimeout(navigationTimeout.current);
+      navigationTimeout.current = null;
+    }
+    setDestination(null);
     setIsLoading(true);
+    setStage("planning");
     setError(null);
 
     try {
-      const response =
-        await fetch(
-          "/api/sessions/express-v1",
-          {
-            method: "POST",
-            signal: AbortSignal.timeout(20_000),
-          },
-        );
-
-      const data =
-        (await response.json()) as
-          | ExpressSessionResponse
-          | {
-              error?: string;
-            };
-
-      if (!response.ok) {
-        throw new Error(
-          "Impossible de préparer la session. Réessaie dans un instant.",
-        );
+      const response = await fetch("/api/sessions/express-v1", {
+        method: "POST",
+        signal: AbortSignal.timeout(20_000),
+      });
+      if (!response.ok) throw new Error("Session Express unavailable");
+      const session = await response.json() as ExpressSessionResponse;
+      if (typeof session.sessionId !== "string" || !session.sessionId) {
+        throw new Error("Invalid Express session");
       }
 
-      const session =
-        data as ExpressSessionResponse;
+      // The newly persisted plan's first slot is authoritative for a NEW session:
+      // the mission page and /mission-runs/start revalidate ownership, order and
+      // version. No speculative creation, prefetch or GET mutation.
+      const first = session.slots?.find(slot => slot.position === 1);
+      if (!session.resumed && first?.status === "pending" && typeof first.missionId === "string") {
+        openMission(`/missions/${encodeURIComponent(first.missionId)}?sessionId=${encodeURIComponent(session.sessionId)}`);
+        return;
+      }
 
-      // Resolve the authoritative next slot from the click, before navigating.
-      // No work runs on hover/prefetch; /next keeps ownership, order and idempotence.
+      // Existing sessions must reconcile persisted runs with slots via /next.
+      setStage("opening");
       const nextResponse = await fetch("/api/sessions/express-v1/next", {
         method: "POST",
         signal: AbortSignal.timeout(20_000),
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ sessionId: session.sessionId }),
       });
-      if (!nextResponse.ok) throw new Error("Impossible de préparer la session.");
+      if (!nextResponse.ok) throw new Error("Unable to resume Express session");
       const next = await nextResponse.json() as { completed: boolean; mission?: { id: string } };
-      // Replace the launcher so Back cannot restore its loading state from bfcache.
-      window.location.replace(next.completed
+      if (!next.completed && typeof next.mission?.id !== "string") {
+        throw new Error("Invalid next Mission");
+      }
+      openMission(next.completed
         ? `/express/continue?sessionId=${encodeURIComponent(session.sessionId)}`
         : `/missions/${encodeURIComponent(next.mission!.id)}?sessionId=${encodeURIComponent(session.sessionId)}`);
     } catch (err) {
       console.error("Unable to prepare Express session", err);
       setError("Impossible de préparer la session. Réessaie dans un instant.");
-
+      setStage(null);
       launchPending.current = false;
       setIsLoading(false);
     }
@@ -139,10 +162,23 @@ export function ExpressSessionLauncher({ variant = "default", hasActiveSession =
               void startSession();
             }}
           >
-            {isLoading
-              ? "Préparation…"
-              : hasActiveSession ? "Reprendre" : "Commencer"}
+            {isLoading ? (
+              <span className="inline-flex items-center justify-center gap-2">
+                <LoaderCircle aria-hidden="true" className="size-4 motion-safe:animate-spin" />
+                {stage === "planning" ? "Préparation du parcours…" : stage === "opening" ? "Chargement de la mission…" : "Ouverture…"}
+              </span>
+            ) : hasActiveSession ? "Reprendre" : "Commencer"}
           </Button>
+          {isLoading && (
+            <p role="status" aria-live="polite" className="text-center text-xs text-muted-foreground">
+              {stage === "planning" ? "Sélection des connaissances adaptées à ton niveau" : stage === "opening" ? "Création de ta mission et récupération du parcours" : "Ta mission arrive…"}
+            </p>
+          )}
+          {destination && (
+            <a href={destination} className="block text-center text-sm font-semibold text-brand-link underline underline-offset-4">
+              Ouvrir directement ma mission
+            </a>
+          )}
         </div>
       </CardContent>
     </Card>

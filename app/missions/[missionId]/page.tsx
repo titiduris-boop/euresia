@@ -37,11 +37,16 @@ type PageProps = {
 
 function MissionLoading() {
   return (
-    <div className="w-full rounded-xl border p-6">
-      <p className="text-sm text-muted-foreground">
-        Préparation de ta mission…
-      </p>
-    </div>
+    <section role="status" aria-live="polite" className="rounded-card border border-card-border bg-elevated p-5 sm:p-6">
+      <p className="euresia-eyebrow">Mission en préparation</p>
+      <h2 className="mt-2 text-xl font-semibold">Ta mission arrive…</h2>
+      <p className="mt-2 text-sm text-muted-foreground">Récupération de ta progression et des questions.</p>
+      <div aria-hidden="true" className="mt-5 space-y-3 motion-safe:animate-pulse">
+        <div className="h-2 w-full rounded-full bg-primary/15" />
+        <div className="h-4 w-3/4 rounded-full bg-muted" />
+        <div className="h-4 w-1/2 rounded-full bg-muted" />
+      </div>
+    </section>
   );
 }
 

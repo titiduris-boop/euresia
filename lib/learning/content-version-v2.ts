@@ -41,7 +41,10 @@ export async function resolveQuestionVersionV2(admin: Admin, userId: string, int
   return data as QuestionVersionV2;
 }
 
-export function publicQuestionVersionV2(q: QuestionVersionV2) {
+// Accept only fields needed for public presentation; callers can avoid fetching
+// any private solution payload or explanation when building the question UI.
+export function publicQuestionVersionV2(q: Pick<QuestionVersionV2,
+  "interaction_id" | "interaction_type" | "prompt" | "public_payload" | "base_difficulty">) {
   let payload:Record<string,unknown>={};
   if(q.interaction_type==='qcm'){
     const options=q.public_payload.options;

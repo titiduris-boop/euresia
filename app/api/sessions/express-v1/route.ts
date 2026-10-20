@@ -11,6 +11,7 @@ import {
 } from "@/lib/supabase/server";
 
 export async function POST() {
+  const startedAt = performance.now();
   try {
     const supabase =
       await createClient();
@@ -47,9 +48,13 @@ export async function POST() {
           user.id,
       });
 
-    return NextResponse.json(
-      session,
-    );
+    // Browser DevTools exposes server duration without any player data.
+    return NextResponse.json(session, {
+      headers: {
+        "Server-Timing": `express;dur=${(performance.now() - startedAt).toFixed(1)}`,
+        "Cache-Control": "no-store",
+      },
+    });
   } catch (
     error
   ) {

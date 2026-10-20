@@ -56,6 +56,14 @@ const suites = [
     "mode": "legacy"
   },
   {
+    "path": "scripts/test-express-fluidity-v1.mts",
+    "mode": "default"
+  },
+  {
+    "path": "scripts/test-mission-gameplay-v2.mts",
+    "mode": "legacy"
+  },
+  {
     "path": "scripts/test-review-session-v1.mts",
     "mode": "legacy"
   },
