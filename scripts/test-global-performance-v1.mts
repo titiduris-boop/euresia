@@ -1,0 +1,23 @@
+// Zero-network regression guards for the global navigation performance layer.
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+const read=(path:string)=>readFileSync(new URL("../"+path,import.meta.url),"utf8");
+const progression=read("lib/progression/player-progression-v1.ts");
+const knowledge=read("lib/progression/player-knowledge-v1.ts");
+const cache=read("lib/learning/shared-trainable-catalog-v3.ts");
+const mission=read("app/missions/[missionId]/page.tsx");
+assert.match(progression,/const verifiedV4 = v415IsOfficialScoring\(\)/);
+assert.ok(progression.indexOf("const verifiedV4") < progression.indexOf('createAdminClient().rpc("get_player_progression_facts_v1"'));
+assert.match(progression,/return presentOfficialV415\(legacy, null, "unavailable"\)/);
+assert.match(cache,/MAX_RELEASES = 2/);
+assert.match(cache,/MAX_AGE_MS = 5 \* 60 \* 1000/);
+assert.match(cache,/publicCatalogs\.get\(releaseId\)/);
+assert.match(cache,/data\.length !== 300/);
+assert.match(cache,/publicCatalogs\.delete\(releaseId\)/);
+assert.doesNotMatch(cache,/userId|p_user_id|auth\.getUser/);
+assert.match(knowledge,/getSharedTrainableCatalogV3\(admin,releaseId\)/);
+assert.match(knowledge,/get_player_knowledge_facts_v1/);
+assert.match(mission,/const missionDetailsPromise = Promise\.all\(/);
+assert.match(mission,/missionDetailsPromise,\s*missionResumeCandidatesV1/);
+assert.match(mission,/canonicalMissionRunV1\(/);
+console.log("PASS GLOBAL PERFORMANCE V1: shared public taxonomy only, V4 overlap, parallel Mission SSR, player isolation preserved");
