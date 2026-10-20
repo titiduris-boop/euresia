@@ -3,7 +3,6 @@
 import { ReportQuestionV1 } from "@/components/learning/report-question-v1";
 import { Check, X, Circle, Flame, Sparkles, ArrowLeft } from "lucide-react";
 import Link from 'next/link';
-import { useRouter } from 'next/navigation';
 import { missionResumeIndexV1 } from "@/lib/learning/mission-journey-v1";
 import { DiscoveryCard, type DiscoveryPayload } from "@/components/learning/learning-card-v1";
 
@@ -221,17 +220,50 @@ function SessionMissionTransition({
   correctAnswers: number; totalAnswers: number;
   sessionType: "express" | "review";
 }) {
-  const router = useRouter();
+  const [transitionError, setTransitionError] = useState(false);
+  const [retry, setRetry] = useState(0);
+
   useEffect(() => {
-    const timeout = window.setTimeout(() => {
-      if (sessionType === "review") {
-        router.replace(`/review/continue?sessionId=${encodeURIComponent(sessionId)}`);
+    let cancelled = false;
+    if (sessionType === "review") {
+      const timer = window.setTimeout(() => {
+        window.location.replace(`/review/continue?sessionId=${encodeURIComponent(sessionId)}`);
+      }, 650);
+      return () => { cancelled = true; window.clearTimeout(timer); };
+    }
+
+    // Acknowledge Mission completion before this component mounts. Resolve
+    // the next authoritative slot directly, rather than loading /continue,
+    // hydrating it, POSTing /next there and loading yet another route.
+    async function advanceExpress() {
+      const [response] = await Promise.all([
+        fetch("/api/sessions/express-v1/next", {
+          method: "POST",
+          signal: AbortSignal.timeout(20_000),
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ sessionId }),
+        }),
+        new Promise<void>(resolve => window.setTimeout(resolve, 650)),
+      ]);
+      if (!response.ok) throw new Error("Next Mission unavailable");
+      const next = await response.json() as { completed: boolean; mission?: { id: string } };
+      if (cancelled) return;
+      if (next.completed) {
+        window.location.replace(`/express/continue?sessionId=${encodeURIComponent(sessionId)}`);
+      } else if (typeof next.mission?.id === "string") {
+        window.location.replace(`/missions/${encodeURIComponent(next.mission.id)}?sessionId=${encodeURIComponent(sessionId)}`);
       } else {
-        router.replace(`/express/continue?sessionId=${encodeURIComponent(sessionId)}`);
+        throw new Error("Missing next Mission");
       }
-    }, 700);
-    return () => window.clearTimeout(timeout);
-  }, [sessionId, sessionType, router]);
+    }
+    void advanceExpress().catch(error => {
+      if (!cancelled) {
+        console.error("Unable to advance Express mission", error);
+        setTransitionError(true);
+      }
+    });
+    return () => { cancelled = true; };
+  }, [sessionId, sessionType, retry]);
 
   return (
     <div className="mission-design-v1 mx-auto max-w-xl space-y-5 px-2 py-8 text-center motion-safe:animate-in motion-safe:fade-in motion-safe:slide-in-from-bottom-2" data-testid="session-mission-transition" aria-live="polite">
@@ -250,7 +282,16 @@ function SessionMissionTransition({
           </span>;
         })}
       </div>
-      <p className="text-sm text-muted-foreground" role="status">{completedSession ? "Ouverture de tes résultats…" : "Mission suivante…"}</p>
+      <p className="text-sm text-muted-foreground" role="status">{transitionError ? "La mission suivante met trop de temps à répondre." : completedSession ? "Ouverture de tes résultats…" : "Mission suivante…"}</p>
+      {transitionError && (
+        <div className="flex flex-wrap justify-center gap-3">
+          <Button onClick={() => { setTransitionError(false); setRetry(n => n + 1); }}>Réessayer</Button>
+          <Link href={sessionType === "review"
+            ? `/review/continue?sessionId=${encodeURIComponent(sessionId)}`
+            : `/express/continue?sessionId=${encodeURIComponent(sessionId)}`}
+            className="progression-link">Reprendre manuellement</Link>
+        </div>
+      )}
     </div>
   );
 }
@@ -369,6 +410,8 @@ export function MissionRunner({
   const [gameplayAnswers, setGameplayAnswers] = useState<boolean[]>(() => (resume?.answers ?? []).map(answer => answer.isCorrect));
   const answerPending = useRef(false);
   const completionPending = useRef(false);
+  const feedbackTimer = useRef<number | null>(null);
+  const [feedbackPaused, setFeedbackPaused] = useState(false);
 
   const startedAtRef =
     useRef<number>(
@@ -516,7 +559,7 @@ export function MissionRunner({
     setResult(
       null,
     );
-
+    setFeedbackPaused(false);
     setError(
       null,
     );
@@ -526,6 +569,15 @@ export function MissionRunner({
   }, [
     currentIndex,
   ]);
+
+  // Ensure a late feedback timeout cannot skip the next question, or fire
+  // after this Mission unmounts. Manual advance and pause clear it as well.
+  useEffect(() => () => {
+    if (feedbackTimer.current !== null) {
+      window.clearTimeout(feedbackTimer.current);
+      feedbackTimer.current = null;
+    }
+  }, [currentIndex]);
 
   // -------------------------------------------------------
   // Loading Mission run
@@ -590,6 +642,27 @@ export function MissionRunner({
           index === currentIndex ? index + 1 : index,
       );
     }
+  }
+
+  function clearFeedbackTimer() {
+    if (feedbackTimer.current !== null) {
+      window.clearTimeout(feedbackTimer.current);
+      feedbackTimer.current = null;
+    }
+  }
+
+  function continueFromFeedback() {
+    clearFeedbackTimer();
+    if (currentIndex === steps.length - 1) {
+      void completeMission();
+    } else {
+      goNext();
+    }
+  }
+
+  function pauseFeedback() {
+    clearFeedbackTimer();
+    setFeedbackPaused(true);
   }
 
   // -------------------------------------------------------
@@ -1147,30 +1220,16 @@ export function MissionRunner({
         ],
       );
 
-      // Correct answer:
-      // briefly show feedback,
-      // then automatically advance.
-      if (
-        attempt.isCorrect
-      ) {
-        await new Promise<void>(
-          (resolve) => {
-            window.setTimeout(
-              resolve,
-              3000,
-            );
-          },
-        );
-
-        if (
-          currentIndex ===
-          steps.length - 1
-        ) {
-          await completeMission();
-        } else {
-          goNext();
-        }
-      }
+      // The server has acknowledged the attempt: never advance before that.
+      // 3,000 ms previously blocked every correct answer, while incorrect
+      // answers were manual-only. Feedback remains readable, with a pause
+      // control for learners who want more time with a correction.
+      clearFeedbackTimer();
+      setFeedbackPaused(false);
+      feedbackTimer.current = window.setTimeout(
+        continueFromFeedback,
+        attempt.isCorrect ? 650 : 1600,
+      );
     } catch (err) {
       console.error("Mission request failed", err);
       setError("Impossible de confirmer l’enregistrement de ta réponse. Reprends la mission pour vérifier où tu en es.");
@@ -1478,33 +1537,28 @@ export function MissionRunner({
                   )}
 
                   {!result.isCorrect && (
-                    <Button
-                      className="min-h-11 h-auto w-full whitespace-normal"
-                      disabled={
-                        isCompleting
-                      }
-                      onClick={() => {
-                        if (
-                          currentIndex ===
-                          steps.length -
-                            1
-                        ) {
-                          void completeMission();
-                        } else {
-                          goNext();
-                        }
-                      }}
-                    >
-                      {currentIndex ===
-                      steps.length - 1
-                        ? isCompleting
-                          ? "Finalisation…"
-                          : sessionId
-                            ? "Continuer la session"
-                            : "Voir mes résultats"
-                        : "Continuer"}
+                <div className="space-y-2">
+                  {!feedbackPaused && result.explanation && (
+                    <Button variant="outline" className="min-h-11 w-full" onClick={pauseFeedback}>
+                      Prendre le temps de lire la correction
                     </Button>
                   )}
+                  <Button
+                    className="min-h-11 h-auto w-full whitespace-normal"
+                    disabled={isCompleting}
+                    onClick={continueFromFeedback}
+                  >
+                    {currentIndex === steps.length - 1
+                      ? isCompleting ? "Finalisation…" : sessionId ? "Continuer la session" : "Voir mes résultats"
+                      : feedbackPaused ? "Continuer" : "Question suivante"}
+                  </Button>
+                  {!feedbackPaused && !error && (
+                    <p className="text-center text-xs text-muted-foreground" role="status">
+                      Passage automatique dans un instant…
+                    </p>
+                  )}
+                </div>
+              )}
                 </div>
               )}
             </CardContent>
