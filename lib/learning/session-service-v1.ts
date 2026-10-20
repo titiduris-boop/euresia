@@ -11,7 +11,7 @@ import {
   createAdminClient,
 } from "@/lib/supabase/admin";
 import { loadEditorialMissionCandidates } from "@/lib/learning/session-candidates-v1";
-import {loadSelectionCatalogV3} from './selection-catalog-v3';
+import {loadSessionSelectionCatalogV3} from './public-session-catalog-v1';
 
 type AdminClient = ReturnType<
   typeof createAdminClient
@@ -339,7 +339,7 @@ export async function ensureReviewSessionV1({ userId }: { userId: string }) {
   const existing = await loadActiveReviewSession({ admin, userId });
   if (existing) return existing;
   const now = new Date();
-  const selectionCatalog=await loadSelectionCatalogV3(admin);
+  const selectionCatalog=await loadSessionSelectionCatalogV3(admin);
   const [candidates, globalRating] = await Promise.all([
     loadEditorialMissionCandidates({ admin, userId, now,forReview:true,selectionReleaseId:selectionCatalog?.releaseId,selectionCatalog }), loadGlobalRating({ admin, userId }),
   ]);
@@ -381,8 +381,10 @@ export async function ensureReviewSessionV1({ userId }: { userId: string }) {
 
 export async function ensureExpressSessionV1({
   userId,
+  onTiming,
 }: {
   userId: string;
+  onTiming?: (phase: "lookup" | "catalog" | "candidates" | "persist", elapsedMs: number) => void;
 }) {
   const admin =
     createAdminClient();
@@ -391,11 +393,13 @@ export async function ensureExpressSessionV1({
   // Existing active session wins.
   // ----------------------------------------------------------
 
+  const lookupStartedAt = performance.now();
   const existing =
     await loadActiveExpressSession({
       admin,
       userId,
     });
+  onTiming?.("lookup", performance.now() - lookupStartedAt);
 
   if (
     existing
@@ -407,34 +411,33 @@ export async function ensureExpressSessionV1({
   // Build player context.
   // ----------------------------------------------------------
 
-  const now =
-    new Date();
-  const selectionCatalog=await loadSelectionCatalogV3(admin);
-
-  const [
-    candidates,
-    globalRating,
-    completedExpressSessionCount,
-  ] =
-    await Promise.all([
-      loadEditorialMissionCandidates({
+  const now = new Date();
+  // Launch independent player facts while the public catalogue is looked up.
+  // These facts remain strictly request-owned; only editorial data is cached.
+  const catalogAndCandidates = (async () => {
+    const catalogStartedAt = performance.now();
+    const selectionCatalog = await loadSessionSelectionCatalogV3(admin);
+    onTiming?.("catalog", performance.now() - catalogStartedAt);
+    const candidatesStartedAt = performance.now();
+    const candidates = await loadEditorialMissionCandidates({
         admin,
         userId,
         now,
-        selectionReleaseId:selectionCatalog?.releaseId,
+        selectionReleaseId: selectionCatalog?.releaseId,
         selectionCatalog,
-      }),
-
-      loadGlobalRating({
-        admin,
-        userId,
-      }),
-
-      countCompletedExpressSessions({
-        admin,
-        userId,
-      }),
-    ]);
+      });
+    onTiming?.("candidates", performance.now() - candidatesStartedAt);
+    return { selectionCatalog, candidates };
+  })();
+  const [
+    { selectionCatalog, candidates },
+    globalRating,
+    completedExpressSessionCount,
+  ] = await Promise.all([
+    catalogAndCandidates,
+    loadGlobalRating({ admin, userId }),
+    countCompletedExpressSessions({ admin, userId }),
+  ]);
 
   if (
     candidates.length ===
@@ -476,6 +479,7 @@ export async function ensureExpressSessionV1({
   // Persist Learning Session.
   // ----------------------------------------------------------
 
+  const persistStartedAt = performance.now();
   const {
     data: session,
     error: sessionError,
@@ -633,6 +637,7 @@ export async function ensureExpressSessionV1({
     );
   }
 
+  onTiming?.("persist", performance.now() - persistStartedAt);
   return {
     sessionId:
       session.id,

@@ -5,7 +5,7 @@ import { createClient } from "@/lib/supabase/server";
 import { canonicalMissionRunV1, missionResumeCandidatesV1, missionResumeAnswersV1 } from "@/lib/learning/mission-run-resume-v1";
 import { mutationIdV1 } from "@/lib/learning/mutation-id-v1";
 import { contentVersioningEnabledV2 } from "@/lib/learning/content-version-v2";
-import {loadSelectionCatalogV3} from '@/lib/learning/selection-catalog-v3';
+import {loadSessionSelectionCatalogV3} from '@/lib/learning/public-session-catalog-v1';
 
 async function clientCanResumeVersion(admin: ReturnType<typeof createAdminClient>, userId: string, runId: string, protocol: unknown) {
   if (!contentVersioningEnabledV2() || protocol === 2) return true;
@@ -35,7 +35,11 @@ function isValidTimezone(
 
 
 function withServerTiming(response: NextResponse, startedAt: number) {
-  response.headers.set("Server-Timing", `total;dur=${(performance.now() - startedAt).toFixed(1)}`);
+  const ms = (performance.now() - startedAt).toFixed(1);
+  response.headers.set("Server-Timing", `mission-start;dur=${ms}`);
+  if (process.env.EURESIA_PERF_DIAGNOSTICS === "1") {
+    console.info("[EuresiaPerf] mission-start;dur=" + ms + ";status=" + response.status);
+  }
   return response;
 }
 
@@ -411,7 +415,7 @@ export async function POST(
       } else {
         // Standalone Missions do not have a previously validated pinned plan.
         // Preserve the existing exhaustive release/candidate safety check.
-        const catalog = await loadSelectionCatalogV3(admin);
+        const catalog = await loadSessionSelectionCatalogV3(admin);
         if (!catalog || ids.some(id => !catalog.interactions.has(id))) return unavailable();
         selectionReleaseId = catalog.releaseId;
       }

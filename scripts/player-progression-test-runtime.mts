@@ -22,6 +22,7 @@ registerHooks({
     if (specifier === "next/link") return nextResolve("next/link.js", context);
     const mocks: Record<string, string> = {
       "server-only": "export {};",
+    "next/cache": "export const cacheLife = () => {};",
       "next/headers": "export const cookies = async () => ({get: () => undefined});",
       "next/navigation": `export const redirect = path => {throw new Error('redirect:' + path)};
         export const notFound = () => {throw new Error('notFound')};`,

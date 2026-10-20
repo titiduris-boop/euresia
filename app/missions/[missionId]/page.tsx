@@ -54,7 +54,9 @@ async function MissionContent({
   params,
   searchParams,
 }: PageProps) {
+  const pageStartedAt = performance.now();
   await requirePlayerEntryV1();
+  const gateDuration = performance.now() - pageStartedAt;
   const {
     missionId,
   } =
@@ -173,6 +175,8 @@ async function MissionContent({
       intention: currentSlot.intention,
     };
   }
+
+  const contextDuration = performance.now() - pageStartedAt - gateDuration;
 
   // -------------------------------------------------------
   // Mission
@@ -342,6 +346,13 @@ async function MissionContent({
   // Restore position from this player's persisted answers, without replaying scored attempts.
   const selected = canonicalMissionRunV1(resumeRuns, stepRows, answers, user.id, missionId).selected;
   const resume = selected ? { missionRunId: selected.run.id, answeredStepIds: selected.answeredStepIds, answers: selected.answers } : null;
+  if (process.env.EURESIA_PERF_DIAGNOSTICS === "1") {
+    const totalDuration = performance.now() - pageStartedAt;
+    console.info("[EuresiaPerf] mission-page;gate=" + gateDuration.toFixed(1)
+      + ";context=" + contextDuration.toFixed(1)
+      + ";content=" + (totalDuration - gateDuration - contextDuration).toFixed(1)
+      + ";total=" + totalDuration.toFixed(1));
+  }
 
   return (
     <MissionRunner

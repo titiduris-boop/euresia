@@ -64,6 +64,10 @@ const suites = [
     "mode": "default"
   },
   {
+    "path": "scripts/test-public-session-catalog-v1.mts",
+    "mode": "default"
+  },
+  {
     "path": "scripts/test-v413-bounded-shadow-read.mts",
     "mode": "default"
   },
