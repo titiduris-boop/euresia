@@ -377,20 +377,44 @@ export async function POST(
     // Express already has a unique slot. Standalone starts share a primary
     // key derived from their predecessor, so concurrent tabs cannot fork a run.
     // A finished/abandoned run creates a new scope for the next normal replay.
-    let selectionReleaseId:string|undefined;
-    if(process.env.CONTENT_CATALOG_V3==='1'){
-      if(learningSessionId){
-        const {data:parent,error}=await admin.from('learning_sessions').select('content_release_id')
-          .eq('id',learningSessionId).eq('user_id',user.id).single();
-        if(error||!parent)throw new Error('Session version unavailable');
-        selectionReleaseId=parent.content_release_id;
+    let selectionReleaseId: string | undefined;
+    if (process.env.CONTENT_CATALOG_V3 === "1") {
+      if (!contentVersioningEnabledV2()) throw new Error("V3 requires version-aware writes");
+      const unavailable = () => NextResponse.json({
+        error: "Cette mission est indisponible dans le parcours actuel. Reviens au choix des missions.",
+      }, { status: 409 });
+
+      const { data: steps, error: stepsError } = await admin.from("mission_steps")
+        .select("interaction_id").eq("mission_id", mission.id).not("interaction_id", "is", null);
+      if (stepsError || !steps) throw new Error("Mission selection unavailable");
+      const ids = steps.map(step => step.interaction_id)
+        .filter((id): id is string => typeof id === "string" && id.length > 0);
+      if (ids.length !== 3 || new Set(ids).size !== 3) return unavailable();
+
+      if (learningSessionId) {
+        // An Express/Review session is created only after validating the full
+        // 900-question immutable catalogue and pins its content release.
+        // Recheck only THIS Mission's three immutable question memberships.
+        // The DB has a unique (release_id, interaction_id) index.
+        const { data: parent, error: parentError } = await admin.from("learning_sessions")
+          .select("content_release_id").eq("id", learningSessionId).eq("user_id", user.id).single();
+        if (parentError || typeof parent?.content_release_id !== "string" || !parent.content_release_id) {
+          throw new Error("Session version unavailable");
+        }
+        selectionReleaseId = parent.content_release_id;
+        const { data: versions, error: versionError } = await admin.from("interaction_versions_v2")
+          .select("interaction_id").eq("release_id", selectionReleaseId).in("interaction_id", ids);
+        if (versionError || !versions) throw new Error("Session question versions unavailable");
+        if (versions.length !== ids.length || versions.some(v => !ids.includes(v.interaction_id))) {
+          return unavailable();
+        }
+      } else {
+        // Standalone Missions do not have a previously validated pinned plan.
+        // Preserve the existing exhaustive release/candidate safety check.
+        const catalog = await loadSelectionCatalogV3(admin);
+        if (!catalog || ids.some(id => !catalog.interactions.has(id))) return unavailable();
+        selectionReleaseId = catalog.releaseId;
       }
-      const catalog=await loadSelectionCatalogV3(admin,{releaseId:selectionReleaseId});
-      const {data:steps,error}=await admin.from('mission_steps').select('interaction_id').eq('mission_id',mission.id).not('interaction_id','is',null);
-      if(error||!steps)throw new Error('Mission selection unavailable');
-      if(!catalog||steps.length!==3||steps.some(s=>!catalog.interactions.has(s.interaction_id)))
-        return NextResponse.json({error:'Cette mission est indisponible dans le parcours actuel. Reviens au choix des missions.'},{status:409});
-      selectionReleaseId=catalog.releaseId;
     }
     let standaloneRunId: string | undefined;
     if (!sessionSlotId) {

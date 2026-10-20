@@ -34,4 +34,9 @@ assert.ok(questions.includes('versionsById = new Map'),"one batch replaces per-q
 assert.ok(questions.includes('select("release_id,interaction_id,interaction_type,prompt,public_payload,base_difficulty")'),"never fetch private solutions for presentation");
 assert.ok(questions.includes('version.release_id !== runReleaseId'),"pin exact immutable question release");
 assert.ok(questions.includes('Server-Timing'),"question latency observable in browser");
+const start=read("app/api/mission-runs/start/route.ts");
+assert.ok(start.includes('if (learningSessionId) {'),"session-bound starts keep the pinned safety gate");
+assert.ok(start.includes('select("interaction_id").eq("release_id", selectionReleaseId).in("interaction_id", ids)'),"only three pinned question IDs checked");
+assert.ok(start.includes("const catalog = await loadSelectionCatalogV3(admin);"),"standalone still verifies the complete release");
+assert.ok(start.includes('new Set(ids).size !== 3'),"refuse malformed or duplicate Mission interactions");
 console.log("PASS EXPRESS FLUIDITY V1: pinned catalogue reused, auth request cached, SPA transitions, stage feedback, official scoring receipts preserved");
