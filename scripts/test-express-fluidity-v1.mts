@@ -22,8 +22,11 @@ assert.ok(launcher.includes('Ouvrir directement ma mission'), "Direct navigation
 for (const stage of ["planning","opening","navigating"]) assert.ok(launcher.includes('setStage("'+stage+'")'));
 assert.ok(launcher.includes('role="status" aria-live="polite"'));
 assert.ok(runner.includes('fetch("/api/sessions/express-v1/next"'), "Express moves directly to next Mission without intermediate page");
-assert.ok(runner.includes('attempt.isCorrect ? 650 : 1600'), "both answers advance automatically");
-assert.ok(runner.includes('function clearFeedbackTimer()') && runner.includes('function pauseFeedback()'), "feedback timers are cancellable");
+assert.ok(runner.includes('if (attempt.isCorrect) {'), "only correct answers advance automatically");
+assert.ok(runner.includes('window.setTimeout(continueFromFeedback, 650)'), "correct answer feedback remains quick");
+assert.ok(!runner.includes('1600') && !runner.includes('function pauseFeedback()'), "wrong answers never auto-advance");
+assert.ok(runner.includes('onClick={continueFromFeedback}') && runner.includes('"Suivant"'), "wrong answer requires explicit action");
+assert.ok(runner.includes('function clearFeedbackTimer()'), "feedback timers remain cancellable");
 assert.ok(runner.includes('window.location.replace'), "transitions use reliable native navigation");
 assert.ok(mission.includes("Mission en préparation") && mission.includes('role="status" aria-live="polite"'));
 assert.ok(express.includes("await getRequestUserV1()") && !express.includes("supabase.auth.getUser()"));

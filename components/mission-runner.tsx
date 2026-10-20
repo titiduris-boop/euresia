@@ -411,7 +411,6 @@ export function MissionRunner({
   const answerPending = useRef(false);
   const completionPending = useRef(false);
   const feedbackTimer = useRef<number | null>(null);
-  const [feedbackPaused, setFeedbackPaused] = useState(false);
 
   const startedAtRef =
     useRef<number>(
@@ -559,7 +558,6 @@ export function MissionRunner({
     setResult(
       null,
     );
-    setFeedbackPaused(false);
     setError(
       null,
     );
@@ -658,11 +656,6 @@ export function MissionRunner({
     } else {
       goNext();
     }
-  }
-
-  function pauseFeedback() {
-    clearFeedbackTimer();
-    setFeedbackPaused(true);
   }
 
   // -------------------------------------------------------
@@ -1220,16 +1213,13 @@ export function MissionRunner({
         ],
       );
 
-      // The server has acknowledged the attempt: never advance before that.
-      // 3,000 ms previously blocked every correct answer, while incorrect
-      // answers were manual-only. Feedback remains readable, with a pause
-      // control for learners who want more time with a correction.
+      // Never advance before the server acknowledges the answer.
+      // Correct answers continue quickly. Incorrect answers display the
+      // explanation indefinitely until the player explicitly clicks "Suivant".
       clearFeedbackTimer();
-      setFeedbackPaused(false);
-      feedbackTimer.current = window.setTimeout(
-        continueFromFeedback,
-        attempt.isCorrect ? 650 : 1600,
-      );
+      if (attempt.isCorrect) {
+        feedbackTimer.current = window.setTimeout(continueFromFeedback, 650);
+      }
     } catch (err) {
       console.error("Mission request failed", err);
       setError("Impossible de confirmer l’enregistrement de ta réponse. Reprends la mission pour vérifier où tu en es.");
@@ -1537,28 +1527,16 @@ export function MissionRunner({
                   )}
 
                   {!result.isCorrect && (
-                <div className="space-y-2">
-                  {!feedbackPaused && result.explanation && (
-                    <Button variant="outline" className="min-h-11 w-full" onClick={pauseFeedback}>
-                      Prendre le temps de lire la correction
+                    <Button
+                      className="min-h-11 h-auto w-full whitespace-normal"
+                      disabled={isCompleting}
+                      onClick={continueFromFeedback}
+                    >
+                      {currentIndex === steps.length - 1
+                        ? isCompleting ? "Finalisation…" : sessionId ? "Continuer la session" : "Voir mes résultats"
+                        : "Suivant"}
                     </Button>
                   )}
-                  <Button
-                    className="min-h-11 h-auto w-full whitespace-normal"
-                    disabled={isCompleting}
-                    onClick={continueFromFeedback}
-                  >
-                    {currentIndex === steps.length - 1
-                      ? isCompleting ? "Finalisation…" : sessionId ? "Continuer la session" : "Voir mes résultats"
-                      : feedbackPaused ? "Continuer" : "Question suivante"}
-                  </Button>
-                  {!feedbackPaused && !error && (
-                    <p className="text-center text-xs text-muted-foreground" role="status">
-                      Passage automatique dans un instant…
-                    </p>
-                  )}
-                </div>
-              )}
                 </div>
               )}
             </CardContent>
