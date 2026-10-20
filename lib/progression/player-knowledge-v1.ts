@@ -4,16 +4,18 @@ import { cache } from "react";
 import { getRequestUserV1 } from "@/lib/auth/request-user-v1";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { buildPlayerKnowledgeV1, type PlayerKnowledgeFactsV1 } from "./player-knowledge-model-v1";
-import {loadSelectionCatalogV3} from '@/lib/learning/selection-catalog-v3';
+import {loadActiveReleaseIdV3} from '@/lib/learning/selection-catalog-v3';
 
 export const getPlayerKnowledgeV1 = cache(async (asOf?: string) => {
   const { data: { user }, error: authError } = await getRequestUserV1();
   if (authError) throw authError;
   if (!user) throw new Error("Authentication required for player knowledge");
   const admin=createAdminClient();
-  const selection=await loadSelectionCatalogV3(admin);
+  // Public training overview needs only the 300-node projection, not a full
+  // paginated read of the 900 versioned questions on every navigation.
+  const releaseId=await loadActiveReleaseIdV3(admin);
   let selectedCatalog:unknown=catalog;
-  if(selection?.isV3){
+  if(releaseId?.startsWith('culture-g-v3-')){
     const {data,error}=await admin.rpc('selection_trainable_catalog_v3');
     if(error||!Array.isArray(data)||data.length!==300)throw new Error('Knowledge catalogue unavailable');
     selectedCatalog=data;
