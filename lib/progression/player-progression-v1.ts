@@ -14,20 +14,26 @@ export const getPlayerProgressionV1 = cache(async () => {
   if (authError) throw authError;
   if (!user) throw new Error("Authentication required for player progression");
 
+  // These independent, read-only facts both belong to the authenticated actor.
+  // Run V4 evidence verification in parallel with the legacy progression RPC,
+  // instead of serializing two potentially multi-query server workflows.
+  const verifiedV4 = v415IsOfficialScoring()
+    ? readVerifiedV415(user.id).then(
+        value => ({ value, error: null as unknown }),
+        error => ({ value: null, error: error as unknown }),
+      )
+    : null;
   const { data, error } = await createAdminClient().rpc("get_player_progression_facts_v1", {
     p_user_id: user.id,
     p_history_limit: 100,
   });
   if (error) throw error;
   if (!data) throw new Error("Unable to load player progression");
-  const legacy=buildPlayerProgressionV1(user.id, data as PlayerProgressionFactsV1);
-  if(!v415IsOfficialScoring())return legacy;
-  try {
-    const v4=await readVerifiedV415(user.id);
-    return presentOfficialV415(legacy,v4);
-  } catch(error) {
-    // Never call the V0 historical score "V4" after a validation failure.
-    console.error("V4.15 official rating unavailable",error instanceof Error?error.message:"Unknown");
-    return presentOfficialV415(legacy,null,"unavailable");
-  }
+  const legacy = buildPlayerProgressionV1(user.id, data as PlayerProgressionFactsV1);
+  if (!verifiedV4) return legacy;
+  const result = await verifiedV4;
+  if (!result.error) return presentOfficialV415(legacy, result.value);
+  // Fail closed: a failed V4 verification must never be labeled as a V4 score.
+  console.error("V4.15 official rating unavailable", result.error instanceof Error ? result.error.message : "Unknown");
+  return presentOfficialV415(legacy, null, "unavailable");
 });

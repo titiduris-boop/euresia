@@ -5,6 +5,7 @@ import { getRequestUserV1 } from "@/lib/auth/request-user-v1";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { buildPlayerKnowledgeV1, type PlayerKnowledgeFactsV1 } from "./player-knowledge-model-v1";
 import {loadActiveReleaseIdV3} from '@/lib/learning/selection-catalog-v3';
+import { getSharedTrainableCatalogV3 } from '@/lib/learning/shared-trainable-catalog-v3';
 
 export const getPlayerKnowledgeV1 = cache(async (asOf?: string) => {
   const { data: { user }, error: authError } = await getRequestUserV1();
@@ -16,9 +17,9 @@ export const getPlayerKnowledgeV1 = cache(async (asOf?: string) => {
   const releaseId=await loadActiveReleaseIdV3(admin);
   let selectedCatalog:unknown=catalog;
   if(releaseId?.startsWith('culture-g-v3-')){
-    const {data,error}=await admin.rpc('selection_trainable_catalog_v3');
-    if(error||!Array.isArray(data)||data.length!==300)throw new Error('Knowledge catalogue unavailable');
-    selectedCatalog=data;
+    // Immutable public taxonomy can be shared safely across requests.
+    // The active release is checked on every request; no player facts are cached.
+    selectedCatalog=await getSharedTrainableCatalogV3(admin,releaseId);
   }
   const { data, error } = await admin.rpc("get_player_knowledge_facts_v1", {
     p_user_id: user.id,

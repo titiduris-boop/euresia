@@ -60,6 +60,14 @@ const suites = [
     "mode": "default"
   },
   {
+    "path": "scripts/test-global-performance-v1.mts",
+    "mode": "default"
+  },
+  {
+    "path": "scripts/test-v413-bounded-shadow-read.mts",
+    "mode": "default"
+  },
+  {
     "path": "scripts/test-mission-gameplay-v2.mts",
     "mode": "legacy"
   },

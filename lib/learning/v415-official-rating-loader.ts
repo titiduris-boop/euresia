@@ -32,27 +32,32 @@ export async function readVerifiedV415(userId:string){
     .eq("user_id",userId).in("id",ids)),
  ]);
  const issuedRunIds=unique(presentations.map(p=>p.mission_run_id));
- const allRunAnswers=await readManyByKeysV413(issuedRunIds,async ids=>
-  await admin.from("attempts").select("id,mission_run_id,mission_step_id,v411_presentation_id")
-   .eq("user_id",userId).in("mission_run_id",ids));
- assertCompleteShadowRunCoverageV412(events.map(e=>e.attempt_id),issuedRunIds,allRunAnswers);
-
+ // These are independent read-only evidence sets. Run together, while the
+ // bounded paginator limits PostgREST concurrency within each large cohort.
  const nodeIds=unique(attempts.map(a=>a.knowledge_node_id));
  const stepIds=unique(presentations.map(p=>p.mission_step_id));
  const releaseIds=unique(presentations.map(p=>p.release_id));
- const [nodes,steps]=await Promise.all([
+ const [allRunAnswers,nodes,steps,versions]=await Promise.all([
+  readManyByKeysV413(issuedRunIds,async ids=>
+   await admin.from("attempts").select("id,mission_run_id,mission_step_id,v411_presentation_id")
+    .eq("user_id",userId).in("mission_run_id",ids)),
   readExactByIdV413(nodeIds,async ids=>
    await admin.from("knowledge_nodes").select("id,chapter_id,importance").in("id",ids)),
   readExactByIdV413(stepIds,async ids=>
    await admin.from("mission_steps").select("id,role").in("id",ids)),
+  (async()=>{
+    const result:Array<{release_id:string;interaction_id:string;knowledge_node_id:string}>=[];
+    for(const releaseId of releaseIds){
+      const ids=unique(presentations.filter(p=>p.release_id===releaseId).map(p=>p.interaction_id));
+      result.push(...await readManyByKeysV413(ids,async batch=>
+        await admin.from("interaction_versions_v2").select("release_id,interaction_id,knowledge_node_id")
+          .eq("release_id",releaseId).in("interaction_id",batch)));
+    }
+    return result;
+  })(),
  ]);
- const versions:Array<{release_id:string;interaction_id:string;knowledge_node_id:string}>=[];
- for(const releaseId of releaseIds){
-  const ids=unique(presentations.filter(p=>p.release_id===releaseId).map(p=>p.interaction_id));
-  versions.push(...await readManyByKeysV413(ids,async batch=>
-   await admin.from("interaction_versions_v2").select("release_id,interaction_id,knowledge_node_id")
-    .eq("release_id",releaseId).in("interaction_id",batch)));
- }
+ assertCompleteShadowRunCoverageV412(events.map(e=>e.attempt_id),issuedRunIds,allRunAnswers);
+
  const chapters=await readExactByIdV413(unique(nodes.map(n=>n.chapter_id)),async ids=>
   await admin.from("chapters").select("id,theme_id").in("id",ids));
  const themes=await readExactByIdV413(unique(chapters.map(c=>c.theme_id)),async ids=>

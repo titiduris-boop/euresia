@@ -92,6 +92,19 @@ async function MissionContent({
     );
   }
 
+  // Start the public validated Mission/step reads as soon as ownership is
+  // authenticated. They are independent of session-slot reconciliation, so
+  // overlapping their latency removes a round trip from session navigation.
+  // No mutation or private answer is included in this speculative read.
+  const missionDetailsPromise = Promise.all([
+    supabase.from("missions")
+      .select("id,title,description,estimated_duration_seconds")
+      .eq("id",missionId).eq("validation_status","validated").single(),
+    supabase.from("mission_steps")
+      .select("id,position,role,interaction_id,public_payload")
+      .eq("mission_id",missionId).order("position",{ascending:true}),
+  ]);
+
   // Read the persisted intention for this user's V1 session.
   let sessionContext: ExpressMissionContext | null = null;
   let sessionType: "express" | "review" = "express";
@@ -165,55 +178,11 @@ async function MissionContent({
   // Mission
   // -------------------------------------------------------
 
-  const [
+  const [[
     { data: mission, error: missionError },
     { data: stepRows, error: stepsError },
-    resumeRuns,
-  ] = await Promise.all([
-    supabase
-      .from(
-        "missions",
-      )
-      .select(
-        `
-          id,
-          title,
-          description,
-          estimated_duration_seconds
-        `,
-      )
-      .eq(
-        "id",
-        missionId,
-      )
-      .eq(
-        "validation_status",
-        "validated",
-      )
-      .single(),
-    supabase
-      .from(
-        "mission_steps",
-      )
-      .select(
-        `
-          id,
-          position,
-          role,
-          interaction_id,
-          public_payload
-        `,
-      )
-      .eq(
-        "mission_id",
-        missionId,
-      )
-      .order(
-        "position",
-        {
-          ascending: true,
-        },
-      ),
+  ], resumeRuns] = await Promise.all([
+    missionDetailsPromise,
     missionResumeCandidatesV1(supabase, user.id, missionId, { sessionId, slotId: resumeSlotId }),
   ]);
   if (missionError || !mission) notFound();

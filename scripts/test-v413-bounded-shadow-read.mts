@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import {
  chunksV413,readExactByIdV413,readManyByKeysV413,
- V413_BATCH_SIZE,V413_MAX_SHADOW_EVENTS,V413_MAX_CANONICAL_ANSWERS,
+ V413_BATCH_SIZE,V413_MAX_SHADOW_EVENTS,V413_MAX_CANONICAL_ANSWERS,V413_MAX_PARALLEL_READS,
 } from "../lib/learning/v413-bounded-shadow-read.ts";
 
 const ids=(count:number)=>Array.from({length:count},(_,i)=>"id-"+i);
@@ -63,5 +63,32 @@ await test("oversized provenance result refuses implicit truncation",async()=>{
  await assert.rejects(readManyByKeysV413(["id"],async ()=>
    ({data:Array.from({length:951},(_,i)=>({id:String(i)})),error:null})),
    /unbounded provenance page/);
+});
+await test("bounded concurrency preserves evidence ordering",async()=>{
+ const keys=ids(169);let active=0,maxActive=0;
+ const rows=await readExactByIdV413(keys,async chunk=>{
+  active++;maxActive=Math.max(maxActive,active);
+  await new Promise(resolve=>setTimeout(resolve,chunk[0]==="id-0"?15:2));
+  active--;
+  return {data:chunk.map(id=>({id})),error:null};
+ });
+ assert.deepEqual(rows.map(x=>x.id),keys);
+ assert.ok(maxActive>1 && maxActive<=V413_MAX_PARALLEL_READS);
+});
+await test("bounded provenance concurrency preserves all row data",async()=>{
+ const keys=ids(131);let active=0,maxActive=0;
+ const rows=await readManyByKeysV413(keys,async chunk=>{
+  active++;maxActive=Math.max(maxActive,active);
+  await new Promise(resolve=>setTimeout(resolve,chunk[0]==="id-0"?12:1));
+  active--;
+  return {data:chunk.flatMap(id=>[{id,type:"one"},{id,type:"two"}]),error:null};
+ });
+ assert.deepEqual(rows.flatMap((x,i)=>i%2===0?[x.id]:[]),keys);
+ assert.ok(maxActive>1 && maxActive<=V413_MAX_PARALLEL_READS);
+});
+await test("errors in concurrent evidence batches remain fatal",async()=>{
+ await assert.rejects(readExactByIdV413(ids(95),async chunk=>
+   ({data:chunk[0]==="id-40"?null:chunk.map(id=>({id})),error:chunk[0]==="id-40"?new Error("db"):null})),
+  /evidence lookup unavailable/);
 });
 console.log("PASS V4.13: "+tests+" pagination and data-integrity tests");
