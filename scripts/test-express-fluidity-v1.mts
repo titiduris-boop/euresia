@@ -11,7 +11,7 @@ const mission=read("app/missions/[missionId]/page.tsx");
 const api=read("app/api/sessions/express-v1/route.ts");
 assert.ok(loader.includes("selectionCatalog === undefined"));
 assert.ok(loader.includes("catalog.releaseId !== selectionReleaseId"));
-assert.ok(service.includes("selectionReleaseId:selectionCatalog?.releaseId,\n        selectionCatalog"));
+assert.ok(service.includes("selectionReleaseId: selectionCatalog?.releaseId,") && service.includes("selectionCatalog,"), "Express candidate selection remains pinned");
 assert.ok(service.includes("forReview:true,selectionReleaseId:selectionCatalog?.releaseId,selectionCatalog"));
 assert.ok(launcher.includes('window.location.replace(url)'), "Native navigation avoids the stuck router transition");
 assert.ok(launcher.includes('session.slots?.find(slot => slot.position === 1)'), "Fresh session skips a redundant /next POST");

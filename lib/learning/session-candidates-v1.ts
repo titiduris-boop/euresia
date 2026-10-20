@@ -4,6 +4,7 @@ import type { MissionCandidateV1 } from "@/lib/learning/session-planner-v1";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { selectInBatchesV1 } from "./supabase-batched-ids-v1";
 import {loadSelectionCatalogV3} from './selection-catalog-v3';
+import { loadSessionSelectionCatalogV3, loadPublicEditorialBaseV1 } from './public-session-catalog-v1';
 type SelectionCatalogV3 = Awaited<ReturnType<typeof loadSelectionCatalogV3>>;
 import {targetDifficultyV3,adaptiveMissionCeilingV3} from './progression-policy-v3';
 
@@ -33,61 +34,23 @@ export async function loadEditorialMissionCandidates({
   // Reuse the session's validated and pinned V3 catalogue.
   // This avoids refetching 900 questions in three paginated round trips.
   const catalog = selectionCatalog === undefined
-    ? await loadSelectionCatalogV3(admin, { releaseId: selectionReleaseId })
+    ? (selectionReleaseId
+        ? await loadSelectionCatalogV3(admin, { releaseId: selectionReleaseId })
+        : await loadSessionSelectionCatalogV3(admin))
     : selectionCatalog;
   if (catalog && selectionReleaseId && catalog.releaseId !== selectionReleaseId) {
     throw new Error("Selection release mismatch");
   }
-  // ==========================================================
-  // 1–4. Validated catalog (bounded PostgREST URLs + explicit pagination)
-  // ==========================================================
-
-  // PostgREST exposes at most 1,000 rows per request by default.
-  // Pagination is independent of the number of approved missions.
-  const missions: Array<{ id: string; slug: string; chapter_id: string; estimated_duration_seconds: number | null }> = [];
-  const missionPageSize = 500;
-  for (let from = 0; ; from += missionPageSize) {
-    const { data, error } = await admin.from("missions")
-      .select("id,slug,chapter_id,estimated_duration_seconds")
-      .eq("validation_status", "validated")
-      .order("id", { ascending: true })
-      .range(from, from + missionPageSize - 1);
-    if (error || !data) throw error ?? new Error("Unable to load Missions");
-    missions.push(...data);
-    if (data.length < missionPageSize) break;
-  }
+  // The expensive public editorial metadata is identical for every player.
+  // A release-keyed cache avoids rebuilding 300 Missions/900 links each time;
+  // all private player facts and adaptive decisions remain live below.
+  const publicBase = await loadPublicEditorialBaseV1(admin, catalog?.releaseId);
+  const { missions, steps, nodes } = publicBase;
   if (!missions.length) return [];
-
-  const missionIds = missions.map(mission => mission.id);
-  // 301 validated missions currently require 903 interaction lookups.
-  // A single .in() for all 903 identifiers produces >35 KB URLs and HTTP 400.
-  // Each batch is independently bounded and fails closed on any error.
-  const steps = await selectInBatchesV1(missionIds, batch => admin
-    .from("mission_steps")
-    .select("mission_id,position,role,interaction_id")
-    .in("mission_id", batch)
-    .not("interaction_id", "is", null)
-    .order("position", { ascending: true }));
-
-  const interactionIds = unique(steps.map(step => step.interaction_id)
-    .filter((value): value is string => typeof value === "string"));
-  if (!interactionIds.length) return [];
-
-  let interactions = await selectInBatchesV1(interactionIds, batch => admin
-    .from("interactions")
-    .select("id,knowledge_node_id,validation_status")
-    .in("id", batch)
-    .eq("validation_status", "validated"));
-  if(catalog)interactions=interactions.filter(i=>catalog.interactions.has(i.id))
-    .map(i=>({...i,knowledge_node_id:catalog.interactions.get(i.id)!.knowledge_node_id}));
+  let interactions = publicBase.interactions;
+  if (catalog) interactions = interactions.filter(i => catalog.interactions.has(i.id))
+    .map(i => ({ ...i, knowledge_node_id: catalog.interactions.get(i.id)!.knowledge_node_id }));
   const interactionMap = new Map(interactions.map(interaction => [interaction.id, interaction]));
-
-  const nodeIds = unique(interactions.map(interaction => interaction.knowledge_node_id));
-  const nodes = await selectInBatchesV1(nodeIds, batch => admin
-    .from("knowledge_nodes")
-    .select("id,slug,chapter_id,base_difficulty,importance,validation_status")
-    .in("id", batch)
-    .eq("validation_status", "validated"));
   const nodeMap = new Map(nodes.map(node => [node.id, node]));
 
   // ==========================================================
@@ -193,31 +156,14 @@ export async function loadEditorialMissionCandidates({
   // 6. Taxonomy -> Domain
   // ==========================================================
 
-  const chapterIds =
-    unique(
-      editorial.map(
-        ({ node }) =>
-          node.chapter_id,
-      ),
-    );
-
-  const editorialNodeIds =
-    editorial.map(
-      ({ node }) =>
-        node.id,
-    );
-
+  const chapters = publicBase.chapters;
+  const editorialNodeIds = editorial.map(({ node }) => node.id);
   const [
-    chapters,
     states,
     { data: preferences, error: preferencesError },
     { data: domainRatings, error: domainRatingsError },
     recentHistory,
   ] = await Promise.all([
-    selectInBatchesV1(chapterIds, batch => admin
-      .from("chapters")
-      .select("id,theme_id")
-      .in("id", batch)),
     selectInBatchesV1(editorialNodeIds, batch => admin
       .from("user_knowledge_states")
       .select("knowledge_node_id,mastery,confidence,current_state,next_review_at,last_seen_at,successful_reviews,failed_reviews")
@@ -301,18 +247,7 @@ export async function loadEditorialMissionCandidates({
       ),
     );
 
-  const themeIds =
-    unique(
-      chapters.map(
-        (chapter) =>
-          chapter.theme_id,
-      ),
-    );
-
-  const themes = await selectInBatchesV1(themeIds, batch => admin
-    .from("themes")
-    .select("id,domain_id")
-    .in("id", batch));
+  const themes = publicBase.themes;
 
   const themeMap =
     new Map(
@@ -588,15 +523,32 @@ export async function loadEditorialMissionCandidates({
     const {data:recent,error}=await admin.from('attempts').select('knowledge_node_id,interaction_difficulty,is_correct,created_at')
       .eq('user_id',userId).order('created_at',{ascending:false}).order('id',{ascending:false}).limit(300);
     if(error)throw error;
-    const domainByNode=new Map(candidates.map(c=>[c.knowledgeNodeId,c.domainId]));
-    for(const c of candidates){
-      const history=(recent??[]).filter(a=>domainByNode.get(a.knowledge_node_id)===c.domainId);
-      const levels=[...catalog.interactions.values()].filter(v=>v.knowledge_node_id===c.knowledgeNodeId).map(v=>v.base_difficulty);
-      // All three questions are played: use the hardest interaction, never the old node rating.
-      c.baseDifficulty=Math.max(...levels);
-      c.targetDifficultyOverride=targetDifficultyV3({trustedDomainRating:c.domainRating,
-        previousDifficulty:Number(history[0]?.interaction_difficulty??1),recentCorrect:history.slice(0,3).map(a=>a.is_correct),
-        offset:Math.floor(history.length/3)});
+    const domainByNode = new Map(candidates.map(c => [c.knowledgeNodeId, c.domainId]));
+    const historyByDomain = new Map<string, typeof recent>();
+    for (const attempt of recent ?? []) {
+      const domainId = domainByNode.get(attempt.knowledge_node_id);
+      if (!domainId) continue;
+      const history = historyByDomain.get(domainId) ?? [];
+      history.push(attempt);
+      historyByDomain.set(domainId, history);
+    }
+    const hardestByNode = new Map<string, number>();
+    for (const version of catalog.interactions.values()) {
+      hardestByNode.set(version.knowledge_node_id, Math.max(
+        hardestByNode.get(version.knowledge_node_id) ?? 1, version.base_difficulty,
+      ));
+    }
+    for (const candidate of candidates) {
+      const history = historyByDomain.get(candidate.domainId) ?? [];
+      const hardest = hardestByNode.get(candidate.knowledgeNodeId);
+      if (!hardest) throw new Error("Missing pinned difficulty for editorial Mission");
+      candidate.baseDifficulty = hardest;
+      candidate.targetDifficultyOverride = targetDifficultyV3({
+        trustedDomainRating: candidate.domainRating,
+        previousDifficulty: Number(history[0]?.interaction_difficulty ?? 1),
+        recentCorrect: history.slice(0,3).map(a => a.is_correct),
+        offset: Math.floor(history.length / 3),
+      });
     }
     // Keep a domain playable when its pool is sparse, preferring its closest
     // available mission rather than silently borrowing another domain's KR.

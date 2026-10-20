@@ -8,7 +8,11 @@ import { previewLiveMissionV4108 } from "@/lib/learning/v4108-live-preflight-loa
 import {v415CanCapture} from "@/lib/learning/v415-official-scoring";
 
 function withQuestionTiming(response: NextResponse, startedAt: number) {
-  response.headers.set("Server-Timing", `questions;dur=${(performance.now() - startedAt).toFixed(1)}`);
+  const ms = (performance.now() - startedAt).toFixed(1);
+  response.headers.set("Server-Timing", `questions;dur=${ms}`);
+  if (process.env.EURESIA_PERF_DIAGNOSTICS === "1") {
+    console.info("[EuresiaPerf] questions;dur=" + ms + ";status=" + response.status);
+  }
   return response;
 }
 

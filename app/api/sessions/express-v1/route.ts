@@ -42,18 +42,21 @@ export async function POST() {
       );
     }
 
-    const session =
-      await ensureExpressSessionV1({
-        userId:
-          user.id,
-      });
-
-    // Browser DevTools exposes server duration without any player data.
+    const phases: string[] = [];
+    const session = await ensureExpressSessionV1({
+      userId: user.id,
+      onTiming: (phase, elapsedMs) => phases.push(`${phase};dur=${elapsedMs.toFixed(1)}`),
+    });
+    // Timings contain no player identifiers, responses, or question content.
+    const timing = [
+      `express;dur=${(performance.now() - startedAt).toFixed(1)}`,
+      ...phases,
+    ].join(", ");
+    if (process.env.EURESIA_PERF_DIAGNOSTICS === "1") {
+      console.info("[EuresiaPerf] " + timing);
+    }
     return NextResponse.json(session, {
-      headers: {
-        "Server-Timing": `express;dur=${(performance.now() - startedAt).toFixed(1)}`,
-        "Cache-Control": "no-store",
-      },
+      headers: { "Server-Timing": timing, "Cache-Control": "no-store" },
     });
   } catch (
     error
