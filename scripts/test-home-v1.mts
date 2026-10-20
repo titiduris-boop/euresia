@@ -26,7 +26,7 @@ registerHooks({
     if (specifier === "next/image") return { url: "data:text/javascript," + encodeURIComponent(`import mod from ${JSON.stringify(new URL('../node_modules/next/image.js', import.meta.url).href)}; export default mod.default;`), shortCircuit: true };
     if (specifier === "next/link") return nextResolve("next/link.js", context);
     const mocks: Record<string, string> = {
-      "next/cache": "export const cacheLife = () => {};";,
+      "next/cache": "export const cacheLife = () => {};",
       "next/headers": "export const cookies = async () => ({get: () => undefined});",
       "next/navigation": 'export const redirect = path => { throw new Error("redirect:" + path); }; export const useRouter = () => ({ replace: () => {}, push: () => {}, prefetch: () => {}, refresh: () => {}, back: () => {}, forward: () => {} });',
       "@/lib/progression/player-knowledge-v1": "export const getPlayerKnowledgeV1 = async (asOf) => { const s = globalThis.__homeTest; s.knowledgeCalls++; s.knowledgeAsOf = asOf; return s.knowledge; };",
