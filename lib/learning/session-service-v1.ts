@@ -381,9 +381,18 @@ export async function ensureReviewSessionV1({ userId }: { userId: string }) {
 
 export async function ensureExpressSessionV1({
   userId,
+  onTiming,
 }: {
   userId: string;
+  /** Anonymous phase timings; no player data is ever recorded. */
+  onTiming?: (phase: string, durationMs: number) => void;
 }) {
+  let phaseStartedAt = performance.now();
+  const recordPhase = (phase: string) => {
+    const now = performance.now();
+    onTiming?.(phase, now - phaseStartedAt);
+    phaseStartedAt = now;
+  };
   const admin =
     createAdminClient();
 
@@ -396,6 +405,7 @@ export async function ensureExpressSessionV1({
       admin,
       userId,
     });
+  recordPhase("lookup");
 
   if (
     existing
@@ -410,6 +420,7 @@ export async function ensureExpressSessionV1({
   const now =
     new Date();
   const selectionCatalog=await loadSelectionCatalogV3(admin);
+  recordPhase("catalog");
 
   const [
     candidates,
@@ -435,6 +446,8 @@ export async function ensureExpressSessionV1({
         userId,
       }),
     ]);
+
+  recordPhase("candidates");
 
   if (
     candidates.length ===
@@ -462,6 +475,8 @@ export async function ensureExpressSessionV1({
           3,
       },
     });
+
+  recordPhase("planner");
 
   if (
     plan.slots.length ===
@@ -506,6 +521,8 @@ export async function ensureExpressSessionV1({
         `,
       )
       .single();
+
+  recordPhase("sessionWrite");
 
   if (
     sessionError ||
@@ -601,6 +618,8 @@ export async function ensureExpressSessionV1({
           ascending: true,
         },
       );
+
+  recordPhase("slotsWrite");
 
   if (
     slotsError ||

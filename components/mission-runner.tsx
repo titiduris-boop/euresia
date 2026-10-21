@@ -1,5 +1,7 @@
 "use client";
 
+import { MissionLaunchDiagnosticsV1, recordMissionLaunchStageV1 } from "@/components/mission-launch-diagnostics-v1";
+
 import { ReportQuestionV1 } from "@/components/learning/report-question-v1";
 import { Check, X, Circle, Flame, Sparkles, ArrowLeft } from "lucide-react";
 import Link from 'next/link';
@@ -438,6 +440,7 @@ export function MissionRunner({
       );
 
       try {
+        const runRequestAt = performance.now();
         const response =
           await fetch(
             "/api/mission-runs/start",
@@ -468,6 +471,7 @@ export function MissionRunner({
             },
           );
 
+        recordMissionLaunchStageV1("start", performance.now() - runRequestAt, response.headers.get("Server-Timing"));
         const data =
           (await response.json()) as
             | MissionStartResponse
@@ -489,10 +493,12 @@ export function MissionRunner({
 
           // Load the run's pinned version before showing any question. The page
           // may have been rendered immediately before a catalogue activation.
+          const questionsRequestAt = performance.now();
           const questionsResponse = await fetch("/api/mission-runs/questions", {
             method: "POST", headers: { "Content-Type": "application/json" },
             body: JSON.stringify({ missionRunId: startData.missionRunId }),
           });
+          recordMissionLaunchStageV1("questions", performance.now() - questionsRequestAt, questionsResponse.headers.get("Server-Timing"));
           if (!questionsResponse.ok) throw new Error("Questions indisponibles");
           const questionData = await questionsResponse.json() as { versioned: boolean; questions?: Array<{ stepId: string; interaction: Interaction; v411PresentationId?: string }> };
           if (questionData.versioned) {
@@ -1233,6 +1239,7 @@ export function MissionRunner({
 
   return (
     <div className="mission-design-v1 min-w-0 space-y-4 text-sm">
+      <MissionLaunchDiagnosticsV1 />
       <Link href="/jeu" className="mission-exit progression-link gap-2 rounded-control px-3"><ArrowLeft aria-hidden="true" className="size-4" />{missionRunId ? 'Reprendre plus tard' : 'Retour à l’accueil'}</Link>
 
       {/* Header */}

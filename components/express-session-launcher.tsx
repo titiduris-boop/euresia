@@ -1,6 +1,12 @@
 "use client";
 
 import { ProductIcon } from "@/components/brand/product-icon";
+import {
+  beginMissionLaunchMeasurementV1,
+  recordMissionLaunchStageV1,
+  recordMissionLaunchResumedV1,
+  forwardMissionLaunchDiagnosticV1,
+} from "@/components/mission-launch-diagnostics-v1";
 import { LoaderCircle } from "lucide-react";
 
 import {
@@ -50,6 +56,7 @@ export function ExpressSessionLauncher({ variant = "default", hasActiveSession =
   >(null);
 
   function openMission(url: string) {
+    url = forwardMissionLaunchDiagnosticV1(url);
     // A full document navigation is intentional here: an App Router transition
     // sometimes left the client button disabled without changing routes.
     // The destination is server-authorized; preserve this native recovery path.
@@ -75,17 +82,22 @@ export function ExpressSessionLauncher({ variant = "default", hasActiveSession =
     setIsLoading(true);
     setStage("planning");
     setError(null);
+    beginMissionLaunchMeasurementV1();
 
     try {
+      const expressBeganAt = performance.now();
       const response = await fetch("/api/sessions/express-v1", {
         method: "POST",
         signal: AbortSignal.timeout(20_000),
       });
+      recordMissionLaunchStageV1("express", performance.now() - expressBeganAt, response.headers.get("Server-Timing"));
       if (!response.ok) throw new Error("Session Express unavailable");
       const session = await response.json() as ExpressSessionResponse;
       if (typeof session.sessionId !== "string" || !session.sessionId) {
         throw new Error("Invalid Express session");
       }
+
+      recordMissionLaunchResumedV1(session.resumed);
 
       // The newly persisted plan's first slot is authoritative for a NEW session:
       // the mission page and /mission-runs/start revalidate ownership, order and
@@ -98,12 +110,14 @@ export function ExpressSessionLauncher({ variant = "default", hasActiveSession =
 
       // Existing sessions must reconcile persisted runs with slots via /next.
       setStage("opening");
+      const nextBeganAt = performance.now();
       const nextResponse = await fetch("/api/sessions/express-v1/next", {
         method: "POST",
         signal: AbortSignal.timeout(20_000),
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ sessionId: session.sessionId }),
       });
+      recordMissionLaunchStageV1("next", performance.now() - nextBeganAt, nextResponse.headers.get("Server-Timing"));
       if (!nextResponse.ok) throw new Error("Unable to resume Express session");
       const next = await nextResponse.json() as { completed: boolean; mission?: { id: string } };
       if (!next.completed && typeof next.mission?.id !== "string") {
