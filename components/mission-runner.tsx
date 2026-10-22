@@ -607,6 +607,7 @@ export function MissionRunner({
           <p className="text-sm text-muted-foreground">
             On prépare la suite.
           </p>
+          <MissionLaunchDiagnosticsV1 phase="preparing" />
         </CardContent>
       </Card>
     );
@@ -631,6 +632,7 @@ export function MissionRunner({
               "Impossible de démarrer la mission."}
           </p>
           <Button className="min-h-11 w-full" onClick={() => { setIsStartingMission(true); setStartRetry(value => value + 1); }}>Réessayer</Button>
+          <MissionLaunchDiagnosticsV1 phase="error" />
         </CardContent>
       </Card>
     );

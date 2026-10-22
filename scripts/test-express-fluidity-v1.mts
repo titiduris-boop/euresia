@@ -42,4 +42,12 @@ assert.ok(start.includes('if (learningSessionId) {'),"session-bound starts keep 
 assert.ok(start.includes('select("interaction_id").eq("release_id", selectionReleaseId).in("interaction_id", ids)'),"only three pinned question IDs checked");
 assert.ok(start.includes("const catalog = await loadSelectionCatalogV3(admin);"),"standalone still verifies the complete release");
 assert.ok(start.includes('new Set(ids).size !== 3'),"refuse malformed or duplicate Mission interactions");
+const missionDiagnostics = read("components/mission-launch-diagnostics-v1.tsx");
+assert.ok(missionDiagnostics.includes('NEXT_PUBLIC_EURESIA_PERF_DIAGNOSTICS === "1"'), "Branch-scoped flag survives redirects");
+assert.ok(missionDiagnostics.includes('const trace: LaunchTrace = readTrace() ?? { clickedAt: null, stages: {} }'), "Direct mission starts still retain available timings");
+assert.ok(missionDiagnostics.includes('phase === "ready"') && missionDiagnostics.includes('Copier le diagnostic'), "Report is visible with a copy action");
+assert.ok(runner.includes('<MissionLaunchDiagnosticsV1 phase="preparing" />'), "Diagnostic is accessible during start");
+assert.ok(runner.includes('<MissionLaunchDiagnosticsV1 phase="error" />'), "Diagnostic is accessible on start errors");
+assert.ok(runner.includes('<MissionLaunchDiagnosticsV1 />'), "Diagnostic is visible when mission is ready");
+assert.ok(launcher.includes('data-testid="mission-perf-active"'), "Preview shows active diagnostic mode");
 console.log("PASS EXPRESS FLUIDITY V1: pinned catalogue reused, auth request cached, SPA transitions, stage feedback, official scoring receipts preserved");

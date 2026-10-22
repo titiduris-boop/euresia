@@ -188,6 +188,11 @@ export function ExpressSessionLauncher({ variant = "default", hasActiveSession =
               {stage === "planning" ? "Sélection des connaissances adaptées à ton niveau" : stage === "opening" ? "Création de ta mission et récupération du parcours" : "Ta mission arrive…"}
             </p>
           )}
+          {process.env.NEXT_PUBLIC_EURESIA_PERF_DIAGNOSTICS === "1" && (
+            <p className="text-center text-xs text-muted-foreground" data-testid="mission-perf-active">
+              Mode diagnostic actif : les mesures seront visibles pendant le chargement de la mission.
+            </p>
+          )}
           {destination && (
             <a href={destination} className="block text-center text-sm font-semibold text-brand-link underline underline-offset-4">
               Ouvrir directement ma mission
