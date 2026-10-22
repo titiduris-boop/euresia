@@ -10,7 +10,7 @@ import { useEffect, useState } from "react";
 const KEY = "euresia-mission-launch-diagnostics-v1";
 const MAX_TRACE_AGE_MS = 5 * 60_000;
 
-type Stage = "express" | "next" | "start" | "questions";
+type Stage = "express" | "next" | "start" | "questions" | "combined";
 type StageTiming = { clientMs: number; serverTiming: string | null };
 type NavigationMode = "document" | "spa";
 type LaunchTrace = {
@@ -137,6 +137,7 @@ function buildReport(trace: LaunchTrace | null, shownAt: number, phase: Diagnost
     "Document mission - reception complete : " + ms(navigation ? navigation.responseEnd - navigation.startTime : undefined),
     stage("start"),
     stage("questions"),
+    stage("combined"),
     "Document mission -> ecran actuel (hydratation et API incluses) : "
       + ms(isSpa ? undefined : shownAt - performance.timeOrigin),
     clickedAt === undefined

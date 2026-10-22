@@ -58,4 +58,15 @@ assert.ok(missionDiagnostics.includes('navigationMode?: NavigationMode'), "Clien
 assert.ok(missionDiagnostics.includes('const navigation = isSpa ? undefined'), "SPA must not report stale home document TTFB");
 assert.ok(missionDiagnostics.includes('phase === "ready" ? report : buildReport('), "Copied ready report must freeze at first render");
 assert.ok(missionDiagnostics.includes('window.sessionStorage.removeItem(KEY)'), "A completed launch trace cannot contaminate a subsequent mission");
+const combinedRoute = read("app/api/mission-runs/start-with-questions/route.ts");
+assert.ok(combinedRoute.includes('process.env.VERCEL_ENV !== "preview"'), "Combined route disabled outside preview");
+assert.ok(combinedRoute.includes('process.env.EURESIA_COMBINED_LAUNCH_V1 !== "1"'), "Combined route requires explicit server flag");
+assert.ok(combinedRoute.includes('POST as startMissionRun') && combinedRoute.includes('POST as loadMissionQuestions'), "Keep existing authorized start and V4.11 receipt handlers unchanged");
+assert.ok(combinedRoute.indexOf('await startMissionRun(startRequest)') < combinedRoute.indexOf('await loadMissionQuestions(questionsRequest)'), "Question receipts only after authorized start");
+assert.ok(combinedRoute.includes('"Cache-Control": "no-store"'), "Never cache personalized gameplay");
+assert.ok(combinedRoute.includes("body.contentProtocolVersion !== 2"), "V4.15 protocol required");
+assert.ok(runner.includes('NEXT_PUBLIC_EURESIA_COMBINED_LAUNCH_V1 === "1"'), "Combined pipeline enabled for preview only");
+assert.ok(runner.includes('if (response.status === 404)'), "Legacy fallback remains available");
+assert.ok(runner.includes('fetch("/api/mission-runs/start"') && runner.includes('fetch("/api/mission-runs/questions"'), "Original gameplay path preserved");
+assert.ok(missionDiagnostics.includes('stage("combined")'), "Combined server and browser durations exposed in report");
 console.log("PASS EXPRESS FLUIDITY V1: pinned catalogue reused, auth request cached, SPA transitions, stage feedback, official scoring receipts preserved");

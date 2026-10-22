@@ -109,6 +109,16 @@ type AttemptResponse = {
     | null;
 };
 
+type MissionQuestionPresentation = {
+  versioned: boolean;
+  questions?: Array<{ stepId: string; interaction: Interaction; v411PresentationId?: string }>;
+};
+
+type MissionCombinedLaunchResponse = {
+  run: MissionStartResponse;
+  presentation: MissionQuestionPresentation;
+};
+
 type MissionStartResponse = {
   missionRunId: string;
 
@@ -440,71 +450,83 @@ export function MissionRunner({
       );
 
       try {
+        // Preview-only transport experiment. Both authoritative route handlers
+        // still execute in sequence server-side, with their original ownership,
+        // ordering, version and receipt checks.
+        const combinedEnabled = process.env.NEXT_PUBLIC_EURESIA_COMBINED_LAUNCH_V1 === "1";
+        const requestInit: RequestInit = {
+          method: "POST",
+          signal: AbortSignal.timeout(20_000),
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            contentProtocolVersion: 2,
+            missionId: mission.id,
+            sessionId,
+            timezone: Intl.DateTimeFormat().resolvedOptions().timeZone,
+          }),
+        };
         const runRequestAt = performance.now();
-        const response =
-          await fetch(
-            "/api/mission-runs/start",
-            {
-              method:
-                "POST",
-              signal: AbortSignal.timeout(20_000),
+        let usedCombined = combinedEnabled;
+        let response: Response;
 
-              headers: {
-                "Content-Type":
-                  "application/json",
-              },
-
-              body:
-                JSON.stringify({
-                  contentProtocolVersion: 2,
-                  missionId:
-                    mission.id,
-
-                  sessionId,
-
-                  timezone:
-                    Intl
-                      .DateTimeFormat()
-                      .resolvedOptions()
-                      .timeZone,
-                }),
-            },
-          );
-
-        recordMissionLaunchStageV1("start", performance.now() - runRequestAt, response.headers.get("Server-Timing"));
-        const data =
-          (await response.json()) as
-            | MissionStartResponse
-            | {
-                error?: string;
-              };
-
-        if (!response.ok) {
-          throw new Error(
-            "Impossible de démarrer la mission. Réessaie dans un instant.",
-          );
+        if (combinedEnabled) {
+          response = await fetch("/api/mission-runs/start-with-questions", requestInit);
+          // Misconfigured preview must never strand the player: fall back to
+          // the existing original two-request flow on missing route only.
+          if (response.status === 404) {
+            usedCombined = false;
+            response = await fetch("/api/mission-runs/start", requestInit);
+          }
+        } else {
+          response = await fetch("/api/mission-runs/start", requestInit);
         }
 
-        if (
-          !cancelled
-        ) {
-          const startData =
-            data as MissionStartResponse;
+        recordMissionLaunchStageV1(usedCombined ? "combined" : "start",
+          performance.now() - runRequestAt, response.headers.get("Server-Timing"));
+        const data = (await response.json()) as
+          | MissionStartResponse
+          | MissionCombinedLaunchResponse
+          | { error?: string };
 
-          // Load the run's pinned version before showing any question. The page
-          // may have been rendered immediately before a catalogue activation.
-          const questionsRequestAt = performance.now();
-          const questionsResponse = await fetch("/api/mission-runs/questions", {
-            method: "POST", headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({ missionRunId: startData.missionRunId }),
-          });
-          recordMissionLaunchStageV1("questions", performance.now() - questionsRequestAt, questionsResponse.headers.get("Server-Timing"));
-          if (!questionsResponse.ok) throw new Error("Questions indisponibles");
-          const questionData = await questionsResponse.json() as { versioned: boolean; questions?: Array<{ stepId: string; interaction: Interaction; v411PresentationId?: string }> };
+        if (!response.ok) {
+          throw new Error("Impossible de démarrer la mission. Réessaie dans un instant.");
+        }
+
+        if (!cancelled) {
+          const startData = usedCombined
+            ? (data as MissionCombinedLaunchResponse).run
+            : (data as MissionStartResponse);
+          if (!startData || typeof startData.missionRunId !== "string" || !startData.missionRunId) {
+            throw new Error("Invalid Mission run");
+          }
+
+          let questionData: MissionQuestionPresentation;
+          if (usedCombined) {
+            // Already authorized and signed by the original question handler.
+            questionData = (data as MissionCombinedLaunchResponse).presentation;
+            if (!questionData?.versioned || !Array.isArray(questionData.questions)) {
+              throw new Error("Questions indisponibles");
+            }
+          } else {
+            // Legacy path remains fully available outside the preview flag.
+            const questionsRequestAt = performance.now();
+            const questionsResponse = await fetch("/api/mission-runs/questions", {
+              method: "POST", headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({ missionRunId: startData.missionRunId }),
+            });
+            recordMissionLaunchStageV1("questions", performance.now() - questionsRequestAt, questionsResponse.headers.get("Server-Timing"));
+            if (!questionsResponse.ok) throw new Error("Questions indisponibles");
+            questionData = await questionsResponse.json() as MissionQuestionPresentation;
+          }
+
           if (questionData.versioned) {
-            const byStep = new Map(questionData.questions?.map(q => [q.stepId, {...q.interaction,v411PresentationId:q.v411PresentationId}]));
-            if (initialSteps.some(s => s.interaction && !byStep.has(s.id))) throw new Error("Version incomplète");
-            setSteps(initialSteps.map(s => ({ ...s, interaction: s.interaction ? byStep.get(s.id)! : null })));
+            const byStep = new Map(questionData.questions?.map(q =>
+              [q.stepId, { ...q.interaction, v411PresentationId: q.v411PresentationId }]));
+            if (initialSteps.some(step => step.interaction && !byStep.has(step.id))) {
+              throw new Error("Version incomplète");
+            }
+            setSteps(initialSteps.map(step =>
+              ({ ...step, interaction: step.interaction ? byStep.get(step.id)! : null })));
           }
           if (resume && resume.missionRunId !== startData.missionRunId) { setCurrentIndex(0); setGameplayAnswers([]); }
           setMissionRunId(
