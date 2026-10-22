@@ -54,7 +54,9 @@ async function MissionContent({
   params,
   searchParams,
 }: PageProps) {
+  const renderStartedAt = performance.now();
   await requirePlayerEntryV1();
+  const entryReadyAt = performance.now();
   const {
     missionId,
   } =
@@ -91,6 +93,7 @@ async function MissionContent({
       "/auth/login",
     );
   }
+  const identityReadyAt = performance.now();
 
   // Start the public validated Mission/step reads as soon as ownership is
   // authenticated. They are independent of session-slot reconciliation, so
@@ -174,6 +177,8 @@ async function MissionContent({
     };
   }
 
+  const sessionReadyAt = performance.now();
+
   // -------------------------------------------------------
   // Mission
   // -------------------------------------------------------
@@ -185,6 +190,7 @@ async function MissionContent({
     missionDetailsPromise,
     missionResumeCandidatesV1(supabase, user.id, missionId, { sessionId, slotId: resumeSlotId }),
   ]);
+  const missionReadsReadyAt = performance.now();
   if (missionError || !mission) notFound();
   if (
     stepsError ||
@@ -240,6 +246,7 @@ async function MissionContent({
         ) : Promise.resolve({ data: [], error: null }),
     missionResumeAnswersV1(supabase, resumeRuns, user.id),
   ]);
+  const interactionsReadyAt = performance.now();
   if (interactionsError || !interactionRows) throw new Error("Unable to load mission interactions");
 
   const interactionMap =
@@ -342,6 +349,19 @@ async function MissionContent({
   // Restore position from this player's persisted answers, without replaying scored attempts.
   const selected = canonicalMissionRunV1(resumeRuns, stepRows, answers, user.id, missionId).selected;
   const resume = selected ? { missionRunId: selected.run.id, answeredStepIds: selected.answeredStepIds, answers: selected.answers } : null;
+
+  if (process.env.VERCEL_ENV === "preview") {
+    // Only anonymous durations: no user, session, mission, or question data.
+    const round = (ms: number) => Math.round(ms);
+    console.info("[mission-ssr-perf]", JSON.stringify({
+      entryMs: round(entryReadyAt - renderStartedAt),
+      identityMs: round(identityReadyAt - entryReadyAt),
+      sessionMs: round(sessionReadyAt - identityReadyAt),
+      missionResumeMs: round(missionReadsReadyAt - sessionReadyAt),
+      interactionsMs: round(interactionsReadyAt - missionReadsReadyAt),
+      totalMs: round(performance.now() - renderStartedAt),
+    }));
+  }
 
   return (
     <MissionRunner

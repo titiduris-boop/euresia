@@ -12,6 +12,7 @@ import {
 
 export async function POST() {
   const startedAt = performance.now();
+  const phases: string[] = [];
   try {
     const supabase =
       await createClient();
@@ -42,16 +43,17 @@ export async function POST() {
       );
     }
 
+    const authenticatedAt = performance.now();
     const session =
       await ensureExpressSessionV1({
-        userId:
-          user.id,
+        userId: user.id,
+        onTiming: (phase, ms) => phases.push(`${phase};dur=${ms.toFixed(1)}`),
       });
 
     // Browser DevTools exposes server duration without any player data.
     return NextResponse.json(session, {
       headers: {
-        "Server-Timing": `express;dur=${(performance.now() - startedAt).toFixed(1)}`,
+        "Server-Timing": [`auth;dur=${(authenticatedAt - startedAt).toFixed(1)}`, ...phases, `express;dur=${(performance.now() - startedAt).toFixed(1)}`].join(", "),
         "Cache-Control": "no-store",
       },
     });

@@ -1,7 +1,15 @@
 "use client";
 
 import { ProductIcon } from "@/components/brand/product-icon";
+import {
+  beginMissionLaunchMeasurementV1,
+  recordMissionLaunchStageV1,
+  recordMissionLaunchResumedV1,
+  forwardMissionLaunchDiagnosticV1,
+  recordMissionLaunchFallbackV1,
+} from "@/components/mission-launch-diagnostics-v1";
 import { LoaderCircle } from "lucide-react";
+import { useRouter } from "next/navigation";
 
 import {
   useState,
@@ -30,6 +38,7 @@ type ExpressSessionResponse = {
 };
 
 export function ExpressSessionLauncher({ variant = "default", hasActiveSession = false }: { variant?: "default" | "home"; hasActiveSession?: boolean }) {
+  const router = useRouter();
   const launchPending = useRef(false);
   const navigationTimeout = useRef<number | null>(null);
   const [destination, setDestination] = useState<string | null>(null);
@@ -50,11 +59,33 @@ export function ExpressSessionLauncher({ variant = "default", hasActiveSession =
   >(null);
 
   function openMission(url: string) {
-    // A full document navigation is intentional here: an App Router transition
-    // sometimes left the client button disabled without changing routes.
-    // The destination is server-authorized; preserve this native recovery path.
+    // In this isolated preview, try client-side navigation to avoid reloading
+    // Next.js, React, fonts and the entire app shell on every mission.
+    // A prior pure router.replace attempt occasionally stayed on the launcher:
+    // retain an unconditional native fallback if this component never unmounts.
+    const fastNavigation = process.env.NEXT_PUBLIC_EURESIA_FAST_NAVIGATION === "1";
+    url = forwardMissionLaunchDiagnosticV1(url, fastNavigation ? "spa" : "document");
     setDestination(url);
     setStage("navigating");
+
+    if (fastNavigation) {
+      navigationTimeout.current = window.setTimeout(() => {
+        // Cleanup on successful navigation cancels this. Keep no stuck button.
+        recordMissionLaunchFallbackV1();
+        window.location.replace(url);
+      }, 4_500);
+      try {
+        router.replace(url);
+      } catch (error) {
+        console.error("Mission client navigation failed; using native fallback", error);
+        if (navigationTimeout.current !== null) window.clearTimeout(navigationTimeout.current);
+        recordMissionLaunchFallbackV1();
+        window.location.replace(url);
+      }
+      return;
+    }
+
+    // Stable native path remains the default outside the controlled preview.
     navigationTimeout.current = window.setTimeout(() => {
       launchPending.current = false;
       setIsLoading(false);
@@ -75,17 +106,22 @@ export function ExpressSessionLauncher({ variant = "default", hasActiveSession =
     setIsLoading(true);
     setStage("planning");
     setError(null);
+    beginMissionLaunchMeasurementV1();
 
     try {
+      const expressBeganAt = performance.now();
       const response = await fetch("/api/sessions/express-v1", {
         method: "POST",
         signal: AbortSignal.timeout(20_000),
       });
+      recordMissionLaunchStageV1("express", performance.now() - expressBeganAt, response.headers.get("Server-Timing"));
       if (!response.ok) throw new Error("Session Express unavailable");
       const session = await response.json() as ExpressSessionResponse;
       if (typeof session.sessionId !== "string" || !session.sessionId) {
         throw new Error("Invalid Express session");
       }
+
+      recordMissionLaunchResumedV1(session.resumed);
 
       // The newly persisted plan's first slot is authoritative for a NEW session:
       // the mission page and /mission-runs/start revalidate ownership, order and
@@ -98,12 +134,14 @@ export function ExpressSessionLauncher({ variant = "default", hasActiveSession =
 
       // Existing sessions must reconcile persisted runs with slots via /next.
       setStage("opening");
+      const nextBeganAt = performance.now();
       const nextResponse = await fetch("/api/sessions/express-v1/next", {
         method: "POST",
         signal: AbortSignal.timeout(20_000),
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ sessionId: session.sessionId }),
       });
+      recordMissionLaunchStageV1("next", performance.now() - nextBeganAt, nextResponse.headers.get("Server-Timing"));
       if (!nextResponse.ok) throw new Error("Unable to resume Express session");
       const next = await nextResponse.json() as { completed: boolean; mission?: { id: string } };
       if (!next.completed && typeof next.mission?.id !== "string") {
@@ -172,6 +210,11 @@ export function ExpressSessionLauncher({ variant = "default", hasActiveSession =
           {isLoading && (
             <p role="status" aria-live="polite" className="text-center text-xs text-muted-foreground">
               {stage === "planning" ? "Sélection des connaissances adaptées à ton niveau" : stage === "opening" ? "Création de ta mission et récupération du parcours" : "Ta mission arrive…"}
+            </p>
+          )}
+          {process.env.NEXT_PUBLIC_EURESIA_PERF_DIAGNOSTICS === "1" && (
+            <p className="text-center text-xs text-muted-foreground" data-testid="mission-perf-active">
+              Mode diagnostic actif : les mesures seront visibles pendant le chargement de la mission.
             </p>
           )}
           {destination && (
