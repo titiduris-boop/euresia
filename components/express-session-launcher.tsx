@@ -6,8 +6,10 @@ import {
   recordMissionLaunchStageV1,
   recordMissionLaunchResumedV1,
   forwardMissionLaunchDiagnosticV1,
+  recordMissionLaunchFallbackV1,
 } from "@/components/mission-launch-diagnostics-v1";
 import { LoaderCircle } from "lucide-react";
+import { useRouter } from "next/navigation";
 
 import {
   useState,
@@ -36,6 +38,7 @@ type ExpressSessionResponse = {
 };
 
 export function ExpressSessionLauncher({ variant = "default", hasActiveSession = false }: { variant?: "default" | "home"; hasActiveSession?: boolean }) {
+  const router = useRouter();
   const launchPending = useRef(false);
   const navigationTimeout = useRef<number | null>(null);
   const [destination, setDestination] = useState<string | null>(null);
@@ -56,12 +59,33 @@ export function ExpressSessionLauncher({ variant = "default", hasActiveSession =
   >(null);
 
   function openMission(url: string) {
-    url = forwardMissionLaunchDiagnosticV1(url);
-    // A full document navigation is intentional here: an App Router transition
-    // sometimes left the client button disabled without changing routes.
-    // The destination is server-authorized; preserve this native recovery path.
+    // In this isolated preview, try client-side navigation to avoid reloading
+    // Next.js, React, fonts and the entire app shell on every mission.
+    // A prior pure router.replace attempt occasionally stayed on the launcher:
+    // retain an unconditional native fallback if this component never unmounts.
+    const fastNavigation = process.env.NEXT_PUBLIC_EURESIA_FAST_NAVIGATION === "1";
+    url = forwardMissionLaunchDiagnosticV1(url, fastNavigation ? "spa" : "document");
     setDestination(url);
     setStage("navigating");
+
+    if (fastNavigation) {
+      navigationTimeout.current = window.setTimeout(() => {
+        // Cleanup on successful navigation cancels this. Keep no stuck button.
+        recordMissionLaunchFallbackV1();
+        window.location.replace(url);
+      }, 4_500);
+      try {
+        router.replace(url);
+      } catch (error) {
+        console.error("Mission client navigation failed; using native fallback", error);
+        if (navigationTimeout.current !== null) window.clearTimeout(navigationTimeout.current);
+        recordMissionLaunchFallbackV1();
+        window.location.replace(url);
+      }
+      return;
+    }
+
+    // Stable native path remains the default outside the controlled preview.
     navigationTimeout.current = window.setTimeout(() => {
       launchPending.current = false;
       setIsLoading(false);

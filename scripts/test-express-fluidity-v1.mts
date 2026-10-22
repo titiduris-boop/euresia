@@ -50,4 +50,12 @@ assert.ok(runner.includes('<MissionLaunchDiagnosticsV1 phase="preparing" />'), "
 assert.ok(runner.includes('<MissionLaunchDiagnosticsV1 phase="error" />'), "Diagnostic is accessible on start errors");
 assert.ok(runner.includes('<MissionLaunchDiagnosticsV1 />'), "Diagnostic is visible when mission is ready");
 assert.ok(launcher.includes('data-testid="mission-perf-active"'), "Preview shows active diagnostic mode");
+assert.ok(launcher.includes('router.replace(url)'), "Preview tests client navigation without document reload");
+assert.ok(launcher.includes('NEXT_PUBLIC_EURESIA_FAST_NAVIGATION === "1"'), "Client navigation is preview-gated");
+assert.ok(launcher.includes('recordMissionLaunchFallbackV1()'), "Stalled client navigation falls back to native");
+assert.ok(launcher.includes('window.clearTimeout(navigationTimeout.current)'), "Navigation fallback timers are cleared on unmount");
+assert.ok(missionDiagnostics.includes('navigationMode?: NavigationMode'), "Client and document routes are distinguished");
+assert.ok(missionDiagnostics.includes('const navigation = isSpa ? undefined'), "SPA must not report stale home document TTFB");
+assert.ok(missionDiagnostics.includes('phase === "ready" ? report : buildReport('), "Copied ready report must freeze at first render");
+assert.ok(missionDiagnostics.includes('window.sessionStorage.removeItem(KEY)'), "A completed launch trace cannot contaminate a subsequent mission");
 console.log("PASS EXPRESS FLUIDITY V1: pinned catalogue reused, auth request cached, SPA transitions, stage feedback, official scoring receipts preserved");

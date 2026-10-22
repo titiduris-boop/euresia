@@ -12,10 +12,12 @@ const MAX_TRACE_AGE_MS = 5 * 60_000;
 
 type Stage = "express" | "next" | "start" | "questions";
 type StageTiming = { clientMs: number; serverTiming: string | null };
+type NavigationMode = "document" | "spa";
 type LaunchTrace = {
   clickedAt: number | null;
   resumed?: boolean;
   navigatingAt?: number;
+  navigationMode?: NavigationMode;
   stages: Partial<Record<Stage, StageTiming>>;
 };
 type DiagnosticPhase = "preparing" | "ready" | "error";
@@ -81,16 +83,25 @@ export function recordMissionLaunchResumedV1(resumed: boolean) {
   writeTrace(trace);
 }
 
-export function forwardMissionLaunchDiagnosticV1(url: string): string {
+export function forwardMissionLaunchDiagnosticV1(url: string, mode: NavigationMode = "document"): string {
   if (!missionLaunchDiagnosticsEnabledV1()) return url;
   const trace = readTrace();
   if (trace) {
     trace.navigatingAt = Date.now();
+    trace.navigationMode = mode;
     writeTrace(trace);
   }
   // Legacy param kept for compatibility; the isolated preview also uses
   // NEXT_PUBLIC_EURESIA_PERF_DIAGNOSTICS, so the mode survives auth redirects.
   return url + (url.includes("?") ? "&" : "?") + "perf=1";
+}
+
+/** Called only if a client navigation times out and falls back to full document loading. */
+export function recordMissionLaunchFallbackV1() {
+  const trace = readTrace();
+  if (!trace) return;
+  trace.navigationMode = "document";
+  writeTrace(trace);
 }
 
 const ms = (value: number | undefined) =>
@@ -99,7 +110,11 @@ const ms = (value: number | undefined) =>
     : "non mesure";
 
 function buildReport(trace: LaunchTrace | null, shownAt: number, phase: DiagnosticPhase): string {
-  const navigation = performance.getEntriesByType("navigation")[0] as PerformanceNavigationTiming | undefined;
+  // NavigationTiming belongs to the current document: on a client transition it
+  // refers to the *previous* home page, so never present it as mission timing.
+  const isSpa = trace?.navigationMode === "spa";
+  const navigation = isSpa ? undefined
+    : performance.getEntriesByType("navigation")[0] as PerformanceNavigationTiming | undefined;
   const stage = (name: Stage) => {
     const item = trace?.stages[name];
     if (!item) return name + " : non applicable / absent";
@@ -116,12 +131,14 @@ function buildReport(trace: LaunchTrace | null, shownAt: number, phase: Diagnost
     "Clic -> ecran de mission (" + phaseLabel.toLowerCase() + ") : " + ms(clickedAt === undefined ? undefined : shownAt - clickedAt),
     stage("express"),
     stage("next"),
-    "Navigation native -> ecran actuel : " + ms(navigatingAt === undefined ? undefined : shownAt - navigatingAt),
+    "Type de navigation : " + (isSpa ? "Next.js client (sans rechargement)" : "document complet"),
+    "Navigation vers la mission -> ecran actuel : " + ms(navigatingAt === undefined ? undefined : shownAt - navigatingAt),
     "Document mission - TTFB : " + ms(navigation ? navigation.responseStart - navigation.startTime : undefined),
     "Document mission - reception complete : " + ms(navigation ? navigation.responseEnd - navigation.startTime : undefined),
     stage("start"),
     stage("questions"),
-    "Document mission -> ecran actuel (hydratation et API incluses) : " + ms(shownAt - performance.timeOrigin),
+    "Document mission -> ecran actuel (hydratation et API incluses) : "
+      + ms(isSpa ? undefined : shownAt - performance.timeOrigin),
     clickedAt === undefined
       ? "Note : entree directe ou redirection, clic initial non chronometre. Les durees disponibles restent valides."
       : "Note : le temps total inclut la navigation. Le clic humain de decouverte vers la question suivante est exclu.",
@@ -139,8 +156,13 @@ export function MissionLaunchDiagnosticsV1({ phase = "ready" }: { phase?: Diagno
     if (!missionLaunchDiagnosticsEnabledV1()) return;
     const frame = window.requestAnimationFrame(() => {
       const value = buildReport(readTrace(), Date.now(), phase);
+      // Freeze the ready snapshot at the first rendered frame. Previously copying
+      // 27s later changed a real 4.6s result into a fake 32s latency.
+      if (phase === "ready") {
+        try { window.sessionStorage.removeItem(KEY); } catch { /* ignored */ }
+        console.info("[mission-launch-perf]", value);
+      }
       setReport(value);
-      if (phase === "ready") console.info("[mission-launch-perf]", value);
     });
     return () => window.cancelAnimationFrame(frame);
   }, [phase]);
@@ -155,8 +177,9 @@ export function MissionLaunchDiagnosticsV1({ phase = "ready" }: { phase?: Diagno
       <button type="button"
         className="mt-2 min-h-10 rounded-control border border-card-border px-3 font-semibold"
         onClick={() => {
-          // Refresh the partial timings at the moment of copying.
-          const latest = buildReport(readTrace(), Date.now(), phase);
+          // Completed missions copy the frozen first-ready snapshot, never the
+          // elapsed time since navigating. Live partial reports may refresh.
+          const latest = phase === "ready" ? report : buildReport(readTrace(), Date.now(), phase);
           setReport(latest);
           setCopied(false);
           setCopyFailed(false);
